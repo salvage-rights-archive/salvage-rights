@@ -1,0 +1,213 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/The_Periphery/archer_arc-14b.htm
+WAYBACK CAPTURE: 20020221051932
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_the_periphery_archer_arc_14b_htm_20261219.html
+TITLE: Archer ARC-14B
+
+BattleMech Technical Readout
+Type/Model: |
+Archer ARC-14B |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Earthwerk Archer Standard |
+Power Plant: |
+280 VOX Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Maximillian 100 w. CASE Ferro-Fibrous |
+Armament:
+2 BlazeFire Longshot ER Medium Lasers
+6 Generation Streak SRM 4s
+1 Diverse Optics Type ER Small Laser
+Manufacturer:    Vandenberg Mechanized Industries
+Location:    New Vandenberg / TC (VMI)
+Communications System:    Neil 9000
+Targeting & Tracking System: RCA Instatrac Mark XII
+Overview:
+The ARC-2R Archer is one of the best-known designs still in use today. First produced in 2474, the Archer quickly earned respect and popularity among BattleMech regiments that was unequalled by any other type. Star League records show that nearly 100,000 Archers were constructed before the beginning of the Succession Wars. Most of these have now been destroyed or lost to spare parts depots. However, some production of the many Archer variants continues to this day in most of the Successor States.
+The Archer was designed initially as a heavy-hitting assault 'Mech, able to pound defending units at long range as it approached. Over the centuries, it has also been used in a variety of other roles, ranging from city busting to indirect fire support.
+Capabilities:
+The ARC-2R Archer is an early model assault 'Mech. Its two Doombud LRM 20-racks can support an attack or defensive situation in the initial stages of combat. The two self-loading missile storage bins located on each side of the upper torso beneath the launchers are ample enough for continued bombardment as long as necessary. The four Diverse Optics Type 18 medium lasers are designed for medium- to short-ranged combat, with two of them positioned in a central turret above the cockpit for rearward fire.
+The Archer is one of the few BattleMechs whose cockpit is located beneath the central torso. This obviously gives the pilot a battlefield perspective quite different from most normal cockpit positions. Armor protection is still about the same as in other heavy 'Mechs, however, as the torso armor belt is located above the cockpit area, protecting the gyro mechanism and the VOX 280 engine unit.
+Like so many other Mechs, the Archer is plagued with heat buildup problems, which makes it dangerous to shoot both the long-range missiles and the medium lasers at the same time. Nor is the 'Mech particularly effective in toe-to-toe combat, despite its two heavy battle fists. Another problem is the Archer's familiarity. It has been around so long that all combatants know its design capabilities and its weaknesses too well. Though still an effective battle machine, there are rarely any new tricks an Archer can spring on an opponent.
+Battle History:
+During the defense of Rallonsdown Starport on the planet Chian in 2931, an Archer piloted by Suizo Ozawa of House Kurita Repair and Replacement Station 241 was set upon by a full lance of Bandit King Helmar Valasak. After several hours of hit-and-run tactics, Ozawa had destroyed two of the four attackers. Heavily damaged, his Archer charged the remaining two pirate 'Mechs, crippling one with the last shot from his medium lasers. The remaining enemy Shadow Hawk delivered a devastating attack with his autocannon, followed by a series of punches that toppled Ozawa's Archer into the surrounding rubble of buildings. Knowing the Shadow Hawk was coming in for the kill, Suizo Ozawa set his Diverse Optics Type 18 medium lasers into overload and attempted to eject. The explosion engulfed both 'Mechs, and caught Ozawa before he could clear the escape tube. In 2932, Repair and Replacement Station 241 was renamed Ozawa Station in his memory.
+Variants:
+The many modifications to the Archer design over the centuries could themselves fill a book. There are currently no less than six different versions of the Archer in wide use by each Successor House and the mercenary Wolf's Dragoons (the only mercenary unit still able to construct its own Archers). These variations include the amount of armor, number of heat sinks, and the weapons systems carried. For instance, House Kurita's Archer has replaced the four medium lasers with two large lasers, and dropped the long range missiles down to two 15-racks. Two additional heat sinks were installed, but armor was sacrificed due to the weight of the large lasers. House Steiner and Wolf's Dragoons have added two SRM quad racks to their Archers, sacrificing two medium lasers (Wolf's Dragoons) and dropping the LRM-20s to LRM-15s (House Steiner). Almost all weapon variations have been tried on the Archer, and many of these are still around.
+Notable 'Mechs & MechWarriors:
+Mech Warrior Ted "Slim" Atkins
+A legend among many 'Mech regiments, "Slim" Atkins is one of the oldest MechWarriors still on active duty. Throughout his career, he has refused any promotion, preferring to remain in Charles Henry's Lance of the Waco Rangers. The Rangers are a battalion-sized mercenary unit thought to be full of misfits and drifters, many of whom have proven themselves as among the best MechWarriors of the day. Atkins is famous for his gunnery skill aboard his beloved Archer, the Six-Gun Slim. Seeing the insignia of crossed energy pistols on the front of Atkin's Archer coming toward them, many opponents quickly decide to engage other targets.
+Captain Ansel Graham
+Currently assigned to Davion's Sixth Crucis March Militia, Captain Graham has fought in over 50 engagements against House Kurita, and is well-known for his battle tactics. Having always operated Archers in combat, he is considered an authority in their use. His last Archer, the Archeron VIII, had to be cannibalized when its major components eventually wore out. Now in the newly rebuilt and refurbished Archeron IX, Captain Graham helps train new warriors in the Crucis March.
+Type/Model: |
+Archer ARC-14B |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Standard |
+0 |
+7.00 |
+Engine: |
+280 |
+6 |
+16.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Double [28] |
+9 |
+4.00 |
+(Heat Sink Loc: 1 LT, 2 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+217 pts Ferro-Fibrous |
+14 |
+12.50 |
+(Armor Crit Loc: 7 LA, 7 RA)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+34 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+3 Streak SRM 4s |
+RT |
+9 |
+75 |
+6 |
+12.00 |
+(Ammo Loc: 1 LT, 2 RT)
+3 Streak SRM 4s |
+LT |
+9 |
+|
+3 |
+9.00 |
+1 ER Small Laser |
+HD |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+30 |
+|
+68 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,060,299 C-Bills |
+Battle Value: |
+1,375 |
+Cost per BV: |
+5,134.76 |
+Weapon Value: |
+2,479 / 1,861 (Ratio = 1.80 / 1.35) |
+Damage Factors:     |
+SRDmg = 45; MRDmg = 9; LRDmg = 0 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 8/6/-,    Overheat: 0 |
+|
+Class: MH,    Point Value: 14 |

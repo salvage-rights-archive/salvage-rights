@@ -1,0 +1,98 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/downloads.html
+WAYBACK CAPTURE: 20010303030730
+FILE: pages/flames_of_vengence/flames_of_vengence_downloads_html_20261219.html
+TITLE: Downloads
+
+The following downloads are all software
+packages or files that I have used and found very helpful.
+by RCW Enterprises
+These are all of the current  downloads for extra Mechs in HeavyMetal
+Pro. They have some duplication and need to be looked at carefully before using
+in a game but for the most part are OK ( look out for duplicate Clan Mechs under
+their IS and Clan names )
+3025
+3050
+3055-3058
+3060
+Field
+Manuals ( Full fluff details)
+3050
+Clan Mechs (Full fluff details)
+3055
+Inner Sphere Mechs (Full fluff details)
+3055
+Clan Mechs (Full fluff details)
+3058-3060
+Inner Sphere Omni-Mechs (Full fluff details)
+Latest HMP update
+(5.02r4) (871 Kb)
+Here are some unchecked data files for HeavyMetal Vee
+provided by Larry Leslie
+3026
+(including fluff details)
+3062 Update
+RUS (Random Unit Selector)
+A simple little program to download for free that assists in the selection of
+'Mechs and other units in a random manner. It uses text files which are easily
+made and edited with NotePad or other text editor. You can reproduce the random
+'Mech selection tables, such as those included with the Field Manual: Free
+Worlds League, and use the program to choose the 'Mechs resulting in the same
+probability of getting each 'Mech as if you rolled for it. You can combine
+multiple tables, make your own, even make tables for hit locations, missile
+hits, etc. Samples in the zip include the Equipment Rating A tables from the
+FM:FWL for all four weight classes, hit location tables for Front/Rear and each
+side, Punch location table (front), several Missile hit tables and a couple
+missile hit tables with Artemis. These are basically samples to give you the
+idea. Download the file and unzip into a new directory (not one where you have
+other text files). Run Rus.exe to run the program. Also please read the
+readme.txt file. You'll need several VB6 runtime files, but if you have HMPro
+(and maybe if you have TDB), you already have them.
+RUS
+and the UNIT FILES
+The Drawing Board by Blackstone
+Interactive
+The
+Drawing Board (Version 1.111)
+(3.8Mb)
+The Mechs for this program are here. Be
+careful though as there are one or two that are not 100% correct.
+Mech2750
+(32Kb)
+Mech2751
+(17Kb)
+Mech3025
+(119Kb)
+Mech3050
+(113Kb)
+Mech3055
+(56Kb)
+Mech3058
+(62Kb)
+Mech3060
+(48Kb)
+MechClan
+(105Kb)
+There is an updated version of this
+software currently in Beta Test form that can be downloaded from here as well.
+Be warned though there are still bugs in it and you should back up all of your
+files before installing it.
+When you try to install it you must over
+write any file it says are newer than the ones  you are currently loading
+or the program won't work.
+The
+Drawing Board (Version 2.07 BETA)
+(3.3Mb)
+MechForce
+UK Mechs for TDB Version 2.07 BETA (40Kb)
+There is also a software package that
+allows you create Vehicle Record sheets done by the same company.
+The Vehicle Factory
+The
+Vehicle Factory (Version 3.02.0 BETA)
+(1.8Mb)
+This will install fine if you have
+already installed The Drawing Board as they share the same set of base files.
+All the data for this software is in one
+file but doesn't cover everything in the Tech Readouts.
+Vehicles
+(7Kb)

@@ -1,0 +1,235 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/LYKOPHOS%20A.htm
+WAYBACK CAPTURE: 20030126163110
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_lykophos_a_htm_20261219.html
+TITLE: LYKOPHOS A
+
+BattleMech Technical Readout
+Type/Model: |
+LYKOPHOS A |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+80 tons |
+Chassis: |
+Standard |
+Power Plant: |
+320 XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 [86.4] km/h |
+Jump Jets: |
+4 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+6 Medium Pulse Lasers
+4 ER Medium Lasers
+2 LRM 10s w/ Artemis IV
+2 ER Small Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+LYKOPHOS A |
+Mass: |
+80 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+122 pts Standard |
+0 |
+8.00 |
+Engine: |
+320 XL |
+10 |
+11.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 [8] |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+17 Double [34] |
+14 |
+7.00 |
+(Heat Sink Loc: 2 LA, 3 LT, 2 RT)
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+MASC: |
+|
+3 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+240 pts Ferro-Fibrous |
+7 |
+12.50 |
+(Armor Crit Loc: 2 LA, 3 RA, 2 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+8 |
+|
+Center Torso: |
+25 |
+37 |
+|
+Center Torso (Rear): |
+|
+13 |
+|
+L/R Side Torso: |
+17 |
+25/25 |
+|
+L/R Side Torso (Rear): |
+|
+9/9 |
+|
+L/R Arm: |
+13 |
+24/24 |
+|
+L/R Leg: |
+17 |
+33/33 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+3 Medium Pulse Lasers |
+RA |
+12 |
+|
+3 |
+6.00 |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+3 Medium Pulse Lasers |
+LA |
+12 |
+|
+3 |
+6.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 LRM 10 w/ Artemis IV |
+RT |
+4 |
+36 |
+5 |
+6.50 |
+(Ammo Loc: 1 LT, 1 RT, 1 CT)
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 LRM 10 w/ Artemis IV |
+LT |
+4 |
+|
+2 |
+3.50 |
+1 ER Small Laser |
+CT |
+2 |
+|
+1 |
+.50 |
+1 ER Small Laser |
+HD |
+2 |
+|
+1 |
+.50 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 2 LL, 2 RL)
+TOTALS: |
+|
+56 |
+|
+78 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+26,327,626 C-Bills |
+Battle Value: |
+2,729 |
+Cost per BV: |
+9,647.35 |
+Weapon Value: |
+4,529 / 4,403 (Ratio = 1.66 / 1.61) |
+Damage Factors:     |
+SRDmg = 57; MRDmg = 34; LRDmg = 8 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 6/5 |
+|
+Damage PB/M/L: 7/6/1,    Overheat: 4 |
+|
+Class: MA,    Point Value: 27 |
+|
+Specials: omni, if |

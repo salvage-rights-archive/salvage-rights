@@ -1,0 +1,193 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/MACKIE%20M5K-10E.htm
+WAYBACK CAPTURE: 20030127232234
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_mackie_m5k_10e_htm_20261219.html
+TITLE: MACKIE M5K-10E
+
+BattleMech Technical Readout
+Type/Model: |
+MACKIE M5K-10E |
+Tech: |
+Inner Sphere / 3055 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+400 LTV XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 Gauss Rifle
+1 ER PPC
+2 Medium Lasers
+2 SRM 4s
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+MACKIE M5K-10E |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Endo Steel |
+14 |
+5.00 |
+(Endo Steel Loc: 1 HD, 3 LA, 5 LT, 3 RT, 1 LL, 1 RL)
+Engine: |
+400 XL |
+12 |
+26.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+18 Double [36] |
+6 |
+8.00 |
+(Heat Sink Loc: 1 RA, 1 LT)
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA |
+13 |
+.00 |
+Armor Factor: |
+307 pts Standard |
+0 |
+19.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+46 |
+|
+Center Torso (Rear): |
+|
+16 |
+|
+L/R Side Torso: |
+21 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+42/42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+24 |
+10 |
+18.00 |
+(Ammo Loc: 3 RT)
+1 ER PPC |
+LA |
+15 |
+|
+3 |
+7.00 |
+2 Medium Lasers |
+CT |
+6 |
+|
+2 |
+2.00 |
+1 SRM 4 |
+LL |
+3 |
+50 |
+3 |
+4.00 |
+(Ammo Loc: 2 RT)
+1 SRM 4 |
+RL |
+3 |
+|
+1 |
+2.00 |
+TOTALS: |
+|
+28 |
+|
+73 |
+99.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+1.00 |
+Calculated Factors: |
+Total Cost: |
+27,977,334 C-Bills |
+Battle Value: |
+1,864 |
+Cost per BV: |
+15,009.3 |
+Weapon Value: |
+3,478 / 3,478 (Ratio = 1.87 / 1.87) |
+Damage Factors:     |
+SRDmg = 36; MRDmg = 21; LRDmg = 11 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 8/4 |
+|
+Damage PB/M/L: 6/5/3,    Overheat: 0 |
+|
+Class: MA,    Point Value: 19 |

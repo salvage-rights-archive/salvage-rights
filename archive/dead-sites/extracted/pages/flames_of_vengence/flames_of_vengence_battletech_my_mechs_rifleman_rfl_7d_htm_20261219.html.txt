@@ -1,0 +1,327 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/My_Mechs/rifleman_rfl-7d.htm
+WAYBACK CAPTURE: 20020417110139
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_my_mechs_rifleman_rfl_7d_htm_20261219.html
+TITLE: Rifleman RFL-7D
+
+BattleMech Technical Readout
+Type/Model:
+|
+Rifleman RFL-7D
+|
+Tech:
+|
+Inner Sphere / 3062
+|
+Config:
+|
+Biped BattleMech
+|
+Rules:
+|
+Level 2, Standard design
+|
+|
+|
+Mass:
+|
+60 tons
+|
+Chassis:
+|
+Endo Steel
+|
+Power Plant:
+|
+240 Pitban Fusion
+|
+Walking Speed:
+|
+43.2 km/h
+|
+Maximum Speed:
+|
+64.8 km/h
+|
+Jump Jets:
+|
+None
+|
+Jump Capacity:
+|
+0 meters
+|
+Armor Type:
+|
+Ferro-Fibrous
+|
+Armament:
+2 Rotary AC/5s
+1 Streak SRM 4
+Manufacturer:
+(Unknown)
+Location:
+(Unknown)
+Communications System:
+(Unknown)
+Targeting & Tracking System:
+(Unknown)
+Type/Model:
+|
+Rifleman RFL-7D
+|
+Mass:
+|
+60 tons
+|
+Equipment:
+|
+|
+Crits
+|
+Mass
+|
+Internal Structure:
+|
+99 pts Endo Steel
+|
+14
+|
+3.00
+|
+(Endo Steel Loc: 4 LA, 4 RA, 2 CT, 2 LL, 2 RL)
+Engine:
+|
+240
+|
+6
+|
+11.50
+|
+Walking MP:
+|
+4
+|
+|
+|
+Running MP:
+|
+6
+|
+|
+|
+Jumping MP:
+|
+0
+|
+|
+|
+Heat Sinks:
+|
+10 Double [20]
+|
+3
+|
+.00
+|
+(Heat Sink Loc: 1 LT)
+Gyro:
+|
+|
+4
+|
+3.00
+|
+Cockpit, Life Support, Sensors:
+|
+5
+|
+3.00
+|
+Actuators:
+|
+L: Sh+UA, R: Sh+UA
+|
+12
+|
+.00
+|
+Armor Factor:
+|
+187 pts Ferro-Fibrous
+|
+14
+|
+10.50
+|
+(Armor Crit Loc: 6 LT, 8 RT)
+|
+|
+Internal
+|
+Armor
+|
+|
+|
+Structure
+|
+Value
+|
+|
+Head:
+|
+3
+|
+9
+|
+|
+Center Torso:
+|
+20
+|
+30
+|
+|
+Center Torso (Rear):
+|
+|
+8
+|
+|
+L/R Side Torso:
+|
+14
+|
+20/20
+|
+|
+L/R Side Torso (Rear):
+|
+|
+8/8
+|
+|
+L/R Arm:
+|
+10
+|
+18/18
+|
+|
+L/R Leg:
+|
+14
+|
+24/24
+|
+Weapons & Equipment:
+|
+Loc
+|
+Heat
+|
+Ammo
+|
+Crits
+|
+Mass
+|
+1 Rotary AC/5
+|
+RA
+|
+1
+|
+80
+|
+10
+|
+14.00
+|
+(Ammo Loc: 2 LT, 2 RT)
+1 Rotary AC/5
+|
+LA
+|
+1
+|
+|
+6
+|
+10.00
+|
+1 Streak SRM 4
+|
+HD
+|
+3
+|
+25
+|
+2
+|
+4.00
+|
+(Ammo Loc: 1 RT)
+CASE Equipment:
+|
+LT RT
+|
+|
+|
+2
+|
+1.00
+|
+TOTALS:
+|
+|
+15
+|
+|
+78
+|
+60.00
+|
+Crits & Tons Left:
+|
+|
+|
+|
+0
+|
+.00
+|
+Calculated Factors:
+|
+Total Cost:
+|
+5,779,200 C-Bills
+|
+Battle Value:
+|
+1,465
+|
+Cost per BV:
+|
+3,944.85
+|
+Weapon Value:
+|
+1,731 / 1,637 (Ratio = 1.18 / 1.12)
+|
+Damage Factors:     |
+SRDmg = 41; MRDmg = 23; LRDmg = 2
+|
+BattleForce2:
+|
+MP:
+4,    Armor/Structure: 5/5
+|
+|
+Damage PB/M/L:
+6/5/-,    Overheat: 0
+|
+|
+Class:
+MH,    Point Value: 15
+|

@@ -1,0 +1,192 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/IRON%20BEAR%20B.htm
+WAYBACK CAPTURE: 20030120191717
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_iron_bear_b_htm_20261219.html
+TITLE: IRON BEAR B
+
+BattleMech Technical Readout
+Type/Model: |
+IRON BEAR B |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 ER PPC
+2 ER Medium Lasers
+2 LRM 15s w/ Artemis IV
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+IRON BEAR B |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+7 |
+2.50 |
+(Endo Steel Loc: 1 HD, 3 LT, 3 RT)
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Armor Factor: |
+144 pts Standard |
+0 |
+9.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+20 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+14/14 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+8 |
+13/13 |
+|
+L/R Leg: |
+12 |
+20/20 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 LRM 15 w/ Artemis IV |
+RT |
+5 |
+16 |
+5 |
+6.50 |
+(Ammo Loc: 1 LT, 1 RT)
+1 LRM 15 w/ Artemis IV |
+LT |
+5 |
+|
+3 |
+4.50 |
+1 Targeting Computer |
+CT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+35 |
+|
+54 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+24 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+12,925,312 C-Bills |
+Battle Value: |
+1,947 |
+Cost per BV: |
+6,638.58 |
+Weapon Value: |
+2,423 / 2,271 (Ratio = 1.24 / 1.17) |
+Damage Factors:     |
+SRDmg = 35; MRDmg = 26; LRDmg = 18 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 4/4/3,    Overheat: 2 |
+|
+Class: MM,    Point Value: 19 |
+|
+Specials: omni, if |

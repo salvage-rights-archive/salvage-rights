@@ -1,0 +1,94 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/downloads/Clan%20Army%20lists.xls
+WAYBACK CAPTURE: 20030329213142
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_downloads_clan_army_lists_xls_20261219.xls
+TITLE: Flames of Vengence file: battletech/downloads/clan%20army%20lists.xls
+
+[Sheet: Sheet1] rows=86 cols=19
+'Mech | Weight | Cloud Cobra | Coyote | Diamond Shark | Ghost Bears | Goliath Scorpion | Snow Raven | Steel Viper | Blood Spirit | Fire Mandrill | Hell's Horses | Ice Hellion | Jade Falcon | Smoke Jaguar | Star Adder | Wolf | Nova Cat | Wolf In Exile
+Fire Moth (Dasher) | 20.0 | YES | YES | YES | YES | YES | YES | YES | NO | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Howler (Baboon) | 20.0 | YES | NO | NO | NO | NO | YES | YES | YES | YES | YES | YES | YES | NO | YES | NO | NO | NO
+Piranha | 20.0 | NO | YES | YES | YES | YES | NO | NO | YES | NO | YES | NO | NO | NO | NO | NO | NO | NO
+Snow Fox | 20.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Commando IIC | 25.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Fire Falcon | 25.0 | YES | YES | NO | NO | YES | NO | NO | NO | NO | NO | YES | YES | NO | NO | NO | YES | NO
+Icestorm | 25.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Locust IIC | 25.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Mist Lynx (Koshi) | 25.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Hankyu | 30.0 | YES | YES | YES | NO | YES | YES | YES | NO | NO | YES | YES | NO | YES | YES | NO | YES | NO
+Hellion | 30.0 | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | YES | NO | NO | NO | NO | YES | NO
+Incubus (Vixen) | 30.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | NO | YES | YES | YES | NO
+Kit Fox (Uller) | 30.0 | YES | NO | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Mandrill | 30.0 | NO | NO | NO | NO | NO | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | NO | NO
+Pack Hunter | 30.0 | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | YES | YES
+Urbanmech IIC | 30.0 | NO | YES | NO | NO | NO | YES | NO | NO | NO | YES | YES | NO | NO | NO | NO | NO | NO
+Adder (Puma) | 35.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Cougar | 35.0 | NO | NO | NO | NO | NO | NO | NO | YES | YES | YES | YES | YES | YES | YES | NO | NO | NO
+Horned Owl (Peregrine) | 35.0 | YES | YES | YES | YES | YES | YES | YES | YES | NO | YES | YES | YES | YES | YES | YES | YES | NO
+Jenner IIC | 35.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Arctic Wolf | 40.0 | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | YES
+Battle Cobra | 40.0 | YES | NO | NO | NO | YES | NO | YES | YES | NO | NO | NO | NO | NO | NO | NO | NO | NO
+Clint IIC | 40.0 | NO | YES | NO | YES | NO | YES | NO | YES | NO | NO | NO | NO | NO | YES | YES | YES | NO
+Corvis | 40.0 | NO | NO | NO | NO | NO | NO | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | NO
+Griffin IIC | 40.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Phantom | 40.0 | YES | NO | NO | NO | YES | YES | NO | NO | YES | YES | YES | YES | NO | NO | NO | NO | YES
+Pouncer | 40.0 | YES | YES | NO | NO | YES | NO | NO | NO | NO | YES | NO | NO | NO | NO | YES | NO | YES
+Viper (Dragonfly) | 40.0 | YES | YES | NO | YES | NO | YES | YES | NO | NO | YES | YES | YES | YES | YES | YES | NO | YES
+Great Wyrm | 45.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Grendel | 45.0 | NO | YES | YES | NO | NO | YES | YES | NO | NO | NO | NO | YES | NO | YES | NO | NO | NO
+Ice Ferret (Fenris) | 45.0 | NO | YES | YES | YES | YES | YES | YES | NO | NO | YES | YES | YES | YES | NO | YES | YES | YES
+Shadow Cat | 45.0 | NO | NO | NO | NO | NO | YES | YES | NO | YES | NO | NO | NO | NO | NO | NO | YES | NO
+Shadow Hawk IIC | 45.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Wyvern IIC | 45.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Cojuerer (Hellhound) | 50.0 | NO | YES | NO | NO | YES | YES | YES | YES | YES | YES | YES | YES | NO | YES | YES | YES | NO
+Hunchback IIC | 50.0 | YES | NO | YES | YES | YES | YES | NO | YES | YES | YES | YES | YES | NO | YES | YES | YES | YES
+Nobori-nin | 50.0 | NO | NO | NO | NO | NO | NO | NO | NO | YES | NO | NO | NO | NO | YES | NO | YES | NO
+Nova (Black Hawk) | 50.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | NO | YES | YES | YES | YES | YES | YES
+Stalking Spider | 50.0 | YES | NO | NO | NO | NO | NO | NO | YES | NO | NO | NO | YES | NO | NO | NO | NO | NO
+Ursus | 50.0 | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | YES | NO
+Black Lanner | 55.0 | YES | NO | NO | NO | NO | NO | YES | NO | NO | NO | YES | YES | NO | NO | NO | NO | NO
+Stooping Hawk | 55.0 | NO | NO | NO | YES | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | NO | NO | NO
+Stormcrow (Ryoken) | 55.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Vapor Eagle (Goshawk) | 55.0 | YES | YES | YES | YES | YES | YES | YES | NO | YES | YES | YES | YES | YES | YES | YES | YES | NO
+Glass Spider (Galahad) | 60.0 | YES | YES | YES | YES | YES | YES | YES | YES | NO | YES | YES | YES | YES | YES | YES | YES | YES
+Hellfire | 60.0 | YES | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | YES | NO | NO | NO
+Mad Dog (Vulture) | 60.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Matador | 60.0 | NO | NO | NO | NO | NO | NO | YES | NO | YES | NO | NO | YES | NO | YES | NO | NO | NO
+Predator | 60.0 | NO | NO | YES | NO | NO | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | NO | NO
+Thresher | 60.0 | YES | NO | YES | YES | NO | YES | NO | YES | YES | YES | YES | NO | NO | NO | NO | YES | NO
+Cauldron-Born | 65.0 | YES | NO | YES | YES | YES | YES | NO | NO | YES | NO | YES | NO | YES | YES | NO | NO | NO
+Crossbow | 65.0 | NO | YES | NO | NO | NO | NO | YES | YES | NO | NO | NO | NO | NO | NO | NO | NO | NO
+Fire Scorpion | 65.0 | NO | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO
+Ha Otoko | 65.0 | NO | NO | YES | NO | NO | NO | NO | YES | YES | NO | NO | NO | NO | NO | NO | YES | NO
+Hellbringer (Loki) | 65.0 | YES | YES | YES | YES | YES | YES | YES | NO | NO | YES | YES | YES | YES | YES | YES | YES | YES
+Linebacker | 65.0 | YES | YES | NO | NO | NO | YES | YES | NO | NO | YES | YES | YES | NO | NO | YES | YES | YES
+Rifleman IIC | 65.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Grizzly | 70.0 | YES | YES | NO | YES | NO | YES | YES | YES | NO | YES | YES | NO | NO | YES | NO | NO | NO
+Guillotine IIC | 70.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Nova Cat | 70.0 | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | YES | YES
+Summoner (Thor) | 70.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Black Python (Viper) | 75.0 | YES | YES | NO | YES | YES | YES | YES | NO | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Night Gyr | 75.0 | YES | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | YES | NO | YES | NO | NO | NO
+Orion IIC | 75.0 | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | YES | NO | YES
+Timber Wolf (Mad Cat) | 75.0 | YES | YES | YES | YES | YES | YES | YES | YES | NO | YES | YES | YES | YES | YES | YES | YES | YES
+Canis | 80.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Gargoyle (Man O'War) | 80.0 | YES | YES | YES | YES | NO | YES | YES | NO | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Naga | 80.0 | YES | NO | YES | NO | NO | YES | YES | NO | NO | YES | YES | YES | NO | YES | YES | NO | YES
+Phoenix Hawk IIC | 80.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Warhammer IIC | 80.0 | NO | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | NO | YES | YES | YES | YES
+Blood Kite | 85.0 | NO | NO | NO | NO | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | NO | NO | NO
+Marauder IIC | 85.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Savage Coyote | 85.0 | YES | YES | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO
+Thunder Stallion | 85.0 | NO | NO | NO | NO | NO | NO | NO | NO | NO | YES | NO | NO | NO | NO | NO | NO | NO
+Warhawk (Masakari) | 85.0 | YES | YES | YES | YES | NO | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Blood Asp | 90.0 | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | YES | NO | NO | NO
+Highlander IIC | 90.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+Kingfisher | 90.0 | NO | YES | NO | YES | NO | YES | YES | YES | NO | YES | NO | NO | NO | YES | NO | YES | NO
+Supernova | 90.0 | YES | YES | YES | YES | YES | YES | YES | YES | NO | YES | NO | NO | NO | NO | YES | YES | YES
+Executioner (Gladiator) | 95.0 | YES | NO | YES | YES | NO | YES | YES | NO | NO | YES | YES | YES | YES | YES | YES | YES | YES
+Turkina | 95.0 | YES | YES | NO | NO | NO | NO | NO | NO | YES | NO | NO | YES | NO | NO | NO | YES | NO
+Bane (Kraken) | 100.0 | YES | NO | YES | YES | YES | YES | YES | NO | YES | YES | NO | YES | YES | YES | YES | YES | NO
+Dire Wolf (Daishi) | 100.0 | YES | YES | YES | YES | NO | YES | YES | YES | NO | YES | NO | YES | YES | YES | YES | YES | YES
+Kodiak | 100.0 | NO | YES | NO | YES | YES | YES | NO | NO | NO | YES | YES | NO | NO | NO | NO | YES | NO
+Stone Rhino (Behemoth) | 100.0 | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES | YES
+[Sheet: Sheet2] rows=0 cols=0
+[Sheet: Sheet3] rows=0 cols=0

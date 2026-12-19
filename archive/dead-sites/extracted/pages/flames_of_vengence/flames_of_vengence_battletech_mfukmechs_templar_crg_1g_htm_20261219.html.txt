@@ -1,0 +1,194 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/TEMPLAR%20CRG-1G.htm
+WAYBACK CAPTURE: 20030129035558
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_templar_crg_1g_htm_20261219.html
+TITLE: TEMPLAR CRG-1G
+
+BattleMech Technical Readout
+Type/Model: |
+TEMPLAR CRG-1G |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Standard |
+Power Plant: |
+260 Magna Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 PPC
+2 Machine Guns
+1 SRM 6
+2 Medium Lasers
+1 LRM 15
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+TEMPLAR CRG-1G |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Standard |
+0 |
+6.50 |
+Engine: |
+260 |
+6 |
+13.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Single |
+4 |
+4.00 |
+(Heat Sink Loc: 2 LL, 2 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+200 pts Standard |
+0 |
+12.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+29 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+15 |
+28/28 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 PPC |
+RA |
+10 |
+|
+3 |
+7.00 |
+2 Machine Guns |
+RA |
+0 |
+100 |
+3 |
+1.50 |
+(Ammo Loc: 1 CT)
+1 SRM 6 |
+LA |
+4 |
+15 |
+3 |
+4.00 |
+(Ammo Loc: 1 LA)
+2 Medium Lasers |
+LT |
+6 |
+|
+2 |
+2.00 |
+1 LRM 15 |
+LT |
+5 |
+8 |
+4 |
+8.00 |
+(Ammo Loc: 1 CT)
+TOTALS: |
+|
+25 |
+|
+50 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+28 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,566,386 C-Bills |
+Battle Value: |
+1,030 |
+Cost per BV: |
+5,404.26 |
+Weapon Value: |
+1,180 / 1,180 (Ratio = 1.15 / 1.15) |
+Damage Factors:     |
+SRDmg = 14; MRDmg = 12; LRDmg = 6 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 2 |
+|
+Class: MH,    Point Value: 10 |

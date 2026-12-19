@@ -1,0 +1,187 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/TREE%20FROG%20D.htm
+WAYBACK CAPTURE: 20030201024006
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_tree_frog_d_htm_20261219.html
+TITLE: TREE FROG D
+
+BattleMech Technical Readout
+Type/Model: |
+TREE FROG D |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+30 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+210 XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+7 Standard Jump Jets |
+Jump Capacity: |
+210 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 Medium Pulse Lasers
+4 ER Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+TREE FROG D |
+Mass: |
+30 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+51 pts Endo Steel |
+7 |
+1.50 |
+(Endo Steel Loc: 7 LT)
+Engine: |
+210 XL |
+10 |
+4.50 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+7 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+4 |
+.00 |
+(Heat Sink Loc: 1 LA, 1 RA)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+86 pts Ferro-Fibrous |
+7 |
+4.50 |
+(Armor Crit Loc: 1 LT, 6 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+10 |
+13 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+7 |
+9/9 |
+|
+L/R Side Torso (Rear): |
+|
+2/2 |
+|
+L/R Arm: |
+5 |
+8/8 |
+|
+L/R Leg: |
+7 |
+11/11 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Medium Pulse Lasers |
+RA |
+8 |
+|
+2 |
+4.00 |
+4 ER Medium Lasers |
+LA |
+20 |
+|
+4 |
+4.00 |
+1 Targeting Computer |
+RT |
+|
+|
+2 |
+2.00 |
+7 Standard Jump Jets: |
+|
+|
+|
+7 |
+3.50 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT, 2 LL, 2 RL)
+TOTALS: |
+|
+28 |
+|
+68 |
+30.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,397,300 C-Bills |
+Battle Value: |
+1,935 |
+Cost per BV: |
+3,306.1 |
+Weapon Value: |
+1,105 / 1,105 (Ratio = .57 / .57) |
+Damage Factors:     |
+SRDmg = 30; MRDmg = 21; LRDmg = 2 |
+BattleForce2: |
+MP: 7J,    Armor/Structure: 2/2 |
+|
+Damage PB/M/L: 3/3/-,    Overheat: 2 |
+|
+Class: ML,    Point Value: 19 |
+|
+Specials: omni |

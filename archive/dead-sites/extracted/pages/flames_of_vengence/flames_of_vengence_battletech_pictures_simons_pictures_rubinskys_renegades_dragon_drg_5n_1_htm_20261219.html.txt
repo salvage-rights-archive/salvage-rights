@@ -1,0 +1,184 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/pictures/simons_pictures/rubinskys_renegades/dragon_drg-5n_1.htm
+WAYBACK CAPTURE: 20040909175258
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_pictures_simons_pictures_rubinskys_renegades_dragon_drg_5n_1_htm_20261219.html
+TITLE: Dragon DRG-5N
+
+BattleMech Technical Readout
+Type/Model: |
+Dragon DRG-5N |
+Tech: |
+Inner Sphere / 3050 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+60 tons |
+Chassis: |
+Standard |
+Power Plant: |
+300 Vlar Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 Ultra AC/5
+1 Medium Laser
+1 LRM 10
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Dragon DRG-5N |
+Mass: |
+60 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+99 pts Standard |
+0 |
+6.00 |
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA |
+15 |
+.00 |
+Armor Factor: |
+160 pts Standard |
+0 |
+10.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+20 |
+27 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+14 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+10 |
+14/14 |
+|
+L/R Leg: |
+14 |
+18/18 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Ultra AC/5 |
+RA |
+1 |
+20 |
+6 |
+10.00 |
+(Ammo Loc: 1 RT)
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+1 LRM 10 |
+CT |
+4 |
+24 |
+4 |
+7.00 |
+(Ammo Loc: 2 LT)
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+9 |
+|
+43 |
+60.00 |
+Crits & Tons Left: |
+|
+|
+|
+35 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,260,480 C-Bills |
+Battle Value: |
+1,053 |
+Cost per BV: |
+4,995.71 |
+Weapon Value: |
+716 / 716 (Ratio = .68 / .68) |
+Damage Factors:     |
+SRDmg = 10; MRDmg = 10; LRDmg = 5 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 0 |
+|
+Class: MH,    Point Value: 11 |

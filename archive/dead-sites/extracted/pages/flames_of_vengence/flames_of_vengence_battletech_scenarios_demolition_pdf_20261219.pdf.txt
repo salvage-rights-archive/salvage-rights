@@ -1,0 +1,98 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/scenarios/Demolition.PDF
+WAYBACK CAPTURE: 20020625150217
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_scenarios_demolition_pdf_20261219.pdf
+TITLE: Flames of Vengence file: battletech/scenarios/demolition.pdf
+
+Demolition!
+
+Inner Sphere and Clan forces have been locked in bloody conflict for 3 weeks, With
+neither side gaining the upper hand. The main problem lies with the I/S supply lines.
+They are well defended, and their forces are always fully loaded and battle ready.
+Getting desperate the Clan's Commander has ordered a risky behind the lines strike
+at the I/S supply depot in an effort to render their forces without somewhere to re-
+fit/re-arm.
+A small Clan force has penetrated the I/S lines under the cover of darkness and now
+makes it's way toward their target.
+
+Situation:
+As dawn approaches the Clan forces arrive at their target, with the defending I/S
+forces moving to engage them. Not much of the half-light remains so the Clans need
+to execute this strike quickly before I/S reinforcements arrive.
+
+Game set up:
+Lay out the mapsheets as shown:
+
+Clan Home edge.
+
+River Valley  Lake Area
+
+City Tech     Open Terrain #2
+
+I/S Home edge.
+
+On the City tech map place the following building counters:
+4 x HD1 in hexes 1210, 1205, 0506, 0612
+2 x H1 in hexes 0711, 0712
+Large H1 in hexes 0810-0811
+4 x L2 in hexes 0707, 0708, 0806, 0807
+2 x H2 in hexes 1009, 1010
+Large H3 in hexes 1005-1006
+
+Forces:
+The Clans have 14,000 BV.
+The I/S forces have 12,000 BV.
+There is no Tech-level limit.
+
+Deployment:
+The Clan forces will move onto the map from their home edge on turn 1.
+Up to 3000 BV of I/S forces may be set up using the hidden units rules (P.77 BMR)
+anywhere on the map. Up to 5000 BV of I/S forces may be set up within 10 hexes of
+their home edge.
+The rest of their forces will be reinforcements (see special case rules below).
+
+Game start:
+Play starts with both sides rolling for initiative.
+
+Victory conditions:
+To achieve victory the I/S forces must destroy/cripple all attacking Clan units.
+To achieve victory the Clan forces must destroy the supply depot (all buildings except
+the gun emplacements) and retreat off of their home edge or destroy/cripple all
+defending I/S units.
+
+
+Special Case Rules:
+
+1. All buildings have standard CF values:
+Hardened building CF: 120
+Heavy building CF: 90
+Medium building CF: 40
+Light building CF: 15
+
+2. Gun emplacements:
+The buildings labelled HD1 each contain 1 turret mounted ER medium laser with 20
+points of armour. The crews for the emplacements have a gunnery value of 4.
+
+3. Mine fields:
+The I/S forces have laid 5 command-detonated minefields (P. 80 BMR), these may be
+deployed anywhere on the battle-field.
+
+4. Reinforcements:
+At the beginning of each turn commencing the 3rd turn the I/S player(s) roll 1d6, on
+the result of a 5 or a 6 their reinforcements arrive, they will move onto the board
+from their home map edge. If they have not arrived by the 7th turn they will
+automatically arrive on the 8th.
+
+5. The Approaching Sunrise:
+As the Clan forces have slipped through the I/S lines during the night, it is dawn as
+they approach their target. To reflect this all units receive a +1 to hit modifier.
+Starting on the 3rd turn the player(s) who won initiative roll 1d6, if the result is a 6
+the sun breaks and the above modifier no longer applies.
+
+6. Crippled Units:
+A unit is considered crippled if it has suffered any of the following damage:
+� All weapons are either destroyed or are out of ammunition.
+� Destruction of 3 or more limbs (battlemech only).
+� Destruction of 1 leg and 1 or more gyro hits (battlemech only).
+� The pilot has suffered 5 hits (battlemech only).
+� The Unit has suffered a critical engine hit (vehicle only).
+� The Unit has lost more than half of its starting troopers (Infantry only).

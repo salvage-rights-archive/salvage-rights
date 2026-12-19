@@ -194,14 +194,14 @@ SITES = [
     ('outworlds_wastes', 'BattleTech: Outworlds Wastes', 'https://outworlds-wastes.jeremylt.org/', 'live, fan campaign project', 'archived 2026-12-18 (live copies)', 'Fan narrative league and campaign framework by Jeremy L Thompson; full rules library from the project GitHub repository (rules, quickstart, Chaos Campaign rules, scenario packs, faction books, Pride scenarios and more, 67 PDFs) and 36 pages from the outworlds-wastes and outworlds-chaos sites saved.'),
          ('spawningpool', 'Spawningpool archive - BattleTech and mecha files', 'https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/', 'live, file archive', 'BattleTech and mecha magazines, RPG books, collections, the BattleTech [multi] library and official BattleTech/MechWarrior book folders archived 2026-12-18 (live copies)', 'File archive hosting old BattleTech and mecha tabletop material. BattleTech magazines: all eight issues of Fanzine Battletech (ed. Jeff), five issues of Argent Fire, BattleTechnology issues 001-021, Issue Index, The Early Years, The Lost Issues PDF and RAR parts, Commando Quarterly, Future Wars, The Mech Factory / The Tech Factory, MechForce Quarterly and Shrapnel, with directory index pages. 2026-12-18 mecha pass: Mecha Press issue 11 (Ianus Publications) and mecha-based content from Vault 2.0 TTRPG-Gamebooks and Collections: the Anime & Cartoon RPG Mecha & Kaiju collection (50 files), Mekton, Robotech and Robotech (Palladium), Gundam, Evangelion, DragonMech, Armored Trooper Votoms, Mecha Hack, Mecha Crusade, Mecha vs Kaiju (True20 and FUDGE/FATE), Mechanical Dreams, The Mechanoids, Mechasys, Technoir/Mechnoir, Heavy Gear, Gear Krieg, Jovian Chronicles, Silhouette core rules, GURPS Mecha, BESM d20 Mecha and several mecha supplements, with 25 directory index pages. 2026-12-18 BattleTech [multi] pass: the full official BattleTech [multi] library (1,267 files, 12.6 GB: 1,013 PDFs, 176 EPUB novels, 62 JPG images, 6 7z archives, 2 PNG images, 2 JPEG images, 2 text files, 1 DOC, 1 XLS, 1 GIF and 1 MOBI) with 61 directory index pages, added at user request. 2026-12-18 continuing dig: the official BattleTech and Mechwarrior book folders (9 files: 7 PDFs and 2 RAR parts, including Total Warfare 7th Printing, MechWarrior Destiny, MechWarrior 3rd Edition, MechWarriors Guide to Solaris VII, MechWarriors Guide to the Clans and BattleTechnology Special Edition - The Lost Issues) with 5 directory index pages; 59 classic BattleTech novel EPUBs and the German audiobook Goldene Regel from the Fiction-and-audiobooks folder; and 2 BattleTech CCG PDFs from the Card-board-and-miniature-games folder, with 11 directory index pages. Raw PDFs, archives, images, Office files, EPUB and MOBI files are kept in ignored folders for now.'),
     ('jaredblando', 'Jared Blando - BattleTech', 'https://jaredblando.com/battletech', 'live, artist page', 'archived 2026-12-18 (live copies)', 'Artist page with free fan BattleTech Alpha Strike downloads; Narrative Campaign v1.4, fillable Infantry Detachment unit card and page saved.'),
-    ('comstar_home_blog', 'ComStar blog - Betrayal of Ideas', 'https://comstar.home.blog/2021/07/10/a-chaos-campaign-guide-to-betrayal-of-ideas', 'live, fan blog', 'archived 2026-12-18 (live copies)', 'ComStar fan blog; article and A Chaos Campaign Guide to Betrayal of Ideas PDF by Stuart Marsh saved.'),
+    ('comstar_home_blog', 'ComStar blog - Strategos Level 3 fan blog', 'https://comstar.home.blog/', 'live, fan blog', 'archived 2026-12-18 and 2026-12-19 (live copies)', 'ComStar fan blog (Strategos Level 3 / Stuart Marsh); all 177 sitemap pages (129 posts, 37 tracks and 11 pages, including the earlier Betrayal of Ideas article) and 82 new uploaded or linked files saved; 2 duplicate PDFs dropped and one dead Dropbox PDF link skipped.'),
          ('lostastronaut', 'Lost Astronaut Studios - BattleTech maps', 'https://lostastronaut.com/bt/', 'live, page updated; old maps folder 404', 'all linked Creative Commons fan map PDFs and PNG images archived 2026-12-18 (live copies)', 'Lost Astronaut Studios BattleTech page saved with all three linked Creative Commons map PDFs (Deep Space Battle Platform, Mars: Proctor Crater Dunes and Mars: Danielson Crater) and all three PNG map images. The old maps folder returns 404 and no other old maps were found in Wayback. Raw PDFs and PNG images are kept in ignored folders for now.'),
     ('smallrealities', 'Small Realities BattleTech maps', 'https://smallrealities.com/index.php/battletech/23-battletech-maps', 'live, map gallery', 'archived 2026-12-18 (live copies)', 'Gallery of eight free print-and-play BattleTech map PDFs created in HeavyMetal Map by Jim Williamson (coastal hills, beach head, canyon, Desert Edge and River Valley maps); page and all eight PDFs saved.'),
     ('sarna', 'Sarna.net Downloads (BattleTech file archive)', 'https://www.sarna.net/files/', 'live, active', '7,911 of 7,943 listed files and 408 directory index pages archived 2026-12-18 (live copies)', 'Download section of Sarna.net (BattleTechWiki): 7,943 listed files in five main folders (media 5,629 files, programs 1,008, docs 697, data 174, designs 435) covering fan sourcebooks, Technical Readouts, record sheets, guides, newsletters, stories, old magazines, cardstock, audio, video, images, unit designs, data files and old programs. 7,911 files and 408 directory index pages saved on 2026-12-18; 32 listed files return a 404 page at the source and have no Wayback capture (30 MechCommander solo mission and savegame zips, mechman.zip and is_&_clan_refits.zip). Some files have odd content at the source: 16 .mp3 files are WAV audio, 2 .pdf files are MacBinary, 1 .avi is ASF/WMV, 3 images do not match their extension, 4 images are 0 bytes and several files needed the direct file path because the download link failed; they are archived as-is with notes. Raw files are kept in ignored folders for now; extracts, index pages and manifest rows are tracked.'),
     ('pryderock', 'Pryde Rock Industries', 'http://pryderockindustries.com/', 'dead (HTTP 404; Wayback copy)', 'archived 2003-2022 captures (Wayback copies)', 'Classic BattleTech fan software and game aids site by Pryde Rock Industries, including HeavyMetal add-ons, game aids, blank record sheet and force card zips, product scans and The Human Sphere fan universe. Dead; Wayback lists 2,349 items (623 download files and 1,635 HTML pages). Selected subset archived from Wayback on 2026-12-18: 61 download files (HeavyMetal add-ons, skins, map boards and DOS tools, 42 MB) and 604 HTML pages (main site, The Human Sphere, DokuWiki stories and The Gateway).'),
     ('archiveorg', 'Internet Archive BattleTech items', 'https://archive.org/', 'live, active', 'downloaded 2026-12-18 (live copies)', 'Independent and fan-made BattleTech items preserved on the Internet Archive: Technical Readout: Syberia fan sourcebook (2011, first and 2nd print), BattleTech TCG card scans and rule documents (1996-1998 card sets and rulebooks), Computer BattleTech Milestone 8 prototype CD (1998) and Hacker Public Radio episode 2608 (2018). Item pages and files archived 2026-12-18 (25 items).'),
     ('battletech_pl', 'BattleTech.pl (Polish portal)', 'https://battletech.pl/', 'live, active', 'archived 2026-12-18 (live copies)', 'Polish BattleTech portal; home page, Download page and the fan-made Polish Mech Postrach Bielsko-Bialej (Scamboar) package saved (STL, MegaMek MTF, PDF record sheets, zip pack and images).'),
-    ('talesperiphery', 'Tales From The Periphery', 'https://www.talesfromtheperiphery.org.uk/', 'live, active', 'archived 2026-12-18 (live copies)', 'UK BattleTech community and podcast site; home page, post and the Periphery Assault Player Pack and Scenario Pack 2026 v1.3 PDFs downloaded from the linked Dropbox on 2026-12-18.'),
+    ('talesperiphery', 'Tales From The Periphery', 'https://www.talesfromtheperiphery.org.uk/', 'live, active', 'archived 2026-12-18 and 2026-12-19 (live copies)', 'UK BattleTech community and podcast site; home, 24 posts, 25 podcast pages, 147 event pages, 52 directory entries, info and product pages saved (shop, cart, checkout and account pages skipped), plus 12 linked fan files including Crown Tourney and Periphery Assault packs, results and 3D models.'),
     ('wolfsdragoons', "Wolf's Dragoons", 'https://wolfsdragoons.com/', 'live, active', 'archived 2026-12-18 (live copies)', "Alpha Strike 350 fan group site; home page, 350 Resources page, Cryodex tournament software, Alpha Strike Core Tournament Rules PDF and a sample force list."),
     ('hpgnet', 'HPGnet BattleTech directory', 'https://www.hpgnet.org/', 'live, active', 'archived 2026-12-18 (live copies)', 'Independent directory of BattleTech pages: maps, map sheets, tools, games, mods, community, reading and retrotech links; 16 directory pages saved.'),
     ('unmech3', 'UnMech3', 'https://unmech3.org/', 'live, active', 'archived 2026-12-18 (live copies)', 'Fan update and preservation project for MechWarrior 3; home page and UnMech3 Stable Windows release zip (60 MB) saved.'),
@@ -259,6 +259,45 @@ SITES = [
     ('btchile', 'Classic Battletech Chile blog', 'https://btchile.blogspot.com/',
      'live legacy blog, inactive since 2012', 'archived 2026-12-19 (live copies)',
      'Chilean Spanish-language BattleTech blog from Quilpué; home and all 5 posts saved and translated to English.'),
+    ('mechforceuk', 'MechForce UK (official BattleTech fan club)', 'http://www.mechforceuk.org/',
+     'dead (domain offline)', 'archived 2026-12-19 (Wayback copies)',
+     'Original MechForce UK site: licensed BattleTech fan club founded in 1987 and folded in 2001; all 30 HTML pages and 5 site images saved from Wayback captures (2000-2001).'),
+    ('thedragonstears', 'The Dragons Tears (MechForce UK chapter)', 'http://www.thedragonstears.org/',
+     'dead (domain offline)', 'archived 2026-12-19 (Wayback copies)',
+     'MechForce UK chapter site for Brighton and Worthing; all 29 HTML pages saved from 2001 Wayback captures.'),
+    ('flames_of_vengence', 'Flames of Vengence (MechForce UK chapter, Crawley)', 'http://www.flames-of-vengence.co.uk/',
+     'dead (domain offline)', 'archived 2026-12-19 (Wayback copies)',
+     'MechForce UK chapter site for Crawley; 461 BattleTech HTML pages and 12 fan files (scenario PDFs, army spreadsheets, tournament Word rules and HeavyMetal Pro designs) saved from 2001-2005 Wayback captures; non-BattleTech sections and 4 Windows EXE updates skipped.'),
+    ('salcrump', "SalCrump's Mech Garage (Jan Van Buynder)", 'http://1freespace.com/game/salcrump/',
+     'dead (domain offline)', 'archived 2026-12-19 (Wayback copies)',
+     'MechForce UK member Jan Van Buynder miniature gallery and painting pages; 29 HTML pages saved from Wayback captures.'),
+    ('sillywiz', "Sillywiz's Site (Mark Roberts BattleTech page)", 'http://sillywiz.cjb.net/',
+     'dead (redirector offline)', 'archived 2026-12-19 (Wayback copies)',
+     'Thin personal BattleTech page by Mark Roberts linked from MechForce UK; 1 HTML page saved from Wayback.'),
+    ('ukbattletechcommunity', 'UK BattleTech Community Google Site', 'https://sites.google.com/view/ukbattletechcommunity/home',
+     'live, active community hub', 'archived 2026-12-19 (live copy)',
+     'Current UK BattleTech community hub with links to clubs, podcasts, YouTubers and events; home page saved.'),
+    ('troubleatthemill', "Trouble At T'Mill - BattleTech posts", 'https://troubleatthemill.blogspot.com/',
+     'live, hobby blog', 'archived 2026-12-19 (live copies)',
+     "Hobby blog with 7 BattleTech-labelled posts (2013-2026) including a battle report, setting design and The Miller's Tale episode; all 7 saved."),
+    ('hexperts', 'The Hexperts BattleTech Podcast', 'https://rss.com/podcasts/hexperts-battletech-podcast/',
+     'live, active podcast', 'archived 2026-12-19 (live copies)',
+     'UK BattleTech podcast page on RSS.com and its RSS feed text saved; audio episodes not downloaded.'),
+    ('battleint', 'BattleInt fan wiki - MFUK and ComNet pages', 'https://battleint.net/',
+     'live, fan wiki', 'archived 2026-12-19 (live copies)',
+     'BattleInt fan wiki pages about MechForce UK: MechForce United Kingdom and Comnet articles plus Record Books 8, 10, 11, 12 and 14 (7 pages); found through Exa MCP search.'),
+    ('paint_it_pink', 'Paint-it-Pink - MekTek and BattleTech musings', 'https://panther6actual.blogspot.com/',
+     'live, hobby blog', 'archived 2026-12-19 (live copies)',
+     'Ashley Pollard blog; 4 posts about the British MekTek fanzine (1988) and the Battletech musings label page saved (5 pages); found through Exa MCP search.'),
+    ('wargamingerratic', 'The Wargaming Erratic - Bradford BattleTech Battalion', 'https://thewargamingerratic.home.blog/',
+     'live, hobby blog', 'archived 2026-12-19 (live copies)',
+     'UK hobby blog; Bradford BattleTech Battalion and BattleTech tag pages plus the Fiasco 2021 post saved (3 pages); found through Exa MCP search.'),
+    ('maidstone_wargames', 'Maidstone Wargames Society - BattleTech', 'https://brigademodels.co.uk/mws/blog/category/rulesets/battletech/',
+     'live, club blog', 'archived 2026-12-19 (live copies)',
+     'Kent wargames club blog; BattleTech category page and 3 BattleTech meeting or review posts saved (4 pages); found through Exa MCP search.'),
+    ('waypointzero', 'WaypointZero - BattleTech scenarios', 'https://waypointzero.co.uk/',
+     'live, hobby blog', 'archived 2026-12-19 (live copies)',
+     'Hobby blog on a .co.uk domain; 2 BattleTech scenario pages saved (UrbieKombat and BattleTech Olympics); found through Exa MCP search.'),
 ]
 
 PAGES = [
@@ -1350,6 +1389,13 @@ if os.path.exists(_FAN_FILES_PAGES_PATH):
     PAGES.extend(tuple(row) for row in _ff_data['pages'])
     FAN_CONTENT.extend(tuple(row) for row in _ff_data['fan'])
 
+_UK_PAGES_PATH = os.path.join(ROOT, 'data', 'uk_pages.json')
+if os.path.exists(_UK_PAGES_PATH):
+    with open(_UK_PAGES_PATH, encoding='utf-8') as _uk_file:
+        _uk_data = json.load(_uk_file)
+    PAGES.extend(tuple(row) for row in _uk_data['pages'])
+    FAN_CONTENT.extend(tuple(row) for row in _uk_data['fan'])
+
 CHECKS = [
     ('battletechuniverse.org', 'https://www.battletechuniverse.org/', '401', 'locked', 'Forum locked; Wayback copy saved.'),
     ('lordsofthebattlefield.com', 'http://lordsofthebattlefield.com/', '200', 'parked lander', 'Domain expired; old forum only in Wayback.'),
@@ -1564,6 +1610,27 @@ CHECKS = [
     ('Andean countries BattleTech search', 'https://www.google.com/', 'none', 'no fan site found', 'Searches for Colombia, Venezuela, Ecuador, Peru, Bolivia, Guyana and Suriname found no BattleTech or MechWarrior fan site, blog, forum or channel; only stores and clubs without BattleTech content.'),
     ('Uruguay, Paraguay and French Guiana BattleTech search', 'https://www.google.com/', 'none', 'no fan site found', 'Searches found only retail listings, no BattleTech or MechWarrior fan site, blog, forum or channel.'),
     ('Quebec French-language BattleTech search', 'https://www.google.com/', 'none', 'no French-Canadian fan site found', 'Searches for Quebec and Montreal French-language BattleTech clubs, forums and sites found none; French-language BattleTech sites found are France-based (Fondation Draco and fevrierdorian.com).'),
+    ('mechforceuk.org', 'http://www.mechforceuk.org/', '000', 'dead (original MFUK site)', 'Domain offline; all 30 HTML pages and 5 images recovered from 2000-2001 Wayback captures.'),
+    ('archive.today mechforceuk.org', 'https://archive.ph/newest/http://www.mechforceuk.org/', '200', 'no results', 'Checked in the sidebar browser; archive.today has no captures of mechforceuk.org.'),
+    ('mechforce.co.uk', 'http://www.mechforce.co.uk/', '000', 'no response / unrelated', 'No response on HTTP or HTTPS; not the MechForce UK club site.'),
+    ('mechforceuk.com', 'http://www.mechforceuk.com/', '000', 'no response', 'No response on HTTP or HTTPS.'),
+    ('mechforceuk.net', 'http://www.mechforceuk.net/', '000', 'no response', 'No response on HTTP or HTTPS.'),
+    ('mfuk.co.uk', 'http://www.mfuk.co.uk/', '000', 'no response', 'Connection timed out.'),
+    ('mfuk.org.uk', 'https://mfuk.org.uk/', '200', 'unrelated live site', 'Live site is the Moawin Foundation UK, not a BattleTech or MechForce UK site.'),
+    ('mechforce.org', 'http://www.mechforce.org/', '000', 'no response', 'No response on HTTP.'),
+    ('mechforce.net', 'http://www.mechforce.net/', '404', 'dead', 'HTTP 404.'),
+    ('ralparthaeurope.co.uk', 'http://www.ralparthaeurope.co.uk/', '200', 'live commercial site', 'Ral Partha Europe commercial miniatures shop; not a fan archive and not archived.'),
+    ('UK Web Archive mechforceuk.org', 'https://www.webarchive.org.uk/archive/2001/http:/www.mechforceuk.org/', '200', 'replay shell only', 'UK Web Archive replay returns a generic loading frame; no MFUK captures were found.'),
+    ('Flames of Vengence non-BattleTech sections', 'http://www.flames-of-vengence.co.uk/', 'Wayback', 'skipped unrelated sections', 'White Dwarf, Warhammer, D&D, Silent Death, Full Thrust, BFG, Dirties II, Dragon Warriors, Lone Wolf, Stargrunt II and Fighting Fantasy sections, 4 Windows EXE updates and non-BattleTech product reviews were skipped.'),
+    ('Flames of Vengence and SalCrump images', 'Wayback', 'Wayback', 'images not downloaded', 'Wayback rate-limited requests (HTTP 429/503) during this pass; 651 Flames of Vengence and 134 SalCrump gallery images were not downloaded. The HTML pages, MFUKMechs design pages and fan files are saved.'),
+    ('OneDrive and Google Drive links on ComStar blog', 'https://1drv.ms/', '200', 'external links not archived', '24 OneDrive links, 1 Google Drive folder and 1 dead Dropbox PDF link on ComStar blog posts were not downloaded; the post pages are saved. One other Dropbox PDF was recovered through dl.dropboxusercontent.com.'),
+    ('UK YouTube, Facebook and Discord', 'https://www.youtube.com/', 'none', 'external platforms not archived', 'UK YouTube channels, Facebook group and Discord servers linked from UK community pages were not archived; only public web pages and fan files were saved.'),
+    ('MechForce UK ComNet and sourcebooks', 'C:/repo/JBTIICRework/magazines/ComNet', 'local', 'already held elsewhere', 'ComNet issues 1-17 and 25-47 plus Clan Force and Inbound scans are already in JBTIICRework; issues 18-24 are missing.'),
+    ('Exa MCP web_search_exa UK leads', 'https://mcp.exa.ai/mcp', '200', 'server and tool worked; leads filtered', 'Tested with the trial API key; 4 UK searches returned held sites (Sarna, Tales From The Periphery, ComStar, HPGnet), local duplicates (MekTek scans in JBTIICRework, MFUK PDFs in the Sarna archive) and new leads. The exclusion text in objective was only partly effective, so every result was checked against manifest_pages.csv and local libraries before adding pages.'),
+    ('Exa MCP web_search_advanced_exa excludeDomains', 'https://mcp.exa.ai/mcp?tools=web_search_advanced_exa', '200', 'excludeDomains and GB location applied', 'Advanced search excluded 39 held, commercial and official domains and set userLocation to GB; 15 results returned, mostly generic personal blogs with no confirmed UK location, a Castos duplicate of Tales From The Periphery and US podcasts; no further unique UK source was added.'),
+    ('Exa leads already held', 'C:/repo/JBTIICRework/magazines/Mektek', 'local', 'already held; not duplicated', 'MekTek issues 1-4 are already in JBTIICRework/magazines/Mektek; MFUK magazine PDFs are already in the Sarna manifest; ComNet issues 1-17 and 25-47 are already in JBTIICRework. None were copied again.'),
+    ('Exa commercial and official leads', 'https://www.battletech.com/forums/', '200', 'stores, event listings and official forum threads skipped', 'Dice & A Slice, The Mug and Meeple, GR: Meme Team, AllEvents, official BattleTech forum UK threads and Castbox/podcast listing pages were checked and skipped as commercial, event listing, official forum or platform pages.'),
+    ('Exa other leads checked', 'https://www.oldbattletech.de/artikel.php?id=166', '200', 'not added', 'Old BattleTech Fanzeitschriften article (German overview; Old BattleTech is already archived), Vulture\'s Wargaming Blog TftP post, Terminus Omega, The Responsible One, Hrothgar\'s Shed and other generic personal blogs were checked; only the new UK pages listed in SITES were added.'),
 ]
 
 
@@ -2013,6 +2080,7 @@ BINARY_PAGE_KINDS = {
     '.blk': ('blk', 'MegaMek vehicle file'),
     '.mwo': ('mwo', 'MechWarrior Online data file'),
     '.mwx': ('mwx', 'MechWarrior data file'),
+    '.hmp': ('hmp', 'HeavyMetal Pro mech design file'),
 }
 
 

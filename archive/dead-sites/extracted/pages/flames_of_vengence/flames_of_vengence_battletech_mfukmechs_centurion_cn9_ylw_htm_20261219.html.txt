@@ -1,0 +1,183 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/Centurion%20CN9-YLW.htm
+WAYBACK CAPTURE: 20021202033614
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_centurion_cn9_ylw_htm_20261219.html
+TITLE: Centurion CN9-YLW
+
+BattleMech Technical Readout
+Type/Model: |
+Centurion CN9-YLW |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Standard |
+Power Plant: |
+200 Nissan Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 Autocannon/20
+2 Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Centurion CN9-YLW |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Standard |
+0 |
+5.00 |
+Engine: |
+200 |
+6 |
+8.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Single |
+2 |
+.00 |
+(Heat Sink Loc: 1 LT, 1 RT)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Armor Factor: |
+136 pts Standard |
+0 |
+8.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+18 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+14/14 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+8 |
+14/16 |
+|
+L/R Leg: |
+12 |
+16/16 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Autocannon/20 |
+RA |
+7 |
+15 |
+13 |
+17.00 |
+(Ammo Loc: 3 RT)
+1 Medium Laser |
+CT |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+CT(R) |
+3 |
+|
+1 |
+1.00 |
+1 Hatchet: |
+LA |
+|
+|
+4 |
+4.00 |
+TOTALS: |
+|
+13 |
+|
+50 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+28 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,454,750 C-Bills |
+Battle Value: |
+782 |
+Cost per BV: |
+4,417.84 |
+Weapon Value: |
+660 / 660 (Ratio = .84 / .84) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 3; LRDmg = 0 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 3/4 |
+|
+Damage PB/M/L: 5/3/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 8 |

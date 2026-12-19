@@ -1,0 +1,182 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/MFUKMechs/JAGERMECH%20IIC.htm
+WAYBACK CAPTURE: 20030502071333
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_jagermech_iic_htm_20261219.html
+TITLE: JAGERMECH IIC
+
+BattleMech Technical Readout
+Type/Model: |
+JAGERMECH IIC |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+4 Gauss Rifles
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+JAGERMECH IIC |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Endo Steel |
+7 |
+5.00 |
+(Endo Steel Loc: 1 HD, 2 CT, 2 LL, 2 RL)
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+248 pts Standard |
+0 |
+15.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+36 |
+|
+Center Torso (Rear): |
+|
+17 |
+|
+L/R Side Torso: |
+21 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+13/13 |
+|
+L/R Arm: |
+17 |
+24/24 |
+|
+L/R Leg: |
+21 |
+32/32 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+128 |
+22 |
+28.00 |
+(Ammo Loc: 4 LA, 4 RA, 4 LT, 4 RT)
+1 Gauss Rifle |
+LA |
+1 |
+|
+6 |
+12.00 |
+1 Gauss Rifle |
+RT |
+1 |
+|
+6 |
+12.00 |
+1 Gauss Rifle |
+LT |
+1 |
+|
+6 |
+12.00 |
+TOTALS: |
+|
+4 |
+|
+78 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+23,470,000 C-Bills |
+Battle Value: |
+2,732 |
+Cost per BV: |
+8,590.78 |
+Weapon Value: |
+3,525 / 3,525 (Ratio = 1.29 / 1.29) |
+Damage Factors:     |
+SRDmg = 43; MRDmg = 43; LRDmg = 28 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 7/6/6,    Overheat: 0 |
+|
+Class: MA,    Point Value: 27 |

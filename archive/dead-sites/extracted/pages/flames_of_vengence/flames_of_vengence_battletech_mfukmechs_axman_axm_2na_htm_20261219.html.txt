@@ -1,0 +1,224 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/AXMAN%20AXM-2NA.htm
+WAYBACK CAPTURE: 20021202032329
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_axman_axm_2na_htm_20261219.html
+TITLE: AXMAN AXM-2NA
+
+BattleMech Technical Readout
+Type/Model: |
+AXMAN AXM-2NA |
+Tech: |
+Inner Sphere / 3050 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Standard |
+Power Plant: |
+260 Magna XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+3 Medium Lasers
+1 Large Pulse Laser
+2 LRM 10s
+2 Medium Pulse Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+AXMAN AXM-2NA |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Standard |
+0 |
+6.50 |
+Engine: |
+260 XL |
+12 |
+7.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+179 pts Ferro-Fibrous |
+14 |
+10.00 |
+(Armor Crit Loc: 6 LA, 4 LT, 4 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+28 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+L/R Side Torso: |
+15 |
+21/21 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+10 |
+17/17 |
+|
+L/R Leg: |
+15 |
+24/24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Medium Lasers |
+RA |
+6 |
+|
+2 |
+2.00 |
+1 Large Pulse Laser |
+LA |
+10 |
+|
+2 |
+7.00 |
+1 LRM 10 |
+RT |
+4 |
+24 |
+4 |
+7.00 |
+(Ammo Loc: 2 LT)
+1 LRM 10 |
+LT |
+4 |
+|
+2 |
+5.00 |
+1 Medium Laser |
+CT(R) |
+3 |
+|
+1 |
+1.00 |
+1 Medium Pulse Laser |
+CT |
+4 |
+|
+1 |
+2.00 |
+1 Medium Pulse Laser |
+HD |
+4 |
+|
+1 |
+2.00 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+1 Hatchet: |
+RA |
+|
+|
+5 |
+5.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 2 LL, 2 RL)
+TOTALS: |
+|
+35 |
+|
+74 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,939,511 C-Bills |
+Battle Value: |
+1,156 |
+Cost per BV: |
+10,328.3 |
+Weapon Value: |
+1,260 / 1,260 (Ratio = 1.09 / 1.09) |
+Damage Factors:     |
+SRDmg = 21; MRDmg = 12; LRDmg = 5 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 3 |
+|
+Class: MH,    Point Value: 12 |
+|
+Specials: if |

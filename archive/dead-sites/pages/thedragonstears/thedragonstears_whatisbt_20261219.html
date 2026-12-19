@@ -1,0 +1,216 @@
+<HTML>
+<HEAD>
+<TITLE>The Dragons Tears Website Main Frame</TITLE>
+<META name="description" content="The Dragons Tears BattleTech website.  BattleTech">
+<META name="keywords" content="Dragons Tears, Mechforce, Battletech, mechwarrior, mech, fasa, kurita, davion, marik, lyran, steiner, draconis combine, federated commonwealth, federated suns, clans, wolf, ghost bear, smoke jaguar, jade falcon, blood spirit, ice hellion, war gaming, board games, nova cat, diamond shark, inner sphere, science fiction, steel viper">
+<LINK REL=stylesheet HREF="stylesheet.css" TYPE="text/css">
+</HEAD>
+<BODY onResize='FUA2()'  onLoad='FUA1()'  onScroll='FUA2()'  onMove='FUA2()'  class="main">
+<SCRIPT>
+<!--
+var FUA3=0;
+var FUA4=62;
+var FUA5=470;
+var FUA6=12;
+var FUA7=200;
+var FUA8=0;
+var FUA9=0;
+var FUA0,FUA10;
+var FUA11,FUA12,FUA13,FUA8,FUA14;
+var FUA15,FUA16,FUA17=500;
+function FUA1()
+{
+if(FUA8==1)
+return true;
+if(document.all)
+{
+FUA11=document.all("FUA18").style;
+FUA12=document.all("FUA19").style;
+FUA20=FUA4+FUA3+0;
+FUA21=FUA5+FUA6+FUA3;
+FUA22='visible';
+FUA23='hidden';
+}
+else
+{
+FUA22='show';
+FUA23='hide';
+FUA11=document.FUA18;
+FUA12=document.FUA19;
+FUA20=FUA4+FUA3+15;
+FUA21=FUA5+FUA6+FUA3+15;
+}
+if(FUA0=="00417276")
+{
+if(document.all)
+{
+FUA12.display='none';
+FUA11.display='none';
+}
+return true;
+}
+if(document.all)
+{
+if(document.body.clientHeight<FUA7||document.body.clientWidth<FUA7)
+return true;
+}
+else if(document.layers)
+{
+if(window.innerHeight<FUA7||window.innerWidth<FUA7)
+return true;
+}
+FUA8=1;
+FUA2();
+FUA11.visibility=FUA22;
+FUA14=setTimeout("FUA24()",30000);
+if(document.layers)
+FUA25();
+}
+function FUA25()
+{
+if(pageXOffset!=FUA15||pageYOffset!=FUA16)
+{
+FUA15=pageXOffset;
+FUA16=pageYOffset;
+FUA2();
+if(FUA17>=500)
+{
+FUA17=20;
+setTimeout("checkTime=500",1000);
+}
+}
+FUA10=setTimeout("FUA25()",FUA17);
+}
+function FUA2()
+{
+if(!FUA8)
+return true;
+if(document.all)
+{
+if(document.body.scrollHeight<document.body.clientHeight
+||document.body.scrollTop<((document.body.scrollHeight-document.body.clientHeight)/2))
+{
+FUA11.top=document.body.scrollTop+document.body.clientHeight-FUA20;
+FUA12.top=document.body.scrollTop+document.body.clientHeight-FUA20;
+}
+else
+{
+FUA11.top=document.body.scrollTop+FUA3;
+FUA12.top=document.body.scrollTop+FUA3;
+}
+FUA11.left=document.body.scrollLeft+document.body.clientWidth-FUA21;
+FUA12.left=document.body.scrollLeft+document.body.clientWidth-FUA21+FUA5;
+}
+else if(document.layers)
+{
+if(window.pageYOffset<((window.outerHeight-window.innerHeight)/2))
+{
+FUA11.top=window.pageYOffset+window.innerHeight-FUA20;
+FUA12.top=window.pageYOffset+window.innerHeight-FUA20;
+}
+else
+{
+FUA11.top=window.pageYOffset+FUA3;
+FUA12.top=window.pageYOffset+FUA3;
+}
+FUA11.left=window.pageXOffset+window.innerWidth-FUA21;
+FUA12.left=window.pageXOffset+window.innerWidth-FUA21+FUA5;
+}
+}
+function FUA24()
+{
+FUA9=1;
+FUA12.visibility=FUA22;
+FUA11.visibility=FUA23;
+clearTimeout(FUA14);
+}
+function FUA26()
+{
+FUA9=0;
+FUA12.visibility=FUA23;
+FUA11.visibility=FUA22;
+}
+//-->
+</SCRIPT>
+
+<DIV ID="FUA19" STYLE="position: absolute; top: 0; left: 0; visibility: hidden; z-index: 2147483632;">
+<table border=0 cellspacing=0 cellpadding=0 height=62 bgcolor="#EEEEEE">
+<tr>
+<td valign="top"><a href="" title="Click here to expand banner" onClick="FUA26(); return false;"><img src="http://banner.easyspace.com/left.gif" width=12 height=12 border=0></a></td>
+</tr>
+<tr>
+<td valign="bottom"><a href="http://www.easyspace.com/" target="_blank"><img src="http://banner.easyspace.com/littlelogo.gif" border=0></a></td>
+</tr>
+</table>
+</DIV>
+<DIV ID="FUA18" STYLE="position: absolute; top: 0; left: 0; z-index: 2147483647; visibility: hidden">
+<table border=0 cellspacing=0 cellpadding=0 height=62>
+<tr>
+<td rowspan=2 valign="top"><A TARGET="_new" HREF="http://www.easyspace.com"><IMG SRC="http://banner.easyspace.com/HOST-468-2.gif" width=468 height=60 border=1 ALT="Easyspace affordable webhosting"></A></td>
+<td bgcolor="#EEEEEE" valign="top"><a href="" title="Click here to shrink banner" onClick="FUA24(); return false;"><img src="http://banner.easyspace.com/right.gif" width=12 height=12 border=0></a></td>
+</tr>
+<tr>
+<td bgcolor="#EEEEEE" valign="bottom"><a href="http://www.easyspace.com/" target="_blank"><img src="http://banner.easyspace.com/littlelogo.gif" border=0></a></td>
+</tr>
+</table>
+</DIV>
+
+<TABLE width=630>
+  <tr>
+    <td width=230 height="243" rowspan="2"><img src="images/pict1.jpg" alt="Atlas - 100 ton assault 'Mech" WIDTH="224" HEIGHT="200"></td>
+    <td width=400 height="1" colspan="2"><p align="center"><P class="title"><strong>THE FUTURE OF
+    WARFARE IS HERE!</strong></P></td>
+  </tr>
+  <tr>
+    <td width="400" height="140" valign="top" colspan="2"><FONT size=3>Welcome to the 31st Century, a time
+    of endless wars that rage across the known universe.&nbsp; These epic conflicts are won
+    and lost by BattleMechs®, 30 foot tall humanoid titans of metal, bristling with
+    high-intensity lasers, rapid fire autocannons and dozens of other lethal weapons; enough
+    fire power to level an entire city block.&nbsp; Your elite force of MechWarriors® drives
+    these juggernauts in to battle, blasting at your opponents 'Mechs® in a deadly game of
+    kill-or-be-killed. </FONT></td>
+  </tr>
+  <tr>
+    <td width=200 height="410" rowspan="3" align=center><img src="images/10489.jpg" alt="Clan Steel Viper Crossbow" WIDTH="180" HEIGHT="229"></td>
+    <td width=430 height="8" valign="middle" colspan="2"><p align="center"><img src="images/sviper.gif" alt="Clan Steel Viper" WIDTH="84" HEIGHT="72"></td>
+  </tr>
+  <tr>
+    <td width=430 height="160" valign="top" colspan="2" valign=middle><FONT size=3>Mankind has colonised the known
+    universe, which is divided into feuding factions, known as the Great Houses.&nbsp; Each of
+    the house fields armies of BattleMechs® weighing in at up to 100 tons supported by
+    infantry, tanks, artillery and aerospace fighters, these armoured avatars wage war on
+    hundreds of planets.&nbsp; </FONT></td>
+  </tr>
+  <tr>
+    <td width=430 height="172" valign="middle"><p align="left"><FONT size=3>Now the Great Houses have a
+    common enemy.&nbsp; From beyond known space come the Clans, fielding 'Mech® designs and
+    weapons of a level of technology beyond anything any of the houses can muster.&nbsp; Now
+    war has become a matter of survival.</FONT></td>
+    <td width=200 height="172" valign="middle"><img src="images/10448.jpg" alt="Clan Jade Falcon Turkina" WIDTH="180" HEIGHT="140"></td>
+  </tr>
+  <tr>
+    <td width=150 height="12" valign="top"><FONT size=3>BattleTech® places you in the cockpit of one of
+    these mighty war machines as you fight single combats, small unit actions or planetary
+    campaigns.&nbsp; Games are placed on colourful map sheets depicting diverse terrain types
+    ranging from cities to moonscapes, jungles, tundra and desert.&nbsp; These sheets are
+    overlaid with hex grids facilitate movement and firing.&nbsp; 'Mechs® and other forces
+    are depicted by metal miniatures and damage determined on easy to use tables and rolls of
+    dice.</FONT></td>
+    <td width=200 height="12" valign="middle"><p align="center"><img src="images/10501.jpg" alt="Charger - 80 ton assault 'Mech" WIDTH="180" HEIGHT="229"></td>
+    <td width=280 height="12" valign="top"><FONT size=3>Unlike other wargames, where players need to
+    spend hundreds of pounds on their forces before they can play the game, BattleTech® only
+    requires players to have a minimal amount of equipment.&nbsp; Some great games can be
+    played when players have only one 'Mech® each.&nbsp; Join the growing ranks of
+    MechWarriors® and choose your House/ Clan.&nbsp; The battle field awaits!</FONT></td>
+  </tr>
+  <tr>
+    <td width=200 valign="middle" align="center"><img src="images/10479.jpg" alt="Fire Falcon" WIDTH="180" HEIGHT="229"></td>
+    <td width=430 valign=middle><FONT size=3>BattleTech® is supported by a huge range of Source Books,
+    Field Manuals, Miniatures, Scenario Packs, Map Sets and well over 40 excellent novels
+    detailing the history of the Houses, the arrival of the Clans and all the politics and
+    battles that bring this great game to life</FONT></td>
+  </tr>
+</TABLE>
+</BODY>
+</FONT>
+</HTML>

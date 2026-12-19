@@ -1,0 +1,198 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/TEMPLAR%20CRD-6T.htm
+WAYBACK CAPTURE: 20030129040113
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_templar_crd_6t_htm_20261219.html
+TITLE: TEMPLAR CRD-6T
+
+BattleMech Technical Readout
+Type/Model: |
+TEMPLAR CRD-6T |
+Tech: |
+Inner Sphere / 3055 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Standard |
+Power Plant: |
+325 VOX XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Standard |
+Armament:
+12 Medium Lasers
+1 C³ Slave Unit
+2 Flamers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+TEMPLAR CRD-6T |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Standard |
+0 |
+6.50 |
+Engine: |
+325 XL |
+12 |
+12.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+17 Double [34] |
+12 |
+7.00 |
+(Heat Sink Loc: 2 LT, 2 RT)
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+200 pts Standard |
+0 |
+12.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+30 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+10 |
+19/19 |
+|
+L/R Leg: |
+15 |
+28/28 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+6 Medium Lasers |
+RA |
+18 |
+|
+6 |
+6.00 |
+6 Medium Lasers |
+LA |
+18 |
+|
+6 |
+6.00 |
+1 C³ Slave Unit |
+HD |
+0 |
+|
+1 |
+1.00 |
+1 Flamer |
+LL |
+3 |
+|
+1 |
+1.00 |
+1 Flamer |
+RL |
+3 |
+|
+1 |
+1.00 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+5.00 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+42 |
+|
+69 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+14,423,859 C-Bills |
+Battle Value: |
+1,603 (+197 for C³) |
+Cost per BV: |
+8,998.04 |
+Weapon Value: |
+2,087 / 2,087 (Ratio = 1.30 / 1.30) |
+Damage Factors:     |
+SRDmg = 43; MRDmg = 7; LRDmg = 0 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 5/3 |
+|
+Damage PB/M/L: 6/5/-,    Overheat: 2 |
+|
+Class: MH,    Point Value: 16 |
+|
+Specials: c3s |

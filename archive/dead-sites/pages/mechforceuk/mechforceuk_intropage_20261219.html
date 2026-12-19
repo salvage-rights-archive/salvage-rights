@@ -1,0 +1,129 @@
+<HTML>
+<HEAD>
+<TITLE>MechForce UK Web Site Home</TITLE>
+<LINK rel=stylesheet href="styles/stylesheet.css" type="text/css">
+<SCRIPT language="JavaScript">
+function scrolltext(seed)
+{
+var m1  =  "Welcome to the MechForce UK web site. We are the official BattleTech club in the UK. Please navigate this site by selecting from the options to your left.";
+var msg=m1;
+var out = " ";
+var c = 0;
+if (seed > 100)
+{
+seed--;
+var cmd="scrolltext(" + seed + ")"; 
+timerTwo=window.setTimeout(cmd,7);
+}
+else
+if (seed <= 100 && seed > 0)
+{
+for (c=0 ; c < seed ; c++)
+{
+out+=" ";
+}
+out+=msg;
+       seed--;
+       var cmd="scrolltext(" + seed + ")";
+       window.status=out;
+       timerTwo=window.setTimeout(cmd,7);
+       }
+     else if (seed <= 0)
+       {
+       if (-seed < msg.length)
+         {
+         out+=msg.substring(-seed,msg.length);
+         seed--;
+         var cmd="scrolltext(" + seed + ")";
+         window.status=out;
+         timerTwo=window.setTimeout(cmd,75);
+         }
+       else
+{
+         window.status=" ";        
+         timerTwo=window.setTimeout("scrolltext(100)",5);
+         }
+  }
+}
+</SCRIPT>
+</HEAD>
+<BODY class="main" onload="timerONE=window.setTimeout('scrolltext(100)',500)">
+<!-- Insert code for pop-up info on navigation bar-->
+<DIV ID="overDiv" STYLE="position:absolute; visibility:hide; z-index:1;"></DIV>
+<SCRIPT LANGUAGE="JavaScript" SRC="code/overlib.js"></SCRIPT>
+
+<TABLE width=100% height=100% border=0 cellspacing=0 cellpadding=0>
+	<TR>
+		<TD class="menubar" width=20% align=center height=100% valign=top>
+			<FORM name=navform id=navform>
+			<TABLE width=85% border=0 cellspacing=0 cellpadding=0 align=center>
+			<TR>
+				<TD class="menus" align=center><IMG src="images/menubar.gif"></TD>
+			</TR>		
+			<TR>
+				<TD class="menus" id=tdcatalog align=center ><A class="menus" href="catalog.htm" target="_self" onMouseOver="drc('Catalog for Fasa and MechForce BattleTech products','Catalog'); return true;" onMouseOut="nd(); return true;">Catalog</A></TD>
+			</TR>
+			<TR>
+				<TD class="menus" align=center><IMG src="images/menubar.gif"></TD>
+			</TR>
+			<TR>
+				<TD id=tdevents class="menus" align=center><A class="menus" href="events.htm" target="_self" onMouseOver="drc('Check this page out for events and competitions in your area','Events'); return true;" onMouseOut="nd(); return true;">Events</A></TD>
+			</TR>
+			<TR>
+				<TD class="menus" align=center><IMG src="images/menubar.gif"></TD>
+			</TR>		
+			<TR>
+				<TD id=tdhpglinks class="menus" align=center><A class="menus" href="hpglinks.htm" target="_self" onMouseOver="drc('Links to other BattleTech related sites','HPG Links'); return true;" onMouseOut="nd(); return true;">HPG Links</A></TD>
+			</TR>
+			<TR>
+				<TD class="menus" align=center><IMG src="images/menubar.gif"></TD>
+			</TR>		
+			<TR>
+				<TD id=tdmembership class="menus" align=center><A class="menus" href="membership.htm" target="_self" onMouseOver="drc('Find out about MechForce UK and membership','Membership'); return true;" onMouseOut="nd(); return true;">Membership</A></TD>
+			</TR>
+			<TR>
+				<TD class="menus" align=center><IMG src="images/menubar.gif"></TD>
+			</TR>		
+			<TR>
+				<TD id=tdnews class="menus" align=center><A class="menus" href="news.htm" target="_self" onMouseOver="drc('Latest news for MechForce UK and BattleTech','News'); return true;" onMouseOut="nd(); return true;">News</A></TD>
+			</TR>
+			<TR>
+				<TD class="menus" align=center><IMG src="images/menubar.gif"></TD>
+			</TR>		
+			<TR>
+				<TD id=tdpaint class="menus" align=center><A class="menus" href="painting.htm" target="_self" onMouseOver="drc('Painted Mechs and units','Painting'); return true;" onMouseOut="nd(); return true;">Painting &amp Modelling</A></TD>
+			</TR>
+			<TR>
+				<TD class="menus" align=center><IMG src="images/menubar.gif"></TD>
+			</TR>
+			<TR>
+				<TD id=tdplayers class="menus" align=center><A class="menus" href="players.htm" target="_self" onMouseOver="drc('Contact other players in your area and issue challenges!','Players'); return true;" onMouseOut="nd(); return true;">Players Pages</A></TD>
+			</TR>
+			<TR>
+				<TD class="menus" align=center><IMG src="images/menubar.gif"></TD>
+			</TR>
+			<TR>
+				<TD id=tdwhatis class="menus" align=center><A class="menus" href="whatis.htm" target="_self" onMouseOver="drc('What is BattleTech all about then? Find out here...','What is it?'); return true;" onMouseOut="nd(); return true;">What is BattleTech?</A></TD>
+			</TR>
+			<TR>
+				<TD class="menus" align=center><IMG src="images/menubar.gif"></TD>
+			</TR>		
+			</TABLE>
+			</FORM>
+		</TD>
+		<TD class="main" width=70% align=left height=100% valign=top>
+		<P align=center><HR>
+		<P align=center><IMG border=0 src="images/welcome.gif"><BR><BR>
+		<IMG height=17 src="images/blublt.gif" width=17 border=0>
+		<STRONG>Welcome to MechForce UK</STRONG>
+		<IMG height=17 src="images/blublt.gif" width=17 border=0>
+		<BR><HR>
+		<P align=center>
+			<script language=javascript src="http://ss.webring.yahoo.com/navbar?f=j&y=mechforceuk&u=97152038310043807"></script>
+		<BR><HR>
+		</TD>
+		<TD class="menubar" width=10% align=center valign=middle height=100%><a href="events.htm#sealion"><IMG src="images/sealion.jpg" border=0 alt="Fancy a whole weekend of BattleTech then?"></a></TD>
+	</TR>
+</TABLE>
+</BODY>
+</HTML>

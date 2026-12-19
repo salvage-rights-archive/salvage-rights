@@ -1,0 +1,193 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/HADES%20C.htm
+WAYBACK CAPTURE: 20030115093211
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_hades_c_htm_20261219.html
+TITLE: HADES C
+
+BattleMech Technical Readout
+Type/Model: |
+HADES C |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+325 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+4 ER Large Lasers
+1 Flamer
+1 C3 Slave Unit*
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+HADES C |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL)
+Engine: |
+325 XL |
+10 |
+12.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+20 Double [40] |
+14 |
+10.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 3 LT, 2 RT)
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 2 LT, 2 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+35 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+15 |
+23/23 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Large Lasers |
+RA |
+24 |
+|
+2 |
+8.00 |
+2 ER Large Lasers |
+LA |
+24 |
+|
+2 |
+8.00 |
+1 Flamer |
+LT |
+3 |
+|
+1 |
+.50 |
+1 C3 Slave Unit* |
+CT |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+4 |
+4.00 |
+TOTALS: |
+|
+51 |
+|
+69 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+18,445,624 C-Bills |
+Battle Value: |
+2,145 |
+Cost per BV: |
+8,599.36 |
+Weapon Value: |
+3,504 / 3,504 (Ratio = 1.63 / 1.63) |
+Damage Factors:     |
+SRDmg = 34; MRDmg = 28; LRDmg = 21 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 5/4/4,    Overheat: 1 |
+|
+Class: MH,    Point Value: 21 |
+|
+Specials: omni |

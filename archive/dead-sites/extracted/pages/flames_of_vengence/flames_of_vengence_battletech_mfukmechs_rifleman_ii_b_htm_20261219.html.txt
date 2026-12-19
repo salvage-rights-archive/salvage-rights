@@ -1,0 +1,227 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/RIFLEMAN%20II%20B.htm
+WAYBACK CAPTURE: 20030129035247
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_rifleman_ii_b_htm_20261219.html
+TITLE: RIFLEMAN II B
+
+BattleMech Technical Readout
+Type/Model: |
+RIFLEMAN II B |
+Tech: |
+Inner Sphere / 3055 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+80 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+320 Pitban XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+2 ER Large Lasers
+2 LB 10-X ACs
+1 Medium Laser
+1 TAG
+1 Guardian ECM
+1 C³ Slave Unit
+2 LRM 5s
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+RIFLEMAN II B |
+Mass: |
+80 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+122 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 7 LT, 7 RT)
+Engine: |
+320 XL |
+12 |
+11.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+176 pts Standard |
+0 |
+11.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+25 |
+27 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+17 |
+21/21 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+13 |
+18/18 |
+|
+L/R Leg: |
+17 |
+20/20 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+1 LB 10-X AC |
+RA |
+2 |
+40 |
+10 |
+15.00 |
+(Ammo Loc: 2 LT, 2 RT)
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+1 LB 10-X AC |
+LA |
+2 |
+|
+6 |
+11.00 |
+1 TAG |
+LA |
+0 |
+|
+1 |
+1.00 |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 C³ Slave Unit |
+HD |
+0 |
+|
+1 |
+1.00 |
+1 LRM 5 |
+LL |
+2 |
+48 |
+3 |
+4.00 |
+(Ammo Loc: 1 LL, 1 RL)
+1 LRM 5 |
+RL |
+2 |
+|
+1 |
+2.00 |
+TOTALS: |
+|
+35 |
+|
+76 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+19,574,401 C-Bills |
+Battle Value: |
+1,185 (+265 for C³) |
+Cost per BV: |
+16,518.48 |
+Weapon Value: |
+1,700 / 1,700 (Ratio = 1.43 / 1.43) |
+Damage Factors:     |
+SRDmg = 24; MRDmg = 18; LRDmg = 8 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 4/3/3,    Overheat: 2 |
+|
+Class: MA,    Point Value: 12 |
+|
+Specials: ecm, tag, c3s |

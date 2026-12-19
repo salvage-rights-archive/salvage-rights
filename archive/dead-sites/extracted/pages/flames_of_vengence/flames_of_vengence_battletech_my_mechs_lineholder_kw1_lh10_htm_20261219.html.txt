@@ -1,0 +1,351 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/My_Mechs/lineholder_kw1-lh10.htm
+WAYBACK CAPTURE: 20030504111550
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_my_mechs_lineholder_kw1_lh10_htm_20261219.html
+TITLE: Lineholder KW1-LH10
+
+BattleMech Technical Readout
+Type/Model:
+|
+Lineholder KW1-LH10
+|
+Tech:
+|
+Inner Sphere / 3058
+|
+Config:
+|
+Biped BattleMech
+|
+Rules:
+|
+Level 2, Standard design
+|
+|
+|
+Mass:
+|
+55 tons
+|
+Chassis:
+|
+Kressly GRF1A-MDX Endo Steel
+|
+Power Plant:
+|
+275 Core Tek Fusion
+|
+Walking Speed:
+|
+54.0 km/h
+|
+Maximum Speed:
+|
+86.4 km/h
+|
+Jump Jets:
+|
+None
+|
+Jump Capacity:
+|
+0 meters
+|
+Armor Type:
+|
+Kressly Stoneskin 30M Ferro-Fibrous
+|
+Armament:
+1 Rotary AC/5
+1 LRM 10
+2 ER Medium Lasers
+1 ER Small Laser
+Manufacturer:
+Kressly Warworks
+Location:
+Epsilon Eridani
+Communications System:
+Angst Clear Channel 3
+Targeting & Tracking System:
+RCA Instatrac Mark XII
+Overview:
+The Lineholder is Kressly Warworks' first BattleMech design. Though it breaks no new technological ground, the Lineholder meets all of its original specifications and in less than a year has broken sales records for 'Mechs in the 55-ton weight class. Its low price is quickly making the Lineholder the standard 'Mech of choice for smaller powers and minor nobles throughout the Inner Sphere.
+Capabilities:
+The Lineholder was designed as a mobile weapons platform with the ability to withstand considerable punishment. For a medium 'Mech, the Lineholder fulfills these goals extremely well. Armed with a pair of LongFire missile racks above its right shoulder and a BlazeFire large laser in its left arm, the Lineholder can shell out consistent and deadly long-range fire. For close combat the 'Mech carries four torso-mounted Intek medium lasers, reliable and effective weapons that provide continuous fire support. The Lineholder has more than enough heat sinks to deal with potential overheating caused by any of its weapons-problems arise only when the lasers and missile racks are fired simultaneously for extended periods.
+Variants:
+Prompted by the brisk sales of the Lineholder, Kressly plans to introduce an upscale variant of the design for wealthier customers. The KW1-LH3 replaces the original Lineholder's medium lasers with pulse weapons and upgrades the large laser with an extended-range model. Kressly hopes that the LH3 will become competitive with other contemporary front-line 'Mechs, but only time will tell if the design can achieve such popularity.
+Deployment
+Kressly Warworks originally planned to sell the Lineholder to minor noble families throughout the Inner Sphere, but the breakdown of authority in the former Sarna March caused Kressly to change its marketing strategy. The firm now sells the Lineholder to the myriad factions in the so-called Chaos March, and new orders for the inexpensive 'Mech are coming in daily. Though most Lineholders are deployed on various worlds in the Chaos March, a few have appeared in the armies of minor nobles on interior and border worlds in the Inner Sphere.
+Type/Model:
+|
+Lineholder KW1-LH10
+|
+Mass:
+|
+55 tons
+|
+Equipment:
+|
+|
+Crits
+|
+Mass
+|
+Internal Structure:
+|
+91 pts Endo Steel
+|
+14
+|
+3.00
+|
+(Endo Steel Loc: 7 LT, 7 RT)
+Engine:
+|
+275
+|
+6
+|
+15.50
+|
+Walking MP:
+|
+5
+|
+|
+|
+Running MP:
+|
+8
+|
+|
+|
+Jumping MP:
+|
+0
+|
+|
+|
+Heat Sinks:
+|
+10 Double [20]
+|
+0
+|
+.00
+|
+Gyro:
+|
+|
+4
+|
+3.00
+|
+Cockpit, Life Support, Sensors:
+|
+5
+|
+3.00
+|
+Actuators:
+|
+L: Sh+UA+LA, R: Sh+UA+LA+H
+|
+15
+|
+.00
+|
+Armor Factor:
+|
+185 pts Ferro-Fibrous
+|
+14
+|
+10.50
+|
+(Armor Crit Loc: 3 LA, 8 RA, 1 LT, 2 RT)
+|
+|
+Internal
+|
+Armor
+|
+|
+|
+Structure
+|
+Value
+|
+|
+Head:
+|
+3
+|
+9
+|
+|
+Center Torso:
+|
+18
+|
+26
+|
+|
+Center Torso (Rear):
+|
+|
+10
+|
+|
+L/R Side Torso:
+|
+13
+|
+18/18
+|
+|
+L/R Side Torso (Rear):
+|
+|
+8/8
+|
+|
+L/R Arm:
+|
+9
+|
+18/18
+|
+|
+L/R Leg:
+|
+13
+|
+26/26
+|
+Weapons & Equipment:
+|
+Loc
+|
+Heat
+|
+Ammo
+|
+Crits
+|
+Mass
+|
+1 Rotary AC/5
+|
+LA
+|
+1
+|
+20
+|
+7
+|
+11.00
+|
+(Ammo Loc: 1 LT)
+1 LRM 10
+|
+RT
+|
+4
+|
+12
+|
+3
+|
+6.00
+|
+(Ammo Loc: 1 LT)
+2 ER Medium Lasers
+|
+CT
+|
+10
+|
+|
+2
+|
+2.00
+|
+1 ER Small Laser
+|
+HD
+|
+2
+|
+|
+1
+|
+.50
+|
+CASE Equipment:
+|
+LT
+|
+|
+|
+1
+|
+.50
+|
+TOTALS:
+|
+|
+22
+|
+|
+72
+|
+55.00
+|
+Crits & Tons Left:
+|
+|
+|
+|
+6
+|
+.00
+|
+Calculated Factors:
+|
+Total Cost:
+|
+5,322,674 C-Bills
+|
+Battle Value:
+|
+1,357
+|
+Cost per BV:
+|
+3,922.38
+|
+Weapon Value:
+|
+1,520 / 1,520 (Ratio = 1.12 / 1.12)
+|
+Damage Factors:     |
+SRDmg = 28; MRDmg = 19; LRDmg = 4
+|
+BattleForce2:
+|
+MP:
+5,    Armor/Structure: 5/5
+|
+|
+Damage PB/M/L:
+5/4/1,    Overheat: 0
+|
+|
+Class:
+MM,    Point Value: 14
+|
+|
+Specials:
+if
+|

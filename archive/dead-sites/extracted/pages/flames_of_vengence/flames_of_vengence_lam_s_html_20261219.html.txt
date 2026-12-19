@@ -1,0 +1,204 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/LAM's.html
+WAYBACK CAPTURE: 20010303023954
+FILE: pages/flames_of_vengence/flames_of_vengence_lam_s_html_20261219.html
+TITLE: LAM's
+
+LAMs are what got me into Battletech, even
+before I saw ROBOTECH. The idea that a plane could turn into a giant fighting
+machine or a hybrid of the 2 really captured my imagination.
+Un fortunately FASA has had to drop the
+designs for them over the years due to a very well publicised lawsuit. The
+problem with this is that the rules were then deleted from newer editions of the
+game and written off as old tech that didn't work too well.
+In response to this I'm going to post the
+rules for LAMs along with copies of the data files for all of the various Mech
+Design software that I can.
+|
+LAND—AIR
+BATTLEMECHS
+Land-Air BattleMechs, or
+LAMs, are jacks-of-all-trades and masters of none. Over the past two hundred
+years, these hybrid fighting machines have gradually dis­appeared from the
+battlefield. Originally commissioned by the Star League military, the LAM served
+as a reconnais­sance machine, combining the best features of an aero­space
+fighter and a light ‘Mech. The high cost of designing such a Mech eventually
+prompted many firms to drop their LAM design programs. During the Star League
+era and the Succession Wars, LAMs were manufactured in limited numbers, but the
+machines never came into wide­spread use among the Inner Sphere armies.
+Until recently, only one
+LAM-producing factory remained, on the planet lrece, now in the Clan Nova Cat
+occupation zone. The strict Clan caste system has no place for LAM pilots,
+mainly because their unique position blurs the distinction between MechWarrior
+and aerospace pilot, and evidence supports the common belief that the Nova Cats
+have dismantled or refitted that facility. As a result of that action, repair
+parts are no longer available for LAMs.
+CONVERSION
+It takes one full turn
+for a LAM to convert from one mode to another. They may move and make attacks
+during this turn, but with the restrictions listed in the above conversion
+restriction tables. Also, certain critical hits prevent conversion.
+BATTLEMECH
+MODE
+While in BattleMech mode,
+a LAM is treated as a normal BattleMech for combat and movement purposes.
+AIRMECH
+MODE
+When in AirMech mode, a
+LAM uses the following rules for movement, combat, and damage.
+Movement
+On the ground, an AirMech
+moves as a regular BattleMech, but its Walking MP is one-third its BattleMech MP
+(round up). Calculate an AirMechs Running MP from its Walking MP as normal. An
+AirMech’s Jumping MP is three times its Jumping MP in BattleMech mode. Jumping
+and flying does not create heat build-up in a LAM.
+Except for the following
+modifications, treat an AirMech jump as a standard BattleMech jump. AirMechs
+that jump or fly must make two additional movements: launching and landing. Each
+costs 2 MP. A player landing an AirMech after a jump or a flight must make a
+standard Piloting Skill roll with a —4 modifier, in addition to all other
+modifiers. A player landing an AirMech that has suffered damage to its legs adds
+the standard modifiers for that damage, ignoring the —4 LAM landing modifier.
+An AirMech does not have
+to land at the end of its turn. It can continue to fly at its Jump MP as long as
+it is capable of flight. In this case, the LAM is treated as a VTOL and uses all
+the VTOL’s movement and elevation rules (its beginning height is 1 level
+higher than its beginning terrain).
+If flying, a LAM in
+AirMech mode must move into at least 6 hexes each turn, If it fails to do so, it
+must land that
+turn. Vertical elevation changes do not count toward this requirement. An
+AirMech cannot move backward in flight.
+Combat
+On
+the ground, an AirMech fires as a normal BattleMech with all appropriate
+modifiers. When flying, a LAM is treated as a jumping BattleMech, to determine
+target and attacker to-hit modifiers. Attackers firing at an AirMech on the
+ground treat it as a standard target. A flying AirMech adds a —1 To-Hit
+Modifier for attacks against ground-at4acking fighters.
+Damage
+When
+a LAM changes from BattleMech to AirMech mode, its side torso sections convert
+into wings. When an AirMech is hit by weapons fire, use the standard BattleMech
+Hit Locations Table to determine the damage location. When the side torso/wing
+armor is destroyed, the AirMech can no longer fly, but it may jump at its
+nor­mal rate. If the side torso/wing is destroyed while in flight, the LAM
+falls and crashes per the Crashing rules for VTOLs . In addition, the AirMech
+will skid one-half the horizontal distance it moved during the turn of the fall.
+The AirMech will suffer one-half normal falling damage for each hex of the skid,
+and any obstacle is considered to have been charged by the skidding AirMech.
+Treat
+damage to all other locations of an AirMech as for a standard BattleMech.
+FIGHTER MODE
+An
+AirMech can convert into an aerospace fighter. The conversion takes one turn and
+can be done in flight. During the conversion turn, it cannot fire, and moves
+according to its AirMech mode Movement Points.
+Movement
+Treat
+a LAM fighter like a standard aerospace fighter. Its Thrust and OverThrust
+ratings are equal to its Walking and Running MP. LAM fighters begin the game
+with 30 points of fuel.
+Combat
+A
+LAM fighter’s combat capabilities equal its BattleMech combat capabilities.
+Arm weapons become wing weapons, leg-mounted weapons fire to the rear, and all
+torso weapons fire forward.
+Damage
+Consult
+the LAM Fighter Damage Locations Table for the relationship between fighter and
+BattleMech damage locations.
+When
+damage penetrates a LAM fighter’s armor, it passes on to internal structure.
+When the center torso’s internal structure is destroyed, the LAM, in whatever
+mode, is destroyed.
+A
+LAM fighter’s SI is equal to one less than its ton­nage divided by 10
+([tonnage/b] — 1) or its Thrust Rating, whichever is greater.
+LAMs
+may not carry bombs.
+LAM FIGHTER DAMAGE
+LOCATIONS |
+|
+|
+|
+FIGHTER LOCATION |
+BATTLEMECH
+LOCATION |
+|
+|
+COCKPIT |
+HEAD |
+NOSE |
+ARMS |
+WINGS |
+SIDE TORSOS |
+FUSELAGE |
+CENTER TORSO |
+ENGINE |
+LEGS |
+LAM
+CONSTRUCTION
+Use
+standard BattleMech construction rules when constructing a LAM, but 10 percent
+of the LAM’s total weight (rounding up to the nearest half-ton) must be
+devoted to its conversion equipment. A LAM can never be heavier than 55 tons.
+OmniMechs cannot be built as LAMs. LAMs cost 1.75 times the standard BattleMech
+cost.
+|
+RESTRICTIONS
+WHILST CONVERTING |
+|
+Conversion Type |
+Movement Restriction |
+Combat Restriction |
+Battlemech to Airmech |
+1/2 normal Battlemech
+movement |
++3 To-Hit Modifier |
+Airmech to Battlemech |
+1/2 normal Airmech
+movement |
++3 To-Hit Modifier |
+Airmech to Fighter |
+Normal Airmech movement |
+Not Allowed |
+Fighter to Airmech |
+Normal Fighter movement |
+Not Allowed |
+|
+|
+|
+|
+CRITICAL
+HIT CONVERSION RESTRICTIONS |
+|
+Critical Hit |
+Conversion
+Disallowed |
+|
+Gyro or Hip |
+Battlemech to Airmech;
+Airmech to Battlemech |
+|
+Shoulder or Upper Arm
+Actuator |
+Airmech to Fighter |
+|
+Upper or Lower Leg
+Actuator |
+No conversions allowed |
+|
+Phoenix Hawk LAM
+( PHX-HK2 )
+( PHX-HK2-M )
+|
+|
+Stinger LAM
+( STG-A5 )
+( STG-A10 )
+|
+|
+Wasp LAM
+( WSP-105 )
+|
+|

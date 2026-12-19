@@ -116,3 +116,27 @@ pages/cargad_com/*.pdf
 # Pass 14 Spanish fan content (2026-12-18): raw PDF files stay local; HTML pages, extracts and English translations tracked.
 pages/puntonadir/*.pdf
 pages/classicbattletech_es/*.pdf
+
+# Pass 15 UK deep dive (2026-12-19): raw images, PDFs, Office files and STL models stay local; HTML pages, RSS text, extracts and manifests tracked.
+pages/mechforceuk/*
+!pages/mechforceuk/*.html
+pages/thedragonstears/*
+!pages/thedragonstears/*.html
+pages/flames_of_vengence/*
+!pages/flames_of_vengence/*.html
+pages/salcrump/*
+!pages/salcrump/*.html
+pages/sillywiz/*
+!pages/sillywiz/*.html
+pages/ukbattletechcommunity/*
+!pages/ukbattletechcommunity/*.html
+pages/troubleatthemill/*
+!pages/troubleatthemill/*.html
+pages/hexperts/*
+!pages/hexperts/*.html
+!pages/hexperts/*.txt
+pages/talesperiphery/*.xlsx
+pages/talesperiphery/*.stl
+pages/talesperiphery/*.png
+pages/comstar_home_blog/*.xlsx
+pages/comstar_home_blog/*.docx

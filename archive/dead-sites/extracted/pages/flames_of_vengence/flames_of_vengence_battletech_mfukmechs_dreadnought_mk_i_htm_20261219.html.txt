@@ -1,0 +1,192 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/DREADNOUGHT%20MK%20I.htm
+WAYBACK CAPTURE: 20030109022023
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_dreadnought_mk_i_htm_20261219.html
+TITLE: DREADNOUGHT MK I
+
+BattleMech Technical Readout
+Type/Model: |
+DREADNOUGHT MK I |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+85 tons |
+Chassis: |
+Standard |
+Power Plant: |
+255 Strand Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+2 Autocannon/10s
+2 Medium Lasers
+1 Machine Gun
+1 PPC
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+DREADNOUGHT MK I |
+Mass: |
+85 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+130 pts Standard |
+0 |
+8.50 |
+Engine: |
+255 |
+6 |
+13.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Single |
+4 |
+4.00 |
+(Heat Sink Loc: 1 HD, 1 CT, 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+240 pts Standard |
+0 |
+15.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+27 |
+37 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+18 |
+27/27 |
+|
+L/R Side Torso (Rear): |
+|
+9/9 |
+|
+L/R Arm: |
+14 |
+26/26 |
+|
+L/R Leg: |
+18 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Autocannon/10 |
+RA |
+3 |
+40 |
+11 |
+16.00 |
+(Ammo Loc: 2 LA, 2 RA)
+1 Autocannon/10 |
+LA |
+3 |
+|
+7 |
+12.00 |
+2 Medium Lasers |
+RT |
+6 |
+|
+2 |
+2.00 |
+1 Machine Gun |
+RT |
+0 |
+100 |
+2 |
+1.00 |
+(Ammo Loc: 1 CT)
+1 PPC |
+LT |
+10 |
+|
+3 |
+7.00 |
+TOTALS: |
+|
+22 |
+|
+56 |
+84.50 |
+Crits & Tons Left: |
+|
+|
+|
+22 |
+.50 |
+Calculated Factors: |
+Total Cost: |
+7,239,050 C-Bills |
+Battle Value: |
+1,204 |
+Cost per BV: |
+6,012.5 |
+Weapon Value: |
+1,469 / 1,469 (Ratio = 1.22 / 1.22) |
+Damage Factors:     |
+SRDmg = 21; MRDmg = 15; LRDmg = 3 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 6/7 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 2 |
+|
+Class: MA,    Point Value: 12 |

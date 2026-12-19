@@ -1,0 +1,212 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/HADES%20G.htm
+WAYBACK CAPTURE: 20030117205334
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_hades_g_htm_20261219.html
+TITLE: HADES G
+
+BattleMech Technical Readout
+Type/Model: |
+HADES G |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+325 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+6 Streak SRM 6s
+2 Medium Pulse Lasers
+3 ER Small Lasers
+1 C3 Slave Unit*
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+HADES G |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL)
+Engine: |
+325 XL |
+10 |
+12.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+13 Double [26] |
+0 |
+3.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 2 LT, 2 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+35 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+15 |
+23/23 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+3 Streak SRM 6s |
+RA |
+12 |
+60 |
+10 |
+13.00 |
+(Ammo Loc: 2 LT, 2 RT)
+1 Medium Pulse Laser |
+RA |
+4 |
+|
+1 |
+2.00 |
+1 ER Small Laser |
+RA |
+2 |
+|
+1 |
+.50 |
+3 Streak SRM 6s |
+LA |
+12 |
+|
+6 |
+9.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+1 ER Small Laser |
+LA |
+2 |
+|
+1 |
+.50 |
+1 ER Small Laser |
+RT |
+2 |
+|
+1 |
+.50 |
+1 C3 Slave Unit* |
+CT |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+38 |
+|
+67 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+11 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+19,064,890 C-Bills |
+Battle Value: |
+2,211 |
+Cost per BV: |
+8,622.75 |
+Weapon Value: |
+3,630 / 2,776 (Ratio = 1.64 / 1.26) |
+Damage Factors:     |
+SRDmg = 63; MRDmg = 26; LRDmg = 0 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 8/7/-,    Overheat: 4 |
+|
+Class: MH,    Point Value: 22 |
+|
+Specials: omni |

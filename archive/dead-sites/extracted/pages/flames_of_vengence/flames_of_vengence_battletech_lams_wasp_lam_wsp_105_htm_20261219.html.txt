@@ -1,0 +1,183 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/LAMs/Wasp%20LAM%20WSP-105.htm
+WAYBACK CAPTURE: 20030424113824
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_lams_wasp_lam_wsp_105_htm_20261219.html
+TITLE: Flames of Vengence: Battletech/Lams/Wasp Lam Wsp 105
+
+BattleMech Technical Readout
+Type/Model: |
+Wasp LAM WSP-105 |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Land Air BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+30 tons |
+Chassis: |
+Harvard 12K Standard |
+Power Plant: |
+180 GM Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+6 Standard Jump Jets |
+Jump Capacity:    |
+180 meters |
+Armor Type: |
+Durallex Light Standard |
+Armament:
+1 Holly SRM 2
+1 Martell Medium Laser
+Manufacturer:    Harvard Company, Incorporated
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Wasp LAM WSP-105 |
+Mass: |
+30 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+51 pts Standard |
+0 |
+3.00 |
+Engine: |
+180 |
+6 |
+7.00 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+6 [18] |
+|
+|
+Heat Sinks: |
+11 Single |
+4 |
+1.00 |
+(Heat Sink Loc: 2 LL, 2 RL)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors:
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+80 pts Standard |
+0 |
+5.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+10 |
+12 |
+|
+Center Torso (Rear): |
+|
+3 |
+|
+L/R Side Torso: |
+7 |
+9/9 |
+|
+L/R Side Torso (Rear): |
+|
+3/3 |
+|
+L/R Arm: |
+5 |
+6/6 |
+|
+L/R Leg: |
+7 |
+10/10 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 SRM 2 |
+CT |
+2 |
+50 |
+2 |
+2.00 |
+(Ammo Loc: 1 CT)
+1 Medium Laser |
+HD |
+3 |
+|
+1 |
+1.00 |
+6 Standard Jump Jets: |
+HD |
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 3 LT, 3 RT)
+6 Standard Jump Jets:LAM Conversion Equipment: |
+HD |
+|
+|
+0 |
+3.00 |
+TOTALS: |
+|
+5 |
+|
+44 |
+30.00 |
+Crits & Tons Left: |
+|
+|
+|
+34 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,919,370 C-Bills |
+Battle Value: |
+733 |
+Cost per BV: |
+5,347.03 |
+Weapon Value: |
+139 / 139 (Ratio = .19 / .19) |
+Damage Factors:    |
+SRDmg = 7; MRDmg = 1; LRDmg = 0 |
+BattleForce2: |
+MP: 6J,   Armor/Structure: 2/3 |
+|
+Damage PB/M/L: 1/1/-,   Overheat: 0 |
+|
+Class: ML,   Point Value: 7 |

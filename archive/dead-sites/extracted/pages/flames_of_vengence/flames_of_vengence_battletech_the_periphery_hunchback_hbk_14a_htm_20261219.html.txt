@@ -1,0 +1,216 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/The_Periphery/hunchback_hbk-14a.htm
+WAYBACK CAPTURE: 20020225045259
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_the_periphery_hunchback_hbk_14a_htm_20261219.html
+TITLE: Hunchback HBK-14A
+
+BattleMech Technical Readout
+Type/Model: |
+Hunchback HBK-14A |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Komiyaba Type VIII Standard |
+Power Plant: |
+200 Nissan Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Starshield CASE Ferro-Fibrous |
+Armament:
+4 Diverse Optics Type ER Medium Lasers
+1 LB 20-X AC
+1 Diverse Optics Type ER Small Laser
+Manufacturer:    Taurus Territorial Industries
+Location:    Taurus / TC (TTI)
+Communications System:    Sony MST-15
+Targeting & Tracking System: Tacticon Tracer 300
+Overview:
+The HBK-4G Hunchback is a heavy-hitting fighting vehicle. Serving in medium and assault lances of many regiments of the Successor States, it has earned a distinguished fighting record. Designed in early 2572, the Hunchback continues as a popular vehicle both in House Liao and House Kurita regiments. It is also used extensively by House Marik armed forces.
+The Hunchback is widely known for its street fighting abilities in the confined spaces of urban battles. With its massive firepower at close range and its two heavy battle fists, it is more than a match for many heavier 'Mechs.
+Capabilities:
+The Hunchback is armed for short- to medium-range combat. At medium ranges, its combined armament of two lchiba 2000 medium lasers and its massive Tomodzuru Type 20 autocannon mount can rip through even the heaviest armor. At close ranges, the powerful autocannon and the Diverse Optics Type 10 small laser make it very dangerous to attack the Hunchback.
+From a defensive point of view, the Hunchbacks armor fits its tonnage class. The medium amount of armor carried plus the immense close-in firepower ensure that it will overcome many other medium 'Mechs. Too many MechWarriors, however, consider the Hunchback a match for heavy 'Mechs, only to find that its armor just does not have the staying power for extended combat with the behemoth heavy models.
+The 'Mech's maneuverability and heat dispersion are also average for a medium machine. Unfortunately, its large Tomodzuru Type 20 autocannon creates so much heat when fired that a pilot must take great care to avoid buildup.
+Battle History:
+During the Battle of Pike IV in 3012, Right's Medium Lance of Pasquesi's Battalion led the assault on the city of Paramus. The two Hunchbacks of the unit were first into the city, and began to tear apart the light 'Mechs left as a screen by the 42nd Armored Lightning Regiment. As Pasquesi's assault lances came charging into the central business district, they saw the two Hunchbacks of Right's Lance in a fistfight with two Crusaders. A third Crusader leaned drunkenly against a skyscraper, its center torso shot through. Before Pasquesi's heavy 'Mechs could come to the aid of the Hunchbacks, the 'Mechs had eliminated both their adversaries. One Crusader had a punched-in head section, and the right leg of the other had been ripped off with a point-blank autocannon shot.
+During the attack on New Ivaarsen in October 3021, House Kurita's Fifth Galedon Regulars charged their assault and medium lances against the Davion defense position outside the fortified city of Twin Peaks. Organized as city-busters for this campaign, the Fifth Galedon unfortunately lacked enough 'Mechs with long-range projectile weapons, as the Kurita commander never expected that House Davion could set up an effective defense outside the city.
+The Hunchbacks and other 'Mechs of the Kurita assault lances were ordered to force their way into Twin Peaks, but the charge was short-lived. Peppered with Davion's long-range missile and autocannon fire, many Galedon 'Mechs were disabled before getting halfway to the city gates. Unable to return effective fire, first one, then many MechWarriors turned their 'Mechs around, and charged for the nearest cover. The defenders held Twin Peaks until substantial Davion reinforcements arrived, then forced the Fifth Galedon Regulars to retreat.
+Variants:
+Because of the serious heat buildup associated with use of the Type 20 autocannon, most variations of the Hunchback design have dropped this weapon in favor of smaller weapons systems. Some of these include SRM six-racks, LRM five- and ten-racks, increased numbers of medium lasers, and smaller autocannon. Indeed, a variety of weapons variations exist throughout the Successor States. Eliminating the Type 20 autocannon from the Hunchback makes it almost an entirely new 'Mech'. Because of this, many warriors refer to a Hunchback with no AC-20 as a "Swayback", as removal of the massive weapon totally alters the 'Mech's torso.
+Notable 'Mechs & MechWarriors:
+Commandant Isoroku Kurita
+Commander of the First Regiment, Sun Zhang Academy Cadre, Isoroku Kurita swears by the Hunchback and would not consider piloting any other. An expert in urban 'Mech combat, he is Takashi Kurita's nephew. He is presently more of an instructor than a front-line MechWarrior, however. Isoroku has taken part in over 30 engagements and destroyed 22 'Mechs while commanding his Hunchback, the Murakumi (Cloud-Gatherer). For example, he spearheaded the assault on the city of Barnstable in the Fourth Battle of Harrow's Sun. In that foray, he suffered head injuries when his Hunchback was knocked down by the rubble from a building collapsing nearby. While recuperating from this injury, he was given command of a cadre regiment.
+Captain Shawn Phillips
+Commander of House Liao's Phillips' Company of Ling's Battalion, 15th Dracon Regiment, Shawn Phillips is a serious and deadly MechWarrior in his Hunchback, the Retribution. Orphaned at a young age by a Davion counterattack on his home planet of Lincoln V, he was adopted by a sergeant in the repair section of the 15th Dracon Regiment, which was then stationed on Lincoln V for R & R.
+Phillips learned BattleMech combat from the ground up, first helping to repair damaged 'Mechs, then rebuilding those destroyed but shipped back from the front. Phillips built his own Hunchback from spares and cannibalized parts, and so the design is unusual. The Type 20 autocannon has been replaced with two SRM six-racks (15 shots each) and two arm-mounted medium lasers. This mixed bag of weaponry has caught many opponents by surprise over the years.
+Type/Model: |
+Hunchback HBK-14A |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Standard |
+0 |
+5.00 |
+Engine: |
+200 |
+6 |
+8.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+6 |
+.00 |
+(Heat Sink Loc: 1 RA, 1 LT)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+169 pts Ferro-Fibrous |
+14 |
+9.50 |
+(Armor Crit Loc: 7 LA, 4 RA, 3 LT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+26 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+L/R Side Torso: |
+12 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+24/24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 LB 20-X AC |
+RT |
+6 |
+15 |
+14 |
+17.00 |
+(Ammo Loc: 3 LT)
+2 ER Medium Lasers |
+CT |
+10 |
+|
+2 |
+2.00 |
+1 ER Small Laser |
+HD |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+28 |
+|
+71 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+7 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,628,876 C-Bills |
+Battle Value: |
+1,099 |
+Cost per BV: |
+4,211.9 |
+Weapon Value: |
+1,249 / 1,249 (Ratio = 1.14 / 1.14) |
+Damage Factors:     |
+SRDmg = 27; MRDmg = 11; LRDmg = 0 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 4/4 |
+|
+Damage PB/M/L: 4/3/-,    Overheat: 1 |
+|
+Class: MM,    Point Value: 11 |

@@ -1,0 +1,214 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/FALCON%20EYRIE%20A.htm
+WAYBACK CAPTURE: 20030109022044
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_falcon_eyrie_a_htm_20261219.html
+TITLE: FALCON EYRIE A
+
+BattleMech Technical Readout
+Type/Model: |
+FALCON EYRIE A |
+Tech: |
+Clan / 3058 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+90 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+360 XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 [86.4] km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+2 ER PPCs
+1 Ultra AC/5
+1 ER Medium Laser
+3 Medium Pulse Lasers
+1 Streak SRM 6
+1 Anti-Missile System
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+FALCON EYRIE A |
+Mass: |
+90 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Endo Steel |
+7 |
+4.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 2 RT, 1 CT)
+Engine: |
+360 XL |
+10 |
+16.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 [8] |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+21 Double [42] |
+14 |
+11.00 |
+(Heat Sink Loc: 2 LA, 1 LT, 2 RT, 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+MASC: |
+|
+4 |
+4.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+232 pts Standard |
+0 |
+14.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+29 |
+35 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+19 |
+25/25 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+15 |
+25/25 |
+|
+L/R Leg: |
+19 |
+31/31 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER PPCs |
+RA |
+30 |
+|
+4 |
+12.00 |
+1 Ultra AC/5 |
+LA |
+1 |
+20 |
+4 |
+8.00 |
+(Ammo Loc: 1 LA)
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+2 Medium Pulse Lasers |
+RT |
+8 |
+|
+2 |
+4.00 |
+1 Streak SRM 6 |
+LT |
+4 |
+15 |
+3 |
+4.00 |
+(Ammo Loc: 1 RT)
+1 Medium Pulse Laser |
+CT |
+4 |
+|
+1 |
+2.00 |
+1 Anti-Missile System |
+HD |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 RT)
+TOTALS: |
+|
+54 |
+|
+73 |
+90.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+32,848,625 C-Bills |
+Battle Value: |
+2,647 |
+Cost per BV: |
+12,409.76 |
+Weapon Value: |
+4,973 / 4,794 (Ratio = 1.88 / 1.81) |
+Damage Factors:     |
+SRDmg = 58; MRDmg = 38; LRDmg = 16 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/5 |
+|
+Damage PB/M/L: 8/6/3,    Overheat: 2 |
+|
+Class: MA,    Point Value: 26 |
+|
+Specials: omni |

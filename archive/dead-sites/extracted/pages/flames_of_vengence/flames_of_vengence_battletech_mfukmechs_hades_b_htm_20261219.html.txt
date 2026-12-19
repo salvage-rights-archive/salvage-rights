@@ -1,0 +1,202 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/HADES%20B.htm
+WAYBACK CAPTURE: 20030115092715
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_hades_b_htm_20261219.html
+TITLE: HADES B
+
+BattleMech Technical Readout
+Type/Model: |
+HADES B |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+325 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 Gauss Rifle
+1 ER Large Laser
+3 ER Small Lasers
+2 Streak SRM 6s
+1 C3 Slave Unit*
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+HADES B |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL)
+Engine: |
+325 XL |
+10 |
+12.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+13 Double [26] |
+0 |
+3.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA |
+13 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 2 LT, 2 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+35 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+15 |
+23/23 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+16 |
+8 |
+14.00 |
+(Ammo Loc: 2 RT)
+1 ER Large Laser |
+LA |
+12 |
+|
+1 |
+4.00 |
+3 ER Small Lasers |
+LA |
+6 |
+|
+3 |
+1.50 |
+1 Streak SRM 6 |
+RT |
+4 |
+30 |
+4 |
+5.00 |
+(Ammo Loc: 1 LT, 1 RT)
+1 Streak SRM 6 |
+LT |
+4 |
+|
+2 |
+3.00 |
+1 C3 Slave Unit* |
+CT |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+27 |
+|
+65 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+13 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+18,828,218 C-Bills |
+Battle Value: |
+2,151 |
+Cost per BV: |
+8,753.24 |
+Weapon Value: |
+3,361 / 2,972 (Ratio = 1.56 / 1.38) |
+Damage Factors:     |
+SRDmg = 47; MRDmg = 27; LRDmg = 12 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 7/6/3,    Overheat: 0 |
+|
+Class: MH,    Point Value: 22 |
+|
+Specials: omni |

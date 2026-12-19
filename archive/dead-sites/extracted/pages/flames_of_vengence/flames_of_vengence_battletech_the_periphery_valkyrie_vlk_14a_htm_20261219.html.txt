@@ -1,0 +1,216 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/The_Periphery/valkyrie_vlk-14a.htm
+WAYBACK CAPTURE: 20020831035048
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_the_periphery_valkyrie_vlk_14a_htm_20261219.html
+TITLE: Valkyrie VLK-14A
+
+BattleMech Technical Readout
+Type/Model: |
+Valkyrie VLK-14A |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+30 tons |
+Chassis: |
+Corean Model 1AA Standard |
+Power Plant: |
+150 Omni Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Norse Industries 3S Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Riese CASE Ferro-Fibrous |
+Armament:
+2 Diverse Optics Type ER Medium Lasers
+2 Delta Dart LRM 5s
+1 Magna Small Laser
+Manufacturer:    Vandenberg Mechanized Industries
+Location:    New Vandenberg / TC (VMI)
+Communications System:    Lynx-Shur
+Targeting & Tracking System: Sync Tracker (39-42071)
+Overview:
+The Valkyrie is a 'Mech design unique to the Federated Suns. Although commissioned by the League's Regular Army, it did not enter production until 2787, after the start of the First Succession War. Because the Corean facilities were all within the Federated Suns, all Valkyries produced became the exclusive property of House Davion. Despite the chaos of the Succession Wars, the Corean plants on New Avalon are still functional, a large industrial complex still capable of manufacturing up to 130 Valkyries per year.
+The continued operation of Corean Enterprises depends upon several other key industries. Components such as fusion reactors and sensor helmets are still produced by completely automated plants, using technology that is no longer understood. These old and worn plants often break down, which means the day may come when it is no longer possible to repair malfunctioning equipment. When the supply of ultra-high technological parts needed by each 'Mech runs out, Corean Enterprises will be forced to end production.
+Future concerns aside, the Valkyrie has become an important part of the Davion forces. It generally replaces the lighter Stingers and Wasps in the Federated Sun's crack combat regiments, giving their units improved firepower. Because the VLK carries twice the armor of either a WSP or a STG, it can last longer under fire.
+Capabilities:
+The Valkyrie is a highly regarded light 'Mech. Its six tons of armor, top speed of 86.4 kilometers per hour, and 150-meter jump capacity allow it to outmaneuver heavier units on the battlefield and to absorb a fair amount of damage. At the same time, the VLK's eleven heat sinks allow a high rate of activity without overheating. Its relatively flat potential damage curve illustrates that it is equally at ease fighting at extended range or at close quarters.
+The Devastator LRM system is an unusual but welcome addition to a light 'Mech. Though it carries only twelve rounds, the LRM-10 makes the Valkyrie a potentially tough opponent even at long range. At close range, the combination of medium laser and jump capacity makes the Valkyrie just as dangerous. Although it is no match for a medium or heavy 'Mech by itself, as part of a lance, the Valkyrie is effective. More than one MechWarrior has suddenly found to his horror that he has a Valkyrie behind him and the rest of the lance in front.
+The Valkyrie's eleven heat sinks allow it to jump as often and as far as desired without decreasing its rate of fire. This has given the 'Mech a reputation for tenacity. It has been said that once a Valkyrie attacks, "it stays with you until either it drops or you do". As experienced pilots are more likely than most other MechWarriors to be assigned to a new Valkyrie, this reputation may be well earned.
+Because this light 'Mech is so well armored, it is often assigned to scouting missions. They are also much less likely to fall victim to scout-hunters such as the Scorpion. In fact, the Valkyrie's LRM-10 can inflict respectable damage on hunter units lacking long-range weaponry.
+To date, the Valkyrie has not developed any chronic maintenance problems. Although there have been instances of shorts in the leg actuators and a number of bugs in the sync-tracking systems, these have been rectified. Despite these difficulties, the Valkyrie has become an important part of the Davion military machine. It is now found in virtually every regular regiment of the Federated Suns.
+Battle History:
+The Valkyrie has made its greatest contribution as a lance member. It often supports its lance leader in an attack on a much heavier opponent. In such operations, many Stingers and Wasps have been crippled before they could make any contribution on the battlefield. The Valkyrie is not an easy kill, even for a heavy 'Mech.
+In the First Battle for Gaftor, elements of Davion's Syrtis Fusiliers held the planet despite an intense, three-month offensive by Kurita's Proserpina Hussars. The battle was significant because the Syrtis Fusiliers had recently replaced all 'Mechs in its light units and fire lances with Valkyries. Although badly outnumbered, the defenders managed to stem the invasion and push the attackers back. Much of the operation's success was credited to the low attrition rate of light 'Mechs, which allowed lance structures to remain intact throughout the defensive operation.
+On Dobson, where House Davion and Kurita clashed less than a year later, Valkyrie scouts managed to pinpoint the location of the attacker's major supply deposit. Spotted while leaving the area, the Valkyries were forced to fight their way back through enemy lines. Although the 'Mechs were barely operational when they returned to friendly soil, the fact that they survived at all is a testament to the durability of the VLK.
+During the Siege of Sarna, Valkyries were used successfully as scout hunters. Their long-range missiles allowed them to cripple their opponents from a safe distance before moving in for the kill. Not one VLK was lost in these operations.
+Variants:
+At present, there are few variants of the basic Valkyrie. The only other common version uses a flamer in place of the medium laser. This model is not intended for combat, but as an incendiary 'Mech.
+Notable 'Mechs & MechWarriors:
+MechWarrior Karl Krugar
+Krugar earned his reputation as a first-class scout on Dobson, where he participated in a deep-penetration scouting mission behind enemy lines. Since then, he has been assigned a number of near-impossible missions and successfully completed each one. Although he has lost three Valkyries in his last dozen missions, his superiors recognize that he is too valuable to be left without a 'Mech.
+Mech Warrior Anne Simpson
+This pilot is fanatically loyal to House Davion. Once a member of the Dispossessed, Simpson was given a 'Mech in recognition of 20 years service as a Tech. She spends much time keeping her Valkyrie, the Victory, in mint condition. Simpson vows that she will never again be without a 'Mech.
+Type/Model: |
+Valkyrie VLK-14A |
+Mass: |
+30 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+51 pts Standard |
+0 |
+3.00 |
+Engine: |
+150 |
+6 |
+5.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+12 |
+.00 |
+(Heat Sink Loc: 2 LT, 2 RT)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA |
+15 |
+.00 |
+Armor Factor: |
+105 pts Ferro-Fibrous |
+14 |
+6.00 |
+(Armor Crit Loc: 2 LA, 3 RA, 2 LT, 6 RT, 1 CT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+10 |
+16 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+7 |
+12/12 |
+|
+L/R Side Torso (Rear): |
+|
+2/2 |
+|
+L/R Arm: |
+5 |
+10/10 |
+|
+L/R Leg: |
+7 |
+14/14 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Medium Lasers |
+RA |
+10 |
+|
+2 |
+2.00 |
+2 LRM 5s |
+LT |
+4 |
+24 |
+3 |
+5.00 |
+(Ammo Loc: 1 LT)
+1 Small Laser |
+HD |
+1 |
+|
+1 |
+.50 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS: |
+|
+15 |
+|
+68 |
+30.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+2,542,345 C-Bills |
+Battle Value: |
+874 |
+Cost per BV: |
+2,908.86 |
+Weapon Value: |
+472 / 472 (Ratio = .54 / .54) |
+Damage Factors:     |
+SRDmg = 11; MRDmg = 8; LRDmg = 3 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 9 |
+|
+Specials: if |
