@@ -160,7 +160,7 @@ export interface ResetDeps {
 }
 
 /**
- * Unregisters the worker, deletes this app's caches and reloads. The saved 'Mechs and settings are in IndexedDB and
+ * Unregisters the worker, deletes this app's caches and reloads. The saved 'Mechs, the settings and the kept copies of the Dig Digests are in IndexedDB and
  * are not touched, and neither are caches that belong to anything else.
  */
 export async function resetAppCache(

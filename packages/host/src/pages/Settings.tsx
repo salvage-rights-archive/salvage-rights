@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { ChangeEvent } from "react";
-import { TableServerBox, hasSharedTable, openableFamilies } from "@salvage-rights/shared";
+import { Link } from "react-router";
+import { STORED_PATH, TableServerBox, hasSharedTable, keepsFanArchive, openableFamilies } from "@salvage-rights/shared";
 import type { FamilyManifest, Settings, Theme } from "@salvage-rights/shared";
 import { BackupEverything } from "../components/BackupEverything";
 import { InstallApp } from "../components/InstallApp";
@@ -163,6 +164,17 @@ export function SettingsPage({ families }: { families: FamilyManifest[] }) {
 
           {/* Only a build with a shared table has a table server to choose. */}
           {hasSharedTable(families) && <TableServerBox />}
+
+          {/* Only a build that keeps old fan sites reads the Dig Digests. */}
+          {keepsFanArchive(families) && (
+            <fieldset className="sr-settings__group">
+              <legend>Stored copies</legend>
+              <p>Armories, author bays and site write-ups you chose to keep on this device.</p>
+              <p>
+                <Link to={STORED_PATH}>See what is stored and free up space</Link>
+              </p>
+            </fieldset>
+          )}
 
           <InstallApp />
 

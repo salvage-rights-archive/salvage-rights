@@ -2,6 +2,9 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import { createElement } from "react";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
+import { loadDigest } from "@salvage-rights/shared";
+import { armoryDigest } from "../../data/solaris7-armory-designs";
+import type { ArmoryDigest } from "../../data/solaris7-armory-designs";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
 import { SOLARIS7_BUILT, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
@@ -36,12 +39,10 @@ describe("The armories of the old Solaris7 site", () => {
   });
 
   it("lists designs that add up to the counts, type by type, and leaves out the official collections and Lionel Industries", async () => {
-    const { ARMORY_DESIGNS } = await import("../../data/solaris7-armory-designs");
-    expect(Object.keys(ARMORY_DESIGNS).sort()).toEqual(SOLARIS7_ARMORIES.map((row) => row[0]).sort());
     // An armory's own description was once read as a design: a name is short, and what an owner wrote is theirs.
-    for (const [key, groups] of Object.entries(ARMORY_DESIGNS)) for (const group of groups) for (const [name] of group) expect(name.length, key).toBeLessThanOrEqual(100);
     for (const row of SOLARIS7_ARMORIES) {
-      const groups = ARMORY_DESIGNS[row[0]] ?? [];
+      const { designs: groups } = await loadDigest<ArmoryDigest>(armoryDigest(row[0]));
+      for (const group of groups) for (const [name] of group) expect(name.length, row[0]).toBeLessThanOrEqual(100);
       expect(groups.map((group) => group.length), row[0]).toEqual([...row[5]]);
       expect(JSON.stringify(groups), row[0]).not.toMatch(/\S+@\S+\.\S+/);
       expect(row[2], row[0]).not.toMatch(/^(FASA|FanPro)$/i);

@@ -5,6 +5,7 @@
 import VehicleQuirks from "./VehicleQuirks";
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router";
+import { digestProblem, loadDigest } from "@salvage-rights/shared";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import type { Finding } from "../../rules/checks";
@@ -57,7 +58,7 @@ type Loaded =
   | { state: "loading" }
   | { state: "missing" }
   | { state: "unreadable"; message: string }
-  | { state: "failed" }
+  | { state: "failed"; message: string | undefined }
   | { state: "ready"; storage: VehicleStorage; catalog: Catalog; doc: Doc; unsaved?: boolean };
 
 /** The editor for the vehicle named in the address; whatever goes wrong while showing it is caught and offered a way out. */
@@ -89,7 +90,7 @@ function Loader({ id }: { id: string }) {
             const team = teamSampleSpecOf(id);
             if (team?.family === "vehicle") setLoaded({ state: "ready", storage, catalog, doc: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, unsaved: true });
             else {
-              const armory = await solaris7VehicleOf(id, catalog);
+              const armory = await solaris7VehicleOf(id, catalog, loadDigest);
               if (!live) return;
               setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc: armory, unsaved: true });
             }
@@ -97,8 +98,8 @@ function Loader({ id }: { id: string }) {
         } else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, doc: entry.record });
-      } catch {
-        if (live) setLoaded({ state: "failed" });
+      } catch (error) {
+        if (live) setLoaded({ state: "failed", message: digestProblem(error) });
       }
     })();
     return () => {
@@ -114,7 +115,7 @@ function Loader({ id }: { id: string }) {
       <h1>Vehicle editor</h1>
       {loaded.state === "failed" ? (
         <p role="alert" className="bt-problem">
-          {STORAGE_READ_FAILED}
+          {loaded.message ?? STORAGE_READ_FAILED}
         </p>
       ) : (
         <p>{loaded.state === "missing" ? "That vehicle is not saved on this device." : `This saved vehicle cannot be read. ${loaded.message}`}</p>

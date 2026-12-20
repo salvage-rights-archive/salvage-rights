@@ -310,7 +310,7 @@ export function DesignEntry({ design, page, items = [] }: { design: SampsonDesig
     { label: "Kind", value: design.kind },
     { label: "Mass", value: mass },
     { label: "By", value: design.by },
-    { label: "Games", value: wiringWords(designWiring(design)) },
+    { label: "Games", value: wiringWords(designWiring(design.id)) },
   ];
   if (design.mark !== undefined) fields.push({ label: "Catalogue mark", value: `${design.mark} ${MARKS[design.mark]}` });
   if (design.mordel !== undefined) fields.push({ label: "On Mordel", value: design.mordel });
@@ -321,7 +321,7 @@ export function DesignEntry({ design, page, items = [] }: { design: SampsonDesig
       <summary>
         <span className="ft-entry__name">
           {design.name}
-          <WiringMark wiring={designWiring(design)} />
+          <WiringMark wiring={designWiring(design.id)} />
         </span>
         <span className="ft-entry__meta">{`${design.kind}, ${mass}`}</span>
       </summary>

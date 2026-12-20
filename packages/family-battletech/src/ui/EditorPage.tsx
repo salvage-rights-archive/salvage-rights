@@ -15,6 +15,7 @@ import { asksLevels, baseOf, gameBase, gameOfPath, listsOpen, namesEras, RULESET
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, CSSProperties, ReactNode } from "react";
 import { Link, useBlocker, useLocation, useNavigate, useSearchParams } from "react-router";
+import { digestProblem, loadDigest } from "@salvage-rights/shared";
 import { loadCatalog } from "../rules/catalog";
 import type { Catalog } from "../rules/catalog";
 import { runChecks } from "../rules/checks";
@@ -423,7 +424,7 @@ type Loaded =
   | { state: "loading" }
   | { state: "missing" }
   | { state: "unreadable"; message: string }
-  | { state: "failed" }
+  | { state: "failed"; message: string | undefined }
   | { state: "ready"; storage: FamilyStorage; catalog: Catalog; doc: Doc; unsaved?: boolean; startAt?: string };
 
 /** What the editor holds: a plain 'Mech, or an OmniMech chassis whose selected configuration is shown as a record. */
@@ -477,7 +478,7 @@ function EditorLoader() {
               const record = teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as MechRecord;
               setLoaded({ state: "ready", storage, catalog, doc: withLevel(record, catalog), unsaved: true });
             } else {
-              const armory = await solaris7MechOf(id, catalog);
+              const armory = await solaris7MechOf(id, catalog, loadDigest);
               if (!live) return;
               setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc: withLevel(armory, catalog), unsaved: true });
             }
@@ -485,8 +486,8 @@ function EditorLoader() {
         } else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, doc: withLevel(entry.record, catalog) });
-      } catch {
-        if (live) setLoaded({ state: "failed" });
+      } catch (error) {
+        if (live) setLoaded({ state: "failed", message: digestProblem(error) });
       }
     })();
     return () => {
@@ -502,7 +503,7 @@ function EditorLoader() {
       <h1>'Mech editor</h1>
       {loaded.state === "failed" ? (
         <p role="alert" className="bt-problem">
-          {STORAGE_READ_FAILED}
+          {loaded.message ?? STORAGE_READ_FAILED}
         </p>
       ) : (
         <p>{loaded.state === "missing" ? "That 'Mech is not saved on this device." : `This saved 'Mech cannot be read. ${loaded.message}`}</p>

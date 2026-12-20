@@ -1,13 +1,14 @@
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { createElement } from "react";
 import { MemoryRouter } from "react-router";
+import { loadDigest } from "@salvage-rights/shared";
 import { afterEach, describe, expect, it } from "vitest";
 import { ARCHAEOLOGY_LEADS, LEAD_KINDS } from "../../data/archaeology-leads";
-import type { ArchaeologyLead } from "../../data/archaeology-leads";
+import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
 import { ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import { familyState } from "../../data/fan-tro-wiring";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
-import { bayHref, leadMeta, leadState, leadTotals, leadWorkCount, siteHref, siteState, solaris7State } from "./archaeology";
+import { bayHref, leadDigest, leadMeta, leadState, leadTotals, leadWorkCount, siteHref, siteState, solaris7State } from "./archaeology";
 import ArchaeologySitePage from "./ArchaeologySitePage";
 import { totalLine } from "./ArchaeologyLeads";
 import { FAMILY_STATE } from "./ArchaeologyTro";
@@ -41,14 +42,12 @@ describe("The sites found but not built yet", () => {
   });
 
   it("lists titles that add up to the counts, kind by kind, with no e-mail address", async () => {
-    const { LEAD_TITLES } = await import("../../data/archaeology-lead-titles");
-    expect(Object.keys(LEAD_TITLES).sort()).toEqual(ARCHAEOLOGY_LEADS.map((lead) => lead.id).sort());
     for (const lead of ARCHAEOLOGY_LEADS) {
-      const titles = LEAD_TITLES[lead.id] ?? {};
+      const titles = await loadDigest<Readonly<Partial<Record<LeadKind, readonly string[]>>>>(leadDigest(lead));
       for (const kind of LEAD_KINDS) expect(titles[kind]?.length, `${lead.id} ${kind}`).toBe(lead.counts[kind]);
       for (const list of Object.values(titles)) for (const title of list) expect(title.trim(), lead.id).not.toBe("");
+      expect(JSON.stringify(titles), lead.id).not.toMatch(/\S+@\S+\.\S+/);
     }
-    expect(JSON.stringify(LEAD_TITLES)).not.toMatch(/\S+@\S+\.\S+/);
   });
 
   it("marks every site with the orange X, from the wiring code, and turns it yellow or green when games are added", () => {

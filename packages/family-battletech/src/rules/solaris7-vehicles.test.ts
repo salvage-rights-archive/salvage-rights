@@ -2,11 +2,13 @@
 // weight, with every item known, and with a complete Alpha Strike card exactly where the list says so.
 import { beforeAll, describe, expect, it } from "vitest";
 import { SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../data/solaris7-units";
-import { SOLARIS7_VEHICLE_FILES } from "../data/solaris7-vehicle-files";
+import type { Solaris7VehicleFile } from "../data/solaris7-vehicle-files";
 import { convertClassicVehicle } from "./as-convert-all";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
+import { loadSheets } from "./solaris7-sheets";
 import { solaris7VehicleOf } from "./solaris7-vehicles";
+import { readDigest } from "./testdata/read-digest";
 import { vehicleBattleValue } from "./vehicle/battle-value";
 import { checkVehicle } from "./vehicle/checks";
 import { vehicleCost } from "./vehicle/cost";
@@ -14,12 +16,14 @@ import { armorLocations, vehicleTally } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
 
 let catalog: Catalog;
+const SOLARIS7_VEHICLE_FILES: Record<string, Solaris7VehicleFile> = {};
 beforeAll(async () => {
   catalog = await loadCatalog();
+  for (const row of SOLARIS7_VEHICLES) Object.assign(SOLARIS7_VEHICLE_FILES, (await loadSheets(row, readDigest)).vehicles);
 });
 const BLOCKS = ["no-table-row", "no-ammunition-row", "unknown-mount", "jump-equipment", "pv-needs-card", "damage-blocked"];
 const open = async (id: string, editionId?: string): Promise<VehicleRecord> => {
-  const record = await solaris7VehicleOf(`solaris7-vehicle-${id}`, catalog, editionId);
+  const record = await solaris7VehicleOf(`solaris7-vehicle-${id}`, catalog, readDigest, editionId);
   if (record === undefined) throw new Error(id);
   return record;
 };
@@ -36,7 +40,7 @@ describe("the Solaris7 armories' vehicles", () => {
 
   it("build at their tonnage under their own book, with a complete card exactly where the list says", async () => {
     for (const [id, chassis, model, tons, by, , card] of SOLARIS7_VEHICLES) {
-      const record = await solaris7VehicleOf(id, catalog);
+      const record = await solaris7VehicleOf(id, catalog, readDigest);
       const file = SOLARIS7_VEHICLE_FILES[id];
       if (record === undefined || file === undefined) throw new Error(id);
       const [marks, unused, , , , , edition, build] = file;
@@ -90,6 +94,6 @@ describe("the Solaris7 armories' vehicles", () => {
   });
 
   it("is nothing for another id", async () => {
-    expect(await solaris7VehicleOf("solaris7-8061", catalog)).toBeUndefined();
+    expect(await solaris7VehicleOf("solaris7-8061", catalog, readDigest)).toBeUndefined();
   });
 });

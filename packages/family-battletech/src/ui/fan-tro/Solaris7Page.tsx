@@ -1,9 +1,11 @@
 // Solaris7 as a family of its own: what the site was, and a tile for each author's bay. Each tile opens that author's page.
 import { Link } from "react-router";
-import { SOLARIS7_AUTHOR_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
-import { FAN_TRO_HOME, SOLARIS7_WORK_COUNT, bayHref, bayMeta, bayState, solaris7State } from "./archaeology";
-import { NUTS_AND_BOLTS_BAY } from "../../data/nuts-and-bolts";
-import { SOLARIS7_COMMANDS } from "../../data/solaris7-commands";
+import { useState } from "react";
+import { DigestStatus, useDigest } from "@salvage-rights/shared";
+import { NUTS_AND_BOLTS, SOLARIS7_AUTHOR_BAYS, SOLARIS7_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
+import { FAN_TRO_HOME, SOLARIS7_WORK_COUNT, bayHref, bayMeta, solaris7State } from "./archaeology";
+import { SOLARIS7_COMMANDS_DIGEST, SOLARIS7_COMMAND_COUNT } from "../../data/solaris7-commands";
+import type { Solaris7Command } from "../../data/solaris7-commands";
 import { ARMORIES_HOME, ARMORY_BLURB, armoryTotalLine, armoryTotals } from "./armories";
 import { CommandList, Fields } from "./ArchaeologyEntries";
 import { OwnersNote } from "./OwnersNote";
@@ -11,6 +13,30 @@ import { BayEmblem, SiteEmblem, Tiles } from "./ArchaeologyTiles";
 import { StateMark } from "./WiringMark";
 import "../classic.scss";
 import "./fan-tro.scss";
+
+const CONTEST_BAYS = SOLARIS7_BAYS.filter((bay) => bay.author === NUTS_AND_BOLTS);
+const CONTEST_WORKS = CONTEST_BAYS.reduce((total, bay) => total + bay.works, 0);
+
+/** The players' commands: the list is fetched when it is unfolded. */
+function Commands() {
+  const [open, setOpen] = useState(false);
+  const { data, problem, retry } = useDigest<readonly Solaris7Command[]>(open ? SOLARIS7_COMMANDS_DIGEST : undefined);
+  return (
+    <details
+      className="ft-entry"
+      onToggle={(event) => {
+        if (event.currentTarget.open) setOpen(true);
+      }}
+    >
+      <summary>
+        <span className="ft-entry__name">Show the list</span>
+      </summary>
+      <div className="ft-entry__body">
+        {data === undefined ? open && <DigestStatus what="the list" problem={problem} retry={retry} /> : <CommandList commands={data} />}
+      </div>
+    </details>
+  );
+}
 
 export default function Solaris7Page() {
   return (
@@ -39,9 +65,9 @@ export default function Solaris7Page() {
             id: bay.author,
             to: bayHref(bay.author),
             name: bay.author,
-            meta: bayMeta(bay.works),
-            emblem: <BayEmblem author={bay.author} state={bayState(bay)} />,
-            state: bayState(bay),
+            meta: bayMeta(bay),
+            emblem: <BayEmblem author={bay.author} state={bay.state} />,
+            state: bay.state,
           }))}
         />
       </section>
@@ -50,16 +76,14 @@ export default function Solaris7Page() {
         <p>The designs of the forum&apos;s Nuts and Bolts contests whose authors nobody could name. The others are in their authors&apos; bays.</p>
         <Tiles
           labelledBy="ft-solaris7-contests"
-          items={[
-            {
-              id: NUTS_AND_BOLTS_BAY.author,
-              to: bayHref(NUTS_AND_BOLTS_BAY.author),
-              name: NUTS_AND_BOLTS_BAY.author,
-              meta: bayMeta(NUTS_AND_BOLTS_BAY.works),
-              emblem: <BayEmblem author={NUTS_AND_BOLTS_BAY.author} state={bayState(NUTS_AND_BOLTS_BAY)} />,
-              state: bayState(NUTS_AND_BOLTS_BAY),
-            },
-          ]}
+          items={CONTEST_BAYS.map((bay) => ({
+            id: bay.author,
+            to: bayHref(bay.author),
+            name: bay.author,
+            meta: bayMeta(bay),
+            emblem: <BayEmblem author={bay.author} state={bay.state} />,
+            state: bay.state,
+          }))}
         />
       </section>
       <section aria-labelledby="ft-solaris7-armories">
@@ -75,19 +99,12 @@ export default function Solaris7Page() {
         </p>
       </section>
       <section aria-labelledby="ft-solaris7-commands">
-        <h2 id="ft-solaris7-commands">{`Commands from the old site (${String(SOLARIS7_COMMANDS.length)})`}</h2>
+        <h2 id="ft-solaris7-commands">{`Commands from the old site (${String(SOLARIS7_COMMAND_COUNT)})`}</h2>
         <p>
           The old site let players list their own commands: mercenary companies, regiments, Clan clusters. Only the list
           was saved, not the page of each command.
         </p>
-        <details className="ft-entry">
-          <summary>
-            <span className="ft-entry__name">Show the list</span>
-          </summary>
-          <div className="ft-entry__body">
-            <CommandList commands={SOLARIS7_COMMANDS} />
-          </div>
-        </details>
+        <Commands />
       </section>
       <section className="ft-panel" aria-labelledby="ft-solaris7-about">
         <h2 id="ft-solaris7-about">Where it came from</h2>
@@ -104,7 +121,7 @@ export default function Solaris7Page() {
             { label: "Original URL", value: SOLARIS7_META.url },
             {
               label: "What was gathered",
-              value: `${String(SOLARIS7_WORK_COUNT)} fan works, ${String(SOLARIS7_WORK_COUNT - NUTS_AND_BOLTS_BAY.works.length)} of them by ${String(SOLARIS7_AUTHOR_BAYS.length)} named authors, from the surviving forum, the books of its design contests and the old site's saved pages, plus the old site's list of players' commands.`,
+              value: `${String(SOLARIS7_WORK_COUNT)} fan works, ${String(SOLARIS7_WORK_COUNT - CONTEST_WORKS)} of them by ${String(SOLARIS7_AUTHOR_BAYS.length)} named authors, from the surviving forum, the books of its design contests and the old site's saved pages, plus the old site's list of players' commands.`,
             },
             { label: "Rights", value: SOLARIS7_META.rights },
           ]}

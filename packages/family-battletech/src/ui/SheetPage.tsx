@@ -1,6 +1,7 @@
 // The record sheet page: one saved 'Mech as the sheet to print at the table, with a short bar above it (not printed).
 import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation, useSearchParams } from "react-router";
+import { digestProblem, loadDigest } from "@salvage-rights/shared";
 import { loadCatalog } from "../rules/catalog";
 import type { Catalog } from "../rules/catalog";
 import { runChecks } from "../rules/checks";
@@ -28,7 +29,7 @@ type Loaded =
   | { state: "loading" }
   | { state: "missing" }
   | { state: "unreadable"; message: string }
-  | { state: "failed" }
+  | { state: "failed"; message: string | undefined }
   | { state: "ready"; catalog: Catalog; record: MechRecord; chassis?: OmniChassis };
 
 /** The sheet for the 'Mech named in the address; whatever goes wrong while drawing it is caught and offered a way out. */
@@ -75,15 +76,15 @@ function SheetLoader() {
           else if (spec?.family === "mech") setLoaded({ state: "ready", catalog, record: homebrewDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord });
           else if (team?.family === "mech" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as MechRecord });
           else {
-            const record = await solaris7MechOf(id, catalog);
+            const record = await solaris7MechOf(id, catalog, loadDigest);
             if (!live) return;
             setLoaded(record === undefined ? { state: "missing" } : { state: "ready", catalog, record });
           }
         } else if (entry.chassis) showOmni(entry.chassis);
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", catalog, record: entry.record });
-      } catch {
-        if (live) setLoaded({ state: "failed" });
+      } catch (error) {
+        if (live) setLoaded({ state: "failed", message: digestProblem(error) });
       }
     })();
     return () => {
@@ -99,7 +100,7 @@ function SheetLoader() {
       <h1>Record sheet</h1>
       {loaded.state === "failed" ? (
         <p role="alert" className="bt-problem">
-          {STORAGE_READ_FAILED}
+          {loaded.message ?? STORAGE_READ_FAILED}
         </p>
       ) : (
         <p>{loaded.state === "missing" ? "That 'Mech is not saved on this device." : `This saved 'Mech cannot be read. ${loaded.message}`}</p>

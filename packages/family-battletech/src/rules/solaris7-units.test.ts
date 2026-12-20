@@ -2,18 +2,22 @@
 // known, and with a complete Alpha Strike card exactly where the list says so.
 import { beforeAll, describe, expect, it } from "vitest";
 import { SOLARIS7_UNITS } from "../data/solaris7-units";
-import { SOLARIS7_UNIT_FILES } from "../data/solaris7-unit-files";
+import type { Solaris7UnitFile } from "../data/solaris7-unit-files";
 import { convertClassicMech } from "./as-convert-all";
 import { battleValueOf } from "./battle-value";
 import { loadCatalog } from "./catalog";
 import { runChecks } from "./checks";
 import type { Catalog } from "./catalog";
+import { loadSheets } from "./solaris7-sheets";
 import { solaris7MechOf, unitFileText } from "./solaris7-units";
 import { layout, weights } from "./mech";
+import { readDigest } from "./testdata/read-digest";
 
 let catalog: Catalog;
+const SOLARIS7_UNIT_FILES: Record<string, Solaris7UnitFile> = {};
 beforeAll(async () => {
   catalog = await loadCatalog();
+  for (const row of SOLARIS7_UNITS) Object.assign(SOLARIS7_UNIT_FILES, (await loadSheets(row, readDigest)).mechs);
 });
 const BLOCKS = ["no-table-row", "no-ammunition-row", "unknown-mount", "jump-equipment", "pv-needs-card", "damage-blocked"];
 
@@ -31,7 +35,7 @@ describe("the Solaris7 armories' 'Mechs", () => {
   it("build at their tonnage, over it only where the house rule keeps that, with a complete card exactly where the list says", async () => {
     const wrong: unknown[] = [];
     for (const [id, chassis, model, tons, , , card] of SOLARIS7_UNITS) {
-      const record = await solaris7MechOf(id, catalog);
+      const record = await solaris7MechOf(id, catalog, readDigest);
       if (record === undefined) throw new Error(id);
       const conversion = convertClassicMech(record, catalog);
       const complete = (conversion.unit.card.pv ?? 0) > 0 && !conversion.findings.some((finding) => BLOCKS.includes(finding.code));
@@ -61,17 +65,17 @@ describe("the Solaris7 armories' 'Mechs", () => {
       ["solaris7-8618", 1030], ["solaris7-14620", 2205], ["solaris7-15069", 3010], ["solaris7-15105", 1477], ["solaris7-16370", 848], ["solaris7-17950", 1398], ["solaris7-18793", 2027], ["solaris7-18920", 1482],
     ];
     const ours = await Promise.all(printed.map(async ([id]) => {
-      const record = await solaris7MechOf(id, catalog);
+      const record = await solaris7MechOf(id, catalog, readDigest);
       return [id, record === undefined ? 0 : battleValueOf(record, catalog).total];
     }));
     expect(ours).toEqual(printed);
   });
 
   it("say when they were posted and by which rules they are built", async () => {
-    expect((await solaris7MechOf("solaris7-8096", catalog))?.notes["overview"]).toMatch(/Posted on \d+ \w+ 20\d\d, and built here under the current rules\./);
+    expect((await solaris7MechOf("solaris7-8096", catalog, readDigest))?.notes["overview"]).toMatch(/Posted on \d+ \w+ 20\d\d, and built here under the current rules\./);
   });
 
   it("is nothing for another id", async () => {
-    expect(await solaris7MechOf("atlas", catalog)).toBeUndefined();
+    expect(await solaris7MechOf("atlas", catalog, readDigest)).toBeUndefined();
   });
 });

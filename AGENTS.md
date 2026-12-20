@@ -119,6 +119,19 @@ something major might have broken everything else. Every command below already t
   `.superpowers/quick-check.sh`, and add a new spec to the map; `tests/change-rules.test.ts` fails when the map names a
   spec that does not exist.
 
+## Dig Digests: dug-up content is not app code (19 December 2026)
+
+- Content dug out of old sites (armory lists, unit and vehicle sheets, author bays, site pages and fluff, lead titles) goes in
+  the public repository `salvage-rights-dig-digests`, one JSON file per digest. The app holds only a light index and fetches
+  a digest when it is opened (`loadDigest` and `useDigest` in `packages/shared/src/digests.ts`). Rules, equipment tables
+  and the app's own pictures stay here.
+- `digests/` is that repository as a submodule, for the tests only. After a clone or a pull: `git submodule update --init`.
+- To change one: edit it there, run `node check.mjs --write`, commit and push it there **first** (it is live within minutes),
+  then commit the new submodule pointer here together with the index that changed. Tests compare the two.
+- Readers on the last version of the app read the new digests too. Add fields; do not rename or drop them. A change that
+  old readers cannot read needs a new `format` number.
+- `rules/` and `data/` fetch nothing. The page passes `loadDigest` in.
+
 ## License guardrails
 
 - `packages/family-ten-thousand-fleets` and `docs/ten-thousand-fleets` are **proprietary, all rights reserved**

@@ -3,9 +3,11 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { ARMOR } from "../data/chassis";
 import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SAMPSON_CREDIT, ARCHAEOLOGY_SITES } from "../data/archaeology-tro";
-import { SAMPSON_DESIGNS, SAMPSON_HISTORY, SAMPSON_PAGES, SAMPSON_PHILOSOPHY } from "../data/archaeology-sampson";
+import { SAMPSON_DATES, SAMPSON_DIGEST, SAMPSON_INDEX } from "../data/archaeology-sampson";
+import type { SampsonDigest } from "../data/archaeology-sampson";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
+import { readDigest } from "./testdata/read-digest";
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -72,7 +74,14 @@ describe("Archaeology-TRO equipment", () => {
   });
 });
 
-describe("Sampson Mechanized Industries, the whole site", () => {
+describe("Sampson Mechanized Industries, the whole site", async () => {
+  const { pages: SAMPSON_PAGES, designs: SAMPSON_DESIGNS, history: SAMPSON_HISTORY, philosophy: SAMPSON_PHILOSOPHY } = await readDigest<SampsonDigest>(SAMPSON_DIGEST);
+
+  it("has the same designs and dates in the app's index as in the digest", () => {
+    expect(SAMPSON_INDEX).toEqual(SAMPSON_DESIGNS.map(({ id, page, by }) => ({ id, page, by })));
+    expect(SAMPSON_DATES).toEqual(Object.fromEntries(SAMPSON_PAGES.map((page) => [page.file, page.printedWhen === undefined ? [page.archivedWhen] : [page.archivedWhen, page.printedWhen]])));
+  });
+
   it("links the original and an archive capture of every page", () => {
     expect(SAMPSON_PAGES).toHaveLength(36);
     for (const page of SAMPSON_PAGES) {

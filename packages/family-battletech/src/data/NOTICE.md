@@ -1,7 +1,7 @@
 # Pleiades Mechworks content
 
-The files `pleiades-mechworks.ts`, `pleiades-designs.ts`, `pleiades-suits.ts`, `pleiades-books.ts` and
-`pleiades-fluff.ts` in this folder hold homebrew equipment, ready-made designs and their fluff from the r/NormalBattletech posts by
+The files `pleiades-mechworks.ts`, `pleiades-designs.ts`, `pleiades-suits.ts` and `pleiades-books.ts` in this
+folder, and `site/pleiades.json` in the Dig Digests (`digests/`, a repository of its own), hold homebrew equipment, ready-made designs and their fluff from the r/NormalBattletech posts by
 **u/PleiadesMechworks** (Pleiades Mechworks). The author has authorised its use under the
 **Creative Commons Attribution-NonCommercial 4.0 International** licence (CC BY-NC 4.0).
 
@@ -80,7 +80,7 @@ critical slots, heat, damage, range, shots a ton, cost, Battle Value, year, armo
 equipment) in its own data format. No artwork or record-sheet images from the posts are
 copied.
 
-`pleiades-fluff.ts` quotes the story text of the posts and of the author's own comments under
+`site/pleiades.json` in the Dig Digests quotes the story text of the posts and of the author's own comments under
 them, word for word, with a link to each post. Left out: the stat tables and play rules (they
 are on the rows), and what other people wrote. Added by us: a short heading over each reply,
 and a note in square brackets at the two places where a post's own sentence breaks off (the

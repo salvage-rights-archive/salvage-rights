@@ -11,3 +11,5 @@ export * from "./table-limits";
 export * from "./table-room";
 export * from "./table-server";
 export * from "./community";
+export * from "./digests";
+export * from "./digest-status";

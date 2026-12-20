@@ -1,8 +1,8 @@
 // One found site on a page of its own: where it was, who the site credits, and how much of each kind of work it holds. Nothing from it is built yet.
-import { useEffect, useState } from "react";
+import { DigestStatus, useDigest } from "@salvage-rights/shared";
 import { Link } from "react-router";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
-import { FAN_TRO_HOME, bayHref, leadKinds, leadMeta, leadState, leadWiring } from "./archaeology";
+import { FAN_TRO_HOME, bayHref, leadDigest, leadKinds, leadMeta, leadState, leadWiring } from "./archaeology";
 import { Fields } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
 import { BayEmblem } from "./ArchaeologyTiles";
@@ -21,16 +21,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
     { label: "Original address", value: lead.url },
     { label: "In our games", value: wiringWords(leadWiring(lead)) },
   ];
-  const [titles, setTitles] = useState<Titles | undefined>(undefined);
-  useEffect(() => {
-    let live = true;
-    void import("../../data/archaeology-lead-titles").then((module) => {
-      if (live) setTitles(module.LEAD_TITLES[lead.id] ?? {});
-    });
-    return () => {
-      live = false;
-    };
-  }, [lead.id]);
+  const { data: titles, problem, retry } = useDigest<Titles>(leadDigest(lead));
   return (
     <div className="sr-page ft-page">
       <Link className="bt-back" to={FAN_TRO_HOME}>
@@ -76,7 +67,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
             ))}
           </ul>
         )}
-        {titles === undefined && kinds.length > 0 && <p role="status">Loading titles…</p>}
+        {titles === undefined && kinds.length > 0 && <DigestStatus what="the titles" problem={problem} retry={retry} />}
         {titles !== undefined && (
           <TitleGroups groups={kinds.map(([kind, count]) => ({ key: kind, label: kind, count, titles: titles[kind] ?? [] }))} />
         )}

@@ -1,12 +1,11 @@
 // Where the Archaeology-TRO pages live, and the lines its tiles show. Every link to the pages is built here.
 import { ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
-import type { SampsonDesign } from "../../data/archaeology-sampson";
 import { sampsonUnitsOf } from "./sampson-records";
 import type { ArchaeologySite } from "../../data/archaeology-tro";
 import { familyState, itemWiring, wiringState } from "../../data/fan-tro-wiring";
 import type { FanGame, Wiring, WiringState } from "../../data/fan-tro-wiring";
 import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
-import type { Solaris7Bay, Solaris7Work } from "../../data/solaris7-bays";
+import type { Solaris7BayRow, Solaris7Work } from "../../data/solaris7-bays";
 import { ARCHAEOLOGY_EQUIPMENT } from "../../data/archaeology-tro";
 import { ARCHAEOLOGY_LEADS, LEAD_KINDS } from "../../data/archaeology-leads";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
@@ -21,18 +20,11 @@ export const bayHref = (author: string): string => `${SOLARIS7_HOME}/bay?author=
 export const siteById = (id: string | null): ArchaeologySite | undefined => ARCHAEOLOGY_SITES.find((site) => site.id === id);
 export const bayByAuthor = (author: string | null) => SOLARIS7_BAYS.find((bay) => bay.author === author);
 
-export const SOLARIS7_WORK_COUNT = SOLARIS7_BAYS.reduce((total, bay) => total + bay.works.length, 0);
+export const SOLARIS7_WORK_COUNT = SOLARIS7_BAYS.reduce((total, bay) => total + bay.works, 0);
 
 /** "12 works · BattleMech 9 · Rules 2": how many works a bay holds and its three most common kinds. */
-export function bayMeta(works: readonly Solaris7Work[]): string {
-  const counts = new Map<string, number>();
-  for (const work of works) {
-    for (const kind of work.kinds) {
-      counts.set(kind, (counts.get(kind) ?? 0) + 1);
-    }
-  }
-  const top = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 3);
-  return `${String(works.length)} ${works.length === 1 ? "work" : "works"} · ${top.map(([kind, count]) => `${kind} ${String(count)}`).join(" · ")}`;
+export function bayMeta({ works, kinds }: Solaris7BayRow): string {
+  return `${String(works)} ${works === 1 ? "work" : "works"} · ${kinds.map(([kind, count]) => `${kind} ${String(count)}`).join(" · ")}`;
 }
 
 /** The letters on an author's emblem: the first letter of each part of the name (at most three), or the first two letters of a one-part name. */
@@ -55,8 +47,8 @@ export const ARMOR_WIRING: Wiring = [
   { game: "AeroTech", wired: true },
 ];
 /** A design: the game each of its units is of, and Alpha Strike when every one of them has a card. */
-export function designWiring(design: SampsonDesign): Wiring {
-  const units = sampsonUnitsOf(design.id);
+export function designWiring(id: string): Wiring {
+  const units = sampsonUnitsOf(id);
   const games = [...new Set(units.map((unit) => unit.game))];
   return [
     ...(games.length === 0 ? [{ game: "Classic" as const, wired: false }] : games.map((game) => ({ game, wired: true }))),
@@ -67,10 +59,9 @@ export const workWiring = (work: Solaris7Work): Wiring => {
   const built = work.builtIn ?? [];
   return [...new Set<FanGame>(["Classic", "Alpha Strike", ...built])].map((game) => ({ game, wired: built.includes(game) }));
 };
-export const bayState = (bay: Solaris7Bay): WiringState => familyState(bay.works.map((work) => wiringState(workWiring(work))));
 export const siteState = (site: ArchaeologySite): WiringState =>
-  familyState([...site.itemIds.map(rowWiring), ...(site.armor ?? []).map(() => ARMOR_WIRING), ...(site.designs ?? []).map(designWiring)].map(wiringState));
-export const solaris7State = (): WiringState => familyState(SOLARIS7_BAYS.map(bayState));
+  familyState([...site.itemIds.map(rowWiring), ...(site.armor ?? []).map(() => ARMOR_WIRING), ...(site.designIds ?? []).map(designWiring)].map(wiringState));
+export const solaris7State = (): WiringState => familyState(SOLARIS7_BAYS.map((bay) => bay.state));
 
 // The leads: fan sites found and archived but not built into any game (data/archaeology-leads.ts). Their mark comes from the same wiring code as the rest,
 // so a lead turns yellow or green when a game is added to its `builtIn`.
@@ -80,6 +71,8 @@ export const leadWiring = (lead: ArchaeologyLead): Wiring => {
   return [...new Set<FanGame>(["Classic", "Alpha Strike", ...built])].map((game) => ({ game, wired: built.includes(game) }));
 };
 export const leadState = (lead: ArchaeologyLead): WiringState => wiringState(leadWiring(lead));
+/** The Dig Digest with the titles of a lead's works. */
+export const leadDigest = (lead: ArchaeologyLead): string => `lead/${lead.id.replaceAll("_", "-")}`;
 export const leadWorkCount = (lead: ArchaeologyLead): number => Object.values(lead.counts).reduce((sum, count) => sum + count, 0);
 /** The kinds a lead holds, most numerous first. */
 export const leadKinds = (lead: ArchaeologyLead): [LeadKind, number][] =>

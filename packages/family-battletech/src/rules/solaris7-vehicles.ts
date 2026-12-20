@@ -1,7 +1,9 @@
 // The players' own vehicles of the old Solaris7 armories (data/solaris7-units.ts, SOLARIS7_VEHICLES) as Classic records. Each was read from its archived
 // page and kept only where it came to what it should weigh. Each opens under the book it was built for: nearly all of them were posted while Master Rules, Revised was the
-// rulebook, or with a builder that still followed it, and its rounding is what makes them weigh what their pages say. What each is made of is a chunk of its own, loaded when one is opened.
+// rulebook, or with a builder that still followed it, and its rounding is what makes them weigh what their pages say. What each is made of is in the Dig Digests, fetched when one is opened.
 import type { Catalog } from "./catalog";
+import { loadSheets } from "./solaris7-sheets";
+import type { DigestReader } from "./solaris7-sheets";
 import { solaris7Credit, solaris7Edition, solaris7Notes } from "./solaris7-units";
 import { armorTonsFor, isFractional, newVehicleRecord } from "./vehicle/vehicle";
 import type { MotiveId, VehicleMount, VehicleRecord } from "./vehicle/vehicle";
@@ -20,11 +22,10 @@ const REMARKS: readonly (readonly [mark: string, text: string])[] = [
 ];
 
 /** One of these vehicles as an unsaved record of the edition it was built for, or of `editionId`; undefined for any other id. */
-export async function solaris7VehicleOf(id: string, catalog: Catalog, editionId?: string): Promise<VehicleRecord | undefined> {
+export async function solaris7VehicleOf(id: string, catalog: Catalog, read: DigestReader, editionId?: string): Promise<VehicleRecord | undefined> {
   const row = solaris7VehicleRow(id);
   if (row === undefined) return undefined;
-  const { SOLARIS7_VEHICLE_FILES } = await import("../data/solaris7-vehicle-files");
-  const file = SOLARIS7_VEHICLE_FILES[id];
+  const file = (await loadSheets(row, read)).vehicles[id];
   if (file === undefined) return undefined;
   const [marks, unused, doubts, url, capture, posted, home, [motive, techBase, year, cruise, engine, turret, armor, points, sinks, items, special = {}]] = file;
   const edition = editionId ?? home;

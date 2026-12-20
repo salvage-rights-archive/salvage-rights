@@ -20,6 +20,7 @@ export const FULL_UNIT_TRIGGERS = [
   /^tests\/setup[^/]*\.ts$/,
   /^scripts\/vitest\.mjs$/,
   /^\.nvmrc$/,
+  /^digests$/, // the Dig Digests submodule: the tests read it from disk
 ];
 
 /** Files that make eslint run over the whole repository instead of the changed files. */

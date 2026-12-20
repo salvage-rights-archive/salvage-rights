@@ -2,12 +2,14 @@
 // Pleiades Mechworks' designs and homebrew equipment come straight from the Classic ready-made data, so every design
 // and item the app offers is listed here. The Salvage Rights Archive Team's own units and transformable samples come
 // from data/fan-tro.ts. Nothing here is saved: links open previews, and a preview saves only when Save is pressed.
-import { Fragment, useState } from "react";
+import { Fragment, createContext, useContext, useState } from "react";
 import type { ReactNode } from "react";
 import { Link } from "react-router";
+import { DigestStatus, useDigest } from "@salvage-rights/shared";
 import { CREDIT_NOTE, PLEIADES_DESIGNS, pleiadesChassisId, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
-import { PLEIADES_FLUFF, PLEIADES_ITEM_FLUFF, pleiadesPostUrl } from "../../data/pleiades-fluff";
+import { PLEIADES_DIGEST, pleiadesPostUrl } from "../../data/pleiades-fluff";
+import type { PleiadesDigest } from "../../data/pleiades-fluff";
 import { PLEIADES_EQUIPMENT, PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
@@ -30,6 +32,18 @@ import type { Wiring, WiringState } from "../../data/fan-tro-wiring";
 import { MarkKey, StateMark, WiringMark, wiringWords } from "./WiringMark";
 import { Paragraphs, PostFluff } from "./PostText";
 import "./fan-tro.scss";
+
+/** What the Pleiades posts tell: a Dig Digest, fetched when the card is opened. Until it is here the entries show their figures and links alone. */
+const Posts = createContext<PleiadesDigest>({ posts: {}, items: {} });
+function WithPosts({ children }: { children: ReactNode }) {
+  const { data, problem, retry } = useDigest<PleiadesDigest>(PLEIADES_DIGEST);
+  return (
+    <>
+      {data === undefined && <DigestStatus what="the posts' own words" problem={problem} retry={retry} />}
+      {data === undefined ? children : <Posts value={data}>{children}</Posts>}
+    </>
+  );
+}
 
 /** The homebrew equipment rows, expanded the same way the catalog expands them. */
 const PLEIADES_ROWS = expand(PLEIADES_EQUIPMENT);
@@ -217,7 +231,7 @@ function ChassisEntry({ group }: { group: ChassisGroup<AnySpec> }) {
   const [picked, setPicked] = useState(pleiadesDesignId(first));
   const spec = group.models.find((one) => pleiadesDesignId(one) === picked) ?? first;
   const name = entryName(group);
-  const fluff = PLEIADES_FLUFF[spec.book];
+  const fluff = useContext(Posts).posts[spec.book];
   // An OmniMech's post and note are the whole chassis's; any other model has its own.
   const omni = isOmni(spec) && isOmni(first);
   const told = omni ? name : spec.name;
@@ -261,8 +275,22 @@ function ChassisEntry({ group }: { group: ChassisGroup<AnySpec> }) {
   );
 }
 
+/** The post a group of equipment came from, in its own words. */
+function EquipmentPost({ book, title }: { book: string; title: string }) {
+  const fluff = useContext(Posts).posts[book];
+  if (fluff === undefined) return null;
+  return (
+    <>
+      <p className="ft-links">
+        <PostLink name={title} post={fluff.post} />
+      </p>
+      <PostFluff name={title} fluff={fluff} />
+    </>
+  );
+}
+
 function EquipmentEntry({ row }: { row: EquipmentRow }) {
-  const story = PLEIADES_ITEM_FLUFF[row.id];
+  const story = useContext(Posts).items[row.id];
   return (
     <details className="ft-entry">
       <summary>
@@ -458,63 +486,57 @@ export default function FanTroHomePage() {
           state={PLEIADES_STATE}
           meta={`${countText(DESIGN_GROUPS)}, ${String(PLEIADES_ROWS.length)} equipment rows`}
         >
-          <div className="ft-publisher">
-            <p>
-              Homebrew equipment and ready-made designs from the r/NormalBattletech posts by u/PleiadesMechworks. The
-              Classic BattleTech home offers the same designs as ready-made units under the two current editions.
-            </p>
-            <p className="bt-hint">
-              Used with permission under CC BY-NC 4.0. The idea and the printed figures are Pleiades Mechworks'; the
-              rules work and any figure a post leaves out are the Salvage Rights Archive Team's. The fluff is quoted from
-              the author's posts and comments, spelling and all. Never OFFICIAL.
-            </p>
+          <WithPosts>
+            <div className="ft-publisher">
+              <p>
+                Homebrew equipment and ready-made designs from the r/NormalBattletech posts by u/PleiadesMechworks. The
+                Classic BattleTech home offers the same designs as ready-made units under the two current editions.
+              </p>
+              <p className="bt-hint">
+                Used with permission under CC BY-NC 4.0. The idea and the printed figures are Pleiades Mechworks'; the
+                rules work and any figure a post leaves out are the Salvage Rights Archive Team's. The fluff is quoted from
+                the author's posts and comments, spelling and all. Never OFFICIAL.
+              </p>
 
-            <h3 id="ft-pleiades-designs">{`Designs (${countText(DESIGN_GROUPS)})`}</h3>
-            {DESIGN_KINDS.map(({ family, title }) => {
-              const groups = DESIGN_GROUPS.filter((group) => group.models[0].family === family);
-              return (
-                <Fragment key={family}>
-                  <h4 className="ft-kind" id={`ft-pleiades-${family}`}>{`${title} (${countText(groups)})`}</h4>
-                  <ul className="ft-entries" aria-labelledby={`ft-pleiades-${family}`}>
-                    {groups.map((group) => (
-                      <li key={group.key}>
-                        <ChassisEntry group={group} />
-                      </li>
-                    ))}
-                  </ul>
-                </Fragment>
-              );
-            })}
-
-            <h3 id="ft-pleiades-equipment">{`Equipment (${String(PLEIADES_ROWS.length)})`}</h3>
-            {PLEIADES_EQUIPMENT_POSTS.map(({ book, title, rows }) => {
-              const fluff = PLEIADES_FLUFF[book];
-              return (
-                <section key={book} className="ft-post" aria-label={title}>
-                  <h4 className="ft-kind">{title}</h4>
-                  {fluff !== undefined && (
-                    <>
-                      <p className="ft-links">
-                        <PostLink name={title} post={fluff.post} />
-                      </p>
-                      <PostFluff name={title} fluff={fluff} />
-                    </>
-                  )}
-                  {rows.length === 0 ? (
-                    <p>The Classic editor offers it as a cockpit: Pilot Suit Interface.</p>
-                  ) : (
-                    <ul className="ft-entries">
-                      {rows.map((row) => (
-                        <li key={row.id}>
-                          <EquipmentEntry row={row} />
+              <h3 id="ft-pleiades-designs">{`Designs (${countText(DESIGN_GROUPS)})`}</h3>
+              {DESIGN_KINDS.map(({ family, title }) => {
+                const groups = DESIGN_GROUPS.filter((group) => group.models[0].family === family);
+                return (
+                  <Fragment key={family}>
+                    <h4 className="ft-kind" id={`ft-pleiades-${family}`}>{`${title} (${countText(groups)})`}</h4>
+                    <ul className="ft-entries" aria-labelledby={`ft-pleiades-${family}`}>
+                      {groups.map((group) => (
+                        <li key={group.key}>
+                          <ChassisEntry group={group} />
                         </li>
                       ))}
                     </ul>
-                  )}
-                </section>
-              );
-            })}
-          </div>
+                  </Fragment>
+                );
+              })}
+
+              <h3 id="ft-pleiades-equipment">{`Equipment (${String(PLEIADES_ROWS.length)})`}</h3>
+              {PLEIADES_EQUIPMENT_POSTS.map(({ book, title, rows }) => {
+                return (
+                  <section key={book} className="ft-post" aria-label={title}>
+                    <h4 className="ft-kind">{title}</h4>
+                    <EquipmentPost book={book} title={title} />
+                    {rows.length === 0 ? (
+                      <p>The Classic editor offers it as a cockpit: Pilot Suit Interface.</p>
+                    ) : (
+                      <ul className="ft-entries">
+                        {rows.map((row) => (
+                          <li key={row.id}>
+                            <EquipmentEntry row={row} />
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </section>
+                );
+              })}
+            </div>
+          </WithPosts>
         </TroCard>
 
         <TroCard

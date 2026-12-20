@@ -4,14 +4,16 @@ import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { PLEIADES_WITHOUT_CARD } from "../../data/fan-tro-wiring";
+import { loadDigest } from "@salvage-rights/shared";
 import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
+import type { Solaris7BayDigest } from "../../data/solaris7-bays";
 import AsFanMade from "../as/AsFanMade";
 import ChassisList from "./ChassisList";
 import FanUnitsPage from "./FanUnitsPage";
 import { countText, groupByChassis } from "./chassis-groups";
 import { FAN_UNITS, SOLARIS7_MAKER, entryName, groupFanUnits, optionLabel } from "./fan-units";
 import type { FanUnit } from "./fan-units";
-import { SAMPSON_DESIGNS } from "../../data/archaeology-sampson";
+import { SAMPSON_INDEX } from "../../data/archaeology-sampson";
 import { sampsonUnitsOf } from "./sampson-records";
 
 afterEach(cleanup);
@@ -71,7 +73,7 @@ describe("the chassis rule", () => {
 
   it("gives no chassis two entries on the Sampson site page", () => {
     const entries = new Map<string, Set<string>>();
-    for (const design of SAMPSON_DESIGNS) {
+    for (const design of SAMPSON_INDEX) {
       for (const one of sampsonUnitsOf(design.id)) {
         const key = [one.chassis, one.type, one.mass].join("|");
         entries.set(key, (entries.get(key) ?? new Set()).add(design.id));
@@ -80,9 +82,10 @@ describe("the chassis rule", () => {
     expect([...entries].filter(([, ids]) => ids.size > 1)).toEqual([]);
   });
 
-  it("gives no bay of Solaris7 two threads titled for one chassis without saying so", () => {
+  it("gives no bay of Solaris7 two threads titled for one chassis without saying so", async () => {
     // "Atlas AS7-D3": a chassis name, then a model with a hyphen in it. A new pair must be given its `unit`, or a reason here.
-    for (const bay of SOLARIS7_BAYS) {
+    for (const { digest } of SOLARIS7_BAYS) {
+      const { bay } = await loadDigest<Solaris7BayDigest>(digest);
       const chassis = bay.works.filter((work) => work.unit === undefined).flatMap((work) => /^([A-Z][A-Za-z ]*?) [A-Z0-9]+-[A-Z0-9]+$/.exec(work.title)?.[1] ?? []);
       expect([bay.author, chassis.length]).toEqual([bay.author, new Set(chassis).size]);
     }

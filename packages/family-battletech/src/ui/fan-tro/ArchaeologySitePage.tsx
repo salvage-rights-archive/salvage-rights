@@ -3,9 +3,10 @@
 // its story, the units we built, the page it came from and the special equipment it carries.
 import { Link, useSearchParams } from "react-router";
 import type { ReactNode } from "react";
+import { DigestStatus, useDigest } from "@salvage-rights/shared";
 import { ARCHAEOLOGY_EQUIPMENT } from "../../data/archaeology-tro";
 import type { ArchaeologySite } from "../../data/archaeology-tro";
-import type { SampsonDesign } from "../../data/archaeology-sampson";
+import type { SampsonDesign, SampsonDigest, SampsonPage } from "../../data/archaeology-sampson";
 import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
 import { FAN_TRO_HOME, leadById, siteById, siteState } from "./archaeology";
@@ -80,8 +81,7 @@ function siteFields(site: ArchaeologySite): Field[] {
 
 /** A section's designs under sub-headers: Naval and Aerospace by the type of craft, the others by catalogue class where there is more than one (Light 'Mech,
  * Medium 'Mech and so on). A type with no design is not listed. */
-function DesignList({ designs, site, rows }: { designs: readonly SampsonDesign[]; site: ArchaeologySite; rows: readonly EquipmentRow[] }) {
-  const pages = site.pages ?? [];
+function DesignList({ designs, pages, rows }: { designs: readonly SampsonDesign[]; pages: readonly SampsonPage[]; rows: readonly EquipmentRow[] }) {
   const craft = (design: SampsonDesign): string | undefined => {
     const section = sectionOf(design.kind);
     return section === "naval" || section === "aero" ? craftClass(section, design.kind) : undefined;
@@ -116,29 +116,14 @@ function DesignList({ designs, site, rows }: { designs: readonly SampsonDesign[]
   );
 }
 
-export default function ArchaeologySitePage() {
-  const [params] = useSearchParams();
-  const site = siteById(params.get("id"));
-  const back = (
-    <Link className="bt-back" to={FAN_TRO_HOME}>
-      <span aria-hidden="true">&larr; </span>Fan TROs
-    </Link>
-  );
-  const lead = leadById(params.get("id"));
-  if (site === undefined && lead !== undefined) return <ArchaeologyLeadPage lead={lead} />;
-  if (site === undefined) {
-    return (
-      <div className="sr-page ft-page">
-        {back}
-        <h1>Site not found</h1>
-        <p>The Archaeology-TRO has no site at this address. The Fan TROs page lists every site it holds.</p>
-      </div>
-    );
-  }
+/** What the site held: its story, then its entries under the six headers. */
+function Contents({ site, digest: { pages, history, philosophy, designs } }: { site: ArchaeologySite; digest: SampsonDigest }) {
+  const story = [
+    { heading: "The History of Sampson", paragraphs: history },
+    { heading: "Sampson Design Philosophies", paragraphs: philosophy },
+  ].filter((part) => part.paragraphs.length > 0);
   const rows = site.itemIds.flatMap((id) => ROW_BY_ID.get(id) ?? []);
   const armor = site.armor ?? [];
-  const pages = site.pages ?? [];
-  const designs = site.designs ?? [];
   // A page a design came from is in that design's entry; the equipment page is under Equipment; the rest (main page, history, catalogues) under Other.
   const designPages = new Set(designs.map((design) => design.page));
   const equipmentPages = pages.filter((page) => page.equipment === true && !designPages.has(page.file));
@@ -203,9 +188,61 @@ export default function ArchaeologySitePage() {
         </ul>
       );
     }
-    return <DesignList designs={designs.filter((design) => sectionOf(design.kind) === id)} site={site} rows={rows} />;
+    return <DesignList designs={designs.filter((design) => sectionOf(design.kind) === id)} pages={pages} rows={rows} />;
   };
 
+  return (
+    <>
+      {story.map((part, i) => (
+        <section key={part.heading} className="ft-panel" aria-labelledby={`ft-site-story-${String(i)}`}>
+          <h2 id={`ft-site-story-${String(i)}`}>{part.heading}</h2>
+          {part.paragraphs.map((text, j) => (
+            <p key={j}>{text}</p>
+          ))}
+          <p className="ft-entry__meta">{site.storyCredit}</p>
+        </section>
+      ))}
+      <nav className="ft-links" aria-label="Sections">
+        {SECTIONS.map((section) => (
+          <a key={section.id} className="bt-button bt-button--secondary" href={`#ft-site-${section.id}`}>
+            {`${section.title} (${String(count(section.id))})`}
+          </a>
+        ))}
+      </nav>
+      {SECTIONS.map((section) => (
+        <section key={section.id} aria-labelledby={`ft-site-${section.id}`}>
+          <h2 id={`ft-site-${section.id}`}>{`${section.title} (${String(count(section.id))})`}</h2>
+          {count(section.id) === 0 ? <p>None on this site.</p> : body(section.id)}
+        </section>
+      ))}
+    </>
+  );
+}
+
+/** A site whose rows are all the app has of it. */
+const NO_DIGEST: SampsonDigest = { pages: [], history: [], philosophy: [], designs: [] };
+
+export default function ArchaeologySitePage() {
+  const [params] = useSearchParams();
+  const site = siteById(params.get("id"));
+  const { data, problem, retry } = useDigest<SampsonDigest>(site?.digest);
+  const back = (
+    <Link className="bt-back" to={FAN_TRO_HOME}>
+      <span aria-hidden="true">&larr; </span>Fan TROs
+    </Link>
+  );
+  const lead = leadById(params.get("id"));
+  if (site === undefined && lead !== undefined) return <ArchaeologyLeadPage lead={lead} />;
+  if (site === undefined) {
+    return (
+      <div className="sr-page ft-page">
+        {back}
+        <h1>Site not found</h1>
+        <p>The Archaeology-TRO has no site at this address. The Fan TROs page lists every site it holds.</p>
+      </div>
+    );
+  }
+  const digest = site.digest === undefined ? NO_DIGEST : data;
   return (
     <div className="sr-page ft-page">
       {back}
@@ -238,28 +275,7 @@ export default function ArchaeologySitePage() {
           <p>{site.editingNote}</p>
         </section>
       )}
-      {(site.story ?? []).map((part, i) => (
-        <section key={part.heading} className="ft-panel" aria-labelledby={`ft-site-story-${String(i)}`}>
-          <h2 id={`ft-site-story-${String(i)}`}>{part.heading}</h2>
-          {part.paragraphs.map((text, j) => (
-            <p key={j}>{text}</p>
-          ))}
-          <p className="ft-entry__meta">{part.credit}</p>
-        </section>
-      ))}
-      <nav className="ft-links" aria-label="Sections">
-        {SECTIONS.map((section) => (
-          <a key={section.id} className="bt-button bt-button--secondary" href={`#ft-site-${section.id}`}>
-            {`${section.title} (${String(count(section.id))})`}
-          </a>
-        ))}
-      </nav>
-      {SECTIONS.map((section) => (
-        <section key={section.id} aria-labelledby={`ft-site-${section.id}`}>
-          <h2 id={`ft-site-${section.id}`}>{`${section.title} (${String(count(section.id))})`}</h2>
-          {count(section.id) === 0 ? <p>None on this site.</p> : body(section.id)}
-        </section>
-      ))}
+      {digest === undefined ? <DigestStatus what="the site's pages and designs" problem={problem} retry={retry} /> : <Contents site={site} digest={digest} />}
     </div>
   );
 }

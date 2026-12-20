@@ -1,8 +1,9 @@
 // One armory of the old Solaris7 site on a page of its own: whose it was, the archived copy, and its designs by type, folded away until opened.
-import { useEffect, useState } from "react";
+import { DigestStatus, useDigest } from "@salvage-rights/shared";
 import { Link, useSearchParams } from "react-router";
 import { ARMORY_TYPES } from "../../data/solaris7-armories";
-import type { ArmoryDesign } from "../../data/solaris7-armory-designs";
+import { armoryDigest } from "../../data/solaris7-armory-designs";
+import type { ArmoryDesign, ArmoryDigest } from "../../data/solaris7-armory-designs";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import { FAN_TRO_HOME, SOLARIS7_HOME, bayHref } from "./archaeology";
 import {
@@ -31,26 +32,14 @@ import { OwnersNote } from "./OwnersNote";
 import "../classic.scss";
 import "./fan-tro.scss";
 
-type Designs = readonly (readonly ArmoryDesign[])[];
-
 /** "Atlas AS7-D · 100 tons · Inner Sphere". */
 const line = ([name, tons, tech]: ArmoryDesign): string => [name, tons === "" ? "" : `${tons} tons`, tech].filter((part) => part !== "").join(" · ");
 
 export default function Solaris7ArmoryPage() {
   const [params] = useSearchParams();
   const row = armoryByKey(params.get("id"));
-  const key = row?.[0];
-  const [designs, setDesigns] = useState<Designs | undefined>(undefined);
-  useEffect(() => {
-    if (key === undefined) return;
-    let live = true;
-    void import("../../data/solaris7-armory-designs").then((module) => {
-      if (live) setDesigns(module.ARMORY_DESIGNS[key] ?? []);
-    });
-    return () => {
-      live = false;
-    };
-  }, [key]);
+  const { data, problem, retry } = useDigest<ArmoryDigest>(row === undefined ? undefined : armoryDigest(row[0]));
+  const designs = data?.designs;
   if (row === undefined) {
     return (
       <div className="sr-page ft-page">
@@ -128,7 +117,7 @@ export default function Solaris7ArmoryPage() {
             <li key={type}>{`${type}: ${String(count)}`}</li>
           ))}
         </ul>
-        {designs === undefined && armoryCount(row) > 0 && <p role="status">Loading designs…</p>}
+        {designs === undefined && armoryCount(row) > 0 && <DigestStatus what="the designs" problem={problem} retry={retry} />}
         {designs !== undefined && (
           <TitleGroups
             groups={types.map(([type, count]) => ({

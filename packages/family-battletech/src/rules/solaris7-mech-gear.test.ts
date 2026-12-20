@@ -7,6 +7,7 @@ import type { Catalog } from "./catalog";
 import { runChecks } from "./checks";
 import type { MechRecord } from "./mech";
 import { solaris7Kept, solaris7MechOf } from "./solaris7-units";
+import { readDigest } from "./testdata/read-digest";
 
 const MR = "master-rules-revised";
 const TW = "total-warfare";
@@ -15,7 +16,7 @@ beforeAll(async () => {
   catalog = await loadCatalog();
 });
 const open = async (id: string): Promise<MechRecord> => {
-  const record = await solaris7MechOf(id, catalog);
+  const record = await solaris7MechOf(id, catalog, readDigest);
   if (record === undefined) throw new Error(id);
   return record;
 };

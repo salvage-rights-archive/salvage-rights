@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-19",
     kind: "patched",
+    title: "Old sites, bays and armories open on demand",
+    text: "What we dug out of the old fan sites no longer comes with the app. An armory, a sheet, an author's bay or a site is fetched when you open it, so the app is smaller and quicker to install. When you move on, we ask whether to keep a copy on your device. Keep it, and it also opens offline. Say no, and nothing stays behind. Settings has a Stored copies page that lists what you kept: untick what you no longer want to get the space back, or choose always or never, and we stop asking.",
+  },
+  {
+    date: "2026-12-19",
+    kind: "patched",
     title: "Battle Value: CASE in a Clan arm and a wide engine",
     text: "Ammunition in the arm of a Clan 'Mech with an XXL engine no longer takes points off its Battle Value. Clan 'Mechs have CASE in the arms, which stops the damage before it gets to the engine. The book can be read either way, and we now read it as Mordel and MegaMek do. Ammunition in a side torso still costs the points, and so it now does on a Clan 'Mech with an Inner Sphere XL engine. Thank you to Scott of Mordel.net for explaining it.",
   },

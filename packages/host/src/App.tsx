@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { useLocation } from "react-router";
 import type { FamilyManifest } from "@salvage-rights/shared";
 import { AppErrorBoundary } from "./components/AppErrorBoundary";
+import { DigestBar } from "./components/DigestBar";
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
 import { PwaBar } from "./components/PwaBar";
@@ -69,6 +70,7 @@ function Frame({ families, editionId }: { families: FamilyManifest[]; editionId:
       </a>
       <Header />
       <PwaBar />
+      <DigestBar />
       <main ref={main} id="sr-content" className="sr-content">
         <AppRoutes families={families} editionId={editionId} />
       </main>

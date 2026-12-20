@@ -1,3 +1,4 @@
+import { join } from "node:path";
 import { test as base, expect } from "@playwright/test";
 import type { Locator, Page, Route } from "@playwright/test";
 
@@ -16,7 +17,18 @@ export const expectPage = expect.configure({ timeout: LAZY_PAGE_MS });
 export const FREE = `${FREE_ORIGIN}${BASE_PATH}`;
 
 /** Every test fails on a console error or an uncaught page error. */
-export const test = base.extend<{ problems: void; mordel: void }>({
+export const test = base.extend<{ problems: void; mordel: void; digests: void }>({
+  /** The Dig Digests come from the submodule, never from the network. */
+  digests: [
+    async ({ page }, use) => {
+      await page.route("https://salvage-rights-archive.github.io/salvage-rights-dig-digests/**", async (route) => {
+        const file = new URL(route.request().url()).pathname.replace("/salvage-rights-dig-digests/", "");
+        await route.fulfill({ path: join(import.meta.dirname, "../../../digests", file), contentType: "application/json", headers: { "access-control-allow-origin": "*" } });
+      });
+      await use();
+    },
+    { auto: true },
+  ],
   /** Installs the mordel.net routes below; any request they do not expect fails the test. */
   mordel: [
     async ({ page }, use) => {

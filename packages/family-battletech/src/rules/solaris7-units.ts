@@ -1,10 +1,12 @@
 // The players' own 'Mechs of the old Solaris7 armories (data/solaris7-units.ts) as Classic records. Each design was read from its archived page or from
 // its designer's own builder file and laid out as a MegaMek unit file. What breaks a construction rule and cannot be put right stays as its designer made it, under our house rule (docs/house-rule-solaris7-mechs.md). Each opens under the book it was built for:
-// the Battle Value its page prints, the program that made it and the checks say which. The unit files are a large chunk of their own, loaded when one design is opened.
+// the Battle Value its page prints, the program that made it and the checks say which. The unit files are in the Dig Digests, fetched when a design is opened.
 import type { Catalog } from "./catalog";
 import type { MechRecord } from "./mech";
 import { fromMtf } from "./mordel-files";
 import { unmarkOfficial } from "./official";
+import { loadSheets } from "./solaris7-sheets";
+import type { DigestReader } from "./solaris7-sheets";
 import { SOLARIS7_ARMORIES } from "../data/solaris7-armories";
 import { SOLARIS7_UNITS } from "../data/solaris7-units";
 import type { Solaris7UnitRow } from "../data/solaris7-units";
@@ -87,11 +89,10 @@ export function solaris7Notes([marks, unused, doubts, url, capture]: readonly [m
 }
 
 /** One of these designs as an unsaved record of the edition it was built for; undefined for any other id. */
-export async function solaris7MechOf(id: string, catalog: Catalog): Promise<MechRecord | undefined> {
+export async function solaris7MechOf(id: string, catalog: Catalog, read: DigestReader): Promise<MechRecord | undefined> {
   const row = solaris7UnitOf(id);
   if (row === undefined) return undefined;
-  const { SOLARIS7_UNIT_FILES } = await import("../data/solaris7-unit-files");
-  const file = SOLARIS7_UNIT_FILES[id];
+  const file = (await loadSheets(row, read)).mechs[id];
   if (file === undefined) return undefined;
   const [, , , , , text, posted, edition, fractional, designed] = file;
   const result = fromMtf(unitFileText(row, text), catalog, edition, new Date().toISOString(), () => id);

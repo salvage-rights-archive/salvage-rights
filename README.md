@@ -8,6 +8,7 @@ You need Node.js 26 (22.22 and 24 also work). The repository pins it for Volta i
 fnm in `.nvmrc`, so a Node version manager picks the right one for you.
 
 ```
+git submodule update --init
 npm ci
 npm run dev
 npm run check
@@ -15,6 +16,14 @@ npm run check
 
 The type check runs on TypeScript 7 (the `typescript-7` package). TypeScript 6 is also installed, because the lint
 tooling does not support version 7 yet; it can go when that changes.
+
+## The Dig Digests
+
+What we dug out of old fan sites (armories and their record sheets, author bays, site write-ups) is not part of the app.
+It is in a repository of its own, [salvage-rights-dig-digests](https://github.com/salvage-rights-archive/salvage-rights-dig-digests),
+and the app fetches one part when somebody opens it. When the reader moves on, the app asks whether to keep a copy on the
+device. Settings, "Stored copies" lists the copies and removes them. The `digests/` submodule is the same repository: only
+the tests read it, so the app never needs it to run.
 
 ## The games
 
@@ -33,7 +42,7 @@ Five BattleTech games work today, in the `free` and `dev` editions:
 
 More games are listed on the BattleTech tile as coming soon.
 
-Everything you make is saved on your device (the app works offline once installed) and can be exported to a file and
+Everything you make is saved on your device (the app works offline once installed, apart from the Dig Digests you have not kept) and can be exported to a file and
 imported back.
 
 Classic BattleTech, Alpha Strike, the MechWarrior RPG and Succession Wars each have a **shared table**: one player

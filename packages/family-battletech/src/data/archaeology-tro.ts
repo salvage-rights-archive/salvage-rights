@@ -4,8 +4,7 @@
 // The site cards keep the provenance: who posted the material, when, the original and archive URLs,
 // what was gathered and left out, and the rights position of each site.
 import type { EquipmentGroup } from "../rules/catalog";
-import { SAMPSON_DESIGNS, SAMPSON_HISTORY, SAMPSON_PAGES, SAMPSON_PHILOSOPHY } from "./archaeology-sampson";
-import type { SampsonDesign, SampsonPage } from "./archaeology-sampson";
+import { SAMPSON_DIGEST, SAMPSON_INDEX } from "./archaeology-sampson";
 
 export const ARCHAEOLOGY_SAMPSON_BOOK = { book: "Archaeology-TRO: Sampson Mechanized Industries", page: 1 };
 export const ARCHAEOLOGY_SAMPSON_CREDIT =
@@ -36,14 +35,14 @@ export interface ArchaeologySite {
   readonly rights: string;
   readonly itemIds: readonly string[];
   readonly armor?: readonly ArchaeologyArmorMapping[];
-  /** Every page of the site we recovered, each with its original address and archive copy. */
-  readonly pages?: readonly SampsonPage[];
+  /** The Dig Digest with every page we recovered, the site's own story and its designs with their own text. */
+  readonly digest?: string;
   /** What we changed in the site's copied text (the story, the TRO headers, the design descriptions), shown above the story. */
   readonly editingNote?: string;
-  /** The site's own story, as printed, under headings. */
-  readonly story?: readonly { readonly heading: string; readonly paragraphs: readonly string[]; readonly credit: string }[];
-  /** The designs the site presents, with their own text. */
-  readonly designs?: readonly SampsonDesign[];
+  /** Whose words the story is. */
+  readonly storyCredit?: string;
+  /** The designs the site presents. */
+  readonly designIds?: readonly string[];
 }
 
 const SAMPSON_STORY_CREDIT = "By Nic and Chris, from the history page of Sampson Mechanized Industries (samphist.html), as printed, with its spelling corrected (see the editing note).";
@@ -109,13 +108,10 @@ export const ARCHAEOLOGY_SITES: readonly ArchaeologySite[] = [
       "Left out of the site: the MIDI jukebox (film and TV tunes that are not Sampson's), the authors' e-mail addresses, and the personal pages on the same host (a home page, an HTML tutorial, family photos), none of which carry BattleTech material.",
     rights: `${ARCHAEOLOGY_SAMPSON_SHARING} The original site is dead (DNS fails).`,
     itemIds: SAMPSON_ITEMS,
-    pages: SAMPSON_PAGES,
+    digest: SAMPSON_DIGEST,
     editingNote: SAMPSON_EDITING_NOTE,
-    story: [
-      { heading: "The History of Sampson", paragraphs: SAMPSON_HISTORY, credit: SAMPSON_STORY_CREDIT },
-      { heading: "Sampson Design Philosophies", paragraphs: SAMPSON_PHILOSOPHY, credit: SAMPSON_STORY_CREDIT },
-    ],
-    designs: SAMPSON_DESIGNS,
+    storyCredit: SAMPSON_STORY_CREDIT,
+    designIds: SAMPSON_INDEX.map((design) => design.id),
   },
   {
     id: "pryderock",

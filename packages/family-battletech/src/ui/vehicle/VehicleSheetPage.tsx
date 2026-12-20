@@ -1,6 +1,7 @@
 // The vehicle record sheet page: one saved Combat Vehicle, a built-in Pleiades design or a team sample with a built sheet, as the sheet to print at the table, with a short bar above it (not printed).
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
+import { digestProblem, loadDigest } from "@salvage-rights/shared";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { BASE, omniLinkOf, primaryOf } from "../../rules/omni-core";
@@ -26,7 +27,7 @@ type Loaded =
   | { state: "loading" }
   | { state: "missing" }
   | { state: "unreadable"; message: string }
-  | { state: "failed" }
+  | { state: "failed"; message: string | undefined }
   | { state: "ready"; catalog: Catalog; record: VehicleRecord; /** The saved unit or chassis the sheet is of, for the link back to its editor. */ savedId: string; chassis: boolean };
 
 /** The sheet for the unit named in the address; whatever goes wrong while drawing it is caught and offered a way out. */
@@ -58,7 +59,7 @@ function SheetLoader({ id }: { id: string }) {
             const team = teamSampleSpecOf(id);
             if (team?.family === "vehicle" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });
             else {
-              const armory = await solaris7VehicleOf(id, catalog);
+              const armory = await solaris7VehicleOf(id, catalog, loadDigest);
               if (!live) return;
               setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", catalog, record: armory, savedId: id, chassis: false });
             }
@@ -71,8 +72,8 @@ function SheetLoader({ id }: { id: string }) {
           else setLoaded({ state: "unreadable", message: "" });
         } else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", catalog, record: entry.record, savedId: entry.id, chassis: false });
-      } catch {
-        if (live) setLoaded({ state: "failed" });
+      } catch (error) {
+        if (live) setLoaded({ state: "failed", message: digestProblem(error) });
       }
     })();
     return () => {
@@ -88,7 +89,7 @@ function SheetLoader({ id }: { id: string }) {
       <h1>Record sheet</h1>
       {loaded.state === "failed" ? (
         <p role="alert" className="bt-problem">
-          {STORAGE_READ_FAILED}
+          {loaded.message ?? STORAGE_READ_FAILED}
         </p>
       ) : (
         <p>{loaded.state === "missing" ? "That unit is not saved on this device." : `This saved unit cannot be read. ${loaded.message}`}</p>

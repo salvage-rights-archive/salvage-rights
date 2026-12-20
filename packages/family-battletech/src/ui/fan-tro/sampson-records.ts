@@ -1,6 +1,6 @@
 // The units built from each design entry of the Sampson Mechanized Industries site (data/archaeology-sampson.ts): the 'Mechs and vehicles of data/sampson-designs.ts and the
 // aerospace designs of data/sampson-aero.ts, each with where it opens. The entry's mark comes from the games these units are in (archaeology.ts).
-import { SAMPSON_DESIGNS } from "../../data/archaeology-sampson";
+import { SAMPSON_INDEX } from "../../data/archaeology-sampson";
 import { sampsonEntryOf } from "../../data/sampson-editions";
 import { SAMPSON_SPECS, sampsonDesignId } from "../../data/sampson-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
@@ -28,7 +28,7 @@ export interface SampsonUnitLink extends ChassisKey {
 
 export { sampsonEntryOf };
 
-const ENTRY_IDS = new Set(SAMPSON_DESIGNS.map((design) => design.id));
+const ENTRY_IDS = new Set(SAMPSON_INDEX.map((design) => design.id));
 const CLASSIC = "Classic: the Master Rules (1998 and Revised), Total Warfare and the Core Rulebook; Fan-made";
 const AERO = "AeroTech: BattleSpace, AeroTech 2 (and Revised) and the current rules; Fan-made";
 
@@ -55,7 +55,7 @@ const groundLink = (spec: PleiadesMechSpec | PleiadesVehicleSpec): SampsonUnitLi
 
 /** The site's own designs are by its two authors; the others name their designer, as far as the page does. */
 const byOf = (entry: string | undefined): { by?: string } => {
-  const by = SAMPSON_DESIGNS.find((design) => design.id === entry)?.by;
+  const by = SAMPSON_INDEX.find((design) => design.id === entry)?.by;
   return by === undefined || by === "Nic and Chris" ? {} : { by };
 };
 const LARGE_TYPES: Readonly<Record<string, string>> = { dropship: "DropShip", jumpship: "JumpShip", warship: "WarShip", station: "Space station" };

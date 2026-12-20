@@ -1,11 +1,13 @@
 import { cleanup, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router";
+import { loadDigest } from "@salvage-rights/shared";
 import { afterEach, describe, expect, it } from "vitest";
 import { GAME_ART } from "../../artwork/games";
 import { battletechImage } from "../../artwork/images";
 import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesDesignId } from "../../data/pleiades-designs";
-import { PLEIADES_FLUFF, PLEIADES_ITEM_FLUFF, pleiadesPostUrl } from "../../data/pleiades-fluff";
+import { PLEIADES_DIGEST, pleiadesPostUrl } from "../../data/pleiades-fluff";
+import type { PleiadesDigest } from "../../data/pleiades-fluff";
 import { PLEIADES_BOOKS, PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
@@ -152,6 +154,7 @@ describe("Fan TROs home", () => {
   });
 
   it("tells the fluff of every Pleiades post, with a link to the post", async () => {
+    const { posts: PLEIADES_FLUFF, items: PLEIADES_ITEM_FLUFF } = await loadDigest<PleiadesDigest>(PLEIADES_DIGEST);
     expect(Object.keys(PLEIADES_FLUFF).sort()).toEqual(Object.keys(PLEIADES_BOOKS).sort());
     const ids = PLEIADES_EQUIPMENT.flatMap((group) => group.items).map((item) => item.id);
     for (const id of Object.keys(PLEIADES_ITEM_FLUFF)) expect(ids).toContain(id);
@@ -162,6 +165,7 @@ describe("Fan TROs home", () => {
       </MemoryRouter>,
     );
     await user.click(screen.getByRole("button", { name: /^Pleiades Mechworks/ }));
+    await screen.findByRole("region", { name: "Pilot Suit and Cockpit fluff" });
     for (const spec of PLEIADES_UNITS) {
       await choose(user, spec);
       const fluff = PLEIADES_FLUFF[spec.book];

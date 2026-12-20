@@ -3,6 +3,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import type { ChangeEvent, ReactNode } from "react";
 import { printUnitHref } from "./AsForces";
 import { Link, useBlocker, useLocation, useNavigate, useSearchParams } from "react-router";
+import { digestProblem, loadDigest } from "@salvage-rights/shared";
 import { AS_AEROSPACE_ROLES, AS_EDITION, AS_GROUND_ROLES, AS_UNIT_TYPES, SKILLS } from "../../data/alpha-strike";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { homebrewSpecOf } from "../../data/homebrew-designs";
@@ -258,7 +259,7 @@ function Preview({ unit }: { unit: AsUnit }) {
 
 type Loaded =
   | { state: "loading" }
-  | { state: "failed" }
+  | { state: "failed"; message: string | undefined }
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "ready"; storage: AsStorage; unit: AsUnit; isNew: boolean; review?: boolean };
@@ -306,21 +307,21 @@ export default function AsUnitPage() {
             }
           } else if (solaris7VehicleRow(id) !== undefined) {
             const catalog = await loadCatalog();
-            const record = await solaris7VehicleOf(id, catalog);
+            const record = await solaris7VehicleOf(id, catalog, loadDigest);
             if (!live) return;
             if (record === undefined) setLoaded({ state: "missing" });
             else setLoaded({ state: "ready", storage, unit: conversionDraft(record, convertClassicVehicle(record, catalog), id, new Date().toISOString()), isNew: true, review: true });
           } else if (solaris7UnitOf(id) !== undefined) {
             const catalog = await loadCatalog();
-            const record = await solaris7MechOf(id, catalog);
+            const record = await solaris7MechOf(id, catalog, loadDigest);
             if (!live) return;
             if (record === undefined) setLoaded({ state: "missing" });
             else setLoaded({ state: "ready", storage, unit: conversionDraft(record, convertClassicMech(record, catalog), id, new Date().toISOString()), isNew: true, review: true });
           } else setLoaded({ state: "missing" });
         } else if (!entry.unit) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, unit: entry.unit, isNew: false });
-      } catch {
-        if (live) setLoaded({ state: "failed" });
+      } catch (error) {
+        if (live) setLoaded({ state: "failed", message: digestProblem(error) });
       }
     })();
     return () => {
@@ -335,7 +336,7 @@ export default function AsUnitPage() {
       <h1>Alpha Strike unit</h1>
       {loaded.state === "failed" ? (
         <p role="alert" className="bt-problem">
-          {STORAGE_READ_FAILED}
+          {loaded.message ?? STORAGE_READ_FAILED}
         </p>
       ) : (
         <p>{loaded.state === "missing" ? "That unit is not saved on this device." : `This saved unit cannot be read. ${loaded.message}`}</p>
