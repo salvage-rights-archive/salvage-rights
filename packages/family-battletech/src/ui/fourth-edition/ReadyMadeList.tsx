@@ -15,6 +15,11 @@ import { teamSampleListFor } from "../../data/team-samples";
 import type { ReadyMadeUnit } from "../../rules/ready-made";
 import { correctionsOfDesign } from "../../rules/ready-made-print-corrections";
 import { isPrintCorrection } from "../../data/print-correction";
+import { useMemo, useState } from "react";
+import type { ReactNode } from "react";
+import { groupByChassis, massText } from "../fan-tro/chassis-groups";
+import type { ChassisGroup } from "../fan-tro/chassis-groups";
+import ModelPicker from "../fan-tro/ModelPicker";
 
 export type { ReadyMadeUnit };
 
@@ -94,6 +99,59 @@ const isCheckedNote = (slip: string): boolean => slip.startsWith("Not a slip");
 const kept = (design: ReadyMadeDesign): string[] => (design.slips ?? []).filter((slip) => !isPrintCorrection(slip) && !isCheckedNote(slip));
 const checked = (design: ReadyMadeDesign): string[] => (design.slips ?? []).filter(isCheckedNote);
 
+/** What a built unit says of its chassis: its name's chassis and model, and its tons, where it has them. */
+interface Named {
+  name?: { chassis?: string; model?: string };
+  tons?: number;
+}
+/** Each catalog's built designs, so the list builds a design once to read its chassis, not at every render. */
+const BUILT = new WeakMap<Catalog, Map<string, Named | null>>();
+const namedOf = <T,>(design: ReadyMadeDesign, build: (designId: string, catalog: Catalog) => T, catalog: Catalog): Named | null => {
+  const held = BUILT.get(catalog) ?? new Map<string, Named | null>();
+  BUILT.set(catalog, held);
+  if (!held.has(design.id)) {
+    try {
+      held.set(design.id, build(design.id, catalog) as Named);
+    } catch {
+      held.set(design.id, null);
+    }
+  }
+  return held.get(design.id) ?? null;
+};
+
+/** The owner's rule for lists of units (ui/fan-tro/chassis-groups.ts): one chassis name, one kind of unit and one tonnage are one entry, and the player
+ * picks the model inside it. A design whose unit does not build, or says no chassis or tons, stands alone. */
+function useChassisGroups<T>(designs: readonly ReadyMadeDesign[], build: (designId: string, catalog: Catalog) => T, catalog: Catalog): ChassisGroup<ReadyMadeDesign>[] {
+  return useMemo(
+    () =>
+      groupByChassis(designs, (design) => {
+        const named = namedOf(design, build, catalog);
+        const chassis = named?.name?.chassis?.trim() ?? "";
+        return chassis === "" || named?.tons === undefined ? { chassis: design.id, type: "alone", mass: "" } : { chassis, type: design.family ?? "mech", mass: massText(named.tons) };
+      }),
+    [designs, build, catalog],
+  );
+}
+
+/** A design's choice in its chassis entry: its model, with its page where two choices would read alike (two printings of one design). */
+const choiceLabel = <T,>(design: ReadyMadeDesign, group: ChassisGroup<ReadyMadeDesign>, build: (designId: string, catalog: Catalog) => T, catalog: Catalog, where: (design: ReadyMadeDesign) => string): string => {
+  const model = (one: ReadyMadeDesign) => namedOf(one, build, catalog)?.name?.model?.trim() || one.name;
+  const label = model(design);
+  return group.models.filter((one) => model(one) === label).length > 1 ? `${label}, ${where(design)}` : label;
+};
+
+/** One entry of the list: a chassis with its model chooser where it has more than one, and the row of the model chosen. */
+function ChassisEntry<T>({ group, build, catalog, where, row }: { group: ChassisGroup<ReadyMadeDesign>; build: (designId: string, catalog: Catalog) => T; catalog: Catalog; where: (design: ReadyMadeDesign) => string; row: (design: ReadyMadeDesign) => ReactNode }) {
+  const [picked, setPicked] = useState(group.models[0].id);
+  const design = group.models.find((one) => one.id === picked) ?? group.models[0];
+  return (
+    <li>
+      {group.models.length > 1 && <ModelPicker chassis={group.chassis} options={group.models.map((one) => ({ id: one.id, label: choiceLabel(one, group, build, catalog, where) }))} value={design.id} onChange={setPicked} />}
+      {row(design)}
+    </li>
+  );
+}
+
 /** The list itself, for any family: each row is OFFICIAL as printed with its page, with the slips it keeps said in words, and takes one design into the player's units. */
 export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd }: { source: ReadyMadeSource<T>; catalog: Catalog; onAdd: (made: T) => void }) {
   const { designs, build, edition } = source;
@@ -102,6 +160,7 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
   const others = allOthers.filter((design) => design.reconstruction === undefined);
   const reconstructions = allOthers.filter((design) => design.reconstruction !== undefined);
   const groups = groupsOf(designs);
+  const othersByChassis = useChassisGroups(others, build, catalog);
   const box = BOXES[edition];
   const byBook = box === undefined;
   if (designs.length === 0 && allOthers.length === 0) return null;
@@ -110,6 +169,41 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
     onAdd({ ...build(id, catalog), id: crypto.randomUUID() });
   };
   const where = (design: ReadyMadeDesign) => (box === undefined ? `p. ${String(design.sheet)}` : box.sheet(design.sheet));
+  const ownRow = (design: ReadyMadeDesign) => (
+    <>
+      <span className="bt-row__text">
+        <strong>{design.name}</strong>, {where(design)}, OFFICIAL
+      </span>
+      <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
+        Add {design.name}
+      </button>
+      {design.note !== undefined && <p className="bt-hint">{design.note}</p>}
+      {kept(design).length > 0 && <p className="bt-hint">{`Kept as printed: ${kept(design).join(" ")}`}</p>}
+      {[...correctionsOfDesign(design), ...checked(design)].map((line) => (
+        <p key={line} className="bt-hint">
+          {line}
+        </p>
+      ))}
+    </>
+  );
+  const otherRow = (design: ReadyMadeDesign) => (
+    <>
+      <span className="bt-row__text">
+        <strong>{design.name}</strong>, {design.book ?? ""}, p. {String(design.sheet)}
+        {design.fanMade === true ? ", Fan-made, not OFFICIAL" : design.official === false ? (design.apocryphal === true ? ", Licensed non-canon here, not OFFICIAL" : "") : ", OFFICIAL"}
+      </span>
+      <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
+        Add {design.name}
+      </button>
+      {design.note !== undefined && <p className="bt-hint">{design.note}</p>}
+      {kept(design).length > 0 && <p className="bt-hint">{`Kept as printed: ${kept(design).join(" ")}`}</p>}
+      {correctionsOfDesign(design).map((line) => (
+        <p key={line} className="bt-hint">
+          {line}
+        </p>
+      ))}
+    </>
+  );
   return (
     <div className="bt-ready">
       <h3 id="bt-ready-heading">{designs.length === 0 ? "Ready-made units" : byBook ? "The book\u2019s ready-made units" : "The box\u2019s ready-made 'Mechs"}</h3>
@@ -124,23 +218,7 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
         <section key={group.key} aria-labelledby={`bt-ready-${group.key}`}>
           <h4 id={`bt-ready-${group.key}`}>{group.label}</h4>
           <ul className="bt-list">
-            {group.designs.map((design) => (
-              <li key={design.id}>
-                <span className="bt-row__text">
-                  <strong>{design.name}</strong>, {where(design)}, OFFICIAL
-                </span>
-                <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
-                  Add {design.name}
-                </button>
-                {design.note !== undefined && <p className="bt-hint">{design.note}</p>}
-                {kept(design).length > 0 && <p className="bt-hint">{`Kept as printed: ${kept(design).join(" ")}`}</p>}
-                {[...correctionsOfDesign(design), ...checked(design)].map((line) => (
-                  <p key={line} className="bt-hint">
-                    {line}
-                  </p>
-                ))}
-              </li>
-            ))}
+            {group.designs.length > 0 && <OwnGroup designs={group.designs} build={build} catalog={catalog} where={where} row={ownRow} />}
           </ul>
         </section>
       ))}
@@ -152,23 +230,8 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
             publisher printed in one of its own books, or a FASA-licensed magazine in a book of the FASA years, is OFFICIAL as printed; the others are not.
           </p>
           <ul className="bt-list">
-            {others.map((design) => (
-              <li key={design.id}>
-                <span className="bt-row__text">
-                  <strong>{design.name}</strong>, {design.book ?? ""}, p. {String(design.sheet)}
-                  {design.fanMade === true ? ", Fan-made, not OFFICIAL" : design.official === false ? (design.apocryphal === true ? ", Licensed non-canon here, not OFFICIAL" : "") : ", OFFICIAL"}
-                </span>
-                <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
-                  Add {design.name}
-                </button>
-                {design.note !== undefined && <p className="bt-hint">{design.note}</p>}
-                {kept(design).length > 0 && <p className="bt-hint">{`Kept as printed: ${kept(design).join(" ")}`}</p>}
-                {correctionsOfDesign(design).map((line) => (
-                  <p key={line} className="bt-hint">
-                    {line}
-                  </p>
-                ))}
-              </li>
+            {othersByChassis.map((group) => (
+              <ChassisEntry key={group.key} group={group} build={build} catalog={catalog} where={(design) => `p. ${String(design.sheet)}`} row={otherRow} />
             ))}
           </ul>
         </section>
@@ -208,5 +271,17 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
         </section>
       )}
     </div>
+  );
+}
+
+/** A section's designs, each chassis one entry. Hooks cannot run inside the sections' loop, so each section is its own component. */
+function OwnGroup<T>({ designs, build, catalog, where, row }: { designs: readonly ReadyMadeDesign[]; build: (designId: string, catalog: Catalog) => T; catalog: Catalog; where: (design: ReadyMadeDesign) => string; row: (design: ReadyMadeDesign) => ReactNode }) {
+  const groups = useChassisGroups(designs, build, catalog);
+  return (
+    <>
+      {groups.map((group) => (
+        <ChassisEntry key={group.key} group={group} build={build} catalog={catalog} where={where} row={row} />
+      ))}
+    </>
   );
 }

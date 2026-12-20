@@ -18,6 +18,7 @@ import AeroReadyMadeList from "../AeroReadyMadeList";
 import AeroSheetPage from "../AeroSheetPage";
 import { AERO_EDITOR, AERO_HOME, AERO_SHEET } from "../routes";
 import { openAeroStorage } from "../storage";
+import { everyDesign } from "../../fourth-edition/every-design";
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -43,7 +44,7 @@ describe("BattleSpace's list of printed designs", () => {
   it("lists the 90 under five headings and the magazine's five and Sampson's eight under another, each OFFICIAL with its Sourcebook page but Sampson's (Fan-made), the slips said in words", () => {
     const view = render(<AeroReadyMadeList editionId="battlespace" catalog={catalog} onAdd={() => undefined} />);
     expect(within(view.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "DropShips", "JumpShips", "WarShips", "Space stations", "More designs for this edition"]);
-    const rows = within(view.container).getAllByRole("listitem");
+    const rows = everyDesign(within(view.container).getAllByRole("listitem"));
     expect(rows).toHaveLength(103);
     const sampson = rows.filter((row) => row.textContent?.includes("Fan-made, not OFFICIAL"));
     expect(sampson.map((row) => row.textContent?.split(" (")[0]?.slice(0, 9))).toEqual(["Star Fire", "Star Scre", "Arrow II ", "Arrow II ", "Conqueror", "Conqueror", "Conqueror", "Halifax E"]);
@@ -56,7 +57,7 @@ describe("BattleSpace's list of printed designs", () => {
     expect(sparrowhawk?.textContent).not.toContain("Kept as printed");
     const vengeance = rows.find((row) => row.textContent?.startsWith("Vengeance"));
     expect(vengeance?.textContent).toMatch(/Kept as printed: .*undetermined/i);
-    expect(new Set(within(view.container).getAllByRole("button", { name: /^Add / }).map((b) => b.textContent)).size).toBe(103);
+    expect(new Set(rows.map((row) => row.querySelector("button")?.textContent)).size).toBe(103);
   });
 
   it("takes one into the player's units under an id of its own, as the design with its section", async () => {

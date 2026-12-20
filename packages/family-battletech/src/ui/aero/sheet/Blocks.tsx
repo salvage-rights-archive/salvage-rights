@@ -9,6 +9,7 @@ import type { Rect } from "../../sheet/Frame";
 import { FIXED_SHADE } from "../../sheet/CriticalTable";
 import { HEAT_NOTE, MAX_SINKS_DRAWN } from "../../sheet/HeatData";
 import { INK, squeeze } from "../../sheet/text";
+import WrappedText, { fitText } from "../../sheet/WrappedText";
 import { linesFor } from "./facts";
 import type { FighterFacts } from "./facts";
 
@@ -564,8 +565,14 @@ export function StoresBlock({ rect, profile }: { rect: Rect; profile: SheetProfi
   );
 }
 
-export function NotesBlock({ rect }: { rect: Rect }) {
-  return <Frame rect={rect} title="NOTES" />;
+/** The NOTES box, with the unit's own note (its designer and source) printed in it at the largest size that fits. */
+export function NotesBlock({ rect, text = "" }: { rect: Rect; text?: string }) {
+  const fit = text === "" ? undefined : fitText(text, [22, 20, 18, 16, 14, 12], rect.w - 60, rect.h - 90);
+  return (
+    <Frame rect={rect} title="NOTES">
+      {fit !== undefined && <WrappedText x={rect.x + 30} y={rect.y + 66} size={fit.size} max={rect.w - 60} lineHeight={fit.size * 1.2} text={text} data-testid="sheet-note" />}
+    </Frame>
+  );
 }
 
 export function GroundTables({ rect, facts }: Props) {

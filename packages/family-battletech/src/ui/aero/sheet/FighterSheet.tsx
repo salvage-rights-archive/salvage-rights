@@ -31,6 +31,7 @@ const AT1 = {
   armor: r(690, 240, 560, 1000),
   heat: r(1270, 240, 400, 1010),
   equipment: r(690, 1270, 980, 860),
+  notes: r(30, 1850, 640, 280),
 };
 // The AeroTech 2 pair follow the flagged page: the armor diagram top left, Pilot Data above Vessel Data and the Heat Scale down the right, critical
 // damage with the movement vectors under the diagram, and the velocity record beside them.
@@ -44,6 +45,9 @@ const AT2 = {
   stores: r(560, 1170, 530, 250),
   velocityDown: r(560, 1170, 530, 980),
   velocityAcross: r(30, 1830, 1060, 320),
+  // The flagged page has no NOTES box: one goes where the page is empty, under the movement vectors or beside the BV and Cost lines.
+  notesDown: r(30, 1860, 510, 290),
+  notesAcross: r(590, 1450, 500, 340),
 };
 const CURRENT = {
   data: r(30, 245, 690, 830),
@@ -113,6 +117,7 @@ function At1({ facts, profile }: LayoutProps & { record: AeroRecord }) {
       <ArmorDiagram rect={AT1.armor} profile={profile} armor={facts.armor} si={siOf(facts)} />
       <HeatScale rect={AT1.heat} profile={profile} />
       <EquipmentAreas rect={AT1.equipment} facts={facts} />
+      {facts.notes !== "" && <NotesBlock rect={AT1.notes} text={facts.notes} />}
     </>
   );
 }
@@ -146,9 +151,13 @@ function At2({ facts, profile }: LayoutProps) {
             {facts.cost}
           </text>
           <VelocityBlock rect={AT2.velocityAcross} profile={profile} fuel={facts.fuel} />
+          {facts.notes !== "" && <NotesBlock rect={AT2.notesAcross} text={facts.notes} />}
         </>
       ) : (
-        <VelocityBlock rect={AT2.velocityDown} profile={profile} fuel={facts.fuel} />
+        <>
+          <VelocityBlock rect={AT2.velocityDown} profile={profile} fuel={facts.fuel} />
+          {facts.notes !== "" && <NotesBlock rect={AT2.notesDown} text={facts.notes} />}
+        </>
       )}
     </>
   );
@@ -161,7 +170,7 @@ function Current({ facts, profile }: LayoutProps) {
       <DataBlock rect={CURRENT.data} facts={facts} profile={profile} />
       <ArmorDiagram rect={CURRENT.armor} profile={profile} armor={facts.armor} si={siOf(facts)} />
       <StoresBlock rect={CURRENT.stores} profile={profile} />
-      <NotesBlock rect={CURRENT.notes} />
+      <NotesBlock rect={CURRENT.notes} text={facts.notes} />
       <CriticalBlock rect={CURRENT.critical} profile={profile} />
       <PilotBlock rect={CURRENT.pilot} profile={profile} />
       {conventional ? (

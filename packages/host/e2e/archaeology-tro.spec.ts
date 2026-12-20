@@ -254,6 +254,7 @@ test("a Solaris7 armory's OmniFighter opens its base, a configuration's record s
     await open(model, "Record sheet");
     await expect(page.getByRole("heading", { level: 1, name: `Ute ${model} record sheet` })).toBeVisible();
     await page.locator("svg").first().waitFor();
+    await expect(page.getByTestId("sheet-note")).toContainText("From the");
     await expect(page.getByTestId("aero-note")).toContainText("From the");
     await page.screenshot({ path: info.outputPath(`solaris7-fighter-${model}.png`), fullPage: true });
   }

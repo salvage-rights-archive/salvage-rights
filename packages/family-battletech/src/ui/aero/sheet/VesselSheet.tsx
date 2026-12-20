@@ -360,7 +360,7 @@ export default function VesselSheet({ record, catalog, profile }: VesselSheetPro
         <CriticalBlock rect={BLOCKS.critical} profile={{ ...profile, critical: profile.critical.filter((row) => !facts.lacks.includes(row.label)) }} />
         <Heat rect={BLOCKS.heat} facts={facts} profile={profile} />
         {/* AeroTech 2 prints its velocity record down the page; the wide block of this layout takes it across, as the Revised sheets do. The current station has a Notes box instead. */}
-        {profile.velocity === "notes" ? <NotesBlock rect={BLOCKS.velocity} /> : <VelocityBlock rect={BLOCKS.velocity} profile={profile.velocity === "down" ? { ...profile, velocity: "across" } : profile} fuel={facts.fuel} />}
+        {profile.velocity === "notes" ? <NotesBlock rect={BLOCKS.velocity} text={record.notes["notes"]?.trim()} /> : <VelocityBlock rect={BLOCKS.velocity} profile={profile.velocity === "down" ? { ...profile, velocity: "across" } : profile} fuel={facts.fuel} />}
         <text x={SHEET_WIDTH / 2} y={2173} fontSize={20} textAnchor="middle" fill={INK} {...squeeze(SHEET_FOOT, 20, 1640)}>
           {SHEET_FOOT}
         </text>

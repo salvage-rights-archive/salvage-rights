@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-20",
+    kind: "patched",
+    title: "Shorter lists, and the designer on the fighter sheet",
+    text: "The printed fighter sheet now has a NOTES box with the design's notes, such as who made it and where it came from. Ready-made lists show one entry for each chassis of one kind and tonnage: pick the model inside it, as the fan-made lists already do. In the AeroTech editor, equal weapons in one arc share a row with their count, so a big ship's page is a third as long. The Mauldin's Configuration C from the Solaris7 armories is in, now that its one-shot Narc is read.",
+  },
+  {
+    date: "2026-12-20",
     kind: "added",
     title: "Solaris7: the ProtoMechs",
     text: "The players' own ProtoMechs from the old Solaris7 armories are in: the Gorgon Refit, the Orthros, the Cthulhu, the Gnoll and the Campe. Each weighs what its page printed and breaks no rule. Each has a record sheet, which takes it into a Point with your own ProtoMechs, and the editor. The sheet now prints a design's notes, such as who made it, where the Point leaves room. Find them under All fan units.",

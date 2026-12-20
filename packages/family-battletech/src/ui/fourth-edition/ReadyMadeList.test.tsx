@@ -14,6 +14,7 @@ import type { MechRecord } from "../../rules/mech";
 import ReadyMadeList from "./ReadyMadeList";
 import type { ReadyMadeUnit } from "./ReadyMadeList";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
+import { everyDesign, showDesign } from "./every-design";
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -127,7 +128,7 @@ describe("Battledroids' designs", () => {
       "More designs for this edition",
       "Our reconstructions of kit designs",
     ]);
-    const rows = Array.from(view.container.querySelectorAll(".bt-list > li"));
+    const rows = everyDesign(Array.from(view.container.querySelectorAll(".bt-list > li")));
     expect(rows).toHaveLength(10 + 13 + 2);
     const reconstructed = rows.filter((item) => item.textContent?.includes("our reconstruction: not printed"));
     expect(reconstructed.map((item) => item.querySelector("strong")?.textContent)).toEqual(["TDR-5S Thunderbolt", "BLR-1G Battlemaster"]);
@@ -184,7 +185,7 @@ describe("the designs of BattleTechnology magazine", () => {
     const add = vi.fn<(made: ReadyMadeUnit) => void>();
     // The Manual (1987) has no list of its own: the magazine's 1987 designs (two 'Mechs and the Devastator, the only vehicle it can build) are all it shows, under their own heading.
     const manual = render(<ReadyMadeList ruleset={rulesetOf("manual-1987")} editionId="manual-1987" catalog={catalog} onAdd={add} />);
-    const rows = within(manual.container).getAllByRole("listitem");
+    const rows = everyDesign(within(manual.container).getAllByRole("listitem"));
     // The magazine's three designs and the team's four Manual-supported sample modes (Ravelin and Moat).
     expect(rows).toHaveLength(7);
     expect(rows.filter((item) => item.textContent?.includes("OFFICIAL") && !item.textContent.includes("not OFFICIAL"))).toHaveLength(3);
@@ -199,9 +200,11 @@ describe("the designs of BattleTechnology magazine", () => {
     // The two current editions also offer Pleiades Mechworks' 47 units, Sampson Mechanized Industries' 30 (the Archaeology-TRO) and the Salvage Rights Archive Team's 15 Classic samples, Fan-made and never OFFICIAL.
     const TEAM_CLASSIC = TEAM_SAMPLES.filter((spec) => spec.family !== "aero").length;
     expect(TEAM_CLASSIC).toBe(18);
-    expect(within(current.container).getAllByRole("listitem")).toHaveLength(OFFERED_TW + 47 + 30 + TEAM_CLASSIC);
-    expect(within(current.container).getAllByText(/Licensed non-canon here, not OFFICIAL/)).toHaveLength(OFFERED_TW);
-    expect(within(current.container).getAllByText(/Fan-made, not OFFICIAL/)).toHaveLength(47 + 30 + TEAM_CLASSIC);
+    const everyRow = everyDesign(within(current.container).getAllByRole("listitem"));
+    expect(everyRow).toHaveLength(OFFERED_TW + 47 + 30 + TEAM_CLASSIC);
+    expect(everyRow.filter((row) => /Licensed non-canon here, not OFFICIAL/.test(row.textContent))).toHaveLength(OFFERED_TW);
+    expect(everyRow.filter((row) => /Fan-made, not OFFICIAL/.test(row.textContent))).toHaveLength(47 + 30 + TEAM_CLASSIC);
+    for (const name of ["Add FLC-4N Falcon", "Add Viking", "Add Thagomizer 2"]) showDesign(current.container, name);
     await user.click(within(current.container).getByRole("button", { name: "Add FLC-4N Falcon" }));
     const falcon = add.mock.calls[0]?.[0] as MechRecord | undefined;
     expect([falcon?.editionId, falcon?.rulesLevel, falcon?.official]).toEqual(["total-warfare", "licensed-noncanon", undefined]);
@@ -213,6 +216,28 @@ describe("the designs of BattleTechnology magazine", () => {
     await user.click(within(current.container).getByRole("button", { name: "Add Thagomizer 2" }));
     const thagomizer = add.mock.calls[2]?.[0] as MechRecord | undefined;
     expect([thagomizer?.editionId, thagomizer?.rulesLevel, thagomizer?.official, thagomizer?.source?.kind === "book" ? thagomizer.source.cite.page : undefined]).toEqual(["total-warfare", "fan-made", undefined, 1]);
-    expect(within(current.container).getAllByText(/Pleiades Mechworks \(u\/PleiadesMechworks\)/)).toHaveLength(47);
+    expect(everyRow.filter((row) => /Pleiades Mechworks \(u\/PleiadesMechworks\)/.test(row.textContent))).toHaveLength(47);
+  });
+});
+
+describe("the list's chassis entries", () => {
+  it("lists one chassis of one kind and tonnage once, with a chooser of its models, and takes the model chosen", async () => {
+    const user = userEvent.setup();
+    const add = vi.fn<(made: ReadyMadeUnit) => void>();
+    const view = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />);
+    const chooser = within(view.container).getByRole("combobox", { name: "Titan model" });
+    expect(within(chooser).getAllByRole("option").map((option) => option.textContent)).toEqual(["TI-1A", "TIA-1D", "TIA-2D"]);
+    const entry = chooser.closest("li");
+    if (entry === null) throw new Error("no entry");
+    expect(within(entry).getAllByRole("button", { name: /^Add / })).toHaveLength(1);
+    await user.selectOptions(chooser, "TIA-2D");
+    await user.click(within(entry).getByRole("button", { name: /^Add .*TIA-2D/ }));
+    const made = add.mock.calls[0]?.[0] as MechRecord | undefined;
+    expect([made?.name.chassis, made?.name.model, made?.tons]).toEqual(["Titan", "TIA-2D", 100]);
+    // A sample's two modes are one design of two kinds of unit (a 'Mech and a vehicle of 30 tons): two entries, not one.
+    view.unmount();
+    const modes = render(<ReadyMadeList ruleset={rulesetOf("compendium-1990")} editionId="compendium-1990" catalog={catalog} onAdd={add} />);
+    expect(within(modes.container).queryByRole("combobox", { name: "Ravelin model" })).toBeNull();
+    expect(within(modes.container).getAllByRole("button", { name: /^Add .*Ravelin/ })).toHaveLength(2);
   });
 });

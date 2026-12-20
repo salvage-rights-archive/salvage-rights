@@ -2,6 +2,10 @@
 // Revised's two), a design taken into Your AeroTech units as OFFICIAL with its page, and its record sheet opened; the home scanned with axe at 320 px.
 import AxeBuilder from "@axe-core/playwright";
 import { DEV, expect, expectPage, test } from "./fixtures";
+import type { Locator } from "@playwright/test";
+
+/** The designs a list holds: a chassis entry (ui/fan-tro/chassis-groups.ts) stands for each model in its chooser. */
+const designsIn = (rows: Locator) => rows.evaluateAll((items) => items.reduce((n, li) => n + (li.querySelector(":scope > .ft-model select")?.querySelectorAll("option").length ?? 1), 0));
 
 const HOME = `${DEV}/battletech/aerotech/home`;
 
@@ -11,18 +15,18 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   // The current rules, chosen at first, list the magazine's six and Sampson Mechanized Industries' eight (four fighters and four large craft; Fan-made, the Archaeology-TRO).
-  await expect(page.locator(".bt-ready").getByRole("listitem")).toHaveCount(14);
-  await expect(page.locator(".bt-ready").getByRole("listitem").filter({ hasText: "Fan-made, not OFFICIAL" })).toHaveCount(8);
+  await expect.poll(() => designsIn(page.locator(".bt-ready").getByRole("listitem"))).toBe(14);
+  await expect.poll(() => designsIn(page.locator(".bt-ready").getByRole("listitem").filter({ hasText: "Fan-made, not OFFICIAL" }))).toBe(8);
 
   const form = page.getByRole("form", { name: "Build a new unit" });
   await form.getByLabel("Edition").selectOption("aerotech-1986");
   const ready = page.locator(".bt-ready");
   await expectPage(ready.getByRole("heading", { level: 3, name: /ready-made units/ })).toBeVisible();
   // Ten designs under two headings, each OFFICIAL with its page; the Sabre says what the print had wrong (a correction).
-  await expect(ready.getByRole("listitem")).toHaveCount(10);
-  await expect(ready.getByRole("listitem").filter({ hasNotText: "OFFICIAL" })).toHaveCount(0);
-  await expect(ready.getByRole("region", { name: "Fighters" }).getByRole("listitem")).toHaveCount(7);
-  await expect(ready.getByRole("region", { name: "DropShips" }).getByRole("listitem")).toHaveCount(3);
+  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(10);
+  await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasNotText: "OFFICIAL" }))).toBe(0);
+  await expect.poll(() => designsIn(ready.getByRole("region", { name: "Fighters" }).getByRole("listitem"))).toBe(7);
+  await expect.poll(() => designsIn(ready.getByRole("region", { name: "DropShips" }).getByRole("listitem"))).toBe(3);
   await expect(ready.getByRole("listitem").filter({ hasText: "Sabre, p. 34, OFFICIAL" })).toContainText("Corrected from the original print");
   const axe = await new AxeBuilder({ page }).analyze();
   expect(axe.violations).toEqual([]);
@@ -39,8 +43,8 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await form.getByLabel("Edition").selectOption("aerotech2-revised");
-  await expect(ready.getByRole("listitem")).toHaveCount(16);
-  await expect(ready.getByRole("listitem").filter({ hasText: "Fan-made, not OFFICIAL" })).toHaveCount(8);
+  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(16);
+  await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasText: "Fan-made, not OFFICIAL" }))).toBe(8);
   await expect(ready.getByRole("button", { name: "Add Eagle" })).toHaveCount(0);
   await ready.getByRole("button", { name: "Add EST-R3 Eisensturm" }).click();
   await expect(page.getByRole("status")).toHaveText("Added Eisensturm EST-R3 to your AeroTech units.");
@@ -52,9 +56,11 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await form.getByLabel("Edition").selectOption("aerotech2");
-  await expect(ready.getByRole("listitem")).toHaveCount(72);
-  await expect(ready.getByRole("region", { name: "Record Sheets, from TRO 3025: Fighters" }).getByRole("listitem")).toHaveCount(38);
+  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(72);
+  await expect.poll(() => designsIn(ready.getByRole("region", { name: "Record Sheets, from TRO 3025: Fighters" }).getByRole("listitem"))).toBe(38);
   await expect(ready.getByRole("listitem").filter({ hasText: "SYD Z1 Seydlitz, p. 18, OFFICIAL" })).toBeVisible();
+  // The Transit is a chassis entry: its TR-11 is chosen first.
+  await ready.locator("select:has(option:text-is(\"TR-11\"))").selectOption({ label: "TR-11" });
   await expect(ready.getByRole("listitem").filter({ hasText: "TR-11 Transit" })).toContainText("Kept as printed");
   await ready.getByRole("button", { name: "Add SYD Z1 Seydlitz" }).click();
   await expect(page.getByRole("status")).toHaveText("Added Seydlitz SYD Z1 to your AeroTech units.");
@@ -66,9 +72,9 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await expect(form.getByLabel("Edition")).toHaveValue("tw-tm-so");
-  await expect(ready.getByRole("listitem")).toHaveCount(14);
-  await expect(ready.getByRole("listitem").filter({ hasText: "Licensed non-canon here, not OFFICIAL" })).toHaveCount(6);
-  await expect(ready.getByRole("listitem").filter({ hasText: /^OFFICIAL/ })).toHaveCount(0);
+  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(14);
+  await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasText: "Licensed non-canon here, not OFFICIAL" }))).toBe(6);
+  await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasText: /^OFFICIAL/ }))).toBe(0);
   await ready.getByRole("button", { name: /^Add CBR-6S/ }).click();
   await expect(page.getByRole("status")).toContainText("Added");
   const editorLink = page.getByRole("link", { name: /^Open .*Cerberus/ });

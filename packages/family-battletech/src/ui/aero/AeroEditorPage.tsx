@@ -32,7 +32,7 @@ import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import AeroBoundary from "./AeroBoundary";
 import AeroOfficialPanel, { AeroOfficialBadge } from "./AeroOfficial";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadText } from "../storage";
-import { CraftPanel, WeaponsPanel, arcDomId, mountDomId } from "./AeroArcs";
+import { CraftPanel, WeaponsPanel, arcDomId, mountTarget } from "./AeroArcs";
 import AeroFindings from "./AeroFindings";
 import AeroBvPanel from "./AeroBvPanel";
 import { BaseFigures, FIGHTER_COMPARE, FighterPodSpace, fighterCompareNote } from "./FighterPodSpace";
@@ -141,7 +141,7 @@ export function targetFor(where: AeroFinding["where"], record: AeroRecord): stri
     if (field.startsWith("armor.points")) return fieldId(`bs-armor-${field.slice("armor.points.".length) || (record.bs.kind === "station" ? "each" : "value")}`);
     return undefined;
   }
-  if (where.mountId !== undefined && record.mounts.some((m) => m.id === where.mountId)) return mountDomId(where.mountId);
+  if (where.mountId !== undefined && record.mounts.some((m) => m.id === where.mountId)) return mountTarget(record, where.mountId);
   if (where.arc !== undefined && (locationsOf(record).arcs.includes(where.arc) || record.mounts.some((m) => m.arc === where.arc))) return arcDomId(where.arc);
   const built = fighterKind(record) !== undefined || vesselGroup(record) !== undefined;
   const field = where.field;

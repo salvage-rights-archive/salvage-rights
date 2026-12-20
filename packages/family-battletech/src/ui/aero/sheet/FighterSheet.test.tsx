@@ -241,4 +241,40 @@ describe("The fighter record sheets", () => {
       cleanup();
     }
   });
+  it("prints the unit's note (its designer and source) in a NOTES box on every sheet, inside the box and clear of every other block", () => {
+    const note = "Designed by Lonely Coyote. From the Solaris7 armory. Built under AeroTech 2, Revised. Source: https://web.archive.org/web/20040101000000/http://www.solaris7.com/TRO/Fighters/ShowFighter.asp?ID=12345";
+    for (const profile of SHEET_PROFILES.filter((one) => one.layout !== "vessel")) {
+      const record = fighterFor(profile);
+      const { svg } = drawn({ ...record, notes: { notes: note } }, profile);
+      const text = svg.querySelector<SVGTextElement>("[data-testid='sheet-note']");
+      if (!text) throw new Error(`no note on ${profile.id}`);
+      expect(text.textContent, profile.id).toContain("Designed by Lonely Coyote.");
+      expect(text.textContent.replace(/\s+/g, ""), profile.id).toContain("ShowFighter.asp?ID=12345");
+      const frame = text.parentElement?.querySelector("rect");
+      if (!frame) throw new Error("no frame");
+      const box = { x: Number(frame.getAttribute("x")), y: Number(frame.getAttribute("y")), w: Number(frame.getAttribute("width")), h: Number(frame.getAttribute("height")) };
+      const size = Number(text.getAttribute("font-size"));
+      const lines = [...text.querySelectorAll("tspan")];
+      // Every line inside the box, by the sheet's own width estimate, the web address broken rather than running out of it.
+      for (const line of lines) expect(line.textContent.length * size * 0.55, `${profile.id}: ${line.textContent}`).toBeLessThanOrEqual(box.w - 60);
+      expect(Number(text.getAttribute("y")) + (lines.length - 1) * size * 1.2, profile.id).toBeLessThanOrEqual(box.y + box.h - 20);
+      // No other frame (tab included) reaches into it, beyond the width of a frame line (4).
+      for (const other of svg.querySelectorAll("rect[rx='20']")) {
+        if (other === frame) continue;
+        const o = { x: Number(other.getAttribute("x")), y: Number(other.getAttribute("y")) - 22, w: Number(other.getAttribute("width")), h: Number(other.getAttribute("height")) + 22 };
+        const apart = o.x + o.w <= box.x || box.x + box.w <= o.x || o.y + o.h <= box.y + 4 || box.y + box.h <= o.y + 4;
+        expect(apart, `${profile.id}: ${JSON.stringify(o)}`).toBe(true);
+      }
+      cleanup();
+    }
+  });
+
+  it("prints no note where the unit has none, and keeps the current sheet's empty NOTES box", () => {
+    for (const profile of SHEET_PROFILES.filter((one) => one.layout !== "vessel")) {
+      const { svg, lines } = drawn(fighterFor(profile), profile);
+      expect(svg.querySelector("[data-testid='sheet-note']"), profile.id).toBeNull();
+      expect(lines.includes("NOTES"), profile.id).toBe(profile.layout === "current");
+      cleanup();
+    }
+  });
 });

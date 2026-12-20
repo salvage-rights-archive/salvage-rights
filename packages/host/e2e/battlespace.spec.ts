@@ -2,6 +2,10 @@
 // AeroTech units as OFFICIAL with its Sourcebook page, and its record sheet and editor are opened; the list and the sheet are scanned with axe at 320 px.
 import AxeBuilder from "@axe-core/playwright";
 import { DEV, expect, expectPage, test } from "./fixtures";
+import type { Locator } from "@playwright/test";
+
+/** The designs a list holds: a chassis entry (ui/fan-tro/chassis-groups.ts) stands for each model in its chooser. */
+const designsIn = (rows: Locator) => rows.evaluateAll((items) => items.reduce((n, li) => n + (li.querySelector(":scope > .ft-model select")?.querySelectorAll("option").length ?? 1), 0));
 
 const HOME = `${DEV}/battletech/aerotech/home`;
 
@@ -17,10 +21,10 @@ test("BattleSpace lists its printed designs; a DropShip is added, its sheet and 
   await expectPage(ready.getByRole("heading", { level: 3, name: /ready-made units/ })).toBeVisible();
   // The 95 printed designs, and the 8 Sampson craft from the Archaeology-TRO: fan work goes to every edition, and
   // BattleSpace has no rules levels to hold it back. Each says which it is.
-  await expect(ready.getByRole("listitem")).toHaveCount(103);
-  await expect(ready.getByRole("listitem").filter({ hasText: "Fan-made, not OFFICIAL" })).toHaveCount(8);
-  await expect(ready.getByRole("listitem").filter({ hasNotText: "OFFICIAL" })).toHaveCount(0);
-  await expect(ready.getByRole("region", { name: "DropShips" }).getByRole("listitem")).toHaveCount(24);
+  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(103);
+  await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasText: "Fan-made, not OFFICIAL" }))).toBe(8);
+  await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasNotText: "OFFICIAL" }))).toBe(0);
+  await expect.poll(() => designsIn(ready.getByRole("region", { name: "DropShips" }).getByRole("listitem"))).toBe(24);
   await expect(ready.getByRole("listitem").filter({ hasText: "Fury, p. 42, OFFICIAL" })).toBeVisible();
   await expect(ready.getByRole("listitem").filter({ hasText: "Lorelei" })).toContainText("OFFICIAL");
   const axe = await new AxeBuilder({ page }).analyze();

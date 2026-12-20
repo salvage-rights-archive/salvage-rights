@@ -176,7 +176,13 @@ describe("the editor on a chassis", () => {
     openEditor("sabutai");
     await screen.findAllByRole("tab");
     expect(await screen.findByText("Fixed in the base")).toBeTruthy();
-    expect(screen.getAllByRole("button", { name: /^Remove / }).length).toBe(10);
+    // Equal pods share a row (with their count); every pod row has a Remove button, the base's fixed row none.
+    const rows = [...screen.getByRole("region", { name: "Weapons and equipment by arc" }).querySelectorAll("li.bt-row")];
+    const fixed = rows.filter((row) => row.textContent.includes("Fixed in the base"));
+    expect(fixed).toHaveLength(1);
+    for (const row of fixed) expect(within(row as HTMLElement).queryByRole("button", { name: /^Remove / })).toBeNull();
+    for (const row of rows.filter((one) => !fixed.includes(one))) expect(within(row as HTMLElement).getByRole("button", { name: /^Remove / })).toBeTruthy();
+    expect(rows.length).toBeGreaterThan(1);
   });
 
   it("compares the configurations by Battle Value, cost, pod tons, heat and the items in each arc", async () => {

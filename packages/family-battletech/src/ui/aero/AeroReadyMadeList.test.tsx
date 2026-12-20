@@ -11,6 +11,7 @@ import AeroHomePage from "./AeroHomePage";
 import AeroReadyMadeList from "./AeroReadyMadeList";
 import { AERO_HOME } from "./routes";
 import { openAeroStorage } from "./storage";
+import { everyDesign } from "../fourth-edition/every-design";
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -42,7 +43,7 @@ describe("the AeroTech printed designs, as the list shows them", () => {
   it("offers each edition its own designs and the editions with none no list", () => {
     const at2 = render(<AeroReadyMadeList editionId="aerotech2" catalog={catalog} onAdd={() => undefined} />);
     // The book's own worked fighter, then the Record Sheets' designs under headings that name the readout they came from, then Sampson Mechanized Industries' eight (Fan-made).
-    const rows = within(at2.container).getAllByRole("listitem").map((row) => row.textContent);
+    const rows = everyDesign(within(at2.container).getAllByRole("listitem")).map((row) => row.textContent);
     expect(rows).toHaveLength(72);
     expect(rows.filter((row) => row?.includes("Fan-made, not OFFICIAL"))).toHaveLength(8);
     expect(rows[0]).toContain("EST-R3 Eisensturm, p. 49, OFFICIAL");
@@ -59,7 +60,7 @@ describe("the AeroTech printed designs, as the list shows them", () => {
   it("lists BattleTechnology's designs OFFICIAL in the FASA-era editions and Licensed non-canon, not OFFICIAL, in the later ones, with the slips said in words", () => {
     const rowsOf = (edition: string) => {
       const view = render(<AeroReadyMadeList editionId={edition} catalog={catalog} onAdd={() => undefined} />);
-      const rows = within(view.container).getAllByRole("listitem").map((row) => row.textContent ?? "");
+      const rows = everyDesign(within(view.container).getAllByRole("listitem")).map((row) => row.textContent ?? "");
       cleanup();
       return rows;
     };
@@ -122,6 +123,7 @@ describe("the AeroTech home", () => {
     await user.click(screen.getByRole("button", { name: "Build a unit under Total Warfare / TechManual / Strategic Operations" }));
     await waitFor(() => { expect(screen.queryByRole("button", { name: "Add Mjolnir" })).toBeNull(); });
     // The magazine's six and Sampson Mechanized Industries' eight (four fighters and four large craft), Fan-made.
-    expect(screen.getAllByRole("button", { name: /^Add / })).toHaveLength(14);
+    const shown = (await screen.findByRole("heading", { name: "Ready-made units" })).closest("div");
+    expect(everyDesign([...(shown?.querySelectorAll("li") ?? [])]).filter((row) => row.querySelector("button")?.textContent.startsWith("Add "))).toHaveLength(14);
   });
 });

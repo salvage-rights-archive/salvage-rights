@@ -11,7 +11,7 @@ import { aeroSystemOffered } from "../../rules/aero-checks";
 import { fighterLinkOf } from "../../rules/aero-omni";
 import { tidy } from "../../rules/walk";
 import AeroPicker from "./AeroPicker";
-import { mountFor, strayArcs } from "./edit";
+import { freshMountId, mountFor, strayArcs } from "./edit";
 import type { AeroOnEdit } from "./edit";
 import { NumberField, SelectField, TextField } from "./fields";
 
@@ -19,6 +19,29 @@ const num = (n: number): string => String(tidy(n));
 const plural = (n: number, word: string) => `${num(n)} ${word}${n === 1 ? "" : "s"}`;
 export const arcDomId = (arc: string): string => `arc-${arc}`;
 export const mountDomId = (id: string): string => `mount-${id}`;
+
+/** What makes two items one row: everything but their ids (the item, its arc, bay, aft fire, size, pod and quirks). */
+const sameness = (mount: AeroMount): string => JSON.stringify({ ...mount, id: undefined });
+
+/** The items of an arc as rows: equal items share one row with their count, in the order the first of each stands, so a Langston's dozens of
+ * equal guns are one row and not dozens. */
+export function mountGroups(mounts: readonly AeroMount[]): [AeroMount, ...AeroMount[]][] {
+  const groups = new Map<string, [AeroMount, ...AeroMount[]]>();
+  for (const mount of mounts) {
+    const key = sameness(mount);
+    const held = groups.get(key);
+    if (held === undefined) groups.set(key, [mount]);
+    else held.push(mount);
+  }
+  return [...groups.values()];
+}
+
+/** The element a finding about one item jumps to: the row its group shares, named by the group's first item. */
+export function mountTarget(record: AeroRecord, mountId: string): string {
+  const mount = record.mounts.find((m) => m.id === mountId);
+  const group = mount === undefined ? undefined : mountGroups(record.mounts.filter((m) => m.arc === mount.arc)).find((one) => one.some((m) => m.id === mountId));
+  return mountDomId(group?.[0].id ?? mountId);
+}
 
 /** The figures an arc shows under its name; empty where the edition prints no limit for it. */
 function arcSummary(record: AeroRecord, arc: string, catalog: Catalog): string {
@@ -32,7 +55,10 @@ function arcSummary(record: AeroRecord, arc: string, catalog: Catalog): string {
   return "";
 }
 
-function MountRow({ record, mount, arcs, onEdit, fixed = false }: { record: AeroRecord; mount: AeroMount; arcs: string[]; onEdit: AeroOnEdit; fixed?: boolean }) {
+function MountRow({ record, group, arcs, onEdit, fixed = false }: { record: AeroRecord; group: [AeroMount, ...AeroMount[]]; arcs: string[]; onEdit: AeroOnEdit; fixed?: boolean }) {
+  const mount = group[0];
+  const count = group.length;
+  const ids = new Set(group.map((m) => m.id));
   const locations = locationsOf(record);
   // Seen from a configuration of an OmniFighter, the base's items are shown and kept: they are changed on the base.
   if (fixed) {
@@ -40,7 +66,7 @@ function MountRow({ record, mount, arcs, onEdit, fixed = false }: { record: Aero
       <li className="bt-row">
         <span className="bt-row__text">
           <strong id={mountDomId(mount.id)} tabIndex={-1}>
-            {mount.name || "Item"}
+            {count > 1 ? `${String(count)} \u00d7 ${mount.name || "Item"}` : mount.name || "Item"}
           </strong>
           <span className="bt-row__credit">Fixed in the base</span>
         </span>
@@ -51,10 +77,10 @@ function MountRow({ record, mount, arcs, onEdit, fixed = false }: { record: Aero
   const ammunition = !drones && (mount.amount !== undefined || (mount.equipmentId ?? "").startsWith("ammo-"));
   const craft = vesselGroup(record) !== undefined && (figureOf(CRAFT_FIGURES.bayLimit, record.editionId) !== undefined || figureOf(CAPITAL_FIGURES.bayLimit, record.editionId) !== undefined);
   const wing = mount.arc === "LW" || mount.arc === "RW";
+  // A change to the row is made to every item it stands for.
   const edit = (change: (m: AeroMount) => void, field?: string) => {
     onEdit((d) => {
-      const m = d.mounts.find((each) => each.id === mount.id);
-      if (m) change(m);
+      for (const m of d.mounts) if (ids.has(m.id)) change(m);
     }, field);
   };
   const label = mount.name || "Item";
@@ -62,10 +88,32 @@ function MountRow({ record, mount, arcs, onEdit, fixed = false }: { record: Aero
     <li className="bt-row">
       <span className="bt-row__text">
         <strong id={mountDomId(mount.id)} tabIndex={-1}>
-          {label}
+          {count > 1 ? `${String(count)} \u00d7 ${label}` : label}
         </strong>
       </span>
       <div className="bt-grid">
+        {count > 1 && (
+          <NumberField
+            id={`mount-${mount.id}-count`}
+            label={`${label}: how many`}
+            value={count}
+            min={1}
+            hint="A change on this row is made to all of them."
+            onValid={(v) => {
+              const want = Math.max(1, Math.round(v ?? count));
+              onEdit((d) => {
+                if (want < count) {
+                  const gone = new Set(group.slice(want).map((m) => m.id));
+                  d.mounts = d.mounts.filter((m) => !gone.has(m.id));
+                  return;
+                }
+                // Copies go after the row's last item, one at a time, so each gets an id no item holds yet.
+                const at = d.mounts.findIndex((m) => m.id === group[count - 1]?.id);
+                for (let i = 0; i < want - count; i += 1) d.mounts.splice(at + 1 + i, 0, { ...structuredClone(mount), id: freshMountId(d) });
+              }, `${mount.id}-count`);
+            }}
+          />
+        )}
         <SelectField
           id={`mount-${mount.id}-arc`}
           label={`${label}: arc`}
@@ -136,7 +184,9 @@ function MountRow({ record, mount, arcs, onEdit, fixed = false }: { record: Aero
           className="bt-button bt-button--secondary"
           aria-label={`Remove ${label}`}
           onClick={() => {
-            onEdit((d) => void (d.mounts = d.mounts.filter((each) => each.id !== mount.id)));
+            // One at a time: the row's last item goes, so the row and its first item stay while any are left.
+            const last = group[count - 1]?.id;
+            onEdit((d) => void (d.mounts = d.mounts.filter((each) => each.id !== last)));
           }}
         >
           Remove
@@ -184,8 +234,8 @@ export function WeaponsPanel({ record, catalog, onEdit }: { record: AeroRecord; 
             {stray.includes(arc) && <p className="bt-hint">This edition does not give the unit this arc. Move the items to one it does.</p>}
             {mounts.length > 0 && (
               <ul className="bt-list">
-                {mounts.map((mount) => (
-                  <MountRow key={mount.id} record={record} mount={mount} arcs={arcs} onEdit={onEdit} fixed={fixedIds.has(mount.id)} />
+                {mountGroups(mounts).map((group) => (
+                  <MountRow key={group[0].id} record={record} group={group} arcs={arcs} onEdit={onEdit} fixed={fixedIds.has(group[0].id)} />
                 ))}
               </ul>
             )}

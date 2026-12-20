@@ -70,6 +70,8 @@ export interface FighterFacts {
    * "at least" never goes on paper. */
   bv: string;
   cost: string;
+  /** The unit's own note: for a design from an archive, its designer and its source. */
+  notes: string;
   /** A conventional fighter built with VSTOL equipment: its box on the sheet is ticked. */
   vstol?: boolean;
   /** Set on a configuration or the base of an OmniFighter chassis (TechManual p. 181; AeroTech 2 p. 46; AeroTech 2: Revised p. 64). */
@@ -212,6 +214,7 @@ export function fighterFacts(record: AeroRecord, catalog: Catalog, profile: Shee
     official: { ...mark, line: mark.badge === "OFFICIAL" ? `OFFICIAL: ${mark.detail}` : mark.badge },
     bv: bv && bv.unvalued.length === 0 ? whole(bv.total) : "",
     cost: cost && cost.unpriced.length === 0 ? whole(cost.total) : "",
+    notes: record.notes["notes"]?.trim() ?? "",
     ...(vstolTons(record) > 0 ? { vstol: true } : {}),
     ...(omni === undefined ? {} : { omni }),
     ...(podSpace === undefined ? {} : { podSpace }),
