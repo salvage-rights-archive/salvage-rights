@@ -5,7 +5,7 @@ import type { Wiring, WiringState } from "../../data/fan-tro-wiring";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
 import type { ArmoryRow, ArmoryType } from "../../data/solaris7-armories";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
-import { SOLARIS7_BUILT } from "../../data/solaris7-units";
+import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import { SOLARIS7_HOME } from "./archaeology";
 import { wiringWords } from "./WiringMark";
 
@@ -25,24 +25,28 @@ export const armoryTypes = (row: ArmoryRow): [ArmoryType, number][] =>
 
 /** How many of the list's designs are in each game, and how many more are built that the saved list does not have. */
 const armoryBuilt = (row: ArmoryRow) => SOLARIS7_BUILT[row[0]] ?? ([0, 0, 0] as const);
+const GROUND = new Set([...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES].flatMap((row) => row[5]));
+const AEROSPACE = new Set(SOLARIS7_FIGHTERS.flatMap((row) => row[5]));
+/** The game or games an armory's designs are built in: fighters in AeroTech, the rest in Classic. */
+const builtIn = (key: string): string => (!AEROSPACE.has(key) ? "Classic" : GROUND.has(key) ? "Classic and AeroTech" : "AeroTech");
 /** In a game only when every design of the list is. */
 export const armoryWiring = (row: ArmoryRow): Wiring => {
   const [classic, alphaStrike] = armoryBuilt(row);
   return [
-    { game: "Classic", wired: classic >= armoryCount(row) },
+    { game: AEROSPACE.has(row[0]) && !GROUND.has(row[0]) ? "AeroTech" : "Classic", wired: classic >= armoryCount(row) },
     { game: "Alpha Strike", wired: alphaStrike >= armoryCount(row) },
   ];
 };
 /** Green when every design is in every game, yellow when some are, orange when none is. */
 export const armoryState = (row: ArmoryRow): WiringState => (armoryBuilt(row).every((count) => count === 0) ? "none" : wiringState(armoryWiring(row)) === "all" ? "all" : "some");
 export const armoriesState = (rows: readonly ArmoryRow[] = SOLARIS7_ARMORIES): WiringState => familyState(rows.map(armoryState));
-/** "Classic: 12 of 45 designs. Alpha Strike: 11 of 45 designs." */
+/** "Classic: 12 of 45 designs. Alpha Strike: 11 of 45 designs." Fighters are in AeroTech, so an armory with both says so. */
 export const armoryWords = (row: ArmoryRow): string => {
   const total = `${String(armoryCount(row))} ${armoryCount(row) === 1 ? "design" : "designs"}`;
   const [classic, alphaStrike, unlisted] = armoryBuilt(row);
   if (armoryState(row) === "none") return wiringWords(armoryWiring(row));
   const more = unlisted === 0 ? "" : ` Also built: ${String(unlisted)} that the saved list does not have.`;
-  return `Classic: ${String(classic)} of ${total}. Alpha Strike: ${String(alphaStrike)} of ${total}.${more}`;
+  return `${builtIn(row[0])}: ${String(classic)} of ${total}. Alpha Strike: ${String(alphaStrike)} of ${total}.${more}`;
 };
 
 export const armoryMeta = (row: ArmoryRow): string => {
@@ -65,7 +69,7 @@ export function armoryTotals(rows: readonly ArmoryRow[] = SOLARIS7_ARMORIES) {
 }
 
 export const ARMORY_BLURB =
-  "These are the lists of designs players kept in their own armories on the old site. Some are variants of official units. The 'Mechs and vehicles whose archived page or builder file tells the whole design, and weigh what they should, are built: an armory's page lists them.";
+  "These are the lists of designs players kept in their own armories on the old site. Some are variants of official units. The 'Mechs, vehicles and fighters whose archived page or builder file tells the whole design, and weigh what they should, are built: an armory's page lists them.";
 
 export const armoryTotalLine = (totals: ReturnType<typeof armoryTotals>): string =>
   `${String(totals.armories)} armories. ${totals.designs.toLocaleString("en-US")} designs: ${totals.byType.map(([type, n]) => `${type} ${n.toLocaleString("en-US")}`).join(", ")}.`;

@@ -229,8 +229,8 @@ const layer = (figures: AeroWeaponFigures, row: AeroWeaponRow | undefined): Aero
 };
 
 /** The equipment that is no weapon that the two AeroTech 2 books list for a fighter: CASE (Aerospace Equipment Table, AeroTech 2 p. 47 and Revised p. 65: .5 ton a class of ammunition for the Inner Sphere, built in
- * for the Clans and so no catalog row to offer). The table's Targeting Computer ("See p. 148, BMR", the errata adds it to AeroTech 2) has no aerospace row in the catalog yet and is not offered. */
-export const AT2_OTHER_OFFERED: string[] = ["case-is"];
+ * for the Clans and so no catalog row to offer) and the Targeting Computer ("See p. 148, BMR", the errata adds it to AeroTech 2). */
+export const AT2_OTHER_OFFERED: string[] = ["case-is", "targeting-computer-is", "targeting-computer-clan"];
 
 /** Whether an edition's books list the item, which is no weapon, for a unit (the current edition offers the catalog's own; this is for the older AeroTech books): the AeroTech 2 books' own list, and
  * what BattleTechnology prints, which the AeroTech editions of the FASA years printed in or after the issue's year take as canon (owner ruling 2026-12-11). Later books hide it, and keep it on a unit that holds it. */

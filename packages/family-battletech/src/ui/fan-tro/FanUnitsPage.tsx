@@ -16,6 +16,7 @@ const TYPES: readonly (readonly [type: string, heading: string])[] = [
   ["Battle armor", "Battle armor"],
   ["Transforming unit", "Transforming units"],
   ["Aerospace fighter", "Aerospace fighters"],
+  ["Conventional fighter", "Conventional fighters"],
   ["Small craft", "Small craft"],
   ["DropShip", "DropShips"],
   ["JumpShip", "JumpShips"],
@@ -39,8 +40,8 @@ export default function FanUnitsPage() {
       <h1>All fan units</h1>
       <p className="ft-lead">
         Every fan-made unit you can open in the app, from every maker in the Fan TROs. Units with the same chassis name,
-        type and tonnage share one entry: choose the model, then open it. A link opens a preview: nothing is saved until
-        you press Save. None of these is OFFICIAL.
+        type and tonnage share one entry: choose the model, then open it. An Omni is one entry too, with its base and every
+        pod layout. A link opens a preview: nothing is saved until you press Save. None of these is OFFICIAL.
       </p>
       <MarkKey />
       <div className="bt-field">

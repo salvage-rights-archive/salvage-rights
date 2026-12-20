@@ -7,6 +7,18 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-19",
+    kind: "added",
+    title: "Solaris7: the fighters, and every Omni in one entry",
+    text: "The aerospace and conventional fighters from the old Solaris7 armories are in: 30 designs, 43 with every configuration. Each has a record sheet, the editor and an Alpha Strike card. One of them is a small craft, the B-1 Lancer. Every Omni is now one entry, in its armory and in All fan units. Choose its base or any of its pod configurations there, and the editor opens the whole chassis. Our notes say where an Omni had to follow the current rules, or where we moved something to make its configurations fit one base.",
+  },
+  {
+    date: "2026-12-19",
+    kind: "patched",
+    title: "AeroTech: the targeting computer has its weight",
+    text: "A targeting computer on a fighter weighed nothing and added nothing to its Battle Value. It now weighs a ton for each 4 tons of direct-fire weapons it links, or each 5 tons for the Clans, and counts in the Battle Value as each book says. The AeroTech 2 books now offer it too. If you saved a fighter with one, open it and look at its weight.",
+  },
+  {
+    date: "2026-12-19",
     kind: "patched",
     title: "Old sites, bays and armories open on demand",
     text: "What we dug out of the old fan sites no longer comes with the app. An armory, a sheet, an author's bay or a site is fetched when you open it, so the app is smaller and quicker to install. When you move on, we ask whether to keep a copy on your device. Keep it, and it also opens offline. Say no, and nothing stays behind. Settings has a Stored copies page that lists what you kept: untick what you no longer want to get the space back, or choose always or never, and we stop asking.",

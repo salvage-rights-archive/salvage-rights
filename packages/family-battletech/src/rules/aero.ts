@@ -605,13 +605,21 @@ function mountFacts(mount: AeroMount, record: AeroRecord, catalog?: Catalog): Mo
   return tons === undefined ? undefined : { tons, ammunition: false, energy: row.heavyEnergy === true || (row.kind === "weapon" && groupOf(row).id === "energy") };
 }
 
+/** A targeting computer weighs a ton for each 4 tons (Clan: 5) of the direct-fire weapons on the unit, rounded up (TechManual p. 238; the AeroTech 2 books name BattleTech Master Rules p. 148, which prints the same). */
+const TARGETING_COMPUTER_SHARE: Record<string, number> = { "targeting-computer-is": 4, "targeting-computer-clan": 5 };
+function directFireTons(record: Pick<AeroRecord, "editionId" | "unitType" | "tons"> & Partial<Pick<AeroRecord, "mounts">>, catalog: Catalog): number {
+  return (record.mounts ?? []).reduce((sum, { equipmentId }) => (equipmentId !== null && catalog.byId(equipmentId)?.directFire === true ? sum + (aeroItemTons(equipmentId, record, catalog) ?? 0) : sum), 0);
+}
+
 /** The tons of an item that is not ammunition on this unit: the edition's weapon table, else the catalog row's figure, and for a control system the share of
  * the unit's tonnage its table gives the unit type. Undefined where no figure is known. */
-export function aeroItemTons(id: string, record: Pick<AeroRecord, "editionId" | "unitType" | "tons">, catalog: Catalog, drones?: number): number | undefined {
+export function aeroItemTons(id: string, record: Pick<AeroRecord, "editionId" | "unitType" | "tons"> & Partial<Pick<AeroRecord, "mounts">>, catalog: Catalog, drones?: number): number | undefined {
   const figure = (aeroWeaponFigures(catalog, id, record.editionId) ?? aeroCatalogFigures(catalog, id))?.tons;
   if (figure !== undefined) return figure;
   const formula = catalog.byId(id)?.tons;
   if (formula === "conversion-gear-tons") return Math.ceil(tidy((record.tons * (drones ?? 10)) / 100) * 2) / 2;
+  const share = typeof formula === "string" ? own(TARGETING_COMPUTER_SHARE, formula) : undefined;
+  if (share !== undefined) return Math.ceil(tidy(directFireTons(record, catalog) / share));
   return typeof formula === "string" ? controlSystemTons(formula, record.tons, record.unitType, drones) : undefined;
 }
 

@@ -19,6 +19,7 @@ import { sampsonAeroOf } from "../../rules/sampson-aero";
 import { aeroConversionDraft, convertAero } from "../../rules/as-convert-aero";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleCardOf } from "../../rules/team-samples";
+import { solaris7FighterOf, solaris7FighterRow } from "../../rules/solaris7-fighters";
 import { solaris7MechOf, solaris7UnitOf } from "../../rules/solaris7-units";
 import { solaris7VehicleOf, solaris7VehicleRow } from "../../rules/solaris7-vehicles";
 import { formatDamage, formatMove, formatSpecials, newAsUnit, parseDamage, parseMove, parseSpecials, unitFindings, unitTitle } from "../../rules/as-unit";
@@ -305,6 +306,14 @@ export default function AsUnitPage() {
               const conversion = spec!.family === "vehicle" ? convertClassicVehicle(record as VehicleRecord, catalog) : convertClassicMech(record as MechRecord, catalog);
               setLoaded({ state: "ready", storage, unit: conversionDraft(record, conversion, id, new Date().toISOString()), isNew: true, review: true });
             }
+          } else if (solaris7FighterRow(id) !== undefined) {
+            const catalog = await loadCatalog();
+            const built = await solaris7FighterOf(id, loadDigest);
+            if (!live) return;
+            // The book converts a fighter of the current rules.
+            const record = built === undefined ? undefined : { ...built, editionId: DEFAULT_AERO_EDITION, rulesLevel: "fan-made" as const };
+            if (record === undefined) setLoaded({ state: "missing" });
+            else setLoaded({ state: "ready", storage, unit: aeroConversionDraft(record, convertAero(record, catalog), id, new Date().toISOString()), isNew: true, review: true });
           } else if (solaris7VehicleRow(id) !== undefined) {
             const catalog = await loadCatalog();
             const record = await solaris7VehicleOf(id, catalog, loadDigest);

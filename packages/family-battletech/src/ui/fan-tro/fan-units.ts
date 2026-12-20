@@ -6,11 +6,11 @@ import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesD
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
-import { SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
-import type { Solaris7UnitRow } from "../../data/solaris7-units";
+import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
+import type { Solaris7OmniRow, Solaris7UnitRow } from "../../data/solaris7-units";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
-import { editorHref, sheetHref } from "../aero/routes";
+import { AERO_EDITOR, AERO_SHEET, editorHref, sheetHref } from "../aero/routes";
 import { FAN_TRO_HOME, siteHref } from "./archaeology";
 import { ARMORIES_HOME, armoryHref } from "./armories";
 import { groupByChassis, massText } from "./chassis-groups";
@@ -34,6 +34,10 @@ export interface FanUnit extends ChassisKey {
   /** Its Alpha Strike card, where the app makes a complete one. */
   readonly card?: string;
   readonly wiring: Wiring;
+  /** The Omni it is a configuration or the base of. */
+  readonly omni?: string;
+  /** The bare base of an Omni: no unit to play, so it has no card. */
+  readonly base?: true;
 }
 
 export type PleiadesAnySpec = PleiadesMechSpec | PleiadesVehicleSpec | PleiadesSuitSpec;
@@ -57,6 +61,13 @@ export function pleiadesLinks(spec: PleiadesAnySpec): { editor: string; sheet: s
   return { editor: `${pages.editor}?${query}`, sheet: `${pages.sheet}?${query}`, ...(spec.family === "battlearmor" ? {} : { card: cardHref(id) }) };
 }
 
+const baseLinks = (pages: { readonly editor: string; readonly sheet: string }, omni: string): { editor: string; sheet: string } => {
+  const query = `id=${encodeURIComponent(omni)}&c=base`;
+  return { editor: `${pages.editor}?${query}`, sheet: `${pages.sheet}?${query}` };
+};
+/** Where the base of a Pleiades OmniMech opens. */
+export const pleiadesBaseLinks = (spec: PleiadesMechSpec): { editor: string; sheet: string } => baseLinks(PAGES.mech, pleiadesChassisId(spec));
+
 export const pleiadesKey = (spec: PleiadesAnySpec): ChassisKey => ({
   chassis: spec.chassis,
   type: spec.family === "mech" ? "'Mech" : spec.family === "vehicle" ? "Vehicle" : "Battle armor",
@@ -78,8 +89,25 @@ function pleiadesUnit(spec: PleiadesAnySpec): FanUnit {
     maker: "Pleiades Mechworks",
     about: FAN_TRO_HOME,
     wiring,
+    ...(spec.family === "mech" && spec.omni === true ? { omni: pleiadesChassisId(spec) } : {}),
   };
 }
+
+/** The base of an Omni, from one of its configurations: it opens the same chassis (`c=base`) and is in the game that builds it. */
+function baseUnit(unit: FanUnit, omni: string, model: string, pages: { readonly editor: string; readonly sheet: string }): FanUnit {
+  const { chassis, type, mass, maker, about, by } = unit;
+  const label = `${model} Base`.trim();
+  return { chassis, type, mass, maker, about, ...(by === undefined ? {} : { by }), id: `${omni}:base`, name: `${chassis} ${label}`, model: label, ...baseLinks(pages, omni), wiring: unit.wiring.filter((one) => one.game !== "Alpha Strike"), omni, base: true };
+}
+/** Pleiades's designs, each OmniMech with its base before its configurations. */
+const pleiadesUnits = (): FanUnit[] => {
+  const seen = new Set<string>();
+  return [...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesUnit).flatMap((unit) => {
+    if (unit.omni === undefined || seen.has(unit.omni)) return [unit];
+    seen.add(unit.omni);
+    return [baseUnit(unit, unit.omni, "", PAGES.mech), unit];
+  });
+};
 
 /** A unit with two modes is one unit, of a type of its own whatever each mode is built as. */
 function teamUnit(spec: TeamSampleSpec): FanUnit {
@@ -124,14 +152,18 @@ const sampsonUnit = ({ chassis, type, mass, id, name, model, by, editor, sheet, 
   ],
 });
 
-/** A player's own 'Mech or vehicle from an armory of the old Solaris7 site (rules/solaris7-units.ts, rules/solaris7-vehicles.ts). */
+/** A player's own 'Mech, vehicle or fighter from an armory of the old Solaris7 site (rules/solaris7-units.ts, rules/solaris7-vehicles.ts, rules/solaris7-fighters.ts). */
 export const SOLARIS7_MAKER = "Solaris7 armories";
-function solaris7Unit(family: "mech" | "vehicle", [id, chassis, model, tons, by, armories, card]: Solaris7UnitRow): FanUnit {
+type Solaris7Family = "mech" | "vehicle" | "aero";
+const SOLARIS7_PAGES = { ...PAGES, aero: { editor: AERO_EDITOR, sheet: AERO_SHEET } } as const;
+const SOLARIS7_OMNI_OF = new Map<string, Solaris7OmniRow>(SOLARIS7_OMNIS.flatMap((row) => row[2].map((id) => [id, row] as const)));
+function solaris7Unit(family: Solaris7Family, type: string, [id, chassis, model, tons, by, armories, card]: Solaris7UnitRow): FanUnit {
   const name = `${chassis} ${model}`.trim();
-  const query = `id=${encodeURIComponent(id)}`;
+  const omni = SOLARIS7_OMNI_OF.get(id)?.[0];
+  const query = omni === undefined ? `id=${encodeURIComponent(id)}` : `id=${encodeURIComponent(omni)}&c=${encodeURIComponent(id)}`;
   return {
     chassis,
-    type: family === "mech" ? "'Mech" : "Vehicle",
+    type,
     mass: massText(tons),
     id,
     name,
@@ -139,23 +171,41 @@ function solaris7Unit(family: "mech" | "vehicle", [id, chassis, model, tons, by,
     maker: SOLARIS7_MAKER,
     about: armories[0] === undefined ? ARMORIES_HOME : armoryHref(armories[0]),
     ...(by === "" ? {} : { by }),
-    editor: `${PAGES[family].editor}?${query}`,
-    sheet: `${PAGES[family].sheet}?${query}`,
+    editor: `${SOLARIS7_PAGES[family].editor}?${query}`,
+    sheet: `${SOLARIS7_PAGES[family].sheet}?${query}`,
     ...(card === 1 ? { card: cardHref(id) } : {}),
     wiring: [
-      { game: "Classic", wired: true },
+      { game: family === "aero" ? "AeroTech" : "Classic", wired: true },
       { game: "Alpha Strike", wired: card === 1 },
     ],
+    ...(omni === undefined ? {} : { omni }),
   };
 }
+/** One family's units. An Omni comes whole, at its first unit's place: its base, then every configuration, the Primary first. */
+function solaris7Family(family: Solaris7Family, rows: readonly Solaris7UnitRow[], typeOf: (row: Solaris7UnitRow) => string, wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] {
+  const byId = new Map(rows.map((row) => [row[0], row]));
+  const shown = new Set<string>();
+  return rows.filter(wanted).flatMap((row) => {
+    const omni = SOLARIS7_OMNI_OF.get(row[0]);
+    if (omni === undefined) return [solaris7Unit(family, typeOf(row), row)];
+    if (shown.has(omni[0])) return [];
+    shown.add(omni[0]);
+    const layouts = omni[2].flatMap((id) => {
+      const one = byId.get(id);
+      return one === undefined ? [] : [solaris7Unit(family, typeOf(one), one)];
+    });
+    return [...layouts.slice(0, 1).map((first) => baseUnit(first, omni[0], omni[1], SOLARIS7_PAGES[family])), ...layouts];
+  });
+}
 const solaris7Units = (wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => [
-  ...SOLARIS7_UNITS.filter(wanted).map((row) => solaris7Unit("mech", row)),
-  ...SOLARIS7_VEHICLES.filter(wanted).map((row) => solaris7Unit("vehicle", row)),
+  ...solaris7Family("mech", SOLARIS7_UNITS, () => "'Mech", wanted),
+  ...solaris7Family("vehicle", SOLARIS7_VEHICLES, () => "Vehicle", wanted),
+  ...solaris7Family("aero", SOLARIS7_FIGHTERS, (row) => row[7] ?? "Aerospace fighter", wanted),
 ];
-/** An armory's designs that are built, the 'Mechs first, each in the order of their names. */
+/** An armory's designs that are built, the 'Mechs first, then the vehicles and the fighters, each in the order of their names. */
 export const armoryUnits = (key: string): FanUnit[] => solaris7Units((row) => row[5].includes(key));
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...[...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesUnit), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);
@@ -163,9 +213,13 @@ export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[
 /** What an entry is called: by its chassis where it has more than one model, by the unit's whole name where it has one. */
 export const entryName = (group: ChassisGroup<{ name: string }>): string => (group.models.length > 1 ? group.chassis : group.models[0].name);
 
-/** The chooser's line for a unit: its model, with its maker where the chassis has models of several. */
-export const optionLabel = (unit: FanUnit, group: ChassisGroup<FanUnit>): string =>
-  group.models.some((one) => one.maker !== unit.maker) ? `${unit.model} (${unit.maker})` : unit.model;
+/** The chooser's line for a unit: its model, with its maker where the chassis has models of several, and its designer where two of one maker's share the name. */
+export const optionLabel = (unit: FanUnit, group: ChassisGroup<FanUnit>): string => {
+  const several = group.models.some((one) => one.maker !== unit.maker);
+  const twin = group.models.some((one) => one !== unit && one.maker === unit.maker && one.model === unit.model);
+  const told = [several ? unit.maker : "", twin ? (unit.by ?? "") : ""].filter((text) => text !== "");
+  return told.length === 0 ? unit.model : `${unit.model} (${told.join(", ")})`;
+};
 
 /** What a chassis's choices are called. */
-export const choiceWord = (group: ChassisGroup<FanUnit>): string => (group.type === "Transforming unit" ? "mode" : "model");
+export const choiceWord = (group: ChassisGroup<FanUnit>): string => (group.type === "Transforming unit" ? "mode" : group.models.every((one) => one.omni !== undefined) ? "configuration" : "model");

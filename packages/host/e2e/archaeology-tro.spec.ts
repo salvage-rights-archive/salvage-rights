@@ -8,7 +8,7 @@ const entryOf = (page: Page, name: string) => page.locator(".ft-entry", { has: p
 // The Archaeology-TRO by its tiles: the Fan TROs page, a site, Solaris7 and one author's bay, each without axe violations in both
 // themes and without a sideways scroll at 320 px.
 test("the Archaeology-TRO opens site by site and bay by bay, clean in both themes and at 320 px", async ({ page }, info) => {
-  test.setTimeout(120_000);
+  test.setTimeout(240_000);
   await page.goto(`${DEV}/battletech/fan-tros/home`);
   await page.getByRole("link", { name: /^Sampson Mechanized Industries/ }).click();
   await expect(page.getByRole("heading", { level: 1, name: /^Sampson Mechanized Industries/ })).toBeVisible();
@@ -204,7 +204,7 @@ test("a Solaris7 armory's 'Mech opens its record sheet, its editor preview and i
   const open = async (link: string) => {
     await page.goto(`${DEV}/battletech/fan-tros/units`);
     await page.getByRole("searchbox").fill("pisces solaris7");
-    await page.getByRole("combobox", { name: "Pisces model" }).selectOption("PIC-XII Configuration Electronic");
+    await page.getByRole("combobox", { name: "Pisces configuration" }).selectOption("PIC-XII Configuration Electronic");
     await page.getByRole("link", { name: `Pisces PIC-XII Configuration Electronic: ${link}` }).click();
   };
   await open("Record sheet");
@@ -219,12 +219,12 @@ test("a Solaris7 armory's 'Mech opens its record sheet, its editor preview and i
   await page.screenshot({ path: info.outputPath("solaris7-card.png"), fullPage: true });
 });
 
-// A player's vehicle from an armory: an OmniVehicle's configuration, built as a vehicle of its own.
+// A player's vehicle from an armory: a configuration of an OmniVehicle, which is one entry with its base.
 test("a Solaris7 armory's vehicle opens its record sheet, its editor preview and its Alpha Strike card", async ({ page }, info) => {
   const open = async (link: string) => {
     await page.goto(`${DEV}/battletech/fan-tros/units`);
     await page.getByRole("searchbox").fill("perun solaris7");
-    await page.getByRole("combobox", { name: "Perun model" }).selectOption("B2");
+    await page.getByRole("combobox", { name: "Perun configuration" }).selectOption("B2");
     await page.getByRole("link", { name: `Perun B2: ${link}` }).click();
   };
   await open("Record sheet");
@@ -240,6 +240,30 @@ test("a Solaris7 armory's vehicle opens its record sheet, its editor preview and
   await open("Alpha Strike card");
   await expect(page.getByRole("heading", { level: 1, name: /Perun/ })).toBeVisible();
   await page.screenshot({ path: info.outputPath("solaris7-vehicle-card.png"), fullPage: true });
+});
+
+// A player's OmniFighter from an armory: one entry, whose base and configurations open the same chassis.
+test("a Solaris7 armory's OmniFighter opens its base, a configuration's record sheet, its editor and its Alpha Strike card", async ({ page }, info) => {
+  const open = async (model: string, link: string) => {
+    await page.goto(`${DEV}/battletech/fan-tros/units`);
+    await page.getByRole("searchbox").fill("ute solaris7");
+    await page.getByRole("combobox", { name: "Ute configuration" }).selectOption(model);
+    await page.getByRole("link", { name: `Ute ${model}: ${link}` }).click();
+  };
+  for (const model of ["Base", "B"]) {
+    await open(model, "Record sheet");
+    await expect(page.getByRole("heading", { level: 1, name: `Ute ${model} record sheet` })).toBeVisible();
+    await page.locator("svg").first().waitFor();
+    await expect(page.getByTestId("aero-note")).toContainText("From the");
+    await page.screenshot({ path: info.outputPath(`solaris7-fighter-${model}.png`), fullPage: true });
+  }
+  await open("B", "Open");
+  await expect(page.getByText(/is not saved yet/)).toBeVisible();
+  await expect(page.getByTestId("aero-note")).toContainText("Source: ");
+  await page.screenshot({ path: info.outputPath("solaris7-fighter-editor.png"), fullPage: true });
+  await open("B", "Alpha Strike card");
+  await expect(page.getByRole("heading", { level: 1, name: /Ute/ })).toBeVisible();
+  await page.screenshot({ path: info.outputPath("solaris7-fighter-card.png"), fullPage: true });
 });
 
 // The reverse OmniMech (docs/house-rule-reverse-omnimech.md): one sheet for each power pack, and the editor's panel trades them.

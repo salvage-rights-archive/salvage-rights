@@ -16,10 +16,11 @@ export const matchesUnit = (unit: FanUnit, words: readonly string[]): boolean =>
   return words.every((word) => text.includes(word));
 };
 
-/** One chassis. Until the player picks a model, it shows the first one the search asks for. */
+/** One chassis. Until the player picks a model, it shows the first one the search asks for, and an Omni's base only when nothing else fits. */
 function ChassisRow({ group, words }: { group: ChassisGroup<FanUnit>; words: readonly string[] }) {
   const [picked, setPicked] = useState<string>();
-  const unit = group.models.find((one) => one.id === picked) ?? group.models.find((one) => matchesUnit(one, words)) ?? group.models[0];
+  const asked = group.models.filter((one) => matchesUnit(one, words));
+  const unit = group.models.find((one) => one.id === picked) ?? asked.find((one) => one.base !== true) ?? asked[0] ?? group.models[0];
   return (
     <li className="ft-chassis">
       <div>

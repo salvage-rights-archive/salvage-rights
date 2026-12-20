@@ -8,10 +8,12 @@ import { BASE, omniLinkOf, primaryOf } from "../../rules/omni-core";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { homebrewSpecOf } from "../../data/homebrew-designs";
 import { homebrewDesignOf } from "../../rules/homebrew-designs";
+import { solaris7OmniVehicleOf } from "../../rules/solaris7-omnis";
 import { solaris7VehicleOf } from "../../rules/solaris7-vehicles";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleRecordOf } from "../../rules/team-samples";
 import { vehicleOmni } from "../../rules/vehicle/omni";
+import type { VehicleChassis } from "../../rules/vehicle/omni";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { checkVehicle } from "../../rules/vehicle/checks";
 import VehicleBoundary from "./VehicleBoundary";
@@ -52,6 +54,13 @@ function SheetLoader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openVehicleStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
+        // An OmniVehicle chassis prints one configuration, or the base (c=base); the one asked for by its own id, else the Primary, where the address names none.
+        const showOmni = (chassis: VehicleChassis, savedId: string, start?: string) => {
+          const wanted = configuration === BASE || chassis.configurations.some((c) => c.id === configuration) ? configuration : (start ?? primaryOf(chassis)?.id);
+          const record = vehicleOmni.resolve(chassis, wanted ?? BASE) ?? vehicleOmni.resolve(chassis, BASE);
+          if (record) setLoaded({ state: "ready", catalog, record, savedId, chassis: true });
+          else setLoaded({ state: "unreadable", message: "" });
+        };
         if (!entry) {
           const spec = homebrewSpecOf(id);
           if (spec?.family === "vehicle") setLoaded({ state: "ready", catalog, record: homebrewDesignOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });
@@ -59,18 +68,15 @@ function SheetLoader({ id }: { id: string }) {
             const team = teamSampleSpecOf(id);
             if (team?.family === "vehicle" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });
             else {
-              const armory = await solaris7VehicleOf(id, catalog, loadDigest);
+              const omni = await solaris7OmniVehicleOf(id, loadDigest);
+              const armory = omni === undefined ? await solaris7VehicleOf(id, catalog, loadDigest) : undefined;
               if (!live) return;
-              setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", catalog, record: armory, savedId: id, chassis: false });
+              if (omni !== undefined) showOmni(omni.chassis, omni.chassis.id, omni.configurationId);
+              else setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", catalog, record: armory, savedId: id, chassis: false });
             }
           }
-        } else if (entry.chassis) {
-          // An OmniVehicle chassis prints one configuration, or the base (c=base); the Primary where the address names none.
-          const wanted = configuration === BASE || entry.chassis.configurations.some((c) => c.id === configuration) ? configuration : primaryOf(entry.chassis)?.id;
-          const record = vehicleOmni.resolve(entry.chassis, wanted ?? BASE) ?? vehicleOmni.resolve(entry.chassis, BASE);
-          if (record) setLoaded({ state: "ready", catalog, record, savedId: entry.id, chassis: true });
-          else setLoaded({ state: "unreadable", message: "" });
-        } else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
+        } else if (entry.chassis) showOmni(entry.chassis, entry.id);
+        else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", catalog, record: entry.record, savedId: entry.id, chassis: false });
       } catch (error) {
         if (live) setLoaded({ state: "failed", message: digestProblem(error) });

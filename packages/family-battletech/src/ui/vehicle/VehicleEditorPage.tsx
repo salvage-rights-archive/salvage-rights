@@ -46,6 +46,7 @@ import { DEFAULT_EDITION, bvLabel, bvSpelled, bvWord, editionName } from "../../
 import { homebrewSpecOf } from "../../data/homebrew-designs";
 import { homebrewDesignOf } from "../../rules/homebrew-designs";
 import { teamSampleRecordOf } from "../../rules/team-samples";
+import { solaris7OmniVehicleOf } from "../../rules/solaris7-omnis";
 import { solaris7VehicleOf } from "../../rules/solaris7-vehicles";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { vehicleBookOf, figureNotes, pageOf } from "./book";
@@ -59,7 +60,7 @@ type Loaded =
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "failed"; message: string | undefined }
-  | { state: "ready"; storage: VehicleStorage; catalog: Catalog; doc: Doc; unsaved?: boolean };
+  | { state: "ready"; storage: VehicleStorage; catalog: Catalog; doc: Doc; unsaved?: boolean; /** The configuration asked for by its own id. */ startAt?: string | undefined };
 
 /** The editor for the vehicle named in the address; whatever goes wrong while showing it is caught and offered a way out. */
 export default function VehicleEditorPage() {
@@ -90,9 +91,11 @@ function Loader({ id }: { id: string }) {
             const team = teamSampleSpecOf(id);
             if (team?.family === "vehicle") setLoaded({ state: "ready", storage, catalog, doc: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, unsaved: true });
             else {
-              const armory = await solaris7VehicleOf(id, catalog, loadDigest);
+              const omni = await solaris7OmniVehicleOf(id, loadDigest);
+              const armory = omni === undefined ? await solaris7VehicleOf(id, catalog, loadDigest) : undefined;
               if (!live) return;
-              setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc: armory, unsaved: true });
+              if (omni !== undefined) setLoaded({ state: "ready", storage, catalog, doc: omni.chassis, unsaved: true, startAt: omni.configurationId });
+              else setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc: armory, unsaved: true });
             }
           }
         } else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
@@ -107,7 +110,7 @@ function Loader({ id }: { id: string }) {
     };
   }, [id]);
 
-  if (loaded.state === "ready") return <Editor key={loaded.doc.id} initial={loaded.doc} unsaved={loaded.unsaved} startAt={params.get("c") ?? undefined} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") return <Editor key={loaded.doc.id} initial={loaded.doc} unsaved={loaded.unsaved} startAt={params.get("c") ?? loaded.startAt} catalog={loaded.catalog} storage={loaded.storage} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the vehicle's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (

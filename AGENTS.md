@@ -132,6 +132,14 @@ something major might have broken everything else. Every command below already t
   old readers cannot read needs a new `format` number.
 - `rules/` and `data/` fetch nothing. The page passes `loadDigest` in.
 
+## Omni units: one entry (19 December 2026)
+
+- An OmniMech, OmniVehicle or OmniFighter is **one** unit wherever units are listed, in its author's own list and in the list
+  of everyone's: its base first, then every pod configuration. All of them open the same chassis. Never list the
+  configurations as units of their own, and never leave the base out.
+- An Omni has one edition. Where one configuration needs the current rules, all of them are built under those, and their
+  notes say so.
+
 ## License guardrails
 
 - `packages/family-ten-thousand-fleets` and `docs/ten-thousand-fleets` are **proprietary, all rights reserved**

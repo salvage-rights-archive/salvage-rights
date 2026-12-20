@@ -5,7 +5,7 @@ import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../data/control-systems";
 import { AERO_BAY_PRICES, DROPSHIP_COLLAR_BY_YEAR, AERO_BV_METHOD, AERO_BV_OVERLAYS, AERO_CAPITAL_AMMO_PRICES, AERO_CAPITAL_COST, AT2R_LEAVES_OUT, AERO_COST, AERO_PRICE_OVERLAYS, AT2_BV_RULES, STATION_MULTIPLIERS, STATION_MULTIPLIER_CITE, TM_AERO_BV_RULES } from "../data/aero-bv";
 import type { AeroBvMethod, AeroCostFigures, CapitalCostFigures } from "../data/aero-bv";
 import { SMALL_AEROSPACE_COCKPIT, CAPITAL_FIGURES, CAPITAL_SYSTEMS, craftBaysFor, capitalSystemFigure, fighterArmorTypes, fighterPatchworkTypes, figureOf } from "../data/aero";
-import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, HEAT_MULTIPLIER } from "../data/bv";
+import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, BV_METHOD, HEAT_MULTIPLIER, TARGETING_COMPUTER_IDS } from "../data/bv";
 import { VEHICULAR_STEALTH } from "../data/chassis";
 import { modularPoints } from "./advanced-armor";
 import type { BvOptions } from "../data/bv";
@@ -15,7 +15,7 @@ import { aeroItemTons, mountMakesHeat, vstolTons, smallCockpit, armorTypeAt, art
 import type { AeroMount, AeroRecord } from "./aero";
 import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, munitionAmmoEntry, retroStreakCap, speedFactor } from "./bv";
 import type { Catalog, EquipmentRow } from "./catalog";
-import { bv1Entry } from "../data/bv1";
+import { TARGETING_COMPUTER, bv1Entry } from "../data/bv1";
 import { ammoBinPrice, priceOf } from "./cost";
 import { own, roundHalfUp, stemOf, tidy } from "./walk";
 import { SAMPSON_FIGURES_BOOK, STEALTH_CLOAK_ID } from "../data/archaeology-sampson-figures";
@@ -238,6 +238,8 @@ function frameOf(record: AeroRecord, catalog: Catalog): Frame | undefined {
   return { kind, armor, si: v.si, capacity: v.heat?.capacity ?? 0, safe: record.thrust.safe, max: v.maxThrust };
 }
 
+const hasTargetingComputer = (record: AeroRecord): boolean => record.mounts.some((m) => m.equipmentId !== null && TARGETING_COMPUTER_IDS.includes(m.equipmentId));
+
 // ---- AeroTech 2 and Revised -------------------------------------------------------------------------------------------------------
 
 function at2Bv(record: AeroRecord, catalog: Catalog, method: AeroBvMethod, frame: Frame, parts: Parts): AeroBv {
@@ -267,9 +269,12 @@ function at2Bv(record: AeroRecord, catalog: Catalog, method: AeroBvMethod, frame
 
   const weaponsBv = offensive.reduce((s, w) => s + w.bv, 0);
   const ammoBv = [...shares.entries()].filter(([a]) => !a.defensive).reduce((s, [, v]) => s + v, 0);
-  const base = tidy(weaponsBv + ammoBv + parts.equipment);
+  // A targeting computer is worth a fifth of the weapons it links, none of their ammunition (the Master Rules note, BattleTech Master Rules, Revised Edition p. 158).
+  const computer = hasTargetingComputer(record) ? tidy(offensive.filter((w) => TARGETING_COMPUTER.linked.some((p) => p.test(w.id))).reduce((s, w) => s + w.bv, 0) * TARGETING_COMPUTER.share) : 0;
+  const base = tidy(weaponsBv + computer + ammoBv + parts.equipment);
   const offLines: AeroBvLine[] = [
     { label: "Weapons", value: weaponsBv },
+    ...(computer > 0 ? [{ label: "Targeting computer (a fifth of the weapons it links)", value: computer }] : []),
     { label: "Ammunition (no more than its weapons)", value: tidy(ammoBv) },
     { label: "Other equipment", value: parts.equipment },
     { label: "Base weapon rating", value: base },
@@ -336,6 +341,8 @@ function tmBv(record: AeroRecord, catalog: Catalog, method: AeroBvMethod, frame:
   if (fighterPatchworkActive(record)) notes.push("Patchwork armor: the aerospace method gives no armor type a modifier, so every armor point counts the same wherever it sits (TechManual Battle Value v4.1 p. 313, step 1; Tactical Operations: AUE p. 194 works the armor location by location, which here changes nothing).");
   applyArtemis(record, catalog, parts.weapons);
   const shares = ammoShares(parts);
+  // A targeting computer multiplies the direct-fire weapons, after the ammunition is held to their unmodified value (TechManual Battle Value v4.1 p. 302).
+  if (hasTargetingComputer(record)) for (const w of parts.weapons) if (!w.defensive && catalog.byId(w.id)?.directFire === true) w.bv = tidy(w.bv * BV_METHOD.targetingComputer);
   const defensiveAmmo = Math.min(
     parts.defensiveEquipment,
     [...shares.keys()].filter((a) => a.defensive).reduce((s, a) => s + a.bv, 0),

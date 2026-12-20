@@ -6,7 +6,8 @@ import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import { runChecks } from "./checks";
 import type { MechRecord } from "./mech";
-import { solaris7Kept, solaris7MechOf } from "./solaris7-units";
+import { solaris7Kept } from "./solaris7-notes";
+import { solaris7MechOf } from "./solaris7-units";
 import { readDigest } from "./testdata/read-digest";
 
 const MR = "master-rules-revised";

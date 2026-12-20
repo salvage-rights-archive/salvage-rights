@@ -6,12 +6,13 @@ import { afterEach, describe, expect, it } from "vitest";
 import { PLEIADES_WITHOUT_CARD } from "../../data/fan-tro-wiring";
 import { loadDigest } from "@salvage-rights/shared";
 import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
+import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import type { Solaris7BayDigest } from "../../data/solaris7-bays";
 import AsFanMade from "../as/AsFanMade";
 import ChassisList from "./ChassisList";
 import FanUnitsPage from "./FanUnitsPage";
 import { countText, groupByChassis } from "./chassis-groups";
-import { FAN_UNITS, SOLARIS7_MAKER, entryName, groupFanUnits, optionLabel } from "./fan-units";
+import { FAN_UNITS, SOLARIS7_MAKER, armoryUnits, choiceWord, entryName, groupFanUnits, optionLabel } from "./fan-units";
 import type { FanUnit } from "./fan-units";
 import { SAMPSON_INDEX } from "../../data/archaeology-sampson";
 import { sampsonUnitsOf } from "./sampson-records";
@@ -52,7 +53,7 @@ describe("the chassis rule", () => {
       ["Bishop", "'Mech", 2],
       ["Cavalier", "'Mech", 2],
       ["Sparrow", "'Mech", 2],
-      ["Piranha IIC", "'Mech", 2],
+      ["Piranha IIC", "'Mech", 3],
       ["Hammerhands", "'Mech", 3],
       ["Huntsman", "'Mech", 3],
       ["Quarterback", "'Mech", 4],
@@ -69,6 +70,32 @@ describe("the chassis rule", () => {
     expect(MAKERS.filter((group) => group.chassis === "Black Widow").map((group) => group.mass)).toEqual(["75 t", "50 t"]);
     expect(new Set(FAN_UNITS.map((one) => one.id)).size).toBe(FAN_UNITS.length);
     for (const group of GROUPS) expect([group.chassis, new Set(group.models.map((one) => optionLabel(one, group))).size]).toEqual([group.chassis, group.models.length]);
+  });
+
+  it("gives every Omni one entry, its base and all its configurations, in an armory's list and in the list of all", () => {
+    const rows = [...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS];
+    const lists = new Map<string, ReturnType<typeof groupFanUnits>>();
+    const listOf = (key: string) => {
+      const list = lists.get(key) ?? groupFanUnits(armoryUnits(key));
+      lists.set(key, list);
+      return list;
+    };
+    for (const [omni, , layouts] of SOLARIS7_OMNIS) {
+      const armories = new Set(rows.filter((row) => layouts.includes(row[0])).flatMap((row) => row[5]));
+      for (const list of [GROUPS, ...[...armories].map(listOf)]) {
+        const entries = list.filter((group) => group.models.some((one) => one.omni === omni));
+        expect([omni, entries.length]).toEqual([omni, 1]);
+        expect(entries[0]?.models.filter((one) => one.omni === omni).map((one) => one.id)).toEqual([`${omni}:base`, ...layouts]);
+      }
+    }
+    const base = FAN_UNITS.find((one) => one.base === true && one.chassis === "Ute");
+    expect([base?.name, base?.sheet?.endsWith("&c=base"), base?.card]).toEqual(["Ute Base", true, undefined]);
+  });
+
+  it("does not count an Omni's base as a model of its own", () => {
+    const omni = [unit({ id: "x:base", model: "Base", omni: "x", base: true }), unit({ id: "a", omni: "x" }), unit({ id: "b", model: "B", omni: "x" })];
+    expect(countText(groupFanUnits(omni))).toBe("1 chassis, 2 models");
+    expect(groupFanUnits(omni).map(choiceWord)).toEqual(["configuration"]);
   });
 
   it("gives no chassis two entries on the Sampson site page", () => {
@@ -110,7 +137,7 @@ describe("All fan units", () => {
     render(<MemoryRouter><ChassisList groups={MAKERS} noun="chassis" /></MemoryRouter>);
     for (const more of screen.queryAllByRole("button", { name: /^Show more/ })) fireEvent.click(more);
     for (const group of MAKERS.filter((one) => one.models.length > 1)) {
-      const choice = screen.getByRole("combobox", { name: `${group.chassis} ${group.type === "Transforming unit" ? "mode" : "model"}` });
+      const choice = screen.getByRole("combobox", { name: `${group.chassis} ${choiceWord(group)}` });
       for (const one of group.models) {
         await user.selectOptions(choice, one.id);
         expect(screen.getByRole("link", { name: `${one.name}: Open` }).getAttribute("href")).toBe(one.editor);

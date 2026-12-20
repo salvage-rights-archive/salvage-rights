@@ -35,6 +35,8 @@ export interface OmniBase {
 export interface OmniConfiguration extends ConfigurationCore<Mount> {
   /** The lower arm and hand are pod items (TechManual p.45); absent means both are there. */
   arms?: MechRecord["arms"];
+  /** What the "as designed" house rule allows this configuration, beside what it allows the base. */
+  asDesigned?: MechRecord["asDesigned"];
 }
 
 export interface OmniChassis extends ChassisCore<OmniBase, OmniConfiguration> {
@@ -42,6 +44,8 @@ export interface OmniChassis extends ChassisCore<OmniBase, OmniConfiguration> {
   techBase: MechRecord["techBase"];
   /** The body type, MechRecord.configuration ("biped", "quad", "tripod"); called `body` here so that "configuration" means a set of pods. */
   body: string;
+  /** What the "as designed" house rule allows the base, and so every configuration. */
+  asDesigned?: MechRecord["asDesigned"];
 }
 
 const tidy = (x: number) => Math.round(x * 1000) / 1000;
@@ -54,6 +58,13 @@ function podSinkSplit(mounts: Pick<Mount, "equipmentId">[], extra: { type: strin
   const typeOf = (id: string | null) => (id?.startsWith("double-") ? (id.endsWith("-clan") ? "double-clan" : "double") : id?.startsWith("compact-") ? "compact" : id?.startsWith("laser-") ? "laser" : "single");
   const more = (extra ?? []).map((g) => mounts.reduce((n, m) => n + (typeOf(m.equipmentId) === g.type ? sinksIn(m) : 0), 0));
   return { main: mounts.reduce((n, m) => n + sinksIn(m), 0) - more.reduce((a, b) => a + b, 0), extra: more };
+}
+
+/** The allowances of the base and of a configuration together; undefined where there are none. */
+function designedOf(chassis: OmniChassis, configuration: OmniConfiguration | undefined): MechRecord["asDesigned"] {
+  if (chassis.asDesigned === undefined && configuration?.asDesigned === undefined) return undefined;
+  const kept = [...new Set([...(chassis.asDesigned?.kept ?? []), ...(configuration?.asDesigned?.kept ?? [])])];
+  return { ...chassis.asDesigned, ...configuration?.asDesigned, ...(kept.length > 0 ? { kept } : {}) };
 }
 
 function build(chassis: OmniChassis, configuration: OmniConfiguration | undefined): MechRecord {
@@ -90,6 +101,8 @@ function build(chassis: OmniChassis, configuration: OmniConfiguration | undefine
   if (chassis.pilot) record.pilot = structuredClone(chassis.pilot);
   const arms = armsOf({ configuration: chassis.body, arms: configuration?.arms });
   if (arms) record.arms = structuredClone(arms);
+  const designed = designedOf(chassis, configuration);
+  if (designed) record.asDesigned = designed;
   if (overlay.imageUrl !== undefined) record.imageUrl = overlay.imageUrl;
   if (overlay.picture) record.picture = overlay.picture;
   if (overlay.source) record.source = overlay.source;
@@ -278,6 +291,7 @@ export function splitRecord(record: MechRecord, fixedMountIds: string[], newId: 
   const prime: OmniConfiguration = { id: newId(), code: "Prime", mounts: pods.map(stripPod) };
   if (record.name.model.trim()) prime.name = record.name.model.trim();
   if (record.arms) prime.arms = structuredClone(record.arms);
+  if (record.asDesigned) prime.asDesigned = structuredClone(record.asDesigned);
   const chassis: OmniChassis = {
     ...identityOf(record),
     schema: 1,

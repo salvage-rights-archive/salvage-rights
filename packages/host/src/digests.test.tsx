@@ -79,6 +79,18 @@ describe("a digest", () => {
     expect(await storedDigests()).toEqual([]);
   });
 
+  it("is fetched anew where the kept copy lacks what its reader is after, and the old copy serves offline", async () => {
+    await loadDigest("armory/one");
+    await keepDigests(["armory/one"]);
+    dropDigests(["armory/one"]);
+    const has = (data: { words: string; more?: string }) => data.more !== undefined;
+    online = false;
+    expect(await loadDigest("armory/one", has)).toEqual({ words: "what armory/one holds" });
+    dropDigests(["armory/one"]);
+    setDigestSource((id) => Promise.resolve(JSON.stringify({ format: 1, id, title: "First Armory", data: { words: "new", more: "dug up since" } })));
+    expect(await loadDigest("armory/one", has)).toEqual({ words: "new", more: "dug up since" });
+  });
+
   it("is not asked about on the way from an armory to one of its sheets", async () => {
     show();
     await go("armory");

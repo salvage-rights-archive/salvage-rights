@@ -4,7 +4,9 @@
 import type { Catalog } from "./catalog";
 import { loadSheets } from "./solaris7-sheets";
 import type { DigestReader } from "./solaris7-sheets";
-import { solaris7Credit, solaris7Edition, solaris7Notes } from "./solaris7-units";
+import { VEHICLE_REMARKS, solaris7Credit, solaris7Edition, solaris7Notes } from "./solaris7-notes";
+import { solaris7OmniVehicleOf } from "./solaris7-omnis";
+import { vehicleOmni } from "./vehicle/omni";
 import { armorTonsFor, isFractional, newVehicleRecord } from "./vehicle/vehicle";
 import type { MotiveId, VehicleMount, VehicleRecord } from "./vehicle/vehicle";
 import { SOLARIS7_VEHICLES } from "../data/solaris7-units";
@@ -13,18 +15,13 @@ import type { Solaris7UnitRow } from "../data/solaris7-units";
 const BY_ID = new Map(SOLARIS7_VEHICLES.map((row) => [row[0], row]));
 export const solaris7VehicleRow = (id: string): Solaris7UnitRow | undefined => BY_ID.get(id);
 
-const REMARKS: readonly (readonly [mark: string, text: string])[] = [
-  ["o", "This is one configuration of an OmniVehicle, built as a vehicle of its own."],
-  ["w", "The OmniVehicle's turret has a fixed weight, more than this configuration needs."],
-  ["t", "Corrected (ours): Master Rules, Revised, by which its armor was counted, gives one armor point more for the weight than the current rules do. It needs the current rules for its newer equipment, so we took one point off the front."],
-  ["y", "The source gives no year. Set one in the editor."],
-  ["r", "The checks find a rules error in this design, such as more items than it has slots for. We kept it as its designer made it."],
-];
-
 /** One of these vehicles as an unsaved record of the edition it was built for, or of `editionId`; undefined for any other id. */
 export async function solaris7VehicleOf(id: string, catalog: Catalog, read: DigestReader, editionId?: string): Promise<VehicleRecord | undefined> {
   const row = solaris7VehicleRow(id);
   if (row === undefined) return undefined;
+  // A layout of an OmniVehicle comes out of its chassis, which has one edition.
+  const omni = editionId === undefined ? await solaris7OmniVehicleOf(id, read) : undefined;
+  if (omni !== undefined) return vehicleOmni.resolve(omni.chassis, id);
   const file = (await loadSheets(row, read)).vehicles[id];
   if (file === undefined) return undefined;
   const [marks, unused, doubts, url, capture, posted, home, [motive, techBase, year, cruise, engine, turret, armor, points, sinks, items, special = {}]] = file;
@@ -42,9 +39,7 @@ export async function solaris7VehicleOf(id: string, catalog: Catalog, read: Dige
     if (name === undefined) throw new Error(`${id}: no item ${equipmentId}`);
     return Array.from({ length: count }, (_, n) => ({ id: `m${String(i + 1)}-${String(n + 1)}`, equipmentId, name, location, ...(amount === undefined ? {} : { amount }) }));
   });
-  const remarks = REMARKS.filter(([mark]) => marks.includes(mark)).map(([, text]) => text);
-  // The marks are the vehicles' own, so the shared note is asked for with none.
   // "notes" is what the record sheet prints and the editor shows.
-  record.notes = { ...record.notes, notes: [solaris7Credit(row), solaris7Edition(posted, home), ...remarks, solaris7Notes(["", unused, doubts, url, capture])].join(" ") };
+  record.notes = { ...record.notes, notes: [solaris7Credit(row), solaris7Edition(posted, home), solaris7Notes([marks, unused, doubts, url, capture], VEHICLE_REMARKS)].join(" ") };
   return record;
 }

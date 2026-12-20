@@ -2,12 +2,15 @@
 // (for Undo and Redo), derives everything else from the current record, and hands each panel what it shows and an `onEdit(change)`
 // callback. The unit is built under one edition and the panels show only what that edition builds; the check beside it speaks for that
 // edition and can also speak for another ("Check under") without touching the unit.
+import { digestProblem, loadDigest } from "@salvage-rights/shared";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { aeroEditionName } from "../../data/aero";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { teamSampleRecordOf } from "../../rules/team-samples";
 import { sampsonAeroOf } from "../../rules/sampson-aero";
+import { solaris7FighterOf } from "../../rules/solaris7-fighters";
+import { solaris7OmniFighterOf } from "../../rules/solaris7-omnis";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
@@ -51,8 +54,8 @@ type Loaded =
   | { state: "loading" }
   | { state: "missing" }
   | { state: "unreadable"; message: string }
-  | { state: "failed" }
-  | { state: "ready"; storage: AeroStorage; catalog: Catalog; doc: Doc; unsaved?: boolean };
+  | { state: "failed"; message: string | undefined }
+  | { state: "ready"; storage: AeroStorage; catalog: Catalog; doc: Doc; unsaved?: boolean; /** The configuration asked for by its own id. */ startAt?: string | undefined };
 
 /** The editor for the unit named in the address; whatever goes wrong while showing it is caught and offered a way out. */
 export default function AeroEditorPage() {
@@ -83,13 +86,17 @@ function Loader({ id }: { id: string }) {
           } else {
             // A Sampson Mechanized Industries design opens as an unsaved preview of its spec.
             const sampson = sampsonAeroOf(id, catalog);
-            setLoaded(sampson === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc: sampson, unsaved: true });
+            // So does a fighter of the old Solaris7 armories, from its digest.
+            const omni = sampson === undefined ? await solaris7OmniFighterOf(id, loadDigest) : undefined;
+            const doc = sampson ?? omni?.chassis ?? (await solaris7FighterOf(id, loadDigest));
+            if (!live) return;
+            setLoaded(doc === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc, unsaved: true, startAt: omni?.configurationId });
           }
         } else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, doc: entry.record });
-      } catch {
-        if (live) setLoaded({ state: "failed" });
+      } catch (error) {
+        if (live) setLoaded({ state: "failed", message: digestProblem(error) });
       }
     })();
     return () => {
@@ -97,7 +104,7 @@ function Loader({ id }: { id: string }) {
     };
   }, [id]);
 
-  if (loaded.state === "ready") return <Editor key={loaded.doc.id} initial={loaded.doc} unsaved={loaded.unsaved} startAt={params.get("c") ?? undefined} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") return <Editor key={loaded.doc.id} initial={loaded.doc} unsaved={loaded.unsaved} startAt={params.get("c") ?? loaded.startAt} catalog={loaded.catalog} storage={loaded.storage} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the unit's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
@@ -105,7 +112,7 @@ function Loader({ id }: { id: string }) {
       <h1>AeroTech editor</h1>
       {loaded.state === "failed" ? (
         <p role="alert" className="bt-problem">
-          {STORAGE_READ_FAILED}
+          {loaded.message ?? STORAGE_READ_FAILED}
         </p>
       ) : (
         <p>{loaded.state === "missing" ? "That unit is not saved on this device." : `This saved unit cannot be read. ${loaded.message}`}</p>
@@ -339,6 +346,11 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
       <div className="bt-editor__info">
         {weightOpen && tally && <WeightLines lines={tally.lines} />}
         {dirty && <p className="bt-hint">{neverSaved ? "This unit is not saved yet. Review it, then press Save." : "You have changes that are not saved."}</p>}
+        {record.notes["notes"] !== undefined && record.notes["notes"] !== "" && (
+          <p className="bt-hint bt-unit-note" data-testid="aero-note">
+            {record.notes["notes"]}
+          </p>
+        )}
         <CopyNotes headingRef={headingRef} />
       </div>
 

@@ -1,4 +1,5 @@
 // What an armory's digest holds: the designs its page listed, and the sheets built from them (rules/solaris7-sheets.ts).
+import type { Solaris7FighterFile, Solaris7OmniFile } from "./solaris7-fighter-files";
 import type { Solaris7UnitFile } from "./solaris7-unit-files";
 import type { Solaris7VehicleFile } from "./solaris7-vehicle-files";
 
@@ -6,6 +7,9 @@ export type ArmoryDesign = readonly [name: string, tons: string, tech: string];
 export interface SheetsDigest {
   readonly mechs: Readonly<Record<string, Solaris7UnitFile>>;
   readonly vehicles: Readonly<Record<string, Solaris7VehicleFile>>;
+  /** These two came later: a digest has them only where it has any. */
+  readonly fighters?: Readonly<Record<string, Solaris7FighterFile>>;
+  readonly omnis?: Readonly<Record<string, Solaris7OmniFile>>;
 }
 export interface ArmoryDigest extends SheetsDigest {
   /** For each type of ARMORY_TYPES, the armory's designs. */

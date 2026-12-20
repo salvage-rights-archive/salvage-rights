@@ -19,11 +19,12 @@ describe("AeroTech year and era", () => {
     expect(techBasesFor(unit("aerotech-1986", { year: 3060, techBase: "inner-sphere" }))).toEqual(["inner-sphere"]);
   });
 
-  it("the AeroTech 2 books offer an Inner Sphere fighter CASE (not the Targeting Computer, which the catalog has no aerospace row for); the Compendium offers neither", () => {
+  it("the AeroTech 2 books offer an Inner Sphere fighter CASE and the Targeting Computer; the Compendium offers neither", () => {
     for (const id of ["aerotech2", "aerotech2-revised"]) {
       expect(ids(unit(id, { year: 3060, techBase: "inner-sphere" }))).toContain("case-is");
-      expect(ids(unit(id, { year: 3060, techBase: "inner-sphere" }))).not.toContain("targeting-computer-is");
+      expect(ids(unit(id, { year: 3062, techBase: "inner-sphere" }))).toContain("targeting-computer-is");
     }
+    expect(ids(unit("compendium-1990", { year: 3062, techBase: "inner-sphere" }))).not.toContain("targeting-computer-is");
     expect(ids(unit("compendium-1990", { year: 3060, techBase: "inner-sphere" }))).not.toContain("case-is");
   });
 

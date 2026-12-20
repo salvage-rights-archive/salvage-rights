@@ -2,12 +2,14 @@
 // known, and with a complete Alpha Strike card exactly where the list says so.
 import { beforeAll, describe, expect, it } from "vitest";
 import { SOLARIS7_UNITS } from "../data/solaris7-units";
+import type { Solaris7OmniFile } from "../data/solaris7-fighter-files";
 import type { Solaris7UnitFile } from "../data/solaris7-unit-files";
 import { convertClassicMech } from "./as-convert-all";
 import { battleValueOf } from "./battle-value";
 import { loadCatalog } from "./catalog";
 import { runChecks } from "./checks";
 import type { Catalog } from "./catalog";
+import { solaris7OmniRow } from "./solaris7-omnis";
 import { loadSheets } from "./solaris7-sheets";
 import { solaris7MechOf, unitFileText } from "./solaris7-units";
 import { layout, weights } from "./mech";
@@ -15,9 +17,14 @@ import { readDigest } from "./testdata/read-digest";
 
 let catalog: Catalog;
 const SOLARIS7_UNIT_FILES: Record<string, Solaris7UnitFile> = {};
+const OMNIS: Record<string, Solaris7OmniFile> = {};
 beforeAll(async () => {
   catalog = await loadCatalog();
-  for (const row of SOLARIS7_UNITS) Object.assign(SOLARIS7_UNIT_FILES, (await loadSheets(row, readDigest)).mechs);
+  for (const row of SOLARIS7_UNITS) {
+    const sheets = await loadSheets(row, readDigest);
+    Object.assign(SOLARIS7_UNIT_FILES, sheets.mechs);
+    Object.assign(OMNIS, sheets.omnis);
+  }
 });
 const BLOCKS = ["no-table-row", "no-ammunition-row", "unknown-mount", "jump-equipment", "pv-needs-card", "damage-blocked"];
 
@@ -43,14 +50,16 @@ describe("the Solaris7 armories' 'Mechs", () => {
       const { conflicts, unplaced, overflow } = layout(record, catalog.factsOf);
       const misplaced = conflicts.length + unplaced.length + overflow.length;
       const unknown = record.mounts.filter((mount) => mount.equipmentId === undefined).length;
-      const [, unused = 0, , , , , , , , designed] = SOLARIS7_UNIT_FILES[id] ?? [];
-      const { over = 0, kept = [] } = designed ?? {};
+      // A layout of an OmniMech comes out of its chassis, with the marks it has there.
+      const omni = solaris7OmniRow(id)?.[0];
+      const file = SOLARIS7_UNIT_FILES[id];
+      const [marks, unused] = (omni === undefined ? file : OMNIS[omni]?.layouts[id]) ?? ["", 0];
+      const { over = 0, kept = [] } = omni === undefined ? (file?.[9] ?? {}) : { over: record.asDesigned?.overTons, kept: record.asDesigned?.kept };
       const atWeight = over > 0 ? Math.abs(weight - tons - over) < 0.011 : weight <= tons && weight >= tons - unused - 0.011;
-      const ok = record.id === id && record.editionId === SOLARIS7_UNIT_FILES[id]?.[7] && record.name.chassis === chassis && record.name.model === model && record.tons === tons && complete === (card === 1) && atWeight && unknown === 0 && (misplaced === 0 || kept.length > 0);
+      const ok = record.id === (omni === undefined ? id : `${omni}:${id}`) && record.editionId === (omni === undefined ? file?.[7] : OMNIS[omni]?.doc.editionId) && record.name.chassis === chassis && record.name.model === model && record.tons === tons && complete === (card === 1) && atWeight && unknown === 0 && (misplaced === 0 || kept.length > 0);
       if (!ok) wrong.push([id, record.name.chassis, record.name.model, record.tons, weight, over, unused, complete, unknown, misplaced]);
       // The note on a unit must own up to every error the checks will show.
       const errors = runChecks(record, catalog).filter((finding) => finding.level === "error" && !finding.message.startsWith("This 'Mech needs a year"));
-      const marks = SOLARIS7_UNIT_FILES[id]?.[0] ?? "";
       expect([id, marks.includes("y"), marks.includes("r")]).toEqual([id, record.year === null, errors.length > 0]);
       expect([id, record.rulesLevel, "source" in record]).toEqual([id, "fan-made", false]);
     }

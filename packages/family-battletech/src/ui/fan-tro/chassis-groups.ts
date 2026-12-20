@@ -31,8 +31,11 @@ export function groupByChassis<T>(items: readonly T[], keyOf: (item: T) => Chass
   return [...groups.values()];
 }
 
+/** The bare base of an Omni is a choice in its entry, not a model. */
+const isBase = (item: unknown): boolean => (item as { base?: boolean } | null)?.base === true;
+
 /** "29 chassis, 41 models" */
 export const countText = (groups: readonly ChassisGroup<unknown>[]): string => {
-  const models = groups.reduce((sum, group) => sum + group.models.length, 0);
+  const models = groups.reduce((sum, group) => sum + group.models.filter((one) => !isBase(one)).length, 0);
   return `${String(groups.length)} chassis, ${String(models)} ${models === 1 ? "model" : "models"}`;
 };

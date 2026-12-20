@@ -6,7 +6,7 @@ import { Fragment, createContext, useContext, useState } from "react";
 import type { ReactNode } from "react";
 import { Link } from "react-router";
 import { DigestStatus, useDigest } from "@salvage-rights/shared";
-import { CREDIT_NOTE, PLEIADES_DESIGNS, pleiadesChassisId, pleiadesDesignId } from "../../data/pleiades-designs";
+import { CREDIT_NOTE, PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_DIGEST, pleiadesPostUrl } from "../../data/pleiades-fluff";
 import type { PleiadesDigest } from "../../data/pleiades-fluff";
@@ -24,7 +24,7 @@ import ArchaeologyTro from "./ArchaeologyTro";
 import { FAN_UNITS_PAGE } from "./archaeology";
 import { countText, groupByChassis } from "./chassis-groups";
 import type { ChassisGroup } from "./chassis-groups";
-import { entryName, modelOf, pleiadesKey, pleiadesLinks } from "./fan-units";
+import { entryName, modelOf, pleiadesBaseLinks, pleiadesKey, pleiadesLinks } from "./fan-units";
 import type { PleiadesAnySpec as AnySpec } from "./fan-units";
 import ModelPicker from "./ModelPicker";
 import { familyState, itemWiring, pleiadesWiring, wiringState } from "../../data/fan-tro-wiring";
@@ -195,21 +195,22 @@ function metaOf(spec: AnySpec): string {
   return `${kind}, ${String(spec.tons)} t${year}${spec.bv === undefined ? "" : `, BV ${spec.bv.toLocaleString("en-US")}`}`;
 }
 
+/** The choice that is an OmniMech's base. */
+const BASE = "base";
 const isOmni = (spec: AnySpec): spec is PleiadesMechSpec => spec.family === "mech" && spec.omni === true;
 
-/** The links of one design, or of one configuration of an OmniMech. */
-function DesignLinks({ spec }: { spec: AnySpec }) {
-  const { editor, sheet, card } = pleiadesLinks(spec);
+/** The links of one design, or of one configuration or the base of an OmniMech. */
+function DesignLinks({ name, links: { editor, sheet, card } }: { name: string; links: { editor: string; sheet: string; card?: string } }) {
   return (
     <>
-      <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Open in Classic`} to={editor}>
+      <Link className="bt-button bt-button--secondary" aria-label={`${name}: Open in Classic`} to={editor}>
         Open in Classic
       </Link>
-      <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Record sheet`} to={sheet}>
+      <Link className="bt-button bt-button--secondary" aria-label={`${name}: Record sheet`} to={sheet}>
         Record sheet
       </Link>
       {card !== undefined && (
-        <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Alpha Strike card`} to={card}>
+        <Link className="bt-button bt-button--secondary" aria-label={`${name}: Alpha Strike card`} to={card}>
           Alpha Strike card
         </Link>
       )}
@@ -230,6 +231,8 @@ function ChassisEntry({ group }: { group: ChassisGroup<AnySpec> }) {
   const first = group.models[0];
   const [picked, setPicked] = useState(pleiadesDesignId(first));
   const spec = group.models.find((one) => pleiadesDesignId(one) === picked) ?? first;
+  // An OmniMech's base is one of its choices; it is the bare chassis, so it has no figures or card of its own.
+  const base = picked === BASE;
   const name = entryName(group);
   const fluff = useContext(Posts).posts[spec.book];
   // An OmniMech's post and note are the whole chassis's; any other model has its own.
@@ -250,25 +253,24 @@ function ChassisEntry({ group }: { group: ChassisGroup<AnySpec> }) {
             <ModelPicker
               chassis={group.chassis}
               word={omni ? "configuration" : "model"}
-              options={group.models.map((one) => ({ id: pleiadesDesignId(one), label: modelOf(one) }))}
-              value={pleiadesDesignId(spec)}
+              options={[...(omni ? [{ id: BASE, label: "Base" }] : []), ...group.models.map((one) => ({ id: pleiadesDesignId(one), label: modelOf(one) }))]}
+              value={base ? BASE : pleiadesDesignId(spec)}
               onChange={setPicked}
             />
-            <h5>{spec.name}</h5>
+            <h5>{base ? `${name} Base` : spec.name}</h5>
           </>
         )}
         <p className="ft-links">
-          <DesignLinks spec={spec} />
-          {omni && (
-            <Link className="bt-button bt-button--secondary" aria-label={`${name}: Base record sheet`} to={`/battletech/classic/sheet?id=${encodeURIComponent(pleiadesChassisId(spec))}&c=base`}>
-              Base record sheet
-            </Link>
-          )}
+          {base && isOmni(spec) ? <DesignLinks name={`${name} Base`} links={pleiadesBaseLinks(spec)} /> : <DesignLinks name={spec.name} links={pleiadesLinks(spec)} />}
           {fluff !== undefined && <PostLink name={told} post={fluff.post} />}
         </p>
         {fluff !== undefined && <PostFluff name={told} fluff={fluff} />}
-        <h5>Figures</h5>
-        <Fields fields={spec.family === "mech" ? mechFields(spec) : spec.family === "vehicle" ? vehicleFields(spec) : suitFields(spec)} />
+        {!base && (
+          <>
+            <h5>Figures</h5>
+            <Fields fields={spec.family === "mech" ? mechFields(spec) : spec.family === "vehicle" ? vehicleFields(spec) : suitFields(spec)} />
+          </>
+        )}
         <Notes spec={omni ? { ...first, slips: spec.slips ?? [] } : spec} />
       </div>
     </details>

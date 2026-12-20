@@ -173,8 +173,9 @@ async function refresh(id: string): Promise<void> {
   }
 }
 
-/** One digest's data: from memory, else the copy on this device, else the Dig Digests. Throws a DigestError that says what went wrong. */
-export async function loadDigest<T>(id: string): Promise<T> {
+/** One digest's data: from memory, else the copy on this device, else the Dig Digests. Throws a DigestError that says what went wrong.
+ * `has` says whether the data holds what the reader is after: a copy kept before that was dug up does not, so it is fetched anew. Offline, the old copy is what there is. */
+export async function loadDigest<T>(id: string, has?: (data: T) => boolean): Promise<T> {
   if (!ID.test(id)) throw new DigestError("The Dig Digests have no such part.");
   const place = digestPlace();
   let entry = held.get(id);
@@ -185,6 +186,11 @@ export async function loadDigest<T>(id: string): Promise<T> {
       coming.set(id, request);
     }
     entry = await request;
+  }
+  if (entry.kept && has !== undefined && !has(entry.file.data as T)) {
+    await refresh(id);
+    entry = await bring(id);
+    held.delete(id);
   }
   held.set(id, { ...(held.get(id) ?? entry), place });
   changed();

@@ -2,10 +2,12 @@
 // weight, with every item known, and with a complete Alpha Strike card exactly where the list says so.
 import { beforeAll, describe, expect, it } from "vitest";
 import { SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../data/solaris7-units";
+import type { Solaris7OmniFile } from "../data/solaris7-fighter-files";
 import type { Solaris7VehicleFile } from "../data/solaris7-vehicle-files";
 import { convertClassicVehicle } from "./as-convert-all";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
+import { solaris7OmniRow } from "./solaris7-omnis";
 import { loadSheets } from "./solaris7-sheets";
 import { solaris7VehicleOf } from "./solaris7-vehicles";
 import { readDigest } from "./testdata/read-digest";
@@ -17,9 +19,14 @@ import type { VehicleRecord } from "./vehicle/vehicle";
 
 let catalog: Catalog;
 const SOLARIS7_VEHICLE_FILES: Record<string, Solaris7VehicleFile> = {};
+const OMNIS: Record<string, Solaris7OmniFile> = {};
 beforeAll(async () => {
   catalog = await loadCatalog();
-  for (const row of SOLARIS7_VEHICLES) Object.assign(SOLARIS7_VEHICLE_FILES, (await loadSheets(row, readDigest)).vehicles);
+  for (const row of SOLARIS7_VEHICLES) {
+    const sheets = await loadSheets(row, readDigest);
+    Object.assign(SOLARIS7_VEHICLE_FILES, sheets.vehicles);
+    Object.assign(OMNIS, sheets.omnis);
+  }
 });
 const BLOCKS = ["no-table-row", "no-ammunition-row", "unknown-mount", "jump-equipment", "pv-needs-card", "damage-blocked"];
 const open = async (id: string, editionId?: string): Promise<VehicleRecord> => {
@@ -43,12 +50,15 @@ describe("the Solaris7 armories' vehicles", () => {
       const record = await solaris7VehicleOf(id, catalog, readDigest);
       const file = SOLARIS7_VEHICLE_FILES[id];
       if (record === undefined || file === undefined) throw new Error(id);
-      const [marks, unused, , , , , edition, build] = file;
-      const over = build[10]?.over ?? 0;
+      // A layout of an OmniVehicle comes out of its chassis, with the marks and the edition it has there.
+      const omni = solaris7OmniRow(id)?.[0];
+      const [marks, unused] = (omni === undefined ? file : OMNIS[omni]?.layouts[id]) ?? ["", 0];
+      const edition = omni === undefined ? file[6] : OMNIS[omni]?.doc.editionId;
+      const over = omni === undefined ? (file[7][10]?.over ?? 0) : (record.overTons ?? 0);
       const conversion = convertClassicVehicle(record, catalog);
       const complete = (conversion.unit.card.pv ?? 0) > 0 && !conversion.findings.some((finding) => BLOCKS.includes(finding.code));
       const { total, unknown } = vehicleTally(record, catalog);
-      expect([id, record.id, record.editionId, record.name.chassis, record.name.model, record.tons, unknown, complete]).toEqual([id, id, edition, chassis, model, tons, [], card === 1]);
+      expect([id, record.id, record.editionId, record.name.chassis, record.name.model, record.tons, unknown, complete]).toEqual([id, omni === undefined ? id : `${omni}:${id}`, edition, chassis, model, tons, [], card === 1]);
       expect(total, id).toBeCloseTo(tons - unused + over, 6);
       // Armor and items are only where this vehicle has a place for them.
       const places = [...armorLocations(record), "body"];
@@ -64,7 +74,7 @@ describe("the Solaris7 armories' vehicles", () => {
   it("come to the Battle Value their pages print, under the book each was built for", async () => {
     const printed: readonly (readonly [string, number])[] = [
       // Master Rules, Revised, from the first of 2004 to a late one of 2011.
-      ["110", 520], ["124", 1030], ["513", 1287], ["682", 184], ["1580", 380], ["1870", 618], ["1871", 1054], ["1850-prime", 1008], ["1848-prime", 1298],
+      ["110", 520], ["124", 1030], ["513", 1287], ["682", 184], ["1580", 380], ["1870", 618], ["1871", 1054],
       // The same with Maximum Tech: fractional accounting, drones and the MASH unit.
       ["531", 2], ["2021", 472], ["382-tag", 6], ["1258", 89], ["411", 13],
       // The current rules.
@@ -72,6 +82,25 @@ describe("the Solaris7 armories' vehicles", () => {
     ];
     const ours = await Promise.all(printed.map(async ([id]) => [id, vehicleBattleValue(await open(id), catalog).total]));
     expect(ours).toEqual(printed);
+    // Two layouts of Omnis that open under the current rules, for the newer equipment of another layout: their pages follow the older book.
+    const older = await Promise.all(["1850-prime", "1848-prime"].map(async (id) => vehicleBattleValue(await open(id, "master-rules-revised"), catalog).total));
+    expect(older).toEqual([1008, 1298]);
+  });
+
+  it("are worth as an Omni's layout what they are when built alone", async () => {
+    const weight = (record: VehicleRecord) => vehicleTally(record, catalog).lines.filter((line) => line.label !== "Turret").reduce((sum, line) => sum + line.tons, 0);
+    for (const [id] of SOLARIS7_VEHICLES.filter((row) => solaris7OmniRow(row[0]) !== undefined)) {
+      const layout = await solaris7VehicleOf(id, catalog, readDigest);
+      const alone = await solaris7VehicleOf(id, catalog, readDigest, layout?.editionId);
+      if (layout === undefined || alone === undefined) throw new Error(id);
+      // One armor point came off the front of these two Omnis, and their notes say so.
+      if (layout.notes["notes"]?.includes("We took one point off the front.")) {
+        expect(layout.armor.points["f"], id).toBe((alone.armor.points["f"] ?? 0) - 1);
+        alone.armor = layout.armor;
+      }
+      // An Omni's turret weighs the same in all its configurations.
+      expect([id, vehicleBattleValue(layout, catalog).total, weight(layout)]).toEqual([id, vehicleBattleValue(alone, catalog).total, weight(alone)]);
+    }
   });
 
   it("cost what their pages print", async () => {
