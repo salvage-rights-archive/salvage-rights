@@ -1,0 +1,4001 @@
+{
+ "pages": [
+  [
+   "blackpantslegion",
+   "blackpantslegion_legionnaire_20261220.html",
+   "https://theblackpantslegion.com/the-legionnaire/",
+   "20261220120000",
+   "The Legionnaire - The Black Pants Legion",
+   "The Legionnaire fan magazine main page with Issue 8 contents; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "blackpantslegion",
+   "blackpantslegion_issue_1_20261220.html",
+   "https://theblackpantslegion.com/category/issue-1/",
+   "20261220120000",
+   "Issue 1 - The Legionnaire",
+   "The Legionnaire Issue 1 contents page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "blackpantslegion",
+   "blackpantslegion_issue_1_from_the_desk_of_the_editor_20261220.html",
+   "https://theblackpantslegion.com/issue-1/from-the-desk-of-the-editor/",
+   "20261220120000",
+   "From the Desk of the Editor - The Legionnaire",
+   "The Legionnaire Issue 1 editor column; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "blackpantslegion",
+   "blackpantslegion_issue_8_into_the_berm_20261220.html",
+   "https://theblackpantslegion.com/issue-8/into-the-berm/",
+   "20261220120000",
+   "Into the Berm - The Legionnaire",
+   "The Legionnaire Issue 8 article; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "blackpantslegion",
+   "blackpantslegion_issue_8_tales_from_the_vessel_20261220.html",
+   "https://theblackpantslegion.com/issue-8/short-fiction-showcase-tales-from-the-vessel-episode-1/",
+   "20261220120000",
+   "Short Fiction Showcase: Tales from the Vessel Episode 1 - The Legionnaire",
+   "The Legionnaire Issue 8 short fiction; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_battletech_20261220.html",
+   "https://www.sunderedepoch.org/index.php/games/unofficial/battletech",
+   "20261220120000",
+   "BattleTech - Sundered Epoch",
+   "Unofficial BattleTech rules, cards and scenario downloads page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_cardstock_garrison_units_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/CardstockGarrisonUnits.pdf",
+   "20261220120000",
+   "Blood, Money, & Steel - Cardstock Garrison Units",
+   "Cardstock garrison units for the fan Alpha Strike mercenary campaign; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_garrison_units_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/GarrisonUnits.pdf",
+   "20261220120000",
+   "Blood, Money, & Steel - Garrison Units",
+   "Garrison units for the fan Alpha Strike mercenary campaign; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_alpha_strike_alternate_ammo_cards_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/BattleTech/Alpha_Strike-AlternateAmmoCardSheet_v5.pdf",
+   "20261220120000",
+   "Alpha Strike Alternate Ammunition Cards",
+   "Fan Alpha Strike alternate ammunition cards; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_alpha_strike_spa_cards_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/BattleTech/Alpha_Strike-SPA_Card_Sheet_v7.pdf",
+   "20261220120000",
+   "Alpha Strike Special Pilot Ability Cards",
+   "Fan Alpha Strike special pilot ability cards; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_alpha_strike_cheat_sheet_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/BattleTech/Alpha_Strike-Cheat_Sheet_6.2.pdf",
+   "20261220120000",
+   "Alpha Strike Cheat Sheet",
+   "Fan Alpha Strike cheat sheet; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_alpha_strike_house_rules_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/BattleTech/Alpha_Strike-House_Rules.pdf",
+   "20261220120000",
+   "Alpha Strike House Rules",
+   "Fan Alpha Strike house rules; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_alpha_strike_special_abilities_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/BattleTech/Alpha_Strike-Special_Abilities.pdf",
+   "20261220120000",
+   "Alpha Strike Special Abilities List",
+   "Fan Alpha Strike special abilities list; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_alpha_strike_destiny_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/BattleTech/AlphaStrikeDestiny.pdf",
+   "20261220120000",
+   "Alpha Strike Destiny",
+   "Fan conversion of MechWarrior Destiny to Alpha Strike; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_alpha_strike_destiny_mech_sheet_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/BattleTech/AlphaStrikeDestiny_MechSheet.pdf",
+   "20261220120000",
+   "Alpha Strike Destiny Standard Mech Sheet",
+   "Fan Alpha Strike Destiny Mech sheet; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_galtor_turning_point_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/BattleTech/HistoricalTurningPoint-Galtor.pdf",
+   "20261220120000",
+   "Galtorian Nights - Historical Turning Point: Galtor",
+   "Fan historical turning point scenario for Galtor 3025; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_tukayyid_companion_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/BattleTech/BattleTech3052-Battle_of_Tukayyid_Companion.pdf",
+   "20261220120000",
+   "Battle of Tukayyid Companion",
+   "Fan companion scenarios for the Battle of Tukayyid 3052; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sunderedepoch",
+   "sunderedepoch_scouring_sands_sortie_diagram_20261220.pdf",
+   "https://www.sunderedepoch.org/images/pdfs/BattleTech/Scouring_Sands_Sortie_Diagram.pdf",
+   "20261220120000",
+   "Scouring Sands Sortie Diagram",
+   "Fan sortie diagram for the Scouring Sands Aces campaign; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "btengineer",
+   "btengineer_home_20261220.html",
+   "http://btengineer.blogspot.com/",
+   "20261220120000",
+   "BattleTech Engineer",
+   "BattleTech Engineer fan tool blog home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "btengineer",
+   "btengineer_bots_20261220.html",
+   "http://btengineer.blogspot.com/2012/06/bots.html",
+   "20261220120000",
+   "BattleTech Engineer: Bots",
+   "BattleTech Engineer post on bots and the BattleTech Encyclopedia; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "btengineer",
+   "btengineer_sbf_broken_20261220.html",
+   "http://btengineer.blogspot.com/2021/12/plug-for-my-patreon-site-which-i-skip.html",
+   "20261220120000",
+   "Ok, SBF is simply broken - BattleTech Engineer",
+   "BattleTech Engineer status post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "btengineer",
+   "btengineer_card_maker_20261220.html",
+   "http://btengineer.blogspot.com/2019/08/some-updates-new-card-maker-released.html",
+   "20261220120000",
+   "Some Updates, New Card Maker Released! - BattleTech Engineer",
+   "BattleTech Engineer post on the fan card maker release; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "mech_log",
+   "mech_log_home_20261220.html",
+   "http://mech-log.blogspot.com/",
+   "20261220120000",
+   "Tales from the Periphery - Mech Warrior Log",
+   "Mech Warrior Log fan fiction blog home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "mech_log",
+   "mech_log_path_of_true_luck_20261220.html",
+   "http://mech-log.blogspot.com/2014/10/mech-warrior-log-brodyj-path-of-true.html",
+   "20261220120000",
+   "Mech Warrior Log - Brody.J - The path of true luck never runs smooth",
+   "Mech Warrior Log fan fiction post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "mech_log",
+   "mech_log_cooling_off_20261220.html",
+   "http://mech-log.blogspot.com/2014/10/mech-warrior-log-brodyj-cooling-off.html",
+   "20261220120000",
+   "Mech Warrior Log - Brody.J - A cooling off period",
+   "Mech Warrior Log fan fiction post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "mech_log",
+   "mech_log_schools_out_20261220.html",
+   "http://mech-log.blogspot.com/2013/10/mech-warrior-log-brocyj-schools-out.html",
+   "20261220120000",
+   "Mech Warrior Log - Brody.J - School's out forever",
+   "Mech Warrior Log fan fiction post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hangarbay",
+   "hangarbay_home_20261220.html",
+   "https://hangarbay.wordpress.com/",
+   "20261220120000",
+   "Hangar Bay - The Tale of a Battle Tech Campaign",
+   "Hangar Bay BattleTech campaign blog home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hangarbay",
+   "hangarbay_characters_20261220.html",
+   "https://hangarbay.wordpress.com/characters/",
+   "20261220120000",
+   "Hangar Bay - Characters",
+   "Hangar Bay campaign characters page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hangarbay",
+   "hangarbay_the_rundown_20261220.html",
+   "https://hangarbay.wordpress.com/the-rundown/",
+   "20261220120000",
+   "Hangar Bay - The Rundown",
+   "Hangar Bay campaign overview page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hangarbay",
+   "hangarbay_mission_3_hard_landing_20261220.html",
+   "https://hangarbay.wordpress.com/2010/03/13/mission-3-old-friends/",
+   "20261220120000",
+   "Mission 3 - Hard Landing - Hangar Bay",
+   "Hangar Bay campaign mission 3 post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hangarbay",
+   "hangarbay_workin_for_a_livin_20261220.html",
+   "https://hangarbay.wordpress.com/2009/11/15/workin-for-a-livin/",
+   "20261220120000",
+   "Workin' for a Livin' - Hangar Bay",
+   "Hangar Bay campaign post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "tukayyid",
+   "tukayyid_home_20261220.html",
+   "http://tukayyid.blogspot.com/",
+   "20261220120000",
+   "Tukayyid Campaign",
+   "Tukayyid Campaign blog home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "tukayyid",
+   "tukayyid_faction_clan_wolf_20261220.html",
+   "http://tukayyid.blogspot.com/2011/05/faction-clan-wolf.html",
+   "20261220120000",
+   "Faction: Clan Wolf - Tukayyid Campaign",
+   "Tukayyid Campaign Clan Wolf faction page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "tukayyid",
+   "tukayyid_after_action_gamenight_5_20261220.html",
+   "http://tukayyid.blogspot.com/2012/11/after-action-gamenight-5.html",
+   "20261220120000",
+   "After action Gamenight #5",
+   "Tukayyid Campaign after action report; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "tukayyid",
+   "tukayyid_going_on_hiatus_20261220.html",
+   "http://tukayyid.blogspot.com/2013/01/going-on-hiatus.html",
+   "20261220120000",
+   "Going on hiatus... - Tukayyid Campaign",
+   "Tukayyid Campaign hiatus post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "mikesalphastrike",
+   "mikesalphastrike_home_20261220.html",
+   "https://mikesalphastrike.blogspot.com/",
+   "20261220120000",
+   "Alpha Strike - Mike's Alpha Strike blog",
+   "Mike's Alpha Strike hobby blog home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "mikesalphastrike",
+   "mikesalphastrike_mech_forces_review_20261220.html",
+   "https://mikesalphastrike.blogspot.com/2017/11/a-review-of-my-current-mech-forces.html",
+   "20261220120000",
+   "A Review of my current Mech forces",
+   "Alpha Strike painted Mech force review; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "mikesalphastrike",
+   "mikesalphastrike_four_player_game_20261220.html",
+   "https://mikesalphastrike.blogspot.com/2016/08/4-player-alpha-stike-game.html",
+   "20261220120000",
+   "4 Player Alpha Stike game",
+   "Alpha Strike battle report; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "mikesalphastrike",
+   "mikesalphastrike_house_liao_3rd_crc_20261220.html",
+   "https://mikesalphastrike.blogspot.com/2016/08/house-liao-regiment-3rd-crc.html",
+   "20261220120000",
+   "House Liao Regiment 3rd CRC",
+   "Alpha Strike House Liao unit post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "inner_sphere_tales",
+   "inner_sphere_tales_home_20261220.html",
+   "https://talesfromtheinnersphere.blogspot.com/",
+   "20261220120000",
+   "Tales From the Inner Sphere",
+   "Tales From the Inner Sphere fan campaign blog home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "inner_sphere_tales",
+   "inner_sphere_tales_stirrings_on_the_periphery_20261220.html",
+   "https://talesfromtheinnersphere.blogspot.com/2021/09/stirrings-on-periphery.html",
+   "20261220120000",
+   "Stirrings on the Periphery",
+   "Tales From the Inner Sphere campaign post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "inner_sphere_tales",
+   "inner_sphere_tales_sir_dugdale_appears_20261220.html",
+   "https://talesfromtheinnersphere.blogspot.com/2020/07/battle-report-sir-dugdale-appears.html",
+   "20261220120000",
+   "Battle Report: Sir Dugdale Appears",
+   "Tales From the Inner Sphere battle report; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "inner_sphere_tales",
+   "inner_sphere_tales_battle_report_intro_rules_20261220.html",
+   "https://talesfromtheinnersphere.blogspot.com/2020/06/battle-report-intro-rules.html",
+   "20261220120000",
+   "Battle Report: Intro Rules",
+   "Tales From the Inner Sphere introductory battle report; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "arjadesrangers",
+   "arjadesrangers_home_20261220.html",
+   "https://arjadesrangers.weebly.com/",
+   "20261220120000",
+   "ARJADE'S RANGERS",
+   "Arjade's Rangers fan unit site home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "arjadesrangers",
+   "arjadesrangers_rules_and_resources_20261220.html",
+   "https://arjadesrangers.weebly.com/rules-and-resources.html",
+   "20261220120000",
+   "Rules and Resources - ARJADE'S RANGERS",
+   "Arjade's Rangers rules and resources page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "arjadesrangers",
+   "arjadesrangers_scenarios_20261220.html",
+   "https://arjadesrangers.weebly.com/scenarios.html",
+   "20261220120000",
+   "Scenarios - ARJADE'S RANGERS",
+   "Arjade's Rangers scenario index; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "arjadesrangers",
+   "arjadesrangers_scenario_1_infestation_20261220.html",
+   "https://arjadesrangers.weebly.com/scenario-1-infestation.html",
+   "20261220120000",
+   "Scenario 1: Infestation - ARJADE'S RANGERS",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "arjadesrangers",
+   "arjadesrangers_scenario_2_convoy_20261220.html",
+   "https://arjadesrangers.weebly.com/scenario-2-convoy.html",
+   "20261220120000",
+   "Scenario 2: Convoy - ARJADE'S RANGERS",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "arjadesrangers",
+   "arjadesrangers_scenario_3_guns_of_station_zero_20261220.html",
+   "https://arjadesrangers.weebly.com/scenario-3-guns-of-station-zero.html",
+   "20261220120000",
+   "Scenario 3: Guns of Station Zero - ARJADE'S RANGERS",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "arjadesrangers",
+   "arjadesrangers_scenario_4_pirate_panty_raid_20261220.html",
+   "https://arjadesrangers.weebly.com/scenario-4-pirate-panty-raid.html",
+   "20261220120000",
+   "Scenario 4: Pirate Panty Raid - ARJADE'S RANGERS",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "arjadesrangers",
+   "arjadesrangers_scenario_5_siege_mode_activate_20261220.html",
+   "https://arjadesrangers.weebly.com/scenario-5-siege-mode-activate.html",
+   "20261220120000",
+   "Scenario 5: Siege Mode Activate - ARJADE'S RANGERS",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "arjadesrangers",
+   "arjadesrangers_scenario_6_not_enough_crystals_20261220.html",
+   "https://arjadesrangers.weebly.com/scenario-6-not-enough-crystals.html",
+   "20261220120000",
+   "Scenario 6: Not Enough Crystals - ARJADE'S RANGERS",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "arjadesrangers",
+   "arjadesrangers_scenario_7_the_sewers_20261220.html",
+   "https://arjadesrangers.weebly.com/scenario-7-the-sewers.html",
+   "20261220120000",
+   "Scenario 7: The Sewers - ARJADE'S RANGERS",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "arjadesrangers",
+   "arjadesrangers_battle_reps_battletech_20261220.html",
+   "https://arjadesrangers.weebly.com/blog-and-battle-reps/category/battletech",
+   "20261220120000",
+   "Battletech - ARJADE'S RANGERS Blog and Battle Reps",
+   "Arjade's Rangers BattleTech battle reports category; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "realmechislove",
+   "realmechislove_protomech_fancomic_20261220.html",
+   "https://www.realmechislove.com/protomechfancomic",
+   "20261220120000",
+   "Protomech - Real Mech Is Love",
+   "Protomech fan comic page; art commission and shop links were not archived; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "greggles",
+   "greggles_big_kevs_brigade_20261220.html",
+   "https://www.greggles.art/big-kevs-brigade",
+   "20261220120000",
+   "Big Kev's Brigade - Greggles",
+   "Big Kev's Brigade BattleTech fan comic and miniature art page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "greggles",
+   "greggles_battletech_gallery_20261220.html",
+   "https://www.greggles.art/battletechdrop",
+   "20261220120000",
+   "BattleTech - Greggles",
+   "Greggles BattleTech image gallery page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "greggles",
+   "greggles_wolf_dragoons_20261220.html",
+   "https://www.greggles.art/wolfdragoons",
+   "20261220120000",
+   "Wolf's Dragoons Alpha Regiment (Battletech) - Greggles",
+   "Greggles Wolf's Dragoons Alpha Regiment miniatures page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "greggles",
+   "greggles_urbanmech_20261220.html",
+   "https://www.greggles.art/big-kevs-brigade/urbanmech",
+   "20261220120000",
+   "Urbanmech, Big Kev's Brigade - Greggles",
+   "Big Kev's Brigade Urbanmech fan comic page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "flaming_devil_monkeys",
+   "flaming_devil_monkeys_home_20261220.html",
+   "https://flaming-devil-monkeys.netlify.app/",
+   "20261220120000",
+   "Flaming Devil Monkeys",
+   "Flaming Devil Monkeys fan mercenary unit home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "flaming_devil_monkeys",
+   "flaming_devil_monkeys_fiction_20261220.html",
+   "https://flaming-devil-monkeys.netlify.app/fiction",
+   "20261220120000",
+   "Flaming Devil Monkeys - Fiction",
+   "Flaming Devil Monkeys fiction index; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "flaming_devil_monkeys",
+   "flaming_devil_monkeys_missions_20261220.html",
+   "https://flaming-devil-monkeys.netlify.app/missions",
+   "20261220120000",
+   "Flaming Devil Monkeys - Mission History",
+   "Flaming Devil Monkeys mission history; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "flaming_devil_monkeys",
+   "flaming_devil_monkeys_mechwarriors_20261220.html",
+   "https://flaming-devil-monkeys.netlify.app/mechwarriors",
+   "20261220120000",
+   "Flaming Devil Monkeys - Mechwarriors",
+   "Flaming Devil Monkeys MechWarrior roster; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "flaming_devil_monkeys",
+   "flaming_devil_monkeys_fiction_atouk_20261220.html",
+   "https://flaming-devil-monkeys.netlify.app/fiction/3069/05/06/atouk",
+   "20261220120000",
+   "Flaming Devil Monkeys - Fiction: ATOUK",
+   "Flaming Devil Monkeys unit fiction ATOUK; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "flaming_devil_monkeys",
+   "flaming_devil_monkeys_fiction_baxter_20261220.html",
+   "https://flaming-devil-monkeys.netlify.app/fiction/3068/10/03/baxter",
+   "20261220120000",
+   "Flaming Devil Monkeys - Fiction: BAXTER",
+   "Flaming Devil Monkeys unit fiction BAXTER; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "flaming_devil_monkeys",
+   "flaming_devil_monkeys_fiction_mbeki_20261220.html",
+   "https://flaming-devil-monkeys.netlify.app/fiction/3068/06/18/mbeki",
+   "20261220120000",
+   "Flaming Devil Monkeys - Fiction: MBEKI",
+   "Flaming Devil Monkeys unit fiction MBEKI; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hakujin",
+   "hakujin_battletech_home_20261220.html",
+   "http://hakujin.net/Btech/btech.html",
+   "20261220120000",
+   "Marauder's BattleTech Web Site",
+   "Marauder's BattleTech fan site home page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hakujin",
+   "hakujin_clan_wolf_20261220.html",
+   "http://hakujin.net/Btech/clanwolf.html",
+   "20261220120000",
+   "Clan Wolf - Marauder's BattleTech Web Site",
+   "Clan Wolf Council Hall fan page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hakujin",
+   "hakujin_project_vanguard_20261220.html",
+   "http://hakujin.net/Btech/Vanguard/provan.html",
+   "20261220120000",
+   "Project Vanguard - Marauder's BattleTech Web Site",
+   "Project Vanguard fan faction page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hakujin",
+   "hakujin_california_brigade_20261220.html",
+   "http://hakujin.net/Btech/CalBrig/calbrig.html",
+   "20261220120000",
+   "California Brigade - Marauder's BattleTech Web Site",
+   "California Brigade fan faction page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hakujin",
+   "hakujin_qa_20261220.html",
+   "http://hakujin.net/Btech/btechq-a.html",
+   "20261220120000",
+   "BattleTech Q&A - Marauder's BattleTech Web Site",
+   "BattleTech questions and answers page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hakujin",
+   "hakujin_getting_started_20261220.html",
+   "http://hakujin.net/Btech/getstart.html",
+   "20261220120000",
+   "Getting Started In BattleTech - Marauder's BattleTech Web Site",
+   "Getting started guide for BattleTech; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hakujin",
+   "hakujin_maps_20261220.html",
+   "http://hakujin.net/Btech/ismap.html",
+   "20261220120000",
+   "Maps of the Inner Sphere - Marauder's BattleTech Web Site",
+   "Inner Sphere maps page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hakujin",
+   "hakujin_links_20261220.html",
+   "http://hakujin.net/Btech/btlinks.html",
+   "20261220120000",
+   "BattleTech Web Sites - Marauder's BattleTech Web Site",
+   "Old BattleTech web links page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hakujin",
+   "hakujin_source_material_20261220.html",
+   "http://hakujin.net/Btech/source.html",
+   "20261220120000",
+   "Source Material - Marauder's BattleTech Web Site",
+   "BattleTech source material list; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hakujin",
+   "hakujin_disclaimers_20261220.html",
+   "http://hakujin.net/Btech/disclaim.html",
+   "20261220120000",
+   "Copyrights and Disclaimers - Marauder's BattleTech Web Site",
+   "Site copyright and disclaimer page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_index_20261220.html",
+   "https://battletech.cavaliercavalry.com/index.shtml",
+   "20261220120000",
+   "Cavalier Cavalry Productions - Battletech",
+   "Cavalier Cavalry Productions BattleTech humor archive home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_pdf_library_20261220.html",
+   "https://battletech.cavaliercavalry.com/btpdf.shtml",
+   "20261220120000",
+   "Cavalier Cavalry Productions - PDF Archive",
+   "Cavalier Cavalry PDF library index; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_miniature_rules_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrules.shtml",
+   "20261220120000",
+   "Cavalier Cavalry Miniature Rules",
+   "Cavalier Cavalry fan miniature rules page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_according_20261220.html",
+   "https://battletech.cavaliercavalry.com/according.shtml",
+   "20261220120000",
+   "The Inner Sphere According to the Cavalier Cavalry",
+   "Fan humor page about the Inner Sphere; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_restaurants_20261220.html",
+   "https://battletech.cavaliercavalry.com/restaurants.shtml",
+   "20261220120000",
+   "The Restaurants of the Battletech Universe",
+   "Fan humor page about BattleTech restaurants; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_demotivational_20261220.html",
+   "https://battletech.cavaliercavalry.com/demotivational.shtml",
+   "20261220120000",
+   "Battletech Demotivational Posters",
+   "Fan demotivational poster page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_wallpapers_20261220.html",
+   "https://battletech.cavaliercavalry.com/wallpaper.shtml",
+   "20261220120000",
+   "Cavalier Cavalry Wallpapers",
+   "Fan wallpaper page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_lexicon_20261220.html",
+   "https://battletech.cavaliercavalry.com/lll.shtml",
+   "20261220120000",
+   "LiaoFan's Little Lexicon",
+   "Fan BattleTech humor lexicon; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_interstellar_geographic_20261220.html",
+   "https://battletech.cavaliercavalry.com/igs.shtml",
+   "20261220120000",
+   "Interstellar Geographic Society",
+   "Fan humor page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_mechflix_20261220.html",
+   "https://battletech.cavaliercavalry.com/mechflix.shtml",
+   "20261220120000",
+   "MechFlix",
+   "Fan MechFlix humor page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_001_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive001.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 1: In The Beginning...",
+   "Cavalier Cavalry Mercenary Review Archive comic page 1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_002_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive002.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 2: The Wrath of Con",
+   "Cavalier Cavalry Mercenary Review Archive comic page 2; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_003_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive003.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 3: Dice-y Situations",
+   "Cavalier Cavalry Mercenary Review Archive comic page 3; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_004_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive004.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 4: Indiana Dreaming",
+   "Cavalier Cavalry Mercenary Review Archive comic page 4; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_005_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive005.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 5: Last Days of Summer",
+   "Cavalier Cavalry Mercenary Review Archive comic page 5; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_006_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive006.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 6: Fall-ing For The First Time",
+   "Cavalier Cavalry Mercenary Review Archive comic page 6; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_007_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive007.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 7: Trick or... naw, just trick.",
+   "Cavalier Cavalry Mercenary Review Archive comic page 7; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_008_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive008.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 8: The Season for Jade and Purple Turkey",
+   "Cavalier Cavalry Mercenary Review Archive comic page 8; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_009_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive009.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 9: The Twelve 'Mechs of X-Mas",
+   "Cavalier Cavalry Mercenary Review Archive comic page 9; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_010_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive010.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 10: Nobody's Perfect / Giant Suprises",
+   "Cavalier Cavalry Mercenary Review Archive comic page 10; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_011_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive011.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 11: Short Timers",
+   "Cavalier Cavalry Mercenary Review Archive comic page 11; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_012_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive012.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 12: The Nine Billion Names of Loot",
+   "Cavalier Cavalry Mercenary Review Archive comic page 12; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_013_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive013.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 13: The Full Deck",
+   "Cavalier Cavalry Mercenary Review Archive comic page 13; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_014_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive014.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 14: Not Helping",
+   "Cavalier Cavalry Mercenary Review Archive comic page 14; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_015_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive015.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 15: There's Only One Person Who Would Dare",
+   "Cavalier Cavalry Mercenary Review Archive comic page 15; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_016_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive016.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 16: There Are A Lot More People Involved",
+   "Cavalier Cavalry Mercenary Review Archive comic page 16; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_017_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive017.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 17: Real Life In Ancient Rome",
+   "Cavalier Cavalry Mercenary Review Archive comic page 17; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_018_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive018.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 18: Jade Falcons in the Avacado Jungle of...",
+   "Cavalier Cavalry Mercenary Review Archive comic page 18; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_019_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive019.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 19: Cultural Idiosyncracies",
+   "Cavalier Cavalry Mercenary Review Archive comic page 19; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_020_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive020.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 20: Restaurant Row",
+   "Cavalier Cavalry Mercenary Review Archive comic page 20; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_021_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive021.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 21: Captain of Our Hearts",
+   "Cavalier Cavalry Mercenary Review Archive comic page 21; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_022_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive022.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 22: CARUSEL! RENEW! RENEW!",
+   "Cavalier Cavalry Mercenary Review Archive comic page 22; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_023_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive023.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 23: Oh, God? It's me, Doug.",
+   "Cavalier Cavalry Mercenary Review Archive comic page 23; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_024_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive024.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 24: A Comic Page 70 Years In The Making",
+   "Cavalier Cavalry Mercenary Review Archive comic page 24; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_archive_025_20261220.html",
+   "https://battletech.cavaliercavalry.com/mrarchive025.shtml",
+   "20261220120000",
+   "Mercenary Review Archive 25: Century City",
+   "Cavalier Cavalry Mercenary Review Archive comic page 25; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_solaris_city_map_20261220.pdf",
+   "https://battletech.cavaliercavalry.com/documents/solariscity1-2.pdf",
+   "20261220120000",
+   "Central Solaris City Map",
+   "Fan map of central Solaris City; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_solaris_city_suburbs_map_20261220.pdf",
+   "https://battletech.cavaliercavalry.com/documents/solariscitysuburbs1-2.pdf",
+   "20261220120000",
+   "Solaris City and Suburbs Map",
+   "Fan map of Solaris City and suburbs; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_solaris_locations_guide_20261220.pdf",
+   "https://battletech.cavaliercavalry.com/documents/solaris%20guide1-2.pdf",
+   "20261220120000",
+   "Guide to Solaris Locations",
+   "Fan guide to Solaris locations; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_aberystwyth_map_20261220.pdf",
+   "https://battletech.cavaliercavalry.com/documents/AberSatteliteNoGrid.pdf",
+   "20261220120000",
+   "Map of Aberystwyth, Lyran Commonwealth",
+   "Fan map of Aberystwyth; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_miniature_rules_collection_20261220.pdf",
+   "https://battletech.cavaliercavalry.com/documents/MiniatureRulesCollection1.pdf",
+   "20261220120000",
+   "Miniature Rules Vol. I",
+   "Cavalier Cavalry fan miniature rules collection; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_aerotech2_guide_20261220.pdf",
+   "https://battletech.cavaliercavalry.com/documents/at2guide.pdf",
+   "20261220120000",
+   "AeroTech 2 Guide",
+   "Cavalier Cavalry AeroTech 2 fan guide; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_red_array_tro_20261220.pdf",
+   "https://battletech.cavaliercavalry.com/documents/redarrayfinal.pdf",
+   "20261220120000",
+   "Red Array",
+   "Cavalier Cavalry Red Array fan TRO; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_aber_tro_20261220.pdf",
+   "https://battletech.cavaliercavalry.com/documents/systemtest.pdf",
+   "20261220120000",
+   "ABER TRO",
+   "Cavalier Cavalry ABER fan TRO; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "cavalier_cavalry",
+   "cavalier_cavalry_clan_2830_tro_20261220.pdf",
+   "https://battletech.cavaliercavalry.com/documents/tro2830.pdf",
+   "20261220120000",
+   "Clan 2830 TRO",
+   "Cavalier Cavalry Clan 2830 fan TRO; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "timeldred",
+   "timeldred_battletech_fallout_1995_20261220.html",
+   "https://timeldred.com/battletechfallout1995/",
+   "20261220120000",
+   "Battletech: Fallout, 1995 - Tim Eldred",
+   "Tim Eldred article on the 1995 fan BattleTech animation Fallout; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "secretsofbattletech",
+   "secretsofbattletech_archive_20261220.html",
+   "https://secretsofbattletech.substack.com/archive",
+   "20261220120000",
+   "Archive - Secrets of BattleTech",
+   "Secrets of BattleTech fan newsletter archive; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "secretsofbattletech",
+   "secretsofbattletech_battletech_as_grimdark_20261220.html",
+   "https://secretsofbattletech.substack.com/p/battletech-as-grimdark",
+   "20261220120000",
+   "BattleTech as Grimdark",
+   "Secrets of BattleTech article on grimdark BattleTech stories; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "secretsofbattletech",
+   "secretsofbattletech_3026_outworlds_alliance_20261220.html",
+   "https://secretsofbattletech.substack.com/p/3026-outworlds-alliance",
+   "20261220120000",
+   "3026: Outworlds Alliance",
+   "Secrets of BattleTech campaign briefing for the Outworlds Alliance 3026; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "secretsofbattletech",
+   "secretsofbattletech_mysteries_of_the_protomech_20261220.html",
+   "https://secretsofbattletech.substack.com/p/mysteries-of-the-protomech",
+   "20261220120000",
+   "Mysteries of the ProtoMech",
+   "Secrets of BattleTech article on the ProtoMech; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "magyarisirregulars",
+   "magyarisirregulars_home_20261220.html",
+   "https://magyarisirregulars.blogspot.com/",
+   "20261220120000",
+   "Magyari's Irregulars - 3145",
+   "Magyari's Irregulars 3145 fan fiction blog home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "magyarisirregulars",
+   "magyarisirregulars_raymonds_roughnecks_20261220.html",
+   "https://magyarisirregulars.blogspot.com/2018/03/raymonds-roughnecks-what-we-know-so-far.html",
+   "20261220120000",
+   "Raymond's Roughnecks - What we know so far",
+   "Magyari's Irregulars 3145 fiction post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "magyarisirregulars",
+   "magyarisirregulars_journal_irisz_magyari_20261220.html",
+   "https://magyarisirregulars.blogspot.com/2018/02/from-personal-journal-of-irisz-magyari.html",
+   "20261220120000",
+   "From the personal journal of Irisz Magyari",
+   "Magyari's Irregulars 3145 fiction post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "magyarisirregulars",
+   "magyarisirregulars_stalking_the_wolf_20261220.html",
+   "https://magyarisirregulars.blogspot.com/2018/02/stalking-wolf.html",
+   "20261220120000",
+   "Stalking the Wolf",
+   "Magyari's Irregulars 3145 fiction post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "firestorm",
+   "firestorm_home_20261220.html",
+   "https://firestorm.neocities.org/",
+   "20261220120000",
+   "The Mech Bay - Firestorm",
+   "Firestorm The Mech Bay fan site home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "firestorm",
+   "firestorm_about_20261220.html",
+   "https://firestorm.neocities.org/about.html",
+   "20261220120000",
+   "The Mech Bay - About",
+   "Firestorm The Mech Bay about page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "firestorm",
+   "firestorm_fan_art_20261220.html",
+   "https://firestorm.neocities.org/fanart.html",
+   "20261220120000",
+   "The Mech Bay: my fan art",
+   "Firestorm BattleTech and MechCommander fan art page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "warhawkppc",
+   "warhawkppc_warhawk_drawings_20261220.html",
+   "http://warhawkppc.freeservers.com/warhawk.html",
+   "20261220120000",
+   "Warhawk Drawings",
+   "Warhawk BattleTech drawing page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "warhawkppc",
+   "warhawkppc_whongus_missile_mech_20261220.html",
+   "http://warhawkppc.freeservers.com/whonguslobber.html",
+   "20261220120000",
+   "Whongus Missile Mech",
+   "Warhawk Whongus missile Mech drawing page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "warhawkppc",
+   "warhawkppc_khan_marthe_pryde_20261220.html",
+   "http://warhawkppc.freeservers.com/marthe.html",
+   "20261220120000",
+   "Khan Marthe Pryde",
+   "Warhawk drawing of Khan Marthe Pryde; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "warhawkppc",
+   "warhawkppc_cassie_suthorn_20261220.html",
+   "http://warhawkppc.freeservers.com/closequartersz.html",
+   "20261220120000",
+   "Cassie Suthorn",
+   "Warhawk Cassie Suthorn drawing page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_home_20261220.html",
+   "http://www.atlas7d.freeservers.com/about.html",
+   "20261220120000",
+   "Atlas7D Home Page",
+   "Atlas7D custom BattleTech designs home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_epee_epr_22d_20261220.html",
+   "http://www.atlas7d.freeservers.com/epee_epr-22d.htm",
+   "20261220120000",
+   "EPR-22D Epee",
+   "Atlas7D custom BattleMech EPR-22D Epee; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_atlas_dirty_harry_20261220.html",
+   "http://www.atlas7d.freeservers.com/atlas_dirty_harry_as7-dh.htm",
+   "20261220120000",
+   "AS7-DH Atlas",
+   "Atlas7D custom BattleMech AS7-DH Atlas Dirty Harry; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_hunchback_hbk_7m_20261220.html",
+   "http://www.atlas7d.freeservers.com/hunchback_hbk-7m.htm",
+   "20261220120000",
+   "HBK-7M Hunchback",
+   "Atlas7D custom BattleMech HBK-7M Hunchback; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_hunchback_hbk_6s_20261220.html",
+   "http://www.atlas7d.freeservers.com/hunckback_hbk-6s.htm",
+   "20261220120000",
+   "HBK-6S Hunchback",
+   "Atlas7D custom BattleMech HBK-6S Hunchback; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_landsheckt_lnd_1r_20261220.html",
+   "http://www.atlas7d.freeservers.com/landsheckt_lnd-1r.htm",
+   "20261220120000",
+   "LND-1R Landsheckt",
+   "Atlas7D custom BattleMech LND-1R Landsheckt; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_marrion_mar_1d_20261220.html",
+   "http://www.atlas7d.freeservers.com/marrion_mar-1d.htm",
+   "20261220120000",
+   "MAR-1D Marrion",
+   "Atlas7D custom BattleMech MAR-1D Marrion; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_totenvogel_tv_gl_1a_20261220.html",
+   "http://www.atlas7d.freeservers.com/totenvogel_tv-gl-1a.htm",
+   "20261220120000",
+   "TV-GL-1A Totenvogel",
+   "Atlas7D custom BattleMech TV-GL-1A Totenvogel; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_crab_crb_29k_20261220.html",
+   "http://www.atlas7d.freeservers.com/crab_crb-29k.htm",
+   "20261220120000",
+   "CRB-29K Crab",
+   "Atlas7D custom BattleMech CRB-29K Crab; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_cadet_20261220.html",
+   "http://www.atlas7d.freeservers.com/cadet.htm",
+   "20261220120000",
+   "Cadet",
+   "Atlas7D custom Cadet design; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_destructor_dcr_7d_20261220.html",
+   "http://www.atlas7d.freeservers.com/destructor_dcr-7d.htm",
+   "20261220120000",
+   "DCR-7D Destructor",
+   "Atlas7D custom BattleMech DCR-7D Destructor; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_caesar_ces_4d_20261220.html",
+   "http://www.atlas7d.freeservers.com/caesar_ces-4d.htm",
+   "20261220120000",
+   "CES-4D Caesar",
+   "Atlas7D custom BattleMech CES-4D Caesar; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_paladin_artillery_vehicle_20261220.html",
+   "http://www.atlas7d.freeservers.com/paladin_mk_2.htm",
+   "20261220120000",
+   "Paladin Artillery Vehicle",
+   "Atlas7D custom Paladin artillery vehicle; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "atlas7d",
+   "atlas7d_disclaimer_20261220.html",
+   "http://www.atlas7d.freeservers.com/custom2.html",
+   "20261220120000",
+   "Atlas7D Legal Disclaimer",
+   "Atlas7D custom design legal disclaimer; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_index_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/",
+   "20261220120000",
+   "BattleTechnical - Customized BattleTech",
+   "Dragon's Hobbies BattleTechnical custom BattleTech home; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_basics_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/basics.html",
+   "20261220120000",
+   "BattleTechnical - Basics",
+   "Dragon's Hobbies BattleTechnical basics; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_variants_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/variant.html",
+   "20261220120000",
+   "BattleTechnical - Variants",
+   "Dragon's Hobbies BattleTechnical variants; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_links_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/links.html",
+   "20261220120000",
+   "BattleTechnical - Links",
+   "Dragon's Hobbies BattleTechnical links; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_index_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech.html",
+   "20261220120000",
+   "BattleTech Mech Index - Custom Mech Index",
+   "Dragon's Hobbies custom BattleMech index; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_campaign_intro_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/beta/beta00.html",
+   "20261220120000",
+   "BattleTechnical Campaign - Intro",
+   "Dragon's Hobbies BattleTechnical campaign intro; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_campaign_1_1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/beta/beta01.html",
+   "20261220120000",
+   "BattleTechnical Campaign - 1.1",
+   "Dragon's Hobbies BattleTechnical campaign page 1.1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_campaign_1_2_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/beta/beta02.html",
+   "20261220120000",
+   "BattleTechnical Campaign - 1.2",
+   "Dragon's Hobbies BattleTechnical campaign page 1.2; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_campaign_1_3_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/beta/beta03.html",
+   "20261220120000",
+   "BattleTechnical Campaign - 1.3",
+   "Dragon's Hobbies BattleTechnical campaign page 1.3; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_campaign_1_4_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/beta/beta14.html",
+   "20261220120000",
+   "BattleTechnical Campaign - 1.4",
+   "Dragon's Hobbies BattleTechnical campaign page 1.4; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_campaign_2_1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/beta/beta21.html",
+   "20261220120000",
+   "BattleTechnical Campaign - 2.1",
+   "Dragon's Hobbies BattleTechnical campaign page 2.1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_campaign_2_2_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/beta/beta22.html",
+   "20261220120000",
+   "BattleTechnical Campaign - 2.2",
+   "Dragon's Hobbies BattleTechnical campaign page 2.2; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_campaign_territory_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/beta/territory22.html",
+   "20261220120000",
+   "BattleTechnical Campaign - Territory Map",
+   "Dragon's Hobbies BattleTechnical campaign territory map page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "aivincen",
+   "aivincen_battletech_20261220.html",
+   "https://aivincen.fortunecity.ws/battletech.html",
+   "20261220120000",
+   "Ted's Haven - BattleTech",
+   "Ted's Haven BattleTech fan page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "aivincen",
+   "aivincen_mechwarrior_20261220.html",
+   "https://aivincen.fortunecity.ws/mechwarrior.html",
+   "20261220120000",
+   "Ted's Haven - MechWarrior",
+   "Ted's Haven MechWarrior fan page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "sorrowclown",
+   "sorrowclown_commando_quarterly_3067_20261220.pdf",
+   "http://www.sorrowclown.de/Battletech/Magazine/BattleTech%20-%20Magazine%20-%20Commander%20Quarterly%203067.pdf",
+   "20261220120000",
+   "BattleTech Magazine - Commando Quarterly 3067",
+   "Commando Quarterly fan magazine PDF issue hosted on sorrowclown.de; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "portbelisario",
+   "portbelisario_label_battletech_20261220.html",
+   "http://portbelisario.blogspot.com/search/label/Battletech",
+   "20261220120000",
+   "18º de Port Belisario: Battletech",
+   "18º de Port Belisario BattleTech label page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "portbelisario",
+   "portbelisario_battlemech_confederacion_capela_20261220.html",
+   "http://portbelisario.blogspot.com/2020/01/battlemech-de-la-confederacion-de-capela.html",
+   "20261220120000",
+   "Battlemech de la Confederación de Capela",
+   "18º de Port Belisario post with a Confederation of Capella BattleMech; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "losplumasrojas",
+   "losplumasrojas_label_battletech_20261220.html",
+   "http://losplumasrojas.blogspot.com/search/label/Battletech",
+   "20261220120000",
+   "LOS PLUMAS ROJAS: Battletech",
+   "Los Plumas Rojas BattleTech label page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "losplumasrojas",
+   "losplumasrojas_verano_battletech_20261220.html",
+   "http://losplumasrojas.blogspot.com/2019/07/aprovecho-el-verano-con-battletech.html",
+   "20261220120000",
+   "Aprovecho el verano con Battletech",
+   "Los Plumas Rojas BattleTech summer post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hastaelultimocartucho",
+   "hastaelultimocartucho_campana_battletech_20261220.html",
+   "http://hastaelultimocartucho.blogspot.com/2013/06/empiezo-mi-campana-de-battletech.html",
+   "20261220120000",
+   "Empiezo mi campaña de Battletech",
+   "¡Hasta el último cartucho! BattleTech campaign post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "hastaelultimocartucho",
+   "hastaelultimocartucho_label_battletech_20261220.html",
+   "http://hastaelultimocartucho.blogspot.com/search/label/Battletech",
+   "20261220120000",
+   "¡Hasta el último cartucho!: Battletech",
+   "¡Hasta el último cartucho! BattleTech label page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "chtulhusworkshop",
+   "chtulhusworkshop_tag_battletech_20261220.html",
+   "https://chtulhusworkshop.wordpress.com/tag/battletech/",
+   "20261220120000",
+   "Battletech - chtulhusworkshop",
+   "chtulhusworkshop BattleTech tag page; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "chtulhusworkshop",
+   "chtulhusworkshop_battletech_on_bottlecaps_part_1_20261220.html",
+   "https://chtulhusworkshop.wordpress.com/2015/10/10/battletech-on-bottlecaps-battletech-on-a-budget-part-1-building-the-mechs/",
+   "20261220120000",
+   "Battletech on Bottlecaps / Battletech on a Budget. Part 1 - Building the 'mechs",
+   "chtulhusworkshop budget BattleTech building post; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_bizy_bear_mean_bear_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/bizy_bear_mean_bear.html",
+   "20261220120000",
+   "Bizy Bear",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Bizy Bear; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_bastage_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/bastage.html",
+   "20261220120000",
+   "Bastage",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Bastage; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_arcangel_777_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/arcangel_777.html",
+   "20261220120000",
+   "ArcAngel 777",
+   "Dragon's Hobbies BattleTechnical custom BattleMech ArcAngel 777; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_andraus_havoc_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/andraus_havoc.html",
+   "20261220120000",
+   "Andraus",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Andraus; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_litemite_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/litemite.html",
+   "20261220120000",
+   "LiteMite",
+   "Dragon's Hobbies BattleTechnical custom BattleMech LiteMite; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_bastage_alpha_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/bastage_alpha.html",
+   "20261220120000",
+   "Bastage Alpha",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Bastage Alpha; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_dreadnok_ripper_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/dreadnok_ripper.html",
+   "20261220120000",
+   "Dreadnok",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Dreadnok; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_angry_panda_red_panda_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/angry_panda_red_panda.html",
+   "20261220120000",
+   "Angry Panda",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Angry Panda; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_tyny_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/tyny.html",
+   "20261220120000",
+   "Tyny",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Tyny; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_bear_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/bear.html",
+   "20261220120000",
+   "Bear",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Bear; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_guillotine_iic-efm_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/guillotine_iic-efm.html",
+   "20261220120000",
+   "Guillotine IIC-EFM",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Guillotine IIC-EFM; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_behemoth_efm_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/behemoth_efm.html",
+   "20261220120000",
+   "Behemoth EFM",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Behemoth EFM; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_beowulf_iic_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/beowulf_iic.html",
+   "20261220120000",
+   "Beowulf IIC",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Beowulf IIC; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_hellbringer_loki_c-efm_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/hellbringer_loki_c-efm.html",
+   "20261220120000",
+   "Hellbringer C-EFM",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Hellbringer C-EFM; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_deathsman_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/deathsman.html",
+   "20261220120000",
+   "Deathsman",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Deathsman; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_beowulf_iic_2_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/beowulf_iic_2.html",
+   "20261220120000",
+   "Beowulf IIC 2",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Beowulf IIC 2; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_kill-n-u_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/kill-n-u.html",
+   "20261220120000",
+   "Kill-N-U",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Kill-N-U; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_gentle_ben_101a_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/gentle_ben_101a.html",
+   "20261220120000",
+   "Gentle Ben 101A",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Gentle Ben 101A; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_conjurer_hellhound_dw101_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/conjurer_hellhound_dw101.html",
+   "20261220120000",
+   "Conjurer DW101",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Conjurer DW101; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_orion_iic_dw102_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/orion_iic_dw102.html",
+   "20261220120000",
+   "Orion IIC DW102",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Orion IIC DW102; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_knight_l26_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/knight_l26.html",
+   "20261220120000",
+   "Knight L26",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Knight L26; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_corvis_d1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/corvis_d1.html",
+   "20261220120000",
+   "Corvis D1",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Corvis D1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_swifty_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/swifty.html",
+   "20261220120000",
+   "Swifty",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Swifty; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_knight_m41_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/knight_m41.html",
+   "20261220120000",
+   "Knight M41",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Knight M41; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_joker_a1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/joker_a1.html",
+   "20261220120000",
+   "Joker A1",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Joker A1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_mega-death_monster_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/mega-death_monster.html",
+   "20261220120000",
+   "Mega-Death",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Mega-Death; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_maximum_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/maximum.html",
+   "20261220120000",
+   "Maximum",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Maximum; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_stone_dragon_prime_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/stone_dragon__prime.html",
+   "20261220120000",
+   "Stone Dragon",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Stone Dragon; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_maxus_minimus_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/maxus_minimus.html",
+   "20261220120000",
+   "Maxus",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Maxus; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_stone_rhino_behemoth_dw6225_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/stone_rhino_behemoth_dw6225.html",
+   "20261220120000",
+   "Stone Rhino DW6225",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Stone Rhino DW6225; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_mortem_cbk_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/mortem_cbk.html",
+   "20261220120000",
+   "Mortem",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Mortem; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_thunderhead_turtle_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/thunderhead_turtle.html",
+   "20261220120000",
+   "Thunderhead",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Thunderhead; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_ozark_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/ozark.html",
+   "20261220120000",
+   "Ozark",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Ozark; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_tower_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/tower.html",
+   "20261220120000",
+   "Tower",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Tower; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_phantom_efm_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/phantom_efm.html",
+   "20261220120000",
+   "Phantom EFM",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Phantom EFM; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_tower_a_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/tower_a.html",
+   "20261220120000",
+   "Tower A",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Tower A; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_rat_kingpin_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/rat_kingpin.html",
+   "20261220120000",
+   "Rat",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Rat; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_stalker_lumber_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/stalker_lumber.html",
+   "20261220120000",
+   "Stalker",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Stalker; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_stooping_hawk_d-efm_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/stooping_hawk_d-efm.html",
+   "20261220120000",
+   "Stooping Hawk D-EFM",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Stooping Hawk D-EFM; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_vulcan_iic-efm_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/vulcan_iic-efm.html",
+   "20261220120000",
+   "Vulcan IIC-EFM",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Vulcan IIC-EFM; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_werewolf_tracker_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/werewolf_tracker.html",
+   "20261220120000",
+   "Werewolf",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Werewolf; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_werewolf_iic-efm_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/werewolf_iic-efm.html",
+   "20261220120000",
+   "Werewolf IIC-EFM",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Werewolf IIC-EFM; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_yogi_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/yogi.html",
+   "20261220120000",
+   "Yogi",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Yogi; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_nightmare_stg-3r-n1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/nightmare_stg-3r-n1.html",
+   "20261220120000",
+   "Nightmare STG-3R-N1",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Nightmare STG-3R-N1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_beowulf_beo-df_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/beowulf_beo-df.html",
+   "20261220120000",
+   "Beowulf BEO-DF",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Beowulf BEO-DF; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_orlowski_rlw-sk1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/orlowski_rlw-sk1.html",
+   "20261220120000",
+   "Orlowski RLW-SK1",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Orlowski RLW-SK1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_balrog_blr-1g-a1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/balrog_blr-1g-a1.html",
+   "20261220120000",
+   "Balrog BLR-1G-A1",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Balrog BLR-1G-A1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_whisper_wsp-1a-l1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/whisper_wsp-1a-l1.html",
+   "20261220120000",
+   "Whisper WSP-1A-L1",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Whisper WSP-1A-L1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_blaster_rfl-3n-b2_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/blaster_rfl-3n-b2.html",
+   "20261220120000",
+   "Blaster RFL-3N-B2",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Blaster RFL-3N-B2; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_warhammer_whm-6d1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/warhammer_whm-6d1.html",
+   "20261220120000",
+   "Warhammer WHM-6D1",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Warhammer WHM-6D1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_bulldog_blr-1g-b2_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/bulldog_blr-1g-b2.html",
+   "20261220120000",
+   "Bulldog BLR-1G-B2",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Bulldog BLR-1G-B2; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_number5_blr-1g-n5_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/number5_blr-1g-n5.html",
+   "20261220120000",
+   "Number5 BLR-1G-N5",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Number5 BLR-1G-N5; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_warhammer_whm-6d2_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/warhammer_whm-6d2.html",
+   "20261220120000",
+   "Warhammer WHM-6D2",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Warhammer WHM-6D2; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_mooch_shd-2h-m1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/mooch_shd-2h-m1.html",
+   "20261220120000",
+   "Mooch SHD-2H-M1",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Mooch SHD-2H-M1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_rat_rt-a1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/rat_rt-a1.html",
+   "20261220120000",
+   "Rat RT-A1",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Rat RT-A1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_scrappy_scr-a1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/scrappy_scr-a1.html",
+   "20261220120000",
+   "Scrappy SCR-A1",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Scrappy SCR-A1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_squee_sq-10_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/squee_sq-10.html",
+   "20261220120000",
+   "Squee SQ-10",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Squee SQ-10; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_squee_sq-11_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/squee_sq-11.html",
+   "20261220120000",
+   "Squee SQ-11",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Squee SQ-11; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_squee_sq-12_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/squee_sq-12.html",
+   "20261220120000",
+   "Squee SQ-12",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Squee SQ-12; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_squee_sq-a_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/squee_sq-a.html",
+   "20261220120000",
+   "Squee SQ-A",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Squee SQ-A; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ],
+  [
+   "dragonshobbies",
+   "dragonshobbies_mech_squee_sq-a1_20261220.html",
+   "http://www.dragonshobbies.com/battletechnical/mech/squee_sq-a1.html",
+   "20261220120000",
+   "Squee SQ-A1",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Squee SQ-A1; found through Exa MCP search on 2026-12-20.",
+   "live"
+  ]
+ ],
+ "fan": [
+  [
+   "blackpantslegion",
+   "Fan magazine page",
+   "The Legionnaire - The Black Pants Legion",
+   "The Black Pants Legion editors and contributors (The Legionnaire)",
+   "blackpantslegion_legionnaire_20261220.html",
+   "The Legionnaire fan magazine main page with Issue 8 contents; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "blackpantslegion",
+   "Fan magazine page",
+   "Issue 1 - The Legionnaire",
+   "The Black Pants Legion editors and contributors (The Legionnaire)",
+   "blackpantslegion_issue_1_20261220.html",
+   "The Legionnaire Issue 1 contents page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "blackpantslegion",
+   "Fan magazine page",
+   "From the Desk of the Editor - The Legionnaire",
+   "The Black Pants Legion editors and contributors (The Legionnaire)",
+   "blackpantslegion_issue_1_from_the_desk_of_the_editor_20261220.html",
+   "The Legionnaire Issue 1 editor column; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "blackpantslegion",
+   "Fan magazine page",
+   "Into the Berm - The Legionnaire",
+   "The Black Pants Legion editors and contributors (The Legionnaire)",
+   "blackpantslegion_issue_8_into_the_berm_20261220.html",
+   "The Legionnaire Issue 8 article; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "blackpantslegion",
+   "Fan magazine page",
+   "Short Fiction Showcase: Tales from the Vessel Episode 1 - The Legionnaire",
+   "The Black Pants Legion editors and contributors (The Legionnaire)",
+   "blackpantslegion_issue_8_tales_from_the_vessel_20261220.html",
+   "The Legionnaire Issue 8 short fiction; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenarios page",
+   "BattleTech - Sundered Epoch",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_battletech_20261220.html",
+   "Unofficial BattleTech rules, cards and scenario downloads page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Blood, Money, & Steel - Cardstock Garrison Units",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_cardstock_garrison_units_20261220.pdf",
+   "Cardstock garrison units for the fan Alpha Strike mercenary campaign; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Blood, Money, & Steel - Garrison Units",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_garrison_units_20261220.pdf",
+   "Garrison units for the fan Alpha Strike mercenary campaign; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Alpha Strike Alternate Ammunition Cards",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_alpha_strike_alternate_ammo_cards_20261220.pdf",
+   "Fan Alpha Strike alternate ammunition cards; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Alpha Strike Special Pilot Ability Cards",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_alpha_strike_spa_cards_20261220.pdf",
+   "Fan Alpha Strike special pilot ability cards; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Alpha Strike Cheat Sheet",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_alpha_strike_cheat_sheet_20261220.pdf",
+   "Fan Alpha Strike cheat sheet; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Alpha Strike House Rules",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_alpha_strike_house_rules_20261220.pdf",
+   "Fan Alpha Strike house rules; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Alpha Strike Special Abilities List",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_alpha_strike_special_abilities_20261220.pdf",
+   "Fan Alpha Strike special abilities list; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Alpha Strike Destiny",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_alpha_strike_destiny_20261220.pdf",
+   "Fan conversion of MechWarrior Destiny to Alpha Strike; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Alpha Strike Destiny Standard Mech Sheet",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_alpha_strike_destiny_mech_sheet_20261220.pdf",
+   "Fan Alpha Strike Destiny Mech sheet; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Galtorian Nights - Historical Turning Point: Galtor",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_galtor_turning_point_20261220.pdf",
+   "Fan historical turning point scenario for Galtor 3025; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Battle of Tukayyid Companion",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_tukayyid_companion_20261220.pdf",
+   "Fan companion scenarios for the Battle of Tukayyid 3052; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sunderedepoch",
+   "Fan rules and scenario PDF",
+   "Scouring Sands Sortie Diagram",
+   "Randal Snyder (Sundered Epoch)",
+   "sunderedepoch_scouring_sands_sortie_diagram_20261220.pdf",
+   "Fan sortie diagram for the Scouring Sands Aces campaign; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "btengineer",
+   "Fan tool and blog post",
+   "BattleTech Engineer",
+   "BattleTech Engineer (goodsects)",
+   "btengineer_home_20261220.html",
+   "BattleTech Engineer fan tool blog home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "btengineer",
+   "Fan tool and blog post",
+   "BattleTech Engineer: Bots",
+   "BattleTech Engineer (goodsects)",
+   "btengineer_bots_20261220.html",
+   "BattleTech Engineer post on bots and the BattleTech Encyclopedia; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "btengineer",
+   "Fan tool and blog post",
+   "Ok, SBF is simply broken - BattleTech Engineer",
+   "BattleTech Engineer (goodsects)",
+   "btengineer_sbf_broken_20261220.html",
+   "BattleTech Engineer status post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "btengineer",
+   "Fan tool and blog post",
+   "Some Updates, New Card Maker Released! - BattleTech Engineer",
+   "BattleTech Engineer (goodsects)",
+   "btengineer_card_maker_20261220.html",
+   "BattleTech Engineer post on the fan card maker release; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "mech_log",
+   "Fan fiction blog post",
+   "Tales from the Periphery - Mech Warrior Log",
+   "Mech Warrior Log (Tales from the Periphery)",
+   "mech_log_home_20261220.html",
+   "Mech Warrior Log fan fiction blog home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "mech_log",
+   "Fan fiction blog post",
+   "Mech Warrior Log - Brody.J - The path of true luck never runs smooth",
+   "Mech Warrior Log (Tales from the Periphery)",
+   "mech_log_path_of_true_luck_20261220.html",
+   "Mech Warrior Log fan fiction post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "mech_log",
+   "Fan fiction blog post",
+   "Mech Warrior Log - Brody.J - A cooling off period",
+   "Mech Warrior Log (Tales from the Periphery)",
+   "mech_log_cooling_off_20261220.html",
+   "Mech Warrior Log fan fiction post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "mech_log",
+   "Fan fiction blog post",
+   "Mech Warrior Log - Brody.J - School's out forever",
+   "Mech Warrior Log (Tales from the Periphery)",
+   "mech_log_schools_out_20261220.html",
+   "Mech Warrior Log fan fiction post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hangarbay",
+   "Fan campaign blog post",
+   "Hangar Bay - The Tale of a Battle Tech Campaign",
+   "Hangar Bay (BattleTech campaign blog)",
+   "hangarbay_home_20261220.html",
+   "Hangar Bay BattleTech campaign blog home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hangarbay",
+   "Fan campaign blog post",
+   "Hangar Bay - Characters",
+   "Hangar Bay (BattleTech campaign blog)",
+   "hangarbay_characters_20261220.html",
+   "Hangar Bay campaign characters page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hangarbay",
+   "Fan campaign blog post",
+   "Hangar Bay - The Rundown",
+   "Hangar Bay (BattleTech campaign blog)",
+   "hangarbay_the_rundown_20261220.html",
+   "Hangar Bay campaign overview page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hangarbay",
+   "Fan campaign blog post",
+   "Mission 3 - Hard Landing - Hangar Bay",
+   "Hangar Bay (BattleTech campaign blog)",
+   "hangarbay_mission_3_hard_landing_20261220.html",
+   "Hangar Bay campaign mission 3 post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hangarbay",
+   "Fan campaign blog post",
+   "Workin' for a Livin' - Hangar Bay",
+   "Hangar Bay (BattleTech campaign blog)",
+   "hangarbay_workin_for_a_livin_20261220.html",
+   "Hangar Bay campaign post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "tukayyid",
+   "Fan campaign blog",
+   "Tukayyid Campaign",
+   "Tukayyid Campaign blog",
+   "tukayyid_home_20261220.html",
+   "Tukayyid Campaign blog home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "tukayyid",
+   "Fan campaign blog",
+   "Faction: Clan Wolf - Tukayyid Campaign",
+   "Tukayyid Campaign blog",
+   "tukayyid_faction_clan_wolf_20261220.html",
+   "Tukayyid Campaign Clan Wolf faction page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "tukayyid",
+   "Fan campaign blog",
+   "After action Gamenight #5",
+   "Tukayyid Campaign blog",
+   "tukayyid_after_action_gamenight_5_20261220.html",
+   "Tukayyid Campaign after action report; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "tukayyid",
+   "Fan campaign blog",
+   "Going on hiatus... - Tukayyid Campaign",
+   "Tukayyid Campaign blog",
+   "tukayyid_going_on_hiatus_20261220.html",
+   "Tukayyid Campaign hiatus post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "mikesalphastrike",
+   "Fan hobby blog",
+   "Alpha Strike - Mike's Alpha Strike blog",
+   "Mike's Alpha Strike blog",
+   "mikesalphastrike_home_20261220.html",
+   "Mike's Alpha Strike hobby blog home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "mikesalphastrike",
+   "Fan hobby blog",
+   "A Review of my current Mech forces",
+   "Mike's Alpha Strike blog",
+   "mikesalphastrike_mech_forces_review_20261220.html",
+   "Alpha Strike painted Mech force review; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "mikesalphastrike",
+   "Fan hobby blog",
+   "4 Player Alpha Stike game",
+   "Mike's Alpha Strike blog",
+   "mikesalphastrike_four_player_game_20261220.html",
+   "Alpha Strike battle report; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "mikesalphastrike",
+   "Fan hobby blog",
+   "House Liao Regiment 3rd CRC",
+   "Mike's Alpha Strike blog",
+   "mikesalphastrike_house_liao_3rd_crc_20261220.html",
+   "Alpha Strike House Liao unit post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "inner_sphere_tales",
+   "Fan campaign blog",
+   "Tales From the Inner Sphere",
+   "Tales From the Inner Sphere",
+   "inner_sphere_tales_home_20261220.html",
+   "Tales From the Inner Sphere fan campaign blog home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "inner_sphere_tales",
+   "Fan campaign blog",
+   "Stirrings on the Periphery",
+   "Tales From the Inner Sphere",
+   "inner_sphere_tales_stirrings_on_the_periphery_20261220.html",
+   "Tales From the Inner Sphere campaign post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "inner_sphere_tales",
+   "Fan campaign blog",
+   "Battle Report: Sir Dugdale Appears",
+   "Tales From the Inner Sphere",
+   "inner_sphere_tales_sir_dugdale_appears_20261220.html",
+   "Tales From the Inner Sphere battle report; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "inner_sphere_tales",
+   "Fan campaign blog",
+   "Battle Report: Intro Rules",
+   "Tales From the Inner Sphere",
+   "inner_sphere_tales_battle_report_intro_rules_20261220.html",
+   "Tales From the Inner Sphere introductory battle report; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "arjadesrangers",
+   "Fan unit and scenario page",
+   "ARJADE'S RANGERS",
+   "Arjade's Rangers (BattleTech fan unit)",
+   "arjadesrangers_home_20261220.html",
+   "Arjade's Rangers fan unit site home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "arjadesrangers",
+   "Fan unit and scenario page",
+   "Rules and Resources - ARJADE'S RANGERS",
+   "Arjade's Rangers (BattleTech fan unit)",
+   "arjadesrangers_rules_and_resources_20261220.html",
+   "Arjade's Rangers rules and resources page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "arjadesrangers",
+   "Fan unit and scenario page",
+   "Scenarios - ARJADE'S RANGERS",
+   "Arjade's Rangers (BattleTech fan unit)",
+   "arjadesrangers_scenarios_20261220.html",
+   "Arjade's Rangers scenario index; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "arjadesrangers",
+   "Fan unit and scenario page",
+   "Scenario 1: Infestation - ARJADE'S RANGERS",
+   "Arjade's Rangers (BattleTech fan unit)",
+   "arjadesrangers_scenario_1_infestation_20261220.html",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "arjadesrangers",
+   "Fan unit and scenario page",
+   "Scenario 2: Convoy - ARJADE'S RANGERS",
+   "Arjade's Rangers (BattleTech fan unit)",
+   "arjadesrangers_scenario_2_convoy_20261220.html",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "arjadesrangers",
+   "Fan unit and scenario page",
+   "Scenario 3: Guns of Station Zero - ARJADE'S RANGERS",
+   "Arjade's Rangers (BattleTech fan unit)",
+   "arjadesrangers_scenario_3_guns_of_station_zero_20261220.html",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "arjadesrangers",
+   "Fan unit and scenario page",
+   "Scenario 4: Pirate Panty Raid - ARJADE'S RANGERS",
+   "Arjade's Rangers (BattleTech fan unit)",
+   "arjadesrangers_scenario_4_pirate_panty_raid_20261220.html",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "arjadesrangers",
+   "Fan unit and scenario page",
+   "Scenario 5: Siege Mode Activate - ARJADE'S RANGERS",
+   "Arjade's Rangers (BattleTech fan unit)",
+   "arjadesrangers_scenario_5_siege_mode_activate_20261220.html",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "arjadesrangers",
+   "Fan unit and scenario page",
+   "Scenario 6: Not Enough Crystals - ARJADE'S RANGERS",
+   "Arjade's Rangers (BattleTech fan unit)",
+   "arjadesrangers_scenario_6_not_enough_crystals_20261220.html",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "arjadesrangers",
+   "Fan unit and scenario page",
+   "Scenario 7: The Sewers - ARJADE'S RANGERS",
+   "Arjade's Rangers (BattleTech fan unit)",
+   "arjadesrangers_scenario_7_the_sewers_20261220.html",
+   "Arjade's Rangers BattleTech scenario; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "arjadesrangers",
+   "Fan unit and scenario page",
+   "Battletech - ARJADE'S RANGERS Blog and Battle Reps",
+   "Arjade's Rangers (BattleTech fan unit)",
+   "arjadesrangers_battle_reps_battletech_20261220.html",
+   "Arjade's Rangers BattleTech battle reports category; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "realmechislove",
+   "Fan comic page",
+   "Protomech - Real Mech Is Love",
+   "Real Mech Is Love (Protomech fan comic)",
+   "realmechislove_protomech_fancomic_20261220.html",
+   "Protomech fan comic page; art commission and shop links were not archived; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "greggles",
+   "Fan comic and miniature art page",
+   "Big Kev's Brigade - Greggles",
+   "Greggles (Big Kev's Brigade)",
+   "greggles_big_kevs_brigade_20261220.html",
+   "Big Kev's Brigade BattleTech fan comic and miniature art page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "greggles",
+   "Fan comic and miniature art page",
+   "BattleTech - Greggles",
+   "Greggles (Big Kev's Brigade)",
+   "greggles_battletech_gallery_20261220.html",
+   "Greggles BattleTech image gallery page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "greggles",
+   "Fan comic and miniature art page",
+   "Wolf's Dragoons Alpha Regiment (Battletech) - Greggles",
+   "Greggles (Big Kev's Brigade)",
+   "greggles_wolf_dragoons_20261220.html",
+   "Greggles Wolf's Dragoons Alpha Regiment miniatures page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "greggles",
+   "Fan comic and miniature art page",
+   "Urbanmech, Big Kev's Brigade - Greggles",
+   "Greggles (Big Kev's Brigade)",
+   "greggles_urbanmech_20261220.html",
+   "Big Kev's Brigade Urbanmech fan comic page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "flaming_devil_monkeys",
+   "Fan mercenary unit site",
+   "Flaming Devil Monkeys",
+   "Flaming Devil Monkeys",
+   "flaming_devil_monkeys_home_20261220.html",
+   "Flaming Devil Monkeys fan mercenary unit home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "flaming_devil_monkeys",
+   "Fan mercenary unit site",
+   "Flaming Devil Monkeys - Fiction",
+   "Flaming Devil Monkeys",
+   "flaming_devil_monkeys_fiction_20261220.html",
+   "Flaming Devil Monkeys fiction index; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "flaming_devil_monkeys",
+   "Fan mercenary unit site",
+   "Flaming Devil Monkeys - Mission History",
+   "Flaming Devil Monkeys",
+   "flaming_devil_monkeys_missions_20261220.html",
+   "Flaming Devil Monkeys mission history; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "flaming_devil_monkeys",
+   "Fan mercenary unit site",
+   "Flaming Devil Monkeys - Mechwarriors",
+   "Flaming Devil Monkeys",
+   "flaming_devil_monkeys_mechwarriors_20261220.html",
+   "Flaming Devil Monkeys MechWarrior roster; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "flaming_devil_monkeys",
+   "Fan mercenary unit site",
+   "Flaming Devil Monkeys - Fiction: ATOUK",
+   "Flaming Devil Monkeys",
+   "flaming_devil_monkeys_fiction_atouk_20261220.html",
+   "Flaming Devil Monkeys unit fiction ATOUK; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "flaming_devil_monkeys",
+   "Fan mercenary unit site",
+   "Flaming Devil Monkeys - Fiction: BAXTER",
+   "Flaming Devil Monkeys",
+   "flaming_devil_monkeys_fiction_baxter_20261220.html",
+   "Flaming Devil Monkeys unit fiction BAXTER; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "flaming_devil_monkeys",
+   "Fan mercenary unit site",
+   "Flaming Devil Monkeys - Fiction: MBEKI",
+   "Flaming Devil Monkeys",
+   "flaming_devil_monkeys_fiction_mbeki_20261220.html",
+   "Flaming Devil Monkeys unit fiction MBEKI; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hakujin",
+   "Fan resource page (1990s personal site)",
+   "Marauder's BattleTech Web Site",
+   "Marauder (hakujin.net)",
+   "hakujin_battletech_home_20261220.html",
+   "Marauder's BattleTech fan site home page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hakujin",
+   "Fan resource page (1990s personal site)",
+   "Clan Wolf - Marauder's BattleTech Web Site",
+   "Marauder (hakujin.net)",
+   "hakujin_clan_wolf_20261220.html",
+   "Clan Wolf Council Hall fan page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hakujin",
+   "Fan resource page (1990s personal site)",
+   "Project Vanguard - Marauder's BattleTech Web Site",
+   "Marauder (hakujin.net)",
+   "hakujin_project_vanguard_20261220.html",
+   "Project Vanguard fan faction page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hakujin",
+   "Fan resource page (1990s personal site)",
+   "California Brigade - Marauder's BattleTech Web Site",
+   "Marauder (hakujin.net)",
+   "hakujin_california_brigade_20261220.html",
+   "California Brigade fan faction page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hakujin",
+   "Fan resource page (1990s personal site)",
+   "BattleTech Q&A - Marauder's BattleTech Web Site",
+   "Marauder (hakujin.net)",
+   "hakujin_qa_20261220.html",
+   "BattleTech questions and answers page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hakujin",
+   "Fan resource page (1990s personal site)",
+   "Getting Started In BattleTech - Marauder's BattleTech Web Site",
+   "Marauder (hakujin.net)",
+   "hakujin_getting_started_20261220.html",
+   "Getting started guide for BattleTech; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hakujin",
+   "Fan resource page (1990s personal site)",
+   "Maps of the Inner Sphere - Marauder's BattleTech Web Site",
+   "Marauder (hakujin.net)",
+   "hakujin_maps_20261220.html",
+   "Inner Sphere maps page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hakujin",
+   "Fan resource page (1990s personal site)",
+   "BattleTech Web Sites - Marauder's BattleTech Web Site",
+   "Marauder (hakujin.net)",
+   "hakujin_links_20261220.html",
+   "Old BattleTech web links page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hakujin",
+   "Fan resource page (1990s personal site)",
+   "Source Material - Marauder's BattleTech Web Site",
+   "Marauder (hakujin.net)",
+   "hakujin_source_material_20261220.html",
+   "BattleTech source material list; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hakujin",
+   "Fan resource page (1990s personal site)",
+   "Copyrights and Disclaimers - Marauder's BattleTech Web Site",
+   "Marauder (hakujin.net)",
+   "hakujin_disclaimers_20261220.html",
+   "Site copyright and disclaimer page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan humor archive page",
+   "Cavalier Cavalry Productions - Battletech",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_index_20261220.html",
+   "Cavalier Cavalry Productions BattleTech humor archive home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan humor archive page",
+   "Cavalier Cavalry Productions - PDF Archive",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_pdf_library_20261220.html",
+   "Cavalier Cavalry PDF library index; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan humor archive page",
+   "Cavalier Cavalry Miniature Rules",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_miniature_rules_20261220.html",
+   "Cavalier Cavalry fan miniature rules page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan humor archive page",
+   "The Inner Sphere According to the Cavalier Cavalry",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_according_20261220.html",
+   "Fan humor page about the Inner Sphere; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan humor archive page",
+   "The Restaurants of the Battletech Universe",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_restaurants_20261220.html",
+   "Fan humor page about BattleTech restaurants; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan humor archive page",
+   "Battletech Demotivational Posters",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_demotivational_20261220.html",
+   "Fan demotivational poster page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan humor archive page",
+   "Cavalier Cavalry Wallpapers",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_wallpapers_20261220.html",
+   "Fan wallpaper page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan humor archive page",
+   "LiaoFan's Little Lexicon",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_lexicon_20261220.html",
+   "Fan BattleTech humor lexicon; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan humor archive page",
+   "Interstellar Geographic Society",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_interstellar_geographic_20261220.html",
+   "Fan humor page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan humor archive page",
+   "MechFlix",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_mechflix_20261220.html",
+   "Fan MechFlix humor page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 1: In The Beginning...",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_001_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 2: The Wrath of Con",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_002_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 2; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 3: Dice-y Situations",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_003_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 3; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 4: Indiana Dreaming",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_004_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 4; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 5: Last Days of Summer",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_005_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 5; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 6: Fall-ing For The First Time",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_006_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 6; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 7: Trick or... naw, just trick.",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_007_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 7; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 8: The Season for Jade and Purple Turkey",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_008_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 8; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 9: The Twelve 'Mechs of X-Mas",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_009_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 9; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 10: Nobody's Perfect / Giant Suprises",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_010_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 10; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 11: Short Timers",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_011_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 11; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 12: The Nine Billion Names of Loot",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_012_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 12; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 13: The Full Deck",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_013_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 13; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 14: Not Helping",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_014_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 14; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 15: There's Only One Person Who Would Dare",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_015_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 15; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 16: There Are A Lot More People Involved",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_016_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 16; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 17: Real Life In Ancient Rome",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_017_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 17; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 18: Jade Falcons in the Avacado Jungle of...",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_018_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 18; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 19: Cultural Idiosyncracies",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_019_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 19; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 20: Restaurant Row",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_020_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 20; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 21: Captain of Our Hearts",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_021_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 21; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 22: CARUSEL! RENEW! RENEW!",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_022_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 22; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 23: Oh, God? It's me, Doug.",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_023_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 23; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 24: A Comic Page 70 Years In The Making",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_024_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 24; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan comic page",
+   "Mercenary Review Archive 25: Century City",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_archive_025_20261220.html",
+   "Cavalier Cavalry Mercenary Review Archive comic page 25; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan TRO or rules PDF",
+   "Central Solaris City Map",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_solaris_city_map_20261220.pdf",
+   "Fan map of central Solaris City; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan TRO or rules PDF",
+   "Solaris City and Suburbs Map",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_solaris_city_suburbs_map_20261220.pdf",
+   "Fan map of Solaris City and suburbs; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan TRO or rules PDF",
+   "Guide to Solaris Locations",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_solaris_locations_guide_20261220.pdf",
+   "Fan guide to Solaris locations; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan TRO or rules PDF",
+   "Map of Aberystwyth, Lyran Commonwealth",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_aberystwyth_map_20261220.pdf",
+   "Fan map of Aberystwyth; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan TRO or rules PDF",
+   "Miniature Rules Vol. I",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_miniature_rules_collection_20261220.pdf",
+   "Cavalier Cavalry fan miniature rules collection; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan TRO or rules PDF",
+   "AeroTech 2 Guide",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_aerotech2_guide_20261220.pdf",
+   "Cavalier Cavalry AeroTech 2 fan guide; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan TRO or rules PDF",
+   "Red Array",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_red_array_tro_20261220.pdf",
+   "Cavalier Cavalry Red Array fan TRO; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan TRO or rules PDF",
+   "ABER TRO",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_aber_tro_20261220.pdf",
+   "Cavalier Cavalry ABER fan TRO; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "cavalier_cavalry",
+   "Fan TRO or rules PDF",
+   "Clan 2830 TRO",
+   "Cavalier Cavalry Productions",
+   "cavalier_cavalry_clan_2830_tro_20261220.pdf",
+   "Cavalier Cavalry Clan 2830 fan TRO; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "timeldred",
+   "Fan animation history article",
+   "Battletech: Fallout, 1995 - Tim Eldred",
+   "Tim Eldred",
+   "timeldred_battletech_fallout_1995_20261220.html",
+   "Tim Eldred article on the 1995 fan BattleTech animation Fallout; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "secretsofbattletech",
+   "Fan newsletter article",
+   "Archive - Secrets of BattleTech",
+   "Secrets of BattleTech (Substack newsletter)",
+   "secretsofbattletech_archive_20261220.html",
+   "Secrets of BattleTech fan newsletter archive; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "secretsofbattletech",
+   "Fan newsletter article",
+   "BattleTech as Grimdark",
+   "Secrets of BattleTech (Substack newsletter)",
+   "secretsofbattletech_battletech_as_grimdark_20261220.html",
+   "Secrets of BattleTech article on grimdark BattleTech stories; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "secretsofbattletech",
+   "Fan newsletter article",
+   "3026: Outworlds Alliance",
+   "Secrets of BattleTech (Substack newsletter)",
+   "secretsofbattletech_3026_outworlds_alliance_20261220.html",
+   "Secrets of BattleTech campaign briefing for the Outworlds Alliance 3026; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "secretsofbattletech",
+   "Fan newsletter article",
+   "Mysteries of the ProtoMech",
+   "Secrets of BattleTech (Substack newsletter)",
+   "secretsofbattletech_mysteries_of_the_protomech_20261220.html",
+   "Secrets of BattleTech article on the ProtoMech; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "magyarisirregulars",
+   "Fan fiction blog post",
+   "Magyari's Irregulars - 3145",
+   "Magyari's Irregulars - 3145",
+   "magyarisirregulars_home_20261220.html",
+   "Magyari's Irregulars 3145 fan fiction blog home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "magyarisirregulars",
+   "Fan fiction blog post",
+   "Raymond's Roughnecks - What we know so far",
+   "Magyari's Irregulars - 3145",
+   "magyarisirregulars_raymonds_roughnecks_20261220.html",
+   "Magyari's Irregulars 3145 fiction post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "magyarisirregulars",
+   "Fan fiction blog post",
+   "From the personal journal of Irisz Magyari",
+   "Magyari's Irregulars - 3145",
+   "magyarisirregulars_journal_irisz_magyari_20261220.html",
+   "Magyari's Irregulars 3145 fiction post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "magyarisirregulars",
+   "Fan fiction blog post",
+   "Stalking the Wolf",
+   "Magyari's Irregulars - 3145",
+   "magyarisirregulars_stalking_the_wolf_20261220.html",
+   "Magyari's Irregulars 3145 fiction post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "firestorm",
+   "Fan art page",
+   "The Mech Bay - Firestorm",
+   "Firestorm (The Mech Bay, Neocities)",
+   "firestorm_home_20261220.html",
+   "Firestorm The Mech Bay fan site home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "firestorm",
+   "Fan art page",
+   "The Mech Bay - About",
+   "Firestorm (The Mech Bay, Neocities)",
+   "firestorm_about_20261220.html",
+   "Firestorm The Mech Bay about page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "firestorm",
+   "Fan art page",
+   "The Mech Bay: my fan art",
+   "Firestorm (The Mech Bay, Neocities)",
+   "firestorm_fan_art_20261220.html",
+   "Firestorm BattleTech and MechCommander fan art page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "warhawkppc",
+   "Fan art page",
+   "Warhawk Drawings",
+   "Warhawk (FreeServers)",
+   "warhawkppc_warhawk_drawings_20261220.html",
+   "Warhawk BattleTech drawing page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "warhawkppc",
+   "Fan art page",
+   "Whongus Missile Mech",
+   "Warhawk (FreeServers)",
+   "warhawkppc_whongus_missile_mech_20261220.html",
+   "Warhawk Whongus missile Mech drawing page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "warhawkppc",
+   "Fan art page",
+   "Khan Marthe Pryde",
+   "Warhawk (FreeServers)",
+   "warhawkppc_khan_marthe_pryde_20261220.html",
+   "Warhawk drawing of Khan Marthe Pryde; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "warhawkppc",
+   "Fan art page",
+   "Cassie Suthorn",
+   "Warhawk (FreeServers)",
+   "warhawkppc_cassie_suthorn_20261220.html",
+   "Warhawk Cassie Suthorn drawing page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "Atlas7D Home Page",
+   "Atlas7D (FreeServers)",
+   "atlas7d_home_20261220.html",
+   "Atlas7D custom BattleTech designs home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "EPR-22D Epee",
+   "Atlas7D (FreeServers)",
+   "atlas7d_epee_epr_22d_20261220.html",
+   "Atlas7D custom BattleMech EPR-22D Epee; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "AS7-DH Atlas",
+   "Atlas7D (FreeServers)",
+   "atlas7d_atlas_dirty_harry_20261220.html",
+   "Atlas7D custom BattleMech AS7-DH Atlas Dirty Harry; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "HBK-7M Hunchback",
+   "Atlas7D (FreeServers)",
+   "atlas7d_hunchback_hbk_7m_20261220.html",
+   "Atlas7D custom BattleMech HBK-7M Hunchback; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "HBK-6S Hunchback",
+   "Atlas7D (FreeServers)",
+   "atlas7d_hunchback_hbk_6s_20261220.html",
+   "Atlas7D custom BattleMech HBK-6S Hunchback; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "LND-1R Landsheckt",
+   "Atlas7D (FreeServers)",
+   "atlas7d_landsheckt_lnd_1r_20261220.html",
+   "Atlas7D custom BattleMech LND-1R Landsheckt; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "MAR-1D Marrion",
+   "Atlas7D (FreeServers)",
+   "atlas7d_marrion_mar_1d_20261220.html",
+   "Atlas7D custom BattleMech MAR-1D Marrion; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "TV-GL-1A Totenvogel",
+   "Atlas7D (FreeServers)",
+   "atlas7d_totenvogel_tv_gl_1a_20261220.html",
+   "Atlas7D custom BattleMech TV-GL-1A Totenvogel; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "CRB-29K Crab",
+   "Atlas7D (FreeServers)",
+   "atlas7d_crab_crb_29k_20261220.html",
+   "Atlas7D custom BattleMech CRB-29K Crab; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "Cadet",
+   "Atlas7D (FreeServers)",
+   "atlas7d_cadet_20261220.html",
+   "Atlas7D custom Cadet design; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "DCR-7D Destructor",
+   "Atlas7D (FreeServers)",
+   "atlas7d_destructor_dcr_7d_20261220.html",
+   "Atlas7D custom BattleMech DCR-7D Destructor; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "CES-4D Caesar",
+   "Atlas7D (FreeServers)",
+   "atlas7d_caesar_ces_4d_20261220.html",
+   "Atlas7D custom BattleMech CES-4D Caesar; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "Paladin Artillery Vehicle",
+   "Atlas7D (FreeServers)",
+   "atlas7d_paladin_artillery_vehicle_20261220.html",
+   "Atlas7D custom Paladin artillery vehicle; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "atlas7d",
+   "Fan custom design page",
+   "Atlas7D Legal Disclaimer",
+   "Atlas7D (FreeServers)",
+   "atlas7d_disclaimer_20261220.html",
+   "Atlas7D custom design legal disclaimer; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical - Customized BattleTech",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_index_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleTech home; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical - Basics",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_basics_20261220.html",
+   "Dragon's Hobbies BattleTechnical basics; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical - Variants",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_variants_20261220.html",
+   "Dragon's Hobbies BattleTechnical variants; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical - Links",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_links_20261220.html",
+   "Dragon's Hobbies BattleTechnical links; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTech Mech Index - Custom Mech Index",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_index_20261220.html",
+   "Dragon's Hobbies custom BattleMech index; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical Campaign - Intro",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_campaign_intro_20261220.html",
+   "Dragon's Hobbies BattleTechnical campaign intro; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical Campaign - 1.1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_campaign_1_1_20261220.html",
+   "Dragon's Hobbies BattleTechnical campaign page 1.1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical Campaign - 1.2",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_campaign_1_2_20261220.html",
+   "Dragon's Hobbies BattleTechnical campaign page 1.2; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical Campaign - 1.3",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_campaign_1_3_20261220.html",
+   "Dragon's Hobbies BattleTechnical campaign page 1.3; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical Campaign - 1.4",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_campaign_1_4_20261220.html",
+   "Dragon's Hobbies BattleTechnical campaign page 1.4; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical Campaign - 2.1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_campaign_2_1_20261220.html",
+   "Dragon's Hobbies BattleTechnical campaign page 2.1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical Campaign - 2.2",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_campaign_2_2_20261220.html",
+   "Dragon's Hobbies BattleTechnical campaign page 2.2; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleTech page",
+   "BattleTechnical Campaign - Territory Map",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_campaign_territory_20261220.html",
+   "Dragon's Hobbies BattleTechnical campaign territory map page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "aivincen",
+   "Fan personal page",
+   "Ted's Haven - BattleTech",
+   "Ted (Ted's Haven)",
+   "aivincen_battletech_20261220.html",
+   "Ted's Haven BattleTech fan page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "aivincen",
+   "Fan personal page",
+   "Ted's Haven - MechWarrior",
+   "Ted (Ted's Haven)",
+   "aivincen_mechwarrior_20261220.html",
+   "Ted's Haven MechWarrior fan page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "sorrowclown",
+   "Fan magazine PDF",
+   "BattleTech Magazine - Commando Quarterly 3067",
+   "Commando Quarterly editors (hosted by sorrowclown.de)",
+   "sorrowclown_commando_quarterly_3067_20261220.pdf",
+   "Commando Quarterly fan magazine PDF issue hosted on sorrowclown.de; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "portbelisario",
+   "Spanish fan blog post",
+   "18º de Port Belisario: Battletech",
+   "18º de Port Belisario",
+   "portbelisario_label_battletech_20261220.html",
+   "18º de Port Belisario BattleTech label page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "portbelisario",
+   "Spanish fan blog post",
+   "Battlemech de la Confederación de Capela",
+   "18º de Port Belisario",
+   "portbelisario_battlemech_confederacion_capela_20261220.html",
+   "18º de Port Belisario post with a Confederation of Capella BattleMech; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "losplumasrojas",
+   "Spanish fan blog post",
+   "LOS PLUMAS ROJAS: Battletech",
+   "Los Plumas Rojas",
+   "losplumasrojas_label_battletech_20261220.html",
+   "Los Plumas Rojas BattleTech label page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "losplumasrojas",
+   "Spanish fan blog post",
+   "Aprovecho el verano con Battletech",
+   "Los Plumas Rojas",
+   "losplumasrojas_verano_battletech_20261220.html",
+   "Los Plumas Rojas BattleTech summer post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hastaelultimocartucho",
+   "Spanish fan blog post",
+   "Empiezo mi campaña de Battletech",
+   "¡Hasta el último cartucho!",
+   "hastaelultimocartucho_campana_battletech_20261220.html",
+   "¡Hasta el último cartucho! BattleTech campaign post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "hastaelultimocartucho",
+   "Spanish fan blog post",
+   "¡Hasta el último cartucho!: Battletech",
+   "¡Hasta el último cartucho!",
+   "hastaelultimocartucho_label_battletech_20261220.html",
+   "¡Hasta el último cartucho! BattleTech label page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "chtulhusworkshop",
+   "Spanish fan hobby blog",
+   "Battletech - chtulhusworkshop",
+   "chtulhusworkshop",
+   "chtulhusworkshop_tag_battletech_20261220.html",
+   "chtulhusworkshop BattleTech tag page; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "chtulhusworkshop",
+   "Spanish fan hobby blog",
+   "Battletech on Bottlecaps / Battletech on a Budget. Part 1 - Building the 'mechs",
+   "chtulhusworkshop",
+   "chtulhusworkshop_battletech_on_bottlecaps_part_1_20261220.html",
+   "chtulhusworkshop budget BattleTech building post; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Bizy Bear",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_bizy_bear_mean_bear_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Bizy Bear; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Bastage",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_bastage_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Bastage; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "ArcAngel 777",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_arcangel_777_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech ArcAngel 777; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Andraus",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_andraus_havoc_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Andraus; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "LiteMite",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_litemite_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech LiteMite; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Bastage Alpha",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_bastage_alpha_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Bastage Alpha; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Dreadnok",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_dreadnok_ripper_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Dreadnok; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Angry Panda",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_angry_panda_red_panda_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Angry Panda; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Tyny",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_tyny_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Tyny; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Bear",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_bear_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Bear; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Guillotine IIC-EFM",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_guillotine_iic-efm_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Guillotine IIC-EFM; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Behemoth EFM",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_behemoth_efm_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Behemoth EFM; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Beowulf IIC",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_beowulf_iic_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Beowulf IIC; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Hellbringer C-EFM",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_hellbringer_loki_c-efm_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Hellbringer C-EFM; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Deathsman",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_deathsman_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Deathsman; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Beowulf IIC 2",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_beowulf_iic_2_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Beowulf IIC 2; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Kill-N-U",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_kill-n-u_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Kill-N-U; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Gentle Ben 101A",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_gentle_ben_101a_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Gentle Ben 101A; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Conjurer DW101",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_conjurer_hellhound_dw101_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Conjurer DW101; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Orion IIC DW102",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_orion_iic_dw102_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Orion IIC DW102; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Knight L26",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_knight_l26_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Knight L26; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Corvis D1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_corvis_d1_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Corvis D1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Swifty",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_swifty_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Swifty; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Knight M41",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_knight_m41_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Knight M41; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Joker A1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_joker_a1_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Joker A1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Mega-Death",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_mega-death_monster_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Mega-Death; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Maximum",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_maximum_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Maximum; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Stone Dragon",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_stone_dragon_prime_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Stone Dragon; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Maxus",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_maxus_minimus_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Maxus; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Stone Rhino DW6225",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_stone_rhino_behemoth_dw6225_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Stone Rhino DW6225; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Mortem",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_mortem_cbk_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Mortem; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Thunderhead",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_thunderhead_turtle_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Thunderhead; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Ozark",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_ozark_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Ozark; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Tower",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_tower_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Tower; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Phantom EFM",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_phantom_efm_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Phantom EFM; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Tower A",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_tower_a_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Tower A; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Rat",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_rat_kingpin_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Rat; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Stalker",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_stalker_lumber_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Stalker; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Stooping Hawk D-EFM",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_stooping_hawk_d-efm_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Stooping Hawk D-EFM; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Vulcan IIC-EFM",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_vulcan_iic-efm_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Vulcan IIC-EFM; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Werewolf",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_werewolf_tracker_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Werewolf; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Werewolf IIC-EFM",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_werewolf_iic-efm_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Werewolf IIC-EFM; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Yogi",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_yogi_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Yogi; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Nightmare STG-3R-N1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_nightmare_stg-3r-n1_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Nightmare STG-3R-N1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Beowulf BEO-DF",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_beowulf_beo-df_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Beowulf BEO-DF; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Orlowski RLW-SK1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_orlowski_rlw-sk1_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Orlowski RLW-SK1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Balrog BLR-1G-A1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_balrog_blr-1g-a1_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Balrog BLR-1G-A1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Whisper WSP-1A-L1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_whisper_wsp-1a-l1_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Whisper WSP-1A-L1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Blaster RFL-3N-B2",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_blaster_rfl-3n-b2_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Blaster RFL-3N-B2; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Warhammer WHM-6D1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_warhammer_whm-6d1_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Warhammer WHM-6D1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Bulldog BLR-1G-B2",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_bulldog_blr-1g-b2_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Bulldog BLR-1G-B2; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Number5 BLR-1G-N5",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_number5_blr-1g-n5_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Number5 BLR-1G-N5; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Warhammer WHM-6D2",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_warhammer_whm-6d2_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Warhammer WHM-6D2; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Mooch SHD-2H-M1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_mooch_shd-2h-m1_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Mooch SHD-2H-M1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Rat RT-A1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_rat_rt-a1_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Rat RT-A1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Scrappy SCR-A1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_scrappy_scr-a1_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Scrappy SCR-A1; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Squee SQ-10",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_squee_sq-10_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Squee SQ-10; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Squee SQ-11",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_squee_sq-11_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Squee SQ-11; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Squee SQ-12",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_squee_sq-12_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Squee SQ-12; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Squee SQ-A",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_squee_sq-a_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Squee SQ-A; found through Exa MCP search on 2026-12-20."
+  ],
+  [
+   "dragonshobbies",
+   "Fan custom BattleMech page",
+   "Squee SQ-A1",
+   "Dragon's Hobbies BattleTechnical contributors",
+   "dragonshobbies_mech_squee_sq-a1_20261220.html",
+   "Dragon's Hobbies BattleTechnical custom BattleMech Squee SQ-A1; found through Exa MCP search on 2026-12-20."
+  ]
+ ]
+}

@@ -140,3 +140,8 @@ pages/talesperiphery/*.stl
 pages/talesperiphery/*.png
 pages/comstar_home_blog/*.xlsx
 pages/comstar_home_blog/*.docx
+
+# Fanzine and fan content pass (2026-12-20): raw PDFs stay local; HTML pages, extracts and manifests tracked.
+pages/sunderedepoch/*.pdf
+pages/cavalier_cavalry/*.pdf
+pages/sorrowclown/*.pdf

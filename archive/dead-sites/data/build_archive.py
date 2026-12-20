@@ -409,6 +409,87 @@ SITES = [
     ('thunderheadstudio', 'Thunderhead Studio Battlescapes (community blog)', 'https://thunderhead-studio.com/blogs/battlescapes',
      'live hobby store blog, community article', 'archived 2026-12-19 (live copy)',
      'Hobby terrain store blog; community article From the Philippines about a small BattleTech community and Alpha Strike event in Cebu saved (1 page); product and store pages skipped; found through Exa MCP search.'),
+    ('blackpantslegion', 'The Black Pants Legion - The Legionnaire fan magazine', 'https://theblackpantslegion.com/the-legionnaire/',
+     'live fan magazine, active', 'archived 2026-12-20 (live copies)',
+     'The Legionnaire fan magazine of The Black Pants Legion; main page, Issue 1 contents and editor column, and two Issue 8 articles saved (5 pages); found through Exa MCP search.'),
+    ('sunderedepoch', 'Sundered Epoch - Unofficial BattleTech', 'https://www.sunderedepoch.org/index.php/games/unofficial/battletech',
+     'live fan rules site, active', 'archived 2026-12-20 (live copies)',
+     'Randal Snyder unofficial BattleTech page with fan Alpha Strike and Destiny rules, cards and scenarios; page and 12 PDFs saved (13 items; raw PDFs kept locally); found through Exa MCP search.'),
+    ('btengineer', 'BattleTech Engineer blog', 'http://btengineer.blogspot.com/',
+     'live fan tool blog, posts 2011-2021', 'archived 2026-12-20 (live copies)',
+     'BattleTech Engineer fan tool and BattleTech Encyclopedia blog; home and 3 posts saved (4 pages); found through Exa MCP search.'),
+    ('mech_log', 'Mech Warrior Log - Tales from the Periphery blog', 'http://mech-log.blogspot.com/',
+     'live fan fiction blog, inactive', 'archived 2026-12-20 (live copies)',
+     'Mech Warrior Log fan fiction blog (Brody.J Mercenary RPG log); home and 3 posts saved (4 pages); found through Exa MCP search.'),
+    ('hangarbay', 'Hangar Bay - BattleTech campaign blog', 'https://hangarbay.wordpress.com/',
+     'live fan campaign blog, inactive', 'archived 2026-12-20 (live copies)',
+     'Hangar Bay BattleTech campaign blog; home, characters, rundown and 2 mission posts saved (5 pages); found through Exa MCP search.'),
+    ('tukayyid', 'Tukayyid Campaign blog', 'http://tukayyid.blogspot.com/',
+     'live fan campaign blog, inactive', 'archived 2026-12-20 (live copies)',
+     'Tukayyid Campaign fan blog; home, Clan Wolf faction page, after action report and hiatus post saved (4 pages); found through Exa MCP search.'),
+    ('mikesalphastrike', "Mike's Alpha Strike blog", 'https://mikesalphastrike.blogspot.com/',
+     'live hobby blog, posts 2016-2017', 'archived 2026-12-20 (live copies)',
+     "Mike's Alpha Strike hobby blog; home and 3 Alpha Strike posts saved (4 pages); found through Exa MCP search."),
+    ('inner_sphere_tales', 'Tales From the Inner Sphere blog', 'https://talesfromtheinnersphere.blogspot.com/',
+     'live fan campaign blog, inactive', 'archived 2026-12-20 (live copies)',
+     'Tales From the Inner Sphere fan campaign blog; home and 3 battle reports saved (4 pages); found through Exa MCP search.'),
+    ('arjadesrangers', "Arjade's Rangers fan unit site", 'https://arjadesrangers.weebly.com/',
+     'live fan unit site, inactive', 'archived 2026-12-20 (live copies)',
+     "Arjade's Rangers BattleTech fan unit site; home, rules and resources, scenario index, all 7 scenarios and the BattleTech battle reports category saved (11 pages); found through Exa MCP search."),
+    ('realmechislove', 'Real Mech Is Love - Protomech fan comic', 'https://www.realmechislove.com/protomechfancomic',
+     'live fan comic page, active', 'archived 2026-12-20 (live copy)',
+     'Protomech fan comic page by Real Mech Is Love (1 page); art commission, shop and social links were not archived; found through Exa MCP search.'),
+    ('greggles', "Greggles - Big Kev's Brigade fan comic", 'https://www.greggles.art/big-kevs-brigade',
+     'live fan comic and hobby site, active', 'archived 2026-12-20 (live copies)',
+     "Greggles Big Kev's Brigade BattleTech fan comic and miniature pages; 4 pages saved; found through Exa MCP search."),
+    ('flaming_devil_monkeys', 'Flaming Devil Monkeys fan mercenary unit', 'https://flaming-devil-monkeys.netlify.app/',
+     'live static fan site', 'archived 2026-12-20 (live copies)',
+     'Flaming Devil Monkeys fan mercenary unit site with fiction, mission history and roster; 7 pages saved; found through Exa MCP search.'),
+    ('hakujin', "Marauder's BattleTech Web Site (hakujin.net)", 'http://hakujin.net/Btech/btech.html',
+     'live old personal site', 'archived 2026-12-20 (live copies)',
+     "Marauder's old BattleTech fan site with Clan Wolf, Project Vanguard, California Brigade, Q&A, maps and links; 10 pages saved; found through Exa MCP search."),
+    ('cavalier_cavalry', 'Cavalier Cavalry Productions - BattleTech humor archive', 'https://battletech.cavaliercavalry.com/index.shtml',
+     'live old fan site', 'archived 2026-12-20 (live copies)',
+     'Cavalier Cavalry Productions BattleTech humor archive; 10 section pages, all 25 Mercenary Review Archive comic pages and 9 fan PDFs (maps, miniature rules, AeroTech 2 guide and 3 TROs) saved (44 items; raw PDFs kept locally); found through Exa MCP search.'),
+    ('timeldred', 'Tim Eldred - Battletech: Fallout, 1995', 'https://timeldred.com/battletechfallout1995/',
+     'live blog, active', 'archived 2026-12-20 (live copy)',
+     'Animator Tim Eldred article on the 1995 fan BattleTech animation Fallout (1 page); found through Exa MCP search.'),
+    ('secretsofbattletech', 'Secrets of BattleTech newsletter (Substack)', 'https://secretsofbattletech.substack.com/archive',
+     'live fan newsletter, active', 'archived 2026-12-20 (live copies)',
+     'Secrets of BattleTech independent BattleTech newsletter; archive page and 3 articles saved (4 pages); found through Exa MCP search.'),
+    ('magyarisirregulars', "Magyari's Irregulars - 3145 fan fiction blog", 'https://magyarisirregulars.blogspot.com/',
+     'live fan fiction blog, inactive', 'archived 2026-12-20 (live copies)',
+     "Magyari's Irregulars 3145 fan fiction blog; home and 3 posts saved (4 pages); found through Exa MCP search."),
+    ('firestorm', 'The Mech Bay fan art (Firestorm, Neocities)', 'https://firestorm.neocities.org/',
+     'live static fan art site', 'archived 2026-12-20 (live copies)',
+     'Firestorm The Mech Bay fan art site on Neocities; home, about and BattleTech fan art pages saved (3 pages); found through Exa MCP search.'),
+    ('warhawkppc', "Warhawk's BattleTech drawings (FreeServers)", 'http://warhawkppc.freeservers.com/warhawk.html',
+     'live old personal site', 'archived 2026-12-20 (live copies)',
+     "Warhawk BattleTech fan drawing pages; 4 drawing pages saved; found through Exa MCP search."),
+    ('atlas7d', 'Atlas7D custom design page (FreeServers)', 'http://www.atlas7d.freeservers.com/about.html',
+     'live old personal site', 'archived 2026-12-20 (live copies)',
+     'Atlas7D custom BattleMech and vehicle designs; home and 13 design pages saved (14 pages); found through Exa MCP search.'),
+    ('dragonshobbies', "Dragon's Hobbies BattleTechnical - Customized BattleTech", 'http://www.dragonshobbies.com/battletechnical/',
+     'live old fan site', 'archived 2026-12-20 (live copies)',
+     "Dragon's Hobbies BattleTechnical custom BattleTech site; 13 section and campaign pages plus the custom Mech index and all 61 linked custom BattleMech pages saved (74 pages); found through Exa MCP search."),
+    ('aivincen', "Ted's Haven - BattleTech (FortuneCity)", 'https://aivincen.fortunecity.ws/battletech.html',
+     'live old personal site', 'archived 2026-12-20 (live copies)',
+     "Ted's Haven old personal BattleTech and MechWarrior pages; 2 pages saved; found through Exa MCP search."),
+    ('sorrowclown', 'sorrowclown.de - Commando Quarterly fanzine PDF', 'http://www.sorrowclown.de/Battletech/Magazine/',
+     'live private site; directory returns HTTP 403', 'archived 2026-12-20 (direct PDF)',
+     'Commando Quarterly 3067 fan magazine PDF hosted on sorrowclown.de (1 PDF; raw PDF kept locally); the directory page returns HTTP 403; found through Exa MCP search.'),
+    ('portbelisario', '18º de Port Belisario - Battletech label', 'http://portbelisario.blogspot.com/search/label/Battletech',
+     'live Spanish wargaming blog, inactive', 'archived 2026-12-20 (live copies)',
+     'Spanish wargaming blog; BattleTech label page and one post with a Confederation of Capella BattleMech saved (2 pages, translated to English); found through Exa MCP search.'),
+    ('losplumasrojas', 'Los Plumas Rojas - Battletech label', 'http://losplumasrojas.blogspot.com/search/label/Battletech',
+     'live Spanish RPG blog, inactive', 'archived 2026-12-20 (live copies)',
+     'Spanish RPG blog; BattleTech label page and one BattleTech summer post saved (2 pages, translated to English); found through Exa MCP search.'),
+    ('hastaelultimocartucho', '¡Hasta el último cartucho! - Battletech', 'http://hastaelultimocartucho.blogspot.com/search/label/Battletech',
+     'live Spanish wargame blog, inactive', 'archived 2026-12-20 (live copies)',
+     'Spanish wargaming blog; BattleTech label page and one campaign post saved (2 pages, translated to English); found through Exa MCP search.'),
+    ('chtulhusworkshop', 'chtulhusworkshop - Battletech tag', 'https://chtulhusworkshop.wordpress.com/tag/battletech/',
+     'live Spanish hobby blog, inactive', 'archived 2026-12-20 (live copies)',
+     'Spanish hobby blog; BattleTech tag page and one Battletech on Bottlecaps building post saved (2 pages, translated to English); found through Exa MCP search.'),
 ]
 
 PAGES = [
@@ -1536,6 +1617,13 @@ if os.path.exists(_PH_SEA_PAGES_PATH):
     PAGES.extend(tuple(row) for row in _phsea_data['pages'])
     FAN_CONTENT.extend(tuple(row) for row in _phsea_data['fan'])
 
+_FANZINE_PAGES_PATH = os.path.join(ROOT, 'data', 'fanzine_pages.json')
+if os.path.exists(_FANZINE_PAGES_PATH):
+    with open(_FANZINE_PAGES_PATH, encoding='utf-8') as _fanzine_file:
+        _fanzine_data = json.load(_fanzine_file)
+    PAGES.extend(tuple(row) for row in _fanzine_data['pages'])
+    FAN_CONTENT.extend(tuple(row) for row in _fanzine_data['fan'])
+
 _flames_images = sum(1 for _p in PAGES if _p[0] == 'flames_of_vengence' and str(_p[1]).lower().endswith(('.jpg', '.gif')))
 _salcrump_images = sum(1 for _p in PAGES if _p[0] == 'salcrump' and str(_p[1]).lower().endswith(('.jpg', '.gif')))
 
@@ -1796,6 +1884,10 @@ CHECKS = [
     ('New Zealand and Australian clubs without BattleTech pages', 'https://www.nswc.org.nz/', '200', 'no BattleTech pages; commercial and social pages skipped', 'North Shore Wargames Club, Kiwidave gaming wiki and Kiwi Alliance of Gamers had no BattleTech pages; Hobby Master, Iron Knight Gaming, Card Merchant, SmartfoxNZ, The Hall of Heroes, Alpha Gaming, Tactics WA and alphastrike.com.au were commercial and skipped; Longshanks and Huddle event listings, Facebook, Reddit, Discord and YouTube were not archived.'),
     ('Classic Battletech Auckland', 'https://mharrisondev.github.io/auckland-battletech/', '200', 'archived in New Zealand follow-up', 'Live single-page Classic BattleTech club page for the AMC Classic Battletech Players at Hobby Master, Penrose, Auckland; saved 2026-12-19.'),
     ('New Zealand club follow-up checks', 'https://www.christchurchwargaming.co.nz/', '200', 'no new BattleTech pages; commercial and social pages skipped', 'Christchurch Wargaming Club, North Shore Wargames Club, Auckland City Guard blog, Hamilton Immortals (live 404; old site had no BattleTech content) and the old chchwargaming.org.nz forum had no BattleTech pages; Hobby Master Randall Bills event page was commercial; Battletech NZ, BattleTech Downunder and AMC Facebook groups, Discords and YouTube channels were not archived; The Valhalla Club podcast is based in Colorado; no other New Zealand BattleTech club or forum page was found.'),
+    ('Exa MCP fanzine and fan content searches', 'https://mcp.exa.ai/mcp', '200', '24 searches run; leads filtered', 'Used the hosted Exa MCP endpoint on 2026-12-20 with the keyless web_search_exa tool (the keyless endpoint offered only web_search_exa and web_fetch_exa, not web_search_advanced_exa or key fields). 24 natural-language searches in three batches covered BattleTech fanzines and fan magazines, fan TROs, fan fiction, fan rules, custom designs, old webring and Geocities pages, fan art, fan comics, play-by-mail, regional blogs and fan newsletters. Every result was filtered against manifest_pages.csv and local libraries; 27 new live fan sites and 235 items were added.'),
+    ('Exa fanzine leads already held', 'https://www.sarna.net/files/media/magazines/', '200', 'already archived or held; not duplicated', 'Exa returned Sarna.net magazines, Old BattleTech Fanzeitschriften downloads, BattleInt ComNet and MFUK pages and OurBattleTech fanbooks already in this archive, MekTek issues in JBTIICRework and official Shrapnel and BattleTechnology pages; none were copied again.'),
+    ('Old webring and fan sites unreachable (2026-12-20)', 'http://kdbx2.tripod.com/', '000', 'DNS failure; Wayback offline', 'DNS lookup failed for kdbx2.tripod.com, www.angelfire.com/mi/lordkhyron/, rabidwolverine7.tripod.com, graybandit0.tripod.com, speck2900.tripod.com, ziprpg.tripod.com, fluency.paintedtarget.org and mechheadpodcast.tripod.com; Internet Archive returned Temporarily Offline for Wayback availability checks during this pass, so these old fan sites could not be archived now. cyberhawk1.fortunecity.ws loads only a moving-in placeholder; the lacasse designs page returns HTTP 404.'),
+    ('Exa fanzine and fan leads skipped', 'https://battletechfanonwiki.miraheze.org/wiki/Category:Fan_Technical_Readouts', '403', 'blocked, commercial, platform or non-BattleTech leads skipped', 'The Miraheze BattleTech Fanon Wiki and Lostech Wiki returned HTTP 403 bot protection; battletech.rpg.hu is a JavaScript-only Mech Factory application; Banzaidyne APAGear II is a general mecha RPG fanzine with no BattleTech content; pdfcoffee and the already-archived Battletech Fanon Wiki were skipped; Dropbox, MediaFire, Google Drive, OneDrive and od.lk links, itch.io, Scribd, Yumpu, DeviantArt, private Discord invites and the Whately Academy and TV Tropes pages were not archived. Commercial shops, official forum threads and social media were skipped; the sorrowclown.de directory returns HTTP 403 but its Commando Quarterly PDF downloaded directly.'),
 ]
 
 

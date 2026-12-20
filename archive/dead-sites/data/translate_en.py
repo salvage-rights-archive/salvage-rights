@@ -90,6 +90,10 @@ LANGUAGES = {
     'jedynai': 'pl',
     'psbwar': 'pl',
     'czakiczaki': 'pl',
+    'portbelisario': 'es',
+    'losplumasrojas': 'es',
+    'hastaelultimocartucho': 'es',
+    'chtulhusworkshop': 'es',
 }
 LANGUAGE_NAMES = {'ja': 'Japanese', 'de': 'German', 'ru': 'Russian', 'pt': 'Portuguese', 'fr': 'French', 'es': 'Spanish', 'nl': 'Dutch', 'it': 'Italian', 'cs': 'Czech', 'da': 'Danish', 'pl': 'Polish', 'zh': 'Chinese', 'ko': 'Korean', 'hi': 'Hindi', 'ar': 'Arabic'}
 
