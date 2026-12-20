@@ -10,7 +10,8 @@ pages: the raw files kept outside git still hold the names.
 Which name became which initials is in .superpowers/armory-harvest/names-PRIVATE.json, which git
 ignores. Never commit that file. Without it this script does nothing.
 
-In the tables that cover every site, only the lines about Solaris7 are changed.
+In the tables that cover every site, only the lines about Solaris7 are changed: those that name it, and
+the rows of a Markdown table that such a line introduces.
 """
 import html
 import json
@@ -66,6 +67,17 @@ def strip(data, found):
     return data, total
 
 
+def about_solaris(lines):
+    """The numbers of the lines that are about Solaris7, in a file that covers every site."""
+    table = False  # whether the last line of text above named the site
+    for k, line in enumerate(lines):
+        names_it, row = bool(SOLARIS.search(line)), line.startswith(b'|')
+        if names_it or (row and table):
+            yield k
+        if line.strip() and not row:
+            table = names_it
+
+
 def main():
     if not os.path.exists(PRIVATE):
         sys.exit('The private list of names is not here: nothing done.')
@@ -82,10 +94,9 @@ def main():
             new, n = strip(old, found)
         else:
             lines, n = old.splitlines(keepends=True), 0
-            for k, line in enumerate(lines):
-                if SOLARIS.search(line):
-                    lines[k], c = strip(line, found)
-                    n += c
+            for k in about_solaris(lines):
+                lines[k], c = strip(lines[k], found)
+                n += c
             new = b''.join(lines)
         if n == 0:
             continue
