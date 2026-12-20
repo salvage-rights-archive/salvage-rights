@@ -177,6 +177,26 @@ describe("The small craft, DropShip and capital ship record sheets", () => {
     }
   });
 
+  it("prints the ammunition that can be read on its line, and says how much more the text version has", () => {
+    const profile = sheetProfileFor("aerotech2-revised", "warship");
+    if (!profile) throw new Error("no sheet");
+    const bins = (n: number) => vesselFor(profile, { mounts: Array.from({ length: n }, (_, i) => ({ id: `a${String(i)}`, equipmentId: "ammo-lrm-20-is", name: "LRM 20 Ammo", arc: "NO", amount: 2 })) });
+    expect(drawn(bins(1), profile).lines).toContain("LRM 20 Ammo (NO): 2 t, 12 shots");
+    cleanup();
+    const line = drawn(bins(60), profile).lines.find((one) => one.startsWith("LRM 20 Ammo")) ?? "";
+    expect(line).toMatch(/; \d+ more in the text version$/);
+    expect(line.length).toBeLessThan(100);
+  });
+
+  it("gives a ship without a K-F drive or sail no boxes for them", () => {
+    const profile = sheetProfileFor("aerotech2-revised", "warship");
+    if (!profile) throw new Error("no sheet");
+    const boxes = (record: AeroRecord) => drawn(record, profile).lines.filter((one) => /^(Sail|K-F Drive) Integrity/.test(one)).length;
+    expect(boxes(vesselFor(profile))).toBeGreaterThan(0);
+    cleanup();
+    expect(boxes(vesselFor(profile, { asDesigned: { kfTons: 0, sail: false } }))).toBe(0);
+  });
+
   it("stays quick and bounded with absurd counts of points, sinks and weapons", () => {
     const profile = sheetProfileFor("tw-tm-so", "small-craft");
     if (!profile) throw new Error("no current sheet");

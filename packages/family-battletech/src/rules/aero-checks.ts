@@ -82,6 +82,8 @@ const typeCheck: AeroCheck = {
   },
 };
 
+const AS_DESIGNED = " It is kept as its designer made it, under our \"as designed\" house rule: agree on it with your opponent.";
+
 /** The weight tally against the unit's tons. */
 const weightCheck: AeroCheck = {
   id: "weight",
@@ -96,8 +98,14 @@ const weightCheck: AeroCheck = {
     const pods = ship ? undefined : omniWeights(record, catalog);
     const onBase = !ship && fighterLinkOf(record.omni)?.isBase === true;
     if (tally.remaining < 0 && pods !== undefined) out.push({ check: "weight", level: "error", message: `The pods weigh ${tonsText(pods.podTons)}, which is ${tonsText(-tally.remaining)} over the pod space of ${tonsText(pods.space)}.`, where: { field: "tons" }, ...withCite(omniCite(record.editionId, "base")) });
+    else if (tally.remaining < 0 && -tally.remaining <= (record.asDesigned?.overTons ?? 0)) out.push({ check: "weight", level: "note", message: `The parts weigh ${num(tally.total)} tons, ${num(-tally.remaining)} over the unit's ${num(record.tons)}.${AS_DESIGNED}`, where: { field: "tons" } });
     else if (tally.remaining < 0) out.push({ check: "weight", level: "error", message: `The parts weigh ${num(tally.total)} tons, ${num(-tally.remaining)} over the unit's ${num(record.tons)}.`, where: { field: "tons" } });
     else if (tally.remaining > 0 && tally.unknown.length === 0 && !onBase) out.push({ check: "weight", level: "note", message: ship ? `${num(tally.remaining)} tons of the unit's ${num(record.tons)} are left over, which the book counts as cargo space.` : `${num(tally.remaining)} tons of the unit's ${num(record.tons)} are not used.`, where: { field: "tons" } });
+    const { kfTons, sail } = record.asDesigned ?? {};
+    if (capitalKind(record) !== undefined && (kfTons !== undefined || sail === false)) {
+      const parts = [...(kfTons === undefined ? [] : [kfTons === 0 ? "no K-F drive, so it cannot jump by itself" : `a K-F drive of ${num(kfTons)} tons`]), ...(sail === false ? ["no jump sail"] : [])];
+      out.push({ check: "weight", level: "note", message: `This ship has ${parts.join(", and ")}.${AS_DESIGNED}`, where: { field: "tons" } });
+    }
     const mounts = tally.unknown.filter((id) => id !== "engine");
     if (mounts.length > 0) out.push({ check: "weight", level: "note", message: `${String(mounts.length)} item${mounts.length === 1 ? "" : "s"} could not be weighed because we have no weight for ${mounts.length === 1 ? "it" : "them"}, so the total is short.`, where: { field: "mounts" } });
     return out;

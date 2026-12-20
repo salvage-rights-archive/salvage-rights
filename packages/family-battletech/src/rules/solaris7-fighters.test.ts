@@ -1,11 +1,11 @@
-// Every fighter of the old Solaris7 armories that the lists offer opens as the app builds it: at its tonnage, with every item known, with a complete Alpha Strike
+// Every fighter and ship of the old Solaris7 armories that the lists offer opens as the app builds it: at its tonnage, with every item known, with a complete Alpha Strike
 // card exactly where the list says so, and with a note that owns up to what the checks find. And every Omni has a base and all its configurations in one chassis.
 import { beforeAll, describe, expect, it } from "vitest";
 import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../data/solaris7-units";
 import type { Solaris7UnitRow } from "../data/solaris7-units";
 import { DEFAULT_AERO_EDITION } from "../data/aero";
 import type { AeroRecord } from "./aero";
-import { fighterTally } from "./aero";
+import { fighterKind, fighterTally } from "./aero";
 import { aeroBattleValue } from "./aero-bv";
 import { checkAero } from "./aero-checks";
 import { convertAero } from "./as-convert-aero";
@@ -29,7 +29,7 @@ const open = async (id: string): Promise<AeroRecord> => {
 // An Omni is in the digest of its first configuration.
 const sheetsOf = (row: Solaris7UnitRow) => loadSheets(SOLARIS7_FIGHTERS.find((one) => one[0] === solaris7OmniRow(row[0])?.[2][0]) ?? row, readDigest);
 
-describe("the Solaris7 armories' fighters", () => {
+describe("the Solaris7 armories' fighters and ships", () => {
   it("have ids of their own and no e-mail address", async () => {
     const ids = [...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS].map((row) => row[0]);
     expect(new Set(ids).size).toBe(ids.length);
@@ -52,7 +52,7 @@ describe("the Solaris7 armories' fighters", () => {
       expect([id, record.id, record.name.chassis, record.name.model, record.tons, record.rulesLevel]).toEqual([id, omni === undefined ? id : `${omni}:${id}`, chassis, model, tons, record.editionId === DEFAULT_AERO_EDITION ? "fan-made" : undefined]);
       expect([id, record.mounts.filter((mount) => mount.equipmentId === null || catalog.byId(mount.equipmentId) === undefined)]).toEqual([id, []]);
       expect([id, (conversion.unit.card?.pv ?? 0) > 0]).toEqual([id, card === 1]);
-      if (record.unitType !== "small-craft") expect([id, fighterTally(record, catalog).remaining >= 0]).toEqual([id, true]);
+      if (fighterKind(record) !== undefined) expect([id, fighterTally(record, catalog).remaining >= 0]).toEqual([id, true]);
       const errors = checkAero(record, catalog).filter((finding) => finding.level === "error");
       expect([id, marks.includes("r"), errors.map((one) => one.message)]).toEqual([id, errors.length > 0, errors.map((one) => one.message)]);
       // A type its book does not know counts for nothing: Clan double heat sinks are "double" here.
@@ -67,6 +67,17 @@ describe("the Solaris7 armories' fighters", () => {
     const printed: readonly (readonly [string, number])[] = [["66", 1163], ["82", 441], ["262", 2042], ["289", 892], ["290", 1048], ["491", 634], ["551", 814], ["552", 1351], ["685", 549], ["687", 59]];
     const ours = await Promise.all(printed.map(async ([id]) => [id, aeroBattleValue(await open(`solaris7-fighter-${id}`), catalog)?.total]));
     expect(ours).toEqual(printed);
+    const ships: readonly (readonly [string, number])[] = [["12", 58730], ["27", 303949], ["177", 8150], ["310", 301588], ["464", 5013], ["465", 2959], ["495", 1825], ["496", 7450]];
+    expect(await Promise.all(ships.map(async ([id]) => [id, aeroBattleValue(await open(`solaris7-ship-${id}`), catalog)?.total]))).toEqual(ships);
+  });
+
+  it("keep a ship as its designer made it, and say so", async () => {
+    const monitor = await open("solaris7-ship-933");
+    expect(monitor.asDesigned).toEqual({ kfTons: 0, sail: false });
+    expect(monitor.notes["notes"]).toContain("It cannot jump by itself.");
+    const heavy = await open("solaris7-ship-4");
+    expect(heavy.notes["notes"]).toContain("it weighs 44.85 tons more than its tonnage");
+    expect(checkAero(heavy, catalog).filter((finding) => finding.check === "weight").map((finding) => finding.level)).toEqual(["note"]);
   });
 
   it("is nothing for another id", async () => {

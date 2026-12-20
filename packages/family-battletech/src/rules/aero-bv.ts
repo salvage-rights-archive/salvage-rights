@@ -747,13 +747,13 @@ function largeCraftLines(record: AeroRecord, kind: string, big: CapitalCostFigur
   const { kf } = big;
   const drive = kfDrive(record);
   const sail = jumpSail(record);
-  if (drive && sail) {
+  if (drive) {
     const parts: [string, number, string][] = [
       ["K-F drive coil", kf.coil.base + kf.coil.perCollar * collars, `${n(kf.coil.base)} + ${n(kf.coil.perCollar)} x ${n(collars)} collars`],
       ["K-F initiator", kf.initiator.base + kf.initiator.perCollar * collars, `${n(kf.initiator.base)} + ${n(kf.initiator.perCollar)} x ${n(collars)} collars`],
       ["K-F controller", kf.controller, n(kf.controller)],
       ["K-F tankage", kf.tankagePerIntegrity * drive.integrity, `${n(kf.tankagePerIntegrity)} x ${n(drive.integrity)} integrity`],
-      ["Jump sail", kf.sailPerTon * sail.tons, `${n(kf.sailPerTon)} x ${n(sail.tons)} t`],
+      ...(sail ? ([["Jump sail", kf.sailPerTon * sail.tons, `${n(kf.sailPerTon)} x ${n(sail.tons)} t`]] as [string, number, string][]) : []),
       ["K-F charging system", kf.charging.base + kf.charging.perCollar * collars, `${n(kf.charging.base)} + ${n(kf.charging.perCollar)} x ${n(collars)} collars`],
     ];
     for (const [label, cost, how] of parts) add(label, cost, how);
@@ -769,8 +769,8 @@ function largeCraftLines(record: AeroRecord, kind: string, big: CapitalCostFigur
     add("Jump sail", kf.sailPerTon * sail.tons, `${n(kf.sailPerTon)} x ${n(sail.tons)} t`);
   }
   const support = big.support;
-  if (support && kind === "jumpship") add("K-F drive support systems", support.jumpship.rate * (record.tons / support.jumpship.perTons), `${n(support.jumpship.rate)} x (${n(record.tons)} / ${n(support.jumpship.perTons)})`);
-  if (support && kind === "warship") add("K-F drive support systems", support.warship.rate * (support.warship.base + record.tons / support.warship.perTons), `${n(support.warship.rate)} x (${n(support.warship.base)} + ${n(record.tons)} / ${n(support.warship.perTons)})`);
+  if (support && drive && kind === "jumpship") add("K-F drive support systems", support.jumpship.rate * (record.tons / support.jumpship.perTons), `${n(support.jumpship.rate)} x (${n(record.tons)} / ${n(support.jumpship.perTons)})`);
+  if (support && drive && kind === "warship") add("K-F drive support systems", support.warship.rate * (support.warship.base + record.tons / support.warship.perTons), `${n(support.warship.rate)} x (${n(support.warship.base)} + ${n(record.tons)} / ${n(support.warship.perTons)})`);
   systemLines(record, big, add, unpriced);
 }
 

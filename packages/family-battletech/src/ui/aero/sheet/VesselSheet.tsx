@@ -11,7 +11,7 @@ import type { Catalog } from "../../../rules/catalog";
 import { TRADEMARK_LINE } from "../../sheet/RecordSheet";
 import Frame from "../../sheet/Frame";
 import type { Rect } from "../../sheet/Frame";
-import { INK, squeeze } from "../../sheet/text";
+import { INK, squeeze, wrap } from "../../sheet/text";
 import { MAX_SINKS_DRAWN } from "../../sheet/HeatData";
 import Bubble from "../../doll/bubble";
 import { drawnBubble } from "../../doll/shape-bubbles";
@@ -156,6 +156,19 @@ function Data({ rect, facts, profile }: { rect: Rect; facts: VesselFacts; profil
   );
 }
 
+/** The ammunition on one line that can still be read: a ship with more than fits prints what does, and how many more the text version has. */
+function ammoLine(ammo: readonly string[], width: number): string {
+  // Squeezed by up to two fifths, the letters still read.
+  const fits = (line: string) => wrap(line, 21, width * 1.4).length === 1;
+  const whole = ammo.join("; ");
+  if (fits(whole)) return whole;
+  for (let n = ammo.length - 1; n > 0; n--) {
+    const line = `${ammo.slice(0, n).join("; ")}; ${String(ammo.length - n)} more in the text version`;
+    if (fits(line)) return line;
+  }
+  return `${String(ammo.length)} bins, in the text version`;
+}
+
 function Inventory({ rect, facts, profile }: { rect: Rect; facts: VesselFacts; profile: SheetProfile }) {
   const { x, y, w } = rect;
   const pitch = 66;
@@ -164,7 +177,7 @@ function Inventory({ rect, facts, profile }: { rect: Rect; facts: VesselFacts; p
   const rowH = 32;
   const top = y + 82;
   const shown = facts.weapons.slice(0, MAX_BAY_LINES);
-  const ammo = facts.ammo.join("; ");
+  const ammo = ammoLine(facts.ammo, w - 140);
   const brackets = profile.brackets ?? { standard: "1-6, 7-12, 13-20, 21-25" };
   const legend = [`Hexes at SRV, MRV, LRV, ERV: standard ${brackets.standard}`, ...(brackets.capital !== undefined && facts.typeLabel !== VESSEL_LABELS["small-craft"] ? [`Capital scale (C): ${brackets.capital}`] : [])];
   return (
@@ -344,7 +357,7 @@ export default function VesselSheet({ record, catalog, profile }: VesselSheetPro
         <Inventory rect={BLOCKS.inventory} facts={facts} profile={profile} />
         <Crew rect={BLOCKS.crew} facts={facts} profile={profile} />
         <Diagram rect={BLOCKS.armor} facts={facts} profile={profile} />
-        <CriticalBlock rect={BLOCKS.critical} profile={profile} />
+        <CriticalBlock rect={BLOCKS.critical} profile={{ ...profile, critical: profile.critical.filter((row) => !facts.lacks.includes(row.label)) }} />
         <Heat rect={BLOCKS.heat} facts={facts} profile={profile} />
         {/* AeroTech 2 prints its velocity record down the page; the wide block of this layout takes it across, as the Revised sheets do. The current station has a Notes box instead. */}
         {profile.velocity === "notes" ? <NotesBlock rect={BLOCKS.velocity} /> : <VelocityBlock rect={BLOCKS.velocity} profile={profile.velocity === "down" ? { ...profile, velocity: "across" } : profile} fuel={facts.fuel} />}

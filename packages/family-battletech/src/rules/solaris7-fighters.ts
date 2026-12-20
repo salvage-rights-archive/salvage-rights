@@ -1,4 +1,4 @@
-// The players' own fighters of the old Solaris7 armories (SOLARIS7_FIGHTERS in data/solaris7-units.ts), one small craft among them, as AeroTech records. Each was read from its archived
+// The players' own fighters and ships of the old Solaris7 armories (SOLARIS7_FIGHTERS in data/solaris7-units.ts), small craft to WarShips, as AeroTech records. Each was read from its archived
 // page by hand. They were made with Heavy Metal Aero under AeroTech 2, so that is the book they open under, except where the page's own figures follow another.
 // The records are in the Dig Digests, fetched when one is opened. A layout of an OmniFighter comes out of its chassis (rules/solaris7-omnis.ts).
 import type { AeroRecord } from "./aero";
@@ -22,6 +22,6 @@ export async function solaris7FighterOf(id: string, read: DigestReader): Promise
   const file = (await loadSheets(row, read, (sheets) => sheets.fighters?.[id] !== undefined)).fighters?.[id];
   if (file === undefined) return undefined;
   const record = structuredClone(file[6]);
-  record.notes = { ...record.notes, notes: [solaris7Credit(row), solaris7Edition(file[5], record.editionId), solaris7Notes(file, FIGHTER_REMARKS)].join(" ") };
+  record.notes = { ...record.notes, notes: [solaris7Credit(row), solaris7Edition(file[5], record.editionId), solaris7Notes(file, FIGHTER_REMARKS, { over: record.asDesigned?.overTons ?? 0 })].join(" ") };
   return record;
 }

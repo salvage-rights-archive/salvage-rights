@@ -266,6 +266,26 @@ test("a Solaris7 armory's OmniFighter opens its base, a configuration's record s
   await page.screenshot({ path: info.outputPath("solaris7-fighter-card.png"), fullPage: true });
 });
 
+// A player's ship from an armory: a monitor, which has no K-F drive.
+test("a Solaris7 armory's ship opens its record sheet, its editor and its Alpha Strike card", async ({ page }, info) => {
+  const open = async (link: string) => {
+    await page.goto(`${DEV}/battletech/fan-tros/units`);
+    await page.getByRole("searchbox").fill("langston solaris7");
+    await page.getByRole("link", { name: `Langston: ${link}` }).click();
+  };
+  await open("Record sheet");
+  await expect(page.getByRole("heading", { level: 1, name: "Langston record sheet" })).toBeVisible();
+  await page.locator("svg").first().waitFor();
+  await expect(page.getByTestId("aero-note")).toContainText("It is a monitor");
+  await page.screenshot({ path: info.outputPath("solaris7-ship-sheet.png"), fullPage: true });
+  await open("Open");
+  await expect(page.getByText(/is not saved yet/)).toBeVisible();
+  await page.screenshot({ path: info.outputPath("solaris7-ship-editor.png"), fullPage: true });
+  await open("Alpha Strike card");
+  await expect(page.getByRole("heading", { level: 1, name: /Langston/ })).toBeVisible();
+  await page.screenshot({ path: info.outputPath("solaris7-ship-card.png"), fullPage: true });
+});
+
 // The reverse OmniMech (docs/house-rule-reverse-omnimech.md): one sheet for each power pack, and the editor's panel trades them.
 test("the Sparrow prints with either power pack and trades them in the editor", async ({ page }, info) => {
   await page.goto(`${DEV}/battletech/classic/sheet?id=pleiades-sparrow-spa-1g`);

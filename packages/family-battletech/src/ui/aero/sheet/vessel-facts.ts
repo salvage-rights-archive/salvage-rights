@@ -31,6 +31,8 @@ export interface VesselFacts extends FighterFacts {
   pods: string;
   /** The unit moves by a station-keeping drive: its Safe Thrust line reads "Station-keeping only". */
   stationKeeping: boolean;
+  /** The damage rows of the form that a ship kept as its designer made it has no part for. */
+  lacks: string[];
   /** Whether the diagram is capital scale. */
   scale: "Standard Scale" | "Capital Scale";
 }
@@ -121,6 +123,7 @@ export function vesselFacts(record: AeroRecord, catalog: Catalog, profile: Sheet
   const crew = v?.crew;
   return {
     ...base,
+    lacks: record.asDesigned === undefined ? [] : [...(kf ? [] : ["K-F Drive Integrity"]), ...(sail ? [] : ["Sail Integrity"])],
     typeLabel: VESSEL_LABELS[record.unitType] ?? profile.title.replace(" record sheet", ""),
     safe: kept ? "Station-keeping only" : text(record.thrust.safe),
     max: text(v?.maxThrust),

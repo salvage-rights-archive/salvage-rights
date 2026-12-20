@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { capitalMaxThrust, capitalSI, capitalSiRange, craftSiTons, craftTally, newAeroRecord, withDefaults } from "./aero";
+import { capitalMaxThrust, capitalSI, capitalSiRange, capitalTally, craftSiTons, craftTally, jumpSail, kfDrive, newAeroRecord, withDefaults } from "./aero";
 import type { AeroRecord } from "./aero";
 import type { AeroType } from "../data/aero";
+import { aeroCost } from "./aero-bv";
 import { checkAero } from "./aero-checks";
 import { loadCatalog } from "./catalog";
 import { eachRow } from "./each-row";
@@ -116,5 +117,32 @@ describe("WarShip drive", () => {
     const found = checkAero(warship(editionId, "station-keeping", 0), catalog).find((f) => f.check === "si");
     expect(found).toMatchObject({ level: "error", cite });
     expect(found?.message).toContain("Safe Thrust of 1 or more");
+  });
+});
+
+describe("a ship kept as its designer made it", () => {
+  const ship = (asDesigned?: AeroRecord["asDesigned"]) => unit("aerotech2-revised", { unitType: "warship", tons: 100000, si: 30, thrust: { safe: 2 }, ...(asDesigned ? { asDesigned } : {}) });
+  const lineOf = (record: AeroRecord, label: string) => capitalTally(record, catalog).lines.find((l) => l.label === label)?.tons;
+  const costOf = (record: AeroRecord) => (aeroCost(record, catalog)?.lines ?? []).map((l) => l.label).filter((label) => /^K-F|^Jump sail/.test(label));
+
+  it("has the K-F drive and sail its record gives, or none, and pays for what it has", () => {
+    expect([lineOf(ship(), "K-F drive"), (lineOf(ship(), "Jump sail") ?? 0) > 0]).toEqual([45250, true]);
+    const none = ship({ kfTons: 0, sail: false });
+    expect([kfDrive(none), jumpSail(none), lineOf(none, "K-F drive"), lineOf(none, "Jump sail"), costOf(none)]).toEqual([null, null, 0, 0, []]);
+    const own = ship({ kfTons: 1100, sail: false });
+    expect([kfDrive(own)?.tons, jumpSail(own), costOf(own).includes("Jump sail"), costOf(own).includes("K-F drive coil")]).toEqual([1100, null, false, true]);
+    expect(checkAero(none, catalog).map((f) => f.message).join(" ")).toContain("no K-F drive, so it cannot jump by itself, and no jump sail");
+  });
+
+  it("may weigh over its tonnage by the tons its record gives, as a note, and no more", () => {
+    const heavy = (overTons: number) => checkAero({ ...ship({ overTons }), fuelTons: 90000 }, catalog).find((f) => f.check === "weight");
+    const over = -capitalTally({ ...ship(), fuelTons: 90000 }, catalog).remaining;
+    expect(over).toBeGreaterThan(0);
+    expect([heavy(over)?.level, heavy(over - 1)?.level]).toEqual(["note", "error"]);
+    expect(heavy(over)?.message).toContain("as designed");
+  });
+
+  it("is read back from storage", () => {
+    expect(withDefaults(JSON.parse(JSON.stringify(ship({ overTons: 2, kfTons: 0, sail: false }))))?.asDesigned).toEqual({ overTons: 2, kfTons: 0, sail: false });
   });
 });

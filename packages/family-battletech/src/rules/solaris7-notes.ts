@@ -32,7 +32,7 @@ export const VEHICLE_REMARKS: readonly Remark[] = [
 ];
 export const FIGHTER_REMARKS: readonly Remark[] = [
   ["y", "The source gives no year. Set one in the editor."],
-  ["r", "The checks find a rules error in this design, such as more armor than a conventional fighter may carry. We kept it as its designer made it."],
+  ["r", "The checks find a rules error in this design, such as more armor or more bay doors than its book allows. We kept it as its designer made it."],
 ];
 
 /** "2005-07-09" as "9 July 2005". */

@@ -110,6 +110,16 @@ export interface AeroBay {
   cargo?: string;
 }
 
+/** What the "as designed" house rule keeps of a vessel. */
+export interface AeroDesigned {
+  /** The tons its parts may weigh over its tonnage. */
+  overTons?: number;
+  /** The tons of a K-F drive of its own; 0 for a ship with none. */
+  kfTons?: number;
+  /** A ship that carries no jump sail. */
+  sail?: false;
+}
+
 export interface AeroRecord {
   schema: 1;
   id: string;
@@ -160,6 +170,8 @@ export interface AeroRecord {
   /** BattleSpace (1993) craft: weapon classes per arc, armor per facing and the book's other figures (rules/battlespace-section.ts). Present on every unit of the BattleSpace edition; the AeroTech parts do not read it. */
   bs?: BsSection;
   omni?: unknown;
+  /** A player's old vessel kept as its designer made it (docs/house-rule-solaris7-ships.md). */
+  asDesigned?: AeroDesigned;
   official?: OfficialMark;
   /** Design quirks (data/quirks.ts). */
   quirks?: UnitQuirk[];
@@ -309,7 +321,7 @@ function officialOf(v: unknown): OfficialMark | undefined {
 
 const RECORD_KEYS = [
   "schema", "id", "editionId", "name", "unitType", "shape", "use", "techBase", "year", "era", "rulesLevel", "tons", "thrust", "engine", "si", "fuelTons",
-  "armor", "heatSinks", "cockpit", "vstol", "mounts", "bays", "quarters", "systems", "crew", "towing", "fighterUnit", "bs", "omni", "official", "notes", "picture",
+  "armor", "heatSinks", "cockpit", "vstol", "mounts", "bays", "quarters", "systems", "crew", "towing", "fighterUnit", "bs", "omni", "asDesigned", "official", "notes", "picture",
 ] as const;
 
 /**
@@ -356,6 +368,10 @@ export function withDefaults(value: unknown, fallbackId = ""): AeroRecord | unde
     record.fighterUnit = { ...unknownKeys(v.fighterUnit, ["fighters"]), fighters };
   }
   if (v.omni !== undefined) record.omni = v.omni;
+  if (isObject(v.asDesigned)) {
+    const { overTons, kfTons, sail } = v.asDesigned;
+    record.asDesigned = { ...unknownKeys(v.asDesigned, ["overTons", "kfTons", "sail"]), ...(isNumber(overTons) ? { overTons } : {}), ...(isNumber(kfTons) ? { kfTons } : {}), ...(sail === false ? { sail } : {}) };
+  }
   // Every unit of the BattleSpace edition has the section, even one a file or an older save wrote without it.
   if (v.bs !== undefined || record.editionId === BATTLESPACE) record.bs = bsSectionOf(v.bs, bsKindOfUnitType(record.unitType) ?? "dropship");
   const official = officialOf(v.official);
@@ -1230,14 +1246,15 @@ export function subCompact(record: Pick<AeroRecord, "systems" | "editionId" | "u
   return record.unitType === "warship" && (record.systems?.["sub-compact-kf-drive"] ?? 0) > 0 && capitalSystemFigure("sub-compact-kf-drive", record.editionId) !== undefined;
 }
 
-/** The K-F drive: a JumpShip's standard drive (95 percent of the tons) or a WarShip's compact one (45.25 percent, or half the tons with the sub-compact drive), and its integrity. null for a station or any other unit. */
+/** The K-F drive: a JumpShip's standard drive (95 percent of the tons) or a WarShip's compact one (45.25 percent, or half the tons with the sub-compact drive), and its integrity. A ship kept as its designer made it has the drive its record gives, or none. null for a station or any other unit. */
 export function kfDrive(record: AeroRecord): CapitalDrive | null {
   const kind = capitalKind(record);
   const kf = figureOf(CAPITAL_FIGURES.kfDrive, record.editionId);
   const rounding = capitalRounding(record);
   if (!kf || !rounding || (kind !== "jumpship" && kind !== "warship")) return null;
   const figure = kind === "warship" && subCompact(record) ? { ...kf.warship, share: figureOf(CAPITAL_FIGURES.subCompactShare, record.editionId) ?? kf.warship.share } : kf[kind];
-  const tons = roundMass(record.tons * figure.share, rounding.drive);
+  const tons = record.asDesigned?.kfTons ?? roundMass(record.tons * figure.share, rounding.drive);
+  if (tons === 0) return null;
   return { tons, integrity: roundMass(figure.integrityBase + tons / figure.integrityPer, rounding.integrity) };
 }
 
@@ -1247,13 +1264,13 @@ function stationHasSail(record: AeroRecord): boolean {
   const systems = record.systems ?? {};
   return (systems["jump-sail"] ?? 0) > 0 || (rule === "with-batteries" && (systems["energy-storage-battery"] ?? 0) > 0);
 }
-/** The jump sail and its integrity: every JumpShip and WarShip, and a station that carries one (a JumpShip's sail of the same tons). null otherwise. */
+/** The jump sail and its integrity: every JumpShip and WarShip, and a station that carries one (a JumpShip's sail of the same tons). null otherwise, and for a ship kept as its designer made it, without one. */
 export function jumpSail(record: AeroRecord): CapitalDrive | null {
   const kind = capitalKind(record);
   const kf = figureOf(CAPITAL_FIGURES.kfDrive, record.editionId);
   const integrity = figureOf(CAPITAL_FIGURES.sailIntegrity, record.editionId);
   const rounding = capitalRounding(record);
-  if (!kf || !integrity || !rounding || kind === undefined) return null;
+  if (!kf || !integrity || !rounding || kind === undefined || record.asDesigned?.sail === false) return null;
   const figure = kind === "space-station" ? (stationHasSail(record) ? kf.jumpship : undefined) : kf[kind];
   if (!figure) return null;
   const tons = roundMass(figure.sailBase + record.tons / figure.sailPer, rounding.drive);
