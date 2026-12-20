@@ -84,11 +84,11 @@ export function Rights() {
         </ul>
         <p>
           <ExternalLink href={RIGHTS_REQUEST_URL} className="sr-button">
-            Ask us to change something
+            Ask us on GitHub
           </ExternalLink>
         </p>
         <p>
-          <strong>That form is public.</strong> Do not write your real name, e-mail address or any document in it. The address of the
+          Requests go through our form on GitHub, for which you need a free GitHub account. <strong>The form is public.</strong> Do not write your real name, e-mail address or any document in it. The address of the
           page here and what you want changed are enough to start. If we have to check that the work is yours, we will find a private way to do
           it, and ask for no more than we need. We aim to answer within a month.
         </p>
@@ -101,7 +101,7 @@ export function Rights() {
           show initials: &ldquo;User J.B.&rdquo; A number after it tells two people with the same initials apart. Made-up handles stay as
           they were, because they are the credit their owners chose. Some of the full names were surely characters in the game. We
           could not tell, so we shortened those too. People who publish with us, or whose work carries a signed credit, are named as they
-          signed.
+          signed. An armory&rsquo;s title stays as its owner wrote it, even with a surname in it, unless the owner asks us to change it.
         </p>
         <p>
           We leave out e-mail addresses, postal addresses and phone numbers when we find them. If you see one we missed, please tell
@@ -222,7 +222,7 @@ export function Rights() {
       <section aria-labelledby="rights-request">
         <h2 id="rights-request">What happens when you ask</h2>
         <ol>
-          <li>You send us the address of the page here and say what you want changed.</li>
+          <li>You fill in the form on GitHub: the address of the page here, and what you want changed.</li>
           <li>If it is your name, we take it off. We do not ask for a reason.</li>
           <li>
             If it is your text or picture, we take it down or write our own text in its place. The design itself, its numbers and how its

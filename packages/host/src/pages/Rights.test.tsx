@@ -27,8 +27,8 @@ describe("Names, privacy and copyright", () => {
   it("tells the owners of old bays how to ask, warns that the form is public, and prints no e-mail address", async () => {
     renderAt(RIGHTS_PATH, [keeper]);
     const owners = await screen.findByRole("region", { name: "Was one of these bays or armories yours?" });
-    expect(within(owners).getByRole("link", { name: /Ask us to change something/ }).getAttribute("href")).toBe(RIGHTS_REQUEST_URL);
-    expect(owners.textContent).toContain("That form is public.");
+    expect(within(owners).getByRole("link", { name: /Ask us on GitHub/ }).getAttribute("href")).toBe(RIGHTS_REQUEST_URL);
+    expect(owners.textContent).toContain("The form is public.");
     expect(document.body.textContent).not.toMatch(/\S+@\S+\.\S+/);
   });
 
