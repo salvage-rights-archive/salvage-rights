@@ -28,7 +28,7 @@ The second pass saved the production page but not the seven design files behind 
 
 They are in the three CSV indexes; the counts elsewhere in this report are those of the earlier passes. The Solaris7 side (the armory's list of 96 designs, and the pages of the two ships and eleven weapons among them) is in `archive/dead-sites/pages/solaris7/s7_lionel_*`.
 
-E-mail addresses in these copies were replaced with `e-mail-removed` on 2026-12-19, so the sizes in the manifests are those of the pages as captured. Run `python archive/strip-addresses.py --apply` after any rebuild. Zip and PDF files are kept as they were.
+E-mail addresses in these copies were replaced with `e-mail-removed` on 2026-12-19, so the sizes in the manifests are those of the pages as captured. Phone numbers had each digit replaced with `x` on 2026-12-20, which keeps the sizes as well. Run `python archive/strip-addresses.py --apply` and `python archive/strip-phones.py --apply` after any rebuild. Zip and PDF files are kept as they were.
 
 ## How this folder is organised
 

@@ -6,7 +6,7 @@ Archive of old BattleTech forums, official sites, resource sites and blogs that 
 
 This pass continues the dead-site search beyond Geocities and textfiles.com. The existing dig in `docs/archive-org-archaeology-dig.md` lists Pryde Rock Industries, ci-n.com, Moerdyk, Sampson and DBX Industries; only a selected subset of Pryde Rock Industries is added here (see the independent sources pass).
 
-E-mail addresses in these copies were replaced with `e-mail-removed` on 2026-12-19, so the sizes in the manifests are those of the pages as captured. Run `python archive/strip-addresses.py --apply` after any rebuild. Zip and PDF files are kept as they were.
+E-mail addresses in these copies were replaced with `e-mail-removed` on 2026-12-19, so the sizes in the manifests are those of the pages as captured. Phone numbers had each digit replaced with `x` on 2026-12-20, which keeps the sizes as well. Run `python archive/strip-addresses.py --apply` and `python archive/strip-phones.py --apply` after any rebuild. Zip and PDF files are kept as they were.
 
 ## Summary
 

@@ -10,7 +10,7 @@ First pass, 2026-12-16. Goal: custom (fan-made) BattleTech material that could b
 - `data/leads.csv`: good leads not fetched. `data/searches.csv`: every search with its result count.
 - `data/*.py`: the scripts (`lib.py` has the polite fetcher, 1.5 s between requests, backoff on 429/5xx, and the dedupe against the other agent's manifests).
 
-E-mail addresses in these copies were replaced with `e-mail-removed` on 2026-12-19, so the sizes in the manifests are those of the pages as captured. Run `python archive/strip-addresses.py --apply` after any rebuild. Zip and PDF files are kept as they were.
+E-mail addresses in these copies were replaced with `e-mail-removed` on 2026-12-19, so the sizes in the manifests are those of the pages as captured. Phone numbers had each digit replaced with `x` on 2026-12-20, which keeps the sizes as well. Run `python archive/strip-addresses.py --apply` and `python archive/strip-phones.py --apply` after any rebuild. Zip and PDF files are kept as they were.
 
 ## Method and limits
 
