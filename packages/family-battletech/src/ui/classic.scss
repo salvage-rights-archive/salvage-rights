@@ -1663,3 +1663,9 @@ a.bt-button {
 .bt-section p > select {
   max-width: 100%;
 }
+
+// A unit's own note may hold a long address and the blank lines its source had.
+.bt-unit-note {
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}

@@ -36,6 +36,8 @@ export interface BaMount {
   quirks?: string[];
   /** The slots of an item broken up among locations (the myomer booster, TO:AUE p. 99), by location; `location` is the first of them. */
   spread?: Partial<Record<BaLocation, number>>;
+  /** An item of a player's old suit that our table does not have, with the kilograms and slots its designer gave it (docs/house-rule-solaris7-suits.md). Nothing else of it is known. */
+  asDesigned?: { kg: number; slots: number };
 }
 
 export interface BaRecord {
@@ -72,6 +74,8 @@ export interface BaRecord {
   /** `options` are the special equipment of Level Three that suits may have (`UnitOption.id`, Maximum Tech p. 42: submersible). */
   listed?: { entry: string; option?: string; options?: string[] };
   picture?: { dataUrl: string };
+  /** A player's old suit kept as its designer made it: the kilograms it may weigh over its class (docs/house-rule-solaris7-suits.md). */
+  asDesigned?: { overKg: number };
   /** The suit is built with mixed technology; `techBase` is its chassis. */
   mixed?: true;
   /** A quad suit's turret and its slots (items in it have the location "tu"). Kept from a MegaMek file; the construction rules here do not count it. */
@@ -143,7 +147,7 @@ function part<T>(v: unknown, known: readonly (keyof T & string)[], fill: (o: Rec
   return { ...unknownKeys(o, known), ...fill(o) };
 }
 
-const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "shots", "munition", "pack", "squadSupport", "apm", "size", "trooper", "quirks", "spread"] as const;
+const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "shots", "munition", "pack", "squadSupport", "apm", "size", "trooper", "quirks", "spread", "asDesigned"] as const;
 function mountOf(v: Record<string, unknown>, index: number): BaMount {
   const mount: BaMount = {
     ...unknownKeys(v, MOUNT_KEYS),
@@ -160,6 +164,7 @@ function mountOf(v: Record<string, unknown>, index: number): BaMount {
   if (isNumber(v.size)) mount.size = v.size;
   if (isNumber(v.trooper)) mount.trooper = v.trooper;
   if (Array.isArray(v.quirks)) mount.quirks = v.quirks.filter(isString);
+  if (isObject(v.asDesigned)) mount.asDesigned = { kg: Math.max(0, num(v.asDesigned.kg, 0)), slots: Math.max(0, num(v.asDesigned.slots, 0)) };
   if (isObject(v.spread)) mount.spread = Object.fromEntries(Object.entries(v.spread).filter(([, n]) => isNumber(n))) as NonNullable<BaMount["spread"]>;
   return mount;
 }
@@ -173,7 +178,7 @@ function officialOf(v: unknown): OfficialMark | undefined {
   return mark;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "unitType", "techBase", "year", "era", "rulesLevel", "weightClass", "body", "troopers", "ground", "motive", "manipulators", "armor", "mounts", "skills", "official", "notes", "listed", "picture", "mixed", "turret", "exoskeleton", "clanExoWithoutHarJel", "quirks", "swarmAllDirectFire"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "unitType", "techBase", "year", "era", "rulesLevel", "weightClass", "body", "troopers", "ground", "motive", "manipulators", "armor", "mounts", "skills", "official", "notes", "listed", "picture", "asDesigned", "mixed", "turret", "exoskeleton", "clanExoWithoutHarJel", "quirks", "swarmAllDirectFire"] as const;
 
 /**
  * Reads a record from storage, a file or an import. Every field this version knows is filled with its default where it is missing or not of
@@ -214,6 +219,7 @@ export function withDefaults(value: unknown, fallbackId = ""): BaRecord | undefi
   };
   if (isString(v.era)) record.era = v.era;
   if (v.mixed === true) record.mixed = true;
+  if (isObject(v.asDesigned) && isNumber(v.asDesigned.overKg)) record.asDesigned = { overKg: v.asDesigned.overKg };
   if (isObject(v.turret) && isString(v.turret.kind)) record.turret = { kind: v.turret.kind, slots: num(v.turret.slots, 0) };
   if (v.exoskeleton === true) record.exoskeleton = true;
   if (v.swarmAllDirectFire === true) record.swarmAllDirectFire = true;

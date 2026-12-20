@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-20",
     kind: "added",
+    title: "Solaris7: the battle armor",
+    text: "The players' own battle armor from the old Solaris7 armories is in: 81 suits, from light power armor to assault suits, some of them on four legs. Each has a record sheet and the editor. The Battle Value is worked out by the current rules, and where the old page printed another, the suit's notes give it. Three suits weigh a little more than their class allows, and some carry a weapon or a part that no book has. We kept them as they were designed, and the notes say how. Find them under All fan units.",
+  },
+  {
+    date: "2026-12-20",
+    kind: "added",
     title: "Solaris7: the ships",
     text: "The players' own ships from the old Solaris7 armories are in: 41 designs, from the 200-ton Taskmaster to the 2.5-million-ton Iowa II. There are DropShips, WarShips, a JumpShip, a small craft and Hyperborea, a space station for 20,000 people. Each has a record sheet, the editor and an Alpha Strike card. Some designers broke a rule: a few ships weigh more than their tonnage, and four monitors or near-monitors have no jump drive, or one of their own. We kept them as they were designed, and each one's notes say how. Find them under All fan units.",
   },

@@ -305,7 +305,7 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
                     <li key={mount.id} id={mountDomId(mount.id)} tabIndex={-1} className="bt-row">
                       <span className="bt-row__text">
                         {shortName(figures?.row.name ?? mount.name)}
-                        <span className="bt-row__credit">{figures ? (isApWeapon(mount, figures.row) ? "Anti-personnel weapon: no weight or slots" : `${weighs(mount, figures, record)}, ${num(figures.slots)} slots`) : "Not in our table"}</span>
+                        <span className="bt-row__credit">{figures ? (isApWeapon(mount, figures.row) ? "Anti-personnel weapon: no weight or slots" : `${weighs(mount, figures, record)}, ${num(figures.slots)} slots`) : mount.asDesigned ? `Not in our table: ${num(mount.asDesigned.kg)} kg, ${num(mount.asDesigned.slots)} slots, as designed` : "Not in our table"}</span>
                         {chosen !== undefined && <span className="bt-row__credit">{`${munitionShort(chosen)}${reload === undefined ? "" : `: two shots cost ${reload.toLocaleString("en-US")} C-bills to replace, not counted in the unit's cost`}.`}</span>}
                       </span>
                       <span className="bt-row__actions">

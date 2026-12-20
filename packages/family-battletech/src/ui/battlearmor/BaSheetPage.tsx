@@ -1,4 +1,5 @@
-// The battle armor record sheet page: one saved suit, or a built-in Pleiades one, as the sheet to print at the table, with a short bar above it (not printed).
+// The battle armor record sheet page: one saved suit, or a built-in one of Pleiades or the old Solaris7 armories, as the sheet to print at the table, with a short bar above it (not printed).
+import { digestProblem, loadDigest } from "@salvage-rights/shared";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { checkBa } from "../../rules/battlearmor/checks";
@@ -8,6 +9,7 @@ import type { Catalog } from "../../rules/catalog";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { pleiadesSuitSpecOf } from "../../data/pleiades-suits";
 import { pleiadesSuitOf } from "../../rules/pleiades-suits";
+import { solaris7SuitOf } from "../../rules/solaris7-suits";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import ListedBaSheet, { listedBaFacts } from "./ListedBaSheet";
 import { STORAGE_READ_FAILED } from "../storage";
@@ -22,7 +24,7 @@ type Loaded =
   | { state: "loading" }
   | { state: "missing" }
   | { state: "unreadable"; message: string }
-  | { state: "failed" }
+  | { state: "failed"; message: string | undefined }
   | { state: "ready"; catalog: Catalog; record: BaRecord };
 
 /** The sheet for the unit named in the address; whatever goes wrong while drawing it is caught and offered a way out. */
@@ -45,11 +47,13 @@ function SheetLoader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openBaStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded(pleiadesSuitSpecOf(id) === undefined ? { state: "missing" } : { state: "ready", catalog, record: pleiadesSuitOf(id, DEFAULT_EDITION, catalog) });
-        else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
+        if (!entry) {
+          const record = pleiadesSuitSpecOf(id) === undefined ? await solaris7SuitOf(id, loadDigest) : pleiadesSuitOf(id, DEFAULT_EDITION, catalog);
+          if (live) setLoaded(record === undefined ? { state: "missing" } : { state: "ready", catalog, record });
+        } else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", catalog, record: entry.record });
-      } catch {
-        if (live) setLoaded({ state: "failed" });
+      } catch (error) {
+        if (live) setLoaded({ state: "failed", message: digestProblem(error) });
       }
     })();
     return () => {
@@ -62,7 +66,7 @@ function SheetLoader({ id }: { id: string }) {
   return (
     <div className="sr-page">
       <h1>Record sheet</h1>
-      {loaded.state === "failed" ? <p role="alert" className="bt-problem">{STORAGE_READ_FAILED}</p> : <p>{loaded.state === "missing" ? "That unit is not saved on this device." : `This saved unit cannot be read. ${loaded.message}`}</p>}
+      {loaded.state === "failed" ? <p role="alert" className="bt-problem">{loaded.message ?? STORAGE_READ_FAILED}</p> : <p>{loaded.state === "missing" ? "That unit is not saved on this device." : `This saved unit cannot be read. ${loaded.message}`}</p>}
       <p>
         <Link className="sr-action" to={BA_HOME}>
           Back to Classic BattleTech
@@ -91,6 +95,11 @@ function Sheet({ record, catalog }: { record: BaRecord; catalog: Catalog }) {
           </button>
         </div>
         <p className="bt-hint">Prints on one page, Letter or A4. In the print dialog, turn off headers and footers.</p>
+        {record.notes["notes"] !== undefined && record.notes["notes"] !== "" && (
+          <p className="bt-hint bt-unit-note" data-testid="suit-note">
+            {record.notes["notes"]}
+          </p>
+        )}
         {errors > 0 && <p role="status">{`This unit has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows it as saved.`}</p>}
       </div>
       {listedUnits(rulesetOf(record.editionId)) ? (

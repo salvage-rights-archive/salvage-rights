@@ -1,6 +1,7 @@
 // The battle armor editor: one saved suit, edited in place, with the rules check beside it. The page holds the record's history (for Undo and
 // Redo), derives everything else from the current record, and hands each panel what it shows and an `onEdit(change)` callback. Same layout,
 // controls, findings and leave-confirm as the 'Mech editor.
+import { digestProblem, loadDigest } from "@salvage-rights/shared";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
@@ -18,6 +19,7 @@ import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { pleiadesSuitSpecOf } from "../../data/pleiades-suits";
 import { pleiadesSuitOf } from "../../rules/pleiades-suits";
+import { solaris7SuitOf } from "../../rules/solaris7-suits";
 import { STORAGE_READ_FAILED, downloadText } from "../storage";
 import "../aero/aero.scss";
 import "./ba.scss";
@@ -35,7 +37,7 @@ type Loaded =
   | { state: "loading" }
   | { state: "missing" }
   | { state: "unreadable"; message: string }
-  | { state: "failed" }
+  | { state: "failed"; message: string | undefined }
   | { state: "ready"; storage: BaStorage; catalog: Catalog; record: BaRecord; unsaved?: boolean };
 
 /** The editor for the unit named in the address; whatever goes wrong while showing it is caught and offered a way out. */
@@ -58,12 +60,14 @@ function Loader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openBaStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        // A Pleiades suit opens as a preview when it is not saved on this device yet.
-        if (!entry) setLoaded(pleiadesSuitSpecOf(id) === undefined ? { state: "missing" } : { state: "ready", storage, catalog, record: pleiadesSuitOf(id, DEFAULT_EDITION, catalog), unsaved: true });
-        else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
+        // A Pleiades suit, or one of the old Solaris7 armories, opens as a preview when it is not saved on this device yet.
+        if (!entry) {
+          const record = pleiadesSuitSpecOf(id) === undefined ? await solaris7SuitOf(id, loadDigest) : pleiadesSuitOf(id, DEFAULT_EDITION, catalog);
+          if (live) setLoaded(record === undefined ? { state: "missing" } : { state: "ready", storage, catalog, record, unsaved: true });
+        } else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, record: entry.record });
-      } catch {
-        if (live) setLoaded({ state: "failed" });
+      } catch (error) {
+        if (live) setLoaded({ state: "failed", message: digestProblem(error) });
       }
     })();
     return () => {
@@ -81,7 +85,7 @@ function Loader({ id }: { id: string }) {
   return (
     <div className="sr-page">
       <h1>Battle armor editor</h1>
-      {loaded.state === "failed" ? <p role="alert" className="bt-problem">{STORAGE_READ_FAILED}</p> : <p>{loaded.state === "missing" ? "That unit is not saved on this device." : `This saved unit cannot be read. ${loaded.message}`}</p>}
+      {loaded.state === "failed" ? <p role="alert" className="bt-problem">{loaded.message ?? STORAGE_READ_FAILED}</p> : <p>{loaded.state === "missing" ? "That unit is not saved on this device." : `This saved unit cannot be read. ${loaded.message}`}</p>}
       <p>
         <Link className="sr-action" to={BA_HOME}>
           Back to Classic BattleTech
@@ -168,6 +172,11 @@ function Editor({ initial, unsaved, catalog, storage }: { initial: BaRecord; uns
           </ul>
         )}
         {dirty && <p className="bt-hint">{neverSaved ? "This battle armor is not saved yet. Review it, then press Save." : "You have changes that are not saved."}</p>}
+        {record.notes["notes"] !== undefined && record.notes["notes"] !== "" && (
+          <p className="bt-hint bt-unit-note" data-testid="suit-note">
+            {record.notes["notes"]}
+          </p>
+        )}
         <CopyNotes headingRef={headingRef} />
         <ListedOffer save={(r: BaRecord) => storage.save(r)} hrefOf={editorHref} />
         <CapabilitiesNote record={record} catalog={catalog} />

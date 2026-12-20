@@ -103,6 +103,27 @@ describe("anti-personnel weapons", () => {
   });
 });
 
+describe("a player's old suit kept as designed (docs/house-rule-solaris7-suits.md)", () => {
+  it("counts an item our table does not have at its designer's weight and slots, with a note", () => {
+    const plain = suit();
+    const own = suit({ mounts: [{ id: "own", equipmentId: null, name: "Own Rifle", location: "ra", asDesigned: { kg: 60, slots: 2 } }] });
+    const [a, b] = [build(plain, catalog), build(own, catalog)];
+    expect([b.totalKg - a.totalKg, b.unknown]).toEqual([60, []]);
+    expect(checkBa(own, catalog).filter((f) => f.message.includes("Own Rifle")).map((f) => f.level)).toEqual(["note"]);
+    expect(withDefaults(JSON.parse(JSON.stringify(own)))).toEqual(own);
+    // More slots than an arm has are still an error.
+    expect(errors(suit({ mounts: [{ id: "own", equipmentId: null, name: "Own Rifle", location: "ra", asDesigned: { kg: 60, slots: 9 } }] })).join(" ")).toContain("Right Arm holds");
+  });
+
+  it("may be over its class by what its record allows, and no more", () => {
+    const heavy = (kg: number) => suit({ mounts: [{ id: "own", equipmentId: null, name: "Own Rifle", location: "ra", asDesigned: { kg, slots: 1 } }], asDesigned: { overKg: 35 } });
+    const room = 1000 - build(suit(), catalog).totalKg;
+    const weight = (record: BaRecord) => checkBa(record, catalog).filter((f) => f.check === "weight" && f.message.includes(" over the ")).map((f) => f.level);
+    expect(weight(heavy(room + 35))).toEqual(["note"]);
+    expect(weight(heavy(room + 40))).toEqual(["error"]);
+  });
+});
+
 describe("cargo lifters and modular equipment adaptors", () => {
   const lifting = () => suit({ manipulators: { la: "cargo-lifter", ra: "cargo-lifter", laSize: 1, raSize: 1 } });
 

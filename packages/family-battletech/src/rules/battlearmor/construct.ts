@@ -244,8 +244,14 @@ export function buildSuit(record: BaRecord, catalog: Catalog): BaBuild {
   }
 
   const used: { mount: BaMount; figures: MountFigures }[] = [];
+  const own: { mount: BaMount; slots: number }[] = [];
   for (const mount of record.mounts) {
     const figures = figuresOf(mount, catalog, record.editionId, record.weightClass);
+    if (!figures && mount.asDesigned) {
+      add(mount.name, mount.asDesigned.kg);
+      own.push({ mount, slots: mount.asDesigned.slots });
+      continue;
+    }
     if (!figures) {
       unknown.push(mount.name || mount.equipmentId || "an item");
       continue;
@@ -279,6 +285,10 @@ export function buildSuit(record: BaRecord, catalog: Catalog): BaBuild {
     use.armor = plan === undefined ? (loc === "body" ? armorNeeded : 0) : Math.max(0, plan[loc] ?? 0);
   }
   const weapons: Partial<Record<BaLocation, number>> = {};
+  for (const { mount, slots: taken } of own) {
+    const use = slots[mount.location as BaLocation];
+    if (use) use.items += taken;
+  }
   for (const { mount, figures } of used) {
     const use = slots[mount.location as BaLocation];
     const base = figures.baseSlots;

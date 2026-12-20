@@ -35,6 +35,8 @@ const TM = (p: number): string => `TechManual, p. ${String(p)}`;
 
 type Check = (record: BaRecord, catalog: Catalog) => BaFinding[];
 
+const AS_DESIGNED = " It is kept as its designer made it, under our \"as designed\" house rule: agree on it with your opponent.";
+
 const typeCheck: Check = (record) => {
   const out: BaFinding[] = [];
   const cls = weightClassOf(record.weightClass);
@@ -61,7 +63,8 @@ const weightCheck: Check = (record, catalog) => {
   const b = build(record, catalog);
   const out: BaFinding[] = b.unknown.map((what) => ({ check: "weight", level: "warning" as const, message: `We do not have ${what}, so it is not counted in the weight.` }));
   if (b.maxKg === undefined || b.minKg === undefined) return out;
-  if (b.totalKg > b.maxKg) out.push({ check: "weight", level: "error", message: `The suit weighs ${num(b.totalKg)} kg, ${num(b.totalKg - b.maxKg)} kg over the ${num(b.maxKg)} kg a ${b.weightClass?.label ?? ""} suit may weigh.`, cite: TM(163) });
+  if (b.totalKg > b.maxKg && tidy(b.totalKg - b.maxKg) <= (record.asDesigned?.overKg ?? 0)) out.push({ check: "weight", level: "note", message: `The suit weighs ${num(b.totalKg)} kg, ${num(b.totalKg - b.maxKg)} kg over the ${num(b.maxKg)} kg a ${b.weightClass?.label ?? ""} suit may weigh.${AS_DESIGNED}` });
+  else if (b.totalKg > b.maxKg) out.push({ check: "weight", level: "error", message: `The suit weighs ${num(b.totalKg)} kg, ${num(b.totalKg - b.maxKg)} kg over the ${num(b.maxKg)} kg a ${b.weightClass?.label ?? ""} suit may weigh.`, cite: TM(163) });
   else if (b.totalKg < b.minKg) {
     const lighter = WEIGHT_CLASSES.find((row) => b.totalKg >= row.minKg && b.totalKg <= row.maxKg);
     out.push({ check: "weight", level: "note", message: `At ${num(b.totalKg)} kg the suit is under the ${num(b.minKg)} kg a ${b.weightClass?.label ?? ""} suit starts at${lighter ? `; it would be ${lighter.label}` : ""}.`, cite: TM(161) });
@@ -209,7 +212,8 @@ const equipmentCheck: Check = (record, catalog) => {
   for (const mount of record.mounts) {
     const row = mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, record.editionId);
     if (!row) {
-      out.push({ check: "equipment", level: "warning", message: `${mount.name || "An item"} is not in our table.`, where: { mountId: mount.id } });
+      if (mount.asDesigned) out.push({ check: "equipment", level: "note", message: `${mount.name || "An item"} is not in our table. It counts ${num(mount.asDesigned.kg)} kg and ${num(mount.asDesigned.slots)} ${mount.asDesigned.slots === 1 ? "slot" : "slots"}.${AS_DESIGNED}`, where: { mountId: mount.id } });
+      else out.push({ check: "equipment", level: "warning", message: `${mount.name || "An item"} is not in our table.`, where: { mountId: mount.id } });
       continue;
     }
     // A mixed suit may carry either base's equipment (TO:AUE p. 189). A Clan suit takes Star League infantry weapons as its own.

@@ -286,6 +286,36 @@ test("a Solaris7 armory's ship opens its record sheet, its editor and its Alpha 
   await page.screenshot({ path: info.outputPath("solaris7-ship-card.png"), fullPage: true });
 });
 
+// A player's battle armor from an armory, with a weapon of its designer's own.
+test("a Solaris7 armory's battle armor opens its record sheet and its editor", async ({ page }, info) => {
+  const open = async (link: string) => {
+    await page.goto(`${DEV}/battletech/fan-tros/units`);
+    await page.getByRole("searchbox").fill("juggernaught solaris7");
+    await page.getByRole("link", { name: `Juggernaught Assault Battle Armor Lyran: ${link}` }).click();
+  };
+  await open("Record sheet");
+  await expect(page.getByRole("heading", { level: 1, name: "Juggernaught Assault Battle Armor Lyran record sheet" })).toBeVisible();
+  await page.locator("svg").first().waitFor();
+  await expect(page.getByTestId("suit-note")).toContainText("Designed by Doc.");
+  // The printed sheet says whose design it is too.
+  await expect(page.getByTestId("sheet-note")).toContainText("Designed by Doc.");
+  await page.screenshot({ path: info.outputPath("solaris7-suit-sheet.png"), fullPage: true });
+  // A suit with a long note, and two with many small items.
+  for (const id of ["223", "12", "51"]) {
+    await page.goto(`${DEV}/battletech/classic/battlearmor-sheet?id=solaris7-suit-${id}`);
+    await page.locator("svg").first().waitFor();
+    await page.screenshot({ path: info.outputPath(`solaris7-suit-sheet-${id}.png`), fullPage: true });
+  }
+  await open("Open");
+  await expect(page.getByText(/is not saved yet/)).toBeVisible();
+  await expect(page.getByTestId("suit-note")).toContainText("Source: ");
+  await page.screenshot({ path: info.outputPath("solaris7-suit-editor.png"), fullPage: true });
+  expect((await new AxeBuilder({ page }).include("main").analyze()).violations).toEqual([]);
+  await page.setViewportSize({ width: 320, height: 700 });
+  const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+  expect(widths.scroll).toBe(widths.client);
+});
+
 // The reverse OmniMech (docs/house-rule-reverse-omnimech.md): one sheet for each power pack, and the editor's panel trades them.
 test("the Sparrow prints with either power pack and trades them in the editor", async ({ page }, info) => {
   await page.goto(`${DEV}/battletech/classic/sheet?id=pleiades-sparrow-spa-1g`);

@@ -14,6 +14,7 @@ import { tidy } from "../../rules/walk";
 import Frame from "../sheet/Frame";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import { INK, squeeze } from "../sheet/text";
+import WrappedText, { wrappedLines } from "../sheet/WrappedText";
 import BaSheetTroopers from "./BaSheetTroopers";
 import { bvWord } from "../../data/editions";
 
@@ -66,6 +67,18 @@ function linesFor(record: BaRecord, mounts: BaMount[], catalog: Catalog): Lines 
   return { weapons, items };
 }
 
+/** "2 x Extra magazine": the same item twice is named once. */
+const counted = (items: readonly string[]): string[] =>
+  [...new Set(items)].map((item) => {
+    const n = items.filter((one) => one === item).length;
+    return n === 1 ? item : `${String(n)} x ${item}`;
+  });
+
+/** The largest of `sizes` at which the text takes no more than `height`, with its lines; undefined where it takes more at all of them. */
+function fitText(text: string, sizes: readonly number[], width: number, height: number): { size: number; lines: number } | undefined {
+  return sizes.map((size) => ({ size, lines: wrappedLines(text, size, width).length })).find((one) => one.lines * one.size * 1.2 <= height);
+}
+
 const CHECKS = (b: ReturnType<typeof build>) => [
   ["Mechanized", b.capabilities.mechanized],
   ["Swarm", b.capabilities.swarm],
@@ -85,6 +98,9 @@ export default function BaSheet({ record, catalog }: { record: BaRecord; catalog
   // Eight rows fit at full height; more are set closer.
   const step = Math.min(38, Math.floor(304 / Math.max(1, rows.length - 1)));
   const size = Math.min(24, step - 2);
+  // The other items take the room the weapons leave above them, on as many lines as they need.
+  const itemText = items.length === 0 ? "Other equipment: none" : `Other equipment: ${counted(items).join("; ")}`;
+  const itemFit = fitText(itemText, [24, 22, 20, 18, 16], 1040, Math.max(30, 310 - Math.max(0, rows.length - 1) * step));
   const bv = battleValue(record, catalog);
   const official = officialLabel(officialState(record));
   const name = `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed battle armor";
@@ -102,6 +118,10 @@ export default function BaSheet({ record, catalog }: { record: BaRecord; catalog
   const troopersTop = unitTop + 760;
   const height = troopersTop + troopersH + 150 - unitTop;
   const x = 60;
+  // The unit's own note (whose design it is, what was kept of it) goes under the squad.
+  const note = record.notes["notes"] ?? "";
+  const noteTop = unitTop + height + 60;
+  const noteFit = fitText(note, [24, 22, 20, 18, 16, 14], 1580, SHEET_HEIGHT - 100 - (noteTop + 60)) ?? { size: 14, lines: wrappedLines(note, 14, 1580).length };
   const cols = [560, 760, 860, 960, 1060];
   return (
     <svg className="bt-sheet" viewBox={`0 0 ${String(SHEET_WIDTH)} ${String(SHEET_HEIGHT)}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label={`${name} record sheet`}>
@@ -142,9 +162,11 @@ export default function BaSheet({ record, catalog }: { record: BaRecord; catalog
             </g>
           ),
         )}
-        <text x={x} y={unitTop + 600} fontSize={24} fill={INK} {...squeeze(items.length === 0 ? "Other equipment: none" : `Other equipment: ${items.join("; ")}`, 24, 1040)}>
-          {items.length === 0 ? "Other equipment: none" : `Other equipment: ${items.join("; ")}`}
-        </text>
+        {itemFit === undefined ? (
+          <text x={x} y={unitTop + 600} fontSize={16} fill={INK} {...squeeze(itemText, 16, 1040)}>{itemText}</text>
+        ) : (
+          <WrappedText x={x} y={unitTop + 600 - (itemFit.lines - 1) * itemFit.size * 1.2} size={itemFit.size} max={1040} lineHeight={itemFit.size * 1.2} text={itemText} />
+        )}
         {CHECKS(b).map(([label, on], i) => (
           <g key={label}>
             <rect x={x + i * 300} y={unitTop + 650} width={34} height={34} fill={on ? INK : "#fff"} stroke={INK} strokeWidth={3} />
@@ -172,6 +194,12 @@ export default function BaSheet({ record, catalog }: { record: BaRecord; catalog
           <text key={n} x={1220} y={724 + i * 40} fontSize={26} fill={INK}>{`${n ?? ""}: ${m ?? ""}`}</text>
         ))}
       </Frame>
+
+      {note !== "" && (
+        <Frame rect={{ x: 30, y: noteTop, w: 1640, h: 70 + noteFit.lines * noteFit.size * 1.2 }} title="NOTES">
+          <WrappedText x={x} y={noteTop + 66} size={noteFit.size} max={1580} lineHeight={noteFit.size * 1.2} text={note} data-testid="sheet-note" />
+        </Frame>
+      )}
 
       <text x={40} y={SHEET_HEIGHT - 40} fontSize={18} fill={INK} {...squeeze(TRADEMARK_LINE, 18, 1620)}>
         {TRADEMARK_LINE}

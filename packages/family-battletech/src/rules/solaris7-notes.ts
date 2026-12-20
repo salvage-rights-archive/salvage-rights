@@ -34,6 +34,9 @@ export const FIGHTER_REMARKS: readonly Remark[] = [
   ["y", "The source gives no year. Set one in the editor."],
   ["r", "The checks find a rules error in this design, such as more armor or more bay doors than its book allows. We kept it as its designer made it."],
 ];
+export const SUIT_REMARKS: readonly Remark[] = [
+  ["r", "The checks find a rules error in this design, such as more items in an arm than it has slots for. We kept it as its designer made it."],
+];
 
 /** "2005-07-09" as "9 July 2005". */
 const dayText = (day: string): string => new Date(`${day}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
