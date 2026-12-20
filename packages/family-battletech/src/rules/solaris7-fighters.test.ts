@@ -1,7 +1,7 @@
 // Every fighter and ship of the old Solaris7 armories that the lists offer opens as the app builds it: at its tonnage, with every item known, with a complete Alpha Strike
 // card exactly where the list says so, and with a note that owns up to what the checks find. And every Omni has a base and all its configurations in one chassis.
 import { beforeAll, describe, expect, it } from "vitest";
-import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../data/solaris7-units";
+import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../data/solaris7-units";
 import type { Solaris7UnitRow } from "../data/solaris7-units";
 import { DEFAULT_AERO_EDITION } from "../data/aero";
 import type { AeroRecord } from "./aero";
@@ -31,7 +31,7 @@ const sheetsOf = (row: Solaris7UnitRow) => loadSheets(SOLARIS7_FIGHTERS.find((on
 
 describe("the Solaris7 armories' fighters and ships", () => {
   it("have ids of their own and no e-mail address", async () => {
-    const ids = [...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS, ...SOLARIS7_SUITS].map((row) => row[0]);
+    const ids = [...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS].map((row) => row[0]);
     expect(new Set(ids).size).toBe(ids.length);
     for (const row of SOLARIS7_FIGHTERS) {
       const { fighters, omnis } = await sheetsOf(row);

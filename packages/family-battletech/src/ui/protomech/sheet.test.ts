@@ -2,11 +2,22 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { newProtoRecord } from "../../rules/protomech/record";
-import { inventoryOf } from "./ProtoSheet";
+import { inventoryOf, pointNotes } from "./ProtoSheet";
 
 let catalog: Catalog;
 beforeAll(async () => {
   catalog = await loadCatalog();
+});
+
+describe("the ProtoMech sheet notes", () => {
+  it("gives each design's note once, named only where the Point has more than one design", () => {
+    const one = { ...newProtoRecord({ id: "a", chassis: "Alpha" }), notes: { notes: "Designed by Nobody." } };
+    const two = { ...newProtoRecord({ id: "b", chassis: "Beta" }), notes: { notes: "From the old site." } };
+    const none = newProtoRecord({ id: "c", chassis: "Gamma" });
+    expect(pointNotes([one, one, none])).toBe("Designed by Nobody.");
+    expect(pointNotes([one, two])).toBe("Alpha: Designed by Nobody.\nBeta: From the old site.");
+    expect(pointNotes([none])).toBe("");
+  });
 });
 
 describe("the ProtoMech sheet inventory", () => {

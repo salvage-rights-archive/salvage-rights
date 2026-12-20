@@ -7,7 +7,7 @@ import { armoryDigest } from "../../data/solaris7-armory-designs";
 import type { ArmoryDigest } from "../../data/solaris7-armory-designs";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
-import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
+import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import { armoriesState, armoryArchive, armoryBay, armoryCount, armoryHref, armoryState, armoryTotalLine, armoryTotals, armoryTypes, armoryWords } from "./armories";
 import Solaris7ArmoriesPage from "./Solaris7ArmoriesPage";
 import Solaris7ArmoryPage from "./Solaris7ArmoryPage";
@@ -17,7 +17,7 @@ afterEach(cleanup);
 
 const show = (page: () => React.JSX.Element, at = "/") => render(<MemoryRouter initialEntries={[at]}>{createElement(page)}</MemoryRouter>);
 
-const BUILT_UNITS = [...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS, ...SOLARIS7_SUITS];
+const BUILT_UNITS = [...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS];
 
 describe("The armories of the old Solaris7 site", () => {
   it("has unique keys, sorted by designs then name, with counts that add up and no e-mail address", () => {

@@ -14,7 +14,7 @@ import { tidy } from "../../rules/walk";
 import Frame from "../sheet/Frame";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import { INK, squeeze } from "../sheet/text";
-import WrappedText, { wrappedLines } from "../sheet/WrappedText";
+import WrappedText, { fitText, wrappedLines } from "../sheet/WrappedText";
 import BaSheetTroopers from "./BaSheetTroopers";
 import { bvWord } from "../../data/editions";
 
@@ -73,11 +73,6 @@ const counted = (items: readonly string[]): string[] =>
     const n = items.filter((one) => one === item).length;
     return n === 1 ? item : `${String(n)} x ${item}`;
   });
-
-/** The largest of `sizes` at which the text takes no more than `height`, with its lines; undefined where it takes more at all of them. */
-function fitText(text: string, sizes: readonly number[], width: number, height: number): { size: number; lines: number } | undefined {
-  return sizes.map((size) => ({ size, lines: wrappedLines(text, size, width).length })).find((one) => one.lines * one.size * 1.2 <= height);
-}
 
 const CHECKS = (b: ReturnType<typeof build>) => [
   ["Mechanized", b.capabilities.mechanized],

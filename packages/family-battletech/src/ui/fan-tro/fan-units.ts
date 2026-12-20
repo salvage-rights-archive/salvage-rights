@@ -6,11 +6,12 @@ import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesD
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
-import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
+import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import type { Solaris7OmniRow, Solaris7UnitRow } from "../../data/solaris7-units";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
 import { AERO_EDITOR, AERO_SHEET, editorHref, sheetHref } from "../aero/routes";
+import { PROTO_EDITOR, PROTO_SHEET } from "../protomech/routes";
 import { FAN_TRO_HOME, siteHref } from "./archaeology";
 import { ARMORIES_HOME, armoryHref } from "./armories";
 import { groupByChassis, massText } from "./chassis-groups";
@@ -152,10 +153,10 @@ const sampsonUnit = ({ chassis, type, mass, id, name, model, by, editor, sheet, 
   ],
 });
 
-/** A player's own 'Mech, vehicle, fighter or battle armor from an armory of the old Solaris7 site (rules/solaris7-units.ts, rules/solaris7-vehicles.ts, rules/solaris7-fighters.ts, rules/solaris7-suits.ts). */
+/** A player's own 'Mech, vehicle, fighter, battle armor or ProtoMech from an armory of the old Solaris7 site (rules/solaris7-units.ts, rules/solaris7-vehicles.ts, rules/solaris7-fighters.ts, rules/solaris7-suits.ts, rules/solaris7-protos.ts). */
 export const SOLARIS7_MAKER = "Solaris7 armories";
-type Solaris7Family = "mech" | "vehicle" | "aero" | "battlearmor";
-const SOLARIS7_PAGES = { ...PAGES, aero: { editor: AERO_EDITOR, sheet: AERO_SHEET } } as const;
+type Solaris7Family = "mech" | "vehicle" | "aero" | "battlearmor" | "protomech";
+const SOLARIS7_PAGES = { ...PAGES, aero: { editor: AERO_EDITOR, sheet: AERO_SHEET }, protomech: { editor: PROTO_EDITOR, sheet: PROTO_SHEET } } as const;
 const SOLARIS7_OMNI_OF = new Map<string, Solaris7OmniRow>(SOLARIS7_OMNIS.flatMap((row) => row[2].map((id) => [id, row] as const)));
 function solaris7Unit(family: Solaris7Family, type: string, [id, chassis, model, tons, by, armories, card, kind]: Solaris7UnitRow): FanUnit {
   const name = `${chassis} ${model}`.trim();
@@ -203,8 +204,9 @@ const solaris7Units = (wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => 
   ...solaris7Family("vehicle", SOLARIS7_VEHICLES, () => "Vehicle", wanted),
   ...solaris7Family("aero", SOLARIS7_FIGHTERS, (row) => row[7] ?? "Aerospace fighter", wanted),
   ...solaris7Family("battlearmor", SOLARIS7_SUITS, () => "Battle armor", wanted),
+  ...solaris7Family("protomech", SOLARIS7_PROTOS, () => "ProtoMech", wanted),
 ];
-/** An armory's designs that are built, the 'Mechs first, then the vehicles, the fighters and the battle armor, each in the order of their names. */
+/** An armory's designs that are built, the 'Mechs first, then the vehicles, the fighters, the battle armor and the ProtoMechs, each in the order of their names. */
 export const armoryUnits = (key: string): FanUnit[] => solaris7Units((row) => row[5].includes(key));
 
 export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];

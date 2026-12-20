@@ -316,6 +316,29 @@ test("a Solaris7 armory's battle armor opens its record sheet and its editor", a
   expect(widths.scroll).toBe(widths.client);
 });
 
+// A player's ProtoMech from an armory: the sheet of a Point of one, and the editor.
+test("a Solaris7 armory's ProtoMech opens its record sheet and its editor", async ({ page }, info) => {
+  const open = async (link: string) => {
+    await page.goto(`${DEV}/battletech/fan-tros/units`);
+    await page.getByRole("searchbox").fill("cthulhu solaris7");
+    await page.getByRole("link", { name: `Cthulhu: ${link}` }).click();
+  };
+  await open("Record sheet");
+  await expect(page.getByRole("heading", { level: 1, name: "ProtoMech record sheet" })).toBeVisible();
+  await page.locator("svg").first().waitFor();
+  await expect(page.getByTestId("proto-note")).toContainText("Designed by truegrit.");
+  await expect(page.getByTestId("sheet-note")).toContainText("Designed by truegrit.");
+  await page.screenshot({ path: info.outputPath("solaris7-proto-sheet.png"), fullPage: true });
+  await open("Open");
+  await expect(page.getByText(/is not saved yet/)).toBeVisible();
+  await expect(page.getByTestId("proto-note")).toContainText("Source: ");
+  await page.screenshot({ path: info.outputPath("solaris7-proto-editor.png"), fullPage: true });
+  expect((await new AxeBuilder({ page }).include("main").analyze()).violations).toEqual([]);
+  await page.setViewportSize({ width: 320, height: 700 });
+  const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+  expect(widths.scroll).toBe(widths.client);
+});
+
 // The reverse OmniMech (docs/house-rule-reverse-omnimech.md): one sheet for each power pack, and the editor's panel trades them.
 test("the Sparrow prints with either power pack and trades them in the editor", async ({ page }, info) => {
   await page.goto(`${DEV}/battletech/classic/sheet?id=pleiades-sparrow-spa-1g`);

@@ -1,5 +1,6 @@
-// The ProtoMech editor: one saved ProtoMech, edited in place, with the rules check beside it, the same layout and controls as the 'Mech editor. The page holds the
+// The ProtoMech editor: one saved ProtoMech, edited in place (or one of the old Solaris7 armories, opened as an unsaved preview), with the rules check beside it, the same layout and controls as the 'Mech editor. The page holds the
 // record's history (for Undo and Redo), derives everything else from the current record, and hands each panel what it shows and an `onEdit(change)` callback.
+import { digestProblem, loadDigest } from "@salvage-rights/shared";
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
@@ -11,6 +12,7 @@ import { checkProto } from "../../rules/protomech/checks";
 import type { ProtoFinding } from "../../rules/protomech/checks";
 import type { ProtoRecord } from "../../rules/protomech/record";
 import { protoTitle } from "../../rules/protomech/record";
+import { solaris7ProtoOf } from "../../rules/solaris7-protos";
 import { copyState, copyTargets } from "../../rules/copy-edition";
 import type { Lack } from "../../rules/copy-edition";
 import { copyProtoToEdition } from "../../rules/protomech/copy";
@@ -34,8 +36,8 @@ type Loaded =
   | { state: "loading" }
   | { state: "missing" }
   | { state: "unreadable"; message: string }
-  | { state: "failed" }
-  | { state: "ready"; storage: ProtoStorage; catalog: Catalog; record: ProtoRecord };
+  | { state: "failed"; message: string | undefined }
+  | { state: "ready"; storage: ProtoStorage; catalog: Catalog; record: ProtoRecord; unsaved?: boolean };
 
 export default function ProtoEditorPage() {
   const [params] = useSearchParams();
@@ -56,11 +58,14 @@ function Loader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openProtoStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
-        else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
+        // One of the old Solaris7 armories opens as a preview when it is not saved on this device yet.
+        if (!entry) {
+          const record = await solaris7ProtoOf(id, loadDigest);
+          if (live) setLoaded(record === undefined ? { state: "missing" } : { state: "ready", storage, catalog, record, unsaved: true });
+        } else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, record: entry.record });
-      } catch {
-        if (live) setLoaded({ state: "failed" });
+      } catch (error) {
+        if (live) setLoaded({ state: "failed", message: digestProblem(error) });
       }
     })();
     return () => {
@@ -68,12 +73,12 @@ function Loader({ id }: { id: string }) {
     };
   }, [id]);
 
-  if (loaded.state === "ready") return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") return <Editor key={loaded.record.id} initial={loaded.record} unsaved={loaded.unsaved === true} catalog={loaded.catalog} storage={loaded.storage} />;
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
     <div className="sr-page">
       <h1>ProtoMech editor</h1>
-      {loaded.state === "failed" ? <p role="alert" className="bt-problem">{STORAGE_READ_FAILED}</p> : <p>{loaded.state === "missing" ? "That unit is not saved on this device." : `This saved unit cannot be read. ${loaded.message}`}</p>}
+      {loaded.state === "failed" ? <p role="alert" className="bt-problem">{loaded.message ?? STORAGE_READ_FAILED}</p> : <p>{loaded.state === "missing" ? "That unit is not saved on this device." : `This saved unit cannot be read. ${loaded.message}`}</p>}
       <p>
         <Link className="sr-action" to={CLASSIC_HOME}>Back to Classic BattleTech</Link>
       </p>
@@ -94,8 +99,8 @@ export function targetFor(where: ProtoFinding["where"], record: ProtoRecord): st
   return undefined;
 }
 
-function Editor({ initial, catalog, storage }: { initial: ProtoRecord; catalog: Catalog; storage: ProtoStorage }) {
-  const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
+function Editor({ initial, unsaved, catalog, storage }: { initial: ProtoRecord; unsaved: boolean; catalog: Catalog; storage: ProtoStorage }) {
+  const { record, dirty, neverSaved, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r), unsaved);
   const [weightOpen, setWeightOpen] = useState(false);
   const [copying, setCopying] = useState(false);
   const [alert, setAlert] = useState("");
@@ -202,7 +207,12 @@ function Editor({ initial, catalog, storage }: { initial: ProtoRecord; catalog: 
             ))}
           </ul>
         )}
-        {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+        {dirty && <p className="bt-hint">{neverSaved ? "This ProtoMech is not saved yet. Review it, then press Save." : "You have changes that are not saved."}</p>}
+        {record.notes["notes"] !== undefined && record.notes["notes"] !== "" && (
+          <p className="bt-hint bt-unit-note" data-testid="proto-note">
+            {record.notes["notes"]}
+          </p>
+        )}
         {notes.length > 0 && (
           <details className="bt-notes" open={fromCopy}>
             <summary id={notesId}>{notesTitleOf(state)}</summary>

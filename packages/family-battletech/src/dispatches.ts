@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-20",
     kind: "added",
+    title: "Solaris7: the ProtoMechs",
+    text: "The players' own ProtoMechs from the old Solaris7 armories are in: the Gorgon Refit, the Orthros, the Cthulhu, the Gnoll and the Campe. Each weighs what its page printed and breaks no rule. Each has a record sheet, which takes it into a Point with your own ProtoMechs, and the editor. The sheet now prints a design's notes, such as who made it, where the Point leaves room. Find them under All fan units.",
+  },
+  {
+    date: "2026-12-20",
+    kind: "added",
     title: "Solaris7: the battle armor",
     text: "The players' own battle armor from the old Solaris7 armories is in: 81 suits, from light power armor to assault suits, some of them on four legs. Each has a record sheet and the editor. The Battle Value is worked out by the current rules, and where the old page printed another, the suit's notes give it. Three suits weigh a little more than their class allows, and some carry a weapon or a part that no book has. We kept them as they were designed, and the notes say how. Find them under All fan units.",
   },

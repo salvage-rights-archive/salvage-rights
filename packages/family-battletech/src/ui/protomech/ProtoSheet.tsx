@@ -15,6 +15,7 @@ import type { ProtoRecord } from "../../rules/protomech/record";
 import Frame from "../sheet/Frame";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import { INK, squeeze } from "../sheet/text";
+import WrappedText, { fitText } from "../sheet/WrappedText";
 import ProtoDiagram from "./ProtoDiagram";
 import { bvLabel, bvWord } from "../../data/editions";
 import { rulesetOf } from "../../data/rulesets";
@@ -138,8 +139,18 @@ function Block({ record, catalog, index, y, edition }: { record: ProtoRecord; ca
   );
 }
 
+/** The notes of the Point's designs (whose design each is, what was kept), each once, under the name where the Point has more than one design. */
+export function pointNotes(point: readonly ProtoRecord[]): string {
+  const designs = [...new Map(point.map((r) => [r.id, r])).values()].filter((r) => (r.notes["notes"] ?? "") !== "");
+  return designs.map((r) => (designs.length > 1 ? `${protoTitle(r) || "Unnamed ProtoMech"}: ${r.notes["notes"] ?? ""}` : (r.notes["notes"] ?? ""))).join("\n");
+}
+
 export default function ProtoSheet({ records, catalog }: { records: ProtoRecord[]; catalog: Catalog }) {
   const point = records.slice(0, POINT_SIZE);
+  // The notes take the room the blocks leave, where they fit.
+  const note = pointNotes(point);
+  const noteTop = BLOCK_TOP + point.length * (BLOCK_HEIGHT + BLOCK_GAP) + 40;
+  const noteFit = note === "" ? undefined : fitText(note, [24, 22, 20, 18, 16, 14], 1580, 2150 - noteTop - 90);
   const names = point.map((r) => protoTitle(r) || "Unnamed ProtoMech");
   // Under an edition with a ProtoMech book of its own the sheet names that book where TechManual stood, and each block names its edition when the Point holds more than one kind.
   const books = [...new Set(point.map((r) => protoSheetBook(r.editionId)))];
@@ -156,6 +167,11 @@ export default function ProtoSheet({ records, catalog }: { records: ProtoRecord[
         {point.map((record, i) => (
           <Block key={`${record.id}-${String(i)}`} record={record} catalog={catalog} index={i} y={BLOCK_TOP + i * (BLOCK_HEIGHT + BLOCK_GAP)} edition={named && books.length !== 1} />
         ))}
+        {noteFit !== undefined && (
+          <Frame rect={{ x: 30, y: noteTop, w: SHEET_WIDTH - 60, h: 70 + noteFit.lines * noteFit.size * 1.2 }} title="NOTES">
+            <WrappedText x={60} y={noteTop + 66} size={noteFit.size} max={1580} lineHeight={noteFit.size * 1.2} text={note} data-testid="sheet-note" />
+          </Frame>
+        )}
         <text x={SHEET_WIDTH / 2} y={2194} fontSize={20} textAnchor="middle" fill={INK} {...squeeze(TRADEMARK_LINE, 20, 1640)}>{TRADEMARK_LINE}</text>
       </svg>
       <section className="sr-visually-hidden bt-sheet-text" aria-labelledby="pm-sheet-text">

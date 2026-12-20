@@ -5,7 +5,7 @@ import type { Wiring, WiringState } from "../../data/fan-tro-wiring";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
 import type { ArmoryRow, ArmoryType } from "../../data/solaris7-armories";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
-import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
+import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import { SOLARIS7_HOME } from "./archaeology";
 import { wiringWords } from "./WiringMark";
 
@@ -25,7 +25,7 @@ export const armoryTypes = (row: ArmoryRow): [ArmoryType, number][] =>
 
 /** How many of the list's designs are in each game, and how many more are built that the saved list does not have. */
 const armoryBuilt = (row: ArmoryRow) => SOLARIS7_BUILT[row[0]] ?? ([0, 0, 0] as const);
-const GROUND = new Set([...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_SUITS].flatMap((row) => row[5]));
+const GROUND = new Set([...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS].flatMap((row) => row[5]));
 const AEROSPACE = new Set(SOLARIS7_FIGHTERS.flatMap((row) => row[5]));
 /** The game or games an armory's designs are built in: fighters and ships in AeroTech, the rest in Classic. */
 const builtIn = (key: string): string => (!AEROSPACE.has(key) ? "Classic" : GROUND.has(key) ? "Classic and AeroTech" : "AeroTech");
@@ -69,7 +69,7 @@ export function armoryTotals(rows: readonly ArmoryRow[] = SOLARIS7_ARMORIES) {
 }
 
 export const ARMORY_BLURB =
-  "These are the lists of designs players kept in their own armories on the old site. Some are variants of official units. The 'Mechs, vehicles, fighters, ships and battle armor whose archived page or builder file tells the whole design, and weigh what they should, are built: an armory's page lists them.";
+  "These are the lists of designs players kept in their own armories on the old site. Some are variants of official units. The 'Mechs, vehicles, fighters, ships, battle armor and ProtoMechs whose archived page or builder file tells the whole design, and weigh what they should, are built: an armory's page lists them.";
 
 export const armoryTotalLine = (totals: ReturnType<typeof armoryTotals>): string =>
   `${String(totals.armories)} armories. ${totals.designs.toLocaleString("en-US")} designs: ${totals.byType.map(([type, n]) => `${type} ${n.toLocaleString("en-US")}`).join(", ")}.`;

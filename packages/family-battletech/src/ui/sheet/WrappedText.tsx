@@ -8,6 +8,11 @@ export function wrappedLines(text: string, size: number, max: number, bold = fal
   return text.split("\n").flatMap((paragraph) => (paragraph.trim() === "" ? [""] : wrap(paragraph, size, max, bold)));
 }
 
+/** The largest of `sizes` at which the text takes no more than `height` at 1.2 lines, with its lines; undefined where it takes more at all of them. */
+export function fitText(text: string, sizes: readonly number[], width: number, height: number): { size: number; lines: number } | undefined {
+  return sizes.map((size) => ({ size, lines: wrappedLines(text, size, width).length })).find((one) => one.lines * one.size * 1.2 <= height);
+}
+
 /** The height of `lines` lines at `lineHeight`, for the next block to start below it. */
 export const blockHeight = (lines: number, lineHeight: number): number => lines * lineHeight;
 

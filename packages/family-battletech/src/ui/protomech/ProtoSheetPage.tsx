@@ -1,5 +1,6 @@
-// The ProtoMech record sheet page: a Point of one to five saved ProtoMechs as the sheet to print at the table, with a short bar above it (not printed). The Point
+// The ProtoMech record sheet page: a Point of one to five saved ProtoMechs (or ones of the old Solaris7 armories) as the sheet to print at the table, with a short bar above it (not printed). The Point
 // is the list of ids in the address (a design may be listed more than once, for five of a kind); the bar adds and removes members.
+import { digestProblem, loadDigest } from "@salvage-rights/shared";
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
@@ -7,6 +8,7 @@ import type { Catalog } from "../../rules/catalog";
 import { checkProto } from "../../rules/protomech/checks";
 import { protoTitle } from "../../rules/protomech/record";
 import type { ProtoRecord } from "../../rules/protomech/record";
+import { solaris7ProtoOf } from "../../rules/solaris7-protos";
 import { bvLabel } from "../../data/editions";
 import { STORAGE_READ_FAILED } from "../storage";
 import ProtoSheet, { POINT_SIZE } from "./ProtoSheet";
@@ -14,7 +16,7 @@ import { CLASSIC_HOME, editorHref, sheetHref } from "./routes";
 import { openProtoStorage } from "./storage";
 import "./protomech.scss";
 
-type Loaded = { state: "loading" } | { state: "failed" } | { state: "ready"; catalog: Catalog; saved: ProtoRecord[]; missing: string[] };
+type Loaded = { state: "loading" } | { state: "failed"; message: string | undefined } | { state: "ready"; catalog: Catalog; saved: ProtoRecord[]; missing: string[] };
 
 export default function ProtoSheetPage() {
   const [params] = useSearchParams();
@@ -29,10 +31,15 @@ export default function ProtoSheetPage() {
         const [storage, catalog] = await Promise.all([openProtoStorage(), loadCatalog()]);
         const entries = await storage.list();
         if (!live) return;
-        const saved = entries.flatMap((e) => (e.record ? [e.record] : []));
+        const stored = entries.flatMap((e) => (e.record ? [e.record] : []));
+        // A design of the old Solaris7 armories that is not saved on this device prints as it is built.
+        const wanted = [...new Set(key.split("|"))].filter((id) => id !== "" && !stored.some((r) => r.id === id));
+        const found = (await Promise.all(wanted.map((id) => solaris7ProtoOf(id, loadDigest)))).flatMap((r) => (r ? [r] : []));
+        if (!live) return;
+        const saved = [...stored, ...found];
         setLoaded({ state: "ready", catalog, saved, missing: key.split("|").filter((id) => id !== "" && !saved.some((r) => r.id === id)) });
-      } catch {
-        if (live) setLoaded({ state: "failed" });
+      } catch (error) {
+        if (live) setLoaded({ state: "failed", message: digestProblem(error) });
       }
     })();
     return () => {
@@ -45,7 +52,7 @@ export default function ProtoSheetPage() {
     return (
       <div className="sr-page">
         <h1>Record sheet</h1>
-        <p role="alert" className="bt-problem">{STORAGE_READ_FAILED}</p>
+        <p role="alert" className="bt-problem">{loaded.message ?? STORAGE_READ_FAILED}</p>
         <p><Link className="sr-action" to={CLASSIC_HOME}>Back to Classic BattleTech</Link></p>
       </div>
     );
@@ -67,6 +74,11 @@ export default function ProtoSheetPage() {
         <p className="bt-hint">Prints on one page, Letter or A4. In the print dialog, turn off headers and footers. A Point holds up to five ProtoMechs.</p>
         {point.some((r) => bvLabel(r.editionId, "protomech") === "BV1") && <p className="bt-hint">The book works out a Battle Value for each ProtoMech, not for a Point, so the sheet shows one for each.</p>}
         {missing.length > 0 && <p role="status">{`${String(missing.length)} saved ${missing.length === 1 ? "unit" : "units"} named in the address could not be found on this device.`}</p>}
+        {[...new Map(point.map((r) => [r.id, r])).values()].filter((r) => (r.notes["notes"] ?? "") !== "").map((r) => (
+          <p key={r.id} className="bt-hint bt-unit-note" data-testid="proto-note">
+            {r.notes["notes"]}
+          </p>
+        ))}
         {errors > 0 && <p role="status">{`The Point has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows the units as saved.`}</p>}
         <h2>The Point</h2>
         <ul className="pm-point">
