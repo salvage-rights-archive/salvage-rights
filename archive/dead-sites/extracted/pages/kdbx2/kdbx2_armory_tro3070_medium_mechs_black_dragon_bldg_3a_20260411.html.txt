@@ -1,0 +1,239 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/black_dragon_bldg-3a.htm
+WAYBACK CAPTURE: 20260411072123
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_black_dragon_bldg_3a_20260411.html
+TITLE: TRO-3070 - Black Dragon BLDG-3A
+
+BattleMech Technical Readout
+Type/Model: |
+Black Dragon BLDG-3A |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Dragon Light Endo Steel |
+Power Plant: |
+300 Vlar Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 [118.8] km/h |
+Jump Jets: |
+5 Cloud Lifters 50 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+StarSlab Special Standard |
+Armament:
+1 Shigunga MRM 10
+2 Bright-Blossom ER Medium Lasers
+2 Bright-Blossom ER Small Lasers
+1 Kajuka Type 1 "Stiletto" Small Laser
+Manufacturer:    Kokuryu-kai Secret Manufacturing Arm
+Location:    Albiero
+Communications System:    Dawson V
+Targeting & Tracking System: Bk-2000
+Overview:
+The Black Dragon Society in the Draconis Combine picked up steam with the grevious blows to the Dragons' honor due to the events of the past few years.
+Attracting more and more disaffected citizens into their ranks, their coffers were similarly filled to the brim with donations and monies gathered from illegal means.
+In order to carry out Operation Metamorph, they poured some of these funds into constructing a new Battlemech factory on Albiero, rehabilitating the disused mining technology in the huge mountains of the world to provide materials for their new production lines.
+For thier first Battlemech, they chose a relatively cheap and deadly mech, meant to be the flagship of their movement, the Black Dragon, which was rejected by Cosby Mech Research Firm when it was submitted.
+Capabilities:
+The Black Dragon was designed to be a close in fighter with a sword. Quite naturally, the Black Dragons played on the samurai image so prevalent and popular with the ordinary Combine citizen and included that piece of equipment on the mech, made possible by their many contacts within the yakuza and the Legions of Vega.
+It was also these same sources that made available to them triple strength myomer, without which the sword would be relatively useless. With the new myomer, it became possible for the Black Dragon to decapitate any mech with a well placed blow when it is running hot.
+For ranged firepower, the Black Dragon has a MRM 10 rack, bought from Shigunga via various dummy corporations and mercenary fronts. Inexpensive and easy to obtain, this was chosen over the more difficult to procure streak launchers.
+Two ER medium lasers imported from the Free Worlds League via Word of Blake assistance and locally produced Kajuka Stilleto and some more Bright Blossom small lasers round out the mech.
+Armed with substantial amor, good speed, and excellent maneuverability, the Black Dragon has been well received by clandestine Black Dragon units.
+Battle History:
+During the start of the Black Dragon Rebellion on Luthien, various Black Dragon mechs were tasked to rapidly destroy and harass loyalist units moving to defend the Imperial Palace.
+They proved their worth in the crowded confines of Imperial City, slashing with their lasers and swords into mchs trying to break through. One light Legion of Vega company came up against two lance of Black Dragons just as they were entering the city.
+By the end of the fight, only two of the Vega mechs were able to stagger into the Palace, the rest of their comrades destroyed by the Black Dragons and their ruthless physical attacks.
+A less successful outing for the mech came during the Escape, where important Combine officials tried to make their way offworld through the Kado-Guchi Valley to reach their dropships.
+At least 8 Black Dragons were destroyed by the marksmanship of the escorting mech units as they closed in to use their swords and MRMs, starkly revealing the Black Dragon's weaknesses in ranged combat. According to some reports, the four escorting mechs destroyed over a battalion's worth of rebel mechs during that one convoy mission.
+Variants:
+One variant based on the original proposal carries an all energy loadout of ER lasers and standard small lasers. It also carries ferro fibrous armor and maximum protection for its weight, removing the arm actuators for the large laser, which gives the mech some long range punch. This variant is seen mostly in rebel Sword of Light units.
+Deployment
+Black Dragon mechs have been sighted since the start of the Black Dragon Rebellion on many of the worlds currently in the grip of the conflict, always in the service of Black Dragon Society affiliated units.
+Some of these mechs had even been seen in Sword of Light units that had defected to the Black Dragons.
+Albeiro continues to churn out dozens of these mechs for the rebels, at a rate of 24 per month. The ISF has since discovered the mech factory's location, but the Coordinator is yet unable to amass enough strength to conquer the world.
+Type/Model: |
+Black Dragon BLDG-3A |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+14 |
+2.50 |
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 3 LT, 2 RT, 2 LL, 2 RL)
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+6 [7] |
+|
+|
+Running MP: |
+9 [11] |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Triple Strength Myomer: |
+|
+6 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+152 pts Standard |
+0 |
+9.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+23 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+12 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+8 |
+15/15 |
+|
+L/R Leg: |
+12 |
+20/20 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 MRM 10 |
+LA |
+4 |
+24 |
+3 |
+4.00 |
+(Ammo Loc: 1 LT)
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+2 ER Small Lasers |
+LT |
+4 |
+|
+2 |
+1.00 |
+1 Small Laser |
+LT |
+1 |
+|
+1 |
+.50 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+1 Sword: |
+RA |
+|
+|
+4 |
+2.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+19 |
+|
+69 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,875,125 C-Bills |
+Battle Value: |
+1,149 |
+Cost per BV: |
+5,113.25 |
+Weapon Value: |
+944 / 944 (Ratio = .82 / .82) |
+Damage Factors:     |
+SRDmg = 18; MRDmg = 5; LRDmg = 0 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/4 |
+|
+Damage PB/M/L: 4/2/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 12 |
+Created with HeavyMetal Pro
+Back

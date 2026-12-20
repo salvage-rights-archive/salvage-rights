@@ -1,0 +1,230 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Assault%20Mechs/blue_shift_bls-2a.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_assault_mechs_blue_shift_bls_2a_20260411.html
+TITLE: TRO-3070 - Blue Shift BLS-2A
+
+BattleMech Technical Readout
+Type/Model: |
+Blue Shift BLS-2A |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+85 tons |
+Chassis: |
+Krupp i862 Endo Steel |
+Power Plant: |
+340 VOX Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Rawlings 85 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+4 Star Slab Special Ferro-Fibrous |
+Armament:
+2 Diverse Optics ER Medium Lasers
+1 Kinslaughter H-Class ER PPC
+1 Shigunga MRM 30
+1 Improved C³ CPU
+1 Garret Mole TAG
+Manufacturer:    Krupp Armaments Works
+Location:    Terra
+Communications System:    Teldon 927R Commlink
+Targeting & Tracking System: Scope 85 RNDST w/ TAG & C3i
+Overview:
+Largely regarded as a joke by Word of Blake engineers when the idea was first proposed over several cartons of beer and spoilt pizza, the Blue Shift has since proven itself as a capable combat machine.
+It was in 3067 when Precentor Cluny Draves invited several of his colleagues in the R&D department to celebrate the recent revampment of almost all Word of Blake designs with the new C3i system in his modest house in London. It was to be three day binge of doing nothing but 'vegging out'.
+When talk went around of the Red Shift, inevitably some joker proposed the idea of a Blue Shift, as slow as the Red Shift was fast. Between jokes of hysochromic and bathochromic influences, and their own drunkenness, the engineers tried to come up with a design that was slow yet, in the words of the joker, 'able to paint its enemies red'. The binge went on for several days, and the engineers slowly contributed to the 'joke' while watching sitcoms and monster movies.
+After the party, a badly hungover Cluny went over the hastily scribbled plans plastered all over his home, and decided that it might actually be a good idea. It hadn't entirely been a waste of time.
+And thus the Blue Shift was born.
+Capabilities:
+Meant as a cheap and durable design with heavy armor and good maneuverability, the Blue Shift is not heavily armed, but does pack a hefty punch with the weapons it does have.
+Meant to serve in a variety of roles like protecting Sphinx and Padilla artillery units, as well as frontline spotting for other mechs in C3i Level IIs, the Blue Shift does its duties admirably.
+An MRM rack licensed from Shigunga provides the bulk of its firepower. While not very accurate, the rack works well at close range, or with other units providing telemetry for the C3i module.
+A Kinslaughter H-class PPC serves as a backup weapon. A highly effective weapon, the H-class uses a special cooling jacket that improves the efficiency of the heat removal system.
+At close ranges, two extended range medium lasers supply reliable, if insufficient, firepower.
+4 Rawlings jump jets and an almost maximum armor protection help the Blue Shift to close in on its enemies, while the TAG laser is linked to an excellent Scope targeting program.
+Battle History:
+Blue Shifts were used during the jihad like all other Word of Blake mechs, but due to their newness, were not present in any real numbers to affect the outcome.
+However, during the long guerilla war on Terra, there was one notable action involving the Blue Shift.
+A rebel unit had been trying to infiltrate a Word of Blake weapons research facility situated in Mt. Pompeii, Italy. Ambushed by Blakist units as they left the vicinity, the rebels were caught flat footed by the jump capable Blue Shift as the facility self destructed, which in turn set off the long dormant volcano.
+Fighting amongst the lava flows and rocks being thrown down by the volcano, the commited Blue Shifts all survived the battle, and accounted for two whole lances of enemy machines in the brutal battle.
+Deployment
+After the liberation of Terra, Blue Shifts have been sent to SLDF and DCMS units bordering the clans. Some Blue Shifts have also been sent to the Lyran Commonwealth, though it has placed them on worlds bordering the Periphery.
+Type/Model: |
+Blue Shift BLS-2A |
+Mass: |
+85 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+130 pts Endo Steel |
+14 |
+4.50 |
+(Endo Steel Loc: 3 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+Engine: |
+340 |
+6 |
+27.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+13 Double [26] |
+0 |
+3.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA |
+15 |
+.00 |
+Armor Factor: |
+260 pts Ferro-Fibrous |
+14 |
+14.50 |
+(Armor Crit Loc: 2 LA, 4 RA, 8 LT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+27 |
+38 |
+|
+Center Torso (Rear): |
+|
+13 |
+|
+L/R Side Torso: |
+18 |
+27/27 |
+|
+L/R Side Torso (Rear): |
+|
+9/9 |
+|
+L/R Arm: |
+14 |
+28/28 |
+|
+L/R Leg: |
+18 |
+36/36 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Medium Lasers |
+RA |
+10 |
+|
+2 |
+2.00 |
+1 ER PPC |
+LA |
+15 |
+|
+3 |
+7.00 |
+1 MRM 30 |
+RT |
+10 |
+16 |
+7 |
+12.00 |
+(Ammo Loc: 2 RT)
+1 Improved C³ CPU |
+CT |
+0 |
+|
+2 |
+2.50 |
+1 TAG |
+HD |
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 2 LT, 2 RT)
+TOTALS: |
+|
+35 |
+|
+78 |
+85.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,339,514 C-Bills |
+Battle Value: |
+1,647 (+182 for C³) |
+Cost per BV: |
+6,884.95 |
+Weapon Value: |
+1,856 / 1,856 (Ratio = 1.13 / 1.13) |
+Damage Factors:     |
+SRDmg = 24; MRDmg = 13; LRDmg = 5 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 7/7 |
+|
+Damage PB/M/L: 4/2/1,    Overheat: 2 |
+|
+Class: MA,    Point Value: 16 |
+|
+Specials: tag, c3i |
+Created with HeavyMetal Pro
+Back

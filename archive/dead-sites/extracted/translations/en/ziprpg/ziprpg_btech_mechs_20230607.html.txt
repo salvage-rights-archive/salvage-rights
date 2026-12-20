@@ -1,0 +1,18 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_mechs_20230607.html
+Title: BattleTech RPG - mechs
+Source URL: https://ziprpg.tripod.com/btech/mechs.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (5203 characters)
+Translation date: 2026-12-20
+---
+Inner Sphere Mechs TIGER Type: MPR-1 Tiger Tons: 75 PMs (run/run/jump): 4/6/0 Dispersors: 21 Total armor: 168 Head: 9 Central Torso:30/5 Torso Esq/Dir: 20/2 Arm Esq /Dir: 21 Leg Esq: 20 Weapons and Munitions: 2 PPC (1 BE; 1 BD) 7 Laser Medium (2 BE; 2 BD; 1 TC; 1 TE; 1 TD) Notes: It is the best mech possible using what is available in the basic book.
+
+6 Medium Laser (B.E.; 2 BD; 2 TC) Observations: 1) It uses the internal structure of Endo Steel 2) It is the vitamined version of Tiger, using new equipment available in the Battletech Compendium, such as Endo steel internal structure, double heat sinks and Gauss Rifles. The latter although highly dangerous to the carrier mechanic causes absurdly high damage, which combined with the other King Tiger weapons allows to take any other mechanic from action in a few turns, especially if his mechanic has artillery (imagine what Cranston would do with one of these).
+
+GLADIATOR JUMP BD: Type RR-4J Gladiator Jump Tons: 25 PMs (Runner/Runer/Rutter): 4/6/4 Dispersors: 10 Total Armor: 80 Head: 5 Main Torso/Brain: 10 Main Torse/Branch: 10/2 TPS: 10 TPS/Bronch: 1 Main Torsa: 1 M/B/B; 1 Main TPS (TPS: 1 /B) 1 M /B; 2 Main Tps: 1 TPS; 1 M M/C: 1 2 M/M; 2 M /C: 2 M M /M; 1 /M: 1 (TPC: 1/B) 2 M: 1
+
+Type: Dispersors: 21 Total armor: 160 Head: 8 Central Torso:23/5 Torso Esq/Dir: 20/2 Arm Esq /Dir: 10 Main Arm: 280 Main Head: 280 Main Torso: 8 Main Torse: 335 Main Main Main Torsa: 338 Main Torsi: 1 Main Torsion: 1 main Torso; 1 main torso; 2 main torsion; 1 TD; 1 TC; 1 BD) Observations: Reserve armor for running and fire support. Type: MAMUT: MPR-7 Type: 100 Main Torson: 10 main torse: 10 overall armor; 8 main torson: 280 main torsoon: 8 main Torsion Torso / 1 main body: 1 second torsion: 10 second torso: 1 torso and 1 second Torso (TQ)
+
+The Gatling can be used both in light mech hunting and surprise counterattacks.

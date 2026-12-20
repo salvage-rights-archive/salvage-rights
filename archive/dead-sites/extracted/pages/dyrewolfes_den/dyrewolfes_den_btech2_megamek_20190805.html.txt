@@ -1,0 +1,18 @@
+SOURCE: http://www.angelfire.com/fang/dyrewolfes_den/btech2/megamek.html
+WAYBACK CAPTURE: 20190805200955
+FILE: pages/dyrewolfes_den/dyrewolfes_den_btech2_megamek_20190805.html
+TITLE: Megamek
+
+Megamek is a computer-based version of the original Battletech™ board game, developed by the good folk at Sourceforge . If you check the site out, you'll find there are quite a few versions of the game. Some are fully completed 'stable' versions, while others are partially-finished 'development' versions. Development versions often have newer features than the finished versions, but are prone to crashing. Still, they can be worth playing, as long as you remember to save frequently. You can download the all the necessary files from the Sourceforge website: Megamek - Sourceforge.net
+Having never played the original board game, its hard for me to make a comparison, but having played board games of some description, I would say the main advantages of Megamek, over the original are that;
+- Firstly, you don't have to worry about losing or breaking various bits and pieces.
+- Secondly, the board game requires players to use paper record sheets for each unit, which have to be updated by hand after every round (which to my mind sounds a little tedious). Megamek does all the calculations for you, leaving players free to concentrate on strategy and tactics.
+- Finally, with Megamek, you can play against people anywhere in the world - provided you all have a decent internet connection and the same version of the game. Don't ask why, but different versions are not compatible for online play. I should point out the game does require a fair bit of bandwidth and the more players, the better (higher speed) connection is required to avoid lag and crashes.
+So, what does it involve? Well, basically, once you have the program up and running, you go through various menus and screens, picking which units you want to use (mechs, vehicles, infantry and aircraft) and the map (board) you want to play on. There are many different types of terrain, which can make the game easier or harder. For example units can be dramatically slowed by bodies of water and woodland. Elevated terrain can be used to hide behind or provide good locations for sniping, covering fire or artillery. Several maps may be combined to create larger boards / playing areas, if you wish to play with large forces. The largest I've tried (and about the largest my internet connection can handle) is around 72 units per side.
+A word of warning though. While small games (4-12 units per side) may take up to a few hours to play out, large scale battles may require several days to complete. I know...I've tried (see previous paragraph).
+You can also select / un-select a variety of options, which will affect the rules used during the game. The game screen also features a command bar, which you can also use to chat to (or hurl abuse at) your opponents.
+I should stress this is a completely free game. The developers do this as a kind of hobby as far as I can tell...which is nice of them
+If you think you might be interested, but haven't a clue how to play, or aren't even sure which files to download - don't worry. Pay a visit to a Battletech forum, such as Lords of the Battlefield and check out the Megamek section, where you should find the answers to most of your questions.
+Several turns into a large scale battle...
+The MiniMap - giving you an overview of the entire battlefield...
+© Stoned Coyote Web Design 2004 - 2015

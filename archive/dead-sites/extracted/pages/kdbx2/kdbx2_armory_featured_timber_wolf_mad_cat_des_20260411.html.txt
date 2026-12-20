@@ -1,0 +1,214 @@
+SOURCE: https://kdbx2.tripod.com/Armory/Featured_Mechs/timber_wolf_(mad_cat)_des.htm
+WAYBACK CAPTURE: 20260411072112
+FILE: pages/kdbx2/kdbx2_armory_featured_timber_wolf_mad_cat_des_20260411.html
+TITLE: Timber Wolf (Mad Cat) Des
+
+BattleMech Technical Readout
+Type/Model: |
+Timber Wolf (Mad Cat) Des |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+375 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER PPCs
+1 Anti-Missile System
+6 ER Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The Inner Sphere's first brush with an OmniMech was with a Mad Cat on The Rock, Oberon Confederation, 13 August 3049. It was from a broadcast by a member of the Kell Hounds mercenary unit that Our Blessed Order learned of these machines and their mysterious masters. ComStar named this design the Mad Cat because its hunched-over torso is common to both the Marauder and Catapult. The Mad Cat is an exceptional combination of an XL Class engine, Endo Steel internal structure, Ferro-Fibrous armor, and double heat sinks.
+Capabilities:
+Descartin's modified custom Timber Wolf is a deadly extended range combat mech.
+Two ER PPCs enable this mech to savage enemies at long range, while a devastating array of 6 ER medium lasers await to pummel any enemy that dares to close in through the PPC storm.
+An anti-missile system is placed almost as an afterthought, but it has proven crucial to the mech surviving long range missile attacks.
+Five jumpjets mounted in pods give the Timber Wolf a 150 meter jump range, further emphasizing its role as a fast and mobile long range fighter.
+Notable 'Mechs & MechWarriors:
+Star Captain Descartin
+Star Captain Descartin is a ristar in Clan Nova Cat, and is likely to be at the forefront of any offensives in the Inner Sphere. He is currently with the 449th Assault Cluster, also known as Joys and Sorrows.
+Deployment
+The Mad Cat is the favorite 'Mech of the Wolf Clan. It can claim a large share of the credit for the Wolves' great successes and there is no apparent explanation why it appears in only moderate numbers with the other Clans.
+Type/Model: |
+Timber Wolf (Mad Cat) Des |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Endo Steel |
+7 |
+4.00 |
+(Endo Steel Loc: 1 LT, 1 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+375 XL |
+10 |
+19.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+18 Double [36] |
+6 |
+8.00 |
+(Heat Sink Loc: 1 LA, 2 RA)
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+230 pts Ferro-Fibrous |
+7 |
+12.00 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 2 LT, 2 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+36 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+16 |
+25/25 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+12 |
+24/24 |
+|
+L/R Leg: |
+16 |
+32/32 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+1 Anti-Missile System |
+RT |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 RT)
+3 ER Medium Lasers |
+RT |
+15 |
+|
+3 |
+3.00 |
+3 ER Medium Lasers |
+LT |
+15 |
+|
+3 |
+3.00 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+5.00 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+61 |
+|
+68 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+24,921,094 C-Bills |
+Battle Value: |
+3,074 |
+Cost per BV: |
+8,107.06 |
+Weapon Value: |
+3,429 / 3,429 (Ratio = 1.12 / 1.12) |
+Damage Factors:     |
+SRDmg = 42; MRDmg = 27; LRDmg = 13 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 6/4 |
+|
+Damage PB/M/L: 5/4/2,    Overheat: 4 |
+|
+Class: MH,    Point Value: 31 |
+|
+Specials: omni |
+Created with HeavyMetal Pro

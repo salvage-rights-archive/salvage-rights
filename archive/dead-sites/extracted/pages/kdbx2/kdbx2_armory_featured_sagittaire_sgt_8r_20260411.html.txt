@@ -1,0 +1,237 @@
+SOURCE: https://kdbx2.tripod.com/Armory/Featured_Mechs/sagittaire_sgt-8r.htm
+WAYBACK CAPTURE: 20260411072112
+FILE: pages/kdbx2/kdbx2_armory_featured_sagittaire_sgt_8r_20260411.html
+TITLE: Sagittaire SGT-8R
+
+BattleMech Technical Readout
+Type/Model: |
+Sagittaire SGT-8R |
+Tech: |
+Inner Sphere / 3063 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+95 tons |
+Chassis: |
+Skuel Heavy TRQ Standard |
+Power Plant: |
+285 Pitban 285 XL XL Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+3 HildCo LFT 9-X Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Starshield Special Heavy Standard |
+Armament:
+2 Magna 900P Large Pulse Lasers
+5 Magna 600P Medium Pulse Lasers
+1 Magna 200P Small Pulse Laser
+1 Defiance 1001 ER PPC
+Manufacturer:    Robinson Standard BattleWorks
+Location:    Robinson
+Communications System:    Sony MSF-31
+Targeting & Tracking System: Federated Stalker with Targeting Module
+Overview:
+Although the Sagittaire saw production in mid-3063, Robinson's semi-isolationist policies with regard to the civil war kept the design out of the general militaries until much later. As the civil war progressed, however, the fighting took a nasty, personal turn for the worst. MechWarriors began to demand machines that were superior at point-blank range, whether for fighting in narrow city streets or for brawls on the open no-man's-land between cities. The Sagittaire was just such a design.
+Capabilities:
+A Pitban extralight engine powers the laser-heavy Sagittaire, giving it a top speed of 54 kph-which is directly in line with 'Mechs of similar weight. Of greater interest, however, are the HildCo lifters installed in the legs and centerline, making the Sagittaire one of the relatively few assault 'Mechs with jumping capability, giving it a great deal of tactical flexibility. That, of course, doesn't even take into account the psychological impact of watching a 95-ton BattleMech fly through the air upon untested warriors.
+If that wasn't enough, the Sagittaire mounts a heavy weapon configuration tied into one of the new Federated Suns targeting computers. A single ER PPC gives this 'Mech striking power from a distance. As ranges close, the Sagittaire ties in two large pulse lasers, a trio of medium pulse and even a single small pulse laser. Two more medium pulse lasers are provided with rear-firing arcs for extra protection, though with eighteen tons of armor the need for such a stratagem is debatable. The Sagittaire's pulse-technology lasers combined with the targeting computer allow a MechWarrior to maintain a high rate of mobility and still hold an edge against most other BattleMechs. When keeping the Sagittaire's feet firmly planted on the ground, the design is simply devastating.
+Deployment
+Deployed from Robinson BattleWorks in 3063, the machine first saw heavy action against House Kurita as Duke James Sandoval committed heavy resources toward taking and holding a half-dozen Combine worlds. The Sagittaire was instrumental in the assault on Proserpina, where one lance of these machines destroyed a company of samurai from the Ninth Benjamin Regulars in a series of ill-fated one-on-one duels. Later, during House Kurita's successful counter-assault, the Dragon made a concerted effort to capture or salvage several 'Mechs of the Sagittaire design for its own use.
+As Katherine Steiner-Davion later tightened her reigns on the Draconis March, Duke Sandoval allowed more of these machines to be sold into her loyalist army. This was short-lived, however, as Tancred Sandoval deposed his father not long after as the March Lord. He then shifted the entire Sagittaire line into bolstering his own forces and those regiments supporting Victor Steiner-Davion.
+As an example of the wide appeal of the Sagittaire, an allied company and a loyalist company were deployed on New Avalon, each with a lance of Sagittaires. They clashed during battle for the continental capital of Flensburg, and only three allied machines walked away under their own power. All three were Sagittaires. Between them, they accounted for eight "kills" out of twelve enemy 'Mechs.
+Type/Model: |
+Sagittaire SGT-8R |
+Mass: |
+95 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+145 pts Standard |
+0 |
+9.50 |
+Engine: |
+285 XL |
+12 |
+8.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+17 Double [34] |
+18 |
+7.00 |
+(Heat Sink Loc: 2 LA, 2 RA, 2 LT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+288 pts Standard |
+0 |
+18.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+30 |
+44 |
+|
+Center Torso (Rear): |
+|
+15 |
+|
+L/R Side Torso: |
+20 |
+30/30 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+16 |
+31/31 |
+|
+L/R Leg: |
+20 |
+39/39 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+7.00 |
+1 Medium Pulse Laser |
+RA |
+4 |
+|
+1 |
+2.00 |
+1 Small Pulse Laser |
+RA |
+2 |
+|
+1 |
+1.00 |
+1 Large Pulse Laser |
+LA |
+10 |
+|
+2 |
+7.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+1 Medium Pulse Laser |
+RT |
+4 |
+|
+1 |
+2.00 |
+1 ER PPC |
+LT |
+15 |
+|
+3 |
+7.00 |
+1 Medium Pulse Laser |
+CT(R) |
+4 |
+|
+1 |
+2.00 |
+1 Medium Pulse Laser |
+HD(R) |
+4 |
+|
+1 |
+2.00 |
+1 Targeting Computer |
+RT |
+|
+|
+8 |
+8.00 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+6.00 |
+(Jump Jet Loc: 1 CT, 1 LL, 1 RL)
+TOTALS: |
+|
+57 |
+|
+75 |
+95.00 |
+Crits & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+20,226,375 C-Bills |
+Battle Value: |
+1,740 |
+Cost per BV: |
+11,624.35 |
+Weapon Value: |
+2,748 / 2,748 (Ratio = 1.58 / 1.58) |
+Damage Factors:     |
+SRDmg = 37; MRDmg = 14; LRDmg = 6 |
+BattleForce2: |
+MP: 3J,    Armor/Structure: 7/4 |
+|
+Damage PB/M/L: 5/4/1,    Overheat: 3 |
+|
+Class: MA,    Point Value: 17 |
+Created with HeavyMetal Pro

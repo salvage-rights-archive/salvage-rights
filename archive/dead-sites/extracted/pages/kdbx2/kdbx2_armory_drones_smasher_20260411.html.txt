@@ -1,0 +1,187 @@
+SOURCE: https://kdbx2.tripod.com/Armory/Drones/Smasher.htm
+WAYBACK CAPTURE: 20260411072117
+FILE: pages/kdbx2/kdbx2_armory_drones_smasher_20260411.html
+TITLE: Smasher
+
+Smasher HDR-1 Heavy Drone (Prime)
+Mass: 60 tons
+HDR-1 Smasher (Prime)
+Chassis: Unknown
+Power Plant: Unknown 240 Compact
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+4 Large Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+HDR-1 Smasher
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 3
+Engine: 240 Compact 17.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: 11 1
+Gyro: - Compact 4.5
+Cockpit: - Torso-Mounted 4
+Armor Factor: 160 10
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 20 25
+Center Torso(rear) 8
+R/L Torso 14 16
+R/L Torso(rear) 4
+R/L Arm 10 17
+R/L Leg 14 22
+Weapons and Ammo Location Critical Tonnage
+[Pod] Large Laser LA 2 5
+[Pod] Large Laser LT 2 5
+[Pod] Large Laser RT 2 5
+[Pod] Large Laser RA 2 5
+HDR-1 Smasher (Alpha)
+Chassis: Unknown
+Power Plant: Unknown 240 Compact
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+3 LRM 10s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+HDR-1 Smasher
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 3
+Engine: 240 Compact 17.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: 10 0
+Gyro: - Compact 4.5
+Cockpit: - Torso-Mounted 4
+Armor Factor: 160 10
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 20 25
+Center Torso(rear) 8
+R/L Torso 14 16
+R/L Torso(rear) 4
+R/L Arm 10 17
+R/L Leg 14 22
+Weapons and Ammo Location Critical Tonnage
+[Pod] LRM 10 LA 2 5
+[Pod] LRM 10 Ammo LA 1 1
+[Pod] LRM 10 Ammo LT 1 1
+[Pod] LRM 10 Ammo RT 1 1
+[Pod] LRM 10 RA 2 5
+[Pod] LRM 10 Ammo RA 1 1
+[Pod] LRM 10 Ammo CT 1 1
+[Pod] LRM 10 H 2 5
+[Pod] LRM 10 Ammo H 1 1
+HDR-1 Smasher (Beta)
+Chassis: Unknown
+Power Plant: Unknown 240 Compact
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+1 Autocannon/20
+4 Machine Guns
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+HDR-1 Smasher
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 3
+Engine: 240 Compact 17.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: 10 0
+Gyro: - Compact 4.5
+Cockpit: - Torso-Mounted 4
+Armor Factor: 160 10
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 20 25
+Center Torso(rear) 8
+R/L Torso 14 16
+R/L Torso(rear) 4
+R/L Arm 10 17
+R/L Leg 14 22
+Weapons and Ammo Location Critical Tonnage
+[Pod] Machine Gun LA 1 0.5
+[Pod] Machine Gun LA 1 0.5
+[Pod] Autocannon/20 Ammo LT 2 2
+[Pod] Autocannon/20 Ammo RT 2 2
+[Pod] Autocannon/20 RA 10 14
+[Pod] Machine Gun Ammo CT 1 1
+[Pod] Machine Gun H 1 0.5
+[Pod] Machine Gun H 1 0.5
+HDR-1 Smasher (Gamma)
+Chassis: Unknown
+Power Plant: Unknown 240 Compact
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: Unknown
+Jump Capacity: 120 meters
+Armor: Unknown
+Armament:
+4 SRM 6s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+HDR-1 Smasher
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 3
+Engine: 240 Compact 17.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 10 0
+Gyro: - Compact 4.5
+Cockpit: - Torso-Mounted 4
+Armor Factor: 160 10
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 20 25
+Center Torso(rear) 8
+R/L Torso 14 16
+R/L Torso(rear) 4
+R/L Arm 10 17
+R/L Leg 14 22
+Weapons and Ammo Location Critical Tonnage
+[Pod] SRM 6 LA 2 3
+[Pod] SRM 6 Ammo LA 1 1
+[Pod] SRM 6 LT 2 3
+[Pod] SRM 6 Ammo LT 1 1
+Jump Jet LL 2 1
+Jump Jet RL 2 1
+[Pod] SRM 6 RT 2 3
+[Pod] SRM 6 Ammo RT 1 1
+[Pod] SRM 6 RA 2 3
+[Pod] SRM 6 Ammo RA 1 1
+[Pod] SRM 6 Ammo CT 1 1
+Note: Mounts a torso mounted cockpit. Larger cockpit is required for housing
+the drone AI.
+Back to Drone Mechs

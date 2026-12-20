@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_plan_20230607.html
+Title: BattleTech RPG - plan
+Source URL: https://ziprpg.tripod.com/btech/plan.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (257 characters)
+Translation date: 2026-12-20
+---
+BATTLETECH TABLES (Tip: save the image and then print it with Corel Draw, Paintbrush, etc.)

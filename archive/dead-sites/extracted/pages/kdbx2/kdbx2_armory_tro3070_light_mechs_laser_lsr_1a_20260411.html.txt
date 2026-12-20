@@ -1,0 +1,207 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Light%20Mechs/laser_lsr-1a.htm
+WAYBACK CAPTURE: 20260411072120
+FILE: pages/kdbx2/kdbx2_armory_tro3070_light_mechs_laser_lsr_1a_20260411.html
+TITLE: TRO-3070 - Laser LSR-1A
+
+BattleMech Technical Readout
+Type/Model: |
+Laser LSR-1A |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+25 tons |
+Chassis: |
+HT Coresteel Endo Steel |
+Power Plant: |
+200 Nissan XL Fusion |
+Walking Speed: |
+86.4 km/h |
+Maximum Speed: |
+129.6 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Starshield Standard Ferro-Fibrous |
+Armament:
+1 Diverse Optics Sunbeam ER Large Laser
+1 Diverse Optics ER Medium Laser
+2 Diverse Optics ER Small Lasers
+Manufacturer:    Skobel MechWorks
+Location:    Terra
+Communications System:    Telestar Model XTD-70
+Targeting & Tracking System: Scope 100 XNDST w/ Targeting System
+Overview:
+Nobody was sure what the Word of Blake wanted to accomplish with the Laser when it first appeared from Skorbel's factories in Germany.
+At 25 tons and an array of laser weapons, it has since appeared in many Word of Blake recon Level IIs alongside Red Shifts and Gurkhas, replacing venerable Hussars.
+Capabilities:
+The name of Laser is suitable for this mech, as it is a walking showcase of Inner Sphere laser technology, armed with Diverse Optics extended range models of all types.
+Preliminary analysis of the mech suggested a long range direct fire support unit in the mold of the Talon and Hussar mechs.
+The combination of the extended range large laser and targeting computer, while lacking the substantial punch of a ER PPC, offers incredible accuracy at all ranges. Secondary weapons include a medium and a small laser, though it is likely the Laser will not survive long in close up combat, even though it carries the maximum of armor for its weight class.
+Battle History:
+Lasers were deployed during the Word of Blake's final defense of Terra against the liberating coalition of Trinity Alliance, Wolf Dragoon, Northwind Highlanders, Eridani Light Horse, MIB, Royal Black Watch Regiment, and 3 Comstar divisions.
+In one particular battle, a WoB recon lance with one Gurkha, one Red Shift, one Mongoose, and one Laser encountered a MIB skirmish lance. With the other three mechs engaged in close combat, the Laser hung back, sniping away with its large laser.
+The recon lance eventually fell, but not before destroying two MIB mechs and severely damaging the remaining two.
+Deployment
+All Word of Blake Lasers were destroyed in the liberation of Terra. However, with Skobel's mech factories in Germany intact, Lasers are now marching into the ranks of Comstar divisions and reformed Star League regiments.
+The various units participating in the operation also salvaged a few Lasers. Skobel's new management is considering whether to sell the mech on the open market.
+Type/Model: |
+Laser LSR-1A |
+Mass: |
+25 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+43 pts Endo Steel |
+14 |
+1.50 |
+(Endo Steel Loc: 3 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+200 XL |
+12 |
+4.50 |
+Walking MP: |
+8 |
+|
+|
+Running MP: |
+12 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+6 |
+.00 |
+(Heat Sink Loc: 1 LT, 1 RT)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+89 pts Ferro-Fibrous |
+14 |
+5.00 |
+(Armor Crit Loc: 4 LA, 4 RA, 2 LT, 4 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+8 |
+12 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+6 |
+9/9 |
+|
+L/R Side Torso (Rear): |
+|
+3/3 |
+|
+L/R Arm: |
+4 |
+8/8 |
+|
+L/R Leg: |
+6 |
+12/12 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 ER Small Laser |
+CT |
+2 |
+|
+1 |
+.50 |
+1 ER Small Laser |
+HD |
+2 |
+|
+1 |
+.50 |
+1 Targeting Computer |
+LT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+21 |
+|
+78 |
+25.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,543,541 C-Bills |
+Battle Value: |
+857 |
+Cost per BV: |
+4,134.82 |
+Weapon Value: |
+672 / 672 (Ratio = .78 / .78) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 9; LRDmg = 3 |
+BattleForce2: |
+MP: 8,    Armor/Structure: 2/1 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 9 |
+Created with HeavyMetal Pro
+Back

@@ -1,0 +1,188 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Light%20Mechs/shan_zi_shn-2z.htm
+WAYBACK CAPTURE: 20260411072121
+FILE: pages/kdbx2/kdbx2_armory_tro3070_light_mechs_shan_zi_shn_2z_20260411.html
+TITLE: TRO-3070 - Shan Zi SHN-2Z
+
+BattleMech Technical Readout
+Type/Model: |
+Shan Zi SHN-2Z |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+20 tons |
+Chassis: |
+Chariot Type Ia Endo Steel |
+Power Plant: |
+200 Vlar Fusion |
+Walking Speed: |
+108.0 km/h |
+Maximum Speed: |
+162.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Hellespont Lite Special Ferro-Fibrous |
+Armament:
+1 Apple Churchill 442x TAG TAG
+1 Diverse Optics Type ER Medium Laser
+Manufacturer:    Ceres Metals Industries
+Location:    Capella
+Communications System:    CeresCom Model 21-RS
+Targeting & Tracking System: Apple Churchill 2000 w. and 442x TAG
+Overview:
+Designed to replace the Raven in the role of spotting for Arrow IV equipped mechs, the Shan Zi(dice) complements the Chang Gong by tagging its targets to death.
+Capabilities:
+Ceres Metals needed to design a cheap light mech capable to undertaking fast recon missions as well as spotting for the Chang Gong Arrow IV system.
+They finally decided on a 20 ton light mech, capable of 150 kph per hour, comparable to the speed of a Clan Dasher, but without the expensive XL engine.
+Ferro-fibrous armor and endo steel were used in the mech, despite their cost, as there was no other way the mech could have carried the Apple Churchill TAG laser and some offensive weaponry.
+The result was a fast light mech, well armoured for itrs size, and with a substantial punch of its own with its Diverse Optics ER laser. While it does not have the heavy electronic warfare capabilities of the Raven, its speed more than amply makes up for the lack of ECM.
+Battle History:
+A raid by Capellan March forces in 3067 on Capella found the Davion troops surprised by the sudden emergence of Shan-Zi and Chang Gong artillery teams, a last ditch attempt by Liao commanders to protect the factories. Faced with a deluge of Arrow IV missiles raining from the sky, the Davion mechs quickly tried to retreat, only to find their way back to their dropships blocked by FASCAM rounds delivered by the Arrow missiles.
+Deployment
+Deployed according to Chancellor Liao's orders, Shan Zis have been assigned to Home Guard units along with the new Chang Gong artillery mechs. The Home Guard units are finding the new mechs a boon, as they enable pilots to train in spotting and artillery tactics, which are often useful against pirates and raiding units.
+Also seen in the Magistracy of Canopus and the Taurian Concordat, the Shan Zi are likely to become the backbone of House Liao's light mech corps in the future.
+Type/Model: |
+Shan Zi SHN-2Z |
+Mass: |
+20 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+33 pts Endo Steel |
+14 |
+1.00 |
+(Endo Steel Loc: 4 LA, 4 RA, 3 LT, 3 RT)
+Engine: |
+200 |
+6 |
+8.50 |
+Walking MP: |
+10 |
+|
+|
+Running MP: |
+15 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Single |
+2 |
+.00 |
+(Heat Sink Loc: 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+63 pts Ferro-Fibrous |
+14 |
+3.50 |
+(Armor Crit Loc: 1 HD, 3 LA, 2 RA, 2 LT, 2 RT, 2 CT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+7 |
+|
+Center Torso: |
+6 |
+10 |
+|
+Center Torso (Rear): |
+|
+2 |
+|
+L/R Side Torso: |
+5 |
+8/8 |
+|
+L/R Side Torso (Rear): |
+|
+1/1 |
+|
+L/R Arm: |
+3 |
+6/6 |
+|
+L/R Leg: |
+4 |
+7/7 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 TAG |
+RA |
+0 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+5 |
+|
+63 |
+20.00 |
+Crits & Tons Left: |
+|
+|
+|
+15 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,742,240 C-Bills |
+Battle Value: |
+416 |
+Cost per BV: |
+4,188.08 |
+Weapon Value: |
+111 / 111 (Ratio = .27 / .27) |
+Damage Factors:     |
+SRDmg = 5; MRDmg = 2; LRDmg = 0 |
+BattleForce2: |
+MP: 10,    Armor/Structure: 2/2 |
+|
+Damage PB/M/L: 1/1/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 4 |
+|
+Specials: tag |
+Created with HeavyMetal Pro
+Back

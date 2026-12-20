@@ -1,0 +1,198 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/gorgon_gor-4c.htm
+WAYBACK CAPTURE: 20260411072124
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_gorgon_gor_4c_20260411.html
+TITLE: TRO-3070 - Gorgon GOR-4C
+
+BattleMech Technical Readout
+Type/Model: |
+Gorgon GOR-4C |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+GRG #40 Endo Steel |
+Power Plant: |
+280 AML Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 [129.6] km/h |
+Jump Jets: |
+7 Hawk Wings 40 Standard Jump Jets |
+Jump Capacity: |
+210 meters |
+Armor Type: |
+Blastech Ceramics Ferro-Fibrous |
+Armament:
+3 Photon Expense ER Medium Lasers
+Manufacturer:    Hawkings Consortium
+Location:    Einstein
+Communications System:    Hawk Caller V
+Targeting & Tracking System: Hawkeye 67Y
+Overview:
+Hawkings Consortium, after getting hold of the extensive manufacturing plants on Einstein, proceeded to produce their second mech, the Gorgon, a medium mech designed for close combat. The first run went to the Mercs in Black, whose use of the mech in the jihad spurred interest from all over the Inner Sphere.
+Capabilities:
+The Gorgon was designed as a close combat unit, with the speed and armor to get in and deliver hard strikes with its hatchet and its medium lasers. The jump jets offer it incredible mobility, with jump capablity in excess of 200 meters.
+The triple medium laser mount on the left arm proved to be extremely troublesome, as the intense heat from all three weapons had a severe tendency to melt the joints and myomer structure.
+The problem was solved by studies of similar arm joints in Black Hawks and Komodos. It turned out that a special alloying material with high heat conductivity was required to siphon the heat away from the lasers into the heat sinks.
+Variants:
+Two variants of the Gorgon were proposed. One consisted of replacing one medium laser for a C3 slave unit.
+The other, more radical change, stripped away the jump jets and all the weaponry for a C3 master unit, and a ER large laser. The result is one of the lightest command mechs in existence.
+Notable 'Mechs & MechWarriors:
+Sergeant Chris Murray
+A warrior in the mercenary Mercs in Black, Murray has racked up an incredible number of kills in his Gorgon during the jihad. He has over twenty kills, most of them Word of Blake medium mechs.
+In line for a promotion, Murray is eager to show his superiors more of what he could do with the Gorgon.
+Deployment
+Gorgons have been sold to any interested party, which is practically the entire Inner Sphere. They are fast becoming the medium strike mech of choice in mercenary units.
+Type/Model: |
+Gorgon GOR-4C |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+14 |
+2.00 |
+(Endo Steel Loc: 2 LA, 2 RA, 5 LT, 5 RT)
+Engine: |
+280 |
+6 |
+16.00 |
+Walking MP: |
+7 [8] |
+|
+|
+Running MP: |
+11 [12] |
+|
+|
+Jumping MP: |
+7 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Triple Strength Myomer: |
+|
+6 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+116 pts Ferro-Fibrous |
+14 |
+6.50 |
+(Armor Crit Loc: 1 HD, 3 LA, 3 RA, 2 LT, 2 RT, 1 CT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+18 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+10 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+11/11 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+3 ER Medium Lasers |
+LA |
+15 |
+|
+3 |
+3.00 |
+1 Hatchet: |
+RA |
+|
+|
+3 |
+3.00 |
+7 Standard Jump Jets: |
+|
+|
+|
+7 |
+3.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT, 1 LL, 1 RL)
+TOTALS: |
+|
+15 |
+|
+78 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,989,694 C-Bills |
+Battle Value: |
+1,048 |
+Cost per BV: |
+4,761.16 |
+Weapon Value: |
+651 / 651 (Ratio = .62 / .62) |
+Damage Factors:     |
+SRDmg = 14; MRDmg = 5; LRDmg = 0 |
+BattleForce2: |
+MP: 7J,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 3/2/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 10 |
+Created with HeavyMetal Pro
+Back

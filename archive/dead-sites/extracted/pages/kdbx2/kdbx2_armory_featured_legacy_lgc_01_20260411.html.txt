@@ -1,0 +1,226 @@
+SOURCE: https://kdbx2.tripod.com/Armory/Featured_Mechs/legacy_lgc-01.htm
+WAYBACK CAPTURE: 20260411072113
+FILE: pages/kdbx2/kdbx2_armory_featured_legacy_lgc_01_20260411.html
+TITLE: Legacy LGC-01
+
+BattleMech Technical Readout
+Type/Model: |
+Legacy LGC-01 |
+Tech: |
+Inner Sphere / 3065 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+80 tons |
+Chassis: |
+Skobel Template 8 Endo Steel Endo Steel |
+Power Plant: |
+240 240 Pitban Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+3 CurtissJet 80 Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Aldis Plate with CASE Standard |
+Armament:
+2 Diverse Optics Type ER Medium Lasers
+1 Diverse Optics Type ER Small Laser
+2 Mydron Excel Ultra Type 10 Ultra AC/10s
+1 Guided Technologies 2nd Gen Streak SRM 4
+1 Improved C³ CPU
+Manufacturer:    Skobel MechWorks
+Location:    Russia, Terra
+Communications System:    Skobel Wave VII Comm with C3i Computer
+Targeting & Tracking System: Falcon 15 Watcher
+Overview:
+When Skobel MechWorks finished the testing stage of the Vanquisher, their design team moved quickly along to a new project. The Word of Blake Precentor Martial St. Jamais wanted an assault 'Mech designed to showcase the abilities of both the Ultra 10 series of autocannon and the new C3i computer system. The Skobel team set to work immediately. They proposed design after design, none of which met the Precentor Martial's high standards. Finally, the team looked to successful assault 'Mechs of the past for guidance. What they found was the Rising Star, a 'Mech produced in low numbers during the first Star League and discontinued because it did not fare well.
+The Skobel designers saw immediately what the problem with the old design had been-it had been outfitted with a targeting system that had later been proven faulty. They saw a rebirth for the 'Mech with a new targeting system and a C3i computer. Simulations proved them right. Replacing the old design's standard autocannon with two Ultra autocannon completed the change, and the Rising Star walked off the production lines again, now known as the Legacy.
+Capabilities:
+Built around the original plans for the Rising Star, the Legacy inherited that 'Mech's standard fusion engine and heavy armor protection. With CASE protecting the delicate internal areas and the pilot from ammunition explosion, the Legacy is a tough scrapper, able to withstand large amounts of damage and still deliver its payload accurately. Though slow, with a maximum speed of just over 50 kilometers per hour, the assault 'Mech also boasts jump jets, giving it the mobility needed to easily traverse mountainous terrain, forested areas or even city streets.
+The Legacy's main weapons are its two Mydron Excel Ultra autocannon, which spew out slugs at a prodigious rate and are remarkably accurate, thanks to targeting information fed through the C3i system. Backing the twin autocannons up are several lasers and a Streak SRM-4 system, though these have been found to be insufficient if both autocannons jam. Should that occur, Legacy pilots are instructed to retreat from the battlefield until the autocannons can be cleared, rather than try to fight with only the backup weaponry.
+Variants:
+A fire-support variant of the Legacy replaces the Ultra AC/10s with 2 Doombud LRM-20 launchers, six total tons of ammunition, and two medium pulse lasers. Roughly one out of every ten Legacies produced is this missile-heavy version.
+Deployment
+Legacies have been assigned to every division of the Word of Blake Militia, though First and Sixth Divisions have received the lion's share of the new 'Mechs.
+Type/Model: |
+Legacy LGC-01 |
+Mass: |
+80 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+122 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 1 HD, 4 LA, 6 RA, 1 CT, 1 LL, 1 RL)
+Engine: |
+240 |
+6 |
+11.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+3 |
+.00 |
+(Heat Sink Loc: 1 LA)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+247 pts Standard |
+0 |
+15.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+25 |
+40 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+17 |
+27/27 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+13 |
+26/26 |
+|
+L/R Leg: |
+17 |
+34/34 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Medium Lasers |
+RA |
+10 |
+|
+2 |
+2.00 |
+1 ER Small Laser |
+LA |
+2 |
+|
+1 |
+.50 |
+1 Ultra AC/10 |
+RT |
+4 |
+40 |
+11 |
+17.00 |
+(Ammo Loc: 2 LT, 2 RT)
+1 Streak SRM 4 |
+RT |
+3 |
+25 |
+2 |
+4.00 |
+(Ammo Loc: 1 RT)
+1 Ultra AC/10 |
+LT |
+4 |
+|
+7 |
+13.00 |
+1 Improved C³ CPU |
+LT |
+0 |
+|
+2 |
+2.50 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+3.00 |
+(Jump Jet Loc: 1 CT, 1 LL, 1 RL)
+TOTALS: |
+|
+31 |
+|
+78 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,329,490 C-Bills |
+Battle Value: |
+1,751 (+247 for C³) |
+Cost per BV: |
+5,328.09 |
+Weapon Value: |
+1,483 / 1,417 (Ratio = .85 / .81) |
+Damage Factors:     |
+SRDmg = 30; MRDmg = 17; LRDmg = 7 |
+BattleForce2: |
+MP: 3J,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 4/3/2,    Overheat: 3 |
+|
+Class: MA,    Point Value: 18 |
+|
+Specials: c3i |
+Created with HeavyMetal Pro

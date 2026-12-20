@@ -1,0 +1,133 @@
+SOURCE: http://rabidwolverine7.tripod.com/Mech.html
+WAYBACK CAPTURE: 20010410040815
+FILE: pages/rabidwolverine7/rabidwolverine7_mech_20010410.html
+TITLE: 'Mech1 - WVR-7H Wolverine
+
+WVR-7H Wolverine
+Type:WVR-7H Wolverine
+Tonnage:55
+Chasis:Standard
+Armor:Ferro-Fibrous
+Engine:330 XL
+Equipment:
+|
+|
+Mass: |
+Internal Structure: |
+|
+5.5 |
+Engine: |
+330 XL |
+12.25 |
+Walking:
+|
+6 [7] |
+|
+Running:
+|
+9 [11] |
+|
+Jumping:
+|
+6 |
+|
+Heat Sinks: |
+12 (24) |
+2 |
+Gyro: |
+|
+4 |
+Cockpit: |
+|
+3 |
+Armor Factor: |
+179 |
+10 |
+|
+Internal Structure |
+Armor |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+24 |
+CT (R) |
+|
+8 |
+R/L Torso |
+13 |
+20 |
+R/L Torso (R) |
+|
+6 |
+R/L Arm |
+9 |
+18 |
+R/L Leg |
+13 |
+25 |
+AM=Already Mentioned
+|
+Location |
+Critical |
+Mass |
+Ferro Fibrous Armor |
+|
+14 |
+AM |
+XL Engine |
+RT |
+3 |
+AM |
+XL Engine |
+LT |
+3 |
+AM |
+Triple Strength Myomers |
+|
+6 |
+0 |
+Medium Pulse Laser |
+H |
+1 |
+2 |
+ER PPC |
+RA |
+3 |
+7 |
+CASE |
+LT |
+1 |
+.5 |
+SRM 6 |
+LT |
+2 |
+3 |
+Ammo (SRM6) 15 |
+LT |
+1 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+Jump Jets (2) |
+CT |
+2 |
+1 |
+Jump Jets (2) |
+RL |
+2 |
+1 |
+Jump Jets (2) |
+LL |
+2 |
+1 |
+Notes:Of strange and stranger designs. This fairly new and stray 'Mech
+has only seen action in about two units. The Mercenary Company Lamberts
+Lancers, where the design was proven lethal in Pirate Hunting, and the
+Northwind Highlanders, who went up against the Clans. No reports have been
+received yet as to how this design performed against the Clans.
+[ Back ]
+By P. Baumgart

@@ -1,0 +1,206 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Assault%20Mechs/tartarus_trt-4r.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_assault_mechs_tartarus_trt_4r_20260411.html
+TITLE: TRO-3070 - Tartarus TRT-4R
+
+BattleMech Technical Readout
+Type/Model: |
+Tartarus TRT-4R |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Chariot Ultra Endo Steel |
+Power Plant: |
+300 CoreTek Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallex Heavy Standard |
+Armament:
+2 Maxell Large Pulse Lasers
+4 Magna Mk VI ER Medium Lasers
+1 Defiance Hammerfist Heavy Gauss Rifle
+1 Matabushi Guardian Guardian ECM
+Manufacturer:    New Earth Trading Company
+Location:    New Earth
+Communications System:    Dalban Micronics
+Targeting & Tracking System: Dalban HiRez-B
+Overview:
+New Earth Trading Company pushed for yet another assault mech design utilizing components from both the Lyran Commonwealth and the Federated Suns, this time combining the heavy gauss rifle with the targeting computer.
+The result is one of the most feared assault mechs ever, the Tartarus.
+Capabilities:
+An assault mech of the old school, the Tartarus relies on a mix of brute firepower and advanced targeting to bring down its opponents.
+The heavy gauss punches holes into its enemy, while the pulse lasers would then carve into the weakened location. It is believed that this tactic is extremely effective against XL engined mechs.
+Four extended range medium lasers from Magna Corp provide some back up firepower, but heat problems could result from firing all the energy weapons simultaneously.
+The Tartarus is also slightly weaker in armor protection compared to many modern assault mechs, but its protection is still nothing to sneeze at. Coupled with a Guardian ECM system, the Tartarus is a terrifying foe for ambushes and for city combat.
+With its standard class engine and lack of explosive ammunition, the Tartarus has excellent endurance.
+Deployment
+Tartarus have been deployed to the Davion Royal Brigade of Guards and the Lyran Royal Guards. An excellent all round mech design, it is even better in a city fight.
+Type/Model: |
+Tartarus TRT-4R |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Endo Steel |
+14 |
+5.00 |
+(Endo Steel Loc: 1 HD, 4 LA, 5 RA, 2 LL, 2 RL)
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA |
+15 |
+.00 |
+Armor Factor: |
+280 pts Standard |
+0 |
+17.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+44 |
+|
+Center Torso (Rear): |
+|
+13 |
+|
+L/R Side Torso: |
+21 |
+34/34 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+17 |
+30/30 |
+|
+L/R Leg: |
+21 |
+35/35 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Large Pulse Lasers |
+RA |
+20 |
+|
+4 |
+14.00 |
+4 ER Medium Lasers |
+LA |
+20 |
+|
+4 |
+4.00 |
+1 Heavy Gauss Rifle |
+LT |
+2 |
+16 |
+15 |
+22.00 |
+(Ammo Loc: 1 LT, 3 RT)
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 Targeting Computer |
+RT |
+|
+|
+9 |
+9.00 |
+TOTALS: |
+|
+42 |
+|
+78 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,210,000 C-Bills |
+Battle Value: |
+1,899 |
+Cost per BV: |
+5,903.11 |
+Weapon Value: |
+2,547 / 2,547 (Ratio = 1.34 / 1.34) |
+Damage Factors:     |
+SRDmg = 30; MRDmg = 23; LRDmg = 5 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 7/8 |
+|
+Damage PB/M/L: 5/4/1,    Overheat: 3 |
+|
+Class: MA,    Point Value: 19 |
+|
+Specials: ecm |
+Created with HeavyMetal Pro
+Back

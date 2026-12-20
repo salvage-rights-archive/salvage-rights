@@ -1,0 +1,241 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/totenvogel_tv-gl-1a.htm
+WAYBACK CAPTURE: 20260411072127
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_totenvogel_tv_gl_1a_20260411.html
+TITLE: TRO-3070 - Totenvogel TV-GL-1A
+
+BattleMech Technical Readout
+Type/Model: |
+Totenvogel TV-GL-1A |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Dorwinion Standard Standard |
+Power Plant: |
+330 Hermes XL XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+6 Northrup 12000 Standard Jump Jets |
+Jump Capacity: |
+180 meters |
+Armor Type: |
+StarSlab 511 Standard |
+Armament:
+4 Hotshot Flamers
+3 Armstrong Minigun Machine Guns
+2 Aberdovey Mk III Medium Lasers
+1 Blankenburg 25 ER Large Laser
+Manufacturer:    Renault-Prime Industries
+Location:    Terra
+Communications System:    Dalban Series K
+Targeting & Tracking System: Scarborough Tracky-1
+Overview:
+The Totenvogel is a mech with an infamous history. No other mech has such a viscerally negative reaction attached to it, it has become synonomous with a name of horror and evil, that of Stephan Amaris. Like the Stuka of pre-spaceflight Nazi-Germany, the Totenvogel cannot escape its past or the deeds of its users, and as such, no examples exist outside of a few museums, and even there, their presence is controversial at best.
+The Totenvogel was designed as a replacement for the venerable Wyvern, and the SLDF was impressed with the mech, then known as the Shrike. It had mastered the competition and Renault-Prime was waiting to ink the deal to seal the deal with the SLDF.
+Then, came the Amaris coup. Renault Prime was taken with little fighting by the 19th Amaris Guards, and with it, the plans for the Shrike. Amaris, in a rare flash of insight, saw the potential of this mech, and ordered it to be produced, with a few changes, and a new name: Totenvogel, or Death Bird. It's mission changed slightly from urban defense to counter insurgency and riot suppresion.
+Inevitably, as things got harder in the Hegemony after the Amaris takeover, and more and more Hegemony citizens took up arms against their opressors, the Totenvogel began to be more and more seen as a symbol of all that was hated about Amaris. But what made the Mech an avatar of death was one infamous act: The sack of the Vatican by the Greenhave Gestapo in 2770. The sight of a lance of green and black Totenvogels burning out the Vatican with their flamers was broadcast by Amaris all over his occupied realm, his mad laughter providing a kind of sick narration.
+But, as the tide turned and the SLDF made it's way towards Terra, the Totenvogels became marked for destruction. SLDF units went out of their ways to kill Totenvogels, and of the 3350 known to have been produced, less than 200 survived to see Terra liberated. Kerensky took none of the mechs with him when he left the Inner Sphere and none were known to have seen action after the Amaris War.
+In 3067, the Word of Blake resurrected this design as a weapon for use in their planned jihad.
+Capabilities:
+The Totenvogel was made to be a fast, hard hitting city figher that could hit fast at close range, and then use the city to fade away before hitting again from another direction.
+The extra-light powerplant and the Northrup jump jets gave the 'Mech the required mobility and radius of action. It allowed the mech to chose the range of engagement and act accordingly.
+The armour, communications and Target/Tracking system were all old, reliable off-the shelf systems that had been in the use by the SLDF for the better half of a century.
+The weapons fit reflected it's mission, For long range threats, a Blakenberg 25 Extended-Range Large Laser was installed into the center torso, and a pair ofd Aberdovey Mark III Medium llasers was installed, with one laser in each torso. These weapons were meant to handle mech and vehicle targets.
+What gave the mech it's evil reputation was it's 4 Hotshot flamers and 3 Armstrong Minigun Machine Guns. These were meant for infantry targets, but as Aramis forces discovered, could be used on rioters in a pinch.
+Most Amaris Totenvogels also were painted in shades of green, black and grey. Also, a set of wind powered sirens were installed to the legs, so as the mech jumped, it made a shrill bird like scream. It was yet another thing about the 'Mech that few liked.
+The Word of Blake did not make any changes, as they were satisfied by the performance potential of the mech in suppressing and controlling civilian populations.
+Deployment
+Few Totenvogels survive in any condition to this day, as the SLDF shot most of them to pieces, refusing to take any of them even as salvage. One example exsists at the NAIS museum and another at the Snord Museum on Clinton, but none have seen actual combat since 2784.
+Word of Blake forces ressurected this mech for their jihad, and it wrecked havoc amongst infantry regiments and militia units in the Capellan March. Most of the Totenvogels were destroyed, and the production line was discontinued. It is highly unlikely that the Star League Defense Force will ever put this infamous mech back into production.
+Type/Model: |
+Totenvogel TV-GL-1A |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Standard |
+0 |
+5.50 |
+Engine: |
+330 XL |
+12 |
+12.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+6 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+184 pts Standard |
+0 |
+11.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+26 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+13 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+18/18 |
+|
+L/R Leg: |
+13 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Flamers |
+RA |
+6 |
+|
+2 |
+2.00 |
+1 Machine Gun |
+RA |
+0 |
+100 |
+2 |
+1.00 |
+(Ammo Loc: 1 RT)
+2 Flamers |
+LA |
+6 |
+|
+2 |
+2.00 |
+1 Machine Gun |
+LA |
+0 |
+|
+1 |
+.50 |
+1 Medium Laser |
+RT |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+LT |
+3 |
+|
+1 |
+1.00 |
+1 ER Large Laser |
+CT |
+12 |
+|
+2 |
+5.00 |
+1 Machine Gun |
+HD |
+0 |
+|
+1 |
+.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+6 Standard Jump Jets: |
+|
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 3 LT, 3 RT)
+TOTALS: |
+|
+30 |
+|
+56 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+22 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,709,165 C-Bills |
+Battle Value: |
+1,112 |
+Cost per BV: |
+10,529.82 |
+Weapon Value: |
+936 / 936 (Ratio = .84 / .84) |
+Damage Factors:     |
+SRDmg = 18; MRDmg = 7; LRDmg = 2 |
+BattleForce2: |
+MP: 6J,    Armor/Structure: 5/2 |
+|
+Damage PB/M/L: 3/1/1,    Overheat: 1 |
+|
+Class: MM,    Point Value: 11 |
+Created with HeavyMetal Pro
+Back

@@ -1,0 +1,176 @@
+SOURCE: https://kdbx2.tripod.com/Armory/Drones/Lemming.htm
+WAYBACK CAPTURE: 20260411072116
+FILE: pages/kdbx2/kdbx2_armory_drones_lemming_20260411.html
+TITLE: Lemming
+
+Lemming MDR-1 Medium Drone
+Mass: 40 tons
+MDR-1 Lemming (Prime)
+Chassis: Unknown
+Power Plant: Unknown 200 Compact
+Cruising Speed: 53.75
+Maximum Speed: 86
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+2 Large Lasers
+2 Medium Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+MDR-1 Lemming
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 2
+Engine: 200 Compact 13
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks: 10 0
+Gyro: - Compact 3
+Cockpit: - Torso-Mounted 4
+Armor Factor: 96 6
+Internal Armor
+Structure Value
+Head 3 5
+Center Torso 12 15
+Center Torso(rear) 4
+R/L Torso 10 9
+R/L Torso(rear) 3
+R/L Arm 6 10
+R/L Leg 10 14
+Weapons and Ammo Location Critical Tonnage
+[Pod] Large Laser LA 2 5
+[Pod] Large Laser RA 2 5
+[Pod] Medium Laser H 1 1
+[Pod] Medium Laser H 1 1
+MDR-1 Lemming (Alpha)
+Chassis: Unknown
+Power Plant: Unknown 200 Compact
+Cruising Speed: 53.75
+Maximum Speed: 86
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+1 LRM 20
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+MDR-1 Lemming
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 2
+Engine: 200 Compact 13
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks: 10 0
+Gyro: - Compact 3
+Cockpit: - Torso-Mounted 4
+Armor Factor: 96 6
+Internal Armor
+Structure Value
+Head 3 5
+Center Torso 12 15
+Center Torso(rear) 4
+R/L Torso 10 9
+R/L Torso(rear) 3
+R/L Arm 6 10
+R/L Leg 10 14
+Weapons and Ammo Location Critical Tonnage
+[Pod] LRM 20 Ammo LT 1 1
+[Pod] LRM 20 Ammo RT 1 1
+[Pod] LRM 20 RA 5 10
+MDR-1 Lemming (Beta)
+Chassis: Unknown
+Power Plant: Unknown 200 Compact
+Cruising Speed: 53.75
+Maximum Speed: 86
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+1 Autocannon/5
+2 Machine Guns
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+MDR-1 Lemming
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 2
+Engine: 200 Compact 13
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks: 10 0
+Gyro: - Compact 3
+Cockpit: - Torso-Mounted 4
+Armor Factor: 96 6
+Internal Armor
+Structure Value
+Head 3 5
+Center Torso 12 15
+Center Torso(rear) 4
+R/L Torso 10 9
+R/L Torso(rear) 3
+R/L Arm 6 10
+R/L Leg 10 14
+Weapons and Ammo Location Critical Tonnage
+[Pod] Machine Gun LA 1 0.5
+[Pod] Machine Gun LA 1 0.5
+[Pod] Autocannon/5 Ammo LT 1 1
+[Pod] Machine Gun Ammo (1/2 ton) LT 1 0.5
+[Pod] Autocannon/5 Ammo RT 1 1
+[Pod] Machine Gun Ammo (1/2 ton) RT 1 0.5
+[Pod] Autocannon/5 RA 4 8
+MDR-1 Lemming (Gamma)
+Chassis: Unknown
+Power Plant: Unknown 200 Compact
+Cruising Speed: 53.75
+Maximum Speed: 86
+Jump Jets: Unknown
+Jump Capacity: 120 meters
+Armor: Unknown
+Armament:
+4 SRM 4s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+MDR-1 Lemming
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 2
+Engine: 200 Compact 13
+Walking MP: 5
+Running MP: 8
+Jumping MP: 4
+Heat Sinks: 10 0
+Gyro: - Compact 3
+Cockpit: - Torso-Mounted 4
+Armor Factor: 96 6
+Internal Armor
+Structure Value
+Head 3 5
+Center Torso 12 15
+Center Torso(rear) 4
+R/L Torso 10 9
+R/L Torso(rear) 3
+R/L Arm 6 10
+R/L Leg 10 14
+Weapons and Ammo Location Critical Tonnage
+[Pod] SRM 4 LA 1 2
+[Pod] SRM 4 LT 1 2
+[Pod] SRM 4 Ammo LT 1 1
+Jump Jet LL 2 0.5
+Jump Jet RL 2 0.5
+[Pod] SRM 4 RT 1 2
+[Pod] SRM 4 Ammo RT 1 1
+[Pod] SRM 4 RA 1 2
+Back to Drone Mechs

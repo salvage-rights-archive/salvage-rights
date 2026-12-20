@@ -1,0 +1,222 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/charon_chr-01n.htm
+WAYBACK CAPTURE: 20260411072120
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_charon_chr_01n_20260411.html
+TITLE: TRO-3070 - Charon CHR-01N
+
+BattleMech Technical Readout
+Type/Model: |
+Charon CHR-01N |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+Corean VIII Endo Steel |
+Power Plant: |
+300 Omni Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Valiant Lamellor II w. CASE Ferro-Fibrous |
+Armament:
+1 Lord's Light 2 ER PPC
+1 Mydron Rotary AC/5
+3 Maxell Medium Pulse Lasers
+1 Guided Technologies 2nd Gen Streak SRM 6
+1 Diverse Optics Type ER Small Laser
+Manufacturer:    Robinson Standard BattleWorks
+Location:    Robinson
+Communications System:    Achernar Electronics HICS-11
+Targeting & Tracking System: Corean CalcMaster
+Overview:
+Following the Draconis March's incursion into the Combine, several factories were seized and raided. MRM and Streak technology made their way to Robinson, where the Sandovals got their best engineers and technicians to copying the technology.
+It was not long before MRMs and advanced Streak missile packs started appearing on retrofitted AFFS mechs, taking part in the ongoing conflict.
+Wanting a new heavy mech that was relatively cheap but packed a real punch, Duke James Sandoval commisioned the Charon, which would incorporate Streak technology taken from House Kurita.
+Capabilities:
+Easily one of the most deadly mechs in existence, the Charon has fast acquired a reputation for firepower, endurance and durability.
+Armed with the newest pride of the AFFS, the rotary autocannon, which comprises the bulk of its firepower, the Charon can quickly eliminate enemies by sheer weight of its shells. Two tons of ammunition is barely sufficient for continuous firing, though, and pilots are frequently advised to rely just as much on its other main weapon, the ER PPC.
+The Lord's Light 2 ER PPC was stolen from the Draconis Combine, and renowned for its reliability and ease of use on a mech. It provides a long range punch that the Charon needs for longer engagements.
+For short range work, the Charon has three medium pulse lasers and a six-pack streak rack that promises great pain for anyone foolish enough to close in. An almost superfluous ER small laser rounds out the design, the production rights having been acquired from the Free Worlds League.
+Covered in 12.5 tons of ferro-fibrous armor, layered around an endo steel chassis, the Charon saves up enough weight not to rely on the dangerous XL engine. This has the unfortunate effect of lowering the speed of the mech to an average 60 kph. The designers have deemed this loss acceptable.
+Battle History:
+Several Charons were involved in the Battle Of New Avalon, where they repeatedly faced off against Falconers, Rakshasas, and other fast heavy mechs. In almost every instance, they defeated the fast heavies, proving their superiority and design worth.
+Variants:
+A version that sacrifices the ferro-fibrous armor, the streak missile pack, and the ER small laser for a deadly targeting computer is rumored to be in the works. If it is true, then the Charon's RAC/5 would become even more dangerous.
+Notable 'Mechs & MechWarriors:
+Captain Robbie Savage
+'Savage by name, savage by nature' is the oft heard refrain wherever Robbie Savage goes. Having taken his name to heart, he fights from his Charon 'Breaker' with a relentless ferocity that crushes his opponents' spirit as effectively as his mech crushes their machines.
+Stationed with the reforming 1st Robinson Rangers, Savage is still itching for a fight with the Draconis Combine.
+Deployment
+The Charon has so far appeared only in the Draconis March, in the forces professing loyalty to both James and Tancred Sandoval. None have turned up in forces loyal to Katrina. A few have since fallen into the DCMS hands, who were reportedly very impressed with the design.
+Type/Model: |
+Charon CHR-01N |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 3 RA, 3 LT, 7 RT, 1 CT)
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+224 pts Ferro-Fibrous |
+14 |
+12.50 |
+(Armor Crit Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+33 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+16 |
+26/26 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+12 |
+24/24 |
+|
+L/R Leg: |
+16 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 Rotary AC/5 |
+LA |
+1 |
+40 |
+8 |
+12.00 |
+(Ammo Loc: 2 LT)
+3 Medium Pulse Lasers |
+RT |
+12 |
+|
+3 |
+6.00 |
+1 Streak SRM 6 |
+LT |
+4 |
+15 |
+3 |
+5.50 |
+(Ammo Loc: 1 LT)
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+39 |
+|
+78 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,863,188 C-Bills |
+Battle Value: |
+1,466 |
+Cost per BV: |
+5,363.7 |
+Weapon Value: |
+1,976 / 1,869 (Ratio = 1.35 / 1.27) |
+Damage Factors:     |
+SRDmg = 36; MRDmg = 19; LRDmg = 5 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 5/4/1,    Overheat: 3 |
+|
+Class: MH,    Point Value: 15 |
+Created with HeavyMetal Pro
+Back

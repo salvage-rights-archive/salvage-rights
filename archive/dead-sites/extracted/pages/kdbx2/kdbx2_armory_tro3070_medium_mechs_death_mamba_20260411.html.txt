@@ -1,0 +1,489 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/death_mamba.html
+WAYBACK CAPTURE: 20260411072123
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_death_mamba_20260411.html
+TITLE: TRO-3070 - Death Mamba (Base)
+
+BattleMech Technical Readout
+Type/Model: |
+Death Mamba (Base) |
+Tech: |
+Clan / 3070 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Reptile Type 4 Endo Steel |
+Power Plant: |
+280 Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Forging ZZ9 Ceramic Plate Ferro-Fibrous |
+Armament:
+None
+Manufacturer:    Homer Mech Line 56, Arcadia BattleMech Plant CM-T7, New Kent Facility 6
+Location:    Homer, Arcadia, New Kent
+Communications System:    Mercer 971
+Targeting & Tracking System: Dalban HiRez II
+Overview:
+Clan Cloud Cobra designed the Death Mamba as a cheap and effective omnimech in an effort to expand their touman.
+After designing the mech, they realized they did not have enough factory space to assemble all the components, and they also needed electronics for their mechs.
+Clans Star Adder and Steel Viper stepped in to help, and in recognition of the common thematic bond between the three clans, the Cloud Cobras named the new mech the Death Mamba. In the light of this development, it seems the Cloud Cobras and the Steel Vipers have agreed to put their feud to rest.
+Capabilities:
+The designers of the Death Mamba eschewed the XL engine for cost reasons, choosing other means to reduce weight. While not entirely successful, the resulting design was moderately priced, and did not place too much of a drain on their resources.
+The primary configuration has a varied weapons loadout, geared towards rapid response in all situations.
+The alpha configuration is a fire support vehicle. In an unique move, ATMs were used instead of LRMs, which lent the variant a further increase in versatility.
+The beta config is a mech hunter with excellent striking power. Based on the successful Pack Hunter design, it mounts an ER PPC and a full array of jump jets. The armor and speed of the beta config has made it a favorite of mech hunters.
+The final variant is a city fighting machine, with pulse lasers, machine guns, and flamers to destroy opposing infantry.
+Deployment
+Death Mambas have been distributed to less prestigious frontline units in each of the three clans as they work the new mech through its paces. It is unlikely the Death Mamba will ever be accepted fully as a frontline combat mech, with its lack of pod space, but even the ability to reconfigure their mechs may prompt garrison units to clamor for the new model.
+Type/Model: |
+Death Mamba (Base) |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+Engine: |
+280 |
+6 |
+16.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+125 pts Ferro-Fibrous |
+7 |
+6.50 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 1 LT, 1 RT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+16 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+L/R Side Torso: |
+10 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+6 |
+11/11 |
+|
+L/R Leg: |
+10 |
+16/16 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+TOTALS: |
+|
+0 |
+|
+41 |
+30.50 |
+Crits & Tons Left: |
+|
+|
+|
+37 |
+9.50 |
+Calculated Factors: |
+Total Cost: |
+4,106,668 C-Bills |
+Battle Value: |
+547 |
+Cost per BV: |
+7,507.62 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 0; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 1/-/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 5 |
+|
+Specials: omni |
+Primary Configuration
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+1 |
+4.00 |
+2 Machine Guns |
+LA |
+0 |
+100 |
+3 |
+1.00 |
+(Ammo Loc: 1 RT)
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 SRM 4 |
+LT |
+3 |
+25 |
+2 |
+2.00 |
+(Ammo Loc: 1 RT)
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+1.50 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS: |
+|
+20 |
+|
+55 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+23 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,998,993 C-Bills |
+Battle Value: |
+1,357 |
+Cost per BV: |
+3,683.86 |
+Weapon Value: |
+1,094 / 1,094 (Ratio = .81 / .81) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 12; LRDmg = 5 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/2/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 14 |
+|
+Specials: omni |
+Configuration A
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Small Laser |
+LA |
+2 |
+|
+1 |
+.50 |
+1 Adv. Tact. Msl. 9 |
+RT |
+6 |
+21 |
+7 |
+8.00 |
+(Ammo Loc: 3 RT)
+TOTALS: |
+|
+13 |
+|
+54 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+24 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,159,554 C-Bills |
+Battle Value: |
+1,240 |
+Cost per BV: |
+4,160.93 |
+Weapon Value: |
+789 / 789 (Ratio = .64 / .64) |
+Damage Factors:     |
+SRDmg = 14; MRDmg = 10; LRDmg = 1 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 12 |
+|
+Specials: omni |
+Configuration B
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+7 Standard Jump Jets: |
+|
+|
+|
+7 |
+3.50 |
+(Jump Jet Loc: 3 LT, 3 RT, 1 CT)
+TOTALS: |
+|
+15 |
+|
+52 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+26 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,326,768 C-Bills |
+Battle Value: |
+1,602 |
+Cost per BV: |
+3,325.07 |
+Weapon Value: |
+821 / 821 (Ratio = .51 / .51) |
+Damage Factors:     |
+SRDmg = 14; MRDmg = 11; LRDmg = 6 |
+BattleForce2: |
+MP: 7J,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 2/2/2,    Overheat: 0 |
+|
+Class: MM,    Point Value: 16 |
+|
+Specials: omni |
+Configuration C
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Pulse Laser |
+RA |
+4 |
+|
+1 |
+2.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+1 Streak SRM 2 |
+LT |
+2 |
+50 |
+2 |
+2.00 |
+(Ammo Loc: 1 LT)
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+1 ER Micro Laser |
+LT |
+1 |
+|
+1 |
+.25 |
+1 Machine Gun |
+LT |
+0 |
+100 |
+2 |
+.75 |
+(Ammo Loc: 1 LT)
+1 Flamer |
+LT |
+3 |
+|
+1 |
+.50 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+1.50 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS: |
+|
+16 |
+|
+57 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+21 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,729,054 C-Bills |
+Battle Value: |
+1,230 |
+Cost per BV: |
+3,844.76 |
+Weapon Value: |
+932 / 897 (Ratio = .76 / .73) |
+Damage Factors:     |
+SRDmg = 22; MRDmg = 9; LRDmg = 0 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 12 |
+|
+Specials: omni |
+Back

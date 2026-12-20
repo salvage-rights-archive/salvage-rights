@@ -1,0 +1,257 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/shen_bing_shb-2g.htm
+WAYBACK CAPTURE: 20260411072118
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_shen_bing_shb_2g_20260411.html
+TITLE: TRO-3070 - Shen Bing SHB-2G
+
+BattleMech Technical Readout
+Type/Model: |
+Shen Bing SHB-2G |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+ST Eluate Standard |
+Power Plant: |
+325 Strand XL XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 [97.2] km/h |
+Jump Jets: |
+4 Chevron II Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Hellespont Stealth Stealth |
+Armament:
+1 Large Pulse Laser
+1 ER Small Laser
+1 Small Laser
+2 Medium Lasers
+2 ER Medium Lasers
+1 Guardian ECM
+Manufacturer:    Ceres Metals Industries
+Location:    Capella / CC (CMI)
+Communications System:    CeresCom Model 21-Rs
+Targeting & Tracking System: Xapple Churchill with Advanced TC
+Overview:
+With the acquisition of sword construction technology from the Draconis Combine through the Word of Blake, the Capellan Confederation decided to produce a sword bearing mech, as the chinese Han culture also viewed the sword as the epitome of weaponry for a true warrior. The swordsman archetype, firmly ingrained within the chinese consciousness, was also another factor for their designing the Shen Bing, or Divine Soldier.
+Capabilities:
+While not as fast as the Ti Tsang, the Shen Bing is still fast enough to close in with most Inner Sphere heavy mechs, its preferred targets. The inclusion of stealth armor on the Shen Bing ensures that it can avoid almost anything thrown at it at long and medium ranges, while 12 tons of armor provide excellent endurance.
+The Shen Bing's forte is in close combat, and it does not disappoint. A devastating bank of energy weapons can savage any mech, while the sword can easily lop off chunks of armor off opponents, and with the triple strength myomer engaged, becomes doubly dangerous.
+Most interesting was the inclusion of a targeting computer in the Shen Bing, probably provided by the Word of Blake. The targeting computer allows the Shen Bing to overheat significantly to increase its speed without sacrificing accuracy for its weapons.
+Notable 'Mechs & MechWarriors:
+Feng Qing Yang
+Once a Shang Wei in House Daidachi, Feng left his House after intense action in the campaign against the Word of Blake.
+In his Shen Bing, 'Jian Mo', or Sword Demon, Feng destroyed over 25 Word of Blake mechs in vicious hand to hand combat. In one battle on Chesterton alone, he defeated in rapid succession two Gurkhas, one Buccaneer, a Black Dragon, and finally a Berserker.
+For unknown reasons, Feng retired soon after, taking his mech with him. His whereabouts are currently unknown.
+Feng is a master swordsman, and very probably the best exponent of mech swordfighting in all of known space.
+Deployment
+Shen Bings are deployed mostly within Warrior House units and the Red Lancers. Highly regarded, only a scarce few have made their way to other Liao regiments, and even fewer to House Laio's Trinity allies.
+Type/Model: |
+Shen Bing SHB-2G |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Standard |
+0 |
+6.50 |
+Engine: |
+325 XL |
+12 |
+12.00 |
+Walking MP: |
+5 [6] |
+|
+|
+Running MP: |
+8 [9] |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+13 Double [26] |
+0 |
+3.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Triple Strength Myomer: |
+|
+6 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+200 pts Stealth |
+12 |
+12.50 |
+(Armor Crit Loc: 2 LA, 2 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+29 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+15 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+LA |
+10 |
+|
+2 |
+7.00 |
+1 ER Small Laser |
+LA |
+2 |
+|
+1 |
+.50 |
+1 Small Laser |
+LA |
+1 |
+|
+1 |
+.50 |
+1 Medium Laser |
+RT |
+3 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 Guardian ECM |
+LT |
+0 |
+|
+2 |
+1.50 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+LT |
+3 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+3 |
+3.00 |
+Stealth Armor Heat |
+|
+10 |
+|
+|
+|
+1 Sword: |
+RA |
+|
+|
+5 |
+3.50 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 2 CT)
+TOTALS: |
+|
+39 |
+|
+77 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+16,447,584 C-Bills |
+Battle Value: |
+1,503 |
+Cost per BV: |
+10,943.17 |
+Weapon Value: |
+1,633 / 1,633 (Ratio = 1.09 / 1.09) |
+Damage Factors:     |
+SRDmg = 29; MRDmg = 9; LRDmg = 0 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/3 |
+|
+Damage PB/M/L: 6/3/-,    Overheat: 0 |
+|
+Class: MH,    Point Value: 15 |
+|
+Specials: ecm |
+Created with HeavyMetal Pro
+Back

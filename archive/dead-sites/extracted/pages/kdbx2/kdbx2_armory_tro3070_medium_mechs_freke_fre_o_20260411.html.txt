@@ -1,0 +1,587 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/freke__fre-o.html
+WAYBACK CAPTURE: 20260411072124
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_freke_fre_o_20260411.html
+TITLE: TRO-3070 - Freke FRE-O(Base)
+
+BattleMech Technical Readout
+Type/Model: |
+Freke FRE-O(Base) |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+MatherTech 755 Endo Steel |
+Power Plant: |
+280 VOX Light Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Lexington Ltd. High Grade Ferro-Fibrous |
+Armament:
+None
+Manufacturer:    Coventry Metal Works
+Location:    Coventry
+Communications System:    Cyclops 14
+Targeting & Tracking System: Cyclops Multitask
+Overview:
+After the defeat of the Word of Blake, the reformed Star League required a new medium workhorse design for their growing mech forces.
+The various requirements for the new design were highly stringent, and competition was fierce, with proposals pouring in from all over the Inner Sphere.
+Coventry Metal Works came up with an upscaled version of their Stiletto mech, and turned it into an omnimech design, naming it the Freke.
+Freke was the name of one of Odin´s two wolves and also known as "spearcutting". The new mech promises to live up to its name, by spearing through enemy formations with its various configurations.
+Capabilities:
+One of the Star League's primary considerations was a medium mech that could keep up with most light mechs and be faster than contemporary medium designs. The greatest constraint was the price, that it be less than 8 million C-bills.
+This limited the weight tonnages possible. With the speed factored in, the designers found themselves limited to the 40-50 ton classes, with maximum speed from 90 to 110 kph.
+After extensive tests, the Coventry team found that while their upscaled Stiletto could fit the requirements quite well, it actually fared very poorly in many engagements, proof of the old adage that being a jack of all trades often means that one is a master of none.
+Casting for a solution to the problem, they decided to try making it an omnimech. The end result came in just under the 8 million C-Bill price tag, and various campaign simulations proved that the benefits of an omnimech chassis.
+The primary configuration of the Freke is based on the original design submission, with an ER PPC for long range punch, and a short range missile rack for close up firepower. One advantage of the SRM rack is that it could be outfitted with inferno rounds to quickly destroy vehicles and enemey infantry. Two ER small lasers provide point blank defense, and it has limited jump capability.
+The alpha configuration is geared for fire support. Two LRM launchers can provide a hail of missile fire unmatched by few other medium mech designs.
+The beta variant has full jump capability, with only an ER PPC and two lasers for offensive punch. The mobility of the beta variant makes it a deadly skirmisher.
+The gamma configuration uses a rotary autocannon for a devastating medium range barrage of autocannon shells. The speed of the Freke means that it has the means to close in sufficiently to use the weapon, and also to evade danger if the weapon jams.
+The last variant is a city fighter, with pulse lasers, machine guns, and SRMs.
+Deployment
+The Freke has only just been submitted to the SLDF Quartermaster Department. However, the impressed LCAF High Command has already placed several orders for the new omnimech with CMW.
+Type/Model: |
+Freke FRE-O(Base) |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+14 |
+2.00 |
+(Endo Steel Loc: 4 LA, 3 RA, 3 LT, 3 RT, 1 CT)
+Engine: |
+280 Light |
+10 |
+12.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+125 pts Ferro-Fibrous |
+14 |
+7.00 |
+(Armor Crit Loc: 1 HD, 3 LA, 3 LT, 3 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+17 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+10 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+16/16 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+TOTALS: |
+|
+0 |
+|
+61 |
+27.00 |
+Crits & Tons Left: |
+|
+|
+|
+17 |
+13.00 |
+Calculated Factors: |
+Total Cost: |
+6,744,500 C-Bills |
+Battle Value: |
+512 |
+Cost per BV: |
+13,172.85 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 1; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 1/-/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 5 |
+|
+Specials: omni |
+Primary Configuration
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 ER Small Laser |
+LA |
+2 |
+|
+1 |
+.50 |
+1 SRM 4 |
+RT |
+3 |
+25 |
+2 |
+3.00 |
+(Ammo Loc: 1 RT)
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+1.50 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS: |
+|
+22 |
+|
+72 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,676,725 C-Bills |
+Battle Value: |
+1,073 |
+Cost per BV: |
+7,154.45 |
+Weapon Value: |
+700 / 700 (Ratio = .65 / .65) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 8; LRDmg = 4 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 11 |
+|
+Specials: omni |
+Configuration A
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LRM 10 |
+RA |
+4 |
+24 |
+4 |
+7.00 |
+(Ammo Loc: 2 RT)
+1 LRM 10 |
+LA |
+4 |
+|
+2 |
+5.00 |
+1 ER Small Laser |
+RT |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+10 |
+|
+69 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,306,687 C-Bills |
+Battle Value: |
+897 |
+Cost per BV: |
+8,145.69 |
+Weapon Value: |
+555 / 555 (Ratio = .62 / .62) |
+Damage Factors:     |
+SRDmg = 5; MRDmg = 9; LRDmg = 5 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 9 |
+|
+Specials: omni, if |
+Configuration B
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+11 Double [22] |
+3 |
+1.00 |
+(Heat Sink Loc: 1 RA)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 ER Small Laser |
+RT |
+2 |
+|
+1 |
+.50 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+7 Standard Jump Jets: |
+|
+|
+|
+7 |
+3.50 |
+(Jump Jet Loc: 3 LT, 3 RT, 1 CT)
+TOTALS: |
+|
+22 |
+|
+76 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+8,127,787 C-Bills |
+Battle Value: |
+1,199 |
+Cost per BV: |
+6,778.8 |
+Weapon Value: |
+672 / 672 (Ratio = .56 / .56) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 9; LRDmg = 4 |
+BattleForce2: |
+MP: 7J,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 1 |
+|
+Class: MM,    Point Value: 12 |
+|
+Specials: omni |
+Configuration C
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA |
+13 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Rotary AC/5 |
+RA |
+1 |
+40 |
+8 |
+12.00 |
+(Ammo Loc: 2 RT)
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+8 |
+|
+70 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,371,437 C-Bills |
+Battle Value: |
+1,085 |
+Cost per BV: |
+6,793.95 |
+Weapon Value: |
+609 / 609 (Ratio = .56 / .56) |
+Damage Factors:     |
+SRDmg = 19; MRDmg = 11; LRDmg = 1 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 3/2/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 11 |
+|
+Specials: omni |
+Configuration D
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Pulse Laser |
+RA |
+4 |
+|
+1 |
+2.00 |
+1 Machine Gun |
+RA |
+0 |
+100 |
+2 |
+1.00 |
+(Ammo Loc: 1 RT)
+1 SRM 2 |
+RA |
+2 |
+50 |
+2 |
+2.00 |
+(Ammo Loc: 1 LT)
+2 Medium Lasers |
+RA |
+6 |
+|
+2 |
+2.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+1 SRM 2 |
+LT |
+2 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+18 |
+|
+78 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,635,075 C-Bills |
+Battle Value: |
+1,007 |
+Cost per BV: |
+7,582.0 |
+Weapon Value: |
+729 / 729 (Ratio = .72 / .72) |
+Damage Factors:     |
+SRDmg = 22; MRDmg = 2; LRDmg = 0 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 10 |
+|
+Specials: omni |
+Back

@@ -1,0 +1,205 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/despayre_dsp-2a.htm
+WAYBACK CAPTURE: 20260411072119
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_despayre_dsp_2a_20260411.html
+TITLE: TRO-3070 - Despayre DSP-2A
+
+BattleMech Technical Readout
+Type/Model: |
+Despayre DSP-2A |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+Defiance 57F Endo Steel |
+Power Plant: |
+300 Vlar Light Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallex Heavy Standard |
+Armament:
+4 Ramtech 1500Z ER Medium Lasers
+1 Shigunga MRM 20
+1 Defiance Hammerfist Heavy Gauss Rifle
+Manufacturer:    Defiance Industries of Hesperus II
+Location:    Hesperus II
+Communications System:    Angst Comsys
+Targeting & Tracking System: Angst Clear View 4R
+Overview:
+Capitalizing on the popularity of the Hammerfist heavy gauss rifles throughout the Lyran Commonwealth, Defiance Industries designed the Despayre as a heavy assault machine for Lyran heavy companies.
+Capabilities:
+Few heavy mechs can match the Despayre for sheer offensive firepower, which consists of a heavy gauss rifle, a MRM rack, and 4 ER medium lasers.
+The placement of the heavy gauss posed many problems for the enginners in the beginning, as the light engine also took up a lot of space in the mech. Eventually they compromised by shifting part of the heavy gauss into the center torso.
+The MRM rack was produced under license from Shigunga. While the inherent inaccuracy of the MR racks is a problem, it does fit in well with the Lyran preference for brute force over finesse.
+The four ER medium lasers were placed in the arms, and when it was seen that pilots loved to use the hands on the Despayre to punch opponents, special shock absorbers were installed to prevent excessive jarring of the laser optics.
+Variants:
+One popular variant replaces the MRM rack with an LRM rack for longer ranged firepower and accuracy.
+Deployment
+Despayres have been deployed mainly amongst rebuilding Lyran and Royal Guard units. Archon Peter Steiner has placed the reconstruction of these regiments as top priority, and they have been absorbing the bulk of the Lyran Commonwealth's production for the past three years, and are back to their full strength.
+Type/Model: |
+Despayre DSP-2A |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 1 HD, 3 LA, 4 RA, 1 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+300 Light |
+10 |
+14.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+13 Double [26] |
+3 |
+3.00 |
+(Heat Sink Loc: 1 LA)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+208 pts Standard |
+0 |
+13.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+34 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+16 |
+27/27 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+12 |
+20/20 |
+|
+L/R Leg: |
+16 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Medium Lasers |
+RA |
+10 |
+|
+2 |
+2.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 MRM 20 |
+RT |
+6 |
+12 |
+4 |
+8.00 |
+(Ammo Loc: 1 RT)
+1 Heavy Gauss Rifle |
+LT |
+2 |
+16 |
+15 |
+22.00 |
+(Ammo Loc: 4 RT)
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+28 |
+|
+76 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+13,028,750 C-Bills |
+Battle Value: |
+1,628 |
+Cost per BV: |
+8,002.92 |
+Weapon Value: |
+2,336 / 2,336 (Ratio = 1.43 / 1.43) |
+Damage Factors:     |
+SRDmg = 34; MRDmg = 22; LRDmg = 4 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 6/5/1,    Overheat: 0 |
+|
+Class: MH,    Point Value: 16 |
+Created with HeavyMetal Pro
+Back

@@ -1,0 +1,14 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_infantar_20230607.html
+Title: BattleTech RPG - infantar
+Source URL: https://ziprpg.tripod.com/btech/infantar.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (2679 characters)
+Translation date: 2026-12-20
+---
+For the purposes of balancing scenarios consider that an infantry unit is equivalent to a 10-ton Mech. Movement One infantrymen unit would have only 1 PM per turn, and could move in any direction less than the height it is required. It can usually move in the same direction without any of the following rules: No. 1 or 2 can be used to hit the same ground. For the purpose of balanced scenarios, no. 1 can hit the ground with no more than 1 p.m. or 2 p. m.
+
+Every infantry unit has 10 points of damage, divided into two groups of five points that must be rolled separately to determine the location of the damage. The machine guns used by the Mechs and vehicles are specialized infantrymen's weapons. Whenever a machine gun hits an infantren's unit role 2d6 to determine how many points of harm were caused. For every point of damage that an infanry unit suffers, a soldier is eliminated, and the damage that infantrin's can usually cause is also proportionally reduced as shown in the table below: men.
+
+Infantry unit (and this can't be hit directly while inside the building).

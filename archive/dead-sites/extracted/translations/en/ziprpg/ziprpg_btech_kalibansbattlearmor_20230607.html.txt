@@ -1,0 +1,12 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_kalibansbattlearmor_20230607.html
+Title: BattleTech RPG - kalibansbattlearmor
+Source URL: https://ziprpg.tripod.com/btech/kalibansbattlearmor.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (2546 characters)
+Translation date: 2026-12-20
+---
+Kaliban's Technical Readout: Battle Armor Battle Armour (also called "Power Armor") has created a middle ground between the Mech and the common infantry soldier. Even the lighter versions are capable of carrying heavy weapons, some present in the mechs themselves (such as SRMs and Light Lasers). It also provides significant protection to its crew. In addition, most models are equipped with "successful" or "grey arms" capable of literally tearing apart the armor of battle mechs and combat vehicles.
+
+The name "Elementals" comes from its first pilots of the Wolf Clan, soldiers genetically modified to achieve exceptional levels of combat performance. All variations of the Elemental Clan have in common the jump jets and the combination of light weapons (small lasers or machine guns) and heavy weapons (SRMs) to face different threats. Inner Sphere Standard Battle Armor: First response of the Successor States to the Battle Armours of the Clans created thanks to several captured enemy specimens. However, the significant technological introduction against the Clants led to a number of limitations in this model.

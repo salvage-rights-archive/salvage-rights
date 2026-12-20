@@ -1,0 +1,198 @@
+SOURCE: https://kdbx2.tripod.com/Armory/Featured_Mechs/mercury_mcy-99.htm
+WAYBACK CAPTURE: 20260411072113
+FILE: pages/kdbx2/kdbx2_armory_featured_mercury_mcy_99_20260411.html
+TITLE: Mercury MCY-99
+
+BattleMech Technical Readout
+Type/Model: |
+Mercury MCY-99 |
+Tech: |
+Inner Sphere / 2750 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+20 tons |
+Chassis: |
+Bergan MX II Standard |
+Power Plant: |
+160 LTV Fusion |
+Walking Speed: |
+86.4 km/h |
+Maximum Speed: |
+129.6 [172.8] km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Mitchell-091 Ferro-Fibrous |
+Armament:
+2 Hessen IX Small Lasers
+2 Martell Medium Lasers
+Manufacturer:    Mitchell Vehicles
+Location:    Graham IV
+Communications System:    DataTech 401
+Targeting & Tracking System: Skyhunter IV
+Overview:
+The unveiling of the Mercury was heralded as the dawn of a new age in BattleMech design. Billed as an obvious successor to the aging Stinger and Wasp, the Mercury answered many dreams of scout lance pilots. Initial specifications called for the light Mech to be faster and better armed than any other in its class, all without a reduction in armor.
+Displayed for the first time in 2742, the Mercury was an electronic marvel, the showpiece of the Star League Defense Forces. At the unveiling, Mitchell Vehicles spokesmen described multiple breakthrough systems only in general terms, and none of the new Mechs was allowed outside the direct control of the Regular Army. [EDITOR'S NOTE: Just before the Exodus, the new Mercury 'Mechs remained with units stationed on Terra and at the factory on Graham IV. These all left with General Kerensky. The highest concentration to remain behind were with the Eighth Recon Battalion of the Third Regimental Combat Team, known as the Eridani Light Horse, which became a renowned mercenary unit. The Eighth lost all twelve of its Mercury 'Mechs during fighting on Sendai in 2798.]
+Capabilities:
+The heart of the Mercury is the Myomer Accelerator Signal Circuitry (MASC) system. Acting as a "turbocharger" for the myomer bundles in the legs, the MASC system allows the Mercury to reach speeds of up to 172 kph in short bursts. The special circuitry sends shorter but stronger signals to the myomer bundles, effectively doubling the Mercury's walking speed. Long-term use can damage the 'Mech's actuators, but timely use in critical situations can mean the difference between life and death.
+With its high speed and energy weapons, the Mercury is an ideal scout and raider, capable of remaining in the field for as long as the pilot is able to take the stresses of battle.
+The few critics of the design point out the Mercury's lack of jump jets. Despite this drawback, the Mercury is well accepted by the Star League commanders. Though comparable in weight to the Stinger or Wasp, the Mercury can survive longer in battle because of its heavier weapons and the stronger Ferro-Fibrous armor.
+The energy-dissipation system is a marvel of Star League technology. Automated heat sinks monitor themselves and channel excess heat away from the reactor and cockpit.
+The Hessen IX Small Lasers in the head and the center torso are a matched pair. The lasers are slipped into place, bolted down, and connected in three places to the power circuits and cooling feeds. If the lasers are damaged or destroyed, the bolts can be removed and the entire system replaced, usually in minutes. [EDITOR'S NOTE: This modular replacement system was expected to revolutionize the logistical support of field units, but the Exodus and First Succession War put an end to any radical departure from standard military procedure.]
+Though both Martell Medium Lasers use the same type of barrel and targeting feeds, they do differ greatly in their power systems. The right arm laser diffuses the power all along the upper and lower arm, housing redundant systems in both sections to provide backup capabilities should one part of the arm be damaged. The torso mount, however, clusters the entire system into a compact area. Any damage to the torso, other than a direct hit on the power system, is likely to pass through, missing the laser entirely.
+Type/Model: |
+Mercury MCY-99 |
+Mass: |
+20 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+33 pts Standard |
+0 |
+2.00 |
+Engine: |
+160 |
+6 |
+6.00 |
+Walking MP: |
+8 |
+|
+|
+Running MP: |
+12 [16] |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Single |
+4 |
+.00 |
+(Heat Sink Loc: 2 LL, 2 RL)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+MASC: |
+|
+1 |
+1.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+54 pts Ferro-Fibrous |
+14 |
+3.00 |
+(Armor Crit Loc: 7 LT, 7 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+5 |
+|
+Center Torso: |
+6 |
+7 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+5 |
+6/6 |
+|
+L/R Side Torso (Rear): |
+|
+2/2 |
+|
+L/R Arm: |
+3 |
+5/5 |
+|
+L/R Leg: |
+4 |
+6/6 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Small Laser |
+HD |
+1 |
+|
+1 |
+.50 |
+1 Small Laser |
+CT |
+1 |
+|
+1 |
+.50 |
+1 Medium Laser |
+LT |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+8 |
+|
+54 |
+20.00 |
+Crits & Tons Left: |
+|
+|
+|
+24 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,796,440 C-Bills |
+Battle Value: |
+471 |
+Cost per BV: |
+3,814.1 |
+Weapon Value: |
+183 / 183 (Ratio = .39 / .39) |
+Damage Factors:     |
+SRDmg = 10; MRDmg = 1; LRDmg = 0 |
+BattleForce2: |
+MP: 8,    Armor/Structure: 1/2 |
+|
+Damage PB/M/L: 2/1/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 5 |
+Created with HeavyMetal Pro

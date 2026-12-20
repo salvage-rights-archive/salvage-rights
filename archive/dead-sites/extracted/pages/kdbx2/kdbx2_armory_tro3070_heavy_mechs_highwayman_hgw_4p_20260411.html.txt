@@ -1,0 +1,220 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/highwayman_hgw-4p.htm
+WAYBACK CAPTURE: 20260411072120
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_highwayman_hgw_4p_20260411.html
+TITLE: TRO-3070 - Highwayman HGW-4P
+
+BattleMech Technical Readout
+Type/Model: |
+Highwayman HGW-4P |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+Contraband Endo Steel |
+Power Plant: |
+375 Magna Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Haven Special Ferro-Fibrous |
+Armament:
+4 Magna Mk VI ER Medium Lasers
+6 Quickshots 10 Rocket Launcher 10 (OS)s
+1 Argra V ER Large Laser
+1 Datacom 50 Guardian ECM
+Manufacturer:    Vengeance Incorporated
+Location:    Haven Star Cluster
+Communications System:    Contraband
+Targeting & Tracking System: Contraband
+Overview:
+The final design produced by the pirates of the Star Haven cluster, the Highwayman is an interesting mix of speed and firepower. Fast for its tonnage, it does not employ an XL engine, using rocket launchers to compensate for its lack of decisive firepower.
+More important is its role as a close assault vehicle and heavy scout, much like the oft maligned CGR-1A1 Charger.
+Capabilities:
+The Highwayman possesses a potent first strike capability that can cripple many medium to heavy mechs. However, after the rocket launchers are fired, the Highwayman only has an extended range large laser to dole out long range damage, with some medium lasers as backup.
+Employing a massive Magna engine that takes up more than half of the mech's mass, the Highwayman is best suited for ambushing enemy units, especially with the Guardian ECM system engaged. Then it gets in close and uses physical attacks to pummel its opponents.
+Battle History:
+Much unlike the Charger, the Highwayman has lived up to its promise, being a deadly ambush mech that could deliver a devastating first strike and then follow up with a laser barrage and punch attacks.
+In 3069, a pirate lance with two Highwaymen waylaid a heavy fire lance from the Taurian Concordat. The Archers and Marauders were beaten into scrap by the brutal tactics of the Highwaymen. The pirates did not suffer a single loss.
+Variants:
+One variant that has appaeared replaces the rocket launchers for a LRM rack, which offers less punch for a first strike, but offers more prolonged and consistent firepower.
+Deployment
+Highwaymen are found in all pirate bands in the anti-coreward Periphery regions.
+Type/Model: |
+Highwayman HGW-4P |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 4 LA, 4 RA, 3 LT, 3 RT)
+Engine: |
+375 |
+6 |
+38.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+0 |
+1.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+197 pts Ferro-Fibrous |
+14 |
+11.00 |
+(Armor Crit Loc: 1 HD, 3 LA, 2 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+28 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+16 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+12 |
+22/22 |
+|
+L/R Leg: |
+16 |
+21/21 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+2 ER Medium Lasers |
+RT |
+10 |
+|
+2 |
+2.00 |
+3 Rocket Launcher 10 (OS)s |
+RT |
+9 |
+|
+3 |
+1.50 |
+1 ER Large Laser |
+LT |
+12 |
+|
+2 |
+5.00 |
+3 Rocket Launcher 10 (OS)s |
+LT |
+9 |
+|
+3 |
+1.50 |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+TOTALS: |
+|
+32 |
+|
+73 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+8,624,000 C-Bills |
+Battle Value: |
+1,419 |
+Cost per BV: |
+6,077.52 |
+Weapon Value: |
+1,700 / 1,700 (Ratio = 1.20 / 1.20) |
+Damage Factors:     |
+SRDmg = 35; MRDmg = 20; LRDmg = 9 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/6 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 1 |
+|
+Class: MH,    Point Value: 14 |
+|
+Specials: ecm |
+Created with HeavyMetal Pro
+Back

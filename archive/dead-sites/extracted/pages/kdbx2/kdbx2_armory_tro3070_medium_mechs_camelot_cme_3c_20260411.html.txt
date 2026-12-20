@@ -1,0 +1,219 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/camelot_cme-3c.htm
+WAYBACK CAPTURE: 20260411072128
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_camelot_cme_3c_20260411.html
+TITLE: TRO-3070 - Camelot CME-3C
+
+BattleMech Technical Readout
+Type/Model: |
+Camelot CME-3C |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Starcore FT Endo Steel |
+Power Plant: |
+330 Core Tek XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 [118.8] km/h |
+Jump Jets: |
+5 Hawk Wings 320 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Durallax Standard Standard |
+Armament:
+1 Particle Heavy Burst ER PPC
+3 Photon Expense ER Medium Lasers
+1 Combat Crosslink System C³ Master Computer
+3 Photon Prick Small Lasers
+Manufacturer:    Hawkings Consortium
+Location:    Einstein
+Communications System:    Dalban Series K
+Targeting & Tracking System: Tek Tru-Trak
+Overview:
+One of Frank Meronac's first acts on returning to Einstein was to give up his heavy Night Gyr omnimech for a more mobile medium mech. While his decision at the time was inexplicable, he asked for his new ride to be fast, had a long range punch, and a state of the art C3 suite. Nobody knew why he wanted it to be so, but the Camelot command mech was the result.
+Capabilities:
+The Camelot is equipped with an expensive Core Tek XL engine that enables it to reach more than 90 kph, and more than 110 kph with the mech running hot and the triple strength myomers activated.
+A Particle Heavy Burst ER PPC can worry opponents at any distance, while three ER medium lasers provide close up striking power. Three almost superfluous small lasers round out the mech's offensive capabilities, with more than 11 tons of armor as protection.
+The most important piece of equipment on the Camelot, however, was the C3 master computer in the right torso, mandated by Meronac. It allows any mech commander to coordinate his attacks with his lancemates, and also to plan and track the movements of up to an entire regiment of mechs.
+Battle History:
+Nobody knew what was going through Meronac's mind when he gave up his cutting edge Night Gyr for the Camelot, but everybody got a glimpse of his reasons during the jihad.
+Instead of wading into the thick of every skirmish, as most commanders are wont to do, Meronac stayed at long range constantly, sparring with his ER PPC and placing a greater emphasis on deploying his units. Moving from location to location with the Camelot's superior mobility, coupled with the task handling ability of the C3 computer, enabled him to locate enemy weaknesses at least three times throughout the campaign and direct his troops at these points, all of which led to decisive routs for the Blakist forces.
+Variants:
+A sepcial version with clan technology is rumored to be Meronac's ride. Swapping out all the weapons for clan versions, it is an extremely dangerous long range combatant.
+Notable 'Mechs & MechWarriors:
+General Frank Meronac
+Just three years ago, Frank Meronac was only an out of work doctor heading to Outreach to seek his fortune.
+Then he got involved in the Einstein incident, and ended up as a key player in the formation of the MIB. Later on he was to end up on Terra, fighting against the Word of Blake.
+Eventually he made his way offworld, where he made plans for the counter offensive against the jihad that was to prove so effective in early 3070.
+Moving his troops like a chess master, Meronac has been lauded as the second coming of Duke Wellington, a strategic and tactical genius without peer. It remains to be seen if he is truly worthy of acclaim.
+An extremely capable leader and mechwarrior, he looks to be a major player in the Inner Sphere in the future.
+Deployment
+Camelots are deployed with many units after its strong showing in the Liberation of Terra. Used mostly by battalion and regimental commanders, the mech has set a new paradigm for battlefield command.
+Type/Model: |
+Camelot CME-3C |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+330 XL |
+12 |
+12.50 |
+Walking MP: |
+6 [7] |
+|
+|
+Running MP: |
+9 [11] |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Triple Strength Myomer: |
+|
+6 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+184 pts Standard |
+0 |
+11.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+26 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+13 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+18/18 |
+|
+L/R Leg: |
+13 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+3 ER Medium Lasers |
+LA |
+15 |
+|
+3 |
+3.00 |
+1 C³ Master Computer |
+RT |
+0 |
+|
+5 |
+5.00 |
+3 Small Lasers |
+LT |
+3 |
+|
+3 |
+1.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+33 |
+|
+76 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+15,449,702 C-Bills |
+Battle Value: |
+1,419 (+155 for C³) |
+Cost per BV: |
+10,887.74 |
+Weapon Value: |
+1,357 / 1,357 (Ratio = .96 / .96) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 10; LRDmg = 4 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 5/2 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 2 |
+|
+Class: MM,    Point Value: 14 |
+|
+Specials: c3m |
+Created with HeavyMetal Pro
+Back

@@ -1,0 +1,211 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/sepoy_se-5p.htm
+WAYBACK CAPTURE: 20260411072121
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_sepoy_se_5p_20260411.html
+TITLE: TRO-3070 - Sepoy SE-5P
+
+BattleMech Technical Readout
+Type/Model: |
+Sepoy SE-5P |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Contraband Standard |
+Power Plant: |
+260 Vlar Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Haven Cent Standard |
+Armament:
+1 Tiegart Magnum ER PPC
+3 Argra 3L Medium Lasers
+2 Delta Dart LRM 15s
+Manufacturer:    Vengeance Incorporated
+Location:    Haven Star Cluster
+Communications System:    Contraband
+Targeting & Tracking System: Contraband
+Overview:
+Lady Death Trevaline wasn't satisfied with the Brigand. She had big plans in store, and she definitely knew how to achieve them.
+Using the profits from the brisk sales of the Brigand to various pirate outfits around the Periphery, she expanded the lines at Vengeance Incorporated, in order to produce three new designs, the Sepoy, the Bacchus, and the Highwayman.
+The Sepoy uses mostly old technology components for its construction. Cobbled together from whatever the pirates had been able to steal from passing by jumpships, there have also been rumors and indications that Lady Death had a lot to thank the Word of Blake for her new production lines.
+In fact, after the liberation of Terra, Comstar researchers uncovered incontrovertible proof of the Word of Blake's help in constructing mining facilities and mech factories in the Star Haven cluster.
+From all indications, the defeat of the Word of Blake also coincided with Lady Death ordering the death of her 'advisors'. The end result was her total control over the four mech lines.
+Capabilities:
+The Sepoy is the fire support mech for pirates. While the heavily ammo dependent nature of the LRM launchers runs contrary to the modus operandi of most pirate outfits, the efficiency of the mech attests to their inclusion.
+An extended range PPC provides reliable striking firepower in addition to the missile racks. The advantage of the PPC is that it can fire as long as possible in a fight, which is an invaluable advantage.
+11 double heat sinks provide just enough cooling for the Sepoy to fire all its long range weapons without overheating too much. In fact, the mech is fearsome at long range, with a damage potential unmatched by few other Inner Sphere designs.
+Up close, a battery of medium lasers can put out a steady barrage of laser fire.
+The only real weakness of the Sepoy is its armor protection. With only 80% of its theoretical maximum, the Sepoy can be taken down with a few good hits.
+Notable 'Mechs & MechWarriors:
+Warrior Giselle 'Small Scorpion'
+A young girl accepted into Lady Death's band at the age of 18, Giselle has since earned the monicker of 'Little Scorpion' for her prowess and temperament, remarkably similar to Paula Trevaline herself.
+She has killed at least 13 mechs in her Sepoy, named 'Venom Kiss'. Rumors are rife of her being Paula Trevaline's granddaughter, but anyone who is caught speaking of such things in either woman's presence would often find themselves wishing they had kept their traps shut.
+Deployment
+Sepoys have been spoted with various Periphery bands in and around the Taurian Concordat and the Outworlds Alliance.
+Several Sepoys fought in the Word of Blake divisions found on Dante, which brought to light the links between Lady Death and the Word of Blake.
+Type/Model: |
+Sepoy SE-5P |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Standard |
+0 |
+6.50 |
+Engine: |
+260 |
+6 |
+13.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+3 |
+1.00 |
+(Heat Sink Loc: 1 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+168 pts Standard |
+0 |
+10.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+27 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+15 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+10 |
+15/15 |
+|
+L/R Leg: |
+15 |
+25/25 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+3 Medium Lasers |
+LA |
+9 |
+|
+3 |
+3.00 |
+1 LRM 15 |
+RT |
+5 |
+24 |
+6 |
+10.00 |
+(Ammo Loc: 3 RT)
+1 LRM 15 |
+LT |
+5 |
+|
+3 |
+7.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+34 |
+|
+50 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+28 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,136,461 C-Bills |
+Battle Value: |
+1,207 |
+Cost per BV: |
+5,084.06 |
+Weapon Value: |
+1,415 / 1,415 (Ratio = 1.17 / 1.17) |
+Damage Factors:     |
+SRDmg = 17; MRDmg = 18; LRDmg = 11 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 3/3/2,    Overheat: 2 |
+|
+Class: MH,    Point Value: 12 |
+Created with HeavyMetal Pro
+Back

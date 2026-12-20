@@ -1,0 +1,210 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/bacchus_bac-3c.htm
+WAYBACK CAPTURE: 20260411072119
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_bacchus_bac_3c_20260411.html
+TITLE: TRO-3070 - Bacchus BAC-3C
+
+BattleMech Technical Readout
+Type/Model: |
+Bacchus BAC-3C |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Contraband Standard |
+Power Plant: |
+210 Pitban Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Haven Special Ferro-Fibrous |
+Armament:
+1 Pontiac 50 Autocannon/10
+2 Argra V ER Large Lasers
+1 Dumbfires MRM 20
+2 Magna Mk VI ER Medium Lasers
+Manufacturer:    Vengeance Incorporated
+Location:    Haven Star Cluster
+Communications System:    Contraband
+Targeting & Tracking System: Contraband
+Overview:
+The Bacchus, named for the greek god of wine and debauchery, seemed a strange design for the pirates of Star Haven to produce. Slow and ungainly, the Bacchus have limited offensive firepower, and used antiquated wepaonry.
+However, the profile of the Bacchus makes it an excellent mech for holding the fort, or for ambushes. As part of a lance, it is an extremely tenacious opponent.
+Capabilities:
+The tenacity of the Bacchus comes from its heavy armor coverage. Utilizing ferro fibrous armor manufactured locally, the Bacchus can stand toe to toe even with assault mechs.
+Two extended range large lasers developed by Word of Blake engineers for the pirates provide the main firepower for the Bacchus. At closer ranges, an MRM 20 rack and a Pontiac autocannon can dish out heavy damage. In addition, the pirates are said to have procured several dropships worth of advanced autocannon munitions from the Federated Suns, which will probably be used in the Bacchus.
+The most glaring weakness of the mech comes from its extremely low ground speed, which is far below that of its contemporaries.
+Deployment
+Bacchus are deployed alongside Sepoys and Highwaymen in many pirate outfits. Lady Death seems intent on building a power base, though for what purpose nobody knows yet.
+Type/Model: |
+Bacchus BAC-3C |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Standard |
+0 |
+7.00 |
+Engine: |
+210 |
+6 |
+9.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+12 |
+2.00 |
+(Heat Sink Loc: 2 LT, 2 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+206 pts Ferro-Fibrous |
+14 |
+11.50 |
+(Armor Crit Loc: 1 HD, 3 LA, 1 RA, 3 LT, 2 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+33 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Autocannon/10 |
+RA |
+3 |
+20 |
+9 |
+14.00 |
+(Ammo Loc: 2 RT)
+2 ER Large Lasers |
+LA |
+24 |
+|
+4 |
+10.00 |
+1 MRM 20 |
+LT |
+6 |
+12 |
+4 |
+8.00 |
+(Ammo Loc: 1 RT)
+1 ER Medium Laser |
+CT(R) |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+43 |
+|
+77 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,414,440 C-Bills |
+Battle Value: |
+1,234 |
+Cost per BV: |
+5,198.09 |
+Weapon Value: |
+1,386 / 1,386 (Ratio = 1.12 / 1.12) |
+Damage Factors:     |
+SRDmg = 25; MRDmg = 15; LRDmg = 5 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 4/2/1,    Overheat: 2 |
+|
+Class: MH,    Point Value: 12 |
+Created with HeavyMetal Pro
+Back

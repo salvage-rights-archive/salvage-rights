@@ -1,0 +1,206 @@
+SOURCE: https://kdbx2.tripod.com/Armory/Featured_Mechs/beowulf_beo-12.htm
+WAYBACK CAPTURE: 20260411072113
+FILE: pages/kdbx2/kdbx2_armory_featured_beowulf_beo_12_20260411.html
+TITLE: Beowulf BEO-12
+
+BattleMech Technical Readout
+Type/Model: |
+Beowulf BEO-12 |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+45 tons |
+Chassis: |
+Beowulf 3 Standard |
+Power Plant: |
+270 GM XL XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 [129.6] km/h |
+Jump Jets: |
+6 Odin Type II Standard Jump Jets |
+Jump Capacity: |
+180 meters |
+Armor Type: |
+Wall Type 6 Ferro-Fibrous Ferro-Fibrous |
+Armament:
+1 Cyclops-Beagle Sensory Probe Beagle Active Probe
+1 Garret Mole TAG
+1 Blankenburg Large Pulse Laser
+2 Diverse Optics Type ER Medium Lasers
+Manufacturer:    Odin Manufacturing
+Location:    Orestes / FRR (OM)
+Communications System:    Dash-2 Standard
+Targeting & Tracking System: Blade 12 w. Beagle Active Probe and TAG
+Overview:
+After the Clan defeat on Tukayyid, ComStar immediately began upgrading several small production facilities in the Free Rasalhague Republic into 'Mech factories. The largest, Odin Manufacturing's facility on Orestes, was the first to produce a new 'Mech design, the Beowulf.
+In 3058, when ComStar was driven from Terra, all of its Mongoose scout 'Mechs were destroyed. Rather than order more, the Precentor Martial decided to build a new 'Mech that would serve as a scout without the Mongoose's lack of firepower and mobility. The new 'Mech, the Beowulf, is nearly twice as heavy as the Mongoose and has jump capability.
+Capabilities:
+The Beowulf is extremely mobile, combining an XL engine with MASC for extra speed and with a 180-meter jump radius. Combined with that mobility is the firepower provided by a large pulse laser and two of the newly developed ER medium lasers, purchased from the Free Worlds League. As a scout 'Mech, the Beowulf is also equipped with a Beagle active probe and a TAG system to direct incoming artillery.
+Deployment
+Half of the Beowulfs produced go to the Com Guards, the other half to the Rasalhague Kungsarme. To date, only the 321st Division of the Com Guards and the Fourth Kavalleri of the Kungsarme have received Beowulfs.
+Type/Model: |
+Beowulf BEO-12 |
+Mass: |
+45 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+75 pts Standard |
+0 |
+4.50 |
+Engine: |
+270 XL |
+12 |
+7.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 [12] |
+|
+|
+Jumping MP: |
+6 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+6 |
+2.00 |
+(Heat Sink Loc: 1 LA, 1 RA)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+MASC: |
+|
+2 |
+2.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+152 pts Ferro-Fibrous |
+14 |
+8.50 |
+(Armor Crit Loc: 7 LT, 5 RT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+14 |
+20 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+11 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+7 |
+14/14 |
+|
+L/R Leg: |
+11 |
+22/22 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Beagle Active Probe |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 TAG |
+HD |
+0 |
+|
+1 |
+1.00 |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+7.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+6 Standard Jump Jets: |
+|
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 LL, 1 RL)
+TOTALS: |
+|
+20 |
+|
+72 |
+45.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,180,240 C-Bills |
+Battle Value: |
+1,147 |
+Cost per BV: |
+8,003.7 |
+Weapon Value: |
+963 / 963 (Ratio = .84 / .84) |
+Damage Factors:     |
+SRDmg = 17; MRDmg = 6; LRDmg = 0 |
+BattleForce2: |
+MP: 6J,    Armor/Structure: 4/2 |
+|
+Damage PB/M/L: 3/2/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 11 |
+|
+Specials: tag, prb |
+Created with HeavyMetal Pro

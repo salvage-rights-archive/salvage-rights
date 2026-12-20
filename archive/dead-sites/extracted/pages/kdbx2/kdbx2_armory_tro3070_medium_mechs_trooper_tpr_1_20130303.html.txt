@@ -1,0 +1,701 @@
+SOURCE: http://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/trooper_tpr-1.html
+WAYBACK CAPTURE: 20130303075401
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_trooper_tpr_1_20130303.html
+TITLE: TRO-3070 - Trooper TPR-1(base)
+
+Close Ad
+BattleMech Technical Readout
+Type/Model: |
+Trooper TPR-1(base) |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Geo Core MS Endo Steel |
+Power Plant: |
+275 Powercore Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Defender Steel Mesh Ferro-Fibrous |
+Armament:
+None
+Manufacturer:    Wolverine Claw Works
+Location:    Minnesota
+Communications System:    Combat Comm 567
+Targeting & Tracking System: Spotsight 100
+Overview:
+After the success of the Scissorback, the Republic of Minnesota continued with the rest of the omnimech program, producing a medium, a heavy, and an assault omnimech. The Trooper was to be their workhouse medium omnimech.
+Capabilities:
+Many different combinations of speed, armor, and tonnage weight were considered before the designers settled on the 55 tonner with a maximum speed of 86.4 kph and 8.5 tons of ferrofibrous armor.
+The Trooper therefore has 21 tons of pod space available, almost half of its weight, an impressive piece of desgning considering that it did not utilize an extra light engine to save up on tonnage.
+The primary configuration has a hardhitting loadout, meant to smash down enemy armor units and mechs with the gauss rifle, and a deadly array of extended range medium lasers.
+The alpha configuration is equipped with two large missile racks, along with some backup lasers. This is a fire support version.
+The beta configuration has two extended range PPCs, as well as the heat sink capacity to use them. However, only a small streak rack provides up close firepower.
+Gamma variant is a close combat unit, with jump jets and pulse lasers. However, it lacks sufficient anti infantry weapons, which would be handled by the Delta configuration, with its machine guns, flamers, and streak missiles.
+The final configuration, Epsilon, has only appeared recently in ROMAF forces, using the new rotary autocannons brought by the MIB. Paired with a large laser, this version is a deadly mech hunter.
+Battle History:
+The Trooper has been the standard medium mech of ROMAF for the past hundred years. It has been involved in almost all the key battles with the Sewshan Empire since its debut. However, the most famous battle came in 2926 on Emsay, where the Trooper first appeared.
+Bogged down in furious slugging matches with hordes of Sewshan armor and infantry, the standard mechs of the ROMAF attack force were slowly whittled down as the Sewshand used air unit, ground armor, or infantry against specific units geared for particular combat roles, forcing them into engagements for which their weapons were singularly unsuitable for.
+The arrival of a veteran regiment, equipped with Scissorback and Trooper mechs, would turn the tide.
+The Troopers were first decked out with LBX autocannons to defend against aerospace attacks. The Sewshan sent their fighters in, and suffered grevious losses. No matter, they thought they had the measure of the new enemy design, and sent infantry and tanks to destory the anti aircraft unit. To their dismay, the Troopers were reconfigured with machine guns, infernos, and flamers.
+The massacre wrecked the Sewshan defense forces. A year later, ROMAF claimed complete control of Emsay.
+Notable 'Mechs & MechWarriors:
+Star Colonel Etienne Rogers
+One of the best warriors in Clan Wolverine, Rogers earned his bloodname at the age of 24, defeating more experienced warriors en route to his bloodname.
+One of the more outspoken members of the clan touman, Rogers frequently agitates for their return to the clans or the Inner Sphere by contacting the Wolves in Exile or the Nova Cats. He feels that the Wolverines are strong enough to withstand any attempt at Annihilation by another clan, and that they should return to clan society as a stabilising force.
+Deployment
+Troopers comprise almost 95% of all ROMAF medium mechs. Even militia units deploy the design, and the image of a Trooper is one of the hallmarks of ROMAF.
+Type/Model: |
+Trooper TPR-1(base) |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 1 HD, 2 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+Engine: |
+275 |
+6 |
+15.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+0 |
+1.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+152 pts Ferro-Fibrous |
+14 |
+8.50 |
+(Armor Crit Loc: 5 LA, 5 LT, 3 RT, 1 CT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+25 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+13 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+15/15 |
+|
+L/R Leg: |
+13 |
+19/19 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+TOTALS: |
+|
+0 |
+|
+59 |
+34.00 |
+Crits & Tons Left: |
+|
+|
+|
+19 |
+21.00 |
+Calculated Factors: |
+Total Cost: |
+5,359,382 C-Bills |
+Battle Value: |
+644 |
+Cost per BV: |
+8,322.02 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 1; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 1/-/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 6 |
+|
+Specials: omni |
+Primary Configuration
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+11 Double [22] |
+0 |
+1.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+16 |
+9 |
+17.00 |
+(Ammo Loc: 2 RT)
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+2 ER Medium Lasers |
+LT |
+10 |
+|
+2 |
+2.00 |
+TOTALS: |
+|
+21 |
+|
+70 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,624,280 C-Bills |
+Battle Value: |
+1,473 |
+Cost per BV: |
+4,497.14 |
+Weapon Value: |
+1,469 / 1,469 (Ratio = 1.00 / 1.00) |
+Damage Factors:     |
+SRDmg = 27; MRDmg = 18; LRDmg = 7 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 4/4/2,    Overheat: 0 |
+|
+Class: MM,    Point Value: 15 |
+|
+Specials: omni |
+Configuration A
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+12 Double [24] |
+3 |
+2.00 |
+(Heat Sink Loc: 1 RA)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 LRM 15 |
+RT |
+5 |
+24 |
+6 |
+10.00 |
+(Ammo Loc: 3 RT)
+1 LRM 15 |
+LT |
+5 |
+|
+3 |
+7.00 |
+1 ER Small Laser |
+CT |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+22 |
+|
+75 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,652,180 C-Bills |
+Battle Value: |
+1,280 |
+Cost per BV: |
+5,197.02 |
+Weapon Value: |
+1,236 / 1,236 (Ratio = .97 / .97) |
+Damage Factors:     |
+SRDmg = 14; MRDmg = 17; LRDmg = 8 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 3/3/2,    Overheat: 0 |
+|
+Class: MM,    Point Value: 13 |
+|
+Specials: omni, if |
+Configuration B
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+15 Double [30] |
+12 |
+5.00 |
+(Heat Sink Loc: 1 RA, 1 LT, 2 RT)
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 ER PPC |
+LA |
+15 |
+|
+3 |
+7.00 |
+1 Streak SRM 2 |
+CT |
+2 |
+50 |
+2 |
+2.50 |
+(Ammo Loc: 1 LT)
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+32 |
+|
+76 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,771,239 C-Bills |
+Battle Value: |
+1,268 |
+Cost per BV: |
+5,340.09 |
+Weapon Value: |
+1,211 / 1,185 (Ratio = .96 / .93) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 15; LRDmg = 8 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 4/2/2,    Overheat: 0 |
+|
+Class: MM,    Point Value: 13 |
+|
+Specials: omni |
+Configuration C
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+12 Double [24] |
+3 |
+2.00 |
+(Heat Sink Loc: 1 RT)
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA+H |
+15 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+7.00 |
+2 Medium Pulse Lasers |
+LA |
+8 |
+|
+2 |
+4.00 |
+1 Streak SRM 2 |
+RT |
+2 |
+50 |
+2 |
+2.50 |
+(Ammo Loc: 1 RT)
+2 Medium Pulse Lasers |
+LT |
+8 |
+|
+2 |
+4.00 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+28 |
+|
+74 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,833,045 C-Bills |
+Battle Value: |
+1,176 |
+Cost per BV: |
+5,810.41 |
+Weapon Value: |
+979 / 957 (Ratio = .83 / .81) |
+Damage Factors:     |
+SRDmg = 26; MRDmg = 3; LRDmg = 0 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 4/3/-,    Overheat: 1 |
+|
+Class: MM,    Point Value: 12 |
+|
+Specials: omni |
+Configuration D
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+11 Double [22] |
+0 |
+1.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Machine Guns |
+RA |
+0 |
+200 |
+3 |
+2.00 |
+(Ammo Loc: 1 RT)
+1 Medium Pulse Laser |
+RA |
+4 |
+|
+1 |
+2.00 |
+1 Flamer |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 TAG |
+RA |
+0 |
+|
+1 |
+1.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+1 Streak SRM 4 |
+RT |
+3 |
+50 |
+3 |
+5.00 |
+(Ammo Loc: 2 RT)
+1 Streak SRM 4 |
+LT |
+3 |
+|
+1 |
+3.00 |
+2 Medium Lasers |
+LT |
+6 |
+|
+2 |
+2.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+23 |
+|
+78 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,067,289 C-Bills |
+Battle Value: |
+1,265 |
+Cost per BV: |
+5,586.79 |
+Weapon Value: |
+1,062 / 920 (Ratio = .84 / .73) |
+Damage Factors:     |
+SRDmg = 30; MRDmg = 3; LRDmg = 0 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 5/4/-,    Overheat: 1 |
+|
+Class: MM,    Point Value: 13 |
+|
+Specials: omni, tag |
+Configuration E
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+12 Double [24] |
+3 |
+2.00 |
+(Heat Sink Loc: 1 RT)
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA |
+13 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Rotary AC/5 |
+RA |
+1 |
+60 |
+9 |
+13.00 |
+(Ammo Loc: 3 RT)
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 ER Small Laser |
+CT(R) |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+25 |
+|
+73 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,612,364 C-Bills |
+Battle Value: |
+1,408 |
+Cost per BV: |
+4,696.28 |
+Weapon Value: |
+1,363 / 1,363 (Ratio = .97 / .97) |
+Damage Factors:     |
+SRDmg = 30; MRDmg = 18; LRDmg = 4 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 14 |
+|
+Specials: omni |
+Back

@@ -1,0 +1,490 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/burning_crane.html
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_burning_crane_20260411.html
+TITLE: TRO-3070 - Burning Crane (Base)
+
+BattleMech Technical Readout
+Type/Model: |
+Burning Crane (Base) |
+Tech: |
+Clan / 3070 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Model ML-34 Endo Steel |
+Power Plant: |
+300 Mk. V Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Mix II Composite Ferro-Fibrous |
+Armament:
+None
+Manufacturer:    Lum Alpha 4 Mechworks
+Location:    Lum
+Communications System:    Series F2 FR-10E
+Targeting & Tracking System: Version Gamma-VI TTS
+Overview:
+Clan Snow Raven had long been a clan renowned for their aerospace superiority, but equally detracted for their weakness on the ground.
+Eager to eliminate this weakness, in 3067 the Snow Ravens embarked on a program to improve their ground forces.
+Part of their efforts, other than procuring more omnimechs and elementals, consist of new omnimechs specifically for their needs, using their newly established asteroid mines in Lum constructed with technology gleaned from the mines the Ghost Bears had bequeathed to them.
+The Burning Crane was based much on the Kingfisher, a cheap and durable omnimech that utilized only standard engines.
+Capabilities:
+A standard Mark V engine provides enough power for the Burning Crane to reach almost a hundred kph. While restricting the amount of pod space of the base chassis, it also manages to keep the cost of the mech down to affordable levels for the Ravens. This is important because the rank and file Ravens were loathe to spend any more resources on ground units when they are far more disposed to getting more dropships and warships.
+The primary configuration is a balanced unit, with a variety of weapons for long and short ranged combat.
+The next most common configuration is geared for fire support. However, only one small laser is mounted for point blank defense.
+The beta variant is somewhat of an odd duck, cramed with heavy lasers and ATMs. While it has incredible damage potential, one suspects the pilot will have plenty of problems after firing off his entire arsenal.
+The last variant is an infighter with jumpjets, an advanced targeting computer, and pulse lasers.
+Deployment
+Burning Cranes are deployed to many Snow Raven frontline units, where they have been well received by mechwarriors. While not as heavily armed as a Stormcrow or a Nova, the Burning Crane's use of a standard engine reduces waste, and makes repairs easier.
+Clans Ghost Bear, Blood Spirit, and Jade Falcon have also obtained some Burning Cranes from the Ravens, in order to evaluate its effectiveness. Reportedly, the Blood Spirits were highly impressed with the unit.
+The Ice Hellions also managed to intercept a shipment of Burning Cranes from Lum, and so it serves in their forces as a well armored combat mech.
+Type/Model: |
+Burning Crane (Base) |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+7 |
+2.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+154 pts Ferro-Fibrous |
+7 |
+8.00 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 1 LT, 1 RT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+23 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+12 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+8 |
+15/15 |
+|
+L/R Leg: |
+12 |
+20/20 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+TOTALS: |
+|
+0 |
+|
+45 |
+35.50 |
+Crits & Tons Left: |
+|
+|
+|
+33 |
+14.50 |
+Calculated Factors: |
+Total Cost: |
+5,077,500 C-Bills |
+Battle Value: |
+627 |
+Cost per BV: |
+8,098.09 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 1; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/4 |
+|
+Damage PB/M/L: 1/-/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 6 |
+|
+Specials: omni |
+Primary Configuration
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 SRM 6 |
+RT |
+4 |
+15 |
+2 |
+2.50 |
+(Ammo Loc: 1 RT)
+1 ER Small Laser |
+RT |
+2 |
+|
+1 |
+.50 |
+1 LRM 10 |
+LT |
+4 |
+12 |
+2 |
+3.50 |
+(Ammo Loc: 1 RT)
+TOTALS: |
+|
+35 |
+|
+52 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+26 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,487,032 C-Bills |
+Battle Value: |
+1,497 |
+Cost per BV: |
+4,333.35 |
+Weapon Value: |
+1,626 / 1,626 (Ratio = 1.09 / 1.09) |
+Damage Factors:     |
+SRDmg = 26; MRDmg = 16; LRDmg = 9 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/4 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 2 |
+|
+Class: MM,    Point Value: 15 |
+|
+Specials: omni |
+Configuration A
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LRM 20 |
+RT |
+6 |
+24 |
+8 |
+9.00 |
+(Ammo Loc: 4 RT)
+1 LRM 20 |
+LT |
+6 |
+|
+4 |
+5.00 |
+1 ER Small Laser |
+CT |
+2 |
+|
+1 |
+.50 |
+TOTALS: |
+|
+14 |
+|
+58 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+20 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,354,843 C-Bills |
+Battle Value: |
+1,496 |
+Cost per BV: |
+4,247.89 |
+Weapon Value: |
+1,466 / 1,466 (Ratio = .98 / .98) |
+Damage Factors:     |
+SRDmg = 27; MRDmg = 18; LRDmg = 11 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/4 |
+|
+Damage PB/M/L: 4/3/2,    Overheat: 0 |
+|
+Class: MM,    Point Value: 15 |
+|
+Specials: omni, if |
+Configuration B
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+11 Double [22] |
+2 |
+1.00 |
+(Heat Sink Loc: 1 RT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Heavy Large Laser |
+RA |
+18 |
+|
+3 |
+4.00 |
+1 Heavy Medium Laser |
+LA |
+7 |
+|
+2 |
+1.00 |
+1 Adv. Tact. Msl. 9 |
+RT |
+6 |
+21 |
+7 |
+8.00 |
+(Ammo Loc: 3 RT)
+1 Heavy Small Laser |
+RT |
+3 |
+|
+1 |
+.50 |
+TOTALS: |
+|
+34 |
+|
+60 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+18 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,720,000 C-Bills |
+Battle Value: |
+1,248 |
+Cost per BV: |
+5,384.62 |
+Weapon Value: |
+1,064 / 1,064 (Ratio = .85 / .85) |
+Damage Factors:     |
+SRDmg = 18; MRDmg = 11; LRDmg = 1 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/4 |
+|
+Damage PB/M/L: 4/3/-,    Overheat: 2 |
+|
+Class: MM,    Point Value: 12 |
+|
+Specials: omni |
+Configuration C
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Pulse Laser |
+RA |
+4 |
+|
+1 |
+2.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+2 Medium Pulse Lasers |
+RT |
+8 |
+|
+2 |
+4.00 |
+1 Medium Pulse Laser |
+LT |
+4 |
+|
+1 |
+2.00 |
+1 Targeting Computer |
+LT |
+|
+|
+2 |
+2.00 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+20 |
+|
+57 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+21 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,146,250 C-Bills |
+Battle Value: |
+1,889 |
+Cost per BV: |
+3,253.71 |
+Weapon Value: |
+2,248 / 2,248 (Ratio = 1.19 / 1.19) |
+Damage Factors:     |
+SRDmg = 35; MRDmg = 22; LRDmg = 0 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/4 |
+|
+Damage PB/M/L: 5/4/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 19 |
+|
+Specials: omni |
+Back

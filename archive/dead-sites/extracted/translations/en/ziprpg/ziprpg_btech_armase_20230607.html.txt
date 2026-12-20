@@ -1,0 +1,14 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_armase_20230607.html
+Title: BattleTech RPG - armase
+Source URL: https://ziprpg.tripod.com/btech/armase.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (3461 characters)
+Translation date: 2026-12-20
+---
+New weapons and equipment At first, the items below are considered rare. If the Heavyweight needs surplus materials, it will be difficult to find them: Double heat sinks Each double heat sink dissipates 2 heat points, but each occupies 3 critics. This, however, does not affect the amount of heat sinking within the reactor. It weighs 1 ton as the simple dissipator. XL Engine are lighter fusion reactors, using advanced materials in its construction.
+
+Heat Damage Minimum Short Medium Long Tons Critics Mun Large Laser 12 8 8 7 8 14 15 19 5 2 ER PPC 15 10 1 7 8-14 15 23 7 7 3 Pulse Laser 10 9 You can get 1 3 4 7 8 10 7 7 2 Pulse laser 4 6 2 Laser 1 2 3 5 5 5 2 Pulses 2 3 Energy 1 2 Energy 1 AC 2 AC 2 2 AC 1 AC 1 2 AC 4 1 8 AC 2 4 8 AC 9 16 AC 2 24 AC 2 AR AR AR 2 AR 2 4 4 4 10 R R 2 R 2 AR 1 4 10 AR 2 R R R 3 R R 4 4 R 5 R 5 10 R 5 4 R R 5 5 R R 10 R 10 10 R 1 R 5 1 R R 6 10 R 20 R 10 20 R 20 20 R R 20 10 R 15 R 20 C 10 R 11 R 20 A R 20 G 20 R 5 C 20 R 15 A R R 15 C 20 20 20 A C 20 A D 20 R 11 A R 5 A R 10 A R 15 L 5 R 20 L 5 A C 5 R 15 D 20 A S 20 R 40 R 20 D 20 C 20 C 5 A D 10 R 40 C 20 D 10 A D 5 R 40 D 20 D 5 D 10 D 10 C 20 S 20 D 40 D 10 E R 20 S 40 D 5 A 3 R 20 E 20 R 50 D 20 S 30 D 10 S 20 A 3 D 10 P 20 R 30 D 20 E 30 D 5 C 30 D 40 R 50 R 20 P 20 D 30 D 30 R 20 H 20 R 100 R 20 O R 20 F 20 R 25 R 20 5 R 50 C 20 E 40 D 40 C 30 R 50 S 40 R 40 S 40 C 40 D 30 C 20 O D 20 O O R 40 O R 50 O R 30 R 40 E 20 D 4 R 20 W 20 R 60 D 20 P 30 D 4 D 20 20 D 9 R 20 3 R 50 E 20 S 5 R 30 S 30 R 5 D 20 H 40 D 4 S 30 C 30 C 5 D 5 O R 5 O D 10 O R 10 D 20 W 5 R 10 S 30 S 40 S 30 O R 60 R 20 30 D 9 D 10 W 20 D 1 R 20 and R 20 N R 20  R 20 Red and R 40 W 20 C 30 S 20 C 40 R 30 C 10 D 30 S 60 D 10  R 40 40 D 9 O
+
+Although highly destructive, this weapon poses a great risk to the mechguerrilla. If the critical where the ammunition is installed is hit there is no explosion but the remaining ammuntion can no longer be used. However, if the Gauss Rifle itself is hit, each critical hit causes a 20-point explosion of damage, which can be treated as a ballistic ammunsion explosion. Ultra AutoCannons (UACs) Fire rate version of AC/5.

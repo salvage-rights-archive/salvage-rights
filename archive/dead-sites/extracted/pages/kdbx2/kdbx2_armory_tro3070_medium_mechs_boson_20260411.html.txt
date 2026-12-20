@@ -1,0 +1,207 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/boson.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_boson_20260411.html
+TITLE: TRO-3070 - Boson
+
+BattleMech Technical Readout
+Type/Model: |
+Boson |
+Tech: |
+Clan / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Type KHUR Endo Steel |
+Power Plant: |
+160 Clan Model MT4 Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Clan Medium Series Mk. II Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Delta Compound Plate Ferro-Fibrous |
+Armament:
+1 Kolibri Delta Series AAR Large Pulse Laser
+3 Series 2b ER Medium Lasers
+4 Variable Shot Systems Adv. Tact. Msl. 3s
+Manufacturer:    Niles Industriplex Alpha
+Location:    Niles
+Communications System:    HCFA 3070 6.0
+Targeting & Tracking System: HCFA 3070 4.5
+Overview:
+An extremely strange design which appeared in the touman of Clan Hell's Horses in 3068 was the Boson.
+Slow but powerful, it is a complete deviation from the clan norm of fast medium mechs. Seemingly modeled on the Vindicator and Valkyrie, both post Exodus designs, the Boson combines the strengths of both mechs into a single package, capable of substantial long range firepower.
+Capabilities:
+The Boson's usefulness comes from its large pulse laser and ATM racks, which can shell out reliable firepower at extended distances. When engaged in close combat, the HE ammunition of the ATM racks come into play, capable of savaging even the heaviest assault mech.
+3 lasers provide a backup for the ATM racks, in a single mount under the left hand of the Boson. However, there have been reports that severe jarring of the arm in combat may shake the laser lens out of alignment, and a greater-than-normal amounts of maintainence was required on the arm to keep it and the lasers fully functional.
+For this reason, Boson pilots are advised to refrain from using the left arm in physical combat, not a difficult thing to do when fighting clan foes, but a possible problem in the future as the Horses increase their presence in the Inner Sphere.
+Some jump jets enable the Boson to reposition itself quickly in the midst of combat, but tactical doctrine actually advises Bosons from aggressive move and shoot maneuvers. The jump jets are only there for the mech to shift its area denial effect from place to place, or for city fighting.
+As a primarily defensive design, the Boson does its job extremely well at a low cost.
+Deployment
+Most Bosons have been assigned to the Horses' Stonewall Galaxy. A few have been sent to the other galaxies, but none to the front line units.
+Other clans like the Star Adders and the Coyotes have also become interested in the Boson, but the Horses are unwilling to part with their new design.
+Type/Model: |
+Boson |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 1 LT, 1 RT)
+Engine: |
+160 |
+6 |
+6.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+8 |
+.00 |
+(Heat Sink Loc: 1 RA, 1 RT, 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+134 pts Ferro-Fibrous |
+7 |
+7.00 |
+(Armor Crit Loc: 3 LA, 2 LT, 2 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+17 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+L/R Side Torso: |
+10 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+19/19 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+6.00 |
+3 ER Medium Lasers |
+LA |
+15 |
+|
+3 |
+3.00 |
+2 Adv. Tact. Msl. 3s |
+RT |
+4 |
+60 |
+7 |
+6.00 |
+(Ammo Loc: 1 LT, 2 RT)
+2 Adv. Tact. Msl. 3s |
+LT |
+4 |
+|
+4 |
+3.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+2.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 2 CT)
+TOTALS: |
+|
+33 |
+|
+73 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,941,094 C-Bills |
+Battle Value: |
+1,447 |
+Cost per BV: |
+2,723.63 |
+Weapon Value: |
+1,258 / 1,258 (Ratio = .87 / .87) |
+Damage Factors:     |
+SRDmg = 23; MRDmg = 18; LRDmg = 7 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 2 |
+|
+Class: MM,    Point Value: 14 |
+Created with HeavyMetal Pro
+Back

@@ -1,0 +1,227 @@
+SOURCE: http://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/defiance_dfn-5c.htm
+WAYBACK CAPTURE: 20200624171254
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_defiance_dfn_5c_20200624.html
+TITLE: TRO-3070 - Defiance DFN-5C
+
+BattleMech Technical Readout
+Type/Model: |
+Defiance DFN-5C |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+Foundation 240 Endo Steel |
+Power Plant: |
+300 Vlar Light Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallex Heavy Standard |
+Armament:
+2 Defiance Model 6 ER Large Lasers
+1 Defiance Destroyer LB 5-X AC
+2 Guided Technologies 2nd Gen Streak SRM 6s
+1 Sperry Browning Machine Gun
+2 Ramtech 300A ER Small Lasers
+2 Ramtech 1500Z ER Medium Lasers
+Manufacturer:    Defiance Industries of Hesperus II
+Location:    Hesperus II
+Communications System:    Angst 2100-b
+Targeting & Tracking System: Angst Clear View 2A
+Overview:
+During Brandal Gareth's attempt to secede from the Lyran Alliance in 3057, he introduced to the Inner Sphere what he thought would be the next generation of war machinery, the Defiance.
+It was an utter flop.
+A poorly conceived and designed heavy mech, the Defiance had massive firepower but nowhere near the heat sink capacity to use them. Derided as a white elephant, the LAAF stopped ordering the mech almost immediately after the results of its first, disastrous outing against the Jade Falcons.
+Casting for something to do in 3069, Defiance Industries decided that to do nothing about the design was a bit of a waste, and reworked it to make it a viable design.
+Capabilities:
+After they downgraded the ER PPCs to Defiance 6 model large lasers, and the Defiance Disintegrator to a Defiance Destroyer autocannon, and removed the MASC system, enough weight was saved that they could replace the XL engine with a light engine.
+With some spare weight left, they upgraded the SRMs to streak models, and the medium pulse lasers with Ramtech extended range models.
+Some more freezers were added to handle the heat output, and the mech is capable of prolonged combat without overheating.
+Deployment
+The new Defiance has been tentatively placed on the Jade Falcon border for evaluation. Thankfully, most of the initial reports are promising. Defiance Industries thinks it can start full scale production as soon as the LCAF gives the green light.
+Type/Model: |
+Defiance DFN-5C |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 1 HD, 5 LA, 4 RA, 2 LL, 2 RL)
+Engine: |
+300 Light |
+10 |
+14.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Double [28] |
+6 |
+4.00 |
+(Heat Sink Loc: 1 RA, 1 LT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+192 pts Standard |
+0 |
+12.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+28 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+16 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+12 |
+20/20 |
+|
+L/R Leg: |
+16 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+1 LB 5-X AC |
+RT |
+1 |
+20 |
+6 |
+9.00 |
+(Ammo Loc: 1 RT)
+2 Streak SRM 6s |
+LT |
+8 |
+30 |
+6 |
+11.00 |
+(Ammo Loc: 2 RT)
+1 Machine Gun |
+LT |
+0 |
+100 |
+2 |
+1.00 |
+(Ammo Loc: 1 RT)
+2 ER Small Lasers |
+LT |
+4 |
+|
+2 |
+1.00 |
+2 ER Medium Lasers |
+CT |
+10 |
+|
+2 |
+2.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+47 |
+|
+76 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+13,289,500 C-Bills |
+Battle Value: |
+1,314 |
+Cost per BV: |
+10,113.77 |
+Weapon Value: |
+1,944 / 1,761 (Ratio = 1.48 / 1.34) |
+Damage Factors:     |
+SRDmg = 32; MRDmg = 17; LRDmg = 7 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 5/4/1,    Overheat: 3 |
+|
+Class: MH,    Point Value: 13 |
+Created with HeavyMetal Pro
+Back

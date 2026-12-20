@@ -1,0 +1,185 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Light%20Mechs/hatchet_tester_hct-1a.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_light_mechs_hatchet_tester_hct_1a_20260411.html
+TITLE: TRO-3070 - Hatchet Tester HCT-1A
+
+BattleMech Technical Readout
+Type/Model: |
+Hatchet Tester HCT-1A |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+20 tons |
+Chassis: |
+Beetle Standard |
+Power Plant: |
+140 Core Tek Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallex Light Standard |
+Armament:
+3 Photon Vanillium Medium Lasers
+Manufacturer:    Hawkings Consortium
+Location:    Einstein
+Communications System:    Hawk IV
+Targeting & Tracking System: Hawkeye B3
+Overview:
+Back in 3020, a scientist mercenary by the name of B.Banzai was hired by Hanse Davion to design an effective close combat mech.
+After analyzing many possible ways to make a mech better at physical combat, Banzai decided on the titanium core hatchet as the best weapon for a mech.
+The design team needed a test bed for the new weapon, and the result was a light and flimsy light mech named, appropriately enough, Hatchet Tester.
+Hawkings Consortium got the blueprints from Doctor Banzai, and proceeded to manufacture the mech for home guard and militia units.
+Capabilities:
+The Hachet Tester was meant to test the hatchet, and it mounts the prototype on its right arm. Three medium lasers round out the design, meant more to make up the weight than for any real purpose.
+Capable of more than 100 kph, the Hatchet Tester can close in quickly with opponents to deal a swipe from its hatchet.
+In tests with other light mechs, the Hatchet Tester consistently defeated its opponents in close combat, proving once and for all the utility of the hatchet weapon, which eventually led to the Hatchetman.
+Battle History:
+Hatchet Testers were produced in large numbers, and sold to many nobles and militia units throughout the Inner Sphere. The mech is fast gaining popularity as a companion for the Urbanmech, largely from a single battle on Tikonov when two Hatchet Testers and two Urbanmechs managed to fight a medium lance to a standstill.
+Deployment
+Only small time household units and poor militia operate this mech, though it is slowly becoming popular for city defense.
+No house unit currently operates this mech, and even few mercenary units use it, with other designs like the more capable Bee available for slightly higher prices.
+Type/Model: |
+Hatchet Tester HCT-1A |
+Mass: |
+20 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+33 pts Standard |
+0 |
+2.00 |
+Engine: |
+140 |
+6 |
+5.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Single |
+5 |
+.00 |
+(Heat Sink Loc: 1 RT, 2 LL, 2 RL)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+48 pts Standard |
+0 |
+3.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+6 |
+7 |
+|
+Center Torso (Rear): |
+|
+2 |
+|
+L/R Side Torso: |
+5 |
+5/5 |
+|
+L/R Side Torso (Rear): |
+|
+1/1 |
+|
+L/R Arm: |
+3 |
+4/4 |
+|
+L/R Leg: |
+4 |
+5/5 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+3 Medium Lasers |
+LA |
+9 |
+|
+3 |
+3.00 |
+1 Hatchet: |
+RA |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+9 |
+|
+41 |
+20.00 |
+Crits & Tons Left: |
+|
+|
+|
+37 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,569,440 C-Bills |
+Battle Value: |
+467 |
+Cost per BV: |
+3,360.69 |
+Weapon Value: |
+198 / 198 (Ratio = .42 / .42) |
+Damage Factors:     |
+SRDmg = 12; MRDmg = 2; LRDmg = 0 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 1/2 |
+|
+Damage PB/M/L: 2/2/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 5 |
+Created with HeavyMetal Pro
+Back

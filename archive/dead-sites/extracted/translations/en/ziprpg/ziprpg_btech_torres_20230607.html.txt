@@ -1,0 +1,16 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_torres_20230607.html
+Title: BattleTech RPG - torres
+Source URL: https://ziprpg.tripod.com/btech/torres.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (4579 characters)
+Translation date: 2026-12-20
+---
+BATTLETECH's basic box contains only rules for mechs fighting on terrain with natural obstacles. However, many artificial obstacles can take part in a combat, such as buildings, walls and ditches. In addition, we include rules for the use of fixed weapons towers and minefields. Note that these rules are only adaptations of the official rules of Battletech supplements. BATTLECTECH'S basic box includes only rules to fight mechs on terrains with natural barriers. They can occupy one or more hexagons and have a higher elevation level. A building of 2 points has the same height as a level of one, for example.
+
+When all the points are removed the building will be destroyed and the hexagon becomes a difficult terrain due to the remaining debris. A hexagonal occupied by a building can be occupies by a non-heavy one. To cross the hexaagon the mechanic must therefore destroy the building. It has a mechanically-controlled -4 helicopter. It is used to protect buildings from attack by mechanicals, which can only be used with the same levels of mechanical mechanical equipment (MOSOSOS EOSOS FOSOS, etc.).
+
+Each time the mech crosses a hexagon mined role 2d6. If the result is equal to or greater than 7, the mech will suffer 6 damage points (use the kick location table). Mined fields can carry out endless attacks until they are "clean". To clear a mine field it is necessary to attack the target hexagons and get 20 or more damage points. The mech has a -4 reducer to hit but can only use ballistic weapons (tankers, missiles, machine guns and fire-throwers) to clear mine fields. The location of the fixed minefield will not be known by the attacking force until one of them is hit.
+
+Just like mechs react to movement by spinning their torso, towers also react to motion, only at 360 degrees radius. Every time a tower is hit use the following damage location chart: in 2d6 ∙ Effect: ∙ 2 ∙ Critical Shot: Destroyed weapons ∙ 3 ∙ 4 ∙ 5 ∙ 8 ∙ 6 ∙ Base ∙ 9-10 ∙ 11 ∙ Tower and tower ∙ Armoured weapon ∙ 12 ∙ Crew dead ∙ Fixed towers ∙ Lightweight: 1 AC/5 ∙ 20 ∙ 24 ∙ 24/7  Base   Used for defense against light weapons  1 PPC  40  20  / 40

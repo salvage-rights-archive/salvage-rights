@@ -1,0 +1,537 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/frenzy.html
+WAYBACK CAPTURE: 20260411072112
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_frenzy_20260411.html
+TITLE: TRO-3070 - Frenzy (Base)
+
+BattleMech Technical Readout
+Type/Model: |
+Frenzy (Base) |
+Tech: |
+Clan / 3070 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Kallon Type XIII ES Endo Steel |
+Power Plant: |
+260 VOX Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Kallon Improved Fiber Ferro-Fibrous |
+Armament:
+None
+Manufacturer:    Trellshire Heavy Industries
+Location:    Twycross
+Communications System:    Garret T10B
+Targeting & Tracking System: Garret 500SCT
+Overview:
+Since they took Twycross, the Diamond Sharks have been making inroads into the Inner Sphere arms market, supplying munitions, weapons, and equipment to all buyers on the clan Occupation Zone border. With a huge increase in their revenues, the Diamond Sharks plowed most of the profits back into their industrial base, attaining a manufacturing and construction powerhouse unrivalled by the other clans.
+As part of a contract to supply equipment to the battling home clans, the Diamond Sharks came across mention of the Defiler, Ebon Boa, Death Mamba, and Burning Crane standard engine omnimech series, and were much intrigued.
+Then, the Sharks heard from their merchants that many of their buyers in the Inner Sphere were ever on the lookout for cheap omnimechs that did not tear too big a hole in their pockets, but were still highly effective on the field. Their own prior experience with the Hauptmann, which was fielded by Archer's Avengers during the Trial of Possession for Twycross, also played a big part in their decision.
+The Diamond Sharks did not need any more prompting. The Frenzy broke all records as the design was rushed from concept to completion in under three months.
+Capabilities:
+Like all its brethren in the standard engine omnimech category, the Frenzy is not as fast as contemporary clan heavy omnimech designs like the Crossbow, Cauldron Born, and the Hellbringer.
+What it does have, is a substantial amount of pod space, and incredible endurance that rivals mechs that are often much heavier, granted by the maximum armor coverage on the mech chassis. Meant to be a battle line design for garrison clusters in clan and mercenary units, the Frenzy was eventually so highly regarded by clan commanders that they would use it in elite clusters.
+In an interesting development, the Diamond Sharks made sure that the Frenzy could also accept Inner Sphere weapon and equipment packages instead of the clan weapons available through the sales department(their merchants), as well as almost any type of weapons mix from either technological base.
+In fact, several Lyran mercenary units had been spotted mounting MRMs, RACs and heavy gauss rifles on their Frenzies. Many clansmen initially scoffed at the inferior Inner Sphere technology, but they quickly changed their minds when several units started using C3 systems on their purchased Frenzies.
+The most common configuration employs a mixed loadout. Designed for general combat, it is a multi-purpose loadout with no particular niche.
+The Alpha variant is a devilish fire support vehicle, capable of raining down 60 long range missiles for two whole minutes. Noted tactics demand accompanying Narc-capable spotters to enhance its LRM and SRM accuracy. Inner Sphere units have matched their few Frenzy As with units carrying the iNarc system for a truly fearsome combination.
+The Beta configuration packs a single large bore autocannon and some heavy lasers, which promise to tear apart anybody who tries to close in. Two ER large lasers offer some token ranged firepower.
+The Gamma configuration employs no less than 3 large pulse lasers tied into a targeting computer to savage its foes. With such a loadout, the ECM probe seemed superfluous to many, though it soon became clear that the probe could be replaced by a C3 unit. Some warriors in the other clans, especially the Falcons and Wolves, have accused the Diamond Sharks of allowing the Frenzy to be outfitted with C3 modules. A Frenzy C once managed to destroy three heavy clan omnimechs using a fast moving VTOL as a C3 spotter and having a C3 Master Hauptmann covering the rear.
+Deployment
+Since its inception, Clan Diamond Shark has been selling the Frenzy in a... well, frenzy. Orders are pouring in from both invading clan and Inner Sphere units alike. The Sharks place sale priorities as their own needs first, next affiliated Warden clans in the Inner Sphere, then mercenary units, and finally everybody else on a first come first serve basis.
+Almost a hundred units have been shipped out from the Trellshire Heavy Industries plant on Twycross, and there is every indication that the Frenzy will continue to be well received.
+Type/Model: |
+Frenzy (Base) |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 2 LA, 2 RA, 1 CT, 1 LL, 1 RL)
+Engine: |
+260 |
+6 |
+13.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 HD, 2 LT, 2 RT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+32 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+TOTALS: |
+|
+0 |
+|
+45 |
+34.00 |
+Crits & Tons Left: |
+|
+|
+|
+33 |
+31.00 |
+Calculated Factors: |
+Total Cost: |
+6,179,389 C-Bills |
+Battle Value: |
+772 |
+Cost per BV: |
+8,004.39 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 1; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 1/-/-,    Overheat: 0 |
+|
+Class: MH,    Point Value: 8 |
+|
+Specials: omni |
+Primary Configuration
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+11 Double [22] |
+2 |
+1.00 |
+(Heat Sink Loc: 1 RA)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LRM 15 |
+RA |
+5 |
+16 |
+4 |
+5.50 |
+(Ammo Loc: 2 RA)
+1 ER PPC |
+RT |
+15 |
+|
+2 |
+6.00 |
+3 ER Medium Lasers |
+RT |
+15 |
+|
+3 |
+3.00 |
+1 Gauss Rifle |
+LT |
+1 |
+24 |
+9 |
+15.00 |
+(Ammo Loc: 3 LT)
+1 ER Small Laser |
+CT |
+2 |
+|
+1 |
+.50 |
+TOTALS: |
+|
+38 |
+|
+66 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+12 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+8,762,153 C-Bills |
+Battle Value: |
+1,873 |
+Cost per BV: |
+4,678.14 |
+Weapon Value: |
+2,683 / 2,683 (Ratio = 1.43 / 1.43) |
+Damage Factors:     |
+SRDmg = 33; MRDmg = 24; LRDmg = 17 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 5/4/2,    Overheat: 2 |
+|
+Class: MH,    Point Value: 19 |
+|
+Specials: omni |
+Configuration A
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+11 Double [22] |
+2 |
+1.00 |
+(Heat Sink Loc: 1 RT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LRM 15 |
+RA |
+5 |
+64 |
+10 |
+11.50 |
+(Ammo Loc: 2 LA, 2 RA, 2 LT, 2 RT)
+2 SRM 4s |
+RA |
+6 |
+50 |
+4 |
+4.00 |
+(Ammo Loc: 1 LT, 1 RT)
+1 LRM 15 |
+LA |
+5 |
+|
+2 |
+3.50 |
+2 SRM 4s |
+LA |
+6 |
+|
+2 |
+2.00 |
+1 LRM 15 |
+RT |
+5 |
+|
+2 |
+3.50 |
+1 SRM 4 |
+RT |
+3 |
+|
+1 |
+1.00 |
+1 LRM 15 |
+LT |
+5 |
+|
+2 |
+3.50 |
+1 SRM 4 |
+LT |
+3 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+38 |
+|
+71 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+7 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,396,889 C-Bills |
+Battle Value: |
+1,591 |
+Cost per BV: |
+5,906.28 |
+Weapon Value: |
+2,295 / 2,295 (Ratio = 1.44 / 1.44) |
+Damage Factors:     |
+SRDmg = 38; MRDmg = 27; LRDmg = 16 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 5/4/2,    Overheat: 3 |
+|
+Class: MH,    Point Value: 16 |
+|
+Specials: omni, if |
+Configuration B
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+15 Double [30] |
+10 |
+5.00 |
+(Heat Sink Loc: 3 LT, 2 RT)
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Ultra AC/20 |
+RA |
+7 |
+15 |
+11 |
+15.00 |
+(Ammo Loc: 3 RT)
+2 ER Large Lasers |
+LA |
+24 |
+|
+2 |
+8.00 |
+1 Heavy Medium Laser |
+RT |
+7 |
+|
+2 |
+1.00 |
+1 Heavy Medium Laser |
+LT |
+7 |
+|
+2 |
+1.00 |
+1 ECM Suite |
+CT |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+52 |
+|
+69 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,073,282 C-Bills |
+Battle Value: |
+1,652 |
+Cost per BV: |
+5,492.3 |
+Weapon Value: |
+2,064 / 2,064 (Ratio = 1.25 / 1.25) |
+Damage Factors:     |
+SRDmg = 35; MRDmg = 20; LRDmg = 9 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 5/4/1,    Overheat: 3 |
+|
+Class: MH,    Point Value: 17 |
+|
+Specials: omni, ecm |
+Configuration C
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+16 Double [32] |
+12 |
+6.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 3 LT, 1 RT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+6.00 |
+1 Large Pulse Laser |
+LA |
+10 |
+|
+2 |
+6.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 Large Pulse Laser |
+RT |
+10 |
+|
+2 |
+6.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 Active Probe |
+CT |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+4 |
+4.00 |
+TOTALS: |
+|
+40 |
+|
+70 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+8,161,451 C-Bills |
+Battle Value: |
+1,920 |
+Cost per BV: |
+4,250.76 |
+Weapon Value: |
+3,870 / 3,870 (Ratio = 2.02 / 2.02) |
+Damage Factors:     |
+SRDmg = 36; MRDmg = 31; LRDmg = 22 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 5/4/3,    Overheat: 1 |
+|
+Class: MH,    Point Value: 19 |
+|
+Specials: omni, prb |
+Back

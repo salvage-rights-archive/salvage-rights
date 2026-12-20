@@ -1,0 +1,201 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Assault%20Mechs/racnarok_rac-5n.htm
+WAYBACK CAPTURE: 20260411072121
+FILE: pages/kdbx2/kdbx2_armory_tro3070_assault_mechs_racnarok_rac_5n_20260411.html
+TITLE: TRO-3070 - Racnarok RAC-5N
+
+BattleMech Technical Readout
+Type/Model: |
+Racnarok RAC-5N |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Crucis H Endo Steel |
+Power Plant: |
+300 Vlar Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallex Heavy Standard |
+Armament:
+4 Mydron Tornado Rotary AC/5s
+Manufacturer:    Kallon Industries
+Location:    Talon
+Communications System:    Dalban Micronics
+Targeting & Tracking System: Matabushi Sentry
+Overview:
+The Federated Sun's obsession with rotary autocannons threatens to spill over in their new Racnarok assault mech, produced by Kallon Industries.
+Basically a walking RAC/5 platform, the Racnarok can tear apart any mech at medium to close range.
+Capabilities:
+Armed with no less than 4 Mydron Tornado rotary autocannons, the Racnarok can throw out an unprecedented volume of fire, with very little overheating. However, there isn't enough ammunition to fire the autocannons at full rates for two minutes, so pilots are ofte advised to conserve their ammunition.
+Heavily armored and with the torso ammunition protected by CASE, the Racnarok can also withstand staggering amounts of damage.
+Moderately priced due to the use of a standard engine, the Racnarok promises to be a mainstay of the AFFS in years to come.
+Variants:
+One variant replaces the 4 RAC/5s with 5 RAC/2s. While not as heat efficient as the original, it does have a longer range profile.
+Deployment
+Racnaroks have been sent to all AFFS regiments, including militia units. Garrison units love the mech for its toughness and damage potential.
+Type/Model: |
+Racnarok RAC-5N |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Endo Steel |
+14 |
+5.00 |
+(Endo Steel Loc: 1 HD, 3 LA, 2 RA, 2 LT, 2 CT, 2 LL, 2 RL)
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+304 pts Standard |
+0 |
+19.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+46 |
+|
+Center Torso (Rear): |
+|
+15 |
+|
+L/R Side Torso: |
+21 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+41/41 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Rotary AC/5 |
+RA |
+1 |
+160 |
+14 |
+18.00 |
+(Ammo Loc: 3 LT, 5 RT)
+1 Rotary AC/5 |
+LA |
+1 |
+|
+6 |
+10.00 |
+1 Rotary AC/5 |
+RT |
+1 |
+|
+6 |
+10.00 |
+1 Rotary AC/5 |
+LT |
+1 |
+|
+6 |
+10.00 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+24 |
+|
+77 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,736,000 C-Bills |
+Battle Value: |
+2,300 |
+Cost per BV: |
+4,667.83 |
+Weapon Value: |
+3,891 / 3,891 (Ratio = 1.69 / 1.69) |
+Damage Factors:     |
+SRDmg = 69; MRDmg = 44; LRDmg = 5 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 8/8 |
+|
+Damage PB/M/L: 10/8/-,    Overheat: 0 |
+|
+Class: MA,    Point Value: 23 |
+Created with HeavyMetal Pro
+Back

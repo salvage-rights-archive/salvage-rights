@@ -1,0 +1,801 @@
+SOURCE: http://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/garnet_gnt-1.html
+WAYBACK CAPTURE: 20130303075413
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_garnet_gnt_1_20130303.html
+TITLE: TRO-3070 - Garnet GNT-1(Base)
+
+Close Ad
+BattleMech Technical Readout
+Type/Model: |
+Garnet GNT-1(Base) |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+Geo Core HS Endo Steel |
+Power Plant: |
+300 Powercore Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Defender Standard Mesh Standard |
+Armament:
+None
+Manufacturer:    Wolverine Claw Works
+Location:    Minnesota
+Communications System:    Combat Comm 634D
+Targeting & Tracking System: Spotsight 200X
+Overview:
+The heavy mech of choice for many ROMAF mechwarriors, the Garnet represents the epitome of ROMAF combat doctrine and flexibility. Able to accept a wide variety of weapons and equipment, the Garnet has emerged as the foundation of ROMAF's eventual victory over the Sewshan Empire.
+However, it took quite a lot of persuasion before ROMAF's High Command could accept the need for a heavy omnimech in the first place. Most traditional thinking tended towards heavy mech designs with varied loadouts, capable of handling any combat situation. Mechs like the Warhammer and the Crusader were epitomes of this concept, able to fight effectively against a variety of opposition regardless of the situation. There was no real reason, they thought, to use omnitechnology on a heavy mech.
+It took some of the most desperate battles within the Sewshan empire to change their minds. Mechs like the Warhammer and the Crusader were exposed for their lack of specialization in many situations, and the ROMAF forces suffered heavy losses.
+The Garnet soon solved the problem.
+Capabilities:
+Produced around a Geo Core endo steel chassis, the Garnet can mount a great deal of weapons packages. The targeting system had difficulty interfacing with the various loadouts in the beginning, a problem that was only solved just before the turn of the century.
+The various loadouts for the Garnet were practically copies of other heavy mechs, which was a great help to warriors adjusting to the new omnimech.
+The most common configuration of the Garnet is almost a straight copy of the popular Marauder loadout. With two ER PPCs, two ER medium lasers, and an ultra class autocannon, the mech can tear most opponents apart at range.
+The next variant copies the Archer as a fire support vehicle, with two large LRM racks.
+Beta is unusual in that it was developed as a close assault unit, and as a city fighter. Jump jets and pulse lasers, along with deadly efficient streak launchers allow this mech to fight in close with impunity.
+Gamma uses a gauss rifle, along with SRM packs and some medium lasers. Delta has a ultra heavy class autocannon along with two ER large lasers for all round attack capability. Epsilon is an artillery unit, meant to provide artillery support in a pinch. Iota is a Warhammer clone
+Battle History:
+Garnets have served the ROMAF well for more than a hundred years. However, the battle in which the Garnet made its name as a mech to be feared came in 2974.
+Garnets were by then a known quantity to the Sewshan, but then ROMAF designers managed to develop the Arrow IV pod for omnimechs.
+A battalion of Garnets were locked in fierce combat with two entire Sewshan armor regiments, neither side conceding an inch in the relentless assault. Just then, a supply of Arrow IV missile launchers arrived. Desperate to break the deadlock, the ROMAF commander pulled two lances of Garnets and fitted them with the artillery launchers.
+Within a minute of the artillery barrage, the Sewshan found their forward positions being smashed by the Arrow IV missiles. Forced to adopt a more open formation to avoid the missiles, the Sewshan were eventually crushed by the Garnets when their lack of concentrated force proved fatal.
+Notable 'Mechs & MechWarriors:
+Star Colonel Marcel Hallis
+A descendent of Franklin Hallis, Marcel feels a driving need to live up to the deeds of his famous ancestor.
+His Garnet 'Valiant' is more than a hundred years old, and still in fine working condition. Marcel hopes to one day show the clans what a Hallis can do with a mech.
+Deployment
+Garnets account for more than 80% of ROMAF's heavy mech complement, with the other 20% being expensive specialist designs like the Exterminator.
+Clan Wolverine also uses the Garnet extensively. Noises have been made about procuring more clan tech to outfit their Garnets.
+Type/Model: |
+Garnet GNT-1(Base) |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+224 pts Standard |
+0 |
+14.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+33 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+16 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+12 |
+23/23 |
+|
+L/R Leg: |
+16 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+TOTALS: |
+|
+0 |
+|
+45 |
+45.00 |
+Crits & Tons Left: |
+|
+|
+|
+33 |
+30.00 |
+Calculated Factors: |
+Total Cost: |
+7,369,688 C-Bills |
+Battle Value: |
+833 |
+Cost per BV: |
+8,847.16 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 2; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 2/-/-,    Overheat: 0 |
+|
+Class: MH,    Point Value: 8 |
+|
+Specials: omni |
+Primary Configuration
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+15 Double [30] |
+9 |
+5.00 |
+(Heat Sink Loc: 2 LT, 1 RT)
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER PPC |
+LA |
+15 |
+|
+3 |
+7.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 Ultra AC/5 |
+RT |
+1 |
+40 |
+7 |
+11.00 |
+(Ammo Loc: 2 RT)
+TOTALS: |
+|
+42 |
+|
+65 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+13 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,505,781 C-Bills |
+Battle Value: |
+1,382 |
+Cost per BV: |
+6,878.28 |
+Weapon Value: |
+1,960 / 1,960 (Ratio = 1.42 / 1.42) |
+Damage Factors:     |
+SRDmg = 24; MRDmg = 18; LRDmg = 10 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 4/3/2,    Overheat: 1 |
+|
+Class: MH,    Point Value: 14 |
+|
+Specials: omni |
+Configuration A
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Medium Lasers |
+RA |
+10 |
+|
+2 |
+2.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 LRM 20 |
+RT |
+6 |
+24 |
+9 |
+14.00 |
+(Ammo Loc: 4 RT)
+1 LRM 20 |
+LT |
+6 |
+|
+5 |
+10.00 |
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+1 ER Medium Laser |
+CT(R) |
+5 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+39 |
+|
+66 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+12 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,734,921 C-Bills |
+Battle Value: |
+1,461 |
+Cost per BV: |
+6,663.19 |
+Weapon Value: |
+1,947 / 1,947 (Ratio = 1.33 / 1.33) |
+Damage Factors:     |
+SRDmg = 19; MRDmg = 19; LRDmg = 11 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 4/4/2,    Overheat: 1 |
+|
+Class: MH,    Point Value: 15 |
+|
+Specials: omni, if |
+Configuration B
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+7.00 |
+1 Large Pulse Laser |
+LA |
+10 |
+|
+2 |
+7.00 |
+2 Streak SRM 6s |
+RT |
+8 |
+30 |
+6 |
+11.00 |
+(Ammo Loc: 2 RT)
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 2 LT, 2 RT)
+TOTALS: |
+|
+33 |
+|
+60 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+18 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,596,562 C-Bills |
+Battle Value: |
+1,435 |
+Cost per BV: |
+6,687.5 |
+Weapon Value: |
+1,784 / 1,546 (Ratio = 1.24 / 1.08) |
+Damage Factors:     |
+SRDmg = 31; MRDmg = 8; LRDmg = 0 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 5/4/-,    Overheat: 1 |
+|
+Class: MH,    Point Value: 14 |
+|
+Specials: omni |
+Configuration C
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+24 |
+10 |
+18.00 |
+(Ammo Loc: 3 RT)
+3 ER Medium Lasers |
+LA |
+15 |
+|
+3 |
+3.00 |
+2 SRM 6s |
+LT |
+8 |
+30 |
+6 |
+8.00 |
+(Ammo Loc: 2 LT)
+1 ER Small Laser |
+CT |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+26 |
+|
+64 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+14 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,262,969 C-Bills |
+Battle Value: |
+1,582 |
+Cost per BV: |
+5,855.23 |
+Weapon Value: |
+2,395 / 2,395 (Ratio = 1.51 / 1.51) |
+Damage Factors:     |
+SRDmg = 36; MRDmg = 18; LRDmg = 7 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 6/5/2,    Overheat: 0 |
+|
+Class: MH,    Point Value: 16 |
+|
+Specials: omni |
+Configuration D
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+13 Double [26] |
+3 |
+3.00 |
+(Heat Sink Loc: 1 LT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+1 Ultra AC/20 |
+RT |
+8 |
+15 |
+13 |
+18.00 |
+(Ammo Loc: 3 LT)
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+42 |
+|
+67 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+11 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,573,046 C-Bills |
+Battle Value: |
+1,367 |
+Cost per BV: |
+7,002.96 |
+Weapon Value: |
+1,485 / 1,485 (Ratio = 1.09 / 1.09) |
+Damage Factors:     |
+SRDmg = 27; MRDmg = 13; LRDmg = 5 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 2 |
+|
+Class: MH,    Point Value: 14 |
+|
+Specials: omni |
+Configuration E
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+1 Arrow IV System |
+RT |
+10 |
+15 |
+18 |
+18.00 |
+(Ammo Loc: 3 LT)
+2 ER Medium Lasers |
+LT |
+10 |
+|
+2 |
+2.00 |
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+1 Streak SRM 4 |
+LT |
+3 |
+25 |
+2 |
+4.00 |
+(Ammo Loc: 1 LT)
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+37 |
+|
+71 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+7 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,656,171 C-Bills |
+Battle Value: |
+1,279 |
+Cost per BV: |
+7,549.78 |
+Weapon Value: |
+1,864 / 1,786 (Ratio = 1.46 / 1.40) |
+Damage Factors:     |
+SRDmg = 26; MRDmg = 18; LRDmg = 14 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 4/3/2,    Overheat: 1 |
+|
+Class: MH,    Point Value: 13 |
+|
+Specials: omni, artA |
+Configuration F
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+17 Double [34] |
+15 |
+7.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 2 LT, 1 RT)
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 ER PPC |
+LA |
+15 |
+|
+3 |
+7.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 Small Pulse Laser |
+RT |
+2 |
+|
+1 |
+1.00 |
+1 Machine Gun |
+RT |
+0 |
+100 |
+2 |
+1.00 |
+(Ammo Loc: 1 RT)
+1 Streak SRM 6 |
+RT |
+4 |
+15 |
+3 |
+5.50 |
+(Ammo Loc: 1 RT)
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 Small Pulse Laser |
+LT |
+2 |
+|
+1 |
+1.00 |
+1 Machine Gun |
+LT |
+0 |
+|
+1 |
+.50 |
+TOTALS: |
+|
+48 |
+|
+72 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,528,750 C-Bills |
+Battle Value: |
+1,398 |
+Cost per BV: |
+6,815.99 |
+Weapon Value: |
+2,133 / 2,013 (Ratio = 1.53 / 1.44) |
+Damage Factors:     |
+SRDmg = 31; MRDmg = 16; LRDmg = 8 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 5/3/1,    Overheat: 2 |
+|
+Class: MH,    Point Value: 14 |
+|
+Specials: omni |
+Back

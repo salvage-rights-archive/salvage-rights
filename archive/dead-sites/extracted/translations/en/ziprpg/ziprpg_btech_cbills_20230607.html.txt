@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_cbills_20230607.html
+Title: BattleTech RPG - cbills
+Source URL: https://ziprpg.tripod.com/btech/cbills.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (979 characters)
+Translation date: 2026-12-20
+---
+The following calculations were made using the rules found in the Battletech Compendium, and can be used to help balance scenarios: Basic Book: Archer: 6,315.453 Warhammer: 6,021.003 Griffin: 4,907.662 Thunderbolt: 5,351.555 Wasp: 5,632.720 Wolverine: 4,778.237 Phoenix Hawk: 4,029.695 Rifleman: 4,816.720 Locust: 1,816.820 Crusader: 5,623.805 Stinger: 1,601.520 Marauder: 6,650.875 Shadow Hawk: 8,410.937 Battlemaster: 8,410.038 Meuspecies: Tiger: 6,779.500 King Tiger: 10,664.000 APC: 5,760.6 Gladiator: 10,760.7 Gladiators: 1,858.

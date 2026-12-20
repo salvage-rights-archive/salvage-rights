@@ -1,0 +1,193 @@
+SOURCE: http://kdbx2.tripod.com/Armory/TRO-3070/Light%20Mechs/bee_b-01.htm
+WAYBACK CAPTURE: 20200624130901
+FILE: pages/kdbx2/kdbx2_armory_tro3070_light_mechs_bee_b_01_20200624.html
+TITLE: TRO-3070 - Bee B-01
+
+BattleMech Technical Readout
+Type/Model: |
+Bee B-01 |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+20 tons |
+Chassis: |
+BLKWL-20A Endo Steel |
+Power Plant: |
+180 VOX Fusion |
+Walking Speed: |
+97.2 km/h |
+Maximum Speed: |
+151.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Valiant Lamellor Advanced Ferro-Fibrous |
+Armament:
+1 Diverse Optics Type ER Medium Laser
+1 Holly-5 LRM 5
+Manufacturer:    Blackwell Heavy Industries
+Location:    Outreach / WD (BHI)
+Communications System:    Dalban Micronics
+Targeting & Tracking System: Dalban HiRez II
+Overview:
+Due to a recent clamour from mercenaries in need of new light mechs with advanced technology, Blackwell Industries on Outreach designed the Bee to boost profits.
+The cheap Bee was designed as a harasser and an 'expendable' mech to draw out ambushing forces. Needless to say, merc pilots assigned such mechs are often less than happy at their assignments, but the capabilities of the mech actually tried to give such pilots the best possible chance of extracting themselves and the Bee from such circumstances.
+Capabilities:
+The Bee can move at 140 kph without using an extralight engine, or the risky MASC system, speed a neccessity for light mechs in the present age of ever more deadly weapons capable of destroying light mechs with a single hit.
+With 3 tons of Valiant Lamellor Advanced ferro-fibrous armour, the Bee is well protected for its size. Able to take a medium laser shot anywhere except for its rear, the armor coverage has been adjusted to reflect the fact that ambushing forces often deploy short to medium range weapons. Of course, no 20 ton mech has been designed that could withstand a hit from an AC/20. The rear armour is thick enough to absorb some SRM fire, obviously with infantry in mind.
+The standard weapons loadout is a Holly LRM-5 rack backed up by a Diverse Optics ER medium laser. Engagement tactics are for the Bee to fight at medium to long range, taking advantage of its speed and weapons range to 'buzz' around the enemy.
+Blackwell Industries, recognizing the propensity for mercs to customize their machines, has used a semi modular weapons system for the Bee, similar to the Mercury. While not as flexible as a true Omni, the Bee has gone down well with mercs due to its easily adaptable loadout.
+Battle History:
+Recently, Mechwarrior Decks of the merc outfit Ballack's Bashers on Liao employ was on a combat patrol deep into enemy territory on Caph when he was ambushed by two Wasps. His armor barely holding under the first savage assault, he managed to tear away from the enemy mechs, using the Bee's ER medium laser to snipe at his opponents, and constantly hitting the ground with his LRMs. This led the Wasps into thinking that his LRM system was spoilt, and they went in hot pursuit of his mech into a dense forest, confident that their jumpjets and the trees would give them an edge, only to have their legs cut out by Thunder munitions laid down earlier.
+Variants:
+Numerous variants have been seen, ranging from models with a full laser loadout to ones equipped with a TAG and active probe in place of the normal weaponry.
+Notable 'Mechs & MechWarriors:
+Mechwarrior Decker 'Decks' Henderson
+Initially opposed to the Bee assigned to him after his Mongoose was destroyed, Decks has since grown fond of his quick and versatile Bee, which he has named 'Buzz'. He has even painted it yellow and black, which puts off many opponents.
+Deployment
+Bees have been spotted throughout the Chaos March, leading fast recon missions into suspected ambush areas. Recently, equipped with Thunder LRM munitions developed by House Liao, the Bee has also begun to earn a reputation as a excellent mech for counter ambushes.
+Type/Model: |
+Bee B-01 |
+Mass: |
+20 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+33 pts Endo Steel |
+14 |
+1.00 |
+(Endo Steel Loc: 4 LA, 3 RA, 3 LT, 3 RT, 1 CT)
+Engine: |
+180 |
+6 |
+7.00 |
+Walking MP: |
+9 |
+|
+|
+Running MP: |
+14 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Single |
+3 |
+.00 |
+(Heat Sink Loc: 3 LT)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+54 pts Ferro-Fibrous |
+14 |
+3.00 |
+(Armor Crit Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+5 |
+|
+Center Torso: |
+6 |
+9 |
+|
+Center Torso (Rear): |
+|
+2 |
+|
+L/R Side Torso: |
+5 |
+5/5 |
+|
+L/R Side Torso (Rear): |
+|
+2/2 |
+|
+L/R Arm: |
+3 |
+5/5 |
+|
+L/R Leg: |
+4 |
+7/7 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 LRM 5 |
+LT |
+2 |
+24 |
+2 |
+3.00 |
+(Ammo Loc: 1 LT)
+TOTALS: |
+|
+7 |
+|
+65 |
+20.00 |
+Crits & Tons Left: |
+|
+|
+|
+13 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,710,240 C-Bills |
+Battle Value: |
+465 |
+Cost per BV: |
+3,677.94 |
+Weapon Value: |
+161 / 161 (Ratio = .35 / .35) |
+Damage Factors:     |
+SRDmg = 5; MRDmg = 4; LRDmg = 1 |
+BattleForce2: |
+MP: 9,    Armor/Structure: 1/2 |
+|
+Damage PB/M/L: 1/1/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 5 |
+|
+Specials: if |
+Created with HeavyMetal Pro Back

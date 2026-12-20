@@ -1,0 +1,230 @@
+SOURCE: https://kdbx2.tripod.com/Armory/Drones/Bruiser.htm
+WAYBACK CAPTURE: 20260411072115
+FILE: pages/kdbx2/kdbx2_armory_drones_bruiser_20260411.html
+TITLE: Bruiser
+
+Bruiser ADR-1 Assault Drone (Prime)
+Mass: 80 tons
+ADR-1 Bruiser (Prime)
+Chassis: Unknown
+Power Plant: Unknown 240 Compact
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+1 PPC
+1 Large Laser
+1 Autocannon/20
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+ADR-1 Bruiser
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 4
+Engine: 240 Compact 17.5
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks: 13 3
+Gyro: - Compact 4.5
+Cockpit: - Command Console 6
+Armor Factor: 240 15
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 25 37
+Center Torso(rear) 12
+R/L Torso 17 25
+R/L Torso(rear) 7
+R/L Arm 13 26
+R/L Leg 17 33
+Weapons and Ammo Location Critical Tonnage
+[Pod] Autocannon/20 Ammo LA 1 1
+[Pod] PPC LA 3 7
+[Pod] Autocannon/20 Ammo LT 1 1
+[Pod] Large Laser LT 2 5
+[Pod] Autocannon/20 Ammo RT 1 1
+[Pod] Autocannon/20 RA 10 14
+[Pod] Autocannon/20 Ammo CT 1 1
+ADR-1 Bruiser (Alpha)
+Chassis: Unknown
+Power Plant: Unknown 240 Compact
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+5 Large Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+ADR-1 Bruiser
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 4
+Engine: 240 Compact 17.5
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks: 18 8
+Gyro: - Compact 4.5
+Cockpit: - Command Console 6
+Armor Factor: 240 15
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 25 37
+Center Torso(rear) 12
+R/L Torso 17 25
+R/L Torso(rear) 7
+R/L Arm 13 26
+R/L Leg 17 33
+Weapons and Ammo Location Critical Tonnage
+[Pod] Large Laser LA 2 5
+[Pod] Large Laser LT 2 5
+[Pod] Large Laser RT 2 5
+[Pod] Large Laser RA 2 5
+[Pod] Large Laser CT 2 5
+ADR-1 Bruiser (Beta)
+Chassis: Unknown
+Power Plant: Unknown 240 Compact
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+3 LRM 20s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+ADR-1 Bruiser
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 4
+Engine: 240 Compact 17.5
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks: 10 0
+Gyro: - Compact 4.5
+Cockpit: - Command Console 6
+Armor Factor: 240 15
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 25 37
+Center Torso(rear) 12
+R/L Torso 17 25
+R/L Torso(rear) 7
+R/L Arm 13 26
+R/L Leg 17 33
+Weapons and Ammo Location Critical Tonnage
+[Pod] LRM 20 LT 5 10
+[Pod] LRM 20 Ammo LT 1 1
+[Pod] LRM 20 RT 5 10
+[Pod] LRM 20 Ammo RT 1 1
+[Pod] LRM 20 CT 5 10
+[Pod] LRM 20 Ammo CT 1 1
+ADR-1 Bruiser (Gamma)
+Chassis: Unknown
+Power Plant: Unknown 240 Compact
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+2 Gauss Rifles
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+ADR-1 Bruiser
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 4
+Engine: 240 Compact 17.5
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks: 10 0
+Gyro: - Compact 4.5
+Cockpit: - Command Console 6
+Armor Factor: 240 15
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 25 37
+Center Torso(rear) 12
+R/L Torso 17 25
+R/L Torso(rear) 7
+R/L Arm 13 26
+R/L Leg 17 33
+Weapons and Ammo Location Critical Tonnage
+[Pod] Gauss Rifle LT 7 15
+[Pod] Gauss Rifle Ammo LT 1 1
+[Pod] Gauss Rifle RT 7 15
+[Pod] Gauss Rifle Ammo RT 1 1
+[Pod] Gauss Rifle Ammo CT 1 1
+ADR-1 Bruiser (Delta)
+Chassis: Unknown
+Power Plant: Unknown 240 Compact
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: Unknown
+Jump Capacity: 90 meters
+Armor: Unknown
+Armament:
+8 SRM 6s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+ADR-1 Bruiser
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 4
+Engine: 240 Compact 17.5
+Walking MP: 3
+Running MP: 5
+Jumping MP: 3
+Heat Sinks: 10 0
+Gyro: - Compact 4.5
+Cockpit: - Command Console 6
+Armor Factor: 240 15
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 25 37
+Center Torso(rear) 12
+R/L Torso 17 25
+R/L Torso(rear) 7
+R/L Arm 13 26
+R/L Leg 17 33
+Weapons and Ammo Location Critical Tonnage
+[Pod] SRM 6 LA 2 3
+[Pod] SRM 6 LA 2 3
+[Pod] SRM 6 Ammo LA 1 1
+[Pod] SRM 6 LT 2 3
+[Pod] SRM 6 LT 2 3
+[Pod] SRM 6 Ammo LT 2 2
+Jump Jet LL 1 1
+Jump Jet RL 1 1
+[Pod] SRM 6 RT 2 3
+[Pod] SRM 6 RT 2 3
+[Pod] SRM 6 Ammo RT 2 2
+[Pod] SRM 6 RA 2 3
+[Pod] SRM 6 RA 2 3
+[Pod] SRM 6 Ammo RA 1 1
+Jump Jet CT 1 1
+Note: Equipped with Command Console for infiltration purposes. Also carries
+additional Spidercrab drones for surveillance and anti-personnel use.
+Back to Drone Mechs

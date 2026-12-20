@@ -1,0 +1,213 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/haig_hai-2g.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_haig_hai_2g_20260411.html
+TITLE: TRO-3070 - Haig HAI-2G
+
+BattleMech Technical Readout
+Type/Model: |
+Haig HAI-2G |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Stratesteel VI Endo Steel |
+Power Plant: |
+280 GM XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+7 Lexington Lifters II Standard Jump Jets |
+Jump Capacity: |
+210 meters |
+Armor Type: |
+ProtecTech Special Standard |
+Armament:
+2 Defiance Model XII ER Medium Lasers
+2 Kallon Sure-Shot C3-MU C³ Master Computers
+Manufacturer:    Mountain Wolf BattleMechs
+Location:    Vendrell
+Communications System:    TharHes Muse 54-58K
+Targeting & Tracking System: RCA Instatrac Mark XII
+Overview:
+In the waning years of the civil war, LAAF commanders demanded a command vehicle that was capable of coordinating the attacks of an entire company with the C3 system much like the Combine's own Tai-Sho design.
+However, the particular nature of these commanders made them ask for several strange design features. The emphasis was placed on speed and survivability, not firepower.
+It later came to light that the commanders who asked for these mechs were the breed called the 'social generals', which made the Haig rather more understandable in light of the pilots who would be using them.
+Capabilities:
+'Run away! Run away!' would be the most expected transmission from a Haig should it ever encounter real combat. Not surprisingly, for it mounts less than most light mechs in way of offensive armament.
+However, the centerpiece of the design rests in the two C3 master computers in the torso, which enable its company mates to provide more adequate protection against enemy forces.
+More than 8 tons of armor provide additional protection, and when all else fails, the 7 Lexington Lifters jump jets allow the Haig to make a hasty and undignified retreat from the battlefield.
+Battle History:
+On Dalkeith during the civil war, one of the last few battles involved a 'social general' in a Haig with the 3rd Royal Guards.
+With his battered company facing the full fury of the 5th Davion Guards as they sought to break free of their encirclement, the Haig pilot desperately backpedaled away from the Guards, while throwing his own men at their advance, forming more by happenstance than skill the perfect counter to their assault, as the C3 system afforded him the luxury of coordinating his forces from a safe distance while providing favorable telemetry for his troops.
+Though his company took almost 75 percent losses, the Haig commander managed to slow the Davion Guards enough for the rest of the loyalist forces to overtake and destroy them.
+Notable 'Mechs & MechWarriors:
+Kommandant Elton Allardyce
+The Hauptmann who delayed the Davion Guards almost singlehandedly, Elton was promoted for his actions. However, he is more than aware that he is not the best of tacticians nor warriors, having bribed and paid his way through the LAAF to his position when the Davion Guards' attack erupted. He knows very well that he survived on luck alone, and the serious losses his company incurred has given him a real kick in the backside.
+Now studiously training and reading up desperately on anything and everything to do with command and tactics, Elton hopes he'll be better prepared when war comes around again, no longer content to just play at being a warrior.
+He retains his Haig, which he has named 'Fish Bait', even going as far as to prepare tactics where he deliberately placed his mech in a vulnerable position for enemies to get at him.
+Deployment
+Haigs have been sold mostly to commanders of noble rank, all hauptmann and above. The LCAF refuses to purchase the mech, preferring that the pilots who want the mech spend their own money instead on it, since it is regarded as a 'yellow' mech.
+In fact, several aristocratic scions in the Free Worlds League have also bought the Haig from Mountain Wolf.
+Type/Model: |
+Haig HAI-2G |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+14 |
+2.00 |
+(Endo Steel Loc: 1 HD, 3 LA, 3 RA, 1 LT, 1 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+280 XL |
+12 |
+8.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+7 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+136 pts Standard |
+0 |
+8.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+18 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+10 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+20/20 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 C³ Master Computer |
+RT |
+0 |
+|
+5 |
+5.00 |
+1 C³ Master Computer |
+LT |
+0 |
+|
+5 |
+5.00 |
+7 Standard Jump Jets: |
+|
+|
+|
+7 |
+3.50 |
+(Jump Jet Loc: 3 LT, 3 RT, 1 CT)
+TOTALS: |
+|
+10 |
+|
+70 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,345,694 C-Bills |
+Battle Value: |
+844 (+43 for C³) |
+Cost per BV: |
+13,442.77 |
+Weapon Value: |
+434 / 434 (Ratio = .51 / .51) |
+Damage Factors:     |
+SRDmg = 8; MRDmg = 3; LRDmg = 0 |
+BattleForce2: |
+MP: 7J,    Armor/Structure: 3/2 |
+|
+Damage PB/M/L: 2/1/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 8 |
+|
+Specials: c3m, c3m |
+Created with HeavyMetal Pro
+Back

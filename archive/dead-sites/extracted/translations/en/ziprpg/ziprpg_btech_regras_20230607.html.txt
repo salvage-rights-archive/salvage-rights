@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_regras_20230607.html
+Title: BattleTech RPG - regras
+Source URL: https://ziprpg.tripod.com/btech/regras.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (1032 characters)
+Translation date: 2026-12-20
+---
+Translated rules - Mechwarrior Miniatures ARCHIVES REMOVED, IN CONTACT BY E-MAIL: e-mail-removed The English rules can be downloaded for free on the manufacturer's website: http://www.wizkidsgames.com/mechwarr/mw_article.asp?cid=36770&frame=howtoplay However, if you prefer, the game rules have been translated by one of the users of the Brazilian Mechware Forum (Tiobaca) with the collaboration of other users: MW_AoD_trad.pdf Below is the list of special equipment available.doc:

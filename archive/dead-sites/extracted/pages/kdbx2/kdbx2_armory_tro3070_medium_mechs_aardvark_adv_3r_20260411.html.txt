@@ -1,0 +1,185 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/aardvark_adv-3r.htm
+WAYBACK CAPTURE: 20260411072130
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_aardvark_adv_3r_20260411.html
+TITLE: TRO-3070 - Aardvark ADV-3R
+
+BattleMech Technical Readout
+Type/Model: |
+Aardvark ADV-3R |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Quad BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+45 tons |
+Chassis: |
+Aldar-60 Endo Steel |
+Power Plant: |
+180 CoreTek Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Lexington Ltd Standard |
+Armament:
+1 Defiance Hammerfist Heavy Gauss Rifle
+1 Diverse Optics ER Medium Laser
+Manufacturer:    Blue Shot Weapons
+Location:    Solaris VII
+Communications System:    O/P COM-500
+Targeting & Tracking System: Dalban HiRez II
+Overview:
+The Lyran obsession with heavy gauss rifles did not just stop at refits for their Barghests and Banshees. They wanted a medium mech design that could mount the heavy gauss rifle and fight effectively.
+With no other way to ensure a stable firing platform for the weapon's horrendous recoil on a medium mech, a quad chassis was chosen.
+Capabilities:
+The Aardvark mounts a Defiance Hammerfist heavy gauss rifle in its right torso. While just firing the weapon might have toppled the mech, the use of a quad design provides additional stability that allows it to be a credible threat.
+An extended range medium laser serves as backup, but the general consensus is that the Aardvark had better retreat once the heavy gauss runs out of ammunition.
+Use of endo steel structure saves up enough mass for the heavy gauss, while a reasonable amount of armor protects the mech.
+Variants:
+A gauss version replaces the heavy gauss with a standard gauss and uprates the laser to large laser. An additional ton of armor was also added.
+Deployment
+Aardvarks have been deployed among theatre militias, especially along the clan front. Blue Shot is also selling the Aardvark to interested mercenary units.
+Type/Model: |
+Aardvark ADV-3R |
+Mass: |
+45 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+14 |
+2.50 |
+(Endo Steel Loc: 2 LFL, 2 RFL, 5 LT, 1 RT, 2 CT, 1 LRL, 1 RRL)
+Engine: |
+180 |
+6 |
+7.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Single |
+3 |
+.00 |
+(Heat Sink Loc: 1 HD, 1 LRL, 1 RRL)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Leg Act: |
+Hip + UpLeg + LowLeg + Foot |
+16 |
+.00 |
+Armor Factor: |
+120 pts Standard |
+0 |
+7.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+14 |
+15 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+11 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+3/3 |
+|
+L/R Front Leg: |
+11 |
+14/14 |
+|
+L/R Rear Leg: |
+11 |
+14/14 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Heavy Gauss Rifle |
+RT |
+2 |
+16 |
+15 |
+22.00 |
+(Ammo Loc: 4 LT)
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+7 |
+|
+64 |
+45.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,522,340 C-Bills |
+Battle Value: |
+1,117 |
+Cost per BV: |
+3,153.39 |
+Weapon Value: |
+646 / 646 (Ratio = .58 / .58) |
+Damage Factors:     |
+SRDmg = 16; MRDmg = 15; LRDmg = 4 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 3/4 |
+|
+Damage PB/M/L: 3/3/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 11 |
+Created with HeavyMetal Pro
+Back

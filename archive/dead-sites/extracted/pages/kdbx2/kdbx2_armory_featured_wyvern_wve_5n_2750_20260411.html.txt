@@ -1,0 +1,214 @@
+SOURCE: https://kdbx2.tripod.com/Armory/Featured_Mechs/wyvern_wve-5n_(2750).htm
+WAYBACK CAPTURE: 20260411072113
+FILE: pages/kdbx2/kdbx2_armory_featured_wyvern_wve_5n_2750_20260411.html
+TITLE: Wyvern WVE-5N (2750)
+
+BattleMech Technical Readout
+Type/Model: |
+Wyvern WVE-5N (2750) |
+Tech: |
+Inner Sphere / 2750 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+45 tons |
+Chassis: |
+OST Endo Steel |
+Power Plant: |
+180 GM Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Northrup 750 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Kilosh 1000 Standard |
+Armament:
+1 Jackson Dart-10 LRM 10
+1 Nightwind Large Laser
+2 Starflash Small Lasers
+1 Totschlangen-6 SRM 6
+Manufacturer:    Maltex Corporation
+Location:    (Unknown)
+Communications System:    Ostmann AMB
+Targeting & Tracking System: Scrambler-7 Series
+Overview:
+Commissioned in late 2660, the Wyvern was developed to fill the need for a dedicated city fighter. The Wyvern may fulfill its duties too well, for many pilots dislike the 'Mech's primary tasks of crowd control, garrison duty, security work, or urban defense. These are not flashy assignments, and so the Wyvern is not a flashy 'Mech.
+A few MechWarriors, however, enjoy piloting the 'Mech. In its element, the city, there are few 'Mechs of any size that it cannot handle, or at the very least harass. These veteran Wyvern pilots are among the proudest in the Star League military.
+Capabilities:
+As a city-fighter, the Wyvern does not need much ground speed. With a top speed of 65 kilometers per hour, the Wyvern cannot escape many of its foes by running away.
+It can, however, jump with considerable ease, powered by the jump jets in its rear torso and upper legs. This combination of average speed and average jumping ability make the Wyvern a sitting duck in the open field. When on attack, the 'Mech is normally used in heavy woods or mountainous terrain, where the ground effects tend to reduce the movement advantages of faster 'Mechs.
+The arm-mounted Nightwind Large Laser is the Wyvern's main weapon. Being an older design, the Nightwind's many system components have been refined through countless hours of battlefield tests. The system is extremely reliable, but most of the components are so bulky and heavy that the Nightwind is one of the largest military lasers ever produced. The Starflash Small Lasers cradled next to their bigger cousin where added later, after it was discovered that some of the Nightwind's power could be diverted with no loss of effectiveness.
+The Jackson Dart long range missile launcher has been a constant source of problems for Wyvern pilots. Because the weapon is located in front of the engine core, the heat of the engine often causes an automatic shutdown of the system. Normal coolant jackets have proven ineffective, and if a pilot attempts to override shutdown, the heat build-up can lead to an ammo explosion as the reloads are passed from the CASE in the left torso. The only proven solution is to keep the reactor's temperature as low as possible. If heat levels rise too high, the pilot can eject the loaded missiles and disable the autoloader, sealing the remaining missiles in the CASE.
+The Totschlagen-6 short-range missiles are much more reliable. Housed in the right torso, the launcher sits on top of the CASE. The entire reloading system is extremely compact, making reloading quick and efficient. If the system should jam, the reload tubes can usually be cleared by jumping the Wyvern up and down.
+Type/Model: |
+Wyvern WVE-5N (2750) |
+Mass: |
+45 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+75 pts Endo Steel |
+14 |
+2.50 |
+(Endo Steel Loc: 3 LA, 3 RA, 3 LT, 3 RT, 1 LL, 1 RL)
+Engine: |
+180 |
+6 |
+7.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+12 Single |
+5 |
+2.00 |
+(Heat Sink Loc: 1 HD, 2 LT, 2 RT)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+152 pts Standard |
+0 |
+9.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+14 |
+20 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+11 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+7 |
+14/14 |
+|
+L/R Leg: |
+11 |
+22/22 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LRM 10 |
+CT |
+4 |
+12 |
+3 |
+6.00 |
+(Ammo Loc: 1 LT)
+1 Large Laser |
+RA |
+8 |
+|
+2 |
+5.00 |
+2 Small Lasers |
+RA |
+2 |
+|
+2 |
+1.00 |
+1 SRM 6 |
+RT |
+4 |
+15 |
+3 |
+4.00 |
+(Ammo Loc: 1 RT)
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+2.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 LL, 1 RL)
+TOTALS: |
+|
+18 |
+|
+66 |
+45.00 |
+Crits & Tons Left: |
+|
+|
+|
+12 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,475,215 C-Bills |
+Battle Value: |
+883 |
+Cost per BV: |
+3,935.69 |
+Weapon Value: |
+600 / 600 (Ratio = .68 / .68) |
+Damage Factors:     |
+SRDmg = 13; MRDmg = 9; LRDmg = 3 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 4/4 |
+|
+Damage PB/M/L: 2/1/-,    Overheat: 1 |
+|
+Class: MM,    Point Value: 9 |
+|
+Specials: if |
+Created with HeavyMetal Pro
+Back To Featured
+Mechs

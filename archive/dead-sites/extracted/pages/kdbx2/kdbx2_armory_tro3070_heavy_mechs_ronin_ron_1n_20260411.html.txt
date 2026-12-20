@@ -1,0 +1,214 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/ronin_ron-1n.htm
+WAYBACK CAPTURE: 20260411072119
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_ronin_ron_1n_20260411.html
+TITLE: TRO-3070 - Ronin RON-1N
+
+BattleMech Technical Readout
+Type/Model: |
+Ronin RON-1N |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Indigo 3 Endo Steel |
+Power Plant: |
+280 VOX Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallex Heavy with CASE Standard |
+Armament:
+1 Lord's Light 2 ER PPC
+1 Victory Nickel Alloy ER Large Laser
+1 Shigunga MRM 30
+3 Victory Gallium ER Medium Lasers
+Manufacturer:    Blue Shot Weapons
+Location:    Solaris VII
+Communications System:    Dalban Micronics
+Targeting & Tracking System: Dalban Multitranger
+Overview:
+The Draconis Combine expatriates on Solaris Seven were hard hit by the fighting in the city during the riots of 3060. The loss of their champion, Theodore Gross, at the hands of Garret, and the deaths of so many Kurita warriors dealt them a blow they had yet to fully recover from.
+In 3067, Thomas Delon managed to arrange for a contract with Blue Shot Weaponry to prduce a mech that would be the pride of the Solaris warriors of House Kurita.
+While the word ronin is considered to be dishonorable by most samurai, Thomas hopes to redeem the honor and prestige of his fighters by redeeming the very word itself. By the actions of this new mech in the arenas of Solaris, he thinks that the word ronin can be used to signify honorable and skillful warriors all the same.
+Capabilities:
+The Ronin's primary weapon would be the massive MRM 30 rack in the right torso. Two extended range weapons, a large laser and a PPC, provide solid striking power, while a battery of 3 ER medium lasers can pound any opponent in close.
+Heat is a drastic problem for the Ronin, but pilots are trained to use only the weapons at particular ranges for maximum effect. A targeting advisory program similar to that installed in Star League era Stalkers was placed in the Ronin, courtesy of some software work by Dalban.
+Battle History:
+Ronins are fast becoming feared within the arenas of Solaris Seven, especially within the tight confines of the Ishiyama Mountain.
+In one of the quarterfinal matches in 3069, a Ronin faced off against a heavy gauss equipped Barghest in the tight confines of Ishiyama.
+The two competitors stumbled upon each other around a corner, and the resulting slugfest ended with the Ronin losing its entire torso to an ammunition explosion, while the Barghest was crippled with its gyro destroyed.
+The Ronin pilot refused to give in, and fought on, eventually coring the Barghest for the victory. This battle has been held up as a symbol of a ronin warrior's skill and determination, even against superior opposition.
+Variants:
+One variant, seen in the forces fighting for Hohiro Kurita in the Black Dragon Rebellion in the Dieron Military District, swaps out the three medium lasers for a C3 slave and a SRM 2 pack.
+Notable 'Mechs & MechWarriors:
+Naoki Matsuda
+Ranked 3rd in the Tournament of Champions on Solaris, Naoki swears by his Ronin, "Relentless", especially after his victory in Ishiyama over a Barghest.
+A fearless warrior, Naoki has been making noises of late about going off to the Combine to fight for Hohiro Kurita. It seems that only his personal contract with Thomas Delon is preventing him form leaving.
+Deployment
+Ronins are appearing not just amongst the Kurita fighters on Solaris, but also in the vicinity of Dieron, often in Hohiro-affiliated mercenary units.
+Type/Model: |
+Ronin RON-1N |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+14 |
+3.50 |
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 4 LT, 1 CT, 2 LL, 2 RL)
+Engine: |
+280 |
+6 |
+16.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Double [28] |
+9 |
+4.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 1 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+208 pts Standard |
+0 |
+13.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+32 |
+|
+Center Torso (Rear): |
+|
+11 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+1 MRM 30 |
+RT |
+10 |
+16 |
+7 |
+12.00 |
+(Ammo Loc: 2 RT)
+3 ER Medium Lasers |
+LT |
+15 |
+|
+3 |
+3.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+52 |
+|
+70 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,087,074 C-Bills |
+Battle Value: |
+1,290 |
+Cost per BV: |
+5,493.86 |
+Weapon Value: |
+1,681 / 1,681 (Ratio = 1.30 / 1.30) |
+Damage Factors:     |
+SRDmg = 26; MRDmg = 15; LRDmg = 7 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 4/2/1,    Overheat: 3 |
+|
+Class: MH,    Point Value: 13 |
+Created with HeavyMetal Pro
+Back

@@ -1,0 +1,1094 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+ 
+<html>
+<head>
+<title>Scissorback SCRB-1(base)</title>
+</head>
+<body bgcolor="#000000" text="#FFFFFF" background=""><!--'"</title></head>-->
+<script type="text/javascript">
+////// Compete /////////////////////
+__compete_code = '667f89f26d96c30e99728fe6a608804d';
+(function () {
+    var s = document.createElement('script'),
+        d = document.getElementsByTagName('head')[0] ||
+            document.getElementsByTagName('body')[0],
+        t = 'https:' == document.location.protocol ? 
+            'https://c.compete.com/bootstrap/' : 
+            'http://c.compete.com/bootstrap/';
+    s.src = t + __compete_code + '/bootstrap.js';
+    s.type = 'text/javascript';
+    s.async = 'async'; 
+    if (d) { d.appendChild(s); }
+})();
+
+
+////// Quantcast  /////////////////////
+function channValidator(chann) {
+    return (typeof(chann) == 'string' && chann != '');
+}
+
+function lycosQuantcast(){
+    var lb = "";
+    if(typeof(cm_host) !== 'undefined' && channValidator(cm_host)){
+        lb += cm_host.split('.')[0] + '.';
+    }
+
+    if(typeof(cm_taxid) !== 'undefined' && channValidator(cm_taxid)){
+        lb += cm_taxid;
+        lb = lb.replace('/','');
+    } else {
+        lb = lb.replace('.','');
+    }
+    return lb;
+}
+
+var _qevents = _qevents || [];
+
+(function() {
+    var elem = document.createElement('script');
+    elem.src = (document.location.protocol == "https:" ? "https://secure" :"http://edge") + ".quantserve.com/quant.js";
+    elem.async = true;
+    elem.type = "text/javascript";
+    var scpt = document.getElementsByTagName('script')[0];
+    scpt.parentNode.insertBefore(elem, scpt);
+})();
+
+_qevents.push({
+    qacct:"p-6eQegedn62bSo",
+    labels:lycosQuantcast()
+});
+
+////// OwnerIQ  /////////////////////
+var __oiq_pct = 50;
+if( __oiq_pct>=100 || Math.floor(Math.random()*100/(100-__oiq_pct)) > 0 ) {
+    var _oiqq = _oiqq || [];
+    _oiqq.push(['oiq_addPageBrand', 'Lycos']);
+    _oiqq.push(['oiq_addPageCat', 'Internet > Websites']);
+    _oiqq.push(['oiq_addPageLifecycle', 'Intend']);
+    _oiqq.push(['oiq_doTag']);
+
+    (function() {
+        var oiq = document.createElement('script'); oiq.type = 'text/javascript'; oiq.async = true;
+        oiq.src = document.location.protocol + '//px.owneriq.net/stas/s/lycosn.js';
+        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(oiq, s);
+    })();
+}
+
+
+
+/////// Google Analytics ////////////
+var _gaq = _gaq || [];
+_gaq.push(['_setAccount', 'UA-21402695-19']);
+_gaq.push(['_setDomainName', 'tripod.com']);
+_gaq.push(['_setCustomVar', 1, 'member_name', 'kdbx2', 3]);
+_gaq.push(['_trackPageview']);
+(function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+})();
+
+
+/////// Lycos Initialization ////////////
+function getReferrer() {
+    // Reads the referrer out of the cookie, if available.
+    var all= this.document.cookie;
+    if (all== '') return false;
+    var cookie_name = 'REFERRER=';
+    var start = all.lastIndexOf(cookie_name);
+    if (start == -1) return false;  // referrer URL not found.
+    start += cookie_name.length;
+    var end = all.indexOf(';', start);
+    if (end == -1) end = all.length;
+    return all.substring(start, end);
+}
+function getQuery() {
+    // Get the referrer search query from cookie, if available.
+    var rfr = getReferrer();
+    if (rfr == '') return false;
+    var q = extractQuery(rfr, 'yahoo.com', 'p=');
+    if (q) return q;
+    q = extractQuery(rfr, '', 'q=');
+    return q ? q : "";
+}
+function extractQuery(full, site, q_param) {
+    var start = full.lastIndexOf(site);
+    if (start == -1) return false;
+    start = full.lastIndexOf(q_param);
+    if (start == -1) return false;
+    start += q_param.length;
+    var end = full.indexOf('&', start);
+    if (end == -1) end = full.length;
+    return unescape(full.substring(start, end)).split(" ").join("+");
+}
+
+function generateHref(atag, template){
+    atag.href=template.replace('_MYURL_', window.location.href.replace('http://', '')).replace('_MYTITLE_', 'Check%20out%20this%20Tripod%20Member%20site!'); 
+}
+
+
+var lycos_ad = Array();
+var lycos_onload_timer;
+
+var cm_role = "live";
+var cm_host = "tripod.lycos.com";
+var cm_taxid = "/memberembedded";
+var tripod_member_name = "kdbx2";
+var tripod_member_page = "kdbx2/Armory/TRO-3070/Light%20Mechs/scissorback_SCRB-1.html";
+var tripod_ratings_hash = "1362297146:0188a9016e5fecb574101c18909d5c6e";
+
+var lycos_ad_category = {"dmoz":"computers\/multimedia","ontarget":"&CAT=technology&L2CAT=computing","find_what":"corporation AND sole"};
+
+var lycos_ad_remote_addr = "207.241.229.207";
+var lycos_ad_www_server = "www.tripod.lycos.com";
+var lycos_ad_track_small = "http://members.tripod.com/adm/img/common/ot_smallframe.gif?rand=272375";
+var lycos_ad_track_served = "http://members.tripod.com/adm/img/common/ot_adserved.gif?rand=272375";
+var lycos_search_query = getQuery();
+
+
+////// Criteo /////////////////////
+var cto_conf = { a:true, i: "294", c:"img", kw: "" } ;
+(function (){
+    var c = document.createElement("script"); c.type = "text/javascript"; c.async = true;
+    c.src = "http://members.tripod.com/adm/partner/criteo_ld_kw.js";
+    var s = document.getElementsByTagName("body")[0]; s.appendChild(c);
+})(); 
+
+</script>
+
+<script type="text/javascript" src="http://scripts.lycos.com/catman/init.js"></script>
+<script type="text/javascript"> 
+
+(function(isV) {
+    if (!isV) {
+        return;
+    }
+
+    //this.lycos_search_query = lycos_get_search_referrer();
+    var adMgr = new AdManager();
+    var lycos_prod_set = adMgr.chooseProductSet();
+    var slots = ["leaderboard", "leaderboard2", "toolbar_image", "toolbar_text", "smallbox", "top_promo", "footer2"];
+    var adCat = this.lycos_ad_category;
+    adMgr.setForcedParam('page', (adCat && adCat.dmoz) ? adCat.dmoz : 'member');
+
+    if (this.lycos_search_query) {
+        adMgr.setForcedParam("keyword", this.lycos_search_query);
+    } 
+    else if (adCat && adCat.find_what) {
+        adMgr.setForcedParam('keyword', adCat.find_what);
+    }
+
+    for (var s in slots) {
+        var slot = slots[s];
+        if (adMgr.isSlotAvailable(slot)) {
+            this.lycos_ad[slot] = adMgr.getSlot(slot);
+        }
+    }
+
+    adMgr.renderHeader();
+    adMgr.renderFooter();
+}((function() {
+    var w = 0, h = 0, minimumThreshold = 300;
+    if (top == self) {
+        return true;
+    }
+
+    if (typeof(window.innerWidth) == 'number' ) {
+        w = window.innerWidth;
+        h = window.innerHeight;
+    }
+    else if (document.documentElement && (document.documentElement.clientWidth || document.documentElement.clientHeight)) {
+        w = document.documentElement.clientWidth;
+        h = document.documentElement.clientHeight;
+    }
+    else if (document.body && (document.body.clientWidth || document.body.clientHeight)) {
+        w = document.body.clientWidth;
+        h = document.body.clientHeight;
+    }
+
+    return ((w > minimumThreshold) && (h > minimumThreshold));
+}())));
+    
+window.onload = function() {
+    var f = document.getElementById("FooterAd");
+    var b = document.getElementsByTagName("body")[0];
+    b.appendChild(f);
+    f.style.display = "block";
+    document.getElementById('lycosFooterAdiFrame').src = '/adm/ad/footerAd.iframe.html';
+
+
+    // DOM Injection Ad
+    (function(isTrellix) {
+        var e = document.createElement('iframe');
+        e.style.border = '0';
+        e.style.margin = 0;
+        e.style.display = 'block';
+        e.style.cssFloat = 'right';
+        e.style.height = '254px';
+        e.style.overflow = 'hidden';
+        e.style.padding = 0;
+        e.style.width = '300px';
+
+        var getCommentNodes = function(regexPattern) {
+            var nodes = {};
+            var nodesA = [];
+            var preferredNodesList = ['a', 'c', 'b'];
+
+            (function getNodesThatHaveComments(n, pattern) {
+                if (n.hasChildNodes()) {
+                    if (n.tagName === 'IFRAME') {
+                        return false;
+                    }
+                    for (var i = 0; i < n.childNodes.length; i++) {
+                        if ((n.childNodes[i].nodeType === 8) && (pattern.test(n.childNodes[i].nodeValue))) {
+                            var areaName = pattern.exec(n.childNodes[i].nodeValue)[1];
+                            nodes[areaName] = n;
+                        }
+                        else if (n.childNodes[i].nodeType === 1) {
+                            getNodesThatHaveComments(n.childNodes[i], pattern);
+                        }
+                    }
+                }
+            }(document.body, regexPattern));
+
+            for (var i in preferredNodesList) {
+                if (nodes[preferredNodesList[i]]) {
+                    if (nodes[preferredNodesList[i]].parentNode.parentNode.parentNode.parentNode) {
+                        nodesA.push(nodes[preferredNodesList[i]].parentNode.parentNode.parentNode.parentNode);
+                    }
+                }
+            }
+
+            return nodesA;
+        }
+
+        var properNode = null;
+        var areaNodes = getCommentNodes(new RegExp('^area Type="area_(\\w+)"'));
+        for (var i = 0; i < areaNodes.length; i++) {
+            var a = parseInt(getComputedStyle(areaNodes[i]).width);
+            if ((a >= 300) && (a <= 400)) {
+                properNode = areaNodes[i];
+                break;
+            }
+        }
+
+        if ((isTrellix) && (properNode)) {
+            e.src = '/adm/ad/injectAd.iframe.html';
+            properNode.insertBefore(e, properNode.firstChild);
+        }
+        else {
+            e.src = '/adm/ad/sliderAd.iframe.html';
+            var sliderBlock = document.getElementById('lyslider-adblock-wrapper');
+            var sliderHolder = document.getElementById('lyslider-adblock-holder');
+            var sliderClose = document.getElementById('lyslider-adblock-close');
+            sliderBlock.style.display = 'block';
+
+            sliderClose.onclick = function() {
+                sliderBlock.parentNode.removeChild(sliderBlock);
+                return false;
+            }
+
+            var iframeOnload = function() {
+                setTimeout((function sliiide() {
+                    var s = (window.getComputedStyle) ? parseInt(getComputedStyle(sliderHolder).right) : parseInt(sliderHolder.currentStyle.right);
+                    if (s <= 0) {
+                        sliderHolder.style.right = (s + 6) + 'px';
+                        setTimeout(sliiide, 10);
+                    }
+                    else {
+                        sliderHolder.style.right = '0px';
+                        sliderClose.style.display = 'block';
+                    }
+                }), 1000);
+            }
+
+            if (e.attachEvent) {
+                e.attachEvent('onload', iframeOnload);
+            }
+            else {
+                e.addEventListener('load', iframeOnload, false);
+            }
+
+            sliderHolder.insertBefore(e, sliderHolder.firstChild);
+        }
+    }(document.isTrellix));
+
+}
+
+
+
+</script>
+<style>
+	#body .adCenterClass{margin:0 auto}
+</style>
+
+<div id="tb_container" style="background:#DFDCCF; border-bottom:1px solid #393939; position:relative; z-index:999999999!important">
+    <div id="tb_ad" class="adCenterClass" style="display:block!important; overflow:hidden; width:916px;">
+    <a href="http://adtrack.ministerial5.com/clicknew/?a=637394" title="build your own website at Tripod.com" style="float:left; width:186px; border:0">
+    	<img src="http://ly.lygo.com/ly/tpSite/images/freeAd2.jpg" alt="Make your own free website on Tripod.com" style="border:0; display:block" />
+    </a> 
+        <div id="ad_container" style="display:block!important; float:left; width:728px ">
+        <script type="text/javascript">document.write(lycos_ad['leaderboard']);</script>
+        </div>
+    </div>
+</div>
+
+<!-- ///////////////////////////////////// -->
+<div id="lyslider-adblock-wrapper" style="display:none; height:300px; overflow:hidden; position:absolute; right:0; top:150px; width:320px; z-index:99999999; ">
+<div id="lyslider-adblock-holder" style="background-color:#888; height:250px; margin-bottom:25px; padding:4px; position:absolute; right:-320px; top:10px; width:300px; ">
+<a id="lyslider-adblock-close" href="#" style="background-color:#222; bottom:-19px; color:#fff; display:block; font:10px Arial, Helvetica, Sans-serif; padding:4px; position:absolute; right:0; text-decoration:none; z-index:9999999999">Close Ad</a>
+</div>
+</div>
+
+
+<div id="FooterAd" style="background:#DFDCCF; border-top:1px solid #393939; clear:both; display:none; width:100%!important; position:relative; z-index:999999!important; height:90px!important"> 
+	<div class="adCenterClass" style="display:block!important; overflow:hidden; width:916px;">
+	<a href="http://adtrack.ministerial5.com/clicknew/?a=637394" title="build your own website at Tripod.com" style="float:left; display:block; width:186px; border:0">
+    	<img src="http://ly.lygo.com/ly/tpSite/images/freeAd2.jpg" alt="Make your own free website on Tripod.com" style="border:0; display:block; " />
+    </a> 
+        <div id="footerAd_container" style="display:block!important; float:left; width:728px">
+        <iframe id="lycosFooterAdiFrame" style="border:0; display:block; float:left; height:96px; overflow:hidden; padding:0; width:750px"></iframe>
+        <!-- <script type="text/javascript">document.write(lycos_ad['leaderboard2']);</script> -->
+        </div>
+	</div>
+</div>
+<noscript>
+ <img src="http://members.tripod.com/adm/img/common/ot_noscript.gif?rand=272375" alt="" width="1" height="1" />
+ <!-- BEGIN STANDARD TAG - 728 x 90 - Lycos - Tripod Fallthrough - DO NOT MODIFY -->
+ <iframe frameborder="0" marginwidth="0" marginheight="0" scrolling="no" width="728" height="90" src="http://ad.yieldmanager.com/st?ad_type=iframe&amp;ad_size=728x90&amp;section=209094"></iframe>
+ <!-- END TAG -->
+</noscript>
+
+<!-- Start exelate -->
+<script type="text/javascript" src="http://loadus.exelator.com/load/?p=398&g=003&ctg=&subctg=&kw=&refkw="></script>
+<!--   End exelate -->
+
+<!-- Start Ybrant -->
+<img src="http://ad.yieldmanager.com/pixel?id=1901600&t=2" width="1" height="1" />
+<!--   End Ybrant -->
+
+<!-- Start Datonics -->
+<script type="text/javascript" src="http://ads.pro-market.net/ads/scripts/site-132783.js"></script>
+<!--   End Datonics -->
+
+<!-- Start Chango -->
+<script type="text/javascript">
+    var __cho__ = {"pid":1694};
+    (function() {
+        var c = document.createElement('script');
+        c.type = 'text/javascript';
+        c.async = true;
+        c.src = document.location.protocol + '//cc.chango.com/static/o.js';
+        var s = document.getElementsByTagName('script')[0];
+        s.parentNode.insertBefore(c, s);
+    })();
+</script>
+<!--   End Chango -->
+
+
+<font face="Arial" size ="5">
+<center><b>BattleMech Technical Readout</b></center><br></font>
+<font face="Arial" size ="3">
+<table border=0>
+<tr align=left>
+<th>Type/Model:</th>
+<th>Scissorback SCRB-1(base) </th>
+<tr>
+<td><b>Tech:</b></td>
+<td>Inner Sphere / 3070</td>
+<tr>
+<td><b>Config:</b></td>
+<td>Biped OmniMech</td>
+<tr>
+<td><b>Rules:</b></td>
+<td>Level 2, Standard design</td>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<tr>
+<td><b>Mass:</b></td>
+<td>35 tons</td>
+<tr>
+<td><b>Chassis:</b></td>
+<td>Star League TTS Endo Steel</td>
+<tr>
+<td><b>Power Plant:</b></td>
+<td>245 Magna Fusion</td>
+<tr>
+<td><b>Walking Speed:</b></td>
+<td>75.6 km/h</td>
+<tr>
+<td><b>Maximum Speed:</b></td>
+<td>118.8 km/h</td>
+<tr>
+<td><b>Jump Jets:</b></td>
+<td>None</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;<b>Jump Capacity:</b></td>
+<td>0 meters</td>
+<tr>
+<td><b>Armor Type:</b></td>
+<td>Defender Steel Mesh Ferro-Fibrous </td>
+</table>
+<dt><b>Armament:</b> </dt>
+<dd>None</dd>
+<dt><b>Manufacturer:&nbsp;&nbsp;&nbsp;</b> Wolverine Claw Works</dt>
+<dt><b>&nbsp;&nbsp;&nbsp;Location:&nbsp;&nbsp;&nbsp;</b> Minnesota</dt>
+<dt><b>Communications System:&nbsp;&nbsp;&nbsp;</b> Combat Comm 246</dt>
+<dt><b>Targeting &amp; Tracking System: </b> Spotsight 80</dt>
+<br><br>
+<dt><b>Overview:</b> </dt>
+<p>With the exhaustive war with the Race, the Republic of Minnesota Armed Forces(ROMAF) needed to simplify their logistics and supply network in order to maintain their offensive operations into Sewshan territory.<br>
+In 2920, ROMAF received a technological update from the Shadow Tigers concerning the omnimechs that had appeared in the clans, along with a few salvaged chassis, in exchange for some of their own industrial base.<br>
+It did not take long for ROMAF planners to realize the godsend the information presented. With omnimech technology, they could produce a few base chassis, send them onto their units, who would then equip them as they saw fit.<br>
+In order to test out the concept, ROMAF first commisioned the Scissorback.</p>
+<dt><b>Capabilities:</b> </dt>
+<p>The Scissorback was meant to fill the light mech role of scouting and mobile support. As such, it weighs 35 tons, and has a top speed of 118 kph.<br>
+Utilizing endo steel sturcture and ferro fibrous armor, the Scissorback lacks an XL engine as ROMAF felt it would be too expensive, and too large a drain on their still fragile economy.<br>
+The primary configuration of the mech uses an array of lasers, backed by a TAG for use against heavy Sewshan defenses. The all energy weapon loadout also allows it to operate behind enemy lines for extended periods.<br>
+The alpha variant is intended for light fire support, much like the Valkyrie mech of the Federated Suns, to the point that it imitates almost exactly the configuration.<br>
+The next variant is the electronics scout, packed with ECM and active probes to flush out enemies and disrupt communications.<br>
+The last variant is an infighter, with a medium pulse laser, a machine gun, and a 4 pack SRM launcher.</p>
+<dt><b>Battle History:</b> </dt>
+<p>Scissorbacks have performed admirably in many battles since their inception, turning the tide in more than one battle with the Sewshan.<br>
+In 2996, a ROMAF battalion was dropped into the final Sewshan-held world of Sewshawar, their homeworld and capital on a recon mission.<br>
+Anticipating heavy vehicle and infantry opposition, the commander first armed his Scissorbacks with machine guns and flamers. After disposing of the defending units, the Scissorbacks were reconfigured with active probes for their mapping mission. The battalion lifted off with only two lances lost.</p>
+<dt><b>Notable 'Mechs &amp; MechWarriors:</b> </dt>
+<p>Brigadier Hakoli<br>
+One of those Sewshan on Untelm that had grown up with Minnesota ideals, Hakoli was the fourth generation of Sewshan to receive an education in the cultural mores of the human Minnesotans.<br>
+Even though Sewshan were not obligated to serve in the draft, Hakoli nevertheless volunteered for military service. Found to have high aptitude for mech combat, he was assigned to the Saunders Combat School for mech training. Graduating in the top 5% of his class alongside his human peers, Hakoli soon proved his loyalties and courage in the final battles for the Sewshan homeworld, his even handed methods and unique position as a Sewshan combat officer in the ROMAF prompting many Sewshan to cease their resistance.<br>
+Eventually, Hakoli became a Brigadier, the first Sewshan ever to reach such exalted rank. He serves as an inspiring example to many other Sewshan of the virtues of the Minnesota system.<br>
+He swears by his Scissorback, which was also his very first mech. Named "Ulacai Siss", or "Forked Tongue", it was the last sight of many an unwary Sewshan combat unit.</p>
+<dt><b>Deployment</b> </dt>
+<p>Scissorbacks compose nearly 90% of all ROMAF light mechs, with the remainder being specialized designs like the Mongoose, Talon, and Hussar mechs.<br>
+Clan Wolverine, the elite and exclusive fighting arm of ROMAF, also utilizes the Scissorback extensively, though Troopers and Garnets are far more common in the clan touman.</p>
+<hr>
+<table border=0>
+<tr align=left>
+<th width=180>Type/Model:</th>
+<th width=380>Scissorback SCRB-1(base)</th>
+<tr>
+<td><b>Mass:</b></td>
+<td>35 tons</td>
+</table>
+<table border=0>
+<tr align=center>
+<th width=180 align=left>Equipment:</th>
+<th width=250>&nbsp;</th>
+<th width=60 align=right>Crits</th>
+<th width=70 align=right>Mass</th>
+<tr>
+<tr>
+<td><b>Internal Structure:</b></td>
+<td>58 pts Endo Steel</td>
+<td align=right>14</td>
+<td align=right>2.00</td>
+<tr><td colspan=4>&nbsp;&nbsp;&nbsp;(Endo Steel Loc: 1 HD, 3 LA, 3 RA, 3 LT, 3 RT, 1 CT)</tr>
+<tr>
+<td><b>Engine:</b></td>
+<td>245</td>
+<td align=right>6</td>
+<td align=right>12.00</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;<b>Walking MP:</b></td>
+<td>7</td>
+<td align=right>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;<b>Running MP:</b></td>
+<td>11</td>
+<td align=right>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;<b>Jumping MP:</b></td>
+<td>0</td>
+<td align=right>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<tr>
+<td><b>Heat Sinks:</b></td>
+<td>10 Double [20] </td>
+<td align=right>3</td>
+<td align=right>.00</td>
+<tr><td colspan=4>&nbsp;&nbsp;&nbsp;(Heat Sink Loc: 1 RT)</tr>
+<tr>
+<td><b>Gyro:</b></td>
+<td>&nbsp;</td>
+<td align=right>4</td>
+<td align=right>3.00</td>
+<tr><td colspan=2><b>Cockpit, Life Support, Sensors:</b></td>
+<td align=right>5</td>
+<td align=right>3.00</td></tr>
+<tr>
+<td><b>Actuators: </b></td>
+<td>L: Sh+UA+LA+H,    R: Sh+UA+LA+H</td>
+<td align=right>16</td>
+<td align=right>.00</td>
+<tr>
+<td><b>Armor Factor:</b></td>
+<td>116 pts Ferro-Fibrous </td>
+<td align=right>14</td>
+<td align=right>6.50</td>
+<tr><td colspan=4>&nbsp;&nbsp;&nbsp;(Armor Crit Loc: 3 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL)</tr>
+</table>
+<hr>
+<table border=0>
+<th width=30>&nbsp;</th>
+<th width=230>&nbsp;</th>
+<th width=70 align=right>Internal</th>
+<th width=80 align=right>Armor</th>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td align=right><b>Structure</b></td>
+<td align=right><b>Value</b></td>
+<tr>
+<td>&nbsp;</td>
+<td><b>Head:</b></td>
+<td align=right>3</td>
+<td align=right>9</td>
+<tr>
+<td>&nbsp;</td>
+<td><b>Center Torso:</b></td>
+<td align=right>11</td>
+<td align=right>15</td>
+<tr>
+<td>&nbsp;</td>
+<td><b>Center Torso (Rear):</b></td>
+<td align=right>&nbsp;</td>
+<td align=right>6</td>
+<tr>
+<td>&nbsp;</td>
+<td><b>L/R Side Torso:</b></td>
+<td align=right>8</td>
+<td align=right>12/12</td>
+<tr>
+<td>&nbsp;</td>
+<td><b>L/R Side Torso (Rear):</b></td>
+<td align=right>&nbsp;</td>
+<td align=right>4/4</td>
+<tr>
+<td>&nbsp;</td>
+<td><b>L/R Arm:</b></td>
+<td align=right>6</td>
+<td align=right>12/12</td>
+<tr>
+<td>&nbsp;</td>
+<td><b>L/R Leg:</b></td>
+<td align=right>8</td>
+<td align=right>15/15</td>
+</table>
+<hr>
+<table border=0>
+<th width=270 align=left>Weapons &amp; Equipment:</th>
+<th width=60 align=left>Loc</th>
+<th width=40 align=right>Heat</th>
+<th width=60 align=right>Ammo</th>
+<th width=60 align=right>Crits</th>
+<th width=70 align=right>Mass</th>
+<tr>
+<td><b>TOTALS:</b></td>
+<td>&nbsp;</td>
+<td align=right>0</td>
+<td align=right>&nbsp;</td>
+<td align=right><b>62</b></td>
+<td align=right><b>26.50</b></td>
+<tr>
+<td><b>Crits &amp; Tons Left:</b></td>
+<td>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>16</td>
+<td align=right>8.50</td>
+</table>
+<hr>
+<table border=0>
+<tr align=left>
+<th>Calculated Factors:</th>
+<tr>
+<td><b>Total Cost:</b></td>
+<td>3,625,201 C-Bills</td>
+<tr>
+<td><b>Battle Value:</b></td>
+<td>496</td>
+<tr>
+<td><b>Cost per BV:</b></td>
+<td>7,308.87</td>
+<tr>
+<td><b>Weapon Value:</b></td>
+<td>0 / 0 (Ratio = .00 / .00)</td>
+<tr>
+<td><b>Damage Factors:</b>&nbsp;&nbsp;&nbsp;</td>
+<td>SRDmg = 1;  MRDmg = 0;  LRDmg = 0</td>
+<tr>
+<td><b>BattleForce2:</b></td>
+<td><b>MP:</b> 7,&nbsp;&nbsp;&nbsp;<b>Armor/Structure:</b> 3/3</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Damage PB/M/L:</b> 1/-/-,&nbsp;&nbsp;&nbsp;<b>Overheat:</b> 0</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Class:</b> ML,&nbsp;&nbsp;&nbsp;<b>Point Value:</b> 5</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Specials: </b>omni</td>
+</table>
+
+
+
+
+<BR><BR><BR>
+<B>Primary Configuration</b><BR><BR>
+<table border=0>
+<tr align=center>
+<th width=180 align=left>Equipment:</th>
+<th width=250>&nbsp;</th>
+<th width=60 align=right>Crits</th>
+<th width=70 align=right>Mass</th>
+<tr>
+<td><b>Heat Sinks:</b></td>
+<td>10 Double [20] </td>
+<td align=right>3</td>
+<td align=right>.00</td>
+<tr><td colspan=4>&nbsp;&nbsp;&nbsp;(Heat Sink Loc: 1 RT)</tr>
+<tr>
+
+<td><b>Actuators: </b></td>
+<td>L: Sh+UA+LA+H,    R: Sh+UA+LA+H</td>
+<td align=right>16</td>
+<td align=right>.00</td>
+<tr>
+
+</table><BR>
+
+<table border=0>
+<th width=270 align=left>Weapons &amp; Equipment:</th>
+<th width=60 align=left>Loc</th>
+<th width=40 align=right>Heat</th>
+<th width=60 align=right>Ammo</th>
+<th width=60 align=right>Crits</th>
+<th width=70 align=right>Mass</th>
+<tr>
+<td>1 ER Large Laser </td>
+<td>RA    </td>
+<td align=right>12</td>
+<td align=right>&nbsp;</td>
+<td align=right>2</td>
+<td align=right>5.00</td>
+<tr>
+<td>2 Medium Lasers</td>
+<td>LA    </td>
+<td align=right>6</td>
+<td align=right>&nbsp;</td>
+<td align=right>2</td>
+<td align=right>2.00</td>
+<tr>
+<td>1 ER Small Laser </td>
+<td>LT    </td>
+<td align=right>2</td>
+<td align=right>&nbsp;</td>
+<td align=right>1</td>
+<td align=right>.50</td>
+<tr>
+<td>1 TAG </td>
+<td>CT    </td>
+<td align=right>0</td>
+<td align=right>&nbsp;</td>
+<td align=right>1</td>
+<td align=right>1.00</td>
+<tr>
+<td><b>TOTALS:</b></td>
+<td>&nbsp;</td>
+<td align=right>20</td>
+<td align=right>&nbsp;</td>
+<td align=right><b>68</b></td>
+<td align=right><b>35.00</b></td>
+<tr>
+<td><b>Crits &amp; Tons Left:</b></td>
+<td>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>10</td>
+<td align=right>.00</td>
+</table>
+<hr>
+<table border=0>
+<tr align=left>
+<th>Calculated Factors:</th>
+<tr>
+<td><b>Total Cost:</b></td>
+<td>4,201,060 C-Bills</td>
+<tr>
+<td><b>Battle Value:</b></td>
+<td>939</td>
+<tr>
+<td><b>Cost per BV:</b></td>
+<td>4,473.97</td>
+<tr>
+<td><b>Weapon Value:</b></td>
+<td>734 / 734 (Ratio = .78 / .78)</td>
+<tr>
+<td><b>Damage Factors:</b>&nbsp;&nbsp;&nbsp;</td>
+<td>SRDmg = 17;  MRDmg = 7;  LRDmg = 2</td>
+<tr>
+<td><b>BattleForce2:</b></td>
+<td><b>MP:</b> 7,&nbsp;&nbsp;&nbsp;<b>Armor/Structure:</b> 3/3</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Damage PB/M/L:</b> 3/2/1,&nbsp;&nbsp;&nbsp;<b>Overheat:</b> 0</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Class:</b> ML,&nbsp;&nbsp;&nbsp;<b>Point Value:</b> 9</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Specials: </b>omni, tag</td>
+</table>
+
+
+
+
+<BR><BR><BR>
+<B>Configuration A</b><BR><BR>
+<table border=0>
+<tr align=center>
+<th width=180 align=left>Equipment:</th>
+<th width=250>&nbsp;</th>
+<th width=60 align=right>Crits</th>
+<th width=70 align=right>Mass</th>
+<tr>
+<td><b>Heat Sinks:</b></td>
+<td>10 Double [20] </td>
+<td align=right>3</td>
+<td align=right>.00</td>
+<tr><td colspan=4>&nbsp;&nbsp;&nbsp;(Heat Sink Loc: 1 RT)</tr>
+<tr>
+
+<td><b>Actuators: </b></td>
+<td>L: Sh+UA+LA+H,    R: Sh+UA+LA+H</td>
+<td align=right>16</td>
+<td align=right>.00</td>
+<tr>
+
+</table><BR>
+
+<table border=0>
+<th width=270 align=left>Weapons &amp; Equipment:</th>
+<th width=60 align=left>Loc</th>
+<th width=40 align=right>Heat</th>
+<th width=60 align=right>Ammo</th>
+<th width=60 align=right>Crits</th>
+<th width=70 align=right>Mass</th>
+<tr>
+<td>1 ER Medium Laser </td>
+<td>LA    </td>
+<td align=right>5</td>
+<td align=right>&nbsp;</td>
+<td align=right>1</td>
+<td align=right>1.00</td>
+<tr>
+<td>1 LRM 10 </td>
+<td>LT    </td>
+<td align=right>4</td>
+<td align=right>24</td>
+<td align=right>4</td>
+<td align=right>7.00</td>
+<tr><td colspan=6>&nbsp;&nbsp;&nbsp;(Ammo Loc: 2 LT)</tr>
+<tr>
+<td>CASE Equipment:</td>
+<td>LT     </td>
+<td align=right>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>1</td>
+<td align=right>.50</td>
+<tr>
+<td><b>TOTALS:</b></td>
+<td>&nbsp;</td>
+<td align=right>9</td>
+<td align=right>&nbsp;</td>
+<td align=right><b>68</b></td>
+<td align=right><b>35.00</b></td>
+<tr>
+<td><b>Crits &amp; Tons Left:</b></td>
+<td>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>10</td>
+<td align=right>.00</td>
+</table>
+<hr>
+<table border=0>
+<tr align=left>
+<th>Calculated Factors:</th>
+<tr>
+<td><b>Total Cost:</b></td>
+<td>4,114,576 C-Bills</td>
+<tr>
+<td><b>Battle Value:</b></td>
+<td>802</td>
+<tr>
+<td><b>Cost per BV:</b></td>
+<td>5,130.39</td>
+<tr>
+<td><b>Weapon Value:</b></td>
+<td>415 / 415 (Ratio = .52 / .52)</td>
+<tr>
+<td><b>Damage Factors:</b>&nbsp;&nbsp;&nbsp;</td>
+<td>SRDmg = 6;  MRDmg = 6;  LRDmg = 3</td>
+<tr>
+<td><b>BattleForce2:</b></td>
+<td><b>MP:</b> 7,&nbsp;&nbsp;&nbsp;<b>Armor/Structure:</b> 3/3</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Damage PB/M/L:</b> 2/1/1,&nbsp;&nbsp;&nbsp;<b>Overheat:</b> 0</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Class:</b> ML,&nbsp;&nbsp;&nbsp;<b>Point Value:</b> 8</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Specials: </b>omni, if</td>
+</table>
+
+
+
+
+<BR><BR><BR>
+<B>Configuration B</b><BR><BR>
+<table border=0>
+<tr align=center>
+<th width=180 align=left>Equipment:</th>
+<th width=250>&nbsp;</th>
+<th width=60 align=right>Crits</th>
+<th width=70 align=right>Mass</th>
+<tr>
+<td><b>Heat Sinks:</b></td>
+<td>10 Double [20] </td>
+<td align=right>3</td>
+<td align=right>.00</td>
+<tr><td colspan=4>&nbsp;&nbsp;&nbsp;(Heat Sink Loc: 1 RT)</tr>
+<tr>
+
+<td><b>Actuators: </b></td>
+<td>L: Sh+UA+LA+H,    R: Sh+UA+LA+H</td>
+<td align=right>16</td>
+<td align=right>.00</td>
+<tr>
+
+</table><BR>
+
+<table border=0>
+<th width=270 align=left>Weapons &amp; Equipment:</th>
+<th width=60 align=left>Loc</th>
+<th width=40 align=right>Heat</th>
+<th width=60 align=right>Ammo</th>
+<th width=60 align=right>Crits</th>
+<th width=70 align=right>Mass</th>
+<tr>
+<td>1 ER Medium Laser </td>
+<td>RA    </td>
+<td align=right>5</td>
+<td align=right>&nbsp;</td>
+<td align=right>1</td>
+<td align=right>1.00</td>
+<tr>
+<td>1 ER Medium Laser </td>
+<td>LA    </td>
+<td align=right>5</td>
+<td align=right>&nbsp;</td>
+<td align=right>1</td>
+<td align=right>1.00</td>
+<tr>
+<td>1 Beagle Active Probe </td>
+<td>RT    </td>
+<td align=right>0</td>
+<td align=right>&nbsp;</td>
+<td align=right>2</td>
+<td align=right>1.50</td>
+<tr>
+<td>1 Streak SRM 2 </td>
+<td>RT    </td>
+<td align=right>2</td>
+<td align=right>50</td>
+<td align=right>2</td>
+<td align=right>2.50</td>
+<tr><td colspan=6>&nbsp;&nbsp;&nbsp;(Ammo Loc: 1 RT)</tr>
+<tr>
+<td>1 Guardian ECM </td>
+<td>LT    </td>
+<td align=right>0</td>
+<td align=right>&nbsp;</td>
+<td align=right>2</td>
+<td align=right>1.50</td>
+<tr>
+<td>1 ER Medium Laser </td>
+<td>CT    </td>
+<td align=right>5</td>
+<td align=right>&nbsp;</td>
+<td align=right>1</td>
+<td align=right>1.00</td>
+<tr>
+<td><b>TOTALS:</b></td>
+<td>&nbsp;</td>
+<td align=right>17</td>
+<td align=right>&nbsp;</td>
+<td align=right><b>71</b></td>
+<td align=right><b>35.00</b></td>
+<tr>
+<td><b>Crits &amp; Tons Left:</b></td>
+<td>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>7</td>
+<td align=right>.00</td>
+</table>
+<hr>
+<table border=0>
+<tr align=left>
+<th>Calculated Factors:</th>
+<tr>
+<td><b>Total Cost:</b></td>
+<td>4,821,638 C-Bills</td>
+<tr>
+<td><b>Battle Value:</b></td>
+<td>958</td>
+<tr>
+<td><b>Cost per BV:</b></td>
+<td>5,033.03</td>
+<tr>
+<td><b>Weapon Value:</b></td>
+<td>638 / 615 (Ratio = .67 / .64)</td>
+<tr>
+<td><b>Damage Factors:</b>&nbsp;&nbsp;&nbsp;</td>
+<td>SRDmg = 16;  MRDmg = 6;  LRDmg = 0</td>
+<tr>
+<td><b>BattleForce2:</b></td>
+<td><b>MP:</b> 7,&nbsp;&nbsp;&nbsp;<b>Armor/Structure:</b> 3/3</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Damage PB/M/L:</b> 3/2/-,&nbsp;&nbsp;&nbsp;<b>Overheat:</b> 0</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Class:</b> ML,&nbsp;&nbsp;&nbsp;<b>Point Value:</b> 10</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Specials: </b>omni, ecm, prb</td>
+</table>
+
+
+
+
+<BR><BR><BR>
+<B>Configuration C</b><BR><BR>
+<table border=0>
+<tr align=center>
+<th width=180 align=left>Equipment:</th>
+<th width=250>&nbsp;</th>
+<th width=60 align=right>Crits</th>
+<th width=70 align=right>Mass</th>
+<tr>
+<td><b>Heat Sinks:</b></td>
+<td>10 Double [20] </td>
+<td align=right>3</td>
+<td align=right>.00</td>
+<tr><td colspan=4>&nbsp;&nbsp;&nbsp;(Heat Sink Loc: 1 RT)</tr>
+<tr>
+
+<td><b>Actuators: </b></td>
+<td>L: Sh+UA+LA+H,    R: Sh+UA+LA+H</td>
+<td align=right>16</td>
+<td align=right>.00</td>
+<tr>
+
+</table><BR>
+
+<table border=0>
+<th width=270 align=left>Weapons &amp; Equipment:</th>
+<th width=60 align=left>Loc</th>
+<th width=40 align=right>Heat</th>
+<th width=60 align=right>Ammo</th>
+<th width=60 align=right>Crits</th>
+<th width=70 align=right>Mass</th>
+<tr>
+<td>1 Medium Pulse Laser </td>
+<td>RA    </td>
+<td align=right>4</td>
+<td align=right>&nbsp;</td>
+<td align=right>1</td>
+<td align=right>2.00</td>
+<tr>
+<td>1 Machine Gun </td>
+<td>LA    </td>
+<td align=right>0</td>
+<td align=right>100</td>
+<td align=right>2</td>
+<td align=right>1.00</td>
+<tr><td colspan=6>&nbsp;&nbsp;&nbsp;(Ammo Loc: 1 RT)</tr>
+<tr>
+<td>1 SRM 4 </td>
+<td>LT    </td>
+<td align=right>3</td>
+<td align=right>25</td>
+<td align=right>2</td>
+<td align=right>3.00</td>
+<tr><td colspan=6>&nbsp;&nbsp;&nbsp;(Ammo Loc: 1 RT)</tr>
+<tr>
+<td>5 Standard Jump Jets:</td>
+<td></td>
+<td align=right>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>5</td>
+<td align=right>2.50</td>
+<tr><td colspan=6>&nbsp;&nbsp;&nbsp;(Jump Jet Loc: 2 LT, 2 RT, 1 CT)</tr>
+<tr>
+<td><b>TOTALS:</b></td>
+<td>&nbsp;</td>
+<td align=right>7</td>
+<td align=right>&nbsp;</td>
+<td align=right><b>72</b></td>
+<td align=right><b>35.00</b></td>
+<tr>
+<td><b>Crits &amp; Tons Left:</b></td>
+<td>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>&nbsp;</td>
+<td align=right>6</td>
+<td align=right>.00</td>
+</table>
+<hr>
+<table border=0>
+<tr align=left>
+<th>Calculated Factors:</th>
+<tr>
+<td><b>Total Cost:</b></td>
+<td>4,177,857 C-Bills</td>
+<tr>
+<td><b>Battle Value:</b></td>
+<td>692</td>
+<tr>
+<td><b>Cost per BV:</b></td>
+<td>6,037.37</td>
+<tr>
+<td><b>Weapon Value:</b></td>
+<td>267 / 267 (Ratio = .39 / .39)</td>
+<tr>
+<td><b>Damage Factors:</b>&nbsp;&nbsp;&nbsp;</td>
+<td>SRDmg = 9;  MRDmg = 1;  LRDmg = 0</td>
+<tr>
+<td><b>BattleForce2:</b></td>
+<td><b>MP:</b> 7,&nbsp;&nbsp;&nbsp;<b>Armor/Structure:</b> 3/3</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Damage PB/M/L:</b> 2/1/-,&nbsp;&nbsp;&nbsp;<b>Overheat:</b> 0</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Class:</b> ML,&nbsp;&nbsp;&nbsp;<b>Point Value:</b> 7</td>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;</td>
+<td><b>Specials: </b>omni</td>
+</table>
+
+
+
+
+</font>
+</dl>
+<p><font face="Arial" size="3"><a href="file:///D:/My%20Webs/Armory/TRO-3070/light_mechs.htm">Back</a></font></p>
+</body></html>

@@ -1,0 +1,229 @@
+SOURCE: http://kdbx2.tripod.com/Armory/TRO-3070/Assault%20Mechs/sphinx_sph-1x.htm
+WAYBACK CAPTURE: 20130303075429
+FILE: pages/kdbx2/kdbx2_armory_tro3070_assault_mechs_sphinx_sph_1x_20130303.html
+TITLE: TRO-3070 - Sphinx SPH-1X
+
+Close Ad
+BattleMech Technical Readout
+Type/Model: |
+Sphinx SPH-1X |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Skobel 40X Standard |
+Power Plant: |
+300 Toyota Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+3 Rawlings 100 Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Krupp 255 Standard |
+Armament:
+2 Katyusha Arrow IV Systems
+4 Diverse Optics ER Medium Lasers
+Manufacturer:    Skobel MechWorks
+Location:    Terra
+Communications System:    Exeter Scanner 800
+Targeting & Tracking System: Garret T22A
+Overview:
+In 3067, the Word of Blake militia were less than impressed with their available artillery assets, consisting of Padilla tanks and Catapults, as well as a few purchased O-Bakemonos from the Draconis Combine.
+The Padilla tanks were sitting ducks in confined terrain, while the Catapults were often too fragile to fight off enemy units. O-Bakemonos were very costly, and the Word of Blake anticipated that their supply would be drying up soon anyway.
+So like many of their new designs, the Word of Blake placed their needs on the table, and left it to the various manufacturers on Terra to propose their designs.
+The winning submission came from Skobel Mechworks. Codenamed 'Sphinx', the new artillery mech was to prove yet another stunning entry into the ranks of the Word of Blake.
+Capabilities:
+The Sphinx is well equipped for its artillery duties, armed with two massive Katyusha Arrow IV launchers, as well as a staggering 6 tons of ammunition for the launchers. Borrowing a page from the O-Bakemono, the Arrow IV launchers could be reloaded with massive container shaped ammunition canisters, which takes only five minutes with a heavy cherry picker.
+4 extended range medium lasers provide reliable backup firepower in a pinch, with enough heat sinks to handle most of the heat debt by either set of weapons.
+In order to ensure the survivability of the Sphinx, the engineers at Skobel protected the mech with 17 tons of Krupp armor. While a bit weaker than most contemporary assault mechs, it is still a great deal more substantial than most heavy and assault designs.
+3 massive Rawlings jump jets enable the Sphinx to soar like its namesake across most types of terrain, which assists the mech in counter battery actions and artillery duels.
+The communications suite is also top notch, in order to help the Sphinx coordinate with spotting TAG units like the Red Shift and Spartan designs. Specially designed for the Sphinx, they can allow instant and secure communications over distances as far away as 300 kilometers.
+Battle History:
+Sphinxes were first reported in action during a Comstar guerilla raid on a prisoner convoy escorting prisoners away from Alcatraz Prison, New York State in North America.
+The guerillas were able to destroy the spotting TAG Blakist units, but the Sphinxes continued to rain down devastating Arrow IV fire until their escorting reloading units were wiped out by several Word of Blake mechs commandeered by the guerillas. Unable to reload their Arrow IV launchers, the Sphinxes withdrew from the battle.
+Sphinzes were a feared sight during the Word of Blake jihad, especially with special WMD ammunition loads. They were frequently the very first targets for any anti-artillery aerospace strikes.
+Deployment
+Since the liberation of Terra, Sphinxes have been sent to SLDF and Comstar units on the clan border. The Sphinx is proving an especially useful counter to the Clans' own Naga artillery mech.
+Type/Model: |
+Sphinx SPH-1X |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Standard |
+0 |
+10.00 |
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+0 |
+1.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+272 pts Standard |
+0 |
+17.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+41 |
+|
+Center Torso (Rear): |
+|
+14 |
+|
+L/R Side Torso: |
+21 |
+28/28 |
+|
+L/R Side Torso (Rear): |
+|
+9/9 |
+|
+L/R Arm: |
+17 |
+30/30 |
+|
+L/R Leg: |
+21 |
+37/37 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Arrow IV System |
+RA |
+10 |
+30 |
+21 |
+21.00 |
+(Ammo Loc: 3 LT, 3 RT)
+1 Arrow IV System |
+LA |
+10 |
+|
+15 |
+15.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+HD |
+5 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+6.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS: |
+|
+40 |
+|
+72 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,952,000 C-Bills |
+Battle Value: |
+1,600 |
+Cost per BV: |
+6,845.0 |
+Weapon Value: |
+1,756 / 1,756 (Ratio = 1.10 / 1.10) |
+Damage Factors:     |
+SRDmg = 26; MRDmg = 23; LRDmg = 23 |
+BattleForce2: |
+MP: 3J,    Armor/Structure: 7/8 |
+|
+Damage PB/M/L: 3/2/2,    Overheat: 3 |
+|
+Class: MA,    Point Value: 16 |
+|
+Specials: artA |
+Created with HeavyMetal Pro
+Back

@@ -1,0 +1,200 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/electron_elt-3n.htm
+WAYBACK CAPTURE: 20260411072126
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_electron_elt_3n_20260411.html
+TITLE: TRO-3070 - Electron ELT-3N
+
+BattleMech Technical Readout
+Type/Model: |
+Electron ELT-3N |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Earthwerk SDR Standard |
+Power Plant: |
+220 Magna Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ryerson 150 Standard |
+Armament:
+1 Sunglow Type 2 Large Laser
+1 Voelkers 200 Machine Gun
+3 Diverse Optics Type 18 Medium Lasers
+1 Delta Dart LRM 15
+Manufacturer:    Earthwerks Incorporated
+Location:    Asuncion
+Communications System:    Neil 8000
+Targeting & Tracking System: RCA Instatrac Mark X
+Overview:
+Seeking to capitalize on the small buyer and noble household market, Earthwerks decided to downsize their lauded Thunderbolt mech into a 55 tonner, called the Electron.
+Capabilities:
+The Electron is also known as the mini-Thunderbolt, and the nickname is especially appropriate, as it is nearly identical to its bigger brother.
+It's arsenal is nearly equal to that of the T-Bolt, but for the lack of an SRM launcher and one machine gun. 14 heat sinks are barely enough to cool the mech, and pilots are advised to keep one eye on their heat scale in combat.
+Slow for a medium mech, the Electron is nevertheless an excellent design that can stand up to any other medium mech, and quite a few heavy ones.
+Variants:
+Earthwerks provides an upgraded version for wealthier customers. Including endo steel and double heat sinks, it mounts CASE and upgrades the LRM launcher to a 20 rack with Artemis.
+Deployment
+Electrons have been sold to many nobles in the wake of the Free Worlds League Civil War. More than a few now serve in the FWLM, where they are prized for their endurance and firepower.
+Type/Model: |
+Electron ELT-3N |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Standard |
+0 |
+5.50 |
+Engine: |
+220 |
+6 |
+10.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Single |
+6 |
+4.00 |
+(Heat Sink Loc: 6 LT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+184 pts Standard |
+0 |
+11.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+26 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+13 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+18/18 |
+|
+L/R Leg: |
+13 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Laser |
+RA |
+8 |
+|
+2 |
+5.00 |
+1 Machine Gun |
+LA |
+0 |
+100 |
+2 |
+1.00 |
+(Ammo Loc: 1 LT)
+3 Medium Lasers |
+RT |
+9 |
+|
+3 |
+3.00 |
+1 LRM 15 |
+LT |
+5 |
+16 |
+5 |
+9.00 |
+(Ammo Loc: 2 LT)
+TOTALS: |
+|
+22 |
+|
+49 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+29 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,411,249 C-Bills |
+Battle Value: |
+939 |
+Cost per BV: |
+4,697.82 |
+Weapon Value: |
+1,053 / 1,053 (Ratio = 1.12 / 1.12) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 11; LRDmg = 4 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 1 |
+|
+Class: MM,    Point Value: 9 |
+|
+Specials: if |
+Created with HeavyMetal Pro
+Back

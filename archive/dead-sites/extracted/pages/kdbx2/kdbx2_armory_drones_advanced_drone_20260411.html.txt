@@ -1,0 +1,55 @@
+SOURCE: https://kdbx2.tripod.com/Armory/Drones/Advanced_Drone.htm
+WAYBACK CAPTURE: 20260411072116
+FILE: pages/kdbx2/kdbx2_armory_drones_advanced_drone_20260411.html
+TITLE: Advanced Assault Drone
+
+Advanced Assault Drone
+Mass: 100 tons
+Chassis: Unknown
+Power Plant: Unknown 300
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown with CASE and CASE II
+Armament:
+1 Rotary Assault Cannon/20
+2 ER PPCs
+1 Streak LRM 20
+1 Small Heavy Laser
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+CDR-1 Commander
+Technology Base: - Clan - Level 3
+Equipment Mass
+Internal Structure: - EndoSteel 5
+Engine: 300 19
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks: 16(32) - Double 6
+Gyro: 3
+Cockpit: - Command Console 6
+Armor Factor: 307 - Ferro-Fibrous 16
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 31 47
+Center Torso(rear) 15
+R/L Torso 21 32
+R/L Torso(rear) 10
+R/L Arm 17 34
+R/L Leg 21 42
+Weapons and Ammo Location Critical Tonnage
+Rotary Assault Cannon/20 LA 10 16
+Rotary Assault Cannon/20 Ammo LT 4 4
+Streak LRM 20 Ammo LT 2 2
+Streak LRM 20 RT 5 10
+ER PPC RA 2 6
+ER PPC RA 2 6
+Small Heavy Laser CT 1 0.5
+Note: Equipped with Command Console for infiltration purposes. Also carries
+additional Spidercrab drones for surveillance and anti-personnel use.
+Back to Drone Mechs

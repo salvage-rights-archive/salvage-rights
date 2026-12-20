@@ -1,0 +1,204 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/chang_gong_chag-11a.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_chang_gong_chag_11a_20260411.html
+TITLE: TRO-3070 - Chang Gong CHAG-11A
+
+BattleMech Technical Readout
+Type/Model: |
+Chang Gong CHAG-11A |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+45 tons |
+Chassis: |
+Ceresplex IV Endo Steel |
+Power Plant: |
+225 LTV Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Kallon Royalstar Standard |
+Armament:
+1 Luxor Mobile Battery 1 Arrow IV System
+1 Apple Churchill Guardian Guardian ECM
+1 Diverse Optics Type ER Medium Laser
+Manufacturer:    Ceres Metals Industries
+Location:    Capella / CC (CMI)
+Communications System:    CeresCom Model 8
+Targeting & Tracking System: O/P 3000
+Overview:
+With the Capellan Confederation's recent developments in Arrow IV FASCAM technology, supply of the powerful artillery missiles has outstripped demand in recent months.
+The deployment of Catapult and Raven teams, while extremely effective, also places a great strain on the Capellan treasury, as each pair comes in at more than 10 million C-Bills.
+Unwilling to spend so much on these mechs, Chancellor Liao has ordered Ceres Metals to come up with alternative models that can cheaply deliver Arrow IV missiles onto the battlefield. He also wanted Home Guard units to have a chance at using the new technology, as Ravens and upgraded Catapults are rarely seen outside of regular and line units.
+Ceres Metals eventually developed the Chang Gong(longbow) and the Shan Zi(dice), with a combined price tag of slightly more than 5 million C-Bills.
+Capabilities:
+The Chang Gong has only one objective: to launch Arrow IV missiles. To this end, it has two tons of Arrow IV ammo, which is used for two different ammunition types by savvy commanders. Favourite combinations are Inferno-IV and Vibrabomb-IV ammo mixes, as well as FASCAM and Homing. Because of its small ammo capacity, the designers copied the O-Bakemono in having an ammo canister reloading system, for quick reloading in the midst of battle.
+Capable of 85 kph at top speed, the Chang Gong can elude killer teams with its Apple Guardian ECM system, essential equipment considering the propensity of headhunter teams in recent years.
+Ceres Metals gave it a standard engine for improved durability, but used endo steel structure to save weight for more equipment. The addition of an ER medium laser was solely for the pilot's peace of mind, not for any real combat effectiveness.
+Considering the amount of ammo it carries, CASE was another indispensible feature. There had already been two incidents where the CASE saved the pilot and the mech from total destruction.
+Battle History:
+A raid by Capellan March forces in 3067 on Capella found the Davion troops surprised by the sudden emergence of Shan-Zi and Chang Gong artillery teams, a last ditch attempt by Liao commanders to protect the factories. Faced with a deluge of Arrow IV missiles raining from the sky, the Davion mechs quickly tried to retreat, only to find their way back to their dropships blocked by FASCAM rounds delivered by the Arrow missiles.
+Deployment
+Chang Gongs have been deployed throughout Home Guard units in Liao space, with priority going to units on the Marik border. Several frontline units have been spotted using the mech as well, loath to use their expensive Catapults in some risky situations.
+Several Chang Gongs along with Shan Zi spotters have been sold to the Magistrcy of Canopus, as well as the Taurian Concordat. Apparently, Protector Grover Shraplen was so impressed that he tried to persuade Sun-Tzu to build a Chang Gong/Shan Zi factory on New Vandenburg.
+Type/Model: |
+Chang Gong CHAG-11A |
+Mass: |
+45 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+75 pts Endo Steel |
+14 |
+2.50 |
+(Endo Steel Loc: 1 HD, 3 LA, 2 RA, 2 LT, 2 CT, 2 LL, 2 RL)
+Engine: |
+225 |
+6 |
+10.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+3 |
+.00 |
+(Heat Sink Loc: 1 LT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+104 pts Standard |
+0 |
+6.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+14 |
+15 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+11 |
+10/10 |
+|
+L/R Side Torso (Rear): |
+|
+3/3 |
+|
+L/R Arm: |
+7 |
+11/11 |
+|
+L/R Leg: |
+11 |
+14/14 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Arrow IV System |
+RT |
+10 |
+10 |
+17 |
+17.00 |
+(Ammo Loc: 2 LT)
+1 Guardian ECM |
+LT |
+0 |
+|
+2 |
+1.50 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+15 |
+|
+69 |
+45.00 |
+Crits & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,428,590 C-Bills |
+Battle Value: |
+904 |
+Cost per BV: |
+4,898.88 |
+Weapon Value: |
+651 / 651 (Ratio = .72 / .72) |
+Damage Factors:     |
+SRDmg = 17; MRDmg = 13; LRDmg = 12 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 3/4 |
+|
+Damage PB/M/L: 2/2/2,    Overheat: 0 |
+|
+Class: MM,    Point Value: 9 |
+|
+Specials: ecm, artA |
+Created with HeavyMetal Pro
+Back

@@ -1,0 +1,537 @@
+SOURCE: http://kdbx2.tripod.com/Armory/TRO-3070/Assault%20Mechs/warthog_wrt-o.html
+WAYBACK CAPTURE: 20130303080709
+FILE: pages/kdbx2/kdbx2_armory_tro3070_assault_mechs_warthog_wrt_o_20130303.html
+TITLE: TRO-3070 - Warthog WRT-O(Base)
+
+Close Ad
+BattleMech Technical Readout
+Type/Model: |
+Warthog WRT-O(Base) |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+80 tons |
+Chassis: |
+Geometric Core VI Endo Steel |
+Power Plant: |
+320 Pitban Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallax Assault Standard |
+Armament:
+None
+Manufacturer:    Hawkings Consortium, Pinard Protectorates Limited
+Location:    Einstein, Pinard
+Communications System:    Hawk Talkie 33R
+Targeting & Tracking System: Spyglass FR-456
+Overview:
+One of Ian Calderon's most pressing concerns after gaining control of the Taurian Concordat was the shattered Taurian Defense Force. More than two whole corps were destroyed in the vicious fighting, and though salvage from the fallen mercenary units and ongoing Word of Blake assistance promised to get the TDF back on its feet in no time, Calderon had more than his share of doubts concerning the Word of Blake's motives.
+To try to reduce his nation's reliance on the Word of Blake, and also to lessen their dependence on their Alliance members, of which relations were strained when Shraplen was in power, Ian managed to get Hawkings Consortium and Pinard Protectorates Limited to collaborate on an assault omnimech design.
+The result was the Warthog.
+Capabilities:
+One of the heaviest assault omnimechs in the Inner Sphere, the Warthog is nevertheless cheap enough for even mercenaries to purchase.
+The key to its low cost was the use of a standard Pitban engine, a well known engine that had been use for many centuries. In fact, technicians have come to associate the Warthog with easy duty, as its omnipod hardpoints are easy to access, and the internal components are robust and reliable.
+Utilizing endo steel constructed by their new zero-G facilities in the many asteroid fields around Taurus, the Warthog gains quite a significant edge over even XL engined mechs in terms of cost and durability.
+CASE was initially a sticky problem in many of the configurations, but Taurian engineers, in a show of briiliant engineering, managed to design an ammo housing that would serve as a pod mounted version of CASE.
+The primary configuration mounts some of the most advanced weaponry available to the Taurians. A gauss rifle, streak racks, and extended range lasers of various types constitute an array of firepower rarely seen in the periphery.
+The other alternate configurations deploy a range of weaponry, to be outfitted according to mission parameters.
+Battle History:
+The first known use of a Warthog came in the wake of the abortive Word of Blake jihad. Word of Blake forces were suddenly ambushed by Taurian units as they tried to carry out their acts of sabotage and destruction, and in the midst of the desperate battle, a Warthog came head to head against a Grand Crusader.
+The two assault mechs smashed into each other with the fury of titans, and while the Grand Crusader carried much heavier weaponry, the Warthog was slightly faster, and had much better endurance. The duel ended with the Warthog coring one of the Grand Crusader's side torsos, destroying its vulnerable extra light engine.
+The Taurian forces soon defeated the Word of Blake forces on that world, and similar actions were carried out on Taurian worlds.
+Later, it turned out that Protector Calderon had already conferred with Chancellor Sun-Tzu Liao and Frank Meronac to preempt the Word of Blake for their jihad, forcing them to reveal their hand before they were ready and then striking back with overwhleming firepower. The Warthog , with its omnitechnology, was a key part of Calderon's battle plan.
+Notable 'Mechs & MechWarriors:
+Subaltern Jenna Doe(Leloni Furey)
+Once an amnesiac serving with the Red Chasseurs, Jenna has since discovered her true identity as a survivor of Clan Smoke Jaguar. She has not revealed her true name to her present comrades in the Taurian Guard, claiming that her past no longer mattered to her.
+Her true name is Leloni Furey, having earned her bloodname at the young age of 22, just before the SLDF annihilated her clan. Now 34 years old, she is intensely loyal to her Warthog 'Memory', a gift from Milton Hawkings.
+She destroyed at least five Word of Blake mechs in the fighting in the Taurian Concordat alone, and amassed another ten kills when the Taurian Guards accompanied Ian Calderon on the campaign to free Terra.
+Deployment
+Watthogs are now a common sight in Trinity Alliance frontline assault lances, while mercenaries are also eagerly buying these mechs from Hawkings Consortium.
+Even with the advent of real peace with the new Star League, the third attempt at uniting humanity, it seems that the Warthog will likely enjoy a long and successful career in the armies of the Inner Sphere.
+Type/Model: |
+Warthog WRT-O(Base) |
+Mass: |
+80 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+122 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 2 LA, 2 RA, 3 LT, 3 RT, 2 LL, 2 RL)
+Engine: |
+320 |
+6 |
+22.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+240 pts Standard |
+0 |
+15.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+25 |
+37 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+17 |
+26/26 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+13 |
+25/25 |
+|
+L/R Leg: |
+17 |
+32/32 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+TOTALS: |
+|
+0 |
+|
+41 |
+50.50 |
+Crits & Tons Left: |
+|
+|
+|
+37 |
+29.50 |
+Calculated Factors: |
+Total Cost: |
+8,772,001 C-Bills |
+Battle Value: |
+892 |
+Cost per BV: |
+9,834.08 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 0; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 2/-/-,    Overheat: 0 |
+|
+Class: MA,    Point Value: 9 |
+|
+Specials: omni |
+Primary Configuration
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+16 |
+9 |
+17.00 |
+(Ammo Loc: 2 RT)
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+1 Streak SRM 4 |
+RT |
+3 |
+25 |
+2 |
+4.00 |
+(Ammo Loc: 1 RT)
+3 ER Medium Lasers |
+LT |
+15 |
+|
+3 |
+3.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+31 |
+|
+60 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+18 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,986,901 C-Bills |
+Battle Value: |
+1,646 |
+Cost per BV: |
+6,674.91 |
+Weapon Value: |
+2,443 / 2,345 (Ratio = 1.48 / 1.42) |
+Damage Factors:     |
+SRDmg = 29; MRDmg = 19; LRDmg = 9 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 5/4/2,    Overheat: 1 |
+|
+Class: MA,    Point Value: 16 |
+|
+Specials: omni |
+Configuration A
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+13 Double [26] |
+3 |
+3.00 |
+(Heat Sink Loc: 1 RT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LRM 20 |
+RA |
+6 |
+24 |
+9 |
+14.00 |
+(Ammo Loc: 4 RT)
+1 LRM 20 |
+LA |
+6 |
+|
+5 |
+10.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+2 ER Medium Lasers |
+CT(R) |
+10 |
+|
+2 |
+2.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+32 |
+|
+67 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+11 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,059,801 C-Bills |
+Battle Value: |
+1,608 |
+Cost per BV: |
+6,877.99 |
+Weapon Value: |
+2,341 / 2,341 (Ratio = 1.46 / 1.46) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 21; LRDmg = 11 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 4/3/2,    Overheat: 0 |
+|
+Class: MA,    Point Value: 16 |
+|
+Specials: omni, if |
+Configuration B
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+15 Double [30] |
+9 |
+5.00 |
+(Heat Sink Loc: 2 LT, 1 RT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+7.00 |
+1 Large Pulse Laser |
+LA |
+10 |
+|
+2 |
+7.00 |
+1 Streak SRM 6 |
+RT |
+4 |
+15 |
+3 |
+5.50 |
+(Ammo Loc: 1 RT)
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+1 ER Small Laser |
+HD |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+3.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS: |
+|
+41 |
+|
+69 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,040,113 C-Bills |
+Battle Value: |
+1,515 |
+Cost per BV: |
+7,287.2 |
+Weapon Value: |
+2,136 / 2,005 (Ratio = 1.41 / 1.32) |
+Damage Factors:     |
+SRDmg = 32; MRDmg = 10; LRDmg = 0 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 5/4/-,    Overheat: 2 |
+|
+Class: MA,    Point Value: 15 |
+|
+Specials: omni |
+Configuration C
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Arrow IV System |
+RA |
+10 |
+15 |
+18 |
+18.00 |
+(Ammo Loc: 3 LT)
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+3 Medium Pulse Lasers |
+LT |
+12 |
+|
+3 |
+6.00 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+34 |
+|
+67 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+11 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,842,901 C-Bills |
+Battle Value: |
+1,297 |
+Cost per BV: |
+8,359.99 |
+Weapon Value: |
+1,932 / 1,932 (Ratio = 1.49 / 1.49) |
+Damage Factors:     |
+SRDmg = 25; MRDmg = 17; LRDmg = 14 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 4/3/2,    Overheat: 1 |
+|
+Class: MA,    Point Value: 13 |
+|
+Specials: omni, artA |
+Back

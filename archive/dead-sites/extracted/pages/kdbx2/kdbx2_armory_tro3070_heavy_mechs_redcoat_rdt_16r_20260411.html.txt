@@ -1,0 +1,212 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/redcoat_rdt-16r.htm
+WAYBACK CAPTURE: 20260411072119
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_redcoat_rdt_16r_20260411.html
+TITLE: TRO-3070 - Redcoat RDT-16R
+
+BattleMech Technical Readout
+Type/Model: |
+Redcoat RDT-16R |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+60 tons |
+Chassis: |
+B5 Type 9 Endo Steel |
+Power Plant: |
+240 GM Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Chevron IV Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+StarGuard II with CASE Standard |
+Armament:
+1 NAIS Model 2b Rotary AC/5
+1 Chiscomp ER Large Laser
+1 NAIS Integrated Systems C³ Master Computer
+1 Chiscomp ER Small Laser
+Manufacturer:    Achernar BattleMechs
+Location:    New Avalon
+Communications System:    Achernar Electronics HID-8.7
+Targeting & Tracking System: Federated Hunter Mk. XX with Command Module
+Overview:
+A command mech for Federated Suns officers, the Redcoat was manufactured by Archenar Battlemechs after they realised they had an unprecedented opportunity after the losses of the Civil War.
+The Redcoat was meant to capitalise on the need for more capable command mechs in the AFFS. Although criticisms have been mounted about the Redcoat's lack of speed and firepower, the low price tag of the Redcoat still makes it perfect for the deficit weary AFFS budget.
+Capabilities:
+The Redcoat is relatively slow for a modern 60 ton heavy, but it does have 4 Chevron jump jets to navigate rough terrain effectively.
+Armored to the maximum with Starguard armor, the Redcoat can take a pounding and still keep going. The use of a standard engine adds to its attractiveness as a durable command vehicle.
+Its weapons are substantial, considering the tonnage lost to the C3 master computer. A NAIS rotary autocannon provides just enough firepower to make it a credible threat, while an extended range large laser takes advantage of the C3 system to really reach out and touch its enemies. A small laser provides close in defense, while the torso ammo is protected by CASE.
+Deployment
+Redcoats are appearing in standard regular formations in the AFFS, and slowly becoming the favored mechs of company and lance commanders. While they do not pack much firepower, their C3 capability has been shown to be a decisive factor in tactical to strategic engagements.
+Type/Model: |
+Redcoat RDT-16R |
+Mass: |
+60 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+99 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+240 |
+6 |
+11.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+3 |
+.00 |
+(Heat Sink Loc: 1 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+200 pts Standard |
+0 |
+12.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+20 |
+29 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+14 |
+21/21 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+14 |
+28/28 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Rotary AC/5 |
+RA |
+1 |
+40 |
+8 |
+12.00 |
+(Ammo Loc: 2 RT)
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+1 C³ Master Computer |
+LT |
+0 |
+|
+5 |
+5.00 |
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 2 LT, 2 RT)
+TOTALS: |
+|
+20 |
+|
+69 |
+60.00 |
+Crits & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,924,560 C-Bills |
+Battle Value: |
+1,437 (+149 for C³) |
+Cost per BV: |
+5,514.66 |
+Weapon Value: |
+1,387 / 1,387 (Ratio = .97 / .97) |
+Damage Factors:     |
+SRDmg = 26; MRDmg = 17; LRDmg = 4 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 0 |
+|
+Class: MH,    Point Value: 14 |
+|
+Specials: c3m |
+Created with HeavyMetal Pro
+Back

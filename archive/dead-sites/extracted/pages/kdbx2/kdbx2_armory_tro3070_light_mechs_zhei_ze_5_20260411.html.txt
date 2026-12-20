@@ -1,0 +1,202 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Light%20Mechs/zhei_ze-5.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_light_mechs_zhei_ze_5_20260411.html
+TITLE: TRO-3070 - Zhei ZE-5
+
+BattleMech Technical Readout
+Type/Model: |
+Zhei ZE-5 |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+30 tons |
+Chassis: |
+Sneak X Endo Steel |
+Power Plant: |
+210 VOX Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Hellespont Lite Stealth Stealth |
+Armament:
+1 Martell ER Large Laser
+1 Apple Churchill Guardian Guardian ECM
+1 Diverse Optics ER Small Laser
+Manufacturer:    Hellespont Industries
+Location:    Sian
+Communications System:    CeresCom Model 8
+Targeting & Tracking System: Apple Churchill 2000
+Overview:
+The highly successful Sha Yu mech prompted the CCAF to solicit another design employing stealth armor and long range weapons.
+The result was the Zhei, or 'Thief' in chinese, produced by Hellespont on Sian.
+Capabilities:
+True to its name, the Zhei sneaks about under the cloak of its Hellespont Lite stealth armor, seeking opportunities to employ its extended range large laser.
+The Zhei shares many components with the Sha Yu, and this greatly simplified its design and construction for the engineers.
+At first, the Zhei mounted some jump jets for extended maneuverability, but severe interference problems on the sensors from the jets forced the designers to drop them. Engineers decided to use more armor on the mech instead, but they are still trying to work out a jump capable version.
+Battle History:
+Zhei's were first seen in combat as House Liao units attacked into the Tikonov Reaches as the Word of Blake forces crashed into the Capellan March units defending the region. In many cases, House Liao units landed just hours before or after the defending Davion were crushed.
+The Zhei design played a huge part in the attacks, slashing into exposed Word of Blake supply lines and disrupting their communications with their ECM.
+The worlds liberated by House Liao now remain in their hands, while surviving Davion troops were repatriated back to the Federated Suns. In effect, the Capellan Confederation has reclaimed the Tikonov Commonality.
+Deployment
+The Zhei is fast becoming one of the most popular light mechs around, with its excellent blend of speed and striking power. The relatively low cost doesn't hurt either, as Capellan Home Guards units unable to afford cutting edge Sha Yus use the Zhei as a replacement.
+Type/Model: |
+Zhei ZE-5 |
+Mass: |
+30 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+51 pts Endo Steel |
+14 |
+1.50 |
+(Endo Steel Loc: 1 HD, 3 LA, 3 RA, 3 LT, 3 RT, 1 CT)
+Engine: |
+210 |
+6 |
+9.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+6 |
+.00 |
+(Heat Sink Loc: 1 LT, 1 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+104 pts Stealth |
+12 |
+6.50 |
+(Armor Crit Loc: 2 LA, 2 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+10 |
+14 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+7 |
+10/10 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+5 |
+10/10 |
+|
+L/R Leg: |
+7 |
+14/14 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+1 Guardian ECM |
+RT |
+0 |
+|
+2 |
+1.50 |
+1 ER Small Laser |
+CT |
+2 |
+|
+1 |
+.50 |
+Stealth Armor Heat |
+|
+10 |
+|
+|
+|
+TOTALS: |
+|
+24 |
+|
+68 |
+30.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,339,765 C-Bills |
+Battle Value: |
+833 |
+Cost per BV: |
+4,009.32 |
+Weapon Value: |
+351 / 351 (Ratio = .42 / .42) |
+Damage Factors:     |
+SRDmg = 9; MRDmg = 6; LRDmg = 2 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 2/1/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 8 |
+|
+Specials: ecm |
+Created with HeavyMetal Pro
+Back

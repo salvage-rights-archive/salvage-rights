@@ -1,0 +1,20 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_panzer_20230607.html
+Title: BattleTech RPG - panzer
+Source URL: https://ziprpg.tripod.com/btech/panzer.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (7124 characters)
+Translation date: 2026-12-20
+---
+"In Battletech battles, the Mechs reign supreme", is an easily heard phrase, but not entirely true. "Panzer divisions" are formed almost exclusively by vehicles and infantry and through a rigid tactical organization and some numerical superiority are able to defeat the Mech, the ultimate weapon of the Successor States. My challenge is that you confront Panzer units with their Mech spears, and see for yourself. To better understand what comes next it is recommended: Know the rules of Battletex, especially with the participation of vehicles and Infantry (which can be found in Battletec City and Pontech City).
+
+However, the threat of attack by other Successor States prevented the dispersal of the bulk of their Mechs forces, leaving internal conflicts to a mix of Mechs and vehicles of various types, commanded by inexperienced mech warriors. Lack of training, tactical discipline and the high cost of maintaining such an eclectic force resulted in embarrassing defeats, jeopardizing this policy of the House of Marik. It was then decided to create an auxiliary force, which, inspired in the 20th century, came to be called "Panzer Divisions", in reference to Nazi German tank units that revolutionized the war machines of the time, almost quickly subduing mankind.
+
+The availability of human material allowed the formation of a large infantry force, essential in guerrilla warfare. The training of a mechguerrilla is long and expensive, allowing him to operate alone tens of tons of firepower and armor. A vehicle is usually commanded by three people (driver, damper and commander ), who share the functions and can be trained simultaneously and quickly. A mechguerreiro must be able to make his own decisions and adapt to adverse tactical situations. Panzer divisions have a rigid and vertical command structure.
+
+HIP: transport with 4 tons of cargo capacity (usually 1 jump platoon). Jump troops: highly mobile, able to enter and exit the Hip in hovering flight, above the ground. MEDIA: combine some speed and firepower to the detriment of armor and versatility in adverse terrain. Formed by WHEELED VEHICLES (vehicles on wheels), it acts against lightweight Mechs with great efficiency. Basic equipment: Puma: it is capable of chasing any Mechs except the fastest vehicles. Armed with a hand-1/1 APC: it carries up to 4 tons (lower load, lower division, lower footing, higher load, etc.) where it is still capable of capturing the bullet, using the most of the land, and the use of the TONES ABBRACES (TONES AACTRACED) is also known as the BLACKED TONENTS, which is capable only of captured by the lower loaded vehicles, using lower load, and using the lower ground conditions of the tank.
+
+Marder: In addition to carrying 4 tons of cargo, it is armed with a medium laser and a machine gun, capable of providing fire support to its troops and other vehicles. Foot troops: they generally differ from the troops of the medium units by using heavier equipment (such as SRMs for example). The basic unit of the Panzer Division is the Lance (with four vehicles). The following are the Companies, consisting of 3 heavy transport lances (Hip, APC-1 or Marder) with 1 platoon for each vehicle and 2 combat vehicles (Pumah or Sultan).
+
+Refueling, maintenance and drone reconnaissance. TO TABLE. Let's start with the vehicle data. Click on the name of the vehicle for more information: Name: Tons. Engine. Ptos. Pto. Pts. Armor. Pt. Dispensers. Armament. PTO. ICE. Pty. Cargo. Hind 15 70 11/17 16/62/2 Parch. P.S. 2 LRM-5 24 Hip 5 5 7 7 7 11 17 11 17 17 16/10/2/10. Pty.4Tons. Puma 40 40 40 50 5/8/16/16/10.

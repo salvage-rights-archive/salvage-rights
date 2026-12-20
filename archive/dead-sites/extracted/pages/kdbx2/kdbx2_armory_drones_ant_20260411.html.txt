@@ -1,0 +1,164 @@
+SOURCE: https://kdbx2.tripod.com/Armory/Drones/Ant.htm
+WAYBACK CAPTURE: 20260411072116
+FILE: pages/kdbx2/kdbx2_armory_drones_ant_20260411.html
+TITLE: Ant
+
+Ant LDR-1 Light Drone
+Mass: 20 tons
+LDR-1 Ant (Prime)
+Chassis: Unknown
+Power Plant: Unknown 120 Compact
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+3 Medium Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+LDR-1 Ant
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 1
+Engine: 120 Compact 6
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks: 10 0
+Gyro: - Compact 3
+Cockpit: - Torso-Mounted 4
+Armor Factor: 48 3
+Internal Armor
+Structure Value
+Head 3 5
+Center Torso 6 7
+Center Torso(rear) 2
+R/L Torso 5 4
+R/L Torso(rear) 1
+R/L Arm 3 6
+R/L Leg 4 6
+Weapons and Ammo Location Critical Tonnage
+[Pod] Medium Laser LA 1 1
+[Pod] Medium Laser RA 1 1
+[Pod] Medium Laser H 1 1
+LDR-1 Ant (Alpha)
+Chassis: Unknown
+Power Plant: Unknown 120 Compact
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+1 LRM 5
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+LDR-1 Ant
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 1
+Engine: 120 Compact 6
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks: 10 0
+Gyro: - Compact 3
+Cockpit: - Torso-Mounted 4
+Armor Factor: 48 3
+Internal Armor
+Structure Value
+Head 3 5
+Center Torso 6 7
+Center Torso(rear) 2
+R/L Torso 5 4
+R/L Torso(rear) 1
+R/L Arm 3 6
+R/L Leg 4 6
+Weapons and Ammo Location Critical Tonnage
+[Pod] LRM 5 Ammo CT 1 1
+[Pod] LRM 5 H 1 2
+LDR-1 Ant (Beta)
+Chassis: Unknown
+Power Plant: Unknown 120 Compact
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+1 SRM 4
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+LDR-1 Ant
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 1
+Engine: 120 Compact 6
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks: 10 0
+Gyro: - Compact 3
+Cockpit: - Torso-Mounted 4
+Armor Factor: 48 3
+Internal Armor
+Structure Value
+Head 3 5
+Center Torso 6 7
+Center Torso(rear) 2
+R/L Torso 5 4
+R/L Torso(rear) 1
+R/L Arm 3 6
+R/L Leg 4 6
+Weapons and Ammo Location Critical Tonnage
+[Pod] SRM 4 Ammo CT 1 1
+[Pod] SRM 4 H 1 2
+LDR-1 Ant (Gamma)
+Chassis: Unknown
+Power Plant: Unknown 120 Compact
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+4 Machine Guns
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+LDR-1 Ant
+Technology Base: - Inner Sphere - Level 3 (Omni-Mech)
+Equipment Mass
+Internal Structure: - Composite 1
+Engine: 120 Compact 6
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks: 10 0
+Gyro: - Compact 3
+Cockpit: - Torso-Mounted 4
+Armor Factor: 48 3
+Internal Armor
+Structure Value
+Head 3 5
+Center Torso 6 7
+Center Torso(rear) 2
+R/L Torso 5 4
+R/L Torso(rear) 1
+R/L Arm 3 6
+R/L Leg 4 6
+Weapons and Ammo Location Critical Tonnage
+[Pod] Machine Gun LA 1 0.5
+[Pod] Machine Gun LA 1 0.5
+[Pod] Machine Gun RA 1 0.5
+[Pod] Machine Gun RA 1 0.5
+[Pod] Machine Gun Ammo CT 1 1
+Back to Drone Mechs

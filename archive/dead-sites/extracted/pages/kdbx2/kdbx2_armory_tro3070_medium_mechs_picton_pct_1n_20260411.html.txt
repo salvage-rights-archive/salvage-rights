@@ -1,0 +1,224 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/picton_pct-1n.htm
+WAYBACK CAPTURE: 20260411072124
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_picton_pct_1n_20260411.html
+TITLE: TRO-3070 - Picton PCT-1N
+
+BattleMech Technical Readout
+Type/Model: |
+Picton PCT-1N |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Thor-4a Endo Steel |
+Power Plant: |
+275 Magna XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Odin's Own Model 35 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Norse CASE Standard |
+Armament:
+1 Defiance 1001 ER PPC
+2 Kallon Sure-Shot C3-MU C³ Master Computers
+1 Defiance Model XII ER Medium Laser
+1 Generation Streak SRM 6
+1 Defiance Model IV ER Small Laser
+Manufacturer:    Blue Shot Weapons
+Location:    Loxley
+Communications System:    Tek BattleCom
+Targeting & Tracking System: FireScan with C3 Master
+Overview:
+The Haig was poorly received, to say the least, by the LAAF. However, the High Command did see the advantage in having a mobile command mech with 2 C3 masters, and asked for submissions in 3067.
+The Picton was the final result, proposed by Blue Shot. Based on the Starslayer, the Picton is considered a far better design than the 'yellow bellied' Haig.
+Capabilities:
+Two C3 masters comprise the centerpiece of the design, but it also packs a real bite with an ER PPC and an effective array of short ranged weapons, a streak rack and some lasers.
+The Picton has identical movement rates as the Starslayer, yet in order to carry the extra weight for the C3 masters, an XL engine was installed.
+The Picton is wel armored, and looks to be a mainstay of Lyran Commonwealth units in the future.
+Deployment
+The first run of Pictons have been sent to the Royal Guards and the Lyran Guards, all to company commanders.
+Type/Model: |
+Picton PCT-1N |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 1 HD, 5 LA, 5 RA, 2 LT, 1 RT)
+Engine: |
+275 XL |
+12 |
+8.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+176 pts Standard |
+0 |
+11.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+25 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+13 |
+19/19 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+17/17 |
+|
+L/R Leg: |
+13 |
+25/25 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 C³ Master Computer |
+RT |
+0 |
+|
+5 |
+5.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 C³ Master Computer |
+LT |
+0 |
+|
+5 |
+5.00 |
+1 Streak SRM 6 |
+LT |
+4 |
+15 |
+3 |
+5.50 |
+(Ammo Loc: 1 RT)
+1 ER Small Laser |
+CT |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS: |
+|
+26 |
+|
+75 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+14,903,844 C-Bills |
+Battle Value: |
+1,230 (+139 for C³) |
+Cost per BV: |
+12,116.95 |
+Weapon Value: |
+996 / 901 (Ratio = .81 / .73) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 10; LRDmg = 4 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 4/2 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 1 |
+|
+Class: MM,    Point Value: 12 |
+|
+Specials: c3m, c3m |
+Created with HeavyMetal Pro
+Back

@@ -1,0 +1,265 @@
+SOURCE: http://rabidwolverine7.tripod.com/Wolverine_WVR-7H.htm
+WAYBACK CAPTURE: 20010413030113
+FILE: pages/rabidwolverine7/rabidwolverine7_wolverine_wvr_7h_20010413.html
+TITLE: WVR-7H Wolverine - BattleMech Technical Readout
+
+WVR-7H Wolverine
+Heavy Metal
+File Drawing
+Board File
+BattleMech Technical Readout
+Type/Model: |
+Wolverine WVR-7H |
+Tech: |
+Inner Sphere / 3050 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Crucis-A Standard |
+Power Plant: |
+330 VOX XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+6 Northrup 12000 Standard Jump Jets |
+Jump Capacity:    |
+180 meters |
+Armor Type: |
+Kallon Unity Weave w. CASE Ferro-Fibrous |
+Armament:
+1
+ER PPC
+1 Guardian ECM
+1 Harpoon-6 SRM 6
+1
+Sutel Precision Line Medium Pulse Laser
+Manufacturer:
+Lancer Customizing
+Location:
+(Unknown)
+Communications System:
+Garret T11-b
+Targeting & Tracking System: Sync
+Tracker (39-42071)
+Overview:
+Designed as a heavy scout, the WVR-7H removes
+the General Motors Ultra Autocannon and its ammo replaces them
+with a Defiance Extended Range Partical Projection Cannon, allowing
+it to survive for extended periods behind enemy lines. The dangerous
+M.A.S.C. is replaced with Triple Strength Myomer, making the
+WVR-7H lethal in close combat situations, and increasing it's
+speed. Since the Autocannon ammunition is gone, the right torso
+CASE is no longer nescessary. The total weight savings allowed
+for the 7H's engine to be upgraded from a Nissan 275 XL to the
+VOX 330 XL. An additional jump jet is added to improve mobility,
+and a Guardian ECM Suite makes the unit not quite undetectable
+when hidden. Ammo for the SRM 6, however , remains at a mere
+15 salvo's. Pilots cut off from supply lines are advised to use
+it sparingly.
+Notable 'Mechs & MechWarriors:
+Captain Jack McCall is the third in command
+of the Lambert's Lancers Mercenary unit, the commanding officer
+of 12th Company (1st Battalion, 2nd Company) and by extension
+the 121st Medium Command lance. McCall displays an aggressive,
+nearly insane style of combat, and other than the fact that he
+rely's heavily on his jump jets, is fairly unpredictable in battle.
+He has successfully performed the famed Death from Above maneuver
+on at least two separate occasions. In a recent raid on a Jade
+Falcon occupied world, McCall (Accompinied by a lance of 'Mechs,
+and a lance of VTOL's at the time) and his men ran into a Nova
+of Falcon's. Though McCall's Wolverine was scoured almost all
+it's armor in the engagement, the victory went to the Lancers,
+though at the end only McCall's 'Mech and a small VTOL were able
+to leave the field under their own power.
+McCall was recently offered a promotion, and command of the Lancer's
+first Battalion, which he declined due to his low opinion of
+Majors. Colonel Lambert is still officially in charge of the
+1st, until he can figure out a way to get McCall to take the
+promotion. Meanwhile the other two Captains of the first a referring
+to McCall as the "First among Equals" and he is taking
+care of the first's day to day operations as its unofficial commanding
+officer.
+Deployment
+Though there is evidence that the 7H was
+developed by NAIS, the 7H is seen almost exclusively in the Lancer's.
+Though it probably exists in the Federated Suns, Lyran Allaince,
+and St. Ives Compact, it could only exist in very limited numbers,
+and is probably exclusively assigned to special forces units.
+Type/Model: |
+Wolverine WVR-7H |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+|
+|
+|
+|
+Internal Structure: |
+91 pts Standard |
+0 |
+5.50 |
+Engine: |
+330 XL |
+12 |
+12.50 |
+Walking MP: |
+6 [7] |
+|
+|
+Running MP: |
+9 [11] |
+|
+|
+Jumping MP: |
+6 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Triple Strength Myomer: |
+|
+6 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+179 pts Ferro-Fibrous |
+14 |
+10.00 |
+(Armor Crit Loc: 5 LA, 2 RA, 3 LT, 4 RT) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+24 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+13 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+18/18 |
+|
+L/R Leg: |
+13 |
+25/25 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 Guardian ECM |
+RT |
+0 |
+|
+2 |
+1.50 |
+1 SRM 6 |
+LT |
+4 |
+15 |
+3 |
+4.00 |
+(Ammo Loc: 1 LT) |
+1 Medium Pulse Laser |
+HD |
+4 |
+|
+1 |
+2.00 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+6 Standard Jump Jets: |
+|
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 2 CT, 2 LL, 2 RL) |
+TOTALS: |
+|
+23 |
+|
+73 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+|
+Total Cost: |
+13,563,740 C-Bills |
+Battle Value: |
+1,461 |
+Cost per BV: |
+9,283.87 |
+Weapon Value: |
+1,250 / 1,250 (Ratio = .86 / .86) |
+Damage Factors:    |
+SRDmg = 21; MRDmg = 8; LRDmg = 4 |
+BattleForce2: |
+MP: 6J,    Armor/Structure: 4/2 |
+|
+Damage PB/M/L: 3/2/1,    Overheat:
+1 |
+|
+Class: MM,    Point Value: 15 |
+|
+Specials: ecm |
+By P. Baumgart

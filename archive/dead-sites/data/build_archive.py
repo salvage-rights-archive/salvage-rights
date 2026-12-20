@@ -490,6 +490,33 @@ SITES = [
     ('chtulhusworkshop', 'chtulhusworkshop - Battletech tag', 'https://chtulhusworkshop.wordpress.com/tag/battletech/',
      'live Spanish hobby blog, inactive', 'archived 2026-12-20 (live copies)',
      'Spanish hobby blog; BattleTech tag page and one Battletech on Bottlecaps building post saved (2 pages, translated to English); found through Exa MCP search.'),
+    ('kdbx2', "The Nice Guy's BattleTech Homepage (kdbx2.tripod.com)", 'http://kdbx2.tripod.com/',
+     'dead (DNS NXDOMAIN; Tripod host dead)', 'archived 2004-2026 (Wayback copies)',
+     "Tripod BattleTech fan site by Yeo Jia Tian (The Nice Guy) of Singapore: custom BattleMech armory, drones, Featured 'Mechs, fan Technical Readout TRO-3070, two fan fiction series and site pages; 174 HTML pages saved from Wayback on 2026-12-20 (10 .002 image files skipped); Tripod DNS fails."),
+    ('rabidwolverine7', "Rabid Wolverine's BattleTech page (Tripod)", 'http://rabidwolverine7.tripod.com/Btech.html',
+     'dead (DNS NXDOMAIN; Tripod host dead)', 'archived 2001-2019 (Wayback copies)',
+     "BattleTech section of Rabid Wolverine's Tripod RPG site: section index, Lancers fan fiction chapters, advanced parts, WVR-7H Wolverine custom 'Mech page and Technical Readout; 7 BattleTech HTML pages saved; other RPG sections skipped; Tripod DNS fails."),
+    ('graybandit0', 'LEGO BattleTech - Clan Ice Panther (Tripod)', 'http://graybandit0.tripod.com/',
+     'dead (DNS NXDOMAIN; Tripod host dead)', 'archived 2001-2026 (Wayback copies)',
+     "Ryan's LEGO BattleTech site with Clan Ice Panther, Ryan's Elite Mech Force, LEGO BattleMech designs, Clan Fleet Ships and Clan Sector 62; 71 HTML pages saved; 2 LEGO Digital Designer .ldr files and duplicate directory URLs skipped; Tripod DNS fails."),
+    ('ziprpg', "FANZINE - Micchi's homepage (ZIPrpg, Tripod)", 'http://ziprpg.tripod.com/fanzine.htm',
+     'dead (DNS NXDOMAIN; Tripod host dead)', 'archived 2005-2023 (Wayback copies)',
+     "Brazilian Portuguese RPG and BattleTech fanzine by Micchi (since 1998); BattleTech RPG section and fanzine home saved (18 pages, translated to English); non-BattleTech RPG, Guerra and other sections skipped; Tripod DNS fails."),
+    ('speck2900', "Speck's Website - Lyran Suns Stable and ToC 3025 PBEM (Tripod)", 'http://speck2900.tripod.com/',
+     'dead (DNS NXDOMAIN; Tripod host dead)', 'archived 2002-2003 (Wayback copies)',
+     "Speck's BattleTech play-by-mail site with Lyran Suns Stable, ToC: 3025 PBEM, events and links; 6 HTML pages saved; the toc3025.html target was not captured; Tripod DNS fails."),
+    ('lordkhyron', 'My Mech World!! / Akira / BattleTech CCG Page (Angelfire)', 'http://www.angelfire.com/mi/lordkhyron/',
+     'dead (DNS NXDOMAIN; Angelfire host dead)', 'archived 1999 and 2001 (Wayback copies)',
+     "Akira's Angelfire home page for BattleTech CCG and mech content; 2 HTML captures saved (1999 and 2001); Angelfire DNS fails."),
+    ('dyrewolfes_den', "Dyrewolfe's Battletech Archive (Angelfire)", 'https://www.angelfire.com/fang/dyrewolfes_den/btech.html',
+     'dead (DNS NXDOMAIN; Angelfire host dead)', 'archived 2009-2020 (Wayback copies)',
+     "Dyrewolfe's Den home page and BattleTech section on Angelfire: archive front page, fan field manual, faction and unit histories, MegaMek and links pages; 45 HTML pages saved; non-BattleTech personal sections skipped; found through Exa MCP search; Angelfire DNS fails."),
+    ('aol_lordmagnus', "Lord Magnus's Realm (AOL Hometown)", 'http://members.aol.com/mschwaab/',
+     'AOL Hometown pages gone; members.aol.com redirects to AOL portal', 'archived 2000-2003 (Wayback copies)',
+     "Lord Magnus's BattleTech CCG and board game site on AOL Hometown: CCG section pages, variant rules, homemade card galleries for 3025, 3050 and 3060 'Mechs, Box Powers, Classic BattleTech and MechWarrior: Dark Age pages; 54 BattleTech HTML pages saved (the only capture of 3025p4.htm is an AOL 404 page); Babylon 5, World of Darkness, Star Wars and Mage Knight pages skipped; found through Exa MCP search."),
+    ('aol_mercsguild', "Merc's Guild on AOL and Mechlab", 'http://members.aol.com/mercsguild/',
+     'AOL Hometown pages gone; redirect target dragonfire.net is now parked', 'archived 1998-1999 (Wayback copies)',
+     "AOL pages of the Merc's Guild BattleTech fan group: two redirect notices to dragonfire.net/~mercsguild/ and the Mechlab fan 'Mech editor page by Flashlight Media Systems; 2 HTML pages saved (a second identical redirect capture was skipped); boards/btech capture is an AOL 404 page; dragonfire.net target is now a parked search page."),
 ]
 
 PAGES = [
@@ -1624,6 +1651,13 @@ if os.path.exists(_FANZINE_PAGES_PATH):
     PAGES.extend(tuple(row) for row in _fanzine_data['pages'])
     FAN_CONTENT.extend(tuple(row) for row in _fanzine_data['fan'])
 
+_OLDHOSTS_PAGES_PATH = os.path.join(ROOT, 'data', 'oldhosts_pages.json')
+if os.path.exists(_OLDHOSTS_PAGES_PATH):
+    with open(_OLDHOSTS_PAGES_PATH, encoding='utf-8') as _oldhosts_file:
+        _oldhosts_data = json.load(_oldhosts_file)
+    PAGES.extend(tuple(row) for row in _oldhosts_data['pages'])
+    FAN_CONTENT.extend(tuple(row) for row in _oldhosts_data['fan'])
+
 _flames_images = sum(1 for _p in PAGES if _p[0] == 'flames_of_vengence' and str(_p[1]).lower().endswith(('.jpg', '.gif')))
 _salcrump_images = sum(1 for _p in PAGES if _p[0] == 'salcrump' and str(_p[1]).lower().endswith(('.jpg', '.gif')))
 
@@ -1886,7 +1920,9 @@ CHECKS = [
     ('New Zealand club follow-up checks', 'https://www.christchurchwargaming.co.nz/', '200', 'no new BattleTech pages; commercial and social pages skipped', 'Christchurch Wargaming Club, North Shore Wargames Club, Auckland City Guard blog, Hamilton Immortals (live 404; old site had no BattleTech content) and the old chchwargaming.org.nz forum had no BattleTech pages; Hobby Master Randall Bills event page was commercial; Battletech NZ, BattleTech Downunder and AMC Facebook groups, Discords and YouTube channels were not archived; The Valhalla Club podcast is based in Colorado; no other New Zealand BattleTech club or forum page was found.'),
     ('Exa MCP fanzine and fan content searches', 'https://mcp.exa.ai/mcp', '200', '24 searches run; leads filtered', 'Used the hosted Exa MCP endpoint on 2026-12-20 with the keyless web_search_exa tool (the keyless endpoint offered only web_search_exa and web_fetch_exa, not web_search_advanced_exa or key fields). 24 natural-language searches in three batches covered BattleTech fanzines and fan magazines, fan TROs, fan fiction, fan rules, custom designs, old webring and Geocities pages, fan art, fan comics, play-by-mail, regional blogs and fan newsletters. Every result was filtered against manifest_pages.csv and local libraries; 27 new live fan sites and 235 items were added.'),
     ('Exa fanzine leads already held', 'https://www.sarna.net/files/media/magazines/', '200', 'already archived or held; not duplicated', 'Exa returned Sarna.net magazines, Old BattleTech Fanzeitschriften downloads, BattleInt ComNet and MFUK pages and OurBattleTech fanbooks already in this archive, MekTek issues in JBTIICRework and official Shrapnel and BattleTechnology pages; none were copied again.'),
-    ('Old webring and fan sites unreachable (2026-12-20)', 'http://kdbx2.tripod.com/', '000', 'DNS failure; Wayback offline', 'DNS lookup failed for kdbx2.tripod.com, www.angelfire.com/mi/lordkhyron/, rabidwolverine7.tripod.com, graybandit0.tripod.com, speck2900.tripod.com, ziprpg.tripod.com, fluency.paintedtarget.org and mechheadpodcast.tripod.com; Internet Archive returned Temporarily Offline for Wayback availability checks during this pass, so these old fan sites could not be archived now. cyberhawk1.fortunecity.ws loads only a moving-in placeholder; the lacasse designs page returns HTTP 404.'),
+    ('Old webring and old-host sites retry (2026-12-20)', 'http://kdbx2.tripod.com/', '000', 'DNS dead; Wayback copies saved', 'Tripod and Angelfire DNS still fails (NXDOMAIN for kdbx2.tripod.com, www.angelfire.com, rabidwolverine7.tripod.com, graybandit0.tripod.com, speck2900.tripod.com, ziprpg.tripod.com, mechheadpodcast.tripod.com and www.tripod.com). Wayback was back online: Wayback copies saved for kdbx2.tripod.com (174 pages), graybandit0.tripod.com (71), rabidwolverine7.tripod.com (7), ziprpg.tripod.com (18), speck2900.tripod.com (6), angelfire.com/mi/lordkhyron (2) and angelfire.com/fang/dyrewolfes_den (45). mechheadpodcast.tripod.com has no Wayback captures; fluency.paintedtarget.org was not retried in this old-host pass.'),
+    ('AOL member pages not recoverable (2026-12-20)', 'http://members.aol.com/OvKhan/', '000', 'AOL redirects to portal; only 404 captures', 'members.aol.com and hometown.aol.com old pages now redirect to https://www.aol.com/. Wayback captures for members.aol.com/OvKhan/, /Slicer962/ and /mercsguild/boards/btech/ are AOL Hometown page-not-found pages; members.aol.com/Weenydude/BATTLETECH.html has no captures; members.aol.com/mschwaab/ (54 pages) and mercsguild/fms/mechlab/ (Mechlab) were saved; the only 3025p4.htm capture is an AOL 404 page.'),
+    ('FortuneCity old sites retry (2026-12-20)', 'http://cyberhawk1.fortunecity.ws/', '200', 'moving-in placeholder; no Wayback capture', 'cyberhawk1.fortunecity.ws loads only a moving-in placeholder; Wayback has no captures for cyberhawk1.fortunecity.ws or cyberhawk1.fortunecity.com. aivincen.fortunecity.ws was already archived in the Exa pass; other FortuneCity .ws leads from Exa had no Wayback captures and were not archived.'),
     ('Exa fanzine and fan leads skipped', 'https://battletechfanonwiki.miraheze.org/wiki/Category:Fan_Technical_Readouts', '403', 'blocked, commercial, platform or non-BattleTech leads skipped', 'The Miraheze BattleTech Fanon Wiki and Lostech Wiki returned HTTP 403 bot protection; battletech.rpg.hu is a JavaScript-only Mech Factory application; Banzaidyne APAGear II is a general mecha RPG fanzine with no BattleTech content; pdfcoffee and the already-archived Battletech Fanon Wiki were skipped; Dropbox, MediaFire, Google Drive, OneDrive and od.lk links, itch.io, Scribd, Yumpu, DeviantArt, private Discord invites and the Whately Academy and TV Tropes pages were not archived. Commercial shops, official forum threads and social media were skipped; the sorrowclown.de directory returns HTTP 403 but its Commando Quarterly PDF downloaded directly.'),
 ]
 

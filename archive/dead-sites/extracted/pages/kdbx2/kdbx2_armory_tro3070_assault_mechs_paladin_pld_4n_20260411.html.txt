@@ -1,0 +1,237 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Assault%20Mechs/paladin_pld-4n.htm
+WAYBACK CAPTURE: 20260411072121
+FILE: pages/kdbx2/kdbx2_armory_tro3070_assault_mechs_paladin_pld_4n_20260411.html
+TITLE: TRO-3070 - Paladin PLD-4N
+
+BattleMech Technical Readout
+Type/Model: |
+Paladin PLD-4N |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+80 tons |
+Chassis: |
+Dorwinion Mk II Endo Steel |
+Power Plant: |
+320 Nissan XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+3 McCloud Specials (Reinforced) Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+StarGuard CIV w. CASE Standard |
+Armament:
+1 Blackwell Fury Gauss Rifle
+1 GM Whirlwind Autocannon/5
+4 Magna Mk VI ER Medium Lasers
+1 Kallon Sure-Shot C3-SU C³ Slave Unit
+1 BlazeFire Sweetshot ER Large Laser
+Manufacturer:    Achernar BattleMechs
+Location:    New Avalon
+Communications System:    Achernar Electronics HICS-15
+Targeting & Tracking System: Federated Hunter Type 3
+Overview:
+Built almost as a counterpoint to the Baldur, the Paladin is the Federated Sun's own effort to symbolize its own resurgence as a state after the ruinous civil war.
+Produced on New Avalon by Achernar BattleMechs from the repaired factories, the Paladin stands proudly as an all purpose battlemech.
+Capabilities:
+Outfitted with many pieces of advanced technology, one piece of equipment stands out, the class 5 Mydron autocannon. Considered to be outclassed by the modern ultra and LBX class variants, it was interesting why the Paladin employed this obsolete weapon.
+It turns out that units in the Federated Suns were having difficulty using the new speciality ammuntion types. The rapid modernization of the AFFS in recent years has proved a double edged sword, with many elite units using more advanced autocannons and unable to use the various autocannon munitions. The Paladin was conceived as a way to introduce the enemies of the Federated Suns to their new ammunition technology, and so mounted the Mydron, along with two tons of ammunition.
+McCloud Specials jump jets offer the Paladin excellent mobility for an assault mech, while the heavy armor allows it to withstand great amounts of enemy firepower.
+Variants:
+One version that has appeared with the Comguards is the 4C, which   swaps out one of the medium lasers and a bit more armor for a C3i unit.
+Notable 'Mechs & MechWarriors:
+Arthur Fiat
+A well known mercenary in the Inner Sphere, Arthur is infamous for never losing a fight.
+EVER.
+His first action came in the 4th Succession War, where he fought alongside many Davion forces as a freelance mercenary. Many times, opposing Liao forces, even entire lances, fell before his lone mech. Arthur was awarded numerous medals for his contributions.
+Strangely enough, he signed on with the Capellans next, and helped them to beat off the Anduriens and Canopans.
+The next few decades saw Arthur fighting for nearly every house in the Inner Sphere, and even one clan, the Jade Falcons, when a merchant escort contract got him into Jade Falcon territory during the Hegira War. The Steel Vipers attacked him, and a pissed off Arthur ended up helping the Falcons thrash the Vipers silly.
+A quick review of his contracts revealed that the side he fought for always won, leading people to conclude that either he was an excellent picker of winning sides, or just dumb lucky.
+Arthur sat out the FC Civil War, claiming it was too dirty, and is currently pondering signing on with the Star League Defense Force, after helping the Wolf Dragoons kick Wobblie butt all the way back to Terra.
+Somehow, Arthur was able to claim a new Paladin from the fighting during the jihad, and the "Implausibility", as he has named his mech, has been known to take down entire companies by itself, via shots using armor piercing ammunition from the autocannon and headchopping from the gauss rifle.
+Deployment
+Paladins have appeared in almost all AFFS regular units, as well as some Com Guard divisions, particularly those supporting Victor Davion as Precentor Martial.
+Type/Model: |
+Paladin PLD-4N |
+Mass: |
+80 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+122 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 1 HD, 4 LA, 1 RA, 5 RT, 1 CT, 1 LL, 1 RL)
+Engine: |
+320 XL |
+12 |
+11.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+240 pts Standard |
+0 |
+15.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+25 |
+37 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+17 |
+26/26 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+13 |
+25/25 |
+|
+L/R Leg: |
+17 |
+32/32 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+16 |
+9 |
+17.00 |
+(Ammo Loc: 2 LT)
+1 Autocannon/5 |
+LA |
+1 |
+40 |
+6 |
+10.00 |
+(Ammo Loc: 2 LT)
+2 ER Medium Lasers |
+RT |
+10 |
+|
+2 |
+2.00 |
+1 C³ Slave Unit |
+RT |
+0 |
+|
+1 |
+1.00 |
+1 ER Large Laser |
+LT |
+12 |
+|
+2 |
+5.00 |
+2 ER Medium Lasers |
+LT |
+10 |
+|
+2 |
+2.00 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+3.00 |
+(Jump Jet Loc: 1 CT, 1 LL, 1 RL)
+TOTALS: |
+|
+34 |
+|
+77 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+18,859,441 C-Bills |
+Battle Value: |
+1,737 (+281 for C³) |
+Cost per BV: |
+10,857.48 |
+Weapon Value: |
+2,412 / 2,412 (Ratio = 1.39 / 1.39) |
+Damage Factors:     |
+SRDmg = 28; MRDmg = 20; LRDmg = 10 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/3 |
+|
+Damage PB/M/L: 4/4/2,    Overheat: 2 |
+|
+Class: MA,    Point Value: 17 |
+|
+Specials: c3s |
+Created with HeavyMetal Pro
+Back

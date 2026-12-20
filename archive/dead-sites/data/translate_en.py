@@ -66,6 +66,7 @@ LANGUAGES = {
     'edgepedia_hi': 'hi',
     'edgepedia_ar': 'ar',
     'btbr_club': 'pt',
+    'ziprpg': 'pt',
     'forum_adrenaline': 'pt',
     'cabattletech': 'es',
     'cbtenargentina': 'es',

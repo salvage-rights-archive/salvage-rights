@@ -1,0 +1,499 @@
+SOURCE: http://kdbx2.tripod.com/Armory/TRO-3070/Light%20Mechs/scissorback_SCRB-1.html
+WAYBACK CAPTURE: 20130303075226
+FILE: pages/kdbx2/kdbx2_armory_tro3070_light_mechs_scissorback_scrb_1_20130303.html
+TITLE: TRO-3070 - Scissorback SCRB-1(base)
+
+Close Ad
+BattleMech Technical Readout
+Type/Model: |
+Scissorback SCRB-1(base) |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+35 tons |
+Chassis: |
+Star League TTS Endo Steel |
+Power Plant: |
+245 Magna Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Defender Steel Mesh Ferro-Fibrous |
+Armament:
+None
+Manufacturer:    Wolverine Claw Works
+Location:    Minnesota
+Communications System:    Combat Comm 246
+Targeting & Tracking System: Spotsight 80
+Overview:
+With the exhaustive war with the Race, the Republic of Minnesota Armed Forces(ROMAF) needed to simplify their logistics and supply network in order to maintain their offensive operations into Sewshan territory.
+In 2920, ROMAF received a technological update from the Shadow Tigers concerning the omnimechs that had appeared in the clans, along with a few salvaged chassis, in exchange for some of their own industrial base.
+It did not take long for ROMAF planners to realize the godsend the information presented. With omnimech technology, they could produce a few base chassis, send them onto their units, who would then equip them as they saw fit.
+In order to test out the concept, ROMAF first commisioned the Scissorback.
+Capabilities:
+The Scissorback was meant to fill the light mech role of scouting and mobile support. As such, it weighs 35 tons, and has a top speed of 118 kph.
+Utilizing endo steel sturcture and ferro fibrous armor, the Scissorback lacks an XL engine as ROMAF felt it would be too expensive, and too large a drain on their still fragile economy.
+The primary configuration of the mech uses an array of lasers, backed by a TAG for use against heavy Sewshan defenses. The all energy weapon loadout also allows it to operate behind enemy lines for extended periods.
+The alpha variant is intended for light fire support, much like the Valkyrie mech of the Federated Suns, to the point that it imitates almost exactly the configuration.
+The next variant is the electronics scout, packed with ECM and active probes to flush out enemies and disrupt communications.
+The last variant is an infighter, with a medium pulse laser, a machine gun, and a 4 pack SRM launcher.
+Battle History:
+Scissorbacks have performed admirably in many battles since their inception, turning the tide in more than one battle with the Sewshan.
+In 2996, a ROMAF battalion was dropped into the final Sewshan-held world of Sewshawar, their homeworld and capital on a recon mission.
+Anticipating heavy vehicle and infantry opposition, the commander first armed his Scissorbacks with machine guns and flamers. After disposing of the defending units, the Scissorbacks were reconfigured with active probes for their mapping mission. The battalion lifted off with only two lances lost.
+Notable 'Mechs & MechWarriors:
+Brigadier Hakoli
+One of those Sewshan on Untelm that had grown up with Minnesota ideals, Hakoli was the fourth generation of Sewshan to receive an education in the cultural mores of the human Minnesotans.
+Even though Sewshan were not obligated to serve in the draft, Hakoli nevertheless volunteered for military service. Found to have high aptitude for mech combat, he was assigned to the Saunders Combat School for mech training. Graduating in the top 5% of his class alongside his human peers, Hakoli soon proved his loyalties and courage in the final battles for the Sewshan homeworld, his even handed methods and unique position as a Sewshan combat officer in the ROMAF prompting many Sewshan to cease their resistance.
+Eventually, Hakoli became a Brigadier, the first Sewshan ever to reach such exalted rank. He serves as an inspiring example to many other Sewshan of the virtues of the Minnesota system.
+He swears by his Scissorback, which was also his very first mech. Named "Ulacai Siss", or "Forked Tongue", it was the last sight of many an unwary Sewshan combat unit.
+Deployment
+Scissorbacks compose nearly 90% of all ROMAF light mechs, with the remainder being specialized designs like the Mongoose, Talon, and Hussar mechs.
+Clan Wolverine, the elite and exclusive fighting arm of ROMAF, also utilizes the Scissorback extensively, though Troopers and Garnets are far more common in the clan touman.
+Type/Model: |
+Scissorback SCRB-1(base) |
+Mass: |
+35 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+58 pts Endo Steel |
+14 |
+2.00 |
+(Endo Steel Loc: 1 HD, 3 LA, 3 RA, 3 LT, 3 RT, 1 CT)
+Engine: |
+245 |
+6 |
+12.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+3 |
+.00 |
+(Heat Sink Loc: 1 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+116 pts Ferro-Fibrous |
+14 |
+6.50 |
+(Armor Crit Loc: 3 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+15 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+L/R Side Torso: |
+8 |
+12/12 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+8 |
+15/15 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+TOTALS: |
+|
+0 |
+|
+62 |
+26.50 |
+Crits & Tons Left: |
+|
+|
+|
+16 |
+8.50 |
+Calculated Factors: |
+Total Cost: |
+3,625,201 C-Bills |
+Battle Value: |
+496 |
+Cost per BV: |
+7,308.87 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 1; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 1/-/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 5 |
+|
+Specials: omni |
+Primary Configuration
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+3 |
+.00 |
+(Heat Sink Loc: 1 RT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+2 Medium Lasers |
+LA |
+6 |
+|
+2 |
+2.00 |
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+1 TAG |
+CT |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+20 |
+|
+68 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,201,060 C-Bills |
+Battle Value: |
+939 |
+Cost per BV: |
+4,473.97 |
+Weapon Value: |
+734 / 734 (Ratio = .78 / .78) |
+Damage Factors:     |
+SRDmg = 17; MRDmg = 7; LRDmg = 2 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 9 |
+|
+Specials: omni, tag |
+Configuration A
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+3 |
+.00 |
+(Heat Sink Loc: 1 RT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 LRM 10 |
+LT |
+4 |
+24 |
+4 |
+7.00 |
+(Ammo Loc: 2 LT)
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+9 |
+|
+68 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,114,576 C-Bills |
+Battle Value: |
+802 |
+Cost per BV: |
+5,130.39 |
+Weapon Value: |
+415 / 415 (Ratio = .52 / .52) |
+Damage Factors:     |
+SRDmg = 6; MRDmg = 6; LRDmg = 3 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 2/1/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 8 |
+|
+Specials: omni, if |
+Configuration B
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+3 |
+.00 |
+(Heat Sink Loc: 1 RT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 Beagle Active Probe |
+RT |
+0 |
+|
+2 |
+1.50 |
+1 Streak SRM 2 |
+RT |
+2 |
+50 |
+2 |
+2.50 |
+(Ammo Loc: 1 RT)
+1 Guardian ECM |
+LT |
+0 |
+|
+2 |
+1.50 |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+17 |
+|
+71 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+7 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,821,638 C-Bills |
+Battle Value: |
+958 |
+Cost per BV: |
+5,033.03 |
+Weapon Value: |
+638 / 615 (Ratio = .67 / .64) |
+Damage Factors:     |
+SRDmg = 16; MRDmg = 6; LRDmg = 0 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 3/2/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 10 |
+|
+Specials: omni, ecm, prb |
+Configuration C
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+3 |
+.00 |
+(Heat Sink Loc: 1 RT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Pulse Laser |
+RA |
+4 |
+|
+1 |
+2.00 |
+1 Machine Gun |
+LA |
+0 |
+100 |
+2 |
+1.00 |
+(Ammo Loc: 1 RT)
+1 SRM 4 |
+LT |
+3 |
+25 |
+2 |
+3.00 |
+(Ammo Loc: 1 RT)
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+7 |
+|
+72 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,177,857 C-Bills |
+Battle Value: |
+692 |
+Cost per BV: |
+6,037.37 |
+Weapon Value: |
+267 / 267 (Ratio = .39 / .39) |
+Damage Factors:     |
+SRDmg = 9; MRDmg = 1; LRDmg = 0 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 2/1/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 7 |
+|
+Specials: omni |
+Back

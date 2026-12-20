@@ -1,0 +1,439 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/warden_wrd-2n.htm
+WAYBACK CAPTURE: 20260411072123
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_warden_wrd_2n_20260411.html
+TITLE: TRO-3070 - Warden WRD-2N
+
+BattleMech Technical Readout
+Type/Model: |
+Warden WRD-2N |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Geometric 300X Hard Core Endo Steel |
+Power Plant: |
+300 General Motors Light Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+5 Syrtis Lifters Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Kallon Royalstar w. CASE Ferro-Fibrous |
+Armament:
+1 Johnston High Speed ER PPC
+3 Sutel IX Medium Lasers
+1 Generation Streak SRM 6
+Manufacturer:    Johnston Industries
+Location:    New Syrtis
+Communications System:    Johnston Wide Band
+Targeting & Tracking System: Rander Pinpoint-HY
+Overview:
+The Capellan March's border defenses were left in tatters after the end of the Civil War. In order to boost their garrisons, Duke George Hasek ordered Johnston Industries to produce a new medium mech design for defense. To make his intentions to defend the Capellan March clear, George Hasek named the new mech Warden.
+Capabilities:
+The specifications called for a fast medium mech with substantial firepower and survivability. This combination was found to be quite impossible until plans for GM's new light engine appeared on the supervisor's desk. Almost immediately, all their problems were solved.
+An extended range Johnston High Speed PPC constituted the mech's long range firepower, while 3 medium lasers and a deadly streak 6 rack awaited any opponent who managed to close in through the particle cannon barrage.
+5 jump jets gave it a jump distance of 150 meters, and ferro fibrous armor provided almost the maximum amount of protection for a mech of its class.
+Battle History:
+Wardens were among the first to be hit hard by the brunt of the Word of Blake jihad when the Blakists poured out of the Chaos March into the Tikonov Reaches in an attempt to gut the Federated Suns.
+On New Hessen, two Wardens were hit by a close combat Blakist lance. The two Davion mechs used their mobility to stay away from their enemies, wearing them down in two hours of hit and run fighting before they were finally cornered. Unfortunately for the Blakists, the Wardens had inflicted so much damage by that time that their streak racks easily tore the Blakists apart.
+Notable 'Mechs & MechWarriors:
+Mechwarrior Alice Rayne
+One of the two Warden mechwarriors who fought on New Hessen, Alice scored at least 7 confirmed kills over the Word of Blake before her short-handed company was forced to withdraw deeper into the Capellan March.
+With House Liao's virtual takeover of the Tikonov Reaches, Alice's hatred of the Capellan Confederation had reached psychotic levels, since she firmly believed that it was the Capellan March which should be in control of those worlds, as they were the ones who had borne the brunt of the vicious fighting in the jihad.
+Deployment
+Wardens have been deployed mainly in the Capellan March, and are fast becoming as common as Caesars and Templars in the region. It is likely the mech will become a mainstay of the March defenses in the future.
+Type/Model: |
+Warden WRD-2N |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+14 |
+2.50 |
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+300 Light |
+10 |
+14.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+152 pts Ferro-Fibrous |
+14 |
+8.50 |
+(Armor Crit Loc: 3 LA, 3 RA, 6 LT, 2 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+22 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+8 |
+15/15 |
+|
+L/R Leg: |
+12 |
+21/21 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+3 Medium Lasers |
+LA |
+9 |
+|
+3 |
+3.00 |
+1 Streak SRM 6 |
+RT |
+4 |
+15 |
+3 |
+5.50 |
+(Ammo Loc: 1 RT)
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+28 |
+|
+78 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+8,418,000 C-Bills |
+Battle Value: |
+1,340 |
+Cost per BV: |
+6,282.09 |
+Weapon Value: |
+1,122 / 1,030 (Ratio = .84 / .77) |
+Damage Factors:     |
+SRDmg = 23; MRDmg = 9; LRDmg = 4 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 1 |
+|
+Class: MM,    Point Value: 13 |
+Created with HeavyMetal Pro
+BattleMech
+Technical Readout
+Type/Model: |
+Warden WRD-2N |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Geometric 300X Hard Core Endo Steel |
+Power Plant: |
+300 General Motors Light Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+5 Syrtis Lifters Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Kallon Royalstar w. CASE Ferro-Fibrous |
+Armament:
+1 Johnston High Speed ER PPC
+3 Sutel IX Medium Lasers
+1 Generation Streak SRM 6
+Manufacturer:    Johnston Industries
+Location:    New Syrtis
+Communications System:    Johnston Wide Band
+Targeting & Tracking System: Rander Pinpoint-HY
+Overview:
+The Capellan March's border defenses were left in tatters after the end
+of the Civil War. In order to boost their garrisons, Duke George Hasek
+ordered Johnston Industries to produce a new medium mech design for defense.
+To make his intentions to defend the Capellan March clear, George Hasek
+named the new mech Warden.
+Capabilities:
+The specifications called for a fast medium mech with substantial
+firepower and survivability. This combination was found to be quite
+impossible until plans for GM's new light engine appeared on the
+supervisor's desk. Almost immediately, all their problems were solved.
+An extended range Johnston High Speed PPC constituted the mech's long range
+firepower, while 3 medium lasers and a deadly streak 6 rack awaited any
+opponent who managed to close in through the particle cannon barrage.
+5 jump jets gave it a jump distance of 150 meters, and ferro fibrous armor
+provided almost the maximum amount of protection for a mech of its class.
+Battle History:
+Wardens were among the first to be hit hard by the brunt of the Word of
+Blake jihad when the Blakists poured out of the Chaos March into the Tikonov
+Reaches in an attempt to gut the Federated Suns.
+On New Hessen, two Wardens were hit by a close combat Blakist lance. The two
+Davion mechs used their mobility to stay away from their enemies, wearing
+them down in two hours of hit and run fighting before they were finally
+cornered. Unfortunately for the Blakists, the Wardens had inflicted so much
+damage by that time that their streak racks easily tore the Blakists apart.
+Notable 'Mechs & MechWarriors:
+Mechwarrior Alice Rayne
+One of the two Warden mechwarriors who fought on New Hessen, Alice scored at
+least 7 confirmed kills over the Word of Blake before her short-handed
+company was forced to withdraw deeper into the Capellan March.
+With House Liao's virtual takeover of the Tikonov Reaches, Alice's hatred of
+the Capellan Confederation had reached psychotic levels, since she firmly
+believed that it was the Capellan March which should be in control of those
+worlds, as they were the ones who had borne the brunt of the vicious
+fighting in the jihad.
+Deployment
+Wardens have been deployed mainly in the Capellan March, and are fast
+becoming as common as Caesars and Templars in the region. It is likely the
+mech will become a mainstay of the March defenses in the future.
+Type/Model: |
+Warden WRD-2N |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+14 |
+2.50 |
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 2
+LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+300 Light |
+10 |
+14.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+152 pts Ferro-Fibrous |
+14 |
+8.50 |
+(Armor Crit Loc: 3 LA, 3 RA, 6 LT, 2
+RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+22 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+8 |
+15/15 |
+|
+L/R Leg: |
+12 |
+21/21 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+3 Medium Lasers |
+LA |
+9 |
+|
+3 |
+3.00 |
+1 Streak SRM 6 |
+RT |
+4 |
+15 |
+3 |
+5.50 |
+(Ammo Loc: 1 RT)
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+28 |
+|
+78 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+8,418,000 C-Bills |
+Battle Value: |
+1,340 |
+Cost per BV: |
+6,282.09 |
+Weapon Value: |
+1,122 / 1,030 (Ratio = .84 / .77) |
+Damage Factors:     |
+SRDmg = 23; MRDmg = 9; LRDmg = 4 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 1 |
+|
+Class: MM,    Point Value: 13 |
+Created with HeavyMetal Pro
+Back

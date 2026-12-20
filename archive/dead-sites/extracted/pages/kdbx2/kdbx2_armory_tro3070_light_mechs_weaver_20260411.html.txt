@@ -1,0 +1,198 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Light%20Mechs/weaver.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_light_mechs_weaver_20260411.html
+TITLE: TRO-3070 - Weaver
+
+BattleMech Technical Readout
+Type/Model: |
+Weaver |
+Tech: |
+Clan / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+35 tons |
+Chassis: |
+FM 6 Light Endo Steel |
+Power Plant: |
+210 Light Force Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Clan Compound VI Special Ferro-Fibrous |
+Armament:
+1 Series 2c ER Medium Laser
+1 CC 6-rack Adv. Tact. Msl. 6
+1 Kolibri Delta Series Large Pulse Laser
+1 Series 1 Mk. 2a ER Small Laser
+Manufacturer:    Shadow Battlemech Plant #2
+Location:    Shadow
+Communications System:    Build 2985/4 Tacticom
+Targeting & Tracking System: Series IX TTS
+Overview:
+A low cost garrison mech for the Fire Mandrills, designed by Kindraa Sainze, the Weaver melds firepower and cost into a simple and effective package. While not the most cutting edge of clan design technology, the Weaver is a solid garrison design and a worthy addition to the Mandrill touman.
+Capabilities:
+The Weaver is based on an uninspired design philosophy of low cost and maintainence. With poor ground speed for its weight class, the Weaver also lacks jump jets, all in exchange for an acceptable level of firepower.
+A large pulse laser and an advanced tactical missile system with two tons of ammunition provide excellent offensive capability against most targets, while two lasers provide back up at close ranges.
+The Weaver is very heat efficient, and can fire all its weapons at its maximum movement rate without suffering any degradation in capability.
+The relative light armor of the mech is a disadvantage, compounded by its poor speed. The most common role for the Weaver is as a lightweight fire support mech, fighting at long range.
+Deployment
+Thw Weaver has appeared only in the various garrison clusters of the Fire Mandrills, the Kindraa Sainze selling the mech at discount prices to its fellow Kindraa in exchange for raw materials. For their part, the other Kindraa, esepcially Beyl-Grant, is pleased with the Weaver's performance.
+Type/Model: |
+Weaver |
+Mass: |
+35 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+58 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 HD, 1 LA, 1 RA, 1 LT, 1 RT, 1 LL, 1 RL)
+Engine: |
+210 |
+6 |
+9.00 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+4 |
+.00 |
+(Heat Sink Loc: 2 LT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+96 pts Ferro-Fibrous |
+7 |
+5.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+11 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+8 |
+10/10 |
+|
+L/R Side Torso (Rear): |
+|
+3/3 |
+|
+L/R Arm: |
+6 |
+10/10 |
+|
+L/R Leg: |
+8 |
+13/13 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 Adv. Tact. Msl. 6 |
+LA |
+4 |
+20 |
+5 |
+5.50 |
+(Ammo Loc: 2 LT)
+1 Large Pulse Laser |
+RT |
+10 |
+|
+2 |
+6.00 |
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+TOTALS: |
+|
+21 |
+|
+58 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+20 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,547,598 C-Bills |
+Battle Value: |
+1,175 |
+Cost per BV: |
+3,019.23 |
+Weapon Value: |
+1,042 / 1,042 (Ratio = .89 / .89) |
+Damage Factors:     |
+SRDmg = 22; MRDmg = 17; LRDmg = 7 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 2/3 |
+|
+Damage PB/M/L: 5/3/2,    Overheat: 0 |
+|
+Class: ML,    Point Value: 12 |
+Created with HeavyMetal Pro
+Back

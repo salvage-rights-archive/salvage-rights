@@ -1,0 +1,200 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Light%20Mechs/blade.htm
+WAYBACK CAPTURE: 20260411072120
+FILE: pages/kdbx2/kdbx2_armory_tro3070_light_mechs_blade_20260411.html
+TITLE: TRO-3070 - Blade
+
+BattleMech Technical Readout
+Type/Model: |
+Blade |
+Tech: |
+Clan / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+20 tons |
+Chassis: |
+Mk. VIII Light Endo Steel |
+Power Plant: |
+140 Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+7 Leaper Model, L2 Standard Jump Jets |
+Jump Capacity: |
+210 meters |
+Armor Type: |
+Forging ZK11 Ferro-Fibrous |
+Armament:
+3 Model V Heavy Medium Lasers
+Manufacturer:    Roche Production Facility 3
+Location:    Roche
+Communications System:    Build 5421/7 Tacticom
+Targeting & Tracking System: Mark 12 IHTDS
+Overview:
+The Goliath Scorpions, flush from their recent territorial gains in clan space, decided they needed a new mech design to help them boost their garrison defenses.
+Khan Ariel Surarov asked for a mech that was cheap, used energy weaponry only, and was fast and maneuverable.
+The scientist caste came up with the Blade, a hard hitting light mech that had extended battlefield endurance. It is also often derided as the poor man's Solitaire.
+Capabilities:
+The Blade is lightly armored, having only 2.5 tons of ferro-fibrous armor layered around it. This meant that pilots of the mech would have to watch their movements very carefully, since any hit could be ruinous.
+Thankfully, the Blade is very maneuverable, capable of jumping 210 meters with its Leaper jump jets.
+The Blade packs incredible firepower for a mech of its size. 3 heavy medium lasers can destroy most light mechs in a single blast, and severely damage many others. By jumping into the rear of heavier machines, the Blade can threaten even assault mechs.
+Notable 'Mechs & MechWarriors:
+Star Commander Ricinia
+A petite clan warrior, Ricinia is nevertheless as lethal as the namesake of her clan. She has taken down more than a star of mechs already in her Blade, and her deadly, almost unerring aim is earning her a reputation as a excellent shot.
+Rumors abound of her gaining the ability through ingesting necrosia when she was still a cadet. While there have been anecdotal evidence of warriors shooting better after a dose of necrosia, Ricinia is the only one who has had a permanent effect from ingesting the drug. In fact, she has sworn off necrosia after her one ingestion, but that has not affected her aim any.
+Deployment
+Blades are found in all the garrison clusters of the Goliath Scorpions, and are gaining widespread popularity with Seekers. In fact, the clan council has proposed that unproven Seekers be granted only the use of Blades for their quests, in an attempt to assign the more expensive mechs of the clan for other uses.
+Type/Model: |
+Blade |
+Mass: |
+20 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+33 pts Endo Steel |
+7 |
+1.00 |
+(Endo Steel Loc: 1 HD, 1 LA, 1 RA, 1 LT, 1 RT, 1 LL, 1 RL)
+Engine: |
+140 |
+6 |
+5.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+7 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+10 |
+.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 2 LT, 1 RT)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+48 pts Ferro-Fibrous |
+7 |
+2.50 |
+(Armor Crit Loc: 2 LA, 2 RA, 1 LT, 1 RT, 1 CT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+8 |
+|
+Center Torso: |
+6 |
+6 |
+|
+Center Torso (Rear): |
+|
+2 |
+|
+L/R Side Torso: |
+5 |
+5/5 |
+|
+L/R Side Torso (Rear): |
+|
+2/2 |
+|
+L/R Arm: |
+3 |
+4/4 |
+|
+L/R Leg: |
+4 |
+5/5 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Heavy Medium Laser |
+RA |
+7 |
+|
+2 |
+1.00 |
+1 Heavy Medium Laser |
+LA |
+7 |
+|
+2 |
+1.00 |
+1 Heavy Medium Laser |
+LT |
+7 |
+|
+2 |
+1.00 |
+7 Standard Jump Jets: |
+|
+|
+|
+7 |
+3.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT, 1 LL, 1 RL)
+TOTALS: |
+|
+21 |
+|
+68 |
+20.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+2,133,440 C-Bills |
+Battle Value: |
+707 |
+Cost per BV: |
+3,017.6 |
+Weapon Value: |
+254 / 254 (Ratio = .36 / .36) |
+Damage Factors:     |
+SRDmg = 19; MRDmg = 2; LRDmg = 0 |
+BattleForce2: |
+MP: 7J,    Armor/Structure: 1/2 |
+|
+Damage PB/M/L: 3/3/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 7 |
+Created with HeavyMetal Pro
+Back

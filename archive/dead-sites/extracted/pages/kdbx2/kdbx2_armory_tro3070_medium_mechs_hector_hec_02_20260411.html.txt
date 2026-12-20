@@ -1,0 +1,191 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/hector_hec-02.htm
+WAYBACK CAPTURE: 20260411072124
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_hector_hec_02_20260411.html
+TITLE: TRO-3070 - Hector HEC-02
+
+BattleMech Technical Readout
+Type/Model: |
+Hector HEC-02 |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Troy 45 Endo Steel |
+Power Plant: |
+240 Pitban Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallex Heavy Special Ferro-Fibrous |
+Armament:
+1 Imperator Light Gauss Rifle
+2 Diverse Optics ER Medium Lasers
+Manufacturer:    Irian BattleMechs Unlimited
+Location:    Irian
+Communications System:    Irian TelStar
+Targeting & Tracking System: Omicron VI
+Overview:
+With the Marik Civil War in full swing, Irian Battlemechs Unlimited found itself in the unique situation of being a resource that all factions were willing to fight over but not destroy.
+After brokering a short deal with the planetary government, IBU made an arrangement with any and all would be conquerors. First, they would not damage the factories. Second, they would also not garrison the factories. Third, any attacker would be fought away from the factory grounds. In exchange for these terms, IBU would willingly sell mechs to whoever was in control of the world at a discount.
+Meanwhile, their product division came up with a cheap and affordable mech that could be readily incorporated in the various mech factions. It was named the Hector.
+Capabilities:
+The Hector seems undergunned by modern standards, but the mech itself was never meant to be a frontline combatant in the mold of more expensive and capable designs.
+Armed with a Imperator light gauss rifle, the Hector can snipe all day at opponents with near impunity. While the light gauss rifle does not have the same incredible damage rating as a normal gauss rifle, it has much better range and higher ammo efficiency.
+Two ER medium lasers serve as backup weaponry for the Hector, but the best tactic for the Hector was to retreat when the ammunition for the gauss runs out.
+Deployment
+Hectors were mostly deployed to Duchy of Oriente and Marik Commonwealth units, the two factions in the civil war that had managed to claim Irian for the longest periods of time.
+Type/Model: |
+Hector HEC-02 |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+14 |
+2.00 |
+(Endo Steel Loc: 5 LA, 1 RA, 4 LT, 4 RT)
+Engine: |
+240 |
+6 |
+11.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Single |
+1 |
+.00 |
+(Heat Sink Loc: 1 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+99 pts Ferro-Fibrous |
+14 |
+5.50 |
+(Armor Crit Loc: 1 HD, 2 LA, 2 RA, 2 LT, 3 RT, 1 CT, 2 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+14 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+10 |
+11/11 |
+|
+L/R Side Torso (Rear): |
+|
+2/2 |
+|
+L/R Arm: |
+6 |
+10/10 |
+|
+L/R Leg: |
+10 |
+13/13 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Light Gauss Rifle |
+RA |
+1 |
+16 |
+6 |
+13.00 |
+(Ammo Loc: 1 RT)
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+11 |
+|
+68 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,675,560 C-Bills |
+Battle Value: |
+797 |
+Cost per BV: |
+4,611.74 |
+Weapon Value: |
+596 / 596 (Ratio = .75 / .75) |
+Damage Factors:     |
+SRDmg = 12; MRDmg = 9; LRDmg = 4 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 2/3 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 8 |
+Created with HeavyMetal Pro
+Back

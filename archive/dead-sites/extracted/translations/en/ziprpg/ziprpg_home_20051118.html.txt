@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_home_20051118.html
+Title: Fanzine - Micchi's homepage (site moved notice)
+Source URL: http://ziprpg.tripod.com/
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (564 characters)
+Translation date: 2026-12-20
+---
+Search: ➡️Lykes:  Tripod: ✍️ Aeon Flow: ♂️ Share this page: ♀️Report Abuse: ⭐️ Edit your site: 🔥 Browse sites: ✓️ ➡➡️ Previous: ✅ Top 100:  Next: ✨ ➡🏻 My web user, Zip has moved to my RPG and Battletech website:

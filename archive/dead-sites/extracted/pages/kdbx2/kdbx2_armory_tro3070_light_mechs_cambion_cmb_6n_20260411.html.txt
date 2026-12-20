@@ -1,0 +1,201 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Light%20Mechs/cambion_cmb-6n.htm
+WAYBACK CAPTURE: 20260411072120
+FILE: pages/kdbx2/kdbx2_armory_tro3070_light_mechs_cambion_cmb_6n_20260411.html
+TITLE: TRO-3070 - Cambion CMB-6N
+
+BattleMech Technical Readout
+Type/Model: |
+Cambion CMB-6N |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+25 tons |
+Chassis: |
+Bergan XX Endo Steel |
+Power Plant: |
+175 Breen Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+5 Chevron I Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Durallex Special Light Ferro-Fibrous |
+Armament:
+2 Ramtech 1500Z ER Medium Lasers
+1 Pinard Reaper Streak SRM 2
+Manufacturer:    Vandenberg Mechanized Industries
+Location:    New Vandenberg / TC (VMI)
+Communications System:    Neil 400
+Targeting & Tracking System: Orion 80
+Overview:
+The Taurian Concordat, with recent gains in technology gained from the Trinity Alliance, has begun a plan to phase out their older Wasp and Stinger class light mechs.
+The Cambion is their replacement, made from the newly upgraded factory lines on MacLeod's Land and New Vandenburg. A walking showcase of the latest in weapons technology, but relatively cheap, it has quickly gained favor with the TDF.
+Capabilities:
+Armed with two Ramtech 1500Z ER medium lasers and a Pinard Reaper Streak SRM 2-pack, the Cambion is well suited for extended missions. Its heavy armor and decent speed also enables it to engage in the scouting role traditional for light mechs, while the jump jets give it improved mobility. The armor is further beefed up by the inclusion of ferro-fibrous alloys, allowing it to take a PPC hit anywhere on the front torso.
+Double strength freezers are used to prevent overheating, while an endo-steel chassis saves up enough weight to mount an engine that can give the Cambion a better ground speed than its predecessors, the Wasp and the Stinger.
+The lack of CASE for the SRM ammo is the only major flaw in an otherwise outstanding design.
+Battle History:
+The Cambion debuted during a defense against a pirate raid in 3069. Two Cambions working together managed to bring down a heavier pirate Warhammer, one of them finishing it off with a DFA attack. The pirates retreated with severe losses.
+Deployment
+Since its introduction in 3069, all the corps of the TDF have received shipments of this new mech, replacing older Wasps and Stingers on a one-on-one basis. The High Command hopes to have replaced the older mechs fully with Cambions by 3073.
+Protector Ian Calderon hopes to offer the mech for sale to interested mercenary units in order to raise more funds for his industiralization program.
+The Capellan Confederation and the Magistracy of Canopus have expressed interest in the design, and Chancellor Liao is even offering several Duan-Gungs in exchange for an equal number of Cambions.
+Type/Model: |
+Cambion CMB-6N |
+Mass: |
+25 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+43 pts Endo Steel |
+14 |
+1.50 |
+(Endo Steel Loc: 3 LA, 3 RA, 8 LT)
+Engine: |
+175 |
+6 |
+7.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+9 |
+.00 |
+(Heat Sink Loc: 3 RT)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+81 pts Ferro-Fibrous |
+14 |
+4.50 |
+(Armor Crit Loc: 1 HD, 4 LA, 4 RA, 3 LT, 1 RT, 1 CT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+8 |
+|
+Center Torso: |
+8 |
+12 |
+|
+Center Torso (Rear): |
+|
+3 |
+|
+L/R Side Torso: |
+6 |
+10/10 |
+|
+L/R Side Torso (Rear): |
+|
+2/2 |
+|
+L/R Arm: |
+4 |
+8/8 |
+|
+L/R Leg: |
+6 |
+9/9 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 Streak SRM 2 |
+RT |
+2 |
+50 |
+2 |
+2.50 |
+(Ammo Loc: 1 RT)
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS: |
+|
+12 |
+|
+77 |
+25.00 |
+Crits & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+2,268,334 C-Bills |
+Battle Value: |
+710 |
+Cost per BV: |
+3,194.84 |
+Weapon Value: |
+320 / 303 (Ratio = .45 / .43) |
+Damage Factors:     |
+SRDmg = 11; MRDmg = 4; LRDmg = 0 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 2/2 |
+|
+Damage PB/M/L: 2/1/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 7 |
+Created with HeavyMetal Pro
+Back

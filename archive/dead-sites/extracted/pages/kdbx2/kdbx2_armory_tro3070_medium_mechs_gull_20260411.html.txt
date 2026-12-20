@@ -1,0 +1,227 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/gull.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_gull_20260411.html
+TITLE: TRO-3070 - Gull
+
+BattleMech Technical Readout
+Type/Model: |
+Gull |
+Tech: |
+Clan / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Bergan EL Endo Steel |
+Power Plant: |
+300 Model LR-2 Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+3 Lexington Lifters Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Compound Alpha Ferro-Fibrous |
+Armament:
+1 Kolibri Delta Series Large Pulse Laser
+2 Kozuchi Miniguns Light Machine Guns
+1 Series 2a ER Medium Laser
+1 Series 2D Streak SRM 2
+1 Epsilon IV LRM 5
+Manufacturer:    Olivetti Weapons
+Location:    Sudeten
+Communications System:    Angst GR-4
+Targeting & Tracking System: Omicron DTTS
+Overview:
+Despite recent victories for their clan, the Jade Falcons have been hard pressed to find suitable mechs for all of their warriors. This especially includes mechs for substandard warriors being recalled to duty and those graduated early from sibkos, or even worse, the lowly freebirths.
+Khan Pryde has set before the merchant and technician castes a mandate for a battlemech easily produced, that is simple enough for any half trained surat to use effectively. Additionally, she specified that the mech should not incorporate any advanced electronics beyond standard targeting that may confuse those not properly trained in the use of equipment like ECM or targeting computers. Despite this restriction, the Khan asked for a weapons loadout that is easy to hit with, and required that heat management be kept to a minimum.
+Capabilities:
+The Gull was designed to allow sibbies and other inexperienced warriors to familiarize themselves with the various weapons systems of the clans.
+For this reason, the scientists caste tried packing in as much variety into the Gull as possible. Pulse technology, LRMs, Streak technology, and extended range technology were all employed. A few jump jets were installed as a way to improve mobility, and also to help the rookies get accustomed to jumping.
+A large pulse laser provides most of the firepower, backed up by a small LRM rack for harassment fire, and a streak SRM rack for use in a pinch. An ER medium laser rounds out the design, which has just enough heat sinks to prevent overheating.
+Some light machine guns were also installed for anti-infantry work, with excellent range for their size.
+The lack of an XL engine saves cost, which would be wasted on inferior or fresh from training warriors. Endo Steel and ferro-fibrous armor were used because of their relatively cheap cost.
+Battle History:
+A Gull was recently ambushed while on patrol on Quarell by a lance of raiding mercenaries on contract with the Lyran Commonwealth. The pilot refused to panic, and managed to evade the ambushing heavy and medium mechs through the use of its raw speed and jump jets.
+After retreating to a safe distance, the pilot started his own counter attack. Engaging with his large pulse laser and his LRMS in a long range hit and fade style, he managed to damage a Stalker enough to force its withdrawal. When its LRM ammo finally ran out, reinforcements from a nearby firebase arrived. Taking a more offensive posture, the Gull's pilot brough the mech in close, this time using its close range weapons to destroy a Stealth.
+None of the mercenaries survived the battle. Even the withdrawing Stalker was later corraled and brought down.
+The pilot had since moved up to a Vulture in a front line unit.
+Deployment
+The Gull has appeared in several garrison clusters in the Jade Falcon Occupation Zone, as well as all the Eyrie clusters.
+Warriors assigned the mech can frequently hope to advance to an omnimech once their superiors deem them ready; the varied weapons systems of the Gull provides good training for the warriors, which would become handy when they graduate to the reconfigurable omnimechs, where knowledge and skill with all weapons, not just a favored few, become important.
+Type/Model: |
+Gull |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+7 |
+2.50 |
+(Endo Steel Loc: 2 LA, 2 RA, 2 LT, 1 RT)
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+0 |
+1.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+144 pts Ferro-Fibrous |
+7 |
+7.50 |
+(Armor Crit Loc: 1 HD, 2 LA, 1 RA, 1 LT, 1 RT, 1 CT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+20 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+8 |
+14/14 |
+|
+L/R Leg: |
+12 |
+20/20 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+6.00 |
+1 Light Machine Gun |
+RA |
+0 |
+200 |
+2 |
+1.25 |
+(Ammo Loc: 1 RT)
+1 Light Machine Gun |
+LA |
+0 |
+|
+1 |
+.25 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 Streak SRM 2 |
+RT |
+2 |
+50 |
+2 |
+2.00 |
+(Ammo Loc: 1 LT)
+1 LRM 5 |
+LT |
+2 |
+24 |
+2 |
+2.00 |
+(Ammo Loc: 1 LT)
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+1.50 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS: |
+|
+19 |
+|
+58 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+20 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,932,750 C-Bills |
+Battle Value: |
+1,529 |
+Cost per BV: |
+3,226.13 |
+Weapon Value: |
+1,414 / 1,373 (Ratio = .92 / .90) |
+Damage Factors:     |
+SRDmg = 23; MRDmg = 17; LRDmg = 8 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/4 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 15 |
+Created with HeavyMetal Pro
+Back

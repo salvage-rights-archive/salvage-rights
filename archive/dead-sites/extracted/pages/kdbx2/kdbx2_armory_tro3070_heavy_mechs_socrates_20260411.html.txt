@@ -1,0 +1,209 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Heavy%20Mechs/socrates.htm
+WAYBACK CAPTURE: 20260411072120
+FILE: pages/kdbx2/kdbx2_armory_tro3070_heavy_mechs_socrates_20260411.html
+TITLE: TRO-3070 - Socrates
+
+BattleMech Technical Readout
+Type/Model: |
+Socrates |
+Tech: |
+Clan / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Process 14T Endo Steel |
+Power Plant: |
+280 Heavy Force Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Composite F7 Ferro-Fibrous |
+Armament:
+6 Lamda Medium Pulse Lasers
+3 Far Slingers LRM 15s
+Manufacturer:    Homer Assembly Plant 6
+Location:    Homer
+Communications System:    JNE Integrated
+Targeting & Tracking System: Mark 7 TTS
+Overview:
+The Dharmo cloister of Clan Cloud Cobra had always been among the most steadfast supporters of the Warden stance. Despite having only the sixth most number of warriors, the Dharmo has the largest civilian following of all the cloisters, which gave it a great deal of strength and clout.
+This strength was recently converted into a production line for a new class of second line mech, designed by scientists of the clan and financed by the Dharmo.
+Capabilities:
+The Socrates has terrifying damage potential at any range, with either 3 LRM racks to use or 6 medium pulse lasers in close. Swarm missiles are a favorite of Socratic pilots, as they ensure maximum damage for a given ammunition load. Most enemies are often so badly torn up by the missiles that they are often unable to withstand the pulse lasers when they or the Socrates approach close-in combat range.
+The Socrates has good ground speed for its tonnage, and the use of a standard engine increases its toughness. The substantial amount of armor it carries further emphasizes its role as a 'line anchor', where it can withstand all but the most punishing of assaults.
+Battle History:
+During one of the many trials fought in clan space, a Cloud Cobra Socrates encountered a Coyote Timber Wolf. The two mechs pounded away at each other, the Timber Wolf's greater maneuverability cancelled out by the Socrates' superior firepower and endurance. The Socrates prevailed, but not before losing both its arms and its gyro cracked. However, a final analysis of the battle was that the advantage laid firmly in the Cobra's favor, as they salvaged the Timber Wolf in exchange for heavy damage to a second line mech.
+Notable 'Mechs & MechWarriors:
+Star Captain Garom
+A member of the Cobra's Zeta Galaxy and the Dharmo cloister, Garom has defeated many enemies of his clan over the past two years since he became a warrior. Widely considered to be a ristar in the clan, Garom insists on sticking to his Socrates, which he has used since his graduation from the sibko.
+Garom intends to enter the contest for the Thompson bloodname once it becomes available. An average bloodname shared by the Cobras, Adders and the Snow Ravens, the bloodheritage has gained prestige following Garom's exploits.
+Deployment
+Socrates are the exclusive property of the Cloud Cobras, and they have been distributed among all the second line galaxies of the clan.
+Type/Model: |
+Socrates |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 HD, 1 LA, 1 RA, 1 LT, 1 CT, 1 LL, 1 RL)
+Engine: |
+280 |
+6 |
+16.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+13 Double [26] |
+4 |
+3.00 |
+(Heat Sink Loc: 2 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+192 pts Ferro-Fibrous |
+7 |
+10.00 |
+(Armor Crit Loc: 2 LA, 1 RA, 1 LT, 1 CT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+30 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+15 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+11 |
+20/20 |
+|
+L/R Leg: |
+15 |
+25/25 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+3 Medium Pulse Lasers |
+RA |
+12 |
+|
+3 |
+6.00 |
+3 Medium Pulse Lasers |
+LA |
+12 |
+|
+3 |
+6.00 |
+2 LRM 15s |
+RT |
+10 |
+48 |
+10 |
+13.00 |
+(Ammo Loc: 2 LT, 4 RT)
+1 LRM 15 |
+LT |
+5 |
+|
+2 |
+3.50 |
+1 Targeting Computer |
+LT |
+|
+|
+3 |
+3.00 |
+TOTALS: |
+|
+39 |
+|
+70 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,484,874 C-Bills |
+Battle Value: |
+1,944 |
+Cost per BV: |
+3,850.24 |
+Weapon Value: |
+3,723 / 3,723 (Ratio = 1.92 / 1.92) |
+Damage Factors:     |
+SRDmg = 48; MRDmg = 33; LRDmg = 12 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 6/5/2,    Overheat: 3 |
+|
+Class: MH,    Point Value: 19 |
+|
+Specials: if |
+Created with HeavyMetal Pro
+Back

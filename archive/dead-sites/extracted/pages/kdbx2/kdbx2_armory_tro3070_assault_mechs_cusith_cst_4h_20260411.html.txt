@@ -1,0 +1,212 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Assault%20Mechs/cusith_cst-4h.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_assault_mechs_cusith_cst_4h_20260411.html
+TITLE: TRO-3070 - Cusith CST-4H
+
+BattleMech Technical Readout
+Type/Model: |
+Cusith CST-4H |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Quad BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+85 tons |
+Chassis: |
+Earthwerk AWT Quad Standard |
+Power Plant: |
+340 Edasich Motors Light Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 HildCo Model 15 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Durallex Super Standard |
+Armament:
+1 Defiance Hammerfist Heavy Gauss Rifle
+1 Defiance Model 6 ER Large Laser
+3 Defiance Model XII ER Medium Lasers
+Manufacturer:    Defiance Industries
+Location:    Hesperus
+Communications System:    TharHes High Band
+Targeting & Tracking System: TharHes Star Tracker
+Overview:
+The success of the Barghest, especially the version equipped with a heavy gauss rifle, spurred the Lyran Commonwealth to devise another quad design armed with a heavy gauss rifle. In addition, jump capability was added, as well as a heavier set of backup armament.
+The Cusith, named for the legendary hound of Scotland, debuted with stunning effectiveness in the Skye region during the jihad.
+Capabilities:
+The Cusith combines the heavy gauss rifle with a jump capable quad, resulting in a deadly medium range combat mech.
+The Defiance Hammerfist provides the bulk of its striking power, capable of downing light and many medum mechs with a single hit.
+Defiance extended range lasers round out its arsenal, providing reliable laser fire in event of the heavy gauss rifle running out of ammunition.
+In an interesting move, the design team placed the HildCo jump jets in the Cusith's legs, taking a cue from the Stalking Spider. As a result, the Cusith almost glides through the air when it jumps. The streamlined shape of the mech helps amplify the sight, and many warriors are awed by the sight of 85 tons of battlemech gracefully sailing through the air, and then cutting loose with its heavy gauss rifle.
+A few elite pilots have even mastered firing the heavy gauss while in mid air, angling their jump jets in such a way that the jump thrust cancels out the recoil from the heavy gauss.
+Battle History:
+During the jihad, an attacking Word of Blake force on Skye was pushing against a precarious 4th Skye Ranger position. A Cusith was eventually left holding the position against an entire Level II unit.
+The Cusith pilot did not panic, instead bringing his mech into close combat with the Blakists. In a brutal pounding match, the solitary Cusith held up the Blakist attack for more than ten minutes, taking down four Blakist mechs.
+The delay was fatal to the Blakist advance, and the sweeping Skye Ranger counterattack destroyed them.
+Notable 'Mechs & MechWarriors:
+Hauptmann Paul Lambert
+The Cusith pilot who put in such a strong performance on Skye, Lambert was awarded the Honor of Skye for his actions.
+A son of Skye, Lambert is utterly loyal to Duke Robert Kelswa-Steiner and the Free Skye Movement. A leftenant in the 32nd Lyran Guard when it was crushed on Hesperus in the last days of the civil war, Paul retained his commision by a pardon from the Archon, and was transferred to the Skye Rangers.
+With Robert swearing his allegiance wholly to Archon Peter Steiner after the horrors of the jihad, Paul is determined to follow his liege lord in defending the Lyran Commonwealth against all threats.
+Deployment
+The bulk of Cusiths produced by Defiance on Heperus has gone to the Skye Ranger and Arcturan Guard formations. The Archon has channeled more Cusith production towards the Skye Rangers, as a gesture of reconciliation after the civil war, and also to repay them for their selfless defense of the Lyran Commonwealth during the jihad.
+Type/Model: |
+Cusith CST-4H |
+Mass: |
+85 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Standard |
+0 |
+8.50 |
+Engine: |
+340 Light |
+10 |
+20.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Leg Act: |
+Hip + UpLeg + LowLeg + Foot |
+16 |
+.00 |
+Armor Factor: |
+240 pts Standard |
+0 |
+15.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+27 |
+34 |
+|
+Center Torso (Rear): |
+|
+11 |
+|
+L/R Side Torso: |
+18 |
+25/25 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Front Leg: |
+18 |
+30/30 |
+|
+L/R Rear Leg: |
+18 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Heavy Gauss Rifle |
+RT |
+2 |
+16 |
+15 |
+22.00 |
+(Ammo Loc: 1 LFL, 1 RFL, 1 LRL, 1 RRL)
+1 ER Large Laser |
+LT |
+12 |
+|
+2 |
+5.00 |
+2 ER Medium Lasers |
+LT |
+10 |
+|
+2 |
+2.00 |
+1 ER Medium Laser |
+HD |
+5 |
+|
+1 |
+1.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 1 LFL, 1 RFL, 1 LRL, 1 RRL)
+TOTALS: |
+|
+29 |
+|
+59 |
+85.00 |
+Crits & Tons Left: |
+|
+|
+|
+7 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+17,028,510 C-Bills |
+Battle Value: |
+1,897 |
+Cost per BV: |
+8,976.55 |
+Weapon Value: |
+1,856 / 1,856 (Ratio = .98 / .98) |
+Damage Factors:     |
+SRDmg = 23; MRDmg = 19; LRDmg = 6 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 6/5 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 1 |
+|
+Class: MA,    Point Value: 19 |
+Created with HeavyMetal Pro
+Back

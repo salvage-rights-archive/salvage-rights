@@ -1,0 +1,125 @@
+SOURCE: https://ziprpg.tripod.com/btech/infantar.htm
+WAYBACK CAPTURE: 20230607160751
+FILE: pages/ziprpg/ziprpg_btech_infantar_20230607.html
+TITLE: BattleTech RPG - infantar
+
+INFANTARIA
+Equipados apenas com armas leves,as unidades de
+infantaria se atrevem a desafiar os Mechs em ataques suicidas à
+queima-roupa. Organizados em grupos de 28 homens, armados com
+metralhadoras e bazucas, e totalmente desprotegidos das armas dos
+Mechs, só resta a infantaria buscar proteção no terreno ao seu
+redor, principalmente florestas e edifícios, de onde preparam
+emboscadas para seus inimigos.
+Unidades de infantaria podem ser representadas por pedaços de
+cartolina recortada, com desenhos apropriados. Para efeitos de
+balanceamento de cenários considere que uma unidade de
+infantaria equivale a um Mech de 10 toneladas.
+Movimento
+Uma unidade de infantaria dispõe de apenas 1 PM por turno, e
+pode se mover em qualquer direção a menos que esteja bloqueada
+pelo terreno. Infantaria não é capaz de atressar Água em
+nível 1 ou mais ou de subir elevações com mais de 1 nível.
+Porém, infantaria pode entrar normalmente em edifícios sem
+nenhuma penalidade.
+Combate
+Unidades seguem as mesmas regras e modificadores do mechs, a
+única diferença é que os Números Base para Acertar são
+diferentes em função do pequeno alcance das armas de
+infantaria:
+Dist. em hex : |
+Nº Base p/ acertar: |
+0
+|
+2
+|
+1
+|
+4
+|
+2
+|
+6
+|
+3
+|
+8
+|
+Cada unidade de infantaria provoca 10 pontos de dano,
+divididos em dois grupos de 5 pontos que que devem ser rolados
+separadamente para determinar a localização do dano.
+As metralhadoras usadas pelos Mechs e veículos são armas
+especializadas no combate à infantaria. Sempre que uma
+metralhadora atingir uma unidade de infantaria role 2d6 para
+definir quantos pontos de dano foram causados.
+Para cada ponto de dano que uma unidade de infantaria sofrer,
+um soldado é eliminado e o dano que a infantaria pode causar
+também é reduzido proporcionalmente, conforme a tabela abaixo:
+homens |
+28 |
+27 |
+26 |
+25 |
+24 |
+23 |
+22 |
+21 |
+20 |
+19 |
+18 |
+17 |
+16 |
+15 |
+14 |
+13 |
+12 |
+11 |
+10 |
+9 |
+8 |
+7 |
+6 |
+5 |
+4 |
+3 |
+2 |
+1 |
+dano |
+10 |
+9 |
+9 |
+8 |
+8 |
+8 |
+7 |
+7 |
+7 |
+6 |
+6 |
+6 |
+5 |
+5 |
+5 |
+4 |
+4 |
+4 |
+3 |
+3 |
+3 |
+2 |
+2 |
+2 |
+1 |
+1 |
+1 |
+1 |
+Ao totalizar 28 pontos de dano sofrido, a unidade de
+infantaria foi eliminada e deve ser retirada do mapa.
+Infantaria em edifícios
+Infantaria atira normalmente de dentro de edifícios e é
+parcialmente protegida por eles. Sempre que o edifício for
+atingido, apenas metade do dano é aplicado diretamente à
+unidade de infantaria (e esta não pode ser atingida diretamente
+enquanto estiver dentro do edifício).
+DE
+VOLTA PARA: FANZINE - Micchi´s homepage

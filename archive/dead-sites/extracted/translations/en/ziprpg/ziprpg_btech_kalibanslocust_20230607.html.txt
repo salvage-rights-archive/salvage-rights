@@ -1,0 +1,16 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_kalibanslocust_20230607.html
+Title: BattleTech RPG - kalibanslocust
+Source URL: https://ziprpg.tripod.com/btech/kalibanslocust.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (4189 characters)
+Translation date: 2026-12-20
+---
+Kaliban's Technical Readout: Locust Locust is one of the best-known lightweight mechs in Battletech and also present in Mechwarrior. It stands out for its speed, weak protection and firepower. Viewed by many as an unusable battle piece, it can become an important trophy if used correctly. Locust means "squirrel" but this mech reminds me much more of an ostrich than an insect. However, all versions are characterized by the compact torso, the long and thin legs that articulate backwards.
+
+The most common version is the LCT-1S equipped with 1 medium laser and 2 machine guns. Despite the limited ammunition (200 shots), the machine gunes are very efficient against infantry (2d6 damage). The armor totals 4 tons, even enough to face rapid engagements against heavy weapons (PPCs or AC/10s). Alternative versions in the Inner Sphere were equipped by 4 Light Lasers instead of the 2 machine gun optimizing short range damage. Other versions received short range (SRM-2) or long range (LRM-5) missiles but sacrificing the armour. In all versions there is the lightweight and reusable LTV 160, this is guaranteed an extended speed (8/12/cor) and a difficult target of development.
+
+The MW versions invariably feature the special "Evade" equipment which represents the ability to run (2x base speed) without heating and the agility to disengage in body-to-body combat situations. It is an ideal combination for lightning attacks, as well as being able to maintain an unparalleled speed over medium and long stretches (on short distances can be achieved virtually only by Vtols). The versions of each faction feature small variations of equipment: Swordsworn - Need a Shooting System (Attack 8 with Improved Targeting), but with a higher lockout tendency and a fairly short one. Republic of the Sphere - despite good defense (18+ avoidance), the Prime Range 10 and Attack 8, develops the Spirit C versions - an improved attack range (18+ 12), but the Prime Scene, Prime Range and Prime Range (12+ 12) of the Mercenary and Macenary Scene (both the Macenaries) - both the Mercantile Scene and the Mazenary Scenes (12, but the first two versions offer a very good defensive range of both the first and secondary scenes), but both the Scene Scene of the Scenes (12+) and the Scenery Scene (12, which are very high speeds and the first scenes of the Battle of the First Scene.
+
+Another legendary pilot is Shin Yoshida, famous for his accuracy in attack (11) and skill in rock-and-roll (or Alpha Strike for more technical) maneuver. PS: the author has bought 5 MW boosters so far. In 3 versions of Locust (SC, SS and Merc) have come. The author also has a Mavis Morgan from Bannson's Raiders.

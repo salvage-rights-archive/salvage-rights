@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_fanzine_20091028.html
+Title: FANZINE - Micchi's homepage
+Source URL: http://ziprpg.tripod.com/fanzine.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (990 characters)
+Translation date: 2026-12-20
+---
+F Z I N E Micchi's homepage IN ARE Since 1998, THIS FANZINE was made for everyone who loves RPG and BATTLETECH. SHOW FOR A GOOD START: RPG (role-playing games) Battletech (and Mechwarrior) Be part of the Battletex community in Brazil. Visit the BRAZILER FORUM OF MECHWARRIOR (http://www.topfreeforum.com/forum/forom.html). NOVIDEO: ZIP FORUM !!!: forum for information about the ZIP system and RPG in general your comments to: e-mail-removed Noted in the way: If you can find this from an RPG system here, you would like to use some character or the original name of the original Battletch/Mechwarrie System, and I would like you to share the same thread with me.

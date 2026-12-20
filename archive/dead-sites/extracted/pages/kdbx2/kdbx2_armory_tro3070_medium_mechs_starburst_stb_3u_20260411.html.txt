@@ -1,0 +1,207 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/starburst_stb-3u.htm
+WAYBACK CAPTURE: 20260411072131
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_starburst_stb_3u_20260411.html
+TITLE: TRO-3070 - Starburst STB-3U
+
+BattleMech Technical Readout
+Type/Model: |
+Starburst STB-3U |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Geotain 90 Endo Steel |
+Power Plant: |
+350 Vlar XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+7 Martin 56 Standard Jump Jets |
+Jump Capacity: |
+210 meters |
+Armor Type: |
+Strasbourg Special Ferro-Fibrous |
+Armament:
+1 Cyclops XII ER Large Laser
+3 Blankenburg Technologies Medium Lasers
+1 Improved C³ CPU
+Manufacturer:    Martinson Armaments
+Location:    Earth, Australia
+Communications System:    Blow 109 Net w. C3i
+Targeting & Tracking System: Scope 3585 w. Targeting Computer
+Overview:
+Two of the fastest medium mechs in existence, the Wraith and the Lightray were staple Word of Blake designs. Incredibly quick and maneuverable, they could act as heavy harassing units and point scouts for cutting apart enemy formations.
+Nevertheless, Word of Blake engineers, ever trying to squeeze out more performance from their mechs, managed to combine the best features of both mechs into one stunning package: the STB-1U Starburst.
+Capabilities:
+Just as fast as the Lightray, and jumping just as far as the Wraith, the Starburst shaves off five tons for more armor and accurate firepower.
+Instead of arming the Starburst with a Wraith like loadout of pulse lasers, the engineers went with tried and tested technologies.
+Armed with a Cyclops extended range large laser, and three standard medium lasers, the Starburst does not have a lot of firepower. However, it makes up for that by linking the lasers with an advanced targeting computer. This allows the Starburst to pick apart opponents with just a few laser shots.
+The final piece of equipment is an improved C3 module. Since the Starburst is an infighter design, placing the C3i system on the mech makes it an excellent spotter for its combat mates.
+With larger mechs like the Vanquisher punching holes in the armor of its opponents, the Starburst can target these locations to put down enemy mechs fast and effectively.
+Deployment
+With the liberation of Terra, Starbursts, like many other former Word of Blake mechs, were earmarked for the various regiments of the Star League and Comstar. The impressive manufacturing might of Terra has been a boon to Comstar and the Star League, enabling the Star League to quickly assemble two new regiments from the volunteers from fighting the jihad.
+Recently, almost a full Level 3 of Comstar Starbursts were deployed to the Free Rasalhague Republic, in order to hold against any Wolf or Ghost Bear aggression.
+Type/Model: |
+Starburst STB-3U |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+14 |
+2.50 |
+(Endo Steel Loc: 5 LA, 5 RA, 2 LT, 2 RT)
+Engine: |
+350 XL |
+12 |
+15.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+7 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA+LA |
+13 |
+.00 |
+Armor Factor: |
+169 pts Ferro-Fibrous |
+14 |
+9.50 |
+(Armor Crit Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+25 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+24/24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+3 Medium Lasers |
+LA |
+9 |
+|
+3 |
+3.00 |
+1 Improved C³ CPU |
+LT |
+0 |
+|
+2 |
+2.50 |
+1 Targeting Computer |
+RT |
+|
+|
+2 |
+2.00 |
+7 Standard Jump Jets: |
+|
+|
+|
+7 |
+3.50 |
+(Jump Jet Loc: 3 LT, 3 RT, 1 CT)
+TOTALS: |
+|
+21 |
+|
+78 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+12,411,250 C-Bills |
+Battle Value: |
+1,416 (+126 for C³) |
+Cost per BV: |
+8,765.01 |
+Weapon Value: |
+1,186 / 1,186 (Ratio = .84 / .84) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 9; LRDmg = 3 |
+BattleForce2: |
+MP: 7J,    Armor/Structure: 4/2 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 1 |
+|
+Class: MM,    Point Value: 14 |
+|
+Specials: c3i |
+Created with HeavyMetal Pro
+Back

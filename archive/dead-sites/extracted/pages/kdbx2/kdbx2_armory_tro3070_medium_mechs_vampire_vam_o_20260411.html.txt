@@ -1,0 +1,778 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/vampire_vam-o.html
+WAYBACK CAPTURE: 20260411072127
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_vampire_vam_o_20260411.html
+TITLE: TRO-3070 - Vampire VAM-O(Base)
+
+BattleMech Technical Readout
+Type/Model: |
+Vampire VAM-O(Base) |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Hegemony Type 3 Standard |
+Power Plant: |
+330 NovaHeart XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 [118.8] km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Night Stealth Stealth |
+Armament:
+1 Silencer Guardian ECM
+Manufacturer:    Word of Blake Headhunter Division
+Location:    Terra
+Communications System:    Secorda Commsys
+Targeting & Tracking System: Trueshot TATS
+Overview:
+The Word of Blake milita sought another speciality mech to fulfill the role of a mech assassin, but still more than capable of battlefield action.
+Even with the re-introduction of the null-signature system onto the battlefield, it was too difficult to produce for their existing Exterminator and Spector mechs.
+Precentor Martial Cameron St. Jamais ordered Word of Blake technicians to comb through the best House technologies for the new headhunter design, and the result was the Vampire, one of the deadliest designs ever to grace the modern battlefield.
+An unlikely combination of omnitechnology, stealth armor, and targeting computers, this is one state of the art showpiece design.
+Capabilities:
+The designers did not need to look too long before they had their first design consideration pinned down, the stealth armor system developed by the Capellan Confederation.
+Virtually the equal of the null-sig system in purpose, the stealth armor was quite a bit cheaper and easier to produce, which fit the bill for the purposes of the Word of Blake.
+Next up was the speed of the mech. A minimum speed of 90 kph was set in order to ensure that most mechs could be caught by the Vampire. An XL engine was used in order for adequate weaponry to be mounted. Jump jets were almost a mandatory requirement, but they decided to mount them on a case by case basis. However, they did use specific mounts to facilitate the inclusion of jump jets, saving a lot of downtime.
+Weapons were a bit of a problem. The one flaw the designers found for the stealth and null-sig systems was that they prevented the efficient venting of heat with the heat-bafflers, which meant that designs employing both these technologies and laser armanent often suffered from heat problems.
+Autocannons were an obvious solution, but they wanted the mech to have a real punch as well, which was quite difficult with its lack of spare mass for heavier autocannon calibers.
+The theft of design plans from Achernar Battlemechs for the RAC/5 autocannon by ROM agents was a godsend(or Blakesend) to the Vampire design team.
+They easily incorporated the weapon into the mech, and included a targeting computer to increase its chances of hitting a target.
+And this was just for the primary configuration.
+Other configs used a variety of LRMs, medium lasers, smaller ACs, and TCs in different combinations.
+Battle History:
+The Vampire was seen in action only once, in a raid by anti-Word of Blake elements on Terra on one of their bases.
+A guerilla fighter managed to commandeer a prototype Vampire primary variant from the base hanger, and proceeded to cover the retreat of his comrades as they tried to depart with supplies seized from the base.
+In an awesome display of the mech's abilities, the Vampire fought off an entire lance of light and medium Word of Blake mechs in a series of brilliant hit and fade actions.
+The climax of the battle came when the Vampire faced off against an Initiate, then tore its opponent apart as it pushed the RAC/5 cannon to its limit, while using the targeting computer to aim straight for the center of the Initiate, ripping through the center torso and destroying the mech.
+The Vampire retreated with heavy damage, and has remained in the hands of the guerillas until Operation Grand Slam.
+Notable 'Mechs & MechWarriors:
+Adept XII Luc Lossey
+A former member of the 208th Division, Luc managed to escape into the wilds of the Gunnison Mountain Range after their betrayal and pursuit by the Shadow Lancers.
+Although dispossessed, he fought with the resistance groups for a long time, never losing hope in their final victory.
+Frank Meronac passed the Vampire to him after the spectacular raid, and Luc acquited himself with courage and skill afterwards, determined never to lose a mech again.
+Luc's faith was vindicated with the liberation of Terra, and he was honored for his steadfast contribution to the cause. Hailed as a hero, he found himself transferred to the 278th Division on Tukayyid, to face the Clans in the "Lestat", as he had named his Vampire.
+Deployment
+The loss of the prototype and its performance records set back the mech-hunter program by several months. By the time the Word of Blake was about to start tests for a new prototype, Operation Grand Slam commenced.
+With the liberation of Terra, Comstar and the rapidly reformed SLDF have managed to recover plans for the Vampire, as well as the performance records and the sole working prototype from the guerilla war survivors.
+Precentor Martial Victor Steiner-Davion has not decided whether to produce these deadly mechs, though it appears that Ian Calderon is urging him to do so. Unlike the Totenvogel with its infamous history, the Vampire has no such baggage. In fact, its service with the Resistance has left it more as a symbol of freedom than anything else.
+Only one Vampire, the original prototype, has been deployed. Repaired and rearmed, it now serves proudly in the 278th Division(The Khan Killers).
+Type/Model: |
+Vampire VAM-O(Base) |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Standard |
+0 |
+5.50 |
+Engine: |
+330 XL |
+12 |
+12.50 |
+Walking MP: |
+6 [7] |
+|
+|
+Running MP: |
+9 [11] |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Triple Strength Myomer: |
+|
+6 |
+.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+136 pts Stealth |
+12 |
+8.50 |
+(Armor Crit Loc: 2 LA, 2 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+22 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+13 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+9 |
+14/14 |
+|
+L/R Leg: |
+13 |
+15/15 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+Stealth Armor Heat |
+|
+10 |
+|
+|
+|
+TOTALS: |
+|
+10 |
+|
+53 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+25 |
+20.00 |
+Calculated Factors: |
+Total Cost: |
+15,570,719 C-Bills |
+Battle Value: |
+730 |
+Cost per BV: |
+21,329.75 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 0; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 3/2 |
+|
+Damage PB/M/L: 1/-/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 7 |
+|
+Specials: omni, ecm |
+Primary Configuration
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Rotary AC/5 |
+RA |
+1 |
+60 |
+9 |
+13.00 |
+(Ammo Loc: 3 RT)
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 Targeting Computer |
+LT |
+|
+|
+3 |
+3.00 |
+Stealth Armor Heat |
+|
+10 |
+|
+|
+|
+6 Standard Jump Jets: |
+|
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 3 LT, 3 RT)
+TOTALS: |
+|
+21 |
+|
+74 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+17,167,509 C-Bills |
+Battle Value: |
+1,563 |
+Cost per BV: |
+10,983.69 |
+Weapon Value: |
+968 / 968 (Ratio = .62 / .62) |
+Damage Factors:     |
+SRDmg = 23; MRDmg = 16; LRDmg = 2 |
+BattleForce2: |
+MP: 6J,    Armor/Structure: 3/2 |
+|
+Damage PB/M/L: 4/3/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 16 |
+|
+Specials: omni, ecm |
+Configuration A
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+13 Double [26] |
+9 |
+3.00 |
+(Heat Sink Loc: 1 RA, 1 LT, 1 RT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Rotary AC/2 |
+RA |
+1 |
+90 |
+5 |
+10.00 |
+(Ammo Loc: 2 RT)
+1 Small Laser |
+RA |
+1 |
+|
+1 |
+.50 |
+3 ER Medium Lasers |
+LA |
+15 |
+|
+3 |
+3.00 |
+1 Small Laser |
+RT |
+1 |
+|
+1 |
+.50 |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 Targeting Computer |
+LT |
+|
+|
+3 |
+3.00 |
+Stealth Armor Heat |
+|
+10 |
+|
+|
+|
+TOTALS: |
+|
+33 |
+|
+77 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+16,536,854 C-Bills |
+Battle Value: |
+1,185 |
+Cost per BV: |
+13,955.15 |
+Weapon Value: |
+1,107 / 1,107 (Ratio = .93 / .93) |
+Damage Factors:     |
+SRDmg = 23; MRDmg = 13; LRDmg = 3 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 3/2 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 12 |
+|
+Specials: omni, ecm |
+Configuration B
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+13 Double [26] |
+9 |
+3.00 |
+(Heat Sink Loc: 1 RA, 1 LT, 1 RT)
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+4 Medium Lasers |
+RA |
+12 |
+|
+4 |
+4.00 |
+1 LRM 5 |
+RA |
+2 |
+24 |
+2 |
+3.00 |
+(Ammo Loc: 1 RT)
+4 Medium Lasers |
+LA |
+12 |
+|
+4 |
+4.00 |
+1 LRM 5 |
+LA |
+2 |
+|
+1 |
+2.00 |
+1 Machine Gun |
+RT |
+0 |
+200 |
+2 |
+1.50 |
+(Ammo Loc: 1 RT)
+1 Machine Gun |
+LT |
+0 |
+|
+1 |
+.50 |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 Targeting Computer |
+LT |
+|
+|
+2 |
+2.00 |
+Stealth Armor Heat |
+|
+10 |
+|
+|
+|
+TOTALS: |
+|
+38 |
+|
+78 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+16,460,031 C-Bills |
+Battle Value: |
+1,292 |
+Cost per BV: |
+12,739.96 |
+Weapon Value: |
+1,669 / 1,669 (Ratio = 1.29 / 1.29) |
+Damage Factors:     |
+SRDmg = 35; MRDmg = 11; LRDmg = 3 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 3/2 |
+|
+Damage PB/M/L: 6/5/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 13 |
+|
+Specials: omni, if, ecm |
+Configuration C
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+13 Double [26] |
+9 |
+3.00 |
+(Heat Sink Loc: 2 RA, 1 RT)
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+4 ER Medium Lasers |
+LA |
+20 |
+|
+4 |
+4.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 Targeting Computer |
+LT |
+|
+|
+3 |
+3.00 |
+Stealth Armor Heat |
+|
+10 |
+|
+|
+|
+6 Standard Jump Jets: |
+|
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 3 LT, 3 RT)
+TOTALS: |
+|
+46 |
+|
+78 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+17,554,719 C-Bills |
+Battle Value: |
+1,530 |
+Cost per BV: |
+11,473.67 |
+Weapon Value: |
+1,156 / 1,156 (Ratio = .76 / .76) |
+Damage Factors:     |
+SRDmg = 24; MRDmg = 13; LRDmg = 3 |
+BattleForce2: |
+MP: 6J,    Armor/Structure: 3/2 |
+|
+Damage PB/M/L: 3/3/1,    Overheat: 2 |
+|
+Class: MM,    Point Value: 15 |
+|
+Specials: omni, ecm |
+Configuration D
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+13 Double [26] |
+9 |
+3.00 |
+(Heat Sink Loc: 1 RA, 1 LT, 1 RT)
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LRM 15 |
+RA |
+5 |
+24 |
+6 |
+10.00 |
+(Ammo Loc: 3 RT)
+1 LRM 15 |
+LA |
+5 |
+|
+3 |
+7.00 |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+Stealth Armor Heat |
+|
+10 |
+|
+|
+|
+TOTALS: |
+|
+20 |
+|
+71 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+7 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+16,458,094 C-Bills |
+Battle Value: |
+1,160 |
+Cost per BV: |
+14,188.01 |
+Weapon Value: |
+937 / 937 (Ratio = .81 / .81) |
+Damage Factors:     |
+SRDmg = 4; MRDmg = 14; LRDmg = 8 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 3/2 |
+|
+Damage PB/M/L: 2/2/2,    Overheat: 0 |
+|
+Class: MM,    Point Value: 12 |
+|
+Specials: omni, if, ecm |
+Configuration E
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+LA |
+10 |
+|
+2 |
+7.00 |
+1 Machine Gun |
+RT |
+0 |
+100 |
+2 |
+1.00 |
+(Ammo Loc: 1 RT)
+2 Medium Lasers |
+RT |
+6 |
+|
+2 |
+2.00 |
+2 Medium Lasers |
+LT |
+6 |
+|
+2 |
+2.00 |
+1 Machine Gun |
+LT |
+0 |
+|
+1 |
+.50 |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 Targeting Computer |
+LT |
+|
+|
+3 |
+3.00 |
+Stealth Armor Heat |
+|
+10 |
+|
+|
+|
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+1 Hatchet: |
+RA |
+|
+|
+4 |
+4.00 |
+TOTALS: |
+|
+32 |
+|
+74 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+16,461,581 C-Bills |
+Battle Value: |
+1,108 |
+Cost per BV: |
+14,857.02 |
+Weapon Value: |
+1,040 / 1,040 (Ratio = .94 / .94) |
+Damage Factors:     |
+SRDmg = 27; MRDmg = 6; LRDmg = 0 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 3/2 |
+|
+Damage PB/M/L: 6/3/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 11 |
+|
+Specials: omni, ecm |
+Back

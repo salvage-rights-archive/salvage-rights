@@ -1,0 +1,16 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_fast_20230607.html
+Title: BattleTech RPG - fast
+Source URL: https://ziprpg.tripod.com/btech/fast.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (3932 characters)
+Translation date: 2026-12-20
+---
+FAST BATTLETECH! Battletech games can take several hours to complete, especially if we have a large number of mechs involved. If on the one hand the vehicles and infantry have a short life on the battlefield, the mechs are very tough and last many turns. In these situations, after 2 or 3 three hours of play, the fight can become boring and even if one side has a higher chance of victory, it takes a long time to completely annihilate the opponent (i.e., destroy all of their mechs).
+
+In FAST BATTLETECH, a Medium Laser, for example, makes 10 damage points and an AC/20 makes no less than 40 damage points! Short range missiles make 4 damage points each. Long range missives make 2 damage points of each and are distributed in groups of 10 points of some damage (and no more than 5 points). In fact, all types of damage that were distributed into groups of 5 damage points (quads, for instance), must now be distributed to groups of ten points (after multiplying by 2 the official game rule).
+
+Even light mechs become deadly to mechwarriors, especially if some of them have reduced levels of artillery. - Shutdown maneuvers become more interesting as the fighting has fewer turns. Overheating your mech and shooting with all the weapons that can be the only way to be on the next turn, or perhaps, an excellent opportunity to eliminate your opponent. - It becomes much clearer in FAST BATTLETECH that more armor mechs are more similar to armor but less firepower.
+
+Well, now it's just getting a really big table and finding out for yourself! if you have any questions or suggestions these rules or any that you've created contact me (see email on the home page)

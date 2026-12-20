@@ -1,0 +1,12 @@
+# English translation (machine translation)
+Source file: pages/ziprpg/ziprpg_btech_mechwarrior_20230607.html
+Title: BattleTech RPG - mechwarrior
+Source URL: https://ziprpg.tripod.com/btech/mechwarrior.htm
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (1539 characters)
+Translation date: 2026-12-20
+---
+MechWarrior: the new generation Mechwarrior is a Battletech-inspired game but based heavily on the rules of Mage Knight. By definition it is a collectible miniature game, purchased in boxes ("boosters") with a certain number of random miniatures. Compared to Battletex, Mechwarex is simpler and faster to play, using the "dial" that replaces Battletechs chips. In addition to offering a very attractive look for the good quality of the miniatures used in the game. To keep up with the latest game updates and additional information, visit the Wizkikds website: http://www.wizkidames.com/mechwarr/.
+
+For any questions or to learn more about this game, please visit our forum: http://www.forumnow.com.br/vip/foruns.asp?forum=106652

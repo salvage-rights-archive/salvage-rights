@@ -1,0 +1,228 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Assault%20Mechs/typhon_tph-3n.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_assault_mechs_typhon_tph_3n_20260411.html
+TITLE: TRO-3070 - Typhon TPH-3N
+
+BattleMech Technical Readout
+Type/Model: |
+Typhon TPH-3N |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Starcore AT Endo Steel |
+Power Plant: |
+300 Hermes Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallax Standard Standard |
+Armament:
+1 Magneto Slugger Gauss Rifle
+1 Particle Ultra Burst ER PPC
+2 Combat Crosslink System C³ Master Computers
+3 Photon Expense ER Medium Lasers
+1 Doomflower LRM 20 w/ Artemis IV
+Manufacturer:    Hawkings Consortium
+Location:    Einstein
+Communications System:    Dalban Series K
+Targeting & Tracking System: Tek Tru-Trak
+Overview:
+Hawkings Consortium created the Typhon, named after the mighty and hideous beast of Greek mythology, as a command mech similar to the Tai-Sho. Just as the mythical creature had many serpent heads, the mech itself has two C3 command masters to coordinate the attacks of an entire company, and can even command up to a full brigade of troops with little difficulty.
+Capabilities:
+The space taken up by the C3 systems could have decreased the Typhon's firepower, but the designers managed to do an admirable job of juggling the various weapons to arrive at an optimal mix.
+The Typhon's main weaponry are a Magneto Slugger gauss rifle and a Particle Ultra Burst ER PPC, along with a Doomflower LRM rack slaved to an artemis fire control system for additonal damage.
+Using the C3 system, the Typhon can virtually guarantee hits with all its main guns. When teamed with other Hawkings produced C3 system mechs like the Redcoat, King Crab, or champion, the Typhon becomes a truly terrifying foe.
+Notable 'Mechs & MechWarriors:
+Colonel Robert Feehan
+Once the commanding officer of Wolverton's Highlanders, Feehan lost in an audacious gambit to destroy Archer Christifori and Rhonda Snord's Irregulars. Disgraced and imprisoned by the Dragoons on Outreach for breaching his contract and improper conduct for a mercenary, Feehan joined another merc unit when he was released.
+During the vicious fighting on Einstein against the Jade Falcons, Feehan finally regained some of what he lost as he backed Ian Calderon and Frank Meronac in their successful plan. Later on, he would gain back even more as he fought against the Word of Blake jihad.
+Handed command of the MIB on Einstein, Feehan is determined never to do anything that might cause him disgrace again. He acts as the unit's conscience, and his Typhon 'Serpent's Tooth', serves as a stark reminder to him of the dangers of deceit.
+Deployment
+Typhons are common within the MIB, and also within the Com Guards and the Star League Defense Force. Serving as company, battalion, and regimental command mechs, Typhons are becoming syonymous with elite commanding officers.
+Type/Model: |
+Typhon TPH-3N |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Endo Steel |
+14 |
+5.00 |
+(Endo Steel Loc: 1 HD, 5 LA, 2 RA, 2 CT, 2 LL, 2 RL)
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA |
+15 |
+.00 |
+Armor Factor: |
+280 pts Standard |
+0 |
+17.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+44 |
+|
+Center Torso (Rear): |
+|
+13 |
+|
+L/R Side Torso: |
+21 |
+30/30 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+32/32 |
+|
+L/R Leg: |
+21 |
+35/35 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+16 |
+9 |
+17.00 |
+(Ammo Loc: 2 RT)
+1 ER PPC |
+LA |
+15 |
+|
+3 |
+7.00 |
+1 C³ Master Computer |
+RT |
+0 |
+|
+5 |
+5.00 |
+2 ER Medium Lasers |
+RT |
+10 |
+|
+2 |
+2.00 |
+1 LRM 20 w/ Artemis IV |
+LT |
+6 |
+12 |
+8 |
+13.00 |
+(Ammo Loc: 2 RT)
+1 C³ Master Computer |
+LT |
+0 |
+|
+5 |
+5.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+37 |
+|
+78 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+16,930,000 C-Bills |
+Battle Value: |
+1,842 (+334 for C³) |
+Cost per BV: |
+9,191.1 |
+Weapon Value: |
+2,474 / 2,381 (Ratio = 1.34 / 1.29) |
+Damage Factors:     |
+SRDmg = 25; MRDmg = 29; LRDmg = 17 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 7/8 |
+|
+Damage PB/M/L: 4/4/3,    Overheat: 2 |
+|
+Class: MA,    Point Value: 18 |
+|
+Specials: c3m, c3m |
+Created with HeavyMetal Pro
+Back

@@ -1,0 +1,219 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/cloudscythe_cld-3c.htm
+WAYBACK CAPTURE: 20260411072126
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_cloudscythe_cld_3c_20260411.html
+TITLE: TRO-3070 - Cloudscythe CLD-3C
+
+BattleMech Technical Readout
+Type/Model: |
+Cloudscythe CLD-3C |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Land Air BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Partition 45 Endo Steel |
+Power Plant: |
+330 Allied Advanced 275 XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+6 Pitban 2000ERX Standard Jump Jets |
+Jump Capacity: |
+180 meters [540 meters in AirMech mode] |
+Armor Type: |
+Durallax T Standard |
+Armament:
+1 Blankenburg ER Large Laser
+2 Diverse Optics Type ER Medium Lasers
+1 Guided Technologies 2nd Gen Streak SRM 4
+Manufacturer:    Star League Research Labs
+Location:    Terra
+Communications System:    Keryton LIE3
+Targeting & Tracking System: Horizon SFX567
+Overview:
+Just before the New Vandenburg Rebellion occured, the Star League had several advanced weapons research programs on Terra dedicated to the honing the bleeding edge of war technology.
+The Cloudscythe LAM program was one of those programs closest to making it to the production lines. Fortunately for Kerensky, the design facilities were destroyed, along with all prototypes when Amaris struck.
+Or so it was believed.
+Capabilities:
+With the success of the 50 ton Phoenix Hawk LAM and the null-signature system equipped Exterminator headhunter mech, Star League planners envisioned a fusion design that would merge the strengths of both machines into a single deadly chassis capable of stealthy strike operations under any condition. The project was codenamed 'Cloudscythe'.
+After reports came in of the Phoenix Hawk LAMs being too slow at times, the engineers installed a new XL engine in the Cloudscythe to boost its speed while keeping a weapons heavy attack profile.
+And its weapons complement was indeed deadly. Armed with a variety of lasers and missiles, the Cloudscythe pilot can engage at ranges to his own liking, aided by the maneuverability of the LAM.
+The centerpiece of the design, other than the LAM conversion equipment, was the null signature system. Capable of blending the mech into almost any environment, it could also work in space and atmosphere, an invaluable advantage in any aerospace dogfight. However, it is still liable to detection by radar and other sensors, even with a tighter profile under many sensory systems.
+The project workers were reluctant to release the Cloudscythe for production before all the bugs were worked out. By the time they have ironed out all the kinks, Amaris carried out his betrayal.
+The facility was destroyed, and the prototypes with them. However, in 3069, rebel troops on Terra uncovered hidden information that led them to a small depot in the Alps containing all the prototypes and the design plans for the Cloudscythe.
+It was to prove a boon, not only to them, but also to the people of the Inner Sphere.
+Battle History:
+In 3069, guerilla forces on Terra opposed to the Word of Blake carried out a stunning raid with a full company of prototype Cloudscythes recovered from a hidden cache hidden in the Alps.
+Using their unique advantages, they first sped along the ground in Air-Mech mode to avoid the Word of Blake's aircraft sensors, then just before coming into range of Blakist ground sensors, they changed into aerospace mode to carry out a devastating strafing attack against Word of Blake defense installations, setting the stage for the rest of the guerilla's ground forces to storm the Ural depot facilities and destroy the weapons of mass destruction the Blakists had amassed.
+Without the Cloudscythe, it was likely such an attack to destroy the weapons would have failed, and the Blakists' jihad would have been very much deadlier.
+Variants:
+The modern Cloudscythe, used by rebel forces on Terra, swapped out the old medium and small lasers for 2 extended range models, and upgraded the SRM launcher to a Streak type.
+Deployment
+The remaining Cloudscythes are currently held by the Star League Defense Force on Terra, as the council debates whether to start the production of these stunningly effective LAMs.
+Type/Model: |
+Cloudscythe CLD-3C |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 1 HD, 4 LA, 3 RA, 3 LT, 3 RT)
+Engine: |
+330 XL |
+12 |
+12.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+6 [18] |
+|
+|
+Heat Sinks: |
+13 Double [26] |
+0 |
+3.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+160 pts Standard |
+0 |
+10.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+23 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+13 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+16/16 |
+|
+L/R Leg: |
+13 |
+22/22 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 Streak SRM 4 |
+CT |
+3 |
+25 |
+2 |
+4.00 |
+(Ammo Loc: 1 RT)
+1 Null Signature System |
+|
+10 |
+|
+7 |
+.00 |
+6 Standard Jump Jets: |
+|
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 LL, 1 RL)
+LAM Conversion Equipment: |
+|
+|
+|
+0 |
+5.50 |
+TOTALS: |
+|
+35 |
+|
+70 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+26,419,208 C-Bills |
+Battle Value: |
+1,850 |
+Cost per BV: |
+14,280.65 |
+Weapon Value: |
+965 / 898 (Ratio = .52 / .49) |
+Damage Factors:     |
+SRDmg = 22; MRDmg = 10; LRDmg = 2 |
+BattleForce2: |
+MP: 6J,    Armor/Structure: 4/2 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 19 |
+Created with HeavyMetal Pro
+Back

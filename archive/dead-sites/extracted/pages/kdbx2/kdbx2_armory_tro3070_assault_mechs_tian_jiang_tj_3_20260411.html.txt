@@ -1,0 +1,241 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Assault%20Mechs/tian_jiang_tj-3.htm
+WAYBACK CAPTURE: 20260411072121
+FILE: pages/kdbx2/kdbx2_armory_tro3070_assault_mechs_tian_jiang_tj_3_20260411.html
+TITLE: TRO-3070 - Tian Jiang TJ-3
+
+BattleMech Technical Readout
+Type/Model: |
+Tian Jiang TJ-3 |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+95 tons |
+Chassis: |
+Ceresplex 16T Standard |
+Power Plant: |
+380 Ceres XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 [86.4] km/h |
+Jump Jets: |
+3 HildCo Model 15 Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Ceres Assault Stealth Stealth |
+Armament:
+1 Ceres Beltstorm Rotary AC/5
+1 Ceres Arms Warrior ER PPC
+1 Apple Churchill Guardian Guardian ECM
+2 Sian/Ceres Jaguar LRM 5s
+2 Ceres Arms ER Medium Lasers
+1 Ceres Arms Medium Laser
+Manufacturer:    Ceres Metals Industries
+Location:    Capella
+Communications System:    CeresCom Model 40X
+Targeting & Tracking System: Ceres Stormtracker
+Overview:
+In the spirit of Xin Sheng, the Capellan people have decided to give Chancellor Liao a new mech to symbolize the power of House Liao and new found strenght of the Capellan People. No expense was spared to provide the best the Capellan people can produce.
+Named Tian Jiang, or "General of Heaven", this mech was designed to serve as a commander's standoff combat mech, but equally deadly at medium to short ranges. Using materials almost exclusively from Ceres Metals, the Tian Jiang is the newest pride of the CCAF.
+Capabilities:
+Ceres Metals incorporated several key Capellan technologies into the design, as well as some of the latest Davion technology captured during the recovery of the Tikonov Commanality.
+Stealth technology was an obvious choice, as was the inclusion of triple strength myomer. These features placed together would enable the Tian Jiang to benefit from the increased heat output as a result of the stealth systems. Trying to get the two systems working together in tandem has long been a dream held by the engineers assigned to the project.
+Jump jets were included to improve terrain handling, as a commander must be able to move around quickly on the battlefield. For this reason, the maximum speed of the mech was also pegged at more than 60 kph, which could go up to 80 kph with TSM activated.
+Long range weapons were to be its main armament. A ER PPC provides a hard hitting combat ability, while two LRM rack allows the Tian Jiang to engage enemies at range, while also allowing it to employ the special Capellan and Marik LRM missiles recently developed, especially the Thunder variants. The two tons of ammo for the racks are often assigned different LRM munitions. Favorite loadouts employ improved-swarm and semi-guided missiles for the racks.
+The surprise package for the mech was a deadly RAC/5 cannon, which has a higher damage potential than even the ER PPC. Designers included the weapon as a show of strength, to prove that the Capellan Confederation has attained ascendency over the hated Federated Suns by dint of acquiring their newest weapon.
+A mix of standard and ER medium lasers round off the design, providing short range firepower at the expense of heat, which still benefits the Tian Jiang in some way.
+Though heavily armored, the use of an XL engine in the design nevertheless raised some questions about the durability of the mech. Designers from Ceres Metals countered by stating that the mech would outgun almost anything it could not outrun.
+Evidently, the Chancellor accepted this argument.
+Deployment
+Chancellor Sun-Tzu Liao has just received the very first Tian Jiang. His review of the mech has been very favorable, but it remains to be seen how good the Tian Jiang is in a real fight.
+Type/Model: |
+Tian Jiang TJ-3 |
+Mass: |
+95 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+145 pts Standard |
+0 |
+9.50 |
+Engine: |
+380 XL |
+12 |
+20.50 |
+Walking MP: |
+4 [5] |
+|
+|
+Running MP: |
+6 [8] |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+15 Double [30] |
+0 |
+5.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Triple Strength Myomer: |
+|
+6 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA |
+15 |
+.00 |
+Armor Factor: |
+272 pts Stealth |
+12 |
+17.00 |
+(Armor Crit Loc: 2 LA, 2 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+30 |
+44 |
+|
+Center Torso (Rear): |
+|
+15 |
+|
+L/R Side Torso: |
+20 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+16 |
+30/30 |
+|
+L/R Leg: |
+20 |
+32/32 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Rotary AC/5 |
+RA |
+1 |
+40 |
+8 |
+12.00 |
+(Ammo Loc: 2 LT)
+1 ER PPC |
+LA |
+15 |
+|
+3 |
+7.00 |
+1 Guardian ECM |
+RT |
+0 |
+|
+2 |
+1.50 |
+2 LRM 5s |
+RT |
+4 |
+48 |
+4 |
+6.00 |
+(Ammo Loc: 2 LT)
+2 ER Medium Lasers |
+RT |
+10 |
+|
+2 |
+2.00 |
+1 Medium Laser |
+LT |
+3 |
+|
+1 |
+1.00 |
+Stealth Armor Heat |
+|
+10 |
+|
+|
+|
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+6.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS: |
+|
+48 |
+|
+78 |
+95.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+29,654,171 C-Bills |
+Battle Value: |
+1,984 |
+Cost per BV: |
+14,946.66 |
+Weapon Value: |
+2,916 / 2,916 (Ratio = 1.47 / 1.47) |
+Damage Factors:     |
+SRDmg = 33; MRDmg = 23; LRDmg = 8 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 7/4 |
+|
+Damage PB/M/L: 6/4/1,    Overheat: 1 |
+|
+Class: MA,    Point Value: 20 |
+|
+Specials: ecm |
+Created with HeavyMetal Pro
+Back

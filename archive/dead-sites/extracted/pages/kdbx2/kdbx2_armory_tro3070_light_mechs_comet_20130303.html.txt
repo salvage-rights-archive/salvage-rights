@@ -1,0 +1,437 @@
+SOURCE: http://kdbx2.tripod.com/Armory/TRO-3070/Light%20Mechs/comet.html
+WAYBACK CAPTURE: 20130303075223
+FILE: pages/kdbx2/kdbx2_armory_tro3070_light_mechs_comet_20130303.html
+TITLE: TRO-3070 - Comet (Base)
+
+Close Ad
+BattleMech Technical Readout
+Type/Model: |
+Comet (Base) |
+Tech: |
+Clan / 3070 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+30 tons |
+Chassis: |
+Hellion Light XRT Endo Steel |
+Power Plant: |
+300 Starburst XL XL Fusion |
+Walking Speed: |
+108.0 km/h |
+Maximum Speed: |
+162.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Compound Delta IV Ferro-Fibrous |
+Armament:
+None
+Manufacturer:    Hector MechWorks Facility Gamma
+Location:    Hector
+Communications System:    HCFA 3067 2.5
+Targeting & Tracking System: HCFA 3067 4.6
+Overview:
+Clan Ice Hellion loved fast mechs, the faster the better. The retired Star Colonel in charge of the Hector mech production facilities, Laundo Cage, took this attitude to the extreme.
+He would organize mech races using cobbled together designs from the factory, and then pit those designs against each other in a racing deathmatch on a plain racing track. The first one across the finish line wins, but only if it could get there in the first place, considering that other mechs with heavier weaponry could shoot at it.
+It eventually developed into a clandestine spectator sport as solahma and freeborn warriors decided to take up the challange for one last fling with death and honor. Merchants from the clan subsidized the sport, supplying it to civilians from all the clans and earning a tidy profit. Warriors who did well did not receive a cent, and accepted whatever honor they could scrap up. For his part, Cage tried to arrange solid berthings for the victors of his 'games'.
+In 3066, a technician just tested out of his Trial of Position was assigned to the factory. Bitter at his fate, he decided to put together a machine and participate in the contest to try to redeem his honor.
+Capabilities:
+Taking a flawed Hellion chassis, which was slated for disassembly due to its overlarge torso engine cavity, the tech plugged in a Starburst 300 XL engine from an old Mad Dog. Then he placed 4 tons of armor over the mech, and retained the omnipod connections.
+The resulting mech could exceed more than 150 kph, and he entered his makeshift mech, named the Comet, into the Deathtrack contest for the second half of 3066.
+The Comet blew away the competition in its very first match, easily outpacing the other mechs. The Comet proved incredibly successful, and its omnitechnology enabled the tech to kep his opponents guessing about the loadout. The tech steadfastly refused to give away the secrets to his mech.
+However, just after the tech won the championship against a Hellion, Laundo Cage managed to convince the tech to reveal the secrets of the Comet's construction, in exchange for a Trial of Position.
+In late 3067, the Comet omnimech was put into production. The tech managed to become a warrior, and his initial mech posting was the first production Comet.
+The Comet's various loadouts were geared towards causing as much destruction as fast as possible. Heavy lasers, ATMs, and pulse lasers were favored loadouts.
+Notable 'Mechs & MechWarriors:
+Star Commander Eldard
+The designer of the Comet, his combat experience in the Deathtrack competition served him well as he managed to score two kills in the Trial of Position arranged for him by Laundo Cage.
+Now a Star Commander in Alpha Galaxy, Eldard is an oddity among the other Ice Hellions as he treats his technical staff well, which is due to his prior existence as one of them.
+Deployment
+Comets have been assigned to all frontline Ice Hellion galaxies. No other clan currently fields the Comet.
+Type/Model: |
+Comet (Base) |
+Mass: |
+30 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+51 pts Endo Steel |
+7 |
+1.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+10 |
+|
+|
+Running MP: |
+15 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+77 pts Ferro-Fibrous |
+7 |
+4.00 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 1 LT, 1 RT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+10 |
+12 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+7 |
+9/9 |
+|
+L/R Side Torso (Rear): |
+|
+2/2 |
+|
+L/R Arm: |
+5 |
+7/7 |
+|
+L/R Leg: |
+7 |
+8/8 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+TOTALS: |
+|
+0 |
+|
+49 |
+21.00 |
+Crits & Tons Left: |
+|
+|
+|
+29 |
+9.00 |
+Calculated Factors: |
+Total Cost: |
+6,325,800 C-Bills |
+Battle Value: |
+338 |
+Cost per BV: |
+18,715.38 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 1; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 10,    Armor/Structure: 2/2 |
+|
+Damage PB/M/L: 1/-/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 3 |
+|
+Specials: omni |
+Primary Configuration
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+1 |
+4.00 |
+10 Standard Jump Jets: |
+|
+|
+|
+10 |
+5.00 |
+(Jump Jet Loc: 5 LT, 5 RT)
+TOTALS: |
+|
+12 |
+|
+60 |
+30.00 |
+Crits & Tons Left: |
+|
+|
+|
+18 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,625,800 C-Bills |
+Battle Value: |
+1,236 |
+Cost per BV: |
+6,169.74 |
+Weapon Value: |
+420 / 420 (Ratio = .34 / .34) |
+Damage Factors:     |
+SRDmg = 9; MRDmg = 7; LRDmg = 5 |
+BattleForce2: |
+MP: 10J,    Armor/Structure: 2/2 |
+|
+Damage PB/M/L: 2/1/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 12 |
+|
+Specials: omni |
+Configuration A
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Adv. Tact. Msl. 6 |
+RA |
+4 |
+20 |
+5 |
+5.50 |
+(Ammo Loc: 2 RT)
+1 Adv. Tact. Msl. 6 |
+LA |
+4 |
+|
+3 |
+3.50 |
+TOTALS: |
+|
+8 |
+|
+57 |
+30.00 |
+Crits & Tons Left: |
+|
+|
+|
+21 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,057,050 C-Bills |
+Battle Value: |
+941 |
+Cost per BV: |
+7,499.52 |
+Weapon Value: |
+394 / 394 (Ratio = .42 / .42) |
+Damage Factors:     |
+SRDmg = 7; MRDmg = 9; LRDmg = 1 |
+BattleForce2: |
+MP: 10,    Armor/Structure: 2/2 |
+|
+Damage PB/M/L: 4/2/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 9 |
+|
+Specials: omni |
+Configuration B
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+6.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+LT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+15 |
+|
+54 |
+30.00 |
+Crits & Tons Left: |
+|
+|
+|
+24 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,772,675 C-Bills |
+Battle Value: |
+1,367 |
+Cost per BV: |
+4,954.41 |
+Weapon Value: |
+773 / 773 (Ratio = .57 / .57) |
+Damage Factors:     |
+SRDmg = 16; MRDmg = 15; LRDmg = 8 |
+BattleForce2: |
+MP: 10,    Armor/Structure: 2/2 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 14 |
+|
+Specials: omni |
+Configuration C
+Equipment: |
+|
+Crits |
+Mass |
+Heat Sinks: |
+12 Double [24] |
+4 |
+2.00 |
+(Heat Sink Loc: 1 RA, 1 RT)
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Heavy Large Laser |
+RA |
+18 |
+|
+3 |
+4.00 |
+3 Heavy Medium Lasers |
+LA |
+21 |
+|
+6 |
+3.00 |
+TOTALS: |
+|
+39 |
+|
+62 |
+30.00 |
+Crits & Tons Left: |
+|
+|
+|
+16 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,239,050 C-Bills |
+Battle Value: |
+1,078 |
+Cost per BV: |
+6,715.26 |
+Weapon Value: |
+666 / 666 (Ratio = .62 / .62) |
+Damage Factors:     |
+SRDmg = 22; MRDmg = 7; LRDmg = 1 |
+BattleForce2: |
+MP: 10,    Armor/Structure: 2/2 |
+|
+Damage PB/M/L: 3/3/-,    Overheat: 2 |
+|
+Class: ML,    Point Value: 11 |
+|
+Specials: omni |
+Back

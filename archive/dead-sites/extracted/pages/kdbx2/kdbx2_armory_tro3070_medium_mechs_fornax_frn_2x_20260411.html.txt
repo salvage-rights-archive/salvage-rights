@@ -1,0 +1,205 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/fornax_frn-2x.htm
+WAYBACK CAPTURE: 20260411072123
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_fornax_frn_2x_20260411.html
+TITLE: TRO-3070 - Fornax FRN-2X
+
+BattleMech Technical Readout
+Type/Model: |
+Fornax FRN-2X |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Leo V Endo Steel |
+Power Plant: |
+280 Ford Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+7 Rawlings 75 Standard Jump Jets |
+Jump Capacity: |
+210 meters |
+Armor Type: |
+2/Star Slab Special Ferro-Fibrous |
+Armament:
+4 Blankenburg Technologies Medium Lasers
+1 Improved C³ CPU
+Manufacturer:    Leopard Armor
+Location:    Terra
+Communications System:    Teldon 35
+Targeting & Tracking System: Scope 90 RDNST with Targeting Module
+Overview:
+The Word of Blake needed a fast and cheap spotter design for their various deadly C3i Level IIs. After looking at more than 6 designs from the arms manufacturers on Terra, they settled for Leopard Armor's submission.
+Named Fornax, or 'furnace', the new design is a symbol of the Word of Blake's commitment to cleanse humanity in the fiery cauldron of bloody war.
+Capabilities:
+The Fornax is well equipped for its spotting duties. Equipped with jump jets for a 210 meter jumping distance, and 5 tons of ferro-fibrous armor, the Fornax can sustain and evade all but the most accurate and heavy weaponry.
+The centerpiece of the design rests in the improved C3 computer module mounted in the right torso. Linked to 5 other C3i mechs, the Fornax can help them acquire and target opponents with incredible ease.
+Its own offensive weaponry is also very impressive. 4 medium lasers tied into a targeting computer offer excellent striking power and the opportunity to finish off mechs damaged by the firepower of its comrades with a few well placed shots.
+Without a vulnerable extra-light engine, the Fornax is extremely durable, which eases maintainence and repair.
+Deployment
+The Fornax looked to be a mainstay of the Word of Blake's forces, but only 20 were produced before the allied forces descended on Terra in Operation Grand Slam.
+Leopard Armor has since been producing prodigous numbers of the mech for the Star League and Comstar. Comstar has sent the mech mostly to units along the clan front, where their advanced C3 capabilities can nullify the range advantages of most clan weapons.
+Type/Model: |
+Fornax FRN-2X |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+14 |
+2.00 |
+(Endo Steel Loc: 4 LA, 4 RA, 2 LT, 4 RT)
+Engine: |
+280 |
+6 |
+16.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+7 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+90 pts Ferro-Fibrous |
+14 |
+5.00 |
+(Armor Crit Loc: 2 LA, 2 RA, 3 LT, 3 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+15 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+10 |
+10/10 |
+|
+L/R Side Torso (Rear): |
+|
+3/3 |
+|
+L/R Arm: |
+6 |
+8/8 |
+|
+L/R Leg: |
+10 |
+10/10 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Medium Lasers |
+RT |
+6 |
+|
+2 |
+2.00 |
+2 Medium Lasers |
+LT |
+6 |
+|
+2 |
+2.00 |
+1 Improved C³ CPU |
+LT |
+0 |
+|
+2 |
+2.50 |
+1 Targeting Computer |
+HD |
+|
+|
+1 |
+1.00 |
+7 Standard Jump Jets: |
+|
+|
+|
+7 |
+3.50 |
+(Jump Jet Loc: 3 LT, 3 RT, 1 CT)
+TOTALS: |
+|
+12 |
+|
+73 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,094,694 C-Bills |
+Battle Value: |
+1,049 (+77 for C³) |
+Cost per BV: |
+4,856.71 |
+Weapon Value: |
+593 / 593 (Ratio = .57 / .57) |
+Damage Factors:     |
+SRDmg = 18; MRDmg = 3; LRDmg = 0 |
+BattleForce2: |
+MP: 7J,    Armor/Structure: 2/3 |
+|
+Damage PB/M/L: 3/2/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 11 |
+|
+Specials: c3i |
+Created with HeavyMetal Pro
+Back

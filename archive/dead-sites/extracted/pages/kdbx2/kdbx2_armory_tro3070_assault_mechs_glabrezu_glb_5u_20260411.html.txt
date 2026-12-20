@@ -1,0 +1,225 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Assault%20Mechs/glabrezu_glb-5u.htm
+WAYBACK CAPTURE: 20260411072121
+FILE: pages/kdbx2/kdbx2_armory_tro3070_assault_mechs_glabrezu_glb_5u_20260411.html
+TITLE: TRO-3070 - Glabrezu GLB-5U
+
+BattleMech Technical Readout
+Type/Model: |
+Glabrezu GLB-5U |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+85 tons |
+Chassis: |
+Bergan XXI Endo Steel |
+Power Plant: |
+340 Edasich Motors Special Light Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallex Heavy with CASE Standard |
+Armament:
+1 Defiance 1001 ER PPC
+2 Guided Technologies 2nd Gen Streak SRM 6s
+3 Magna Mk VI ER Medium Lasers
+1 Defiance Type J Autocannon/5
+1 Mydron Excel 2 LB 2-X AC
+Manufacturer:    New Earth Trading Company
+Location:    New Earth
+Communications System:    Dalban Micronics
+Targeting & Tracking System: Dalban HiRez-B
+Overview:
+A strange, eclectic mix of lasers, PPC, and autocannon, the Glabrezu can reach out and touch any opponent, although not always with significant effect.
+NETC meant for the mech to be sold to all interested parties, but the use of a light engoine and the inclusion of a standard autocannon meant that its preferred customers were always going to be the Lyran Commonwealth and Federated Suns.
+Capabilities:
+The Mydron LB 2-X autocannon offers incredible range, but many opponents consider it irrelevant in a real fight. Of greater use were the ER PPC and the medium autocannon, the latter able to use specialty autocannon munitions.
+An array of medium lasers and streak launchers threaten to tear apart any opponent who gets in close.
+This heavy arsenal is possible only by the use of the light engine from Edasich Motors. While not as efficient as a normal XL engine, the light engine enables the Glabrezu to survive side torso destruction.
+The armor on the Glabrezu is rather weak, and pilots are advised to wear down opponents before closing.
+Deployment
+Glabrezus were deployed just after the Word of Blake Jihad, and has gone mainly to units in the Skye Province and the Crucis March.
+Some Glabrezus have also turned up in some mercenary units, like the Northwind Highlanders, as well as SLDF units like the Eridani Light Horse.
+Type/Model: |
+Glabrezu GLB-5U |
+Mass: |
+85 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+130 pts Endo Steel |
+14 |
+4.50 |
+(Endo Steel Loc: 1 HD, 3 LA, 2 RA, 3 LT, 1 RT, 2 LL, 2 RL)
+Engine: |
+340 Light |
+10 |
+20.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+216 pts Standard |
+0 |
+13.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+27 |
+35 |
+|
+Center Torso (Rear): |
+|
+14 |
+|
+L/R Side Torso: |
+18 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+14 |
+22/22 |
+|
+L/R Leg: |
+18 |
+25/25 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 Streak SRM 6 |
+LA |
+4 |
+15 |
+3 |
+5.50 |
+(Ammo Loc: 1 RT)
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 Autocannon/5 |
+RT |
+1 |
+40 |
+6 |
+10.00 |
+(Ammo Loc: 2 RT)
+1 LB 2-X AC |
+LT |
+1 |
+45 |
+5 |
+7.00 |
+(Ammo Loc: 1 RT)
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 Streak SRM 6 |
+CT |
+4 |
+|
+2 |
+4.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+40 |
+|
+72 |
+85.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+16,985,960 C-Bills |
+Battle Value: |
+1,387 |
+Cost per BV: |
+12,246.55 |
+Weapon Value: |
+2,030 / 1,821 (Ratio = 1.46 / 1.31) |
+Damage Factors:     |
+SRDmg = 29; MRDmg = 14; LRDmg = 7 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 2 |
+|
+Class: MA,    Point Value: 14 |
+Created with HeavyMetal Pro
+Back

@@ -1,0 +1,212 @@
+SOURCE: https://kdbx2.tripod.com/Armory/TRO-3070/Medium%20Mechs/baker_bak-02.htm
+WAYBACK CAPTURE: 20260411072122
+FILE: pages/kdbx2/kdbx2_armory_tro3070_medium_mechs_baker_bak_02_20260411.html
+TITLE: TRO-3070 - Baker BAK-02
+
+BattleMech Technical Readout
+Type/Model: |
+Baker BAK-02 |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Hawkings B Endo Steel |
+Power Plant: |
+275 Core Tek Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+3 Hawk Wings 330 Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Kallon Unity Weave w. CASE Ferro-Fibrous |
+Armament:
+1 Stammering Sam Rotary AC/5
+1 Photon Extender ER Large Laser
+2 Photon Expense ER Medium Lasers
+Manufacturer:    Hawkings Consortium
+Location:    Einstein
+Communications System:    Dalban Series K
+Targeting & Tracking System: Tek Tru-Trak
+Overview:
+Initially a test bed design for the RAC/5, the Baker was finally released by the NAIS for full scale production by Hawkings Consortium after the FC Civil War.
+Capabilities:
+The Baker was built around an experimental autocannon variant that the NAIS was working on at the time, and they decided to try it out on a new chassis first in order to avoid the teething problems that were so prevalent with adapting weapons to current designs.
+The weapon was later known as the Rotary AutoCannon, or RAC for short, and it would prove devastating during the savage years of the civil war.
+The Baker had several backup weapons in case the RAC/5 jammed, an extended range large laser and two medium lasers. Hawkings Consortium installed their own versions of the weapons, which were well known for their durability and ease of use.
+Hawk Wings 330 jumpjets were added on later to give the Baker some improved maneuverability, allowing it to jump 90 meters.
+A fully functional ejection flight system similar to that in the Wolfhound and Hatchetman mechs allows the Baker pilots to flee to safety easily.
+Battle History:
+Bakers were utilized in the rapid advance into the Chaos March as coalition forces pressed into Word of Blake territory, fighting hard for every inch of ground.
+Bakers were often used as throw away shock troops, charging into the midst of enemy forces and then unleashing a full barrage of laser and autocannon fire. Many Bakers were lost, but the special ejection system saved many lives. Those pilots would often be assigned another Baker fresh from the factories, and then continued on the attack.
+Notable 'Mechs & MechWarriors:
+Lieutenant Gary Mitch
+A lance commander in the MIB, Gary is nicknamed 'Unkillable' by the other members of his regiment after losing more than 6 Bakers in all without suffering a scratch for the entire campaign against the Blakist jihad.
+He hopes to keep his present Baker around a little longer than his previous rides.
+Deployment
+Alongside several other mechs like the Musketman and the Gorgon, the Baker is being assigned as a 'trooper' mech to green mechwarriors. It is rumored that the production capacity for these mechs ran something like 60 per month, an incredible figure for any mech manufacturer. Certainly, the total number of Bakers used during the jihad is a good indication of the rumor's veracity.
+Observers have also noticed that Hawkings Consortium should be producing far more of these mechs than it is selling to buyers in the Inner Sphere. It is rumored that the MIB are receiving the excess mechs, but they do not have sufficient pilots to man the extra machines.
+Type/Model: |
+Baker BAK-02 |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 3 LA, 6 LT, 5 RT)
+Engine: |
+275 |
+6 |
+15.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+170 pts Ferro-Fibrous |
+14 |
+9.50 |
+(Armor Crit Loc: 1 HD, 3 LA, 2 RA, 3 LT, 2 RT, 1 CT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+24 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+13 |
+21/21 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+9 |
+18/18 |
+|
+L/R Leg: |
+13 |
+21/21 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Rotary AC/5 |
+RA |
+1 |
+40 |
+8 |
+12.00 |
+(Ammo Loc: 2 RT)
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+2 ER Medium Lasers |
+LT |
+10 |
+|
+2 |
+2.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+1.50 |
+(Jump Jet Loc: 1 CT, 1 LL, 1 RL)
+TOTALS: |
+|
+28 |
+|
+75 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,561,606 C-Bills |
+Battle Value: |
+1,482 |
+Cost per BV: |
+3,752.77 |
+Weapon Value: |
+1,231 / 1,231 (Ratio = .83 / .83) |
+Damage Factors:     |
+SRDmg = 25; MRDmg = 16; LRDmg = 4 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 1 |
+|
+Class: MM,    Point Value: 15 |
+Created with HeavyMetal Pro
+Back
