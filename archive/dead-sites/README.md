@@ -8,6 +8,8 @@ This pass continues the dead-site search beyond Geocities and textfiles.com. The
 
 E-mail addresses in these copies were replaced with `e-mail-removed` on 2026-12-19, so the sizes in the manifests are those of the pages as captured. Run `python archive/strip-addresses.py --apply` after any rebuild. Zip and PDF files are kept as they were.
 
+Names that look like a full name are shown as initials (`User J.B.`) in the Solaris7 copies since 2026-12-19, as in the app; handles stay as they were. Run `python archive/strip-names.py --apply` after any rebuild. The list of names is private, so the script only works where that list is kept.
+
 ## Summary
 
 - **195 sites archived**, with **19064 saved items** (6901 HTML pages, 2566 PDFs and 9597 other fan files: 7 7Z, 1 ASF, 35 AVI, 10 BIN, 963 BLK, 1 BMP, 1 CBR, 2 CSV, 1 CUE, 1 DMG, 11 DOC, 6 DOCX, 5 EPS, 240 EPUB, 119 EXE, 2 FLMOD, 2 FONT, 1363 GIF, 26 GZ, 29 HMP, 2 HQX, 2 JAR, 3337 JPG, 17 LHA, 1 MOV, 141 MP3, 19 MPG, 75 MTF, 1 MWO, 1 MWX, 291 OTHER, 1 PCX, 432 PNG, 13 PSD, 14 RAR, 12 RM, 3 RTF, 23 SAV, 4 STL, 1 TAR, 13 TGA, 2 TIF, 2 TSK, 103 TXT, 34 WAV, 17 WEBP, 119 WMA, 6 WMV, 14 WSZ, 6 XLS, 13 XLSX, 2 ZIM, 2051 ZIP) and readable text extracts (14207 live copies, 4846 Wayback copies and 11 Common Crawl copies).
