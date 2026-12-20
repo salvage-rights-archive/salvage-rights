@@ -32,6 +32,8 @@ SEP = re.compile(rb'@|%40|&#0*64;|&#x0*40;|&commat;', re.I)
 LOCAL = re.compile(rb'[A-Za-z0-9._+%\-]+$')
 DOMAIN = re.compile(rb'[A-Za-z0-9\-]+(?:\.[A-Za-z0-9\-]+)*\.[A-Za-z]{2,}')
 SPELLED = re.compile(rb'(?i)\b([a-z0-9._\-]{2,30}) ?[\[\(] ?at ?[\]\)] ?([a-z0-9\-]{2,40}\.(?:com|net|org|de|uk))\b')
+# e-mail-removed, e-mail-removed: a gap or a stray mark before the @, at the common mail hosts
+SPACED = re.compile(rb'(?i)\b([a-z0-9._\-]{2,30})(?: ?! ?@ ?| @ ?|@ )((?:hotmail|aol|yahoo|gmail|msn|compuserve|earthlink|mindspring|juno|prodigy|netscape|excite|lycos|usa)\.(?:com|net|co\.uk|de))\b')
 HASHED = re.compile(rb'(?i)\b([a-z0-9._\-]*nospam)#([a-z0-9\-]+\.(?:com|net|org))\b')
 ID_LINE = re.compile(rb'(?i)^\s*(?:original-message-id|message-id|references|in-reply-to|supersedes|xref)\b')
 NOT_TLD = {b'jpg', b'jpeg', b'png', b'webp', b'avif', b'gif', b'svg', b'zip', b'js', b'css'}
@@ -66,7 +68,7 @@ def find(b):
         if ID_LINE.match(b[line:line + 40]):
             continue
         found.append((s, e, local + b'@' + domain))
-    for p in (SPELLED, HASHED):
+    for p in (SPELLED, HASHED, SPACED):
         found += [(m.start(), m.end(), m[1] + b'@' + m[2]) for m in p.finditer(b)]
     out, end = [], -1
     for x in sorted(found):
