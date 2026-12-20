@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-20",
     kind: "patched",
+    title: "Fan TRO sites: every spacecraft under Aerospace",
+    text: "On an old fan site's page, the WarShips, DropShips, JumpShips, stations, small craft and fighters now all sit under one Aerospace header, each kind under its own sub-header, large craft first. Conventional fighters move to Vehicles. The Naval header is gone.",
+  },
+  {
+    date: "2026-12-20",
+    kind: "patched",
     title: "Shorter lists, and the designer on the fighter sheet",
     text: "The printed fighter sheet now has a NOTES box with the design's notes, such as who made it and where it came from. Ready-made lists show one entry for each chassis of one kind and tonnage: pick the model inside it, as the fan-made lists already do. In the AeroTech editor, equal weapons in one arc share a row with their count, so a big ship's page is a third as long. The Mauldin's Configuration C from the Solaris7 armories is in, now that its one-shot Narc is read.",
   },

@@ -57,16 +57,16 @@ describe("The Archaeology-TRO", () => {
     expect(screen.queryByText("Ultra PPC")).toBeNull();
   });
 
-  it("lays a site out under six headers, each design under its own, with the R+D page and rows under Equipment and the rest under Other", async () => {
+  it("lays a site out under five headers, each design under its own, with the R+D page and rows under Equipment and the rest under Other", async () => {
     await opened(ArchaeologySitePage, "/?id=sampson");
     const headers = screen.getAllByRole("heading", { level: 2 }).map((h) => h.textContent);
-    // 24 'Mechs (16 of Sampson's and 8 from readers), 3 fighters, 2 vehicles, and the DropShip and the WarShip under Naval;
+    // 24 'Mechs (16 of Sampson's and 8 from readers), the WarShip, the DropShip and 3 fighters under Aerospace, 2 vehicles;
     // 22 rows and the R+D page; the main page, history and catalogue pages and the jukebox (36 pages less the 28 the designs came from, less the R+D page).
-    expect(headers.slice(-6)).toEqual(["'Mechs (24)", "Aerospace (3)", "Vehicles (2)", "Naval (2)", "Equipment (23)", "Other (7)"]);
+    expect(headers.slice(-5)).toEqual(["'Mechs (24)", "Aerospace (5)", "Vehicles (2)", "Equipment (23)", "Other (7)"]);
     const section = (name: string) => screen.getByRole("region", { name });
     const subheads = (name: string) => [...section(name).querySelectorAll(".ft-class > h3")].map((h) => h.textContent);
-    expect(subheads("Naval (2)")).toEqual(["DropShips", "WarShips"]);
-    expect(subheads("Aerospace (3)")).toEqual(["Fighters"]);
+    // The large craft first, then the fighters (owner's ruling, 2026-12-20).
+    expect(subheads("Aerospace (5)")).toEqual(["WarShips", "DropShips", "Fighters"]);
     expect(within(section("DropShips")).getByText("Conqueror Space Control DropShip")).toBeTruthy();
     expect(within(section("'Mechs (24)")).getByRole("heading", { level: 3, name: "Mech from the Internet" })).toBeTruthy();
     expect(within(section("WarShips")).getByText("Halifax Exploratory Cruiser")).toBeTruthy();
@@ -74,8 +74,8 @@ describe("The Archaeology-TRO", () => {
     expect(within(section("Equipment (23)")).getByText("New Equipment Page (R+D Special Equipment)")).toBeTruthy();
     expect(within(section("Other (7)")).getByText("Sampson Mechanized Industries: main page")).toBeTruthy();
     expect(within(section("Other (7)")).queryByText("GUN-3R Gunslinger")).toBeNull();
-    expect(screen.getAllByRole("link", { name: /^(?:'Mechs|Aerospace|Vehicles|Naval|Equipment|Other) \(\d+\)$/ }).map((a) => a.getAttribute("href"))).toEqual(
-      ["mechs", "aero", "vehicles", "naval", "equipment", "other"].map((id) => `#ft-site-${id}`),
+    expect(screen.getAllByRole("link", { name: /^(?:'Mechs|Aerospace|Vehicles|Equipment|Other) \(\d+\)$/ }).map((a) => a.getAttribute("href"))).toEqual(
+      ["mechs", "aero", "vehicles", "equipment", "other"].map((id) => `#ft-site-${id}`),
     );
     cleanup();
     await opened(ArchaeologySitePage, "/?id=pryderock");
@@ -83,10 +83,9 @@ describe("The Archaeology-TRO", () => {
     expect(within(screen.getByRole("region", { name: "'Mechs (0)" })).getByText("None on this site.")).toBeTruthy();
   });
 
-  it("files the black navy under Naval, smaller craft under Aerospace and wet-navy craft under Vehicles", () => {
-    for (const kind of ["Aerodyne DropShip", "JumpShip", "WarShip", "Space station", "Satellite"]) expect([kind, sectionOf(kind)]).toEqual([kind, "naval"]);
-    for (const kind of ["Aerospace fighter", "Conventional fighter", "Small craft", "Shuttle"]) expect([kind, sectionOf(kind)]).toEqual([kind, "aero"]);
-    for (const kind of ["Naval vehicle", "Submarine", "Hydrofoil", "Hover vehicle"]) expect([kind, sectionOf(kind)]).toEqual([kind, "vehicles"]);
+  it("files every spacecraft under Aerospace, and conventional fighters and wet-navy craft under Vehicles", () => {
+    for (const kind of ["Aerodyne DropShip", "JumpShip", "WarShip", "Space station", "Satellite", "Aerospace fighter", "Small craft", "Shuttle"]) expect([kind, sectionOf(kind)]).toEqual([kind, "aero"]);
+    for (const kind of ["Conventional fighter", "Naval vehicle", "Submarine", "Hydrofoil", "Hover vehicle"]) expect([kind, sectionOf(kind)]).toEqual([kind, "vehicles"]);
     expect(sectionOf("Four-legged BattleMech")).toBe("mechs");
   });
 

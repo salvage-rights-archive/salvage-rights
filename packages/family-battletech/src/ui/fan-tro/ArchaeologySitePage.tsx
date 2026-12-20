@@ -1,5 +1,5 @@
-// One dead fan site of the Archaeology-TRO on a page of its own: where its work came from, then its entries under six headers as a TRO lays
-// them out ('Mechs, Aerospace, Vehicles, Naval, Equipment, Other). Each design is one entry holding everything that belongs to it: its readout,
+// One dead fan site of the Archaeology-TRO on a page of its own: where its work came from, then its entries under five headers as a TRO lays
+// them out ('Mechs, Aerospace, Vehicles, Equipment, Other). Each design is one entry holding everything that belongs to it: its readout,
 // its story, the units we built, the page it came from and the special equipment it carries.
 import { Link, useSearchParams } from "react-router";
 import type { ReactNode } from "react";
@@ -22,44 +22,39 @@ import "./fan-tro.scss";
 
 const ROW_BY_ID = new Map(expand(ARCHAEOLOGY_EQUIPMENT).map((row) => [row.id, row]));
 
-type DesignSection = "mechs" | "aero" | "vehicles" | "naval";
+type DesignSection = "mechs" | "aero" | "vehicles";
 type SectionId = DesignSection | "equipment" | "other";
 
-/** The six headers, in the order a TRO gives them. */
+/** The five headers, in the order a TRO gives them. */
 const SECTIONS: readonly { id: SectionId; title: string }[] = [
   { id: "mechs", title: "'Mechs" },
   { id: "aero", title: "Aerospace" },
   { id: "vehicles", title: "Vehicles" },
-  { id: "naval", title: "Naval" },
   { id: "equipment", title: "Equipment" },
   { id: "other", title: "Other" },
 ];
 
-/** The sub-headers of Naval and Aerospace, in order, and the kinds each takes. Naval is the black navy (owner's ruling, 2026-12-18): the large craft.
- * Fighters, small craft and shuttles are Aerospace. */
-const CRAFT: Readonly<Record<"naval" | "aero", readonly { title: string; test: RegExp }[]>> = {
-  naval: [
-    { title: "DropShips", test: /dropship/i },
-    { title: "JumpShips", test: /jumpship/i },
-    { title: "WarShips", test: /warship/i },
-    { title: "Stations", test: /station/i },
-    { title: "Satellites", test: /satellite/i },
-  ],
-  aero: [
-    { title: "Fighters", test: /fighter/i },
-    { title: "Small Craft", test: /small craft/i },
-    { title: "Shuttles", test: /shuttle/i },
-  ],
-};
+/** The sub-headers of Aerospace, in order, and the kinds each takes (owner's ruling, 2026-12-20): every spacecraft is Aerospace, the large craft first.
+ * Conventional fighters fly in the atmosphere only and are Vehicles. */
+const CRAFT: readonly { title: string; test: RegExp }[] = [
+  { title: "WarShips", test: /warship/i },
+  { title: "DropShips", test: /dropship/i },
+  { title: "JumpShips", test: /jumpship/i },
+  { title: "Stations", test: /station/i },
+  { title: "Satellites", test: /satellite/i },
+  { title: "Small Craft", test: /small craft/i },
+  { title: "Shuttles", test: /shuttle/i },
+  { title: "Fighters", test: /fighter/i },
+];
+const CONVENTIONAL = /conventional fighter/i;
 
-/** The sub-header a craft goes under, or undefined for a kind the section has none for. */
-const craftClass = (section: "naval" | "aero", kind: string): string | undefined => CRAFT[section].find(({ test }) => test.test(kind))?.title;
+/** The sub-header a craft goes under, or undefined for a kind Aerospace has none for. */
+const craftClass = (kind: string): string | undefined => (CONVENTIONAL.test(kind) ? undefined : CRAFT.find(({ test }) => test.test(kind))?.title);
 
-/** Which header a design goes under, by the kind its page gives it: the large craft under Naval, the smaller ones under Aerospace, then 'Mechs, and every
- * other unit a vehicle, wet-navy craft (surface vessels, hydrofoils, submarines) included. */
+/** Which header a design goes under, by the kind its page gives it: every spacecraft under Aerospace, then 'Mechs, and every other unit a vehicle,
+ * conventional fighters and wet-navy craft (surface vessels, hydrofoils, submarines) included. */
 export function sectionOf(kind: string): DesignSection {
-  if (craftClass("naval", kind) !== undefined) return "naval";
-  if (craftClass("aero", kind) !== undefined) return "aero";
+  if (craftClass(kind) !== undefined) return "aero";
   if (/mech/i.test(kind)) return "mechs";
   return "vehicles";
 }
@@ -79,17 +74,16 @@ function siteFields(site: ArchaeologySite): Field[] {
   return fields;
 }
 
-/** A section's designs under sub-headers: Naval and Aerospace by the type of craft, the others by catalogue class where there is more than one (Light 'Mech,
+/** A section's designs under sub-headers: Aerospace by the type of craft, the others by catalogue class where there is more than one (Light 'Mech,
  * Medium 'Mech and so on). A type with no design is not listed. */
 function DesignList({ designs, pages, rows }: { designs: readonly SampsonDesign[]; pages: readonly SampsonPage[]; rows: readonly EquipmentRow[] }) {
   const craft = (design: SampsonDesign): string | undefined => {
-    const section = sectionOf(design.kind);
-    return section === "naval" || section === "aero" ? craftClass(section, design.kind) : undefined;
+    return sectionOf(design.kind) === "aero" ? craftClass(design.kind) : undefined;
   };
   const classOf = (design: SampsonDesign): string => craft(design) ?? design.catalogClass;
   const held = new Set(designs.map(classOf));
   const byCraft = designs.some((design) => craft(design) !== undefined);
-  const classes = byCraft ? [...CRAFT.naval, ...CRAFT.aero].map(({ title }) => title).filter((title) => held.has(title)) : [...held];
+  const classes = byCraft ? CRAFT.map(({ title }) => title).filter((title) => held.has(title)) : [...held];
   const list = (of: readonly SampsonDesign[]) => (
     <ul className="ft-entries">
       {of.map((design) => (
