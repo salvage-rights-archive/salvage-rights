@@ -141,6 +141,11 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
     ["PIRATE POINT: Issue #3", "Star League Discord / Pirate Point", "Fan fanzine page", "https://piratepoint.itch.io/pirate-point-issue-3"],
     ["PIRATE POINT: Issue 1", "Star League Discord / Pirate Point", "Fan fanzine page", "https://piratepoint.itch.io/issue-1"],
   ] },
+  { id: "puntonadir", title: "Puntonadir Spanish BattleTech forum", url: "https://puntonadir.foroactivo.com/", works: [
+    ["Certamen de relatos cortos de Battletech", "puntonadir", "Fan fiction", "https://puntonadir.foroactivo.com/t722-certamen-de-relatos-cortos-de-battletech"],
+    ["Fan fiction - SOMBRAS DE INTRIGA.", "puntonadir", "Fan fiction", "https://puntonadir.foroactivo.com/t2903-fan-fiction-sombras-de-intriga"],
+    ["Recopilatorio de FanMechs Hispanos - Puntonadir", "puntonadir", "Fan fiction", "https://puntonadir.foroactivo.com/t3037-recopilatorio-de-fanmechs-hispanos"],
+  ] },
   { id: "rasalhague_libre", title: "Rasalhague Libre!", url: "http://meditacionesdeuncaballoloco.blogspot.com/", works: [
     ["¿Dónde demonios estoy?", "Crazy Horse", "Fan campaign fiction", "https://meditacionesdeuncaballoloco.blogspot.com/2010/09/donde-demonios-estoy.html"],
     ["Ecos del Pasado", "Crazy Horse", "Fan campaign fiction", "https://meditacionesdeuncaballoloco.blogspot.com/2010/09/ecos-del-pasado.html"],
@@ -162,6 +167,9 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
   { id: "mechwarrior_ru", title: "Russian Death Legion HQ (mechwarrior.ru)", url: "http://mechwarrior.ru/", works: [
     ["Russian Death Legion HQ - Legion History", "Uncle Dan (Russian Death Legion)", "Fan faction history", "http://mechwarrior.ru/article.php4?action=view&dir=10511952601553350784&post=1051200846114103492"],
     ["Russian Death Legion HQ - Miscellany", "Uncle Dan (Russian Death Legion)", "Fan humor and stories index", "http://mechwarrior.ru/index.php4?dir=1051206351710987029"],
+  ] },
+  { id: "samlib_ru", title: "Samizdat (samlib.ru) Russian BattleTech fan fiction", url: "https://samlib.ru/s/sejtimbetow_samat_ajdosowich/mohnatyetopori.shtml", works: [
+    ["Мохнатые Топоры (повесть по миру BattleTech)", "samlib_ru", "Fan fiction", "https://samlib.ru/s/sejtimbetow_samat_ajdosowich/mohnatyetopori.shtml"],
   ] },
   { id: "secretsofbattletech", title: "Secrets of BattleTech newsletter (Substack)", url: "https://secretsofbattletech.substack.com/archive", works: [
     ["3026: Outworlds Alliance", "Secrets of BattleTech (Substack newsletter)", "Fan newsletter article", "https://secretsofbattletech.substack.com/p/3026-outworlds-alliance"],

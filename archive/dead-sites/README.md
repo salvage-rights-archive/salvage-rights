@@ -15,6 +15,13 @@ folder and kept in the team's private repositories. `data/live_fiction_private.c
 the live copy. The app's page "Fan fiction on live sites" links every one where it lives. Earlier commits still hold the copies. A new pass
 that finds fiction on a live site should record it the same way: the row and the link, not the file.
 
+**Translations and official text kept privately (2026-12-21, owner).** Taken out of this folder and kept in the team's private
+repositories: every translation of official text (108 works: rulebooks, Quick-Start and Alpha Strike rules, sourcebook lore, with their
+originals and extracts), every copied wiki or encyclopedia article (179, all still online), five more works of fiction on live sites, and
+the English translation of every other page from a live site (473; the pages themselves stay). English translations remain only for
+dead sites. `data/kept_private.csv` lists each item with its source address; each site's `extracted/<site>.md` points to the source in
+place of a work taken out. A new pass should not translate pages of live sites or copy official text: record the row and the link.
+
 ## Summary
 
 - **231 sites archived**, with **19678 saved items** (7493 HTML pages, 2588 PDFs and 9597 other fan files: 7 7Z, 1 ASF, 35 AVI, 10 BIN, 963 BLK, 1 BMP, 1 CBR, 2 CSV, 1 CUE, 1 DMG, 11 DOC, 6 DOCX, 5 EPS, 240 EPUB, 119 EXE, 2 FLMOD, 2 FONT, 1363 GIF, 26 GZ, 29 HMP, 2 HQX, 2 JAR, 3337 JPG, 17 LHA, 1 MOV, 141 MP3, 19 MPG, 75 MTF, 1 MWO, 1 MWX, 291 OTHER, 1 PCX, 432 PNG, 13 PSD, 14 RAR, 12 RM, 3 RTF, 23 SAV, 4 STL, 1 TAR, 13 TGA, 2 TIF, 2 TSK, 103 TXT, 34 WAV, 17 WEBP, 119 WMA, 6 WMV, 14 WSZ, 6 XLS, 13 XLSX, 2 ZIM, 2051 ZIP) and readable text extracts (14442 live copies, 5225 Wayback copies and 11 Common Crawl copies).
