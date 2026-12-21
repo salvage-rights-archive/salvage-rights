@@ -14,9 +14,9 @@ The data lives in `packages/family-battletech/src/data/solaris7-weapons.ts` (the
 
 | State | Pages | What it means |
 | --- | --- | --- |
-| Built | 57 | 'Mech weapons and items with complete figures: 49 weapons and 8 other items, with 30 ammunition rows |
-| Still to build | 156 | ProtoMech (24), naval (47) and personal (23) weapons, and 'Mech pages whose figures are partial |
-| Not playable | 7 | Jokes (99,999 damage) or ranges the saved page garbled past reading |
+| Built | 73 | 'Mech and ProtoMech weapons and items: 64 weapons and 8 other items, with 39 ammunition rows. One page repeats another and shares its row |
+| Still to build | 134 | Naval (47) and personal (23) weapons, and 'Mech (61) and ProtoMech (3) pages whose figures are partial |
+| Not playable | 13 | Jokes (99,999 damage), ranges garbled or not in hexes, a page with no figures, and one that restates official gear |
 | Lost | 21 | The saved copy keeps only the reviews, not the weapon |
 
 Built rows are `rulesLevel: "fan-made"`: offered at Fan-made in every edition whose ladder has that level (owner
@@ -25,7 +25,7 @@ ruling 13). They mount on 'Mechs and IndustrialMechs, and on vehicles where the 
 ## 2. The base weapon
 
 Each built weapon names the official weapon it is closest to in job: a laser, a PPC, an autocannon, a Gauss rifle, a
-machine gun, an LRM or an SRM. The base's Battle Value is TechManual p. 317. Its C-bills are TechManual pp. 290-291.
+machine gun, a flamer, an LRM, an MRM, an SRM or a vibroblade. The base's Battle Value is TechManual p. 317. Its C-bills are TechManual pp. 290-291.
 
 ## 3. Battle Value
 
@@ -80,11 +80,27 @@ Accuracy is the share of its damage that the official table counts for the base'
 The usual conversion steps then apply to the row as to any other, including the x0.75 for under 10 shots of ammunition
 (p. 101). A Light LRM 20 with one ton converts to Medium 0.9, as the official LRM 20 does.
 
-11 built items have no row, and the list says why for each one. Some do something Alpha Strike has no rule for: a
+16 built items have no row, and the list says why for each one. Some do something Alpha Strike has no rule for: a
 location shut down for a turn, or a thrown ECM field. Some are too small to count: 10 armor points are under the 30 that
 make one point on a card.
 
-## 6. Dates and credit
+## 6. ProtoMechs
+
+The site filed 24 pages under ProtoMechs. 12 are built as Clan rows for ProtoMechs only, or for 'Mechs too where the page
+says so. A ProtoMech is a Clan unit, so a page with no maker named is a Clan row. The Anti-ProtoMech Missile is an Inner
+Sphere row, as its page says, and goes on a Mixed Technology ProtoMech. Two pages filed here (the Holy Avenger, 7 tons, and
+the APM MRM) are made for 'Mechs and are 'Mech rows.
+
+- **Weights** in kilograms are tons in the row: 200 kg is 0.2.
+- **Ammunition** is given as shots a ton, from the page's weight a round: a 10 kg round is 100 shots a ton. The builder
+  weighs a ProtoMech's rounds at 1,000 kg over that figure, for any weapon TechManual's table does not list.
+- **Melee blades** (the beam saber, the Holy Avenger) are rows like the vibroblades: a fixed damage and no range. Their
+  Battle Value and price are the nearest vibroblade's, scaled by damage. Alpha Strike counts melee in the physical attack,
+  so they have no weapon row.
+- **The anti-ProtoMech weapons** fire only at ProtoMechs. Their Battle Value is half the method's, and they have no Alpha
+  Strike row.
+
+## 7. Dates and credit
 
 - A page prints no year. A built row is available from **3060**, the site's own era, with `yearsInferred`.
 - A page that calls its weapon a prototype gets that year as `prototypeYear`. Production follows two years later.

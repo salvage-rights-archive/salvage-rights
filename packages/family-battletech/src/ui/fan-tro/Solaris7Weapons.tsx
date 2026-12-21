@@ -26,8 +26,8 @@ export interface Solaris7WeaponPage {
 }
 
 const GROUPS: readonly { kind: Kind; title: string; blurb: string }[] = [
-  { kind: "built", title: "Built", blurb: "In the game at Fan-made: Classic rows with Battle Value and price, and Alpha Strike rows, all for 'Mechs." },
-  { kind: "later", title: "Still to build", blurb: "ProtoMech, naval and personal weapons, and 'Mech weapons whose pages give too little to play by without more of our own reading." },
+  { kind: "built", title: "Built", blurb: "In the game at Fan-made: Classic rows for 'Mechs and ProtoMechs with Battle Value and price, and Alpha Strike rows where the game has a rule for them." },
+  { kind: "later", title: "Still to build", blurb: "Naval and personal weapons, and weapons whose pages give too little to play by without more of our own reading." },
   { kind: "not-playable", title: "Not playable", blurb: "Jokes, or figures the saved page garbled past reading." },
   { kind: "lost", title: "Lost", blurb: "The saved copy keeps only the page's reviews, not the weapon." },
 ];
@@ -151,7 +151,7 @@ export default function Solaris7Weapons() {
     <section aria-labelledby="ft-solaris7-weapons">
       <h2 id="ft-solaris7-weapons">{`Custom weaponry from the old site (${String(SOLARIS7_WEAPON_PAGES)})`}</h2>
       <p>
-        {`Players posted their own weapons to the old site, each with its figures and a few lines of how it works. ${String(SOLARIS7_WEAPON_PAGES)} pages were saved; ${String(SOLARIS7_WEAPON_LOST)} kept only their reviews. The team has built ${String(SOLARIS7_WEAPON_BUILT)} of the 'Mech weapons and items so far: they are offered at Fan-made, with Battle Value, price and an Alpha Strike row worked out by our own method from the nearest official weapon. Each says what the designer printed and what is ours.`}
+        {`Players posted their own weapons to the old site, each with its figures and a few lines of how it works. ${String(SOLARIS7_WEAPON_PAGES)} pages were saved; ${String(SOLARIS7_WEAPON_LOST)} kept only their reviews. The team has built ${String(SOLARIS7_WEAPON_BUILT)} of them so far, for 'Mechs and ProtoMechs: they are offered at Fan-made, with Battle Value, price and an Alpha Strike row worked out by our own method from the nearest official weapon. Each says what the designer printed and what is ours.`}
       </p>
       <WeaponList />
     </section>

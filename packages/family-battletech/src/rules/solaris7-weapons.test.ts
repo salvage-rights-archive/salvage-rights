@@ -13,6 +13,10 @@ import { homebrewDesignOf } from "./homebrew-designs";
 import type { MechRecord } from "./mech";
 import { stemOf } from "./walk";
 import { readDigest } from "./testdata/read-digest";
+import { tally } from "./protomech/build";
+import { offeredEquipment } from "./protomech/offered";
+import { solaris7ProtoOf } from "./solaris7-protos";
+import { SOLARIS7_PROTOS } from "../data/solaris7-units";
 
 interface ListedPage {
   id: number;
@@ -29,6 +33,8 @@ beforeAll(async () => {
 
 const ROWS = expand(SOLARIS7_WEAPONS);
 const GEAR = ROWS.filter((row) => row.kind !== "ammunition");
+const FOR_MECH = ROWS.filter((row) => row.units?.includes("mech") ?? true);
+const FOR_PROTO = GEAR.filter((row) => row.units?.includes("protomech") === true);
 const mechOf = (...ids: string[]): MechRecord => {
   const base = homebrewDesignOf("sampson-hudson-hud-5q", "total-warfare", catalog) as MechRecord;
   return { ...base, mounts: ids.map((id, i) => ({ ...base.mounts[0]!, id: `m-${String(i)}`, equipmentId: id, name: catalog.byId(id)?.name ?? id, location: "CT" as const })) };
@@ -42,9 +48,9 @@ describe("the Custom Weaponry rows", () => {
         new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => catalog.offered(edition, { techBase, year: 3075, unit: "mech", level }).map((row) => row.id)));
       const fan = offered("fan-made");
       const below = offered("experimental");
-      expect([edition, ROWS.filter((row) => !fan.has(row.id)).map((row) => row.id)]).toEqual([edition, []]);
+      expect([edition, FOR_MECH.filter((row) => !fan.has(row.id)).map((row) => row.id)]).toEqual([edition, []]);
       // Master Rules, Revised keeps a list, so below Fan-made it offers none of them; the current rules list every row and leave the level to the record's check.
-      if (edition === "master-rules-revised") expect([edition, ROWS.filter((row) => below.has(row.id)).map((row) => row.id)]).toEqual([edition, []]);
+      if (edition === "master-rules-revised") expect([edition, FOR_MECH.filter((row) => below.has(row.id)).map((row) => row.id)]).toEqual([edition, []]);
     }
   });
 
@@ -67,6 +73,32 @@ describe("the Custom Weaponry rows", () => {
   });
 });
 
+describe("the Custom Weaponry on a ProtoMech", () => {
+  const proto = async () => {
+    const record = await solaris7ProtoOf(SOLARIS7_PROTOS[0]![0], readDigest);
+    if (record === undefined) throw new Error("no ProtoMech");
+    return { ...record, rulesLevel: "fan-made" as const, year: 3075, era: undefined };
+  };
+
+  it("offers a Clan ProtoMech the Clan rows made for it, and a Mixed one the Inner Sphere missile too", async () => {
+    const clan = await proto();
+    const offered = new Set(offeredEquipment(clan, catalog).map((row) => row.id));
+    const clanRows = FOR_PROTO.filter((row) => row.techBase === "clan").map((row) => row.id);
+    expect(clanRows.filter((id) => !offered.has(id))).toEqual([]);
+    expect(clanRows.length).toBe(12);
+    expect(offered.has("anti-protomech-missile-is")).toBe(false);
+    expect(offeredEquipment({ ...clan, techBase: "mixed" }, catalog).some((row) => row.id === "anti-protomech-missile-is")).toBe(true);
+  });
+
+  it("weighs a kilogram weapon and its rounds as the page prints them", async () => {
+    const clan = await proto();
+    const before = tally(clan, catalog).total;
+    const armed = { ...clan, mounts: [...clan.mounts, { id: "s7w", equipmentId: "cc-ac-1-clan", name: "CC-AC/1", location: "t", shots: 10 }] };
+    // 200 kg for the gun and 10 kg a round.
+    expect(tally(armed, catalog).total - before).toBe(300);
+  });
+});
+
 describe("the Custom Weaponry in the picker", () => {
   it("sorts every row into a group of its kind, the Sniper Rifle with the guns and not the artillery", () => {
     expect(ROWS.filter((row) => groupOf(row).id === "other").map((row) => row.id)).toEqual([]);
@@ -84,7 +116,7 @@ describe("the Custom Weaponry in Alpha Strike", () => {
       const ours = FAN_AS_WEAPON_TABLE.find((row) => row.tech === entry?.tech && row.name === entry.name);
       expect([weapon.id, ours?.cite.book ?? (noCard.has(weapon.id) ? "none, said why" : "missing")]).toEqual([weapon.id, noCard.has(weapon.id) ? "none, said why" : SOLARIS7_WEAPONS_BOOK]);
     }
-    expect(SOLARIS7_AS_ROW_OF.length).toBe(46);
+    expect(SOLARIS7_AS_ROW_OF.length).toBe(56);
   });
 
   it("converts a Light LRM 20 as the book's LRM 20 converts, and a Gigas AC/5 at three rounds", () => {
@@ -101,6 +133,8 @@ describe("the list of saved pages", () => {
     const built = pages.filter((page) => page.status.kind === "built");
     expect([built.length, pages.filter((page) => page.status.kind === "lost").length]).toEqual([SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST]);
     expect(built.filter((page) => catalog.byId(page.status.row ?? "") === undefined).map((page) => page.id)).toEqual([]);
-    expect(GEAR.length).toBe(SOLARIS7_WEAPON_BUILT);
+    // One page repeats another (the beam saber, posted twice): both name the one row.
+    expect(GEAR.length).toBe(SOLARIS7_WEAPON_BUILT - 1);
+    expect(built.filter((page) => page.status.row === "chaos-factor-beam-saber-clan").map((page) => page.id)).toEqual([751, 752]);
   });
 });

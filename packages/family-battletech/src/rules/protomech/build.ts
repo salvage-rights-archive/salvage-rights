@@ -149,7 +149,11 @@ export interface AmmoContext {
 function kgPerShot(mount: Pick<ProtoMount, "equipmentId">, ctx: AmmoContext | undefined): number | undefined {
   if (mount.equipmentId === null) return undefined;
   const book = protoBookOf(ctx?.editionId);
-  if (book === undefined || book.rules.ammoRows.includes(mount.equipmentId)) return own(PROTO_AMMO_KG.rows, mount.equipmentId);
+  if (book === undefined || book.rules.ammoRows.includes(mount.equipmentId)) {
+    const listed = own(PROTO_AMMO_KG.rows, mount.equipmentId);
+    // A weapon TechManual's table does not list (a Fan-made one) has its ammunition weighed from the catalog, as under an edition's own book.
+    if (listed !== undefined || book !== undefined) return listed;
+  }
   // The ammunition row of a weapon is "ammo-" and its id, with an LB-X weapon's "-x-ac-" as "-x-" ("lb-2-x-ac-clan" fires "ammo-lb-2-x-clan").
   const shots = ctx?.catalog?.rowFor(`ammo-${mount.equipmentId}`.replace("-x-ac-", "-x-"), ctx.editionId ?? "")?.shotsPerTon;
   return shots === undefined ? undefined : 1000 / shots;
