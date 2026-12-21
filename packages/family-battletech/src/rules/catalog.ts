@@ -155,6 +155,8 @@ export interface EquipmentRow {
   oneShot?: { of: string; improved?: true };
   /** A non-missile direct-fire or pulse weapon: its weight counts toward a targeting computer (TechManual p. 238). */
   directFire?: true;
+  /** A launcher whose missiles all hit, as a Streak's do (TW p. 138), though its name does not say Streak: the Solaris7 Multihead Rocket Launcher. */
+  allHit?: true;
   /** A munition the player chooses for an item rather than mounts: the stems (ids without `-is` or `-clan`) of the items it may be chosen for, a mine
    * type for a mine dispenser, a grenade type for a vehicular grenade launcher (TO:AUE pp. 137, 175-179). The row is never offered as equipment; see rules/munitions.ts. */
   choiceFor?: string[];

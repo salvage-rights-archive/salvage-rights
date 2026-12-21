@@ -14,9 +14,9 @@ The data lives in `packages/family-battletech/src/data/solaris7-weapons.ts` (the
 
 | State | Pages | What it means |
 | --- | --- | --- |
-| Built | 79 | Weapons and items for 'Mechs, ProtoMechs, ships and fighters: 70 weapons and 8 other items, with 41 ammunition rows. One page repeats another and shares its row |
-| Still to build | 120 | Personal weapons (23), a battle armor torpedo, and 'Mech (60), ProtoMech (3) and naval (33) pages whose figures are partial |
-| Not playable | 21 | Jokes (99,999 damage), WarShip guns far off the official ones, ranges garbled or not in hexes, a page with no figures, and one that restates official gear |
+| Built | 89 | Weapons and items for 'Mechs, ProtoMechs, ships and fighters: 80 weapons and 8 other items, with 49 ammunition rows. One page repeats another and shares its row |
+| Still to build | 104 | Personal weapons (23), a battle armor torpedo, and 'Mech (44), ProtoMech (3) and naval (33) pages whose figures are partial or need a rule of ours |
+| Not playable | 27 | Jokes (99,999 damage), WarShip guns far off the official ones, ranges garbled or not in hexes, a page with no figures, and pages that restate official gear |
 | Lost | 21 | The saved copy keeps only the reviews, not the weapon |
 
 Built rows are `rulesLevel: "fan-made"`: offered at Fan-made in every edition whose ladder has that level (owner
@@ -80,7 +80,7 @@ Accuracy is the share of its damage that the official table counts for the base'
 The usual conversion steps then apply to the row as to any other, including the x0.75 for under 10 shots of ammunition
 (p. 101). A Light LRM 20 with one ton converts to Medium 0.9, as the official LRM 20 does.
 
-17 built items have no row, and the list says why for each one. Some do something Alpha Strike has no rule for: a
+19 built items have no row, and the list says why for each one. Some do something Alpha Strike has no rule for: a
 location shut down for a turn, or a thrown ECM field. Some are too small to count: 10 armor points are under the 30 that
 make one point on a card.
 
@@ -116,7 +116,21 @@ The site filed 47 pages under naval. Six are on the ordinary scale and are built
 The WarShip guns are not built. Each is far off the official capital weapons: the ELF Cannon does 160 damage for 100 tons,
 where the Naval Laser 55 does 55 for 1,100 tons. The list gives the comparison for each one.
 
-## 8. Dates and credit
+## 8. Pages with partial figures
+
+Some 'Mech pages leave a figure out or put a rule in place of one. Where the text gives the rule, the page is built:
+
+- **The MicroMissile LRMs** keep the LRMs' damage and reach, so their Battle Value and price are the LRMs'.
+- **The Multihead Rocket Launcher** is a Streak in all respects, the page says. Its row carries `allHit`, so the board
+  lands all six missiles as it does a Streak's. The 6 in its name is ours.
+- **The Arrow VI** is Arrow IV artillery out to 6 mapsheets. Its Battle Value is the Arrow IV's scaled to that reach.
+- **The Decapitating Sword Particle Cannon** alternates 15 and 10 damage while its capacitor recharges. It is counted at
+  12.5.
+
+The Annihilator autocannon fires 12 shots a turn, of which 2D6 hit. The board fires a gun's shots one at a time, so that
+page waits.
+
+## 9. Dates and credit
 
 - A page prints no year. A built row is available from **3060**, the site's own era, with `yearsInferred`.
 - A page that calls its weapon a prototype gets that year as `prototypeYear`. Production follows two years later.

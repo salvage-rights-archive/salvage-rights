@@ -121,7 +121,7 @@ describe("the Custom Weaponry in the picker", () => {
   it("sorts every row into a group of its kind, the Sniper Rifle with the guns and not the artillery", () => {
     expect(ROWS.filter((row) => groupOf(row).id === "other").map((row) => row.id)).toEqual([]);
     // The odd rounds go with the machine guns and flamers; the launchers' and guns' rounds go with theirs.
-    expect(ROWS.filter((row) => groupOf(row).id === "ammo-other").map((row) => row.id)).toEqual(["ammo-ecm-cloud-launcher-is", "ammo-plasma-ejector-is", "ammo-rail-machine-gun-is", "ammo-daisy-cutter-is", "ammo-mine-driver-is"]);
+    expect(ROWS.filter((row) => groupOf(row).id === "ammo-other").map((row) => row.id).sort()).toEqual(["ammo-ecm-cloud-launcher-is", "ammo-plasma-ejector-is", "ammo-rail-machine-gun-is", "ammo-daisy-cutter-is", "ammo-mine-driver-is", "ammo-bbi-heavy-toaster-is"].sort());
     expect([groupOf({ id: "sniper-rifle-is", kind: "weapon" }).id, groupOf({ id: "ammo-sniper-rifle-is", kind: "ammunition" }).id, groupOf({ id: "sniper-is", kind: "weapon" }).id]).toEqual(["ballistic", "ammo-ballistic", "artillery"]);
   });
 });
@@ -134,7 +134,7 @@ describe("the Custom Weaponry in Alpha Strike", () => {
       const ours = FAN_AS_WEAPON_TABLE.find((row) => row.tech === entry?.tech && row.name === entry.name);
       expect([weapon.id, ours?.cite.book ?? (noCard.has(weapon.id) ? "none, said why" : "missing")]).toEqual([weapon.id, noCard.has(weapon.id) ? "none, said why" : SOLARIS7_WEAPONS_BOOK]);
     }
-    expect(SOLARIS7_AS_ROW_OF.length).toBe(61);
+    expect(SOLARIS7_AS_ROW_OF.length).toBe(69);
   });
 
   it("converts a Light LRM 20 as the book's LRM 20 converts, and a Gigas AC/5 at three rounds", () => {

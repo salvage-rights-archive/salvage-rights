@@ -103,7 +103,7 @@ export function readWeapons(mounts: readonly WeaponMount[], lookup: (id: string)
       ...(typeof row.heat === "number" ? { heat: row.heat } : {}),
       ...(perMissile && racks > 0 ? { missiles: racks } : {}),
       ...(group === null ? {} : { group }),
-      ...(perMissile && racks > 0 && /^streak/i.test(row.name) ? { streak: true } : {}),
+      ...(perMissile && racks > 0 && (/^streak/i.test(row.name) || row.allHit === true) ? { streak: true } : {}),
       ...(typeof mount.location === "string" && mount.location !== "" ? { location: mount.location } : {}),
       ...(mount.rear === true ? { rear: true } : {}),
       ...(mount.id === undefined ? {} : { mounts: [mount.id] }),
