@@ -14,10 +14,10 @@ The data lives in `packages/family-battletech/src/data/solaris7-weapons.ts` (the
 
 | State | Pages | What it means |
 | --- | --- | --- |
-| Built | 89 | At Fan-made: weapons and items for 'Mechs, ProtoMechs, ships and fighters. One page repeats another and shares its row |
-| Built at Unlimited | 19 | Jokes and unbalanced weapons (99,999 damage, WarShip guns far off the official ones), at our highest level |
-| Still to build | 104 | Personal weapons (23), a battle armor torpedo, and 'Mech (44), ProtoMech (3) and naval (33) pages whose figures are partial or need a rule of ours |
-| Nothing to build from | 8 | Ranges garbled or not in hexes, a page with no figures, and pages that restate official gear |
+| Built | 90 | At Fan-made: weapons and items for 'Mechs, ProtoMechs, ships and fighters. One page repeats another and shares its row |
+| Built at Unlimited | 22 | Jokes and unbalanced weapons (99,999 damage, WarShip guns far off the official ones), at our highest level. One also has a balanced version of ours at Fan-made |
+| Still to build | 106 | Personal weapons (23), a battle armor torpedo, two ProtoMech rules in the making, and 'Mech, ProtoMech and naval pages whose figures are partial or need a rule of ours |
+| Official gear under a maker's name | 2 | BBI BattleGrade (standard armor) and WF Special Blend (ferro-fibrous) |
 | Lost | 21 | The saved copy keeps only the reviews, not the weapon |
 
 Built rows are `rulesLevel: "fan-made"`: offered at Fan-made in every edition whose ladder has that level (owner
@@ -142,8 +142,21 @@ out of the way of a Fan-made game. Each page's entry says why it is there. Their
   capital point: NAC Long 189.6 BV, NAC Medium 141.6, NL and N-PPC Extreme 252. They have no Alpha Strike row: a
   ship's capital attack counts them.
 
-Only pages with nothing to build from stay unbuilt: garbled ranges or ranges not in hexes, a story with no figures, and
-pages that restate what the game already has (LAM conversion equipment, the machine gun, standard and ferro-fibrous armor).
+Every page with figures is now built.
+
+- **Ranges in meters** convert at 30 m a hex: the Thermal Nuclear Fusion Cannon's 25/550/1,050 m are 1/18/35 hexes, and
+  the "Quick" Cannon's 100/550/800/1,200 m are a minimum of 3 and 18/27/40. The Quick Cannon's 9.5 damage is 10.
+- **The Artillery Laser** prints a range line of 28/0/0/33. We read it as a minimum of 28 and a reach of 33. As printed it
+  goes in at Unlimited, at a Battle Value of 107: the method's 708 for the 5 hexes of its 33 it can fire in. Our balanced
+  version, the Artillery Laser (Revised), is at Fan-made: 20 damage at 18/26/33, minimum 10, 15 heat, 14 tons and 7 slots,
+  for a Battle Value of 600 (708 less 15% for the minimum). The Heavy Gauss Rifle, 18 tons for 25 damage, is the yardstick
+  for its weight. Like any energy weapon, it needs power amplifiers on a unit without a fusion engine.
+- **The BBI Manslaughter Rifle** is the Light Machine Gun's figures at half the reach (1/2/3), so its price is half.
+- **Two armors** (BBI BattleGrade, WF Special Blend) are makers' names for standard and ferro-fibrous armor. The list
+  names the official armor each one is.
+- **Two ProtoMech pages become rules** in the making. The LAM conversion equipment filed under ProtoMechs becomes a
+  Land-Air ProtoMech. The Inner Sphere ProtoMech components page becomes Inner Sphere ProtoMechs, tied to the official
+  interface cockpit.
 
 ## 10. Dates and credit
 

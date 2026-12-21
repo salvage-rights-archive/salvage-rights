@@ -7,7 +7,7 @@ import { SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST, S
 import { Fields } from "./ArchaeologyEntries";
 import { armoryAuthorHref } from "./solaris7-authors";
 
-type Kind = "built" | "lost" | "not-playable" | "later";
+type Kind = "built" | "lost" | "not-playable" | "later" | "official";
 
 /** One saved page of the list (digests/list/solaris7-weapons.json). */
 export interface Solaris7WeaponPage {
@@ -22,8 +22,26 @@ export interface Solaris7WeaponPage {
   original: string;
   archive: string;
   /** `level` is "unlimited" for a joke or an unbalanced item, built at our highest level; `why` then says why. */
-  status: { kind: Kind; row?: string; rule?: string; ours?: string; noCard?: string; why?: string; level?: string };
-  figures?: { bv: number; cost: number; card?: readonly (number | null)[] | null };
+  status: {
+    kind: Kind;
+    row?: string;
+    rule?: string;
+    ours?: string;
+    noCard?: string;
+    why?: string;
+    level?: string;
+    /** An official item the page names under a maker's name (kind "official"). */
+    of?: string;
+    /** A balanced version of ours from the same page, at Fan-made. */
+    revised?: { row: string; name: string; rule: string; ours: string; figures: Figures };
+  };
+  figures?: Figures;
+}
+
+interface Figures {
+  bv: number;
+  cost: number;
+  card?: readonly (number | null)[] | null;
 }
 
 const atUnlimited = (page: Solaris7WeaponPage): boolean => page.status.level === "unlimited";
@@ -31,7 +49,8 @@ const GROUPS: readonly { id: string; title: string; blurb: string; pick: (page: 
   { id: "built", title: "Built", blurb: "In the game at Fan-made: Classic rows for 'Mechs, ProtoMechs, ships and fighters with Battle Value and price, and Alpha Strike rows where the game has a rule for them.", pick: (page) => page.status.kind === "built" && !atUnlimited(page) },
   { id: "unlimited", title: "Built at Unlimited", blurb: "Jokes and unbalanced weapons: in the game too, but only at Unlimited, our highest level. Each says why it is there.", pick: (page) => page.status.kind === "built" && atUnlimited(page) },
   { id: "later", title: "Still to build", blurb: "Battle armor and personal weapons, and weapons whose pages give too little to play by without more of our own reading.", pick: (page) => page.status.kind === "later" },
-  { id: "not-playable", title: "Nothing to build from", blurb: "Ranges garbled or not in hexes, a page with no figures, and pages that restate what the game already has.", pick: (page) => page.status.kind === "not-playable" },
+  { id: "not-playable", title: "Nothing to build from", blurb: "Pages that give nothing to build from.", pick: (page) => page.status.kind === "not-playable" },
+  { id: "official", title: "Official gear under a maker's name", blurb: "Pages that give a maker's name to something the game already has.", pick: (page) => page.status.kind === "official" },
   { id: "lost", title: "Lost", blurb: "The saved copy keeps only the page's reviews, not the weapon.", pick: (page) => page.status.kind === "lost" },
 ];
 
@@ -45,6 +64,18 @@ const PRINTED: readonly [key: string, label: string][] = [
 ];
 
 const cardText = (card: readonly (number | null)[]): string => card.map((value) => (value === null ? "-" : String(Math.round(value * 10) / 10))).join("/");
+
+function FigureFields({ figures, noCard }: { figures: Figures; noCard?: string | undefined }) {
+  return (
+    <Fields
+      fields={[
+        { label: "Battle Value", value: figures.bv.toLocaleString("en-US") },
+        { label: "Price", value: `${figures.cost.toLocaleString("en-US")} C-bills` },
+        { label: "Alpha Strike", value: figures.card === undefined || figures.card === null ? (noCard ?? "No card row") : `${cardText(figures.card)} (S/M/L/E)` },
+      ]}
+    />
+  );
+}
 
 function WeaponEntry({ page }: { page: Solaris7WeaponPage }) {
   const { status, figures } = page;
@@ -80,24 +111,34 @@ function WeaponEntry({ page }: { page: Solaris7WeaponPage }) {
                 {status.rule}
               </p>
             )}
-            {figures !== undefined && (
-              <Fields
-                fields={[
-                  { label: "Battle Value", value: figures.bv.toLocaleString("en-US") },
-                  { label: "Price", value: `${figures.cost.toLocaleString("en-US")} C-bills` },
-                  { label: "Alpha Strike", value: figures.card === undefined || figures.card === null ? (status.noCard ?? "No card row") : `${cardText(figures.card)} (S/M/L/E)` },
-                ]}
-              />
-            )}
+            {figures !== undefined && <FigureFields figures={figures} noCard={status.noCard} />}
             {status.ours !== undefined && (
               <p>
                 <strong>What is ours: </strong>
                 {status.ours}
               </p>
             )}
+            {status.revised !== undefined && (
+              <div className="ft-entry__revised">
+                <p>
+                  <strong>{`Our balanced version, ${status.revised.name} (Fan-made): `}</strong>
+                  {status.revised.rule}
+                </p>
+                <FigureFields figures={status.revised.figures} />
+                <p>{status.revised.ours}</p>
+              </div>
+            )}
           </>
         ) : (
-          status.why !== undefined && <p>{status.why}</p>
+          <>
+            {status.of !== undefined && (
+              <p>
+                <strong>The game's own: </strong>
+                {status.of}
+              </p>
+            )}
+            {status.why !== undefined && <p>{status.why}</p>}
+          </>
         )}
         {page.armories.length > 0 && (
           <p>

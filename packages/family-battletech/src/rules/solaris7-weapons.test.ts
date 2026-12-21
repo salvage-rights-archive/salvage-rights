@@ -21,7 +21,7 @@ import { SOLARIS7_PROTOS } from "../data/solaris7-units";
 interface ListedPage {
   id: number;
   name: string | null;
-  status: { kind: "built" | "lost" | "not-playable" | "later"; row?: string; noCard?: string; level?: string; why?: string };
+  status: { kind: "built" | "lost" | "not-playable" | "later" | "official"; row?: string; noCard?: string; level?: string; why?: string };
 }
 
 let catalog: Catalog;
@@ -60,7 +60,7 @@ describe("the Custom Weaponry rows", () => {
       new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => (["mech", "vehicle", "protomech", "ship"] as const).flatMap((unit) => catalog.offered("master-rules-revised", { techBase, year: 3075, unit, level }).map((row) => row.id))));
     const fan = mr("fan-made");
     const top = mr("unlimited");
-    expect(UNLIMITED.filter((row) => row.kind !== "ammunition").length).toBe(19);
+    expect(UNLIMITED.filter((row) => row.kind !== "ammunition").length).toBe(22);
     expect(UNLIMITED.filter((row) => fan.has(row.id)).map((row) => row.id)).toEqual([]);
     expect(UNLIMITED.filter((row) => !top.has(row.id) && !(row.units?.includes("protomech") ?? false) && !(row.units?.includes("ship") ?? false)).map((row) => row.id)).toEqual([]);
     const why = new Map(pages.filter((page) => page.status.level === "unlimited").map((page) => [page.status.row, page.status.why]));
@@ -150,7 +150,7 @@ describe("the Custom Weaponry in Alpha Strike", () => {
       const ours = FAN_AS_WEAPON_TABLE.find((row) => row.tech === entry?.tech && row.name === entry.name);
       expect([weapon.id, ours?.cite.book ?? (noCard.has(weapon.id) ? "none, said why" : "missing")]).toEqual([weapon.id, noCard.has(weapon.id) ? "none, said why" : SOLARIS7_WEAPONS_BOOK]);
     }
-    expect(SOLARIS7_AS_ROW_OF.length).toBe(80);
+    expect(SOLARIS7_AS_ROW_OF.length).toBe(85);
   });
 
   it("converts a Light LRM 20 as the book's LRM 20 converts, and a Gigas AC/5 at three rounds", () => {
@@ -168,7 +168,10 @@ describe("the list of saved pages", () => {
     expect([built.length, pages.filter((page) => page.status.kind === "lost").length]).toEqual([SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST]);
     expect(built.filter((page) => catalog.byId(page.status.row ?? "") === undefined).map((page) => page.id)).toEqual([]);
     // One page repeats another (the beam saber, posted twice): both name the one row.
-    expect(GEAR.length).toBe(SOLARIS7_WEAPON_BUILT - 1);
+    // One page repeats another (one row for two pages) and one page has a balanced version of ours as well (two rows for one page).
+    expect(GEAR.length).toBe(SOLARIS7_WEAPON_BUILT);
+    expect(catalog.byId("artillery-laser-revised-is")?.rulesLevel).toBe("fan-made");
+    expect(catalog.byId("artillery-laser-is")?.rulesLevel).toBe("unlimited");
     expect(built.filter((page) => page.status.row === "chaos-factor-beam-saber-clan").map((page) => page.id)).toEqual([751, 752]);
   });
 });

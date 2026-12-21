@@ -18,8 +18,8 @@ describe("the Solaris7 page's custom weaponry", () => {
     toggle.open = true;
     fireEvent(toggle, new Event("toggle"));
     const built = await within(section).findByRole("region", { name: "Built" }, { timeout: 5000 });
-    expect(within(built).getByRole("heading", { level: 3 }).textContent).toBe(`Built (${String(SOLARIS7_WEAPON_BUILT - 19)})`);
-    expect(within(section).getByRole("heading", { name: "Built at Unlimited (19)" })).toBeTruthy();
+    expect(within(built).getByRole("heading", { level: 3 }).textContent).toBe(`Built (${String(SOLARIS7_WEAPON_BUILT - 22)})`);
+    expect(within(section).getByRole("heading", { name: "Built at Unlimited (22)" })).toBeTruthy();
     expect(within(section).getByRole("heading", { name: `Lost (${String(SOLARIS7_WEAPON_LOST)})` })).toBeTruthy();
     const lrm = within(built).getByText("Light LRM-20").closest("details")!;
     expect(lrm.textContent).toContain("Our rule:");
@@ -27,6 +27,9 @@ describe("the Solaris7 page's custom weaponry", () => {
     // The jokes are built too, at Unlimited, each with why it is there.
     const top = within(section).getByRole("region", { name: "Built at Unlimited" });
     expect(within(top).getByText("Antimater Canon").closest("details")?.textContent).toContain("At Unlimited: 50 damage for 20 tons");
+    const laser = within(top).getByText("Artillery Laser").closest("details")!;
+    expect(laser.textContent).toContain("Our balanced version, Artillery Laser (Revised) (Fan-made):");
+    expect(within(section).getByRole("heading", { name: "Official gear under a maker's name (2)" })).toBeTruthy();
     expect(section.textContent).not.toMatch(/@/);
   });
 });
