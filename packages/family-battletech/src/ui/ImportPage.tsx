@@ -81,18 +81,27 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
     }
   }, []);
 
+  // Storage is read in steps; a page closed in between (or a test that has ended) is not updated, since its window may be gone.
   useEffect(() => {
+    let live = true;
     void (async () => {
       try {
         const s = await openFamilyStorage();
+        if (!live) return;
         setStorage(s);
-        setStoredKey(await s.getKey());
+        const key = await s.getKey();
+        if (!live) return;
+        setStoredKey(key);
         const edition = await s.getEdition();
+        if (!live) return;
         setBuiltUnder(editionName(edition));
       } catch {
-        setProblem(STORAGE_READ_FAILED);
+        if (live) setProblem(STORAGE_READ_FAILED);
       }
     })();
+    return () => {
+      live = false;
+    };
   }, []);
 
   useEffect(() => {
