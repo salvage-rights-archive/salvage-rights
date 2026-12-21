@@ -270,11 +270,22 @@ describe("Classic BattleTech home", () => {
     });
   });
 
-  it("offers the aerospace units in the new-unit list and builds one in the AeroTech editor's store, with a link to the AeroTech home", async () => {
-    const user = userEvent.setup();
+  it("lists every spacecraft on the Aerospace page, the large craft first, with the aerospace fighter picked, and no conventional fighter", async () => {
     renderHome("?type=aero");
     const form = await screen.findByRole("form", { name: "Build a new one" });
     expect(screen.getByRole("link", { name: /AeroTech home/ }).getAttribute("href")).toBe(AERO_HOME);
+    const kind = within(form).getByLabelText<HTMLSelectElement>("Kind");
+    const ids = [...kind.options].map((o) => o.value);
+    expect(ids.at(-1)).toBe("aerospace-fighter");
+    expect(ids).not.toContain("conventional-fighter");
+    expect(ids.indexOf("dropship")).toBeLessThan(ids.indexOf("small-craft"));
+    expect(kind.value).toBe("aerospace-fighter");
+  });
+
+  it("offers the conventional fighter with the combat vehicles and builds it in the AeroTech editor's store", async () => {
+    const user = userEvent.setup();
+    renderHome("?type=vehicle");
+    const form = await screen.findByRole("form", { name: "Build a new one" });
     await user.selectOptions(within(form).getByLabelText("Kind"), "conventional-fighter");
     // A fighter has no configuration or walking speed; it has a tonnage and a Safe Thrust.
     expect(within(form).queryByLabelText("Configuration")).toBeNull();

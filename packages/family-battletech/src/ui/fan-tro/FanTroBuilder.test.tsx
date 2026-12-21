@@ -21,9 +21,10 @@ import { openVehicleStorage } from "../vehicle/storage";
 const CURRENT = ["total-warfare", "bcr-tm"];
 
 /** Every motive type each edition offers on the vehicle page, in table order. */
+// The current editions also list the conventional fighter with the combat vehicles (owner's ruling, 2026-12-20); it is built in the AeroTech editor.
 const VEHICLE_EDITIONS: Record<string, string[]> = {
-  "total-warfare": ["tracked", "wheeled", "hover", "wige", "vtol", "naval", "hydrofoil", "submarine"],
-  "bcr-tm": ["tracked", "wheeled", "hover", "wige", "vtol", "naval", "hydrofoil", "submarine"],
+  "total-warfare": ["tracked", "wheeled", "hover", "wige", "vtol", "naval", "hydrofoil", "submarine", "conventional-fighter"],
+  "bcr-tm": ["tracked", "wheeled", "hover", "wige", "vtol", "naval", "hydrofoil", "submarine", "conventional-fighter"],
   "master-rules-revised": ["tracked", "wheeled", "hover", "vtol", "naval", "hydrofoil", "submarine"],
   "master-rules-1998": ["tracked", "wheeled", "hover", "vtol", "naval", "hydrofoil", "submarine"],
   "rules-of-warfare": ["tracked", "wheeled", "hover", "vtol", "naval", "hydrofoil", "submarine"],

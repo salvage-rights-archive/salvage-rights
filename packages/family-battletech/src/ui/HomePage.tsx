@@ -456,13 +456,21 @@ function ClassicHome({ type }: { type: ClassicType }) {
   // A Primitive 'Mech's engine is built a fifth higher than the speed needs (IO:AE p.117), and must still be in the table.
   const walks = Array.from({ length: Math.floor(MAX_RATING / (mechTypeOf({ unitType }).primitive?.ratingFactor ?? 1) / tons) }, (_, i) => i + 1);
 
-  // The aerospace units the current rules build, offered at the rules levels that include them (hidden below, never marked).
-  const aeroOptions = (["aerospace-fighter", "conventional-fighter", "small-craft", "dropship"] as const).flatMap((type) => {
-    const row = typeRow(DEFAULT_AERO_EDITION, type);
-    if (!familyOffered(edition, "aero") || !row || !typeReady(DEFAULT_AERO_EDITION, type) || !levelAtLeast(level ?? "standard", row.level ?? "standard")) return [];
-    return [{ id: type, label: row.label, note: `${row.label}: built under the current rules and opened in the AeroTech editor. ${row.cite}.`, row }];
+  // The aerospace units the current rules build, offered at the rules levels that include them (hidden below, never marked). Every spacecraft is
+  // under Aerospace, the large craft first; a conventional fighter is offered with the combat vehicles (owner's ruling, 2026-12-20).
+  const aeroKinds = type === "vehicle" ? (["conventional-fighter"] as const) : (["warship", "dropship", "jumpship", "space-station", "small-craft", "aerospace-fighter"] as const);
+  const aeroOptions = aeroKinds.flatMap((kind) => {
+    const row = typeRow(DEFAULT_AERO_EDITION, kind);
+    if (!familyOffered(edition, "aero") || !row || !typeReady(DEFAULT_AERO_EDITION, kind) || !levelAtLeast(level ?? "standard", row.level ?? "standard")) return [];
+    return [{ id: kind, label: row.label, note: `${row.label}: built under the current rules and opened in the AeroTech editor. ${row.cite}.`, row }];
   });
-  const aeroPicked = type === "aero" ? (aeroOptions.find((option) => option.id === aeroType) ?? aeroOptions[0]) : undefined;
+  // The fighter is the first choice on the Aerospace page, though it is listed last; on the vehicle page the conventional fighter is picked from the vehicle kinds.
+  const aeroPicked =
+    type === "aero"
+      ? (aeroOptions.find((option) => option.id === aeroType) ?? aeroOptions.find((option) => option.id === "aerospace-fighter") ?? aeroOptions[0])
+      : type === "vehicle"
+        ? aeroOptions.find((option) => option.id === vehicleType)
+        : undefined;
   const aeroRow = aeroPicked?.row;
 
   // The ProtoMech the current rules build (Clan only, from its prototype years), offered where the level, year and era allow it (hidden, never marked).
@@ -487,7 +495,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
     note: `${m.label}: a combat vehicle of up to ${String(m.maxTons)} tons, built under ${vehicleBook === undefined ? "TechManual" : `${pageOf(vehicleBook, vehicleBook.typePage)},`} and opened in the vehicle editor.`,
     row: m,
   }));
-  const vehiclePicked = type === "vehicle" ? (vehicleOptions.find((option) => option.id === vehicleType) ?? vehicleOptions[0]) : undefined;
+  const vehiclePicked = type === "vehicle" && aeroPicked === undefined ? (vehicleOptions.find((option) => option.id === vehicleType) ?? vehicleOptions[0]) : undefined;
   const vehicleTonnage = vehicleTons ?? vehicleStartTons(vehiclePicked?.id ?? "");
   // Omni is offered where the family says an OmniVehicle may be built (hidden elsewhere, never marked): a combat vehicle motive type, under the current rules.
   const vehicleOmniOffered = vehiclePicked !== undefined && vehicleAllowed({ motive: vehiclePicked.row.id, editionId: edition }).ok;
@@ -810,9 +818,10 @@ function ClassicHome({ type }: { type: ClassicType }) {
   };
 
   // The new-unit form of the kind on show; a kind the edition does not build has none. A family with several kinds (vehicle motives, aerospace types) gets one list of them.
+  const vehicleChosen = vehiclePicked?.id ?? (type === "vehicle" ? aeroPicked?.id : undefined);
   const kinds =
-    vehiclePicked !== undefined
-      ? { options: vehicleOptions, chosen: vehiclePicked.id, onChoose: (id: string) => { setVehicleType(id); setVehicleTons(undefined); } }
+    vehicleChosen !== undefined
+      ? { options: [...vehicleOptions, ...aeroOptions], chosen: vehicleChosen, onChoose: (id: string) => { setVehicleType(id); setVehicleTons(undefined); setAeroTons(undefined); } }
       : svPicked !== undefined
         ? { options: svOptions, chosen: svPicked.id, onChoose: (id: string) => { setSvType(id); setSvTons(undefined); } }
         : aeroPicked !== undefined
