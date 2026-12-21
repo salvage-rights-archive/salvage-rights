@@ -23,11 +23,14 @@ PATHS = ['archive', 'docs/archive-org-archaeology', 'docs/archive-org-archaeolog
 TEXT = {'.txt', '.html', '.htm', '.md', '.csv', '.tsv', '.json', '.log', '.xml', '.readme', ''}
 
 PHONE = re.compile(
-    rb'(?i)(?<![a-z])(?:phone|tel|telephone|telefon|telefone|fax|mobile|cell|cellphone|handphone|h/p|hp|call(?: me)?(?: at| on)?|tlf)'
-    rb'(?:\s*(?:no\.?|number|nr\.?|#))?\s*[:.]?\s*'
+    rb'(?i)(?<![a-z])(?:phone|tel|telephone|telefon|telefone|fax|mobile|cell|cellphone|handphone|h/p|hp|call(?: me)?(?: at| on)?|tlf)(?:\s*/\s*fax)?'
+    rb'(?:\s*(?:no\.?|number|nr\.?|#|is|on|at))?\s*[:.]{0,2}\s*'
     rb'(\+?\(?\d[\d \-./()]{5,20}\d)')
 # (555) 123-4567 and 555-123-4567 need no phone word: the shape alone is a North American number
-NANP = re.compile(rb'(?<![\d\-/.])(?:\(\d{3}\) ?|\d{3}-)\d{3}-\d{4}(?![\d\-])')
+# (01234 567890): a British number in brackets
+UK = re.compile(rb'(?<=\()0\d{3,4}[ -]?\d{6,7}(?=\))')
+# also with the area code already masked, a dash that is not ASCII (or lost in extraction), or a number spelled out ("-EXPO")
+NANP = re.compile(rb'(?<![\d\-/.])(?:\((?:\d{3}|xxx)\) ?|\d{3}-)\d{3}(?:-|\xe2\x80[\x90-\x95]|\xef\xbf\xbd)(?:\d{4}|EXPO)(?![\d\-])')
 DATE = re.compile(rb'(19|20)\d{6}(\d{4,6})?')
 
 
@@ -40,7 +43,7 @@ def find(b):
         if 7 <= len(d) <= 13 and not DATE.fullmatch(d):
             out.append((m.start(1), m.end(1)))
     taken = {x for s, e in out for x in range(s, e)}
-    out += [(m.start(), m.end()) for m in NANP.finditer(b) if m.start() not in taken]
+    out += [(m.start(), m.end()) for m in (*NANP.finditer(b), *UK.finditer(b)) if m.start() not in taken]
     return sorted(out)
 
 

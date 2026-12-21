@@ -32,7 +32,7 @@ SEP = re.compile(rb'@|%40|&#0*64;|&#x0*40;|&commat;', re.I)
 LOCAL = re.compile(rb'[A-Za-z0-9._+%\-]+$')
 DOMAIN = re.compile(rb'[A-Za-z0-9\-]+(?:\.[A-Za-z0-9\-]+)*\.[A-Za-z]{2,}')
 SPELLED = re.compile(rb'(?i)\b([a-z0-9._\-]{2,30}) ?[\[\(] ?at ?[\]\)] ?([a-z0-9\-]{2,40}\.(?:com|net|org|de|uk))\b')
-# e-mail-removed, e-mail-removed: a gap or a stray mark before the @, at the common mail hosts
+# A gap or a stray mark ("!") before the @, at the common mail hosts
 SPACED = re.compile(rb'(?i)\b([a-z0-9._\-]{2,30})(?: ?! ?@ ?| @ ?|@ )((?:hotmail|aol|yahoo|gmail|msn|compuserve|earthlink|mindspring|juno|prodigy|netscape|excite|lycos|usa)\.(?:com|net|co\.uk|de))\b')
 HASHED = re.compile(rb'(?i)\b([a-z0-9._\-]*nospam)#([a-z0-9\-]+\.(?:com|net|org))\b')
 ID_LINE = re.compile(rb'(?i)^\s*(?:original-message-id|message-id|references|in-reply-to|supersedes|xref)\b')
