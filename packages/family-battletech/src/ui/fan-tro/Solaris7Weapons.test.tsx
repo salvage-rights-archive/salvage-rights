@@ -33,7 +33,7 @@ describe("the Solaris7 page's custom weaponry", () => {
     // The two ProtoMech pages are construction rules in the ProtoMech editor.
     const rules = within(section).getByRole("region", { name: "Built as a rule" });
     expect(within(rules).getByRole("heading", { level: 3 }).textContent).toBe("Built as a rule (2)");
-    expect(within(rules).getByText("L.A.M. Conversion Equipment").closest("details")?.textContent).toContain("Built as a rule: Land-Air ProtoMech (LAPM) (Fan-made)");
+    expect(within(rules).getByText("L.A.M. Conversion Equipment").closest("details")?.textContent).toContain("Built as a rule: ProtoLAM (Fan-made)");
     expect(section.textContent).not.toMatch(/@/);
   });
 });

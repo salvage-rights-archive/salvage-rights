@@ -6,7 +6,7 @@ import { groupOf } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelAtLeast, levelRow } from "../../rules/levels";
 import { armorPoints, ammoKg, engineKg, engineRating, holdsAt, launcherOf, limitOf, locationsOf, mountKg, mountName, plainRun, rowOf, runMP, structurePoints, structureRow, tally, takesPiercing, tubesOf, usesAmmo } from "../../rules/protomech/build";
-import { isGlider, isLapm, lapmFighter, speedLabels } from "../../rules/protomech/config";
+import { isGlider, isProtoLam, protoLamFighter, speedLabels } from "../../rules/protomech/config";
 import { armorChoices, armorTypeOf, cockpitChoices, cockpitOf, mixedCockpit, configChoices, jumpChoices, jumpMP, jumpReach, jumpSystemOf, tonnageChoices, wingBonus, wingOffered } from "../../rules/protomech/options";
 import { protoLowestLevel } from "../../rules/protomech/checks";
 import type { ProtoFinding } from "../../rules/protomech/checks";
@@ -93,7 +93,7 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
             value={record.configuration ?? "biped"}
             options={configChoices(record).map((c) => ({ value: c.id, label: c.label }))}
             onChange={(v) => { onEdit((d) => { setChassis(d, v); }); }}
-            hint={isLapm(record) ? "A Land-Air ProtoMech carries conversion equipment of a tenth of its weight and flies as a fighter (Fan-made, Solaris7 page 676)." : "A quad has no arms; a glider flies by WiGE movement and has no jump jets, wing or booster (Interstellar Operations: Alternate Eras, p. 93)."}
+            hint={isProtoLam(record) ? "A ProtoLAM carries conversion equipment of a tenth of its weight and flies as a fighter (Fan-made, Solaris7 page 676)." : "A quad has no arms; a glider flies by WiGE movement and has no jump jets, wing or booster (Interstellar Operations: Alternate Eras, p. 93)."}
           />
         )}
       </div>
@@ -117,7 +117,7 @@ export function ChassisPanel({ record, onEdit }: PartProps) {
     <section className="bt-panel" aria-labelledby="pm-chassis">
       <h2 id="pm-chassis">Engine, movement and heat sinks</h2>
       <div className="bt-grid">
-        <NumberField id="field-walk" label={labels.walk} value={record.walk} min={1} hint={isLapm(record) ? `As a fighter: Safe Thrust ${String(lapmFighter(record).safe)}, Maximum Thrust ${String(lapmFighter(record).max)}, ${String(lapmFighter(record).fuel)} fuel points.` : glider ? `A glider flies at this speed and moves ${String(PROTO_GLIDER.groundMP)} MP on the ground; it needs a flanking speed of at least ${String(PROTO_PARTS.minGliderFlank)}.` : undefined} onValid={(v) => { onEdit((d) => void (d.walk = v ?? 1), "walk"); }} />
+        <NumberField id="field-walk" label={labels.walk} value={record.walk} min={1} hint={isProtoLam(record) ? `As a fighter: Safe Thrust ${String(protoLamFighter(record).safe)}, Maximum Thrust ${String(protoLamFighter(record).max)}, ${String(protoLamFighter(record).fuel)} fuel points.` : glider ? `A glider flies at this speed and moves ${String(PROTO_GLIDER.groundMP)} MP on the ground; it needs a flanking speed of at least ${String(PROTO_PARTS.minGliderFlank)}.` : undefined} onValid={(v) => { onEdit((d) => void (d.walk = v ?? 1), "walk"); }} />
         {!glider && jumps.length > 1 && <SelectField id="field-jumpType" label="Jump system" value={record.jumpType ?? "standard"} options={jumps.map((j) => ({ value: j.id, label: j.label }))} onChange={(v) => { onEdit((d) => { setOption(d, "jumpType", v); }); }} />}
         {!glider && <NumberField id="field-jump" label={system?.unit ?? "Jumping MP"} value={record.jump} min={0} hint={`At most the ${system?.reach === "run" ? "Running MP" : "Walking MP"}, ${String(reach)}.`} onValid={(v) => { onEdit((d) => void (d.jump = v ?? 0), "jump"); }} />}
         {cockpits.length > 1 && <SelectField id="field-cockpit" label="Cockpit" value={record.cockpit ?? "standard"} options={cockpits.map((c) => ({ value: c.id, label: c.label }))} onChange={(v) => { onEdit((d) => { setOption(d, "cockpit", v); if (mixedCockpit({ cockpit: v })) d.techBase = "mixed"; else if (mixedCockpit(record)) d.techBase = "clan"; }); }} />}

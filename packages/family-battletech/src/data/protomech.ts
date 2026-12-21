@@ -301,7 +301,7 @@ export interface ProtoDates {
   cite: ProtoCite;
   checked: ProtoChecked;
 }
-export const PROTO_DATES: Record<"unit" | "quad" | "glider" | "ultra" | "jumpJets" | "armor" | "booster" | "interface" | "edp" | "xjj" | "umu" | "wing" | "lapm" | "isLink", ProtoDates> = {
+export const PROTO_DATES: Record<"unit" | "quad" | "glider" | "ultra" | "jumpJets" | "armor" | "booster" | "interface" | "edp" | "xjj" | "umu" | "wing" | "protolam" | "isLink", ProtoDates> = {
   unit: { prototype: 3055, production: 3059, cite: { book: IO, page: 44 }, checked: "page" },
   // IO:AE printed p. 44 (Universal Technology Advancement Table): prototype 3075 for all three, production about 3083 (quad, ultraheavy) and 3084 (glider), common 3100.
   quad: { prototype: 3075, production: 3083, cite: { book: IO, page: 44 }, checked: "page" },
@@ -322,7 +322,7 @@ export const PROTO_DATES: Record<"unit" | "quad" | "glider" | "ultra" | "jumpJet
   // Fan-made (Solaris7 Custom Weaponry pages 676 and 703, posted about 2000). The pages print no years: these are ours (docs/solaris7-weapons-figures.md). Each starts in production,
   // since a prototype year would ask only Experimental rules of a Fan-made option. The Inner Sphere link is the way the Inner Sphere built ProtoMechs before the official interface
   // cockpit (prototype 3071), and gives way to it: its last year is 3070.
-  lapm: { prototype: 3065, production: 3065, cite: { book: S7, page: 676 }, checked: "text" },
+  protolam: { prototype: 3065, production: 3065, cite: { book: S7, page: 676 }, checked: "text" },
   isLink: { prototype: 3060, production: 3060, extinct: 3070, cite: { book: S7, page: 703 }, checked: "text" },
 };
 /** The rules level of the ProtoMech rules in play: Total Warfare's standard rules (TechManual p. 80). */
@@ -342,17 +342,17 @@ export const PROTO_CONFIGS: Record<string, ProtoConfig> = {
   biped: { label: "Biped", level: "standard", arms: true, cite: { book: TM, page: 80 }, checked: "page" },
   quad: { label: "Quad (ProtoQuad)", level: "advanced", dates: PROTO_DATES.quad, arms: false, cite: { book: IO, page: 92 }, checked: "page" },
   glider: { label: "Glider", level: "advanced", dates: PROTO_DATES.glider, arms: true, minTons: 10, cite: { book: IO, page: 92 }, checked: "page" },
-  // Fan-made: a biped with Land-Air 'Mech conversion equipment (PROTO_LAPM).
-  lapm: { label: "Land-Air ProtoMech (LAPM)", level: "fan-made", dates: PROTO_DATES.lapm, arms: true, cite: { book: S7, page: 676 }, checked: "text" },
+  // Fan-made: a biped with Land-Air 'Mech conversion equipment (PROTO_PROTOLAM).
+  protolam: { label: "ProtoLAM", level: "fan-made", dates: PROTO_DATES.protolam, arms: true, cite: { book: S7, page: 676 }, checked: "text" },
 };
 /** A ProtoMech of `PROTO_WEIGHT.ultraFrom` tons or more is Ultraheavy (IO:AE p. 94): Advanced, with the dates here. */
 export const PROTO_ULTRA: Sourced & { label: string; level: RulesLevel; dates: ProtoDates } = { label: "Ultraheavy ProtoMech", level: "advanced", dates: PROTO_DATES.ultra, cite: { book: IO, page: 92 }, checked: "page" };
 
 /** The glider moves only 1 MP on the ground (IO:AE p. 93), flies at its WiGE Cruising MP, needs 4 WiGE MP to stay aloft (p. 93) and may not climb above 12 levels over the terrain. */
-/** The Land-Air ProtoMech (Fan-made, Solaris7 page 676): conversion equipment of a tenth of the tonnage, 30 fuel points, and a fighter-mode Safe Thrust equal to the Walking MP
+/** The ProtoLAM (Fan-made, Solaris7 page 676): conversion equipment of a tenth of the tonnage, 30 fuel points, and a fighter-mode Safe Thrust equal to the Walking MP
  * (the page). The page points to the Land-Air 'Mech rules for the rest, so the conversion is priced as a Land-Air 'Mech's, 0.75 of the structure and equipment cost (IO:AE p. 181),
  * and the Maximum Thrust is the Safe Thrust times 1.5 rounded up, as a fighter's. */
-export const PROTO_LAPM: Sourced & { conversionPercent: number; fuelPoints: number; costShare: number; costCite: ProtoCite } = {
+export const PROTO_PROTOLAM: Sourced & { conversionPercent: number; fuelPoints: number; costShare: number; costCite: ProtoCite } = {
   cite: { book: S7, page: 676 },
   checked: "text",
   conversionPercent: 10,

@@ -11,7 +11,7 @@ import { engineTons } from "../mech";
 import { own, tidy } from "../walk";
 import { protoBookOf } from "./edition";
 import { plainRun } from "./movement";
-import { isGlider, isQuad, lapmKg, limitRows } from "./config";
+import { isGlider, isQuad, protoLamKg, limitRows } from "./config";
 import { armorTypeOf, cockpitKg, jumpSystemOf, torsoItemsLost, wingKg } from "./options";
 import type { ProtoMount, ProtoRecord } from "./record";
 
@@ -228,7 +228,7 @@ export function tally(record: ProtoRecord, catalog: Catalog): Tally {
   add(jumpSystemOf(record)?.label ?? "Jump system", jumpJetKg(record));
   add("Myomer Booster", boosterKg(record));
   add("Partial wing", wingKg(record));
-  add("LAM conversion equipment", lapmKg(record));
+  add("LAM conversion equipment", protoLamKg(record));
   add("Heat sinks", heatSinkKg(record));
   add(armorTypeOf(record)?.label ?? "Armor", armorKg(record));
   for (const mount of record.mounts) {

@@ -156,7 +156,7 @@ Every page with figures is now built.
 - **Two armors** (BBI BattleGrade, WF Special Blend) are makers' names for standard and ferro-fibrous armor. The list
   names the official armor each one is.
 - **Two ProtoMech pages became rules** (section 11). The LAM conversion equipment filed under ProtoMechs is the
-  Land-Air ProtoMech. The Inner Sphere ProtoMech components page is the Inner Sphere ProtoMech link, tied to the
+  ProtoLAM. The Inner Sphere ProtoMech components page is the Inner Sphere ProtoMech link, tied to the
   official interface cockpit.
 
 ## 10. Dates and credit
@@ -170,7 +170,7 @@ Every page with figures is now built.
 
 Both are in `data/protomech.ts` at Fan-made, and the list shows them under "Built as a rule".
 
-**Land-Air ProtoMech (LAPM), page 676.** This is a chassis in the ProtoMech editor, a biped with arms.
+**ProtoLAM, page 676.** This is a chassis in the ProtoMech editor, a biped with arms.
 
 From the page:
 - The conversion equipment weighs a tenth of the tonnage (600 kg on a 6-ton ProtoMech).
@@ -199,7 +199,7 @@ Ours:
 - **Years.** It is on offer from 3060 to 3070 and gives way to the interface, which comes in 3071 (IO:AE p. 33). The
   page prints no years.
 - **Fan-made from the start.** It starts in production, because a prototype year would let Experimental rules use it.
-  The Land-Air ProtoMech starts in production for the same reason.
+  The ProtoLAM starts in production for the same reason.
 
 The page's "2-9 tons" is the ProtoMech weight range of its day. The link is not limited to it: from 10 tons it weighs
 what the interface does.

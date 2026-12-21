@@ -3,14 +3,14 @@
 // (data/bv.ts keys them by catalog id; data/cost.ts prices them); a launcher built by the tube has its own table (data/protomech.ts). Pure functions; nothing throws.
 import { bvEntryOf, speedFactor } from "../bv";
 import { TARGET_MODIFIER } from "../../data/bv";
-import { PROTO_BV, PROTO_COST, PROTO_LAPM, PROTO_LAUNCHER_SIZES, PROTO_MELEE, PROTO_QUAD_MELEE, PROTO_WING } from "../../data/protomech";
+import { PROTO_BV, PROTO_COST, PROTO_PROTOLAM, PROTO_LAUNCHER_SIZES, PROTO_MELEE, PROTO_QUAD_MELEE, PROTO_WING } from "../../data/protomech";
 import type { Catalog } from "../catalog";
 import { ammoBinPrice, priceOf, roundUpCents } from "../cost";
 import { ammoIdOf } from "../vehicle-shared";
 import { protoBookOf } from "./edition";
 import { chosenMunition, dispenserBv } from "../munitions";
 import { armorPoints, ammoKg, artemisHosts, engineKg, engineRating, launcherOf, mountName, rowOf, runMP, structurePoints, tubesOf } from "./build";
-import { isGlider, isLapm, isQuad } from "./config";
+import { isGlider, isProtoLam, isQuad } from "./config";
 import { armorTypeOf, cockpitCost, cockpitOf, jumpMP, jumpSystemOf, wingKg } from "./options";
 import type { ProtoMount, ProtoRecord } from "./record";
 import { PROTO_PARTS } from "../../data/protomech";
@@ -153,7 +153,7 @@ export interface ProtoCost {
   total: number;
   structural: number;
   equipment: number;
-  /** A Land-Air ProtoMech's conversion equipment: a share of the structural and equipment cost, added before the final multiplier (as a Land-Air 'Mech's, IO:AE p. 181). 0 otherwise. */
+  /** A ProtoLAM's conversion equipment: a share of the structural and equipment cost, added before the final multiplier (as a Land-Air 'Mech's, IO:AE p. 181). 0 otherwise. */
   conversion: number;
   multiplier: number;
   lines: ProtoCostLine[];
@@ -254,7 +254,7 @@ export function protoCost(record: ProtoRecord, catalog: Catalog): ProtoCost {
       }
     }
   }
-  const conversion = isLapm(record) ? PROTO_LAPM.costShare * (structural + equipment) : 0;
+  const conversion = isProtoLam(record) ? PROTO_PROTOLAM.costShare * (structural + equipment) : 0;
   if (conversion > 0) add("LAM conversion equipment", conversion);
   const multiplier = 1 + tons / C.tonsDivisor;
   const result: ProtoCost = { total: roundUpCents((structural + equipment + conversion) * multiplier), structural, equipment, conversion, multiplier, lines, unpriced };
