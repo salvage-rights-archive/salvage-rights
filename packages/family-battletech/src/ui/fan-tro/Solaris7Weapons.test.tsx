@@ -28,7 +28,7 @@ describe("the Solaris7 page's custom weaponry", () => {
     const top = within(section).getByRole("region", { name: "Built at Unlimited" });
     expect(within(top).getByText("Antimater Canon").closest("details")?.textContent).toContain("At Unlimited: 50 damage for 20 tons");
     const laser = within(top).getByText("Artillery Laser").closest("details")!;
-    expect(laser.textContent).toContain("Our balanced version, Artillery Laser (Revised) (Fan-made):");
+    expect(laser.textContent).toContain("Our balanced version, Horizon Laser (Fan-made):");
     expect(within(section).getByRole("heading", { name: "Official gear under a maker's name (2)" })).toBeTruthy();
     expect(section.textContent).not.toMatch(/@/);
   });

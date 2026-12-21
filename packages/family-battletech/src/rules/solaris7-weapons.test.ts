@@ -170,7 +170,7 @@ describe("the list of saved pages", () => {
     // One page repeats another (the beam saber, posted twice): both name the one row.
     // One page repeats another (one row for two pages) and one page has a balanced version of ours as well (two rows for one page).
     expect(GEAR.length).toBe(SOLARIS7_WEAPON_BUILT);
-    expect(catalog.byId("artillery-laser-revised-is")?.rulesLevel).toBe("fan-made");
+    expect(catalog.byId("horizon-laser-is")?.rulesLevel).toBe("fan-made");
     expect(catalog.byId("artillery-laser-is")?.rulesLevel).toBe("unlimited");
     expect(built.filter((page) => page.status.row === "chaos-factor-beam-saber-clan").map((page) => page.id)).toEqual([751, 752]);
   });

@@ -148,7 +148,7 @@ Every page with figures is now built.
   the "Quick" Cannon's 100/550/800/1,200 m are a minimum of 3 and 18/27/40. The Quick Cannon's 9.5 damage is 10.
 - **The Artillery Laser** prints a range line of 28/0/0/33. We read it as a minimum of 28 and a reach of 33. As printed it
   goes in at Unlimited, at a Battle Value of 107: the method's 708 for the 5 hexes of its 33 it can fire in. Our balanced
-  version, the Artillery Laser (Revised), is at Fan-made: 20 damage at 18/26/33, minimum 10, 15 heat, 14 tons and 7 slots,
+  version, the Horizon Laser, is at Fan-made: 20 damage at 18/26/33, minimum 10, 15 heat, 14 tons and 7 slots,
   for a Battle Value of 600 (708 less 15% for the minimum). The Heavy Gauss Rifle, 18 tons for 25 damage, is the yardstick
   for its weight. Like any energy weapon, it needs power amplifiers on a unit without a fusion engine.
 - **The BBI Manslaughter Rifle** is the Light Machine Gun's figures at half the reach (1/2/3), so its price is half.
