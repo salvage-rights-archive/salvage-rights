@@ -16,8 +16,8 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
   await page.getByRole("link", { name: /^Solaris7/ }).click();
   await page.getByRole("link", { name: /^Thunder/ }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Thunder" })).toBeVisible();
-  await page.getByRole("link", { name: "Solaris7 author bays" }).click();
-  await expect(page.getByRole("heading", { name: "Author bays (49)" })).toBeVisible();
+  await page.getByRole("link", { name: "Solaris7 authors" }).click();
+  await expect(page.getByRole("heading", { name: /^Authors \(\d+\)$/ })).toBeVisible();
 
   // The sites found but not built yet: every tile has the orange mark, the filters narrow the list, and a found site opens on its own page.
   await page.goto(`${DEV}/battletech/fan-tros/home`);
@@ -74,22 +74,22 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
   }
 });
 
-// The armories of the old Solaris7 site: the Solaris7 page links to the list, the list shows its first tiles and filters, and an armory opens with its designs.
-test("the Solaris7 armories list and one armory page are clean in both themes and at 320 px, with 44 px controls", async ({ page }, info) => {
+// // Solaris7's authors, bays and old armories in one list: the list shows its first tiles and filters, and an old armory address opens that armory's section
+// on its owner's page, tagged as an old armory, with its designs.
+test("the Solaris7 authors list and an armory on its owner's page are clean in both themes and at 320 px, with 44 px controls", async ({ page }, info) => {
   test.setTimeout(120_000);
   for (const theme of ["Light", "Dark"]) {
     await page.goto(`${DEV}/settings`);
     await page.getByRole("radio", { name: theme }).check();
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto(`${DEV}/battletech/fan-tros/archaeology/solaris7`);
-    const part = page.getByRole("region", { name: "Armories from the old site" });
+    const part = page.getByRole("region", { name: /^Authors \(\d+\)$/ });
     await expect(part.getByText(/^\d+ armories\./)).toBeVisible();
-    await part.getByRole("link", { name: "See the armories" }).click();
-    await expect(page.getByRole("heading", { level: 1, name: "Armories from the old site" })).toBeVisible();
+    await expect(part.getByRole("list", { name: "Where the content came from" }).getByText("Old armory")).toBeVisible();
     await expect(page.locator("body")).toHaveClass(theme.toLowerCase());
-    const tiles = page.locator("a.ft-tile");
+    const tiles = part.locator("a.ft-tile");
     expect(await tiles.count()).toBeLessThanOrEqual(60);
-    for (const label of ["Find an armory by name or owner", "Show armories with"]) {
+    for (const label of ["Find an author or an armory by name", "Show authors with"]) {
       expect((await page.getByLabel(label).boundingBox())?.height ?? 0, label).toBeGreaterThanOrEqual(44);
     }
     const more = page.getByRole("button", { name: /^Show more/ });
@@ -99,22 +99,25 @@ test("the Solaris7 armories list and one armory page are clean in both themes an
       await more.click();
       expect(await tiles.count()).toBeGreaterThan(before);
     }
-    expect((await new AxeBuilder({ page }).analyze()).violations, `${theme} theme, armories`).toEqual([]);
-    await page.screenshot({ path: info.outputPath(`armories-${theme}.png`) });
+    expect((await new AxeBuilder({ page }).analyze()).violations, `${theme} theme, authors`).toEqual([]);
+    await page.screenshot({ path: info.outputPath(`authors-${theme}.png`) });
     await page.setViewportSize({ width: 320, height: 700 });
     expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBe(0);
-    if (theme === "Light") await page.screenshot({ path: info.outputPath("armories-320.png") });
+    if (theme === "Light") await page.screenshot({ path: info.outputPath("authors-320.png") });
 
     await page.setViewportSize({ width: 1280, height: 900 });
-    await tiles.first().click();
-    await expect(page.getByRole("link", { name: "Archived copy" })).toBeVisible();
-    const group = page.locator("details.ft-titles").first();
+    await page.goto(`${DEV}/battletech/fan-tros/archaeology/solaris7/armory?id=new-1610`);
+    await expect(page).toHaveURL(/\/solaris7\/bay\?author=.*#armory-new-1610$/);
+    const armory = page.locator("#armory-new-1610");
+    await expect(armory.getByText("Old armory").first()).toBeVisible();
+    await expect(armory.getByRole("link", { name: "Archived copy" })).toBeVisible();
+    const group = armory.locator("details.ft-titles").first();
     await expect(group).toBeVisible();
     await group.locator("summary").click();
     await expect(group.getByRole("listitem").first()).toBeVisible();
     expect((await group.locator("summary").boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
-    expect((await page.getByLabel("Filter titles").boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
-    expect((await page.getByRole("link", { name: "Archived copy" }).boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+    expect((await armory.getByLabel("Filter titles").boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+    expect((await armory.getByRole("link", { name: "Archived copy" }).boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
     expect((await new AxeBuilder({ page }).analyze()).violations, `${theme} theme, armory`).toEqual([]);
     await page.screenshot({ path: info.outputPath(`armory-${theme}.png`), fullPage: true });
     await page.setViewportSize({ width: 320, height: 700 });

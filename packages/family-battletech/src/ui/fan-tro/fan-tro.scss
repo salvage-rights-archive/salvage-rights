@@ -575,3 +575,13 @@
     }
   }
 }
+
+// Where Solaris7 content came from: the new site or an old armory. The old armory tag has a dashed edge, so the two differ without color.
+.ft-source {
+  margin-inline-start: var(--sr-space-1);
+  white-space: nowrap;
+}
+
+.ft-source--old-armory {
+  border-style: dashed;
+}

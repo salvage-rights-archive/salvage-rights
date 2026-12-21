@@ -75,9 +75,9 @@ const fanTroRoutes: FamilyRoute[] = [
   { path: "units", label: "BattleTech: All fan units", section: "archive", load: () => import("./ui/fan-tro/FanUnitsPage") },
   { path: "archaeology/site", label: "Archaeology-TRO: recovered site", section: "archive", load: () => import("./ui/fan-tro/ArchaeologySitePage") },
   { path: "archaeology/solaris7", label: "Archaeology-TRO: Solaris7", section: "archive", load: () => import("./ui/fan-tro/Solaris7Page") },
-  { path: "archaeology/solaris7/armories", label: "Solaris7: armories from the old site", section: "archive", load: () => import("./ui/fan-tro/Solaris7ArmoriesPage") },
-  { path: "archaeology/solaris7/armory", label: "Solaris7: one armory", section: "archive", load: () => import("./ui/fan-tro/Solaris7ArmoryPage") },
-  { path: "archaeology/solaris7/bay", label: "Solaris7: author bay", section: "archive", load: () => import("./ui/fan-tro/Solaris7BayPage") },
+  { path: "archaeology/solaris7/armories", label: "Solaris7: the old armories address (opens the authors)", section: "archive", load: () => import("./ui/fan-tro/Solaris7ArmoriesPage") },
+  { path: "archaeology/solaris7/armory", label: "Solaris7: an old armory address (opens it on its owner's page)", section: "archive", load: () => import("./ui/fan-tro/Solaris7ArmoryPage") },
+  { path: "archaeology/solaris7/bay", label: "Solaris7: one author (bay and armories)", section: "archive", load: () => import("./ui/fan-tro/Solaris7BayPage") },
 ];
 
 // The Gothic pages ran for a night under gothic-preview/*; a link kept from then goes to the same page under gothic/*, query kept.

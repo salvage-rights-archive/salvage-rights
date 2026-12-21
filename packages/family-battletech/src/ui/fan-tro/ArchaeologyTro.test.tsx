@@ -14,6 +14,7 @@ import ArchaeologySitePage, { sectionOf } from "./ArchaeologySitePage";
 import FanTroHomePage from "./FanTroHomePage";
 import Solaris7BayPage from "./Solaris7BayPage";
 import Solaris7Page from "./Solaris7Page";
+import { SOLARIS7_AUTHORS, authorByName, authorHref } from "./solaris7-authors";
 
 afterEach(cleanup);
 
@@ -120,11 +121,13 @@ describe("The Archaeology-TRO", () => {
     expect(document.querySelectorAll(".ft-tro")).toHaveLength(24);
   });
 
-  it("gives Solaris7 a tile for every author, and no works on that page", () => {
+  it("gives Solaris7 one tile for every author, bay or armory or both, and no works on that page", () => {
     show(Solaris7Page);
-    const bays = within(screen.getByRole("list", { name: "Author bays (49)" })).getAllByRole("link");
-    expect(bays.map((link) => link.getAttribute("href"))).toEqual(SOLARIS7_AUTHOR_BAYS.map((bay) => bayHref(bay.author)));
-    expect(bays).toHaveLength(49);
+    const tiles = within(screen.getByRole("list", { name: `Authors (${String(SOLARIS7_AUTHORS.length)})` })).getAllByRole("link");
+    expect(tiles.map((link) => link.getAttribute("href"))).toEqual(SOLARIS7_AUTHORS.slice(0, 60).map((author) => authorHref(author.name)));
+    // Every author bay has its author, at the bay's old address.
+    for (const bay of SOLARIS7_AUTHOR_BAYS) expect(authorByName(bay.author)?.bay, bay.author).toBe(bay);
+    expect(SOLARIS7_AUTHOR_BAYS.map((bay) => authorHref(bay.author))).toEqual(SOLARIS7_AUTHOR_BAYS.map((bay) => bayHref(bay.author)));
     expect(screen.getByRole("link", { name: /^Nuts and Bolts catalog/ }).getAttribute("href")).toBe(bayHref("Nuts and Bolts catalog"));
     expect(document.querySelectorAll(".ft-bay-work")).toHaveLength(0);
   });
@@ -134,7 +137,8 @@ describe("The Archaeology-TRO", () => {
       const works = await worksOf(bay.digest);
       await opened(Solaris7BayPage, bayHref(bay.author));
       expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(bay.author);
-      expect([...document.querySelectorAll(".ft-bay-work > summary .ft-entry__name")].map((name) => name.textContent)).toEqual(
+      // The name without its tags (a work saved from an old armory says so).
+      expect([...document.querySelectorAll(".ft-bay-work > summary .ft-entry__name")].map((name) => name.firstChild?.textContent)).toEqual(
         groupByChassis(works, (work) => work.unit ?? { chassis: work.id, type: "Thread", mass: "" }).map(({ chassis, models }) => (models.length > 1 ? chassis : models[0].title)),
       );
       cleanup();
@@ -272,7 +276,7 @@ describe("The Archaeology-TRO", () => {
     expect(screen.getByRole("heading", { name: "Site not found" })).toBeTruthy();
     cleanup();
     await opened(Solaris7BayPage, "/");
-    expect(screen.getByRole("heading", { name: "Bay not found" })).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Author not found" })).toBeTruthy();
   });
 
   it("letters an emblem from the parts of a name", () => {

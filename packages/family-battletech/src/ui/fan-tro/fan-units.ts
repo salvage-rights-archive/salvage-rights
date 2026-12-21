@@ -13,7 +13,8 @@ import type { TeamSampleSpec } from "../../data/team-samples";
 import { AERO_EDITOR, AERO_SHEET, editorHref, sheetHref } from "../aero/routes";
 import { PROTO_EDITOR, PROTO_SHEET } from "../protomech/routes";
 import { FAN_TRO_HOME, siteHref } from "./archaeology";
-import { ARMORIES_HOME, armoryHref } from "./armories";
+import { ARMORIES_HOME } from "./armories";
+import { armoryAuthorHref } from "./solaris7-authors";
 import { groupByChassis, massText } from "./chassis-groups";
 import type { ChassisGroup, ChassisKey } from "./chassis-groups";
 import { SAMPSON_UNITS } from "./sampson-records";
@@ -171,7 +172,7 @@ function solaris7Unit(family: Solaris7Family, type: string, [id, chassis, model,
     name,
     model: modelOf({ model, name }),
     maker: SOLARIS7_MAKER,
-    about: armories[0] === undefined ? ARMORIES_HOME : armoryHref(armories[0]),
+    about: armories[0] === undefined ? ARMORIES_HOME : armoryAuthorHref(armories[0]),
     ...(by === "" ? {} : { by }),
     editor: `${SOLARIS7_PAGES[family].editor}?${query}`,
     sheet: `${SOLARIS7_PAGES[family].sheet}?${query}`,

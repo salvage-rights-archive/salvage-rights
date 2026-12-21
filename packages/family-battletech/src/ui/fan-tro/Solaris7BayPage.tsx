@@ -1,13 +1,18 @@
-// One author's bay from Solaris7: that author's space, with every work of theirs saved from the forum.
-import { Fragment } from "react";
-import { Link, useSearchParams } from "react-router";
+// One Solaris7 author on one page: the works of their bay on the new site, and the armories they kept on the old one. Each part, and each work, says which
+// of the two it came from. The contest catalog, whose authors nobody names, opens here too.
+import { Fragment, useEffect } from "react";
+import { Link, useLocation, useSearchParams } from "react-router";
 import { DigestStatus, useDigest } from "@salvage-rights/shared";
-import type { Solaris7BayDigest } from "../../data/solaris7-bays";
+import type { Solaris7BayDigest, Solaris7BayRow } from "../../data/solaris7-bays";
 import { SOLARIS7_HOME, bayByAuthor, bayMeta } from "./archaeology";
 import { CommandList, Solaris7WorkEntry } from "./ArchaeologyEntries";
 import { OwnersNote } from "./OwnersNote";
 import { BayEmblem } from "./ArchaeologyTiles";
 import { groupByChassis } from "./chassis-groups";
+import Solaris7ArmorySection from "./Solaris7ArmorySection";
+import { authorByName, authorMeta, authorState } from "./solaris7-authors";
+import type { Solaris7Author } from "./solaris7-authors";
+import { SourceKey, SourceMark } from "./SourceMark";
 import { StateMark } from "./WiringMark";
 import "../classic.scss";
 import "./fan-tro.scss";
@@ -18,7 +23,10 @@ function Contents({ digest: { bay, commands } }: { digest: Solaris7BayDigest }) 
   return (
     <>
       <section aria-labelledby="ft-bay-works">
-        <h2 id="ft-bay-works">{`Works (${String(bay.works.length)})`}</h2>
+        <div className="ft-headed">
+          <h2 id="ft-bay-works">{`Works (${String(bay.works.length)})`}</h2>
+          <SourceMark source="new-site" />
+        </div>
         {bay.about !== undefined && <p>{bay.about}</p>}
         {bay.links !== undefined && (
           <p className="ft-links">
@@ -53,38 +61,73 @@ function Contents({ digest: { bay, commands } }: { digest: Solaris7BayDigest }) 
   );
 }
 
+/** The bay's works, fetched with the page. */
+function Bay({ row }: { row: Solaris7BayRow }) {
+  const { data, problem, retry } = useDigest<Solaris7BayDigest>(row.digest);
+  return data === undefined ? <DigestStatus what="the works" problem={problem} retry={retry} /> : <Contents digest={data} />;
+}
+
+/** The armories, each a section; the one the address names is opened and scrolled to. */
+function Armories({ author }: { author: Solaris7Author }) {
+  const { hash } = useLocation();
+  const target = hash.startsWith("#armory-") ? hash.slice("#armory-".length) : undefined;
+  useEffect(() => {
+    if (target !== undefined) document.getElementById(`armory-${target}`)?.scrollIntoView?.();
+  }, [target]);
+  const count = author.armories.length;
+  return (
+    <section aria-labelledby="ft-author-armories">
+      <div className="ft-headed">
+        <h2 id="ft-author-armories">{count === 1 ? "Armory on the old site" : `Armories on the old site (${String(count)})`}</h2>
+        <SourceMark source="old-armory" />
+      </div>
+      <p>The lists of designs this player kept on the old site. The designs whose saved page tells the whole design are built and open in our games.</p>
+      {author.armories.map((row) => (
+        <Solaris7ArmorySection key={row[0]} row={row} open={row[0] === target} />
+      ))}
+    </section>
+  );
+}
+
 export default function Solaris7BayPage() {
   const [params] = useSearchParams();
-  const row = bayByAuthor(params.get("author"));
-  const { data, problem, retry } = useDigest<Solaris7BayDigest>(row?.digest);
+  const name = params.get("author");
+  const author = authorByName(name);
+  // The contest catalog is a bay without an author.
+  const row = author?.bay ?? bayByAuthor(name);
   const back = (
     <Link className="bt-back" to={SOLARIS7_HOME}>
-      <span aria-hidden="true">&larr; </span>Solaris7 author bays
+      <span aria-hidden="true">&larr; </span>Solaris7 authors
     </Link>
   );
-  if (row === undefined) {
+  if (author === undefined && row === undefined) {
     return (
       <div className="sr-page ft-page">
         {back}
-        <h1>Bay not found</h1>
-        <p>Solaris7 has no author bay at this address. The Solaris7 page lists every bay.</p>
+        <h1>Author not found</h1>
+        <p>Solaris7 has no author at this address. The Solaris7 page lists every author.</p>
       </div>
     );
   }
+  const title = author?.name ?? row?.author ?? "";
+  const state = author !== undefined ? authorState(author) : (row?.state ?? "none");
+  const both = row !== undefined && (author?.armories.length ?? 0) > 0;
   return (
     <div className="sr-page ft-page">
       {back}
       <div className="ft-banner">
-        <BayEmblem author={row.author} state={row.state} />
+        <BayEmblem author={title} state={state} />
         <div>
           <div className="ft-headed">
-            <h1>{row.author}</h1>
-            <StateMark state={row.state} />
+            <h1>{title}</h1>
+            <StateMark state={state} />
           </div>
-          <p className="ft-banner__meta">{bayMeta(row)}</p>
+          <p className="ft-banner__meta">{author !== undefined ? authorMeta(author) : row !== undefined ? bayMeta(row) : ""}</p>
         </div>
       </div>
-      {data === undefined ? <DigestStatus what="the works" problem={problem} retry={retry} /> : <Contents digest={data} />}
+      {both && <SourceKey />}
+      {row !== undefined && <Bay row={row} />}
+      {author !== undefined && author.armories.length > 0 && <Armories author={author} />}
       <OwnersNote />
     </div>
   );

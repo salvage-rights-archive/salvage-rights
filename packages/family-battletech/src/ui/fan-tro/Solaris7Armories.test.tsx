@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { createElement } from "react";
-import { MemoryRouter } from "react-router";
+import { MemoryRouter, Route, Routes } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { loadDigest } from "@salvage-rights/shared";
 import { armoryDigest } from "../../data/solaris7-armory-designs";
@@ -8,14 +8,37 @@ import type { ArmoryDigest } from "../../data/solaris7-armory-designs";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
 import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
-import { armoriesState, armoryArchive, armoryBay, armoryCount, armoryHref, armoryState, armoryTotalLine, armoryTotals, armoryTypes, armoryWords } from "./armories";
+import { ARMORIES_HOME, armoriesState, armoryArchive, armoryBay, armoryCount, armoryHref, armoryName, armoryState, armoryTotalLine, armoryTotals, armoryTypes, armoryWords } from "./armories";
+import { SOLARIS7_HOME } from "./archaeology";
 import Solaris7ArmoriesPage from "./Solaris7ArmoriesPage";
 import Solaris7ArmoryPage from "./Solaris7ArmoryPage";
+import Solaris7BayPage from "./Solaris7BayPage";
 import Solaris7Page from "./Solaris7Page";
+import { AUTHOR_KINDS, SOLARIS7_AUTHORS, armoryAnchor, armoryAuthorHref, authorHref, authorKinds, authorOfArmory } from "./solaris7-authors";
 
 afterEach(cleanup);
 
 const show = (page: () => React.JSX.Element, at = "/") => render(<MemoryRouter initialEntries={[at]}>{createElement(page)}</MemoryRouter>);
+
+/** The Solaris7 pages at their real addresses, so the old armory addresses can send you on. */
+const site = (at: string) =>
+  render(
+    <MemoryRouter initialEntries={[at]}>
+      <Routes>
+        <Route path={SOLARIS7_HOME} element={<Solaris7Page />} />
+        <Route path={`${SOLARIS7_HOME}/bay`} element={<Solaris7BayPage />} />
+        <Route path={`${SOLARIS7_HOME}/armory`} element={<Solaris7ArmoryPage />} />
+        <Route path={ARMORIES_HOME} element={<Solaris7ArmoriesPage />} />
+      </Routes>
+    </MemoryRouter>,
+  );
+
+/** An armory's section on its owner's page. */
+const sectionOf = (key: string): HTMLElement => {
+  const section = document.getElementById(armoryAnchor(key));
+  if (section === null) throw new Error(`no section for ${key}`);
+  return section;
+};
 
 const BUILT_UNITS = [...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS];
 
@@ -64,15 +87,25 @@ describe("The armories of the old Solaris7 site", () => {
     expect(BUILT_UNITS.flatMap((unit) => unit[5]).filter((key) => !keys.has(key))).toEqual([]);
   });
 
-  it("lists an armory's built units on its page, with the count in each game", () => {
+  it("lists an armory's built units in its section of its owner's page, with the count in each game", () => {
     const row = SOLARIS7_ARMORIES.find((one) => armoryState(one) === "some");
     if (row === undefined) throw new Error("no armory with some built");
-    show(Solaris7ArmoryPage, armoryHref(row[0]));
-    const part = screen.getByRole("region", { name: "Built here" });
-    const unit = BUILT_UNITS.find((one) => one[5].includes(row[0]));
+    site(armoryAuthorHref(row[0]));
+    const part = sectionOf(row[0]);
+    expect(within(part).getByRole("heading", { name: "Built here" })).toBeTruthy();
     expect(within(part).getAllByRole("link").map((link) => link.getAttribute("href")).join(" ")).toContain("solaris7-");
-    expect(unit).toBeDefined();
-    expect(screen.getAllByText(armoryWords(row)).length).toBeGreaterThan(0);
+    expect(BUILT_UNITS.find((one) => one[5].includes(row[0]))).toBeDefined();
+    expect(within(part).getAllByText(armoryWords(row)).length).toBeGreaterThan(0);
+  });
+
+  it("files every armory under exactly one author, with its owner's bay where the names match", () => {
+    const filed = SOLARIS7_AUTHORS.flatMap((author) => author.armories.map((row) => row[0]));
+    expect([...filed].sort()).toEqual(SOLARIS7_ARMORIES.map((row) => row[0]).sort());
+    for (const row of SOLARIS7_ARMORIES) {
+      const bay = armoryBay(row);
+      if (bay !== undefined) expect(authorOfArmory(row[0])?.bay?.author, row[0]).toBe(bay);
+      expect(armoryAuthorHref(row[0]), row[0]).toBe(`${authorHref(authorOfArmory(row[0])?.name ?? "")}#${armoryAnchor(row[0])}`);
+    }
   });
 
   it("links Thunder's armories to Thunder's bay", () => {
@@ -93,47 +126,62 @@ describe("The armories of the old Solaris7 site", () => {
     }
   });
 
-  it("says what it is on the Solaris7 page, with a total line and one link", () => {
+  it("says on the Solaris7 page that each author has one page, which tags each part as the old armory or the new site, with the armory total line", () => {
     show(Solaris7Page);
-    const heading = screen.getByRole("heading", { name: "Armories from the old site" });
+    const heading = screen.getByRole("heading", { name: `Authors (${String(SOLARIS7_AUTHORS.length)})` });
     const part = heading.closest("section") as HTMLElement;
     expect(within(part).getByText(/lists of designs players kept in their own armories/)).toBeTruthy();
     expect(within(part).getByText(armoryTotalLine(armoryTotals()))).toBeTruthy();
-    expect(within(part).getAllByRole("link")).toHaveLength(1);
+    const key = within(part).getByRole("list", { name: "Where the content came from" });
+    expect(within(key).getAllByRole("listitem").map((item) => item.querySelector(".ft-source")?.textContent)).toEqual(["New site", "Old armory"]);
+    expect(screen.queryByRole("heading", { name: "Armories from the old site" })).toBeNull();
   });
 
-  it("draws only the first tiles and shows more on request, and filters by name and type", () => {
-    show(Solaris7ArmoriesPage);
-    const links = () => screen.getAllByRole("link").filter((link) => link.className.includes("ft-tile"));
-    expect(links().length).toBe(Math.min(60, SOLARIS7_ARMORIES.length));
-    expect(screen.getByRole("status").textContent).toBe(`Showing ${String(SOLARIS7_ARMORIES.length)} of ${String(SOLARIS7_ARMORIES.length)} armories.`);
-    if (SOLARIS7_ARMORIES.length > 60) {
+  it("draws only the first author tiles and shows more on request, and finds an author by an armory's name or by type", () => {
+    show(Solaris7Page);
+    const total = SOLARIS7_AUTHORS.length;
+    const links = () => screen.getAllByRole("link").filter((link) => link.className.includes("ft-tile") && link.getAttribute("href")?.includes("/bay?author="));
+    const status = () => screen.getAllByRole("status").map((node) => node.textContent).find((text) => text?.startsWith("Showing")) ?? "";
+    expect(status()).toBe(`Showing ${String(total)} of ${String(total)} authors.`);
+    expect(links().length).toBeGreaterThanOrEqual(Math.min(60, total));
+    if (total > 60) {
+      const before = links().length;
       fireEvent.click(screen.getByRole("button", { name: /^Show more/ }));
-      expect(links().length).toBe(Math.min(120, SOLARIS7_ARMORIES.length));
+      expect(links().length).toBeGreaterThan(before);
     }
-    const first = SOLARIS7_ARMORIES[0];
-    if (first === undefined) return;
-    fireEvent.change(screen.getByLabelText("Find an armory by name or owner"), { target: { value: first[1].toLowerCase() } });
-    expect(links().some((link) => link.getAttribute("href") === armoryHref(first[0]))).toBe(true);
-    fireEvent.change(screen.getByLabelText("Find an armory by name or owner"), { target: { value: "" } });
-    const [type] = armoryTypes(first)[0] ?? [];
-    fireEvent.change(screen.getByLabelText("Show armories with"), { target: { value: type } });
-    const expected = SOLARIS7_ARMORIES.filter((row) => armoryTypes(row).some(([one]) => one === type)).length;
-    expect(screen.getByRole("status").textContent).toBe(`Showing ${String(expected)} of ${String(SOLARIS7_ARMORIES.length)} armories.`);
+    const row = SOLARIS7_ARMORIES.find((one) => authorOfArmory(one[0])?.name !== one[1]);
+    if (row === undefined) return;
+    const owner = authorOfArmory(row[0])?.name ?? "";
+    fireEvent.change(screen.getByLabelText("Find an author or an armory by name"), { target: { value: row[1].toLowerCase() } });
+    expect(links().some((link) => link.getAttribute("href") === authorHref(owner))).toBe(true);
+    fireEvent.change(screen.getByLabelText("Find an author or an armory by name"), { target: { value: "" } });
+    const [type] = armoryTypes(row)[0] ?? [];
+    expect(AUTHOR_KINDS).toContain(type);
+    fireEvent.change(screen.getByLabelText("Show authors with"), { target: { value: type } });
+    const expected = SOLARIS7_AUTHORS.filter((author) => authorKinds(author).includes(type ?? "")).length;
+    expect(status()).toBe(`Showing ${String(expected)} of ${String(total)} authors.`);
   });
 
-  it("opens an armory on a page of its own with the archived copy, the counts and its designs by type", async () => {
+  it("sends an old armory address to the armory's section of its owner's page, opened, with the archived copy, the counts and its designs by type", async () => {
     const row = SOLARIS7_ARMORIES.find((one) => armoryState(one) === "none");
     if (row === undefined) return;
-    show(Solaris7ArmoryPage, armoryHref(row[0]));
-    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(row[1]);
-    expect(screen.getByRole("link", { name: "Archived copy" }).getAttribute("href")).toBe(armoryArchive(row));
-    expect(screen.getAllByRole("img", { name: /^Not in any game yet/ }).length).toBeGreaterThan(0);
+    site(armoryHref(row[0]));
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(authorOfArmory(row[0])?.name);
+    const part = sectionOf(row[0]);
+    expect(within(part).getByRole("heading", { level: 3 }).textContent).toBe(armoryName(row));
+    expect(within(part).getAllByText("Old armory").length).toBeGreaterThan(0);
+    expect(within(part).getByRole("link", { name: "Archived copy" }).getAttribute("href")).toBe(armoryArchive(row));
+    expect(within(part).getAllByRole("img", { name: /^Not in any game yet/ }).length).toBeGreaterThan(0);
     const [type, count] = armoryTypes(row)[0] ?? ["BattleMech", 0];
-    const group = (await screen.findByText(`${type} (${String(count)})`)).closest("details") as HTMLElement;
+    const group = (await within(part).findByText(`${type} (${String(count)})`)).closest("details") as HTMLElement;
     expect(within(group).getAllByRole("listitem")).toHaveLength(count);
-    fireEvent.change(screen.getByLabelText("Filter titles"), { target: { value: "zzzqq" } });
-    expect(screen.queryByText(new RegExp(`^${type} \\(`))).toBeNull();
+    fireEvent.change(within(part).getByLabelText("Filter titles"), { target: { value: "zzzqq" } });
+    expect(within(part).queryByText(new RegExp(`^${type} \\(`))).toBeNull();
+  });
+
+  it("sends the old armories address to the authors on the Solaris7 page", () => {
+    site(ARMORIES_HOME);
+    expect(screen.getByRole("heading", { name: `Authors (${String(SOLARIS7_AUTHORS.length)})` })).toBeTruthy();
   });
 
   it("says so when an armory is not in the list", () => {

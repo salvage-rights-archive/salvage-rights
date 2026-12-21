@@ -27,12 +27,12 @@ test("an armory is fetched when opened, kept on a yes, read without a connection
   });
   await page.goto(`${DEV}/battletech/fan-tros/home`);
   await page.goto(ARMORY);
-  await expect(page.getByRole("heading", { level: 1, name: title })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 3, name: title })).toBeVisible();
   await expect.poll(() => fetched).toContain("armory/new-1610.json");
 
   const question = page.getByText(`Keep “${title}” on this device?`);
   await expect(question).toHaveCount(0);
-  await page.getByRole("link", { name: "Solaris7", exact: true }).first().click();
+  await page.getByRole("link", { name: "Solaris7 authors", exact: true }).first().click();
   await expect(question).toBeVisible();
   await clean(page);
   await page.screenshot({ path: info.outputPath("question.png") });
@@ -44,7 +44,7 @@ test("an armory is fetched when opened, kept on a yes, read without a connection
   await page.unroute("https://salvage-rights-archive.github.io/salvage-rights-dig-digests/**");
   await page.route("https://salvage-rights-archive.github.io/salvage-rights-dig-digests/**", (route) => route.fulfill({ status: 503, body: "", headers: { "access-control-allow-origin": "*" } }));
   await page.goto(ARMORY);
-  await expect(page.getByRole("heading", { level: 1, name: title })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 3, name: title })).toBeVisible();
   await expect(page.getByText(/^Loading /)).toHaveCount(0);
   expect(fetched).toEqual([]);
 

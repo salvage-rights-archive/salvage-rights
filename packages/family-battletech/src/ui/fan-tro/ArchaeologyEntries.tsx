@@ -9,6 +9,7 @@ import type { Solaris7Command } from "../../data/solaris7-commands";
 import HexapodRules from "./HexapodRules";
 import { ARMOR_WIRING, designWiring, rowWiring, workWiring } from "./archaeology";
 import { WiringMark, wiringWords } from "./WiringMark";
+import { SourceMark, workSource } from "./SourceMark";
 import { Link } from "react-router";
 import { sampsonUnitsOf } from "./sampson-records";
 import type { SampsonUnitLink } from "./sampson-records";
@@ -205,6 +206,7 @@ export function Solaris7WorkEntry({ group: { chassis, mass, models }, author }: 
         <span className="ft-entry__name">
           {several ? chassis : work.title}
           <WiringMark wiring={workWiring(work)} />
+          {workSource(work) === "old-armory" && <SourceMark source="old-armory" />}
         </span>
         <span className="ft-entry__meta">{[...work.kinds, about].filter((text) => text !== "").join(" · ")}</span>
       </summary>
