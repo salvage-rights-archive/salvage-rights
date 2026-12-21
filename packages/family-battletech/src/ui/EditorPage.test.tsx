@@ -198,7 +198,10 @@ describe("The 'Mech editor", () => {
     void router.navigate("/battletech/classic/home");
     const dialog = await screen.findByRole("alertdialog", { name: "You have unsaved changes." });
     const stay = within(dialog).getByRole("button", { name: "Stay" });
-    expect(document.activeElement).toBe(stay);
+    // The dialog moves focus once it is open, a moment after it appears: a busy machine can look in between.
+    await waitFor(() => {
+      expect(document.activeElement).toBe(stay);
+    });
     await user.tab();
     expect(document.activeElement).toBe(within(dialog).getByRole("button", { name: "Leave without saving" }));
     await user.tab();
