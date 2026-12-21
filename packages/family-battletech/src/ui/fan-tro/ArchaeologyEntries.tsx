@@ -10,6 +10,7 @@ import HexapodRules from "./HexapodRules";
 import { ARMOR_WIRING, designWiring, rowWiring, workWiring } from "./archaeology";
 import { WiringMark, wiringWords } from "./WiringMark";
 import { SourceMark, workSource } from "./SourceMark";
+import { FAN_UNITS } from "./fan-units";
 import { Link } from "react-router";
 import { sampsonUnitsOf } from "./sampson-records";
 import type { SampsonUnitLink } from "./sampson-records";
@@ -152,6 +153,29 @@ function OnMordel({ refs }: { refs: readonly MordelRef[] }) {
   );
 }
 
+/** The unit a work is built as, with its links: open it, its record sheet, its Alpha Strike card. */
+function BuiltAs({ id }: { id: string }) {
+  const unit = FAN_UNITS.find((one) => one.id === id);
+  if (unit === undefined) return null;
+  return (
+    <p className="ft-links">
+      <Link className="bt-button" to={unit.editor} aria-label={`${unit.name}: Open`}>
+        Open
+      </Link>
+      {unit.sheet !== undefined && (
+        <Link className="bt-button bt-button--secondary" to={unit.sheet} aria-label={`${unit.name}: Record sheet`}>
+          Record sheet
+        </Link>
+      )}
+      {unit.card !== undefined && (
+        <Link className="bt-button bt-button--secondary" to={unit.card} aria-label={`${unit.name}: Alpha Strike card`}>
+          Alpha Strike card
+        </Link>
+      )}
+    </p>
+  );
+}
+
 /** One saved thread: what it holds, the facts about it, its links and our write-ups. */
 function WorkBody({ work, author }: { work: Solaris7Work; author: string }) {
   const houseRules = HOUSE_RULES[`${author}/${work.id}`] ?? [];
@@ -160,6 +184,7 @@ function WorkBody({ work, author }: { work: Solaris7Work; author: string }) {
     <>
       <p>{work.summary}</p>
       {work.built !== undefined && <p className="ft-built-note">{`Built and in the game: ${work.built}`}</p>}
+      {work.builtAs !== undefined && <BuiltAs id={work.builtAs} />}
       <Fields
         fields={[
           { label: "Kinds", value: work.kinds.join(", ") },

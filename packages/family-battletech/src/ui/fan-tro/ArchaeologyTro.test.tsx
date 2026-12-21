@@ -15,6 +15,7 @@ import FanTroHomePage from "./FanTroHomePage";
 import Solaris7BayPage from "./Solaris7BayPage";
 import Solaris7Page from "./Solaris7Page";
 import { SOLARIS7_AUTHORS, authorByName, authorHref } from "./solaris7-authors";
+import { FAN_UNITS } from "./fan-units";
 
 afterEach(cleanup);
 
@@ -277,6 +278,19 @@ describe("The Archaeology-TRO", () => {
     cleanup();
     await opened(Solaris7BayPage, "/");
     expect(screen.getByRole("heading", { name: "Author not found" })).toBeTruthy();
+  });
+
+  it("links a bay work already built from its author's armory to that unit, and colors the bay for it", async () => {
+    await opened(Solaris7BayPage, bayHref("Lonely Coyote"));
+    const work = screen.getByText("Trounce TRN-C3", { selector: ".ft-entry__name" }).closest("details") as HTMLElement;
+    expect(within(work).getByText(/^Built and in the game: the Trounce TRN-C3, from the same author's armory/)).toBeTruthy();
+    expect(within(work).getByRole("link", { name: "Trounce TRN-C3: Open" }).getAttribute("href")).toBe("/battletech/classic/editor?id=solaris7-4144");
+    expect(within(work).getByRole("link", { name: "Trounce TRN-C3: Alpha Strike card" })).toBeTruthy();
+    expect(SOLARIS7_BAYS.find((bay) => bay.author === "Ironraven")?.state).toBe("all");
+    // Every work built as a unit names one the app has.
+    for (const bay of SOLARIS7_BAYS) {
+      for (const one of await worksOf(bay.digest)) if (one.builtAs !== undefined) expect(FAN_UNITS.some((unit) => unit.id === one.builtAs), one.builtAs).toBe(true);
+    }
   });
 
   it("letters an emblem from the parts of a name", () => {

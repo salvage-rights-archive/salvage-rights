@@ -20,6 +20,8 @@ export interface Solaris7Work {
   readonly built?: string;
   /** The games it is wired into, where we built it. */
   readonly builtIn?: readonly FanGame[];
+  /** The fan unit it is built as (its id in ui/fan-tro/fan-units.ts), where the same design was built from another source, such as its author's armory. */
+  readonly builtAs?: string;
   /** Our saved copy: a file of archive/dead-sites/pages/solaris7, or a path from the repository's root where another site's scrape holds it. */
   readonly archiveFile?: string;
   /** The unit a thread is about, given where the same author posted another model of its chassis: the bay lists the two as one entry (ui/fan-tro/chassis-groups.ts). */
@@ -76,11 +78,11 @@ export const SOLARIS7_BAYS: readonly Solaris7BayRow[] = [
   { author: "Prince", digest: "bay/prince", works: 22, kinds: [["BattleMech", 16], ["Equipment", 4], ["Faction", 2]], state: "none" },
   { author: "Luxan", digest: "bay/luxan", works: 13, kinds: [["BattleMech", 7], ["Vehicle", 4], ["Battle Armor / Infantry", 1]], state: "none" },
   { author: "Captain", digest: "bay/captain", works: 10, kinds: [["BattleMech", 5], ["Rules", 3], ["Equipment", 2]], state: "none" },
-  { author: "true grit", digest: "bay/true-grit", works: 10, kinds: [["Contest", 10], ["BattleMech", 6], ["Aerospace / WarShip", 4]], state: "none" },
+  { author: "true grit", digest: "bay/true-grit", works: 10, kinds: [["Contest", 10], ["BattleMech", 6], ["Aerospace / WarShip", 4]], state: "some" },
   { author: "icehellion", digest: "bay/icehellion", works: 8, kinds: [["Contest", 3], ["Aerospace / WarShip", 2], ["BattleMech", 2]], state: "none" },
   { author: "Samak", digest: "bay/samak", works: 7, kinds: [["Contest", 7], ["BattleMech", 6], ["Vehicle", 1]], state: "none" },
   { author: ".Dragon", digest: "bay/dragon", works: 6, kinds: [["Contest", 6], ["Aerospace / WarShip", 5], ["BattleMech", 1]], state: "none" },
-  { author: "Lonely Coyote", digest: "bay/lonely-coyote", works: 6, kinds: [["BattleMech", 6], ["Contest", 6]], state: "none" },
+  { author: "Lonely Coyote", digest: "bay/lonely-coyote", works: 6, kinds: [["BattleMech", 6], ["Contest", 6]], state: "some" },
   { author: "Dark-1-2", digest: "bay/dark-1-2", works: 5, kinds: [["Campaign", 2], ["Fiction", 2], ["NPCs", 2]], state: "none" },
   { author: "Madlizardx", digest: "bay/madlizardx", works: 5, kinds: [["BattleMech", 5], ["Contest", 4]], state: "none" },
   { author: "Nightstalker666", digest: "bay/nightstalker666", works: 5, kinds: [["Equipment", 3], ["Rules", 2], ["Crossover", 1]], state: "none" },
@@ -89,13 +91,13 @@ export const SOLARIS7_BAYS: readonly Solaris7BayRow[] = [
   { author: "cavalcanti", digest: "bay/cavalcanti", works: 4, kinds: [["Contest", 4], ["Aerospace / WarShip", 2], ["BattleMech", 2]], state: "none" },
   { author: "Cypher Himura", digest: "bay/cypher-himura", works: 4, kinds: [["BattleMech", 4], ["Contest", 4]], state: "none" },
   { author: "Knightmare", digest: "bay/knightmare", works: 4, kinds: [["Contest", 4], ["Aerospace / WarShip", 2], ["BattleMech", 1]], state: "none" },
-  { author: "Lycaon", digest: "bay/lycaon", works: 4, kinds: [["BattleMech", 4], ["Contest", 3], ["Alternate universe", 1]], state: "none" },
+  { author: "Lycaon", digest: "bay/lycaon", works: 4, kinds: [["BattleMech", 4], ["Contest", 3], ["Alternate universe", 1]], state: "some" },
   { author: "Fabrizo", digest: "bay/fabrizo", works: 3, kinds: [["BattleMech", 2], ["Archive", 1], ["Contest", 1]], state: "none" },
-  { author: "OdMagnus", digest: "bay/odmagnus", works: 3, kinds: [["BattleMech", 3], ["Contest", 3]], state: "none" },
+  { author: "OdMagnus", digest: "bay/odmagnus", works: 3, kinds: [["BattleMech", 3], ["Contest", 3]], state: "some" },
   { author: "Original_Lucho", digest: "bay/original-lucho", works: 3, kinds: [["BattleMech", 3]], state: "none" },
   { author: "Gauntlet", digest: "bay/gauntlet", works: 2, kinds: [["BattleMech", 2], ["Contest", 2]], state: "none" },
   { author: "Headhunter", digest: "bay/headhunter", works: 2, kinds: [["BattleMech", 1], ["Fiction", 1], ["FrankenMech", 1]], state: "none" },
-  { author: "Ironraven", digest: "bay/ironraven", works: 2, kinds: [["BattleMech", 2], ["Contest", 2]], state: "none" },
+  { author: "Ironraven", digest: "bay/ironraven", works: 2, kinds: [["BattleMech", 2], ["Contest", 2]], state: "all" },
   { author: "Lasergunner", digest: "bay/lasergunner", works: 2, kinds: [["Equipment", 1], ["Fiction", 1], ["Lore", 1]], state: "none" },
   { author: "magermh", digest: "bay/magermh", works: 2, kinds: [["Vehicle", 2]], state: "none" },
   { author: "MajorTom", digest: "bay/majortom", works: 2, kinds: [["BattleMech", 2]], state: "none" },
