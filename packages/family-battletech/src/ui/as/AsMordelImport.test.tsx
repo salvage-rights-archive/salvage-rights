@@ -20,6 +20,7 @@ const client = (reply: MordelResult<unknown>): MordelClient => ({
   unit: () => Promise.resolve(reply),
   file: () => Promise.resolve({ ok: false, failure: "not-found", message: "no file" }),
   myUnits: () => Promise.resolve({ ok: true, value: { rows: [], truncated: false } }),
+  allUnits: () => Promise.resolve({ ok: true, value: { rows: [], truncated: false } }),
 });
 
 function Where() {

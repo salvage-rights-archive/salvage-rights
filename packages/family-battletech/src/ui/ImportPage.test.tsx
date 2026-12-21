@@ -38,6 +38,7 @@ function fakeClient(over: Partial<MordelClient> = {}): MordelClient {
     unit: () => Promise.resolve({ ok: true, value: mordelBiped() }),
     file: () => Promise.resolve({ ok: false, failure: "not-found", message: "no file" }),
     myUnits: () => Promise.resolve({ ok: true, value: { rows: [], truncated: false } }),
+    allUnits: () => Promise.resolve({ ok: true, value: { rows: [], truncated: false } }),
     ...over,
   };
 }

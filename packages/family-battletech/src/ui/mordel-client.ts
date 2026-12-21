@@ -13,6 +13,11 @@ export interface MordelListRow {
   tons: number;
   year: number | null;
   designer: string;
+  /** mordel.net marks a published (official) design as canon. */
+  canon?: boolean;
+  /** The design's number in the Master Unit List, where mordel.net knows it. */
+  mulId?: number;
+  omni?: boolean;
 }
 
 export interface MordelClient {
@@ -22,6 +27,8 @@ export interface MordelClient {
   file(link: string): Promise<MordelResult<string>>;
   /** All or nothing: a failure on any page returns only the failure. After 20 pages it stops and says `truncated`. */
   myUnits(): Promise<MordelResult<{ rows: MordelListRow[]; truncated: boolean }>>;
+  /** Every design mordel.net lists to this key, of every type it serves (58 pages of 1,000 on 2026-12-21). Same rules as myUnits, up to 120 pages. */
+  allUnits(onProgress?: (rows: number) => void): Promise<MordelResult<{ rows: MordelListRow[]; truncated: boolean }>>;
 }
 
 const MESSAGES: Record<MordelFailure, string> = {
@@ -34,6 +41,7 @@ const MESSAGES: Record<MordelFailure, string> = {
 };
 
 const MAX_PAGES = 20;
+const MAX_ALL_PAGES = 120;
 /** The most of a unit file we read: a 'Mech file is a few kilobytes, so 1 MB is far past any real one. */
 const MAX_FILE_BYTES = 1_000_000;
 const DEFAULT_RETRY_SECONDS = 5;
@@ -113,7 +121,31 @@ export function createMordelClient(options: {
       tons: typeof raw.tons === "number" ? raw.tons : 0,
       year: typeof raw.year === "number" ? raw.year : null,
       designer: typeof raw.designer === "string" ? raw.designer : "",
+      ...(raw.canon === true ? { canon: true } : {}),
+      ...(typeof raw.mul_id === "number" && raw.mul_id > 0 ? { mulId: raw.mul_id } : {}),
+      ...(raw.omni === true ? { omni: true } : {}),
     };
+  };
+
+  /** The list pages from `first` on, all or nothing, at most `pages` of them. */
+  const pagesOf = async (first: string, pages: number, onProgress?: (rows: number) => void): Promise<MordelResult<{ rows: MordelListRow[]; truncated: boolean }>> => {
+    const rows: MordelListRow[] = [];
+    let cursor: string | null = null;
+    for (let page = 0; page < pages; page++) {
+      const query: string = first + (cursor ? `&cursor=${encodeURIComponent(cursor)}` : "");
+      const result: MordelResult<unknown> = await get(query);
+      if (!result.ok) return result;
+      const body = result.value;
+      if (!isObject(body) || !Array.isArray(body.units)) return fail("server");
+      for (const raw of body.units) {
+        const row = rowOf(raw);
+        if (row) rows.push(row);
+      }
+      onProgress?.(rows.length);
+      cursor = typeof body.next_cursor === "string" && body.next_cursor ? body.next_cursor : null;
+      if (cursor === null) return { ok: true, value: { rows, truncated: false } };
+    }
+    return { ok: true, value: { rows, truncated: true } };
   };
 
   return {
@@ -155,24 +187,8 @@ export function createMordelClient(options: {
       }
     },
     unit: (unitType, id) => get(`/units/${encodeURIComponent(unitType)}/${encodeURIComponent(String(id))}`),
-    myUnits: async () => {
-      const rows: MordelListRow[] = [];
-      let cursor: string | null = null;
-      for (let page = 0; page < MAX_PAGES; page++) {
-        // Every type mordel.net serves (bm, cv, im, pm; checked live 2026-12-06), so a member's vehicles and ProtoMechs are listed with their 'Mechs.
-        const query: string = "/units?owner=me&type=bm,cv,im,pm&limit=1000" + (cursor ? `&cursor=${encodeURIComponent(cursor)}` : "");
-        const result: MordelResult<unknown> = await get(query);
-        if (!result.ok) return result;
-        const body = result.value;
-        if (!isObject(body) || !Array.isArray(body.units)) return fail("server");
-        for (const raw of body.units) {
-          const row = rowOf(raw);
-          if (row) rows.push(row);
-        }
-        cursor = typeof body.next_cursor === "string" && body.next_cursor ? body.next_cursor : null;
-        if (cursor === null) return { ok: true, value: { rows, truncated: false } };
-      }
-      return { ok: true, value: { rows, truncated: true } };
-    },
+    // Every type mordel.net serves (bm, cv, im, pm; checked live 2026-12-06), so a member's vehicles and ProtoMechs are listed with their 'Mechs.
+    myUnits: () => pagesOf("/units?owner=me&type=bm,cv,im,pm&limit=1000", MAX_PAGES),
+    allUnits: (onProgress) => pagesOf("/units?type=bm,cv,im,pm&limit=1000", MAX_ALL_PAGES, onProgress),
   };
 }

@@ -585,3 +585,19 @@
 .ft-source--old-armory {
   border-style: dashed;
 }
+
+// A design on mordel.net in the list of every unit: its name, what it is, and its links. Official designs carry a solid, heavier tag.
+.ft-mordel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sr-space-1);
+  padding: var(--sr-space-2) 0;
+  border-bottom: var(--sr-border) solid var(--sr-line);
+}
+
+.ft-official {
+  margin-inline-start: var(--sr-space-1);
+  font-weight: 700;
+  border-width: 2px;
+  white-space: nowrap;
+}

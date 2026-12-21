@@ -1,4 +1,5 @@
 // Every fan-made unit in the app on one page, whoever made it: by type of unit, one entry for each chassis, with its model to choose (chassis-groups.ts).
+// After them, mordel.net's designs, found by the same search with the player's own key (MordelUnits).
 import { useState } from "react";
 import { Link } from "react-router";
 import { FAN_TRO_HOME } from "./archaeology";
@@ -6,6 +7,7 @@ import ChassisList, { matchesUnit } from "./ChassisList";
 import { countText } from "./chassis-groups";
 import { FAN_UNITS, groupFanUnits } from "./fan-units";
 import { MarkKey } from "./WiringMark";
+import MordelUnits from "./MordelUnits";
 import "../classic.scss";
 import "./fan-tro.scss";
 
@@ -42,7 +44,8 @@ export default function FanUnitsPage() {
       <p className="ft-lead">
         Every fan-made unit you can open in the app, from every maker in the Fan TROs. Units with the same chassis name,
         type and tonnage share one entry: choose the model, then open it. An Omni is one entry too, with its base and every
-        pod layout. A link opens a preview: nothing is saved until you press Save. None of these is OFFICIAL.
+        pod layout. A link opens a preview: nothing is saved until you press Save. None of these is OFFICIAL. Below them, the same search
+        finds designs on mordel.net, read with your own key; those that are official say so.
       </p>
       <MarkKey />
       <div className="bt-field">
@@ -68,6 +71,7 @@ export default function FanUnitsPage() {
           </section>
         );
       })}
+      <MordelUnits words={words} />
     </div>
   );
 }

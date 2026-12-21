@@ -125,4 +125,34 @@ describe("mordel client", () => {
     const noUnits = answering(json({ status: "OK", count: 0 }));
     expect(await createMordelClient({ key: KEY, fetch: noUnits, wait: noWait }).myUnits()).toMatchObject({ ok: false, failure: "server" });
   });
+
+  it("allUnits reads every design of every type, with its canon mark and MUL number, and says how many rows it has read", async () => {
+    const fetchMock = answering(
+      json({ status: "OK", units: [{ ...unitRow(1), canon: true, mul_id: 1897, omni: false }, { ...unitRow(2), canon: false, mul_id: null }], next_cursor: "bm-3" }),
+      json({ status: "OK", units: [{ ...unitRow(3), unit_type_short: "cv", omni: true, mul_id: 0 }], next_cursor: null }),
+    );
+    const seen: number[] = [];
+    const result = await createMordelClient({ key: KEY, fetch: fetchMock, wait: noWait }).allUnits((rows) => seen.push(rows));
+    expect(result).toEqual({
+      ok: true,
+      value: {
+        truncated: false,
+        rows: [
+          { unitType: "bm", id: 1, name: "Unit 1", tons: 50, year: 3050, designer: "d", canon: true, mulId: 1897 },
+          { unitType: "bm", id: 2, name: "Unit 2", tons: 50, year: 3050, designer: "d" },
+          { unitType: "cv", id: 3, name: "Unit 3", tons: 50, year: 3050, designer: "d", omni: true },
+        ],
+      },
+    });
+    expect(seen).toEqual([2, 3]);
+    expect(String(fetchMock.mock.calls[0]?.[0])).toBe(`${MORDEL_BASE}/units?type=bm,cv,im,pm&limit=1000`);
+    expect(String(fetchMock.mock.calls[1]?.[0])).toBe(`${MORDEL_BASE}/units?type=bm,cv,im,pm&limit=1000&cursor=bm-3`);
+  });
+
+  it("allUnits stops after 120 pages and says it was cut short", async () => {
+    const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(json({ units: [unitRow(1)], next_cursor: "more" })));
+    const result = await createMordelClient({ key: KEY, fetch: fetchMock, wait: noWait }).allUnits();
+    expect(fetchMock).toHaveBeenCalledTimes(120);
+    expect(result).toMatchObject({ ok: true, value: { truncated: true } });
+  });
 });
