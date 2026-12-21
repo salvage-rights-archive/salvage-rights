@@ -8,6 +8,7 @@
 // line. A catalog row with no line here has no printed BV: the rules module reports it as unvalued and does not guess.
 
 import { CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE, SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
+import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
 import { OPTICAL_PROBE_CITE, SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_VALUES } from "./archaeology-sampson-figures";
 import type { SampsonValue } from "./archaeology-sampson-figures";
@@ -647,6 +648,15 @@ export const WEAPON_BV: BvGroup[] = [
   // The weapons of the old Solaris7 armories' 'Mechs (data/solaris7-mech-gear.ts).
   { cite: CLAN_ROTARY_CITE, checked: "text", rows: ["rotary-ac-10-clan", "rotary-ac-20-clan"].map((id) => [id, SOLARIS7_MECH_GEAR_BV[id]?.[0] ?? 0, SOLARIS7_MECH_GEAR_BV[id]?.[1], { heat: "rotary" }]) },
   { cite: ONE_SHOT_THUNDERBOLT_CITE, checked: "text", rows: [["thunderbolt-5-one-shot-is", SOLARIS7_MECH_GEAR_BV["thunderbolt-5-one-shot-is"]?.[0] ?? 0, undefined, { heat: "oneShot" }]] },
+  // The old Solaris7 site's Custom Weaponry (data/solaris7-weapon-figures.ts): ours, by the method in docs/solaris7-weapons-figures.md.
+  {
+    cite: SOLARIS7_WEAPONS_CITE,
+    checked: "text",
+    rows: Object.entries(SOLARIS7_WEAPON_VALUES).map(([id, v]): BvRow => {
+      const options: BvOptions = { ...(v.heat === undefined ? {} : { heat: v.heat }), ...(v.gauss ? { gauss: true } : {}), ...(v.inert ? { inert: true } : {}), ...(v.none ? { none: true } : {}) };
+      return [id, v.bv, v.ammoBv, options];
+    }),
+  },
   {
     cite: { book: TM, page: 317 },
     checked: "page",

@@ -9,6 +9,7 @@ import { TRANSFORMABLE_EQUIPMENT } from "../data/transformable-gear";
 import { EXTENDABLE_TURRET_EQUIPMENT } from "../data/extendable-turret";
 import { SOLARIS7_MECH_GEAR } from "../data/solaris7-mech-gear";
 import { SOLARIS7_VEHICLE_GEAR } from "../data/solaris7-vehicle-gear";
+import { SOLARIS7_WEAPONS } from "../data/solaris7-weapons";
 import { ARCHAEOLOGY_EQUIPMENT } from "../data/archaeology-tro";
 import { battleValue, skillMultiplier, speedFactor } from "./bv";
 import { priceOf } from "./cost";
@@ -18,7 +19,7 @@ import { bipedRecord, mount } from "./fixtures";
 import type { LocationCode, MechRecord, Mount } from "./mech";
 import { stemOf } from "./walk";
 
-const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER, ...GOTHIC_EQUIPMENT, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT, ...EXTENDABLE_TURRET_EQUIPMENT, ...SOLARIS7_VEHICLE_GEAR, ...SOLARIS7_MECH_GEAR, ...ARCHAEOLOGY_EQUIPMENT]));
+const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER, ...GOTHIC_EQUIPMENT, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT, ...EXTENDABLE_TURRET_EQUIPMENT, ...SOLARIS7_VEHICLE_GEAR, ...SOLARIS7_MECH_GEAR, ...SOLARIS7_WEAPONS, ...ARCHAEOLOGY_EQUIPMENT]));
 
 let n = 0;
 /** A mount of a catalog row; the placement does not matter to Battle Value, only the location does. */

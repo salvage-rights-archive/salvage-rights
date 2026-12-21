@@ -1,0 +1,159 @@
+// The old Solaris7 site's Custom Weaponry: every saved page, with what its designer printed and, for the ones the team built, the row in the game with
+// its rule, Battle Value, price and Alpha Strike figures (docs/solaris7-weapons-figures.md). The list is fetched when it is unfolded.
+import { Link } from "react-router";
+import { useState } from "react";
+import { DigestStatus, useDigest } from "@salvage-rights/shared";
+import { SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
+import { Fields } from "./ArchaeologyEntries";
+import { armoryAuthorHref } from "./solaris7-authors";
+
+type Kind = "built" | "lost" | "not-playable" | "later";
+
+/** One saved page of the list (digests/list/solaris7-weapons.json). */
+export interface Solaris7WeaponPage {
+  id: number;
+  name: string | null;
+  unit: string | null;
+  printed: Record<string, string> | null;
+  text: string | null;
+  notes: string | null;
+  cost: string | null;
+  armories: readonly { id: string; title: string }[];
+  original: string;
+  archive: string;
+  status: { kind: Kind; row?: string; rule?: string; ours?: string; noCard?: string; why?: string };
+  figures?: { bv: number; cost: number; card?: readonly (number | null)[] | null };
+}
+
+const GROUPS: readonly { kind: Kind; title: string; blurb: string }[] = [
+  { kind: "built", title: "Built", blurb: "In the game at Fan-made: Classic rows with Battle Value and price, and Alpha Strike rows, all for 'Mechs." },
+  { kind: "later", title: "Still to build", blurb: "ProtoMech, naval and personal weapons, and 'Mech weapons whose pages give too little to play by without more of our own reading." },
+  { kind: "not-playable", title: "Not playable", blurb: "Jokes, or figures the saved page garbled past reading." },
+  { kind: "lost", title: "Lost", blurb: "The saved copy keeps only the page's reviews, not the weapon." },
+];
+
+const PRINTED: readonly [key: string, label: string][] = [
+  ["range", "Range"],
+  ["weight", "Weight"],
+  ["heat", "Heat"],
+  ["damage", "Damage"],
+  ["criticals", "Criticals"],
+  ["ammo", "Ammo"],
+];
+
+const cardText = (card: readonly (number | null)[]): string => card.map((value) => (value === null ? "-" : String(Math.round(value * 10) / 10))).join("/");
+
+function WeaponEntry({ page }: { page: Solaris7WeaponPage }) {
+  const { status, figures } = page;
+  const printed = page.printed;
+  return (
+    <details className="ft-entry">
+      <summary>
+        <span className="ft-entry__name">{page.name ?? `Page ${String(page.id)}`}</span>
+        {page.unit !== null && <span className="ft-entry__meta">{` ${page.unit}`}</span>}
+      </summary>
+      <div className="ft-entry__body">
+        {printed !== null && (
+          <Fields
+            fields={[
+              ...PRINTED.flatMap(([key, label]) => (printed[key] === undefined ? [] : [{ label, value: printed[key] }])),
+              ...(page.cost === null ? [] : [{ label: "Cost", value: page.cost }]),
+            ]}
+          />
+        )}
+        {page.text !== null && <p>{page.text}</p>}
+        {page.notes !== null && <p>{`Notes: ${page.notes}`}</p>}
+        {status.kind === "built" ? (
+          <>
+            {status.rule !== undefined && (
+              <p>
+                <strong>Our rule: </strong>
+                {status.rule}
+              </p>
+            )}
+            {figures !== undefined && (
+              <Fields
+                fields={[
+                  { label: "Battle Value", value: figures.bv.toLocaleString("en-US") },
+                  { label: "Price", value: `${figures.cost.toLocaleString("en-US")} C-bills` },
+                  { label: "Alpha Strike", value: figures.card === undefined || figures.card === null ? (status.noCard ?? "No card row") : `${cardText(figures.card)} (S/M/L/E)` },
+                ]}
+              />
+            )}
+            {status.ours !== undefined && (
+              <p>
+                <strong>What is ours: </strong>
+                {status.ours}
+              </p>
+            )}
+          </>
+        ) : (
+          status.why !== undefined && <p>{status.why}</p>
+        )}
+        {page.armories.length > 0 && (
+          <p>
+            {"In the armories: "}
+            {page.armories.map((armory, i) => (
+              <span key={armory.id}>
+                {i > 0 && ", "}
+                <Link to={armoryAuthorHref(armory.id.replace(/^armory\//, ""))}>{armory.title}</Link>
+              </span>
+            ))}
+          </p>
+        )}
+        <p className="ft-links">
+          <a href={page.archive} target="_blank" rel="noreferrer">
+            Saved page
+          </a>
+          {" · "}
+          <span>{`Original address: ${page.original}`}</span>
+        </p>
+      </div>
+    </details>
+  );
+}
+
+function WeaponList() {
+  const [open, setOpen] = useState(false);
+  const { data, problem, retry } = useDigest<readonly Solaris7WeaponPage[]>(open ? SOLARIS7_WEAPONS_DIGEST : undefined);
+  return (
+    <details
+      className="ft-entry"
+      onToggle={(event) => {
+        if (event.currentTarget.open) setOpen(true);
+      }}
+    >
+      <summary>
+        <span className="ft-entry__name">Show the list</span>
+      </summary>
+      <div className="ft-entry__body">
+        {data === undefined
+          ? open && <DigestStatus what="the list" problem={problem} retry={retry} />
+          : GROUPS.map((group) => {
+              const pages = data.filter((page) => page.status.kind === group.kind);
+              return (
+                <section key={group.kind} aria-label={group.title}>
+                  <h3>{`${group.title} (${String(pages.length)})`}</h3>
+                  <p>{group.blurb}</p>
+                  {pages.map((page) => (
+                    <WeaponEntry key={page.id} page={page} />
+                  ))}
+                </section>
+              );
+            })}
+      </div>
+    </details>
+  );
+}
+
+export default function Solaris7Weapons() {
+  return (
+    <section aria-labelledby="ft-solaris7-weapons">
+      <h2 id="ft-solaris7-weapons">{`Custom weaponry from the old site (${String(SOLARIS7_WEAPON_PAGES)})`}</h2>
+      <p>
+        {`Players posted their own weapons to the old site, each with its figures and a few lines of how it works. ${String(SOLARIS7_WEAPON_PAGES)} pages were saved; ${String(SOLARIS7_WEAPON_LOST)} kept only their reviews. The team has built ${String(SOLARIS7_WEAPON_BUILT)} of the 'Mech weapons and items so far: they are offered at Fan-made, with Battle Value, price and an Alpha Strike row worked out by our own method from the nearest official weapon. Each says what the designer printed and what is ours.`}
+      </p>
+      <WeaponList />
+    </section>
+  );
+}

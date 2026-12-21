@@ -12,6 +12,7 @@
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
 import { CLAN_ROTARY_CITE } from "./solaris7-mech-gear";
+import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_PRICES } from "./solaris7-weapon-figures";
 import { LUXURY_BAY_PRICE, OPTICAL_PROBE_CITE } from "./solaris7-vehicle-gear";
 import type { Cite, Checked } from "./chassis";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_PRICES } from "./archaeology-sampson-figures";
@@ -632,6 +633,12 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     cite: CLAN_ROTARY_CITE,
     checked: "text",
     prices: { "rotary-ac-10": 400_000, "rotary-ac-20": 600_000, "thunderbolt-5-one-shot": 25_000, "recon-pod": 10_000 },
+  },
+  {
+    // The old Solaris7 site's Custom Weaponry (data/solaris7-weapon-figures.ts): a page's own price where it prints one, else ours, scaled from the canon weapon it is most like (docs/solaris7-weapons-figures.md).
+    cite: SOLARIS7_WEAPONS_CITE,
+    checked: "text",
+    prices: { ...SOLARIS7_WEAPON_PRICES },
   },
   {
     // Environmental sealing on a vehicle: the rate TechManual p. 278 charges an IndustrialMech, 225 for each ton of the unit. Ours.

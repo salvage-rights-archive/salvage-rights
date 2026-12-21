@@ -1,0 +1,106 @@
+// The old Solaris7 site's Custom Weaponry (data/solaris7-weapons.ts, data/solaris7-weapon-figures.ts, the digest list/solaris7-weapons): the rows the
+// team built from the saved pages, offered at Fan-made, with Battle Value, price and Alpha Strike rows of ours (docs/solaris7-weapons-figures.md).
+import { beforeAll, describe, expect, it } from "vitest";
+import { FAN_AS_WEAPON_TABLE, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
+import { SOLARIS7_WEAPONS } from "../data/solaris7-weapons";
+import { SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK, SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST, SOLARIS7_WEAPON_PAGES, SOLARIS7_WEAPON_PRICES, SOLARIS7_WEAPON_VALUES } from "../data/solaris7-weapon-figures";
+import { convertClassicMech } from "./as-convert-all";
+import { bvEntryOf } from "./bv";
+import { expand, groupOf, loadCatalog } from "./catalog";
+import type { Catalog } from "./catalog";
+import { priceOf } from "./cost";
+import { homebrewDesignOf } from "./homebrew-designs";
+import type { MechRecord } from "./mech";
+import { stemOf } from "./walk";
+import { readDigest } from "./testdata/read-digest";
+
+interface ListedPage {
+  id: number;
+  name: string | null;
+  status: { kind: "built" | "lost" | "not-playable" | "later"; row?: string; noCard?: string };
+}
+
+let catalog: Catalog;
+let pages: ListedPage[];
+beforeAll(async () => {
+  catalog = await loadCatalog();
+  pages = await readDigest<ListedPage[]>(SOLARIS7_WEAPONS_DIGEST);
+});
+
+const ROWS = expand(SOLARIS7_WEAPONS);
+const GEAR = ROWS.filter((row) => row.kind !== "ammunition");
+const mechOf = (...ids: string[]): MechRecord => {
+  const base = homebrewDesignOf("sampson-hudson-hud-5q", "total-warfare", catalog) as MechRecord;
+  return { ...base, mounts: ids.map((id, i) => ({ ...base.mounts[0]!, id: `m-${String(i)}`, equipmentId: id, name: catalog.byId(id)?.name ?? id, location: "CT" as const })) };
+};
+const card = (...ids: string[]) => convertClassicMech(mechOf(...ids), catalog).weapons?.subtotal;
+
+describe("the Custom Weaponry rows", () => {
+  it("are offered at Fan-made under the current rules and Master Rules, Revised, and not below it there", () => {
+    for (const edition of ["total-warfare", "master-rules-revised"]) {
+      const offered = (level: "fan-made" | "experimental") =>
+        new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => catalog.offered(edition, { techBase, year: 3075, unit: "mech", level }).map((row) => row.id)));
+      const fan = offered("fan-made");
+      const below = offered("experimental");
+      expect([edition, ROWS.filter((row) => !fan.has(row.id)).map((row) => row.id)]).toEqual([edition, []]);
+      // Master Rules, Revised keeps a list, so below Fan-made it offers none of them; the current rules list every row and leave the level to the record's check.
+      if (edition === "master-rules-revised") expect([edition, ROWS.filter((row) => below.has(row.id)).map((row) => row.id)]).toEqual([edition, []]);
+    }
+  });
+
+  it("credit the old site and its armory, never an address, and print the page's rule in our words", () => {
+    for (const row of GEAR) {
+      expect([row.id, row.credit?.includes("old Solaris7 site's Custom Weaponry"), /@/.test(`${row.credit ?? ""} ${row.printedNote ?? ""}`), row.printedNote?.endsWith("(fan-made)")]).toEqual([row.id, true, false, true]);
+    }
+    expect(catalog.byId("light-lrm-20-is")?.credit).toContain("the armory Little Dragon Tech");
+  });
+
+  it("have a Battle Value and a price of ours, cited to the Custom Weaponry", () => {
+    for (const row of GEAR) {
+      expect([row.id, bvEntryOf(row.id)?.cite.book, bvEntryOf(row.id)?.bv]).toEqual([row.id, SOLARIS7_WEAPONS_BOOK, SOLARIS7_WEAPON_VALUES[row.id]?.bv]);
+      expect([row.id, priceOf(row)?.cite.book, SOLARIS7_WEAPON_PRICES[stemOf(row.id)] !== undefined]).toEqual([row.id, SOLARIS7_WEAPONS_BOOK, true]);
+    }
+    // The pages that print a Battle Value keep it: the High-Focus lasers.
+    expect(["high-focus-large-laser-is", "high-focus-medium-laser-is", "high-focus-small-laser-is"].map((id) => bvEntryOf(id)?.bv)).toEqual([185, 72, 24]);
+    // A Light LRM 20 is the LRM 20's 181 for its 20 hexes against 21; a ton of its rounds is an eighth of that.
+    expect(bvEntryOf("light-lrm-20-is")).toMatchObject({ bv: 172, ammoBv: 22 });
+  });
+});
+
+describe("the Custom Weaponry in the picker", () => {
+  it("sorts every row into a group of its kind, the Sniper Rifle with the guns and not the artillery", () => {
+    expect(ROWS.filter((row) => groupOf(row).id === "other").map((row) => row.id)).toEqual([]);
+    // The odd rounds go with the machine guns and flamers; the launchers' and guns' rounds go with theirs.
+    expect(ROWS.filter((row) => groupOf(row).id === "ammo-other").map((row) => row.id)).toEqual(["ammo-ecm-cloud-launcher-is", "ammo-plasma-ejector-is", "ammo-rail-machine-gun-is", "ammo-daisy-cutter-is", "ammo-mine-driver-is"]);
+    expect([groupOf({ id: "sniper-rifle-is", kind: "weapon" }).id, groupOf({ id: "ammo-sniper-rifle-is", kind: "ammunition" }).id, groupOf({ id: "sniper-is", kind: "weapon" }).id]).toEqual(["ballistic", "ammo-ballistic", "artillery"]);
+  });
+});
+
+describe("the Custom Weaponry in Alpha Strike", () => {
+  it("gives each weapon a row of ours, or the list says why it has none", () => {
+    const noCard = new Set(pages.filter((page) => page.status.noCard !== undefined).map((page) => page.status.row));
+    for (const weapon of GEAR.filter((row) => row.kind === "weapon")) {
+      const entry = FAN_WEAPON_ROW_OF.find((one) => one.id === weapon.id);
+      const ours = FAN_AS_WEAPON_TABLE.find((row) => row.tech === entry?.tech && row.name === entry.name);
+      expect([weapon.id, ours?.cite.book ?? (noCard.has(weapon.id) ? "none, said why" : "missing")]).toEqual([weapon.id, noCard.has(weapon.id) ? "none, said why" : SOLARIS7_WEAPONS_BOOK]);
+    }
+    expect(SOLARIS7_AS_ROW_OF.length).toBe(46);
+  });
+
+  it("converts a Light LRM 20 as the book's LRM 20 converts, and a Gigas AC/5 at three rounds", () => {
+    // One ton of 6 rounds is under 10 shots: the book's x0.75 (p. 101), as for the LRM 20 (0.9).
+    expect(card("light-lrm-20-is", "ammo-light-lrm-20-is")?.medium).toBeCloseTo(card("lrm-20-is", "ammo-lrm-20-is")?.medium ?? 0);
+    expect(card("gigas-ac-5-is", "ammo-gigas-ac-5-is")?.short).toBeCloseTo(1.05);
+    expect(card("high-focus-medium-laser-is")?.short).toBeCloseTo(0.7);
+  });
+});
+
+describe("the list of saved pages", () => {
+  it("has every saved page once, and every built one names a catalog row", () => {
+    expect(new Set(pages.map((page) => page.id)).size).toBe(SOLARIS7_WEAPON_PAGES);
+    const built = pages.filter((page) => page.status.kind === "built");
+    expect([built.length, pages.filter((page) => page.status.kind === "lost").length]).toEqual([SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST]);
+    expect(built.filter((page) => catalog.byId(page.status.row ?? "") === undefined).map((page) => page.id)).toEqual([]);
+    expect(GEAR.length).toBe(SOLARIS7_WEAPON_BUILT);
+  });
+});

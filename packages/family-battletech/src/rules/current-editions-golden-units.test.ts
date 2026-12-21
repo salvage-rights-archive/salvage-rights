@@ -4,6 +4,7 @@
 // offered things say and what the sample units come to. The samples come from fixtures other tests use, and the test reads no edition id outside its own table of editions.
 // Set GOLDEN_DUMP to a file path to write every line the checksums are taken over, to diff two trees.
 import { createHash } from "node:crypto";
+import { SOLARIS7_WEAPONS } from "../data/solaris7-weapons";
 import { writeFileSync } from "node:fs";
 import { beforeAll, describe, expect, it } from "vitest";
 import * as chassis from "../data/chassis";
@@ -73,6 +74,8 @@ const ADDED_SINCE = new Set([
   "advanced-optical-probe-is", "luxury-passenger-bay-is", "vehicle-environmental-sealing-is",
   // The gear of the old Solaris7 armories' 'Mechs (data/solaris7-mech-gear.ts), held by rules/solaris7-mech-gear.test.ts and rules/fan-made-rows.test.ts.
   "rotary-ac-10-clan", "rotary-ac-20-clan", "ammo-rotary-ac-10-clan", "ammo-rotary-ac-20-clan", "thunderbolt-5-one-shot-is", "recon-pod-is",
+  // The old Solaris7 site's Custom Weaponry (data/solaris7-weapons.ts), held by rules/solaris7-weapons.test.ts and rules/fan-made-rows.test.ts.
+  ...SOLARIS7_WEAPONS.flatMap((group) => group.items.map((item) => item.id)),
   // Battle armor: one-shot launchers, anti-personnel mount, mission equipment, advanced PDS (rules/battlearmor/equipment.test.ts).
   "ba-srm-1-os-is", "ba-srm-2-os-is", "ba-srm-3-os-is", "ba-srm-4-os-is", "ba-srm-5-os-is", "ba-srm-6-os-is", "ba-lrm-2-os-is", "ba-srm-1-os-clan", "ba-srm-2-os-clan", "ba-srm-3-os-clan", "ba-srm-5-os-clan", "ba-lrm-2-os-clan", "ba-lrm-5-os-clan", "ba-advanced-srm-2-os-clan", "ba-advanced-srm-4-os-clan", "ba-ap-mount-is", "ba-ap-mount-clan", "ba-mission-equipment-is", "ba-mission-equipment-clan", "ba-apds-is",
   // The hand-held searchlight (TM p. 237), held by rules/support-vehicle/blk.test.ts.

@@ -1,0 +1,28 @@
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { MemoryRouter } from "react-router";
+import { afterEach, describe, expect, it } from "vitest";
+import { SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
+import Solaris7Page from "./Solaris7Page";
+
+afterEach(cleanup);
+
+describe("the Solaris7 page's custom weaponry", () => {
+  it("lists every saved page once unfolded, the built ones with our rule and figures", async () => {
+    render(
+      <MemoryRouter>
+        <Solaris7Page />
+      </MemoryRouter>,
+    );
+    const section = screen.getByRole("region", { name: `Custom weaponry from the old site (${String(SOLARIS7_WEAPON_PAGES)})` });
+    const toggle = within(section).getByText("Show the list").closest("details")!;
+    toggle.open = true;
+    fireEvent(toggle, new Event("toggle"));
+    const built = await within(section).findByRole("region", { name: "Built" }, { timeout: 5000 });
+    expect(within(built).getByRole("heading", { level: 3 }).textContent).toBe(`Built (${String(SOLARIS7_WEAPON_BUILT)})`);
+    expect(within(section).getByRole("heading", { name: `Lost (${String(SOLARIS7_WEAPON_LOST)})` })).toBeTruthy();
+    const lrm = within(built).getByText("Light LRM-20").closest("details")!;
+    expect(lrm.textContent).toContain("Our rule:");
+    expect(lrm.textContent).toContain("Battle Value172");
+    expect(section.textContent).not.toMatch(/@/);
+  });
+});

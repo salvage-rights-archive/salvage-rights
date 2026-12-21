@@ -13,6 +13,7 @@ import { OwnersNote } from "./OwnersNote";
 import { BayEmblem, SiteEmblem, Tiles } from "./ArchaeologyTiles";
 import Solaris7MechRules from "./Solaris7MechRules";
 import Solaris7VehicleRules from "./Solaris7VehicleRules";
+import Solaris7Weapons from "./Solaris7Weapons";
 import { AUTHOR_KINDS, SOLARIS7_AUTHORS, authorHref, authorKinds, authorMeta, authorState } from "./solaris7-authors";
 import { SourceKey } from "./SourceMark";
 import TileBrowser from "./TileBrowser";
@@ -121,6 +122,7 @@ export default function Solaris7Page() {
       </section>
       <Solaris7MechRules />
       <Solaris7VehicleRules />
+      <Solaris7Weapons />
       <section className="ft-panel" aria-labelledby="ft-solaris7-about">
         <h2 id="ft-solaris7-about">Where it came from</h2>
         <p className="ft-links">
