@@ -319,11 +319,11 @@ export const PROTO_DATES: Record<"unit" | "quad" | "glider" | "ultra" | "jumpJet
   xjj: { prototype: 3071, production: 3075, cite: { book: IO, page: 29 }, checked: "page" },
   umu: { prototype: 3061, production: 3075, cite: { book: TO, page: 217 }, checked: "page" },
   wing: { prototype: 3070, production: 3085, cite: { book: IO, page: 29 }, checked: "page" },
-  // Fan-made (Solaris7 Custom Weaponry pages 676 and 703, posted about 2000). The pages print no years: these are ours (docs/solaris7-weapons-figures.md). Each starts in production,
-  // since a prototype year would ask only Experimental rules of a Fan-made option. The Inner Sphere link is the way the Inner Sphere built ProtoMechs before the official interface
-  // cockpit (prototype 3071), and gives way to it: its last year is 3070.
-  protolam: { prototype: 3065, production: 3065, cite: { book: S7, page: 676 }, checked: "text" },
-  isLink: { prototype: 3060, production: 3060, extinct: 3070, cite: { book: S7, page: 703 }, checked: "text" },
+  // Fan-made (Solaris7 Custom Weaponry pages 676 and 703, posted about 2000). The pages print no years: these are ours (docs/solaris7-weapons-figures.md). Each has a
+  // prototype period, at Fan-made like its production years (rules/levels.ts levelIn). The Inner Sphere link is the way the Inner Sphere built ProtoMechs before the
+  // official interface cockpit (prototype 3071), and gives way to it: its last year is 3070.
+  protolam: { prototype: 3060, production: 3065, cite: { book: S7, page: 676 }, checked: "text" },
+  isLink: { prototype: 3058, production: 3060, extinct: 3070, cite: { book: S7, page: 703 }, checked: "text" },
 };
 /** The rules level of the ProtoMech rules in play: Total Warfare's standard rules (TechManual p. 80). */
 export const PROTO_LEVEL = "standard" as const;

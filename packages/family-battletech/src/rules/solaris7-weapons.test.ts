@@ -7,6 +7,7 @@ import { SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK, SOLARIS7_WEAPONS_DIGEST, SOL
 import { convertClassicMech } from "./as-convert-all";
 import { bvEntryOf } from "./bv";
 import { expand, groupOf, loadCatalog } from "./catalog";
+import { levelIn, lowestLevelFor } from "./levels";
 import type { Catalog } from "./catalog";
 import { priceOf } from "./cost";
 import { homebrewDesignOf } from "./homebrew-designs";
@@ -41,6 +42,17 @@ const mechOf = (...ids: string[]): MechRecord => {
   return { ...base, mounts: ids.map((id, i) => ({ ...base.mounts[0]!, id: `m-${String(i)}`, equipmentId: id, name: catalog.byId(id)?.name ?? id, location: "CT" as const })) };
 };
 const card = (...ids: string[]) => convertClassicMech(mechOf(...ids), catalog).weapons?.subtotal;
+
+describe("Fan-made prototypes", () => {
+  it("stay at their own level in their prototype years: Experimental is below Fan-made", () => {
+    expect([levelIn("fan-made", "prototype"), levelIn("unlimited", "prototype"), levelIn("standard", "prototype"), levelIn("advanced", "prototype", "advanced")]).toEqual(["fan-made", "unlimited", "experimental", "advanced"]);
+    // the Pulse Cannon is a prototype from 3060, in production from 3062: a 'Mech carrying it in 3061 is still a Fan-made design
+    const pulse = ROWS.find((row) => row.id === "pulse-cannon-is");
+    expect([pulse?.prototypeYear, pulse?.prototypeLevel]).toEqual([3060, "fan-made"]);
+    const mech = { ...mechOf("pulse-cannon-is"), year: 3061, rulesLevel: "fan-made" as const };
+    expect(lowestLevelFor(mech, catalog)).toBe("fan-made");
+  });
+});
 
 describe("the Custom Weaponry rows", () => {
   it("are offered at Fan-made under the current rules and Master Rules, Revised, and not below it there", () => {

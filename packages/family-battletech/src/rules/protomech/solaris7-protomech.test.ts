@@ -44,12 +44,16 @@ describe("the ProtoLAM (Solaris7 page 676)", () => {
     expect(protoBattleValue(lapm, catalog).total).toBe(protoBattleValue(plain, catalog).total);
   });
 
-  it("is offered only at Fan-made rules from 3065", () => {
+  it("is offered only at Fan-made rules: a prototype from 3060, in production from 3065", () => {
     const ids = (r: ProtoRecord) => configChoices(r).map((c) => c.id);
     expect(ids(proto())).toContain("protolam");
     expect(ids(proto({ rulesLevel: "experimental" }))).not.toContain("protolam");
-    expect(ids(proto({ year: 3064 }))).not.toContain("protolam");
+    // its prototype years are Fan-made too, not Experimental
+    expect(ids(proto({ year: 3062 }))).toContain("protolam");
+    expect(ids(proto({ year: 3062, rulesLevel: "experimental" }))).not.toContain("protolam");
+    expect(ids(proto({ year: 3059 }))).not.toContain("protolam");
     expect(protoLowestLevel(proto({ configuration: "protolam" }), catalog)).toBe("fan-made");
+    expect(protoLowestLevel(proto({ configuration: "protolam", year: 3062 }), catalog)).toBe("fan-made");
   });
 });
 
@@ -64,11 +68,13 @@ describe("the Inner Sphere ProtoMech link (Solaris7 page 703)", () => {
     expect(protoLowestLevel(link, catalog)).toBe("fan-made");
   });
 
-  it("is offered from 3060 and gives way to the interface cockpit in 3071", () => {
+  it("is a prototype from 3058, in production from 3060, and gives way to the interface cockpit in 3071", () => {
     const ids = (r: ProtoRecord) => cockpitChoices(r).map((c) => c.id);
     expect(ids(proto({ year: 3062 }))).toEqual(["standard", "is-link"]);
     expect(ids(proto({ year: 3062, rulesLevel: "experimental" }))).toEqual(["standard"]);
-    expect(ids(proto({ year: 3059 }))).toEqual(["standard"]);
+    expect(ids(proto({ year: 3059 }))).toEqual(["standard", "is-link"]);
+    expect(ids(proto({ year: 3059, rulesLevel: "experimental" }))).toEqual(["standard"]);
+    expect(ids(proto({ year: 3057 }))).toEqual(["standard"]);
     expect(ids(proto({ year: 3072 }))).toEqual(["standard", "interface"]);
   });
 });

@@ -213,8 +213,13 @@ describe("prototype and production dates", () => {
   });
 
   it("keeps the printed level of an item the books print at a lower level in its prototype years", () => {
-    const rows = catalog.all().filter((row) => row.prototypeLevel !== undefined);
+    // Rows past the published levels keep their own level in their prototype years (owner ruling of 2026-12-21); the rest are the books' own.
+    const past = new Set(["licensed-noncanon", "fan-made", "unlimited"]);
+    const rows = catalog.all().filter((row) => row.prototypeLevel !== undefined && !(past.has(row.rulesLevel ?? "") && row.prototypeLevel === row.rulesLevel));
     expect(rows.map((row) => row.id).sort()).toEqual(["mace-is", "variable-speed-laser-large-is", "variable-speed-laser-medium-is", "variable-speed-laser-small-is"]);
+    const fan = catalog.all().filter((row) => row.prototypeYear !== undefined && past.has(row.rulesLevel ?? "") && row.levelListed !== true);
+    expect(fan.length).toBeGreaterThan(0);
+    expect(fan.filter((row) => row.prototypeLevel !== row.rulesLevel).map((row) => row.id)).toEqual([]);
     // The Mace: prototype 3061, production 3079, and Advanced in Tactical Operations: Advanced Units and Equipment.
     expect([offers("mace-is", { year: 3070, rulesLevel: "advanced" }), offers("mace-is", { year: 3070, rulesLevel: "standard" }), offers("chain-whip-is", { year: 3075, rulesLevel: "advanced" }), offers("chain-whip-is", { year: 3075, rulesLevel: "experimental" })]).toEqual([true, false, false, true]);
   });

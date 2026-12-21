@@ -155,10 +155,17 @@ export function equipmentLevel(row: EquipmentRow): RulesLevel {
   return inSale ? "introductory" : DEFAULT_LEVEL;
 }
 
+/** The first level past the published ones. An item made at it or above (Licensed non-canon, Fan-made, Unlimited) keeps its own level in its
+ * prototype years, since Experimental is below it: a Fan-made prototype is Fan-made (owner ruling of 2026-12-21). */
+export const PAST_PUBLISHED: RulesLevel = "licensed-noncanon";
+
 /** The level an item needs in a phase. In production it is its own. In its prototype phase it is Experimental (IO:AE printed p.27: prototype
- * items "must be considered Experimental-level items"), unless the books print the item at a lower level for those years (`prototypeLevel`). */
+ * items "must be considered Experimental-level items"), unless the books print the item at a lower level for those years (`prototypeLevel`),
+ * and never below the item's own level where that is past the published ones (`PAST_PUBLISHED`). */
 export function levelIn(level: RulesLevel, phase: Phase | null, prototypeLevel?: RulesLevel): RulesLevel {
-  return phase === "prototype" ? (prototypeLevel ?? "experimental") : level;
+  if (phase !== "prototype") return level;
+  const prototype = prototypeLevel ?? "experimental";
+  return levelAtLeast(level, PAST_PUBLISHED) && !levelAtLeast(prototype, level) ? level : prototype;
 }
 
 /** What every unit family's rules check says of an item the design's time catches in its prototype years (owner ruling of 2026-12-09; IO:AE printed p.27):

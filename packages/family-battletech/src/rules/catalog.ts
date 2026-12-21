@@ -2,7 +2,7 @@
 // itself is plain data in data/equipment/*, written in groups whose `defaults` carry what the items share; `expand`
 // turns the groups into rows and `createCatalog` indexes them. Nothing here is specific to a book except the formula
 // table, which holds the few items the book scales with the 'Mech.
-import { isStarLeagueTech } from "../data/chassis";
+import { RULES_LEVELS, isStarLeagueTech } from "../data/chassis";
 import type { RulesLevel, Span } from "../data/chassis";
 import { AMMO_GROUPS, AMMO_OTHER_GROUP, EQUIPMENT_GROUPS, GROUP_ORDER, OTHER_GROUP } from "../data/equipment/groups";
 import { apocryphalIn, inGame, lendsStarLeague, lineage, onlyEditionsAllow, reachesListed, rowOffered, rulesetOf } from "../data/rulesets";
@@ -219,6 +219,9 @@ const TECH_BASES: string[] = ["inner-sphere", "clan"];
 /** Rows from groups: each item takes its group's defaults and may override them. Throws, naming the id, on a missing
  * required field, a repeated id, an unknown kind or tech base, a `tons` or `slots` string that is not a formula, or an
  * empty or backwards availability, or on play figures that are not numbers in range. `aliases` is optional and defaults to none. */
+const PUBLISHED_END = RULES_LEVELS.findIndex((level) => level.id === "licensed-noncanon");
+const pastPublished = (level: RulesLevel): boolean => RULES_LEVELS.findIndex((row) => row.id === level) >= PUBLISHED_END;
+
 export function expand(groups: EquipmentGroup[]): EquipmentRow[] {
   const rows: EquipmentRow[] = [];
   const seen = new Set<string>();
@@ -231,6 +234,9 @@ export function expand(groups: EquipmentGroup[]): EquipmentRow[] {
         if (merged[field] === undefined) throw new Error(`equipment ${item.id} has no ${field}`);
       }
       const row = merged as EquipmentRow;
+      // A Fan-made (or Licensed non-canon, or Unlimited) row in its prototype years is at its own level, not Experimental, which is below it
+      // (owner ruling of 2026-12-21; rules/levels.ts levelIn).
+      if (row.prototypeYear !== undefined && row.prototypeLevel === undefined && row.rulesLevel !== undefined && pastPublished(row.rulesLevel)) row.prototypeLevel = row.rulesLevel;
       const bad = (why: string): never => {
         throw new Error(`equipment ${item.id}: ${why}`);
       };

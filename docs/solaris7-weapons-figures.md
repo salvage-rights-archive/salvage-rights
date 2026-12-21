@@ -163,6 +163,10 @@ Every page with figures is now built.
 
 - A page prints no year. A built row is available from **3060**, the site's own era, with `yearsInferred`.
 - A page that calls its weapon a prototype gets that year as `prototypeYear`. Production follows two years later.
+- **A Fan-made prototype is Fan-made** (owner ruling, 2026-12-21). In its prototype years an official item needs
+  Experimental rules (IO:AE p. 27). A Fan-made item keeps its own level instead, since Experimental is below it
+  (rules/levels.ts `levelIn`). The same holds for Licensed non-canon and Unlimited items. A prototype with figures of
+  its own is a row of its own, as the official prototype XL engine and prototype TSM are.
 - The credit names the armory that listed the weapon, where one did (73 pages). Otherwise it says the weapon was
   posted by an unnamed member. The old site showed designers' e-mail addresses; none is kept.
 
@@ -181,7 +185,7 @@ Ours:
 - **Price.** The conversion costs 0.75 of the structure and equipment cost, added before the final multiplier. That is
   what a Land-Air 'Mech's conversion costs (IO:AE p. 181); the page points to the Land-Air 'Mech rules for the rest.
 - **Maximum Thrust** is 1.5 times the Safe Thrust, rounded up, as a fighter's.
-- **Years.** It is on offer from 3065.
+- **Years.** It is a prototype from 3060 and in production from 3065.
 - **Battle Value** is the ProtoMech's own, with nothing added for flight.
 - **The record sheet** shows the fighter mode on the options line, for example "fighter Safe/Max Thrust 4/6, 30 fuel".
 
@@ -196,10 +200,9 @@ It is built as the official interface cockpit is:
 - The unit is Mixed Technology.
 
 Ours:
-- **Years.** It is on offer from 3060 to 3070 and gives way to the interface, which comes in 3071 (IO:AE p. 33). The
-  page prints no years.
-- **Fan-made from the start.** It starts in production, because a prototype year would let Experimental rules use it.
-  The ProtoLAM starts in production for the same reason.
+- **Years.** It is a prototype from 3058, in production from 3060, and its last year is 3070. It gives way to the
+  interface, which comes in 3071 (IO:AE p. 33). The page prints no years.
+- **Prototype years at Fan-made.** Both rules are Fan-made in their prototype years too (section 10).
 
 The page's "2-9 tons" is the ProtoMech weight range of its day. The link is not limited to it: from 10 tons it weighs
 what the interface does.
