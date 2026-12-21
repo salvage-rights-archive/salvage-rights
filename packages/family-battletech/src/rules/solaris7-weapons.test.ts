@@ -73,6 +73,24 @@ describe("the Custom Weaponry rows", () => {
   });
 });
 
+describe("the Custom Weaponry on ships and fighters", () => {
+  const offeredTo = (unit: "vehicle" | "aero") => new Set(catalog.offered("total-warfare", { techBase: "inner-sphere", year: 3075, unit, level: "fan-made" }).map((row) => row.id));
+
+  it("offers the naval pages' weapons to vehicles and the fighter lasers to fighters, and not to 'Mechs", () => {
+    const vehicle = offeredTo("vehicle");
+    const aero = offeredTo("aero");
+    expect(["naval-lightning-ppc-is", "focused-plasma-laser-is", "arrow-iv-vertical-launcher-is", "ammo-arrow-iv-vertical-launcher-is", "particle-projection-torpedo-is"].filter((id) => !vehicle.has(id))).toEqual([]);
+    expect(["dsi-65-laser-cannon-is", "dsi-100-dual-laser-cannon-is"].filter((id) => !aero.has(id))).toEqual([]);
+    expect(FOR_MECH.map((row) => row.id)).not.toContain("naval-lightning-ppc-is");
+  });
+
+  it("makes the vertical launcher Arrow IV artillery of half the reach, at its page's price", () => {
+    expect(catalog.byId("arrow-iv-vertical-launcher-is")).toMatchObject({ damage: "20A", mapsheets: 4, tons: 15, slots: 0 });
+    expect(bvEntryOf("arrow-iv-vertical-launcher-is")).toMatchObject({ bv: 120, ammoBv: 15 });
+    expect(priceOf(catalog.byId("arrow-iv-vertical-launcher-is")!)?.price).toBe(700_000);
+  });
+});
+
 describe("the Custom Weaponry on a ProtoMech", () => {
   const proto = async () => {
     const record = await solaris7ProtoOf(SOLARIS7_PROTOS[0]![0], readDigest);
@@ -116,7 +134,7 @@ describe("the Custom Weaponry in Alpha Strike", () => {
       const ours = FAN_AS_WEAPON_TABLE.find((row) => row.tech === entry?.tech && row.name === entry.name);
       expect([weapon.id, ours?.cite.book ?? (noCard.has(weapon.id) ? "none, said why" : "missing")]).toEqual([weapon.id, noCard.has(weapon.id) ? "none, said why" : SOLARIS7_WEAPONS_BOOK]);
     }
-    expect(SOLARIS7_AS_ROW_OF.length).toBe(56);
+    expect(SOLARIS7_AS_ROW_OF.length).toBe(61);
   });
 
   it("converts a Light LRM 20 as the book's LRM 20 converts, and a Gigas AC/5 at three rounds", () => {

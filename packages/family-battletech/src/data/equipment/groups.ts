@@ -34,7 +34,7 @@ export const EQUIPMENT_GROUPS: GroupRule[] = [
   { id: "aerospace", label: "Bombs and aerospace equipment", match: words("bomb|bay-door|look-down-radar|flight-deck|helipad|landing-deck|service-refueling-arm") },
   { id: "special", label: "Anti-personnel and special weapons", match: words("mk-19p|daisy-cutter|booby-trap|machine-gun|machine-gun-array|a-pods|b-pods|grenade|demolition-charge|mine|mine-dispenser|taser|fluid-gun|m-pod") },
   { id: "physical", label: "Physical weapons", match: words("chaos-factor-beam-saber|holy-avenger|melee|claws|battleclaw-mk4|mace|lance|talons|hatchet|sword|retractable-blade|chain-whip|myomer-whip|flail|spikes|ram-plate|vibroblade") },
-  { id: "missile", label: "Missile weapons", match: words("anti-protomech-missile|micro-missile-launcher-5|firebolt-missile-launcher|big-bad-boa|fusillade|lrm|srm|srt|lrt|mrm|mml|atm|rocket-launcher|narc|thunderbolt|mortar") },
+  { id: "missile", label: "Missile weapons", match: words("particle-projection-torpedo|anti-protomech-missile|micro-missile-launcher-5|firebolt-missile-launcher|big-bad-boa|fusillade|lrm|srm|srt|lrt|mrm|mml|atm|rocket-launcher|narc|thunderbolt|mortar") },
   { id: "energy", label: "Energy weapons", match: words("ion-beam|pulse-cannon|mech-disruptor|stunner|field-blaster|arctic-beam-cannon|laser|ppc|plasma|flamer|tsemp|emp|binary|blazer|bombast|centurion|capacitor|chemical") },
   { id: "ballistic", label: "Ballistic weapons", match: words("ac|rac|lb|gauss|rifle|rotary|ultra|magshot|advanced-ammunition-feed|mech-buster|antimatter-cannon|mech-needler|chain-gun|gatling-gun|shotgun|ragnarok-cannon|macro-quark-beam") },
 ];
@@ -44,7 +44,7 @@ export const OTHER_GROUP = { id: "other", label: "Other equipment" };
 export const AMMO_GROUPS: GroupRule[] = [
   { id: "ammo-other", label: "Ammunition: machine guns, flamers and other", match: words("plasma|chemical|flamer|machine-gun|nail-rivet|fluid-gun|taser|ams|c3-remote-sensor-launcher|pds|tear-gas|remote-sensor-dispenser") },
   { id: "ammo-artillery", label: "Ammunition: artillery", match: words("arrow-iv|thumper|sniper(?!-rifle)|long-tom|artillery|air-defense-arrow|inferno-iv|active-iv|vibrabomb-iv|cruise-missile-50|cruise-missile-70|cruise-missile-90|cruise-missile-120") },
-  { id: "ammo-missile", label: "Ammunition: missile", match: words("anti-protomech-missile|micro-missile-launcher-5|firebolt-missile-launcher|big-bad-boa|fusillade|lrm|srm|srt|lrt|mrm|mml|atm|narc|thunder|thunderbolt|inferno|swarm|swarm-i|semi-guided|harpoon|artemis|mortar|streak|rocket|spitfire|beehive") },
+  { id: "ammo-missile", label: "Ammunition: missile", match: words("particle-projection-torpedo|anti-protomech-missile|micro-missile-launcher-5|firebolt-missile-launcher|big-bad-boa|fusillade|lrm|srm|srt|lrt|mrm|mml|atm|narc|thunder|thunderbolt|inferno|swarm|swarm-i|semi-guided|harpoon|artemis|mortar|streak|rocket|spitfire|beehive") },
   { id: "ammo-ballistic", label: "Ammunition: ballistic", match: words("ac|rac|lb|gauss|rifle|rotary|ultra|magshot|armor-piercing|flechette|precision|fragmentation|boosted|mech-buster|antimatter-cannon|mech-needler|chain-gun|chaff-gun|gatling-gun|shotgun|ragnarok-cannon|macro-quark-beam|mk-19p") },
 ];
 export const AMMO_OTHER_GROUP = { id: "ammo-other", label: "Ammunition: machine guns, flamers and other" };

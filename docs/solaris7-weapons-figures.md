@@ -14,9 +14,9 @@ The data lives in `packages/family-battletech/src/data/solaris7-weapons.ts` (the
 
 | State | Pages | What it means |
 | --- | --- | --- |
-| Built | 73 | 'Mech and ProtoMech weapons and items: 64 weapons and 8 other items, with 39 ammunition rows. One page repeats another and shares its row |
-| Still to build | 134 | Naval (47) and personal (23) weapons, and 'Mech (61) and ProtoMech (3) pages whose figures are partial |
-| Not playable | 13 | Jokes (99,999 damage), ranges garbled or not in hexes, a page with no figures, and one that restates official gear |
+| Built | 79 | Weapons and items for 'Mechs, ProtoMechs, ships and fighters: 70 weapons and 8 other items, with 41 ammunition rows. One page repeats another and shares its row |
+| Still to build | 120 | Personal weapons (23), a battle armor torpedo, and 'Mech (60), ProtoMech (3) and naval (33) pages whose figures are partial |
+| Not playable | 21 | Jokes (99,999 damage), WarShip guns far off the official ones, ranges garbled or not in hexes, a page with no figures, and one that restates official gear |
 | Lost | 21 | The saved copy keeps only the reviews, not the weapon |
 
 Built rows are `rulesLevel: "fan-made"`: offered at Fan-made in every edition whose ladder has that level (owner
@@ -80,7 +80,7 @@ Accuracy is the share of its damage that the official table counts for the base'
 The usual conversion steps then apply to the row as to any other, including the x0.75 for under 10 shots of ammunition
 (p. 101). A Light LRM 20 with one ton converts to Medium 0.9, as the official LRM 20 does.
 
-16 built items have no row, and the list says why for each one. Some do something Alpha Strike has no rule for: a
+17 built items have no row, and the list says why for each one. Some do something Alpha Strike has no rule for: a
 location shut down for a turn, or a thrown ECM field. Some are too small to count: 10 armor points are under the 30 that
 make one point on a card.
 
@@ -100,7 +100,23 @@ the APM MRM) are made for 'Mechs and are 'Mech rows.
 - **The anti-ProtoMech weapons** fire only at ProtoMechs. Their Battle Value is half the method's, and they have no Alpha
   Strike row.
 
-## 7. Dates and credit
+## 7. Naval pages
+
+The site filed 47 pages under naval. Six are on the ordinary scale and are built:
+
+- **Ship weapons** (the Naval 'Lightning' PPC, the Focused Plasma Laser and the Arrow IV Vertical Launcher) are vehicle rows. A
+  ship is a vehicle in the game.
+- **The Particle Projection Torpedo** goes on 'Mechs and vehicles. Like the official torpedoes, it fires underwater only,
+  which the board does not check.
+- **The two DSI lasers** are fighter rows. Each fires twice a turn, so their Battle Value, price and Alpha Strike row count
+  both shots, and their heat is doubled.
+- **The Arrow IV Vertical Launcher** is Arrow IV artillery with half the reach (4 mapsheets). Its Battle Value is half the
+  Arrow IV's. Its price is the page's.
+
+The WarShip guns are not built. Each is far off the official capital weapons: the ELF Cannon does 160 damage for 100 tons,
+where the Naval Laser 55 does 55 for 1,100 tons. The list gives the comparison for each one.
+
+## 8. Dates and credit
 
 - A page prints no year. A built row is available from **3060**, the site's own era, with `yearsInferred`.
 - A page that calls its weapon a prototype gets that year as `prototypeYear`. Production follows two years later.
