@@ -21,7 +21,7 @@ import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
 import GamePicture from "../GamePicture";
 import ArchaeologyTro from "./ArchaeologyTro";
-import { FAN_UNITS_PAGE } from "./archaeology";
+import { FAN_UNITS_PAGE, LIVE_FICTION_PAGE } from "./archaeology";
 import { countText, groupByChassis } from "./chassis-groups";
 import type { ChassisGroup } from "./chassis-groups";
 import { entryName, modelOf, pleiadesBaseLinks, pleiadesKey, pleiadesLinks } from "./fan-units";
@@ -476,6 +476,9 @@ export default function FanTroHomePage() {
       <p className="ft-links ft-all">
         <Link className="bt-button bt-button--secondary" to={FAN_UNITS_PAGE}>
           All fan units, from every maker
+        </Link>
+        <Link className="bt-button bt-button--secondary" to={LIVE_FICTION_PAGE}>
+          Fan fiction on live sites
         </Link>
       </p>
 

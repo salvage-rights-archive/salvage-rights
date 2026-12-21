@@ -36,6 +36,8 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
   const pages = {
     home: "/battletech/fan-tros/home",
     units: "/battletech/fan-tros/units",
+    fiction: "/battletech/fan-tros/fiction",
+    leadWithFiction: "/battletech/fan-tros/archaeology/site?id=prideanthology",
     site: "/battletech/fan-tros/archaeology/site?id=sampson",
     solaris7: "/battletech/fan-tros/archaeology/solaris7",
     bay: "/battletech/fan-tros/archaeology/solaris7/bay?author=Thunder",

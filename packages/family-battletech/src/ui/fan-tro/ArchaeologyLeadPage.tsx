@@ -2,7 +2,9 @@
 import { DigestStatus, useDigest } from "@salvage-rights/shared";
 import { Link } from "react-router";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
-import { FAN_TRO_HOME, bayHref, leadDigest, leadKinds, leadMeta, leadState, leadWiring } from "./archaeology";
+import { LIVE_FICTION } from "../../data/live-fiction";
+import { FAN_TRO_HOME, LIVE_FICTION_PAGE, bayHref, leadDigest, leadKinds, leadMeta, leadState, leadWiring } from "./archaeology";
+import { LiveWork } from "./LiveFictionPage";
 import { Fields } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
 import { BayEmblem } from "./ArchaeologyTiles";
@@ -22,6 +24,8 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
     { label: "In our games", value: wiringWords(leadWiring(lead)) },
   ];
   const { data: titles, problem, retry } = useDigest<Titles>(leadDigest(lead));
+  // Fiction on a site that is still online is linked there, not kept here.
+  const fiction = lead.offline === true ? undefined : LIVE_FICTION.find((site) => site.id === lead.id);
   return (
     <div className="sr-page ft-page">
       <Link className="bt-back" to={FAN_TRO_HOME}>
@@ -72,6 +76,20 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
           <TitleGroups groups={kinds.map(([kind, count]) => ({ key: kind, label: kind, count, titles: titles[kind] ?? [] }))} />
         )}
       </section>
+      {fiction !== undefined && (
+        <section aria-labelledby="ft-lead-fiction">
+          <h2 id="ft-lead-fiction">{`Read it on the site (${String(fiction.works.length)})`}</h2>
+          <p>
+            Fiction and lore from this site, linked where it lives: the site is still online, so we keep none of its text. Every site&apos;s is listed
+            in <Link to={LIVE_FICTION_PAGE}>Fan fiction on live sites</Link>.
+          </p>
+          <ul className="ft-live-works" aria-labelledby="ft-lead-fiction">
+            {fiction.works.map((work) => (
+              <LiveWork key={work[3]} work={work} />
+            ))}
+          </ul>
+        </section>
+      )}
     </div>
   );
 }

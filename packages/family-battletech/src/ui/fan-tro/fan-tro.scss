@@ -601,3 +601,22 @@
   border-width: 2px;
   white-space: nowrap;
 }
+
+// Works on live sites: each a link with its kind and credit under it.
+.ft-live-works {
+  padding-inline-start: var(--sr-space-4);
+
+  li {
+    margin-block: var(--sr-space-2);
+  }
+
+  a {
+    display: inline-block;
+    min-height: 44px;
+    padding-block: var(--sr-space-2);
+  }
+
+  .ft-entry__meta {
+    display: block;
+  }
+}

@@ -73,6 +73,7 @@ const gothicRoutes: FamilyRoute[] = [
 const fanTroRoutes: FamilyRoute[] = [
   { path: "home", label: "BattleTech: Fan TROs", section: "archive", load: () => import("./ui/fan-tro/FanTroHomePage") },
   { path: "units", label: "BattleTech: All fan units", section: "archive", load: () => import("./ui/fan-tro/FanUnitsPage") },
+  { path: "fiction", label: "BattleTech: Fan fiction on live sites", section: "archive", load: () => import("./ui/fan-tro/LiveFictionPage") },
   { path: "archaeology/site", label: "Archaeology-TRO: recovered site", section: "archive", load: () => import("./ui/fan-tro/ArchaeologySitePage") },
   { path: "archaeology/solaris7", label: "Archaeology-TRO: Solaris7", section: "archive", load: () => import("./ui/fan-tro/Solaris7Page") },
   { path: "archaeology/solaris7/armories", label: "Solaris7: the old armories address (opens the authors)", section: "archive", load: () => import("./ui/fan-tro/Solaris7ArmoriesPage") },
