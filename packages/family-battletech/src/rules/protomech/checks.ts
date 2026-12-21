@@ -12,7 +12,7 @@ import type { Catalog } from "../catalog";
 import { own, tidy } from "../walk";
 import { artemisHosts, artemisServes, engineKg, engineRating, energyHeat, holdsAt, isArtemis, launcherOf, limitOf, locationsOf, mountName, plainRun, rowOf, structureRow, tally, usesAmmo } from "./build";
 import { configOf, isGlider, isQuad, isUltra } from "./config";
-import { armorTypeOf, cockpitOf, jumpReach, jumpSystemOf, usedOptions } from "./options";
+import { armorTypeOf, cockpitOf, jumpReach, jumpSystemOf, mixedCockpit, usedOptions } from "./options";
 import { configAllows, datesPhase, itemAvailable, itemLevel, itemPhase, levelOfRecord, protoListed, protoMountable } from "./offered";
 import type { ProtoRecord } from "./record";
 import { eraNeedsPick } from "../time";
@@ -45,7 +45,7 @@ export function protoLowestLevel(record: ProtoRecord, catalog: Catalog): RulesLe
     [record.booster, "booster"],
   ];
   for (const [used, key] of timed) if (used && datesPhase(record, PROTO_DATES[key]) === "prototype") needs.push("experimental");
-  if (record.techBase === "mixed" && record.cockpit !== "interface") needs.push("advanced");
+  if (record.techBase === "mixed" && !mixedCockpit(record)) needs.push("advanced");
   for (const option of usedOptions(record)) needs.push(levelIn(option.level, option.dates ? datesPhase(record, option.dates) : "production"));
   for (const mount of record.mounts) {
     const row = rowOf(catalog, record, mount);
@@ -86,9 +86,9 @@ const typeCheck: Check = (record, _catalog, out) => {
   const minTons = configOf(record)?.minTons;
   if (minTons !== undefined && Number.isFinite(record.tons) && record.tons < minTons) out.push({ check: "weight", level: "error", message: `A glider is built only on the biped Ultraheavy chassis, ${String(minTons)} to ${String(max)} tons; this one is ${num(record.tons)}.`, where: { field: "tons" }, cite: page(PROTO_WEIGHT.cite) });
   if (configOf(record) === undefined) out.push({ check: "configuration", level: "warning", message: `This unit names a chassis ("${String(record.configuration)}") we do not know, so it is read as a biped.`, where: { field: "configuration" } });
-  const mixedOk = record.techBase === "mixed" && (record.cockpit === "interface" || levelAtLeast(levelOfRecord(record), "advanced"));
-  if (record.cockpit === "interface" && record.techBase !== "mixed") {
-    out.push({ check: "tech-base", level: "error", message: `The Inner Sphere interface cockpit makes the unit Mixed Technology; this unit says "${record.techBase}".`, where: { field: "techBase" }, cite: page(PROTO_COCKPITS.interface?.cite ?? PROTO_WEIGHT.cite) });
+  const mixedOk = record.techBase === "mixed" && (mixedCockpit(record) || levelAtLeast(levelOfRecord(record), "advanced"));
+  if (mixedCockpit(record) && record.techBase !== "mixed") {
+    out.push({ check: "tech-base", level: "error", message: `The ${cockpitOf(record)?.label ?? "cockpit"} makes the unit Mixed Technology; this unit says "${record.techBase}".`, where: { field: "techBase" }, cite: page(cockpitOf(record)?.cite ?? PROTO_COCKPITS.interface?.cite ?? PROTO_WEIGHT.cite) });
   } else if (record.techBase !== "clan" && !mixedOk) out.push({ check: "tech-base", level: "error", message: `ProtoMechs are built with Clan technology, or Mixed Technology with the Inner Sphere interface cockpit or at Advanced rules (Tactical Operations: Advanced Units and Equipment, p. 189); this unit says "${record.techBase}".`, where: { field: "techBase" }, cite });
   const level = levelOfRecord(record);
   if (level === "introductory") out.push({ check: "level", level: "error", message: "Introductory rules are Inner Sphere, 3025 technology; ProtoMechs are Clan units and not part of it.", where: { field: "rulesLevel" }, cite: TM(80) });

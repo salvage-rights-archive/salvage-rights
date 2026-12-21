@@ -31,6 +31,8 @@ const TM = "TechManual";
 const TM_BV = "TechManual Battle Value v4.1";
 const IO = "Interstellar Operations: Alternate Eras";
 const TO = "Tactical Operations: Advanced Units and Equipment";
+/** The fan site's pages, cited by their page number on the old site. */
+const S7 = "Solaris7 Custom Weaponry";
 
 // ---------------------------------------------------------------------------------------------------------------
 // Locations. The codes are the doll brief's (brief-classic-dolls.md): hd head, t torso, la and ra arms, lg legs (both legs are one location),
@@ -299,7 +301,7 @@ export interface ProtoDates {
   cite: ProtoCite;
   checked: ProtoChecked;
 }
-export const PROTO_DATES: Record<"unit" | "quad" | "glider" | "ultra" | "jumpJets" | "armor" | "booster" | "interface" | "edp" | "xjj" | "umu" | "wing", ProtoDates> = {
+export const PROTO_DATES: Record<"unit" | "quad" | "glider" | "ultra" | "jumpJets" | "armor" | "booster" | "interface" | "edp" | "xjj" | "umu" | "wing" | "lapm" | "isLink", ProtoDates> = {
   unit: { prototype: 3055, production: 3059, cite: { book: IO, page: 44 }, checked: "page" },
   // IO:AE printed p. 44 (Universal Technology Advancement Table): prototype 3075 for all three, production about 3083 (quad, ultraheavy) and 3084 (glider), common 3100.
   quad: { prototype: 3075, production: 3083, cite: { book: IO, page: 44 }, checked: "page" },
@@ -317,6 +319,11 @@ export const PROTO_DATES: Record<"unit" | "quad" | "glider" | "ultra" | "jumpJet
   xjj: { prototype: 3071, production: 3075, cite: { book: IO, page: 29 }, checked: "page" },
   umu: { prototype: 3061, production: 3075, cite: { book: TO, page: 217 }, checked: "page" },
   wing: { prototype: 3070, production: 3085, cite: { book: IO, page: 29 }, checked: "page" },
+  // Fan-made (Solaris7 Custom Weaponry pages 676 and 703, posted about 2000). The pages print no years: these are ours (docs/solaris7-weapons-figures.md). Each starts in production,
+  // since a prototype year would ask only Experimental rules of a Fan-made option. The Inner Sphere link is the way the Inner Sphere built ProtoMechs before the official interface
+  // cockpit (prototype 3071), and gives way to it: its last year is 3070.
+  lapm: { prototype: 3065, production: 3065, cite: { book: S7, page: 676 }, checked: "text" },
+  isLink: { prototype: 3060, production: 3060, extinct: 3070, cite: { book: S7, page: 703 }, checked: "text" },
 };
 /** The rules level of the ProtoMech rules in play: Total Warfare's standard rules (TechManual p. 80). */
 export const PROTO_LEVEL = "standard" as const;
@@ -335,11 +342,25 @@ export const PROTO_CONFIGS: Record<string, ProtoConfig> = {
   biped: { label: "Biped", level: "standard", arms: true, cite: { book: TM, page: 80 }, checked: "page" },
   quad: { label: "Quad (ProtoQuad)", level: "advanced", dates: PROTO_DATES.quad, arms: false, cite: { book: IO, page: 92 }, checked: "page" },
   glider: { label: "Glider", level: "advanced", dates: PROTO_DATES.glider, arms: true, minTons: 10, cite: { book: IO, page: 92 }, checked: "page" },
+  // Fan-made: a biped with Land-Air 'Mech conversion equipment (PROTO_LAPM).
+  lapm: { label: "Land-Air ProtoMech (LAPM)", level: "fan-made", dates: PROTO_DATES.lapm, arms: true, cite: { book: S7, page: 676 }, checked: "text" },
 };
 /** A ProtoMech of `PROTO_WEIGHT.ultraFrom` tons or more is Ultraheavy (IO:AE p. 94): Advanced, with the dates here. */
 export const PROTO_ULTRA: Sourced & { label: string; level: RulesLevel; dates: ProtoDates } = { label: "Ultraheavy ProtoMech", level: "advanced", dates: PROTO_DATES.ultra, cite: { book: IO, page: 92 }, checked: "page" };
 
 /** The glider moves only 1 MP on the ground (IO:AE p. 93), flies at its WiGE Cruising MP, needs 4 WiGE MP to stay aloft (p. 93) and may not climb above 12 levels over the terrain. */
+/** The Land-Air ProtoMech (Fan-made, Solaris7 page 676): conversion equipment of a tenth of the tonnage, 30 fuel points, and a fighter-mode Safe Thrust equal to the Walking MP
+ * (the page). The page points to the Land-Air 'Mech rules for the rest, so the conversion is priced as a Land-Air 'Mech's, 0.75 of the structure and equipment cost (IO:AE p. 181),
+ * and the Maximum Thrust is the Safe Thrust times 1.5 rounded up, as a fighter's. */
+export const PROTO_LAPM: Sourced & { conversionPercent: number; fuelPoints: number; costShare: number; costCite: ProtoCite } = {
+  cite: { book: S7, page: 676 },
+  checked: "text",
+  conversionPercent: 10,
+  fuelPoints: 30,
+  costShare: 0.75,
+  costCite: { book: IO, page: 181 },
+};
+
 export const PROTO_GLIDER: Sourced & { groundMP: number; minFlank: number; maxLevels: number } = { cite: { book: IO, page: 93 }, checked: "page", groundMP: 1, minFlank: 4, maxLevels: 12 };
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -409,6 +430,9 @@ export const PROTO_COCKPITS: Record<string, ProtoCockpit> = {
   // Inner Sphere technology (IO:AE pp. 96, 213) offered in this Clan-only editor: held for the book panel, which rules whether the interface makes the unit Mixed Technology.
   // Weighs as much as a standard cockpit, takes no space on the record sheet, costs 1,000,000, and does not change the Battle Value.
   interface: { label: "Inner Sphere ProtoMech interface cockpit", kg: 500, cost: 1_000_000, level: "experimental", dates: PROTO_DATES.interface, mixed: true, ultra: { kg: 750 }, cite: { book: IO, page: 96 }, checked: "page" },
+  // Fan-made (Solaris7 page 703): Inner Sphere pilots without neurohelmets, who see through contact lenses and drive the unit through a chip in the spine. Built as the interface
+  // cockpit is (weight, cost, Mixed Technology), on offer only before it (PROTO_DATES.isLink).
+  "is-link": { label: "Inner Sphere ProtoMech link (lenses and spinal chip)", kg: 500, cost: 1_000_000, level: "fan-made", dates: PROTO_DATES.isLink, mixed: true, ultra: { kg: 750 }, cite: { book: S7, page: 703 }, checked: "text" },
 };
 
 export interface ProtoArmorType extends Sourced {

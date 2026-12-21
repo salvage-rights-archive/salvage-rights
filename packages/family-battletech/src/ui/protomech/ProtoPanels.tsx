@@ -6,8 +6,8 @@ import { groupOf } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelAtLeast, levelRow } from "../../rules/levels";
 import { armorPoints, ammoKg, engineKg, engineRating, holdsAt, launcherOf, limitOf, locationsOf, mountKg, mountName, plainRun, rowOf, runMP, structurePoints, structureRow, tally, takesPiercing, tubesOf, usesAmmo } from "../../rules/protomech/build";
-import { isGlider, speedLabels } from "../../rules/protomech/config";
-import { armorChoices, armorTypeOf, cockpitChoices, configChoices, jumpChoices, jumpMP, jumpReach, jumpSystemOf, tonnageChoices, wingBonus, wingOffered } from "../../rules/protomech/options";
+import { isGlider, isLapm, lapmFighter, speedLabels } from "../../rules/protomech/config";
+import { armorChoices, armorTypeOf, cockpitChoices, cockpitOf, mixedCockpit, configChoices, jumpChoices, jumpMP, jumpReach, jumpSystemOf, tonnageChoices, wingBonus, wingOffered } from "../../rules/protomech/options";
 import { protoLowestLevel } from "../../rules/protomech/checks";
 import type { ProtoFinding } from "../../rules/protomech/checks";
 import { markProtoOfficial, protoOfficialState } from "../../rules/protomech/official";
@@ -67,15 +67,15 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
         <TextField id="field-name-model" label="Model" value={record.name.model} onChange={(v) => { onEdit((d) => void (d.name.model = v), "name-model"); }} />
         <LevelSelect record={record} ruleset={ruleset} onChange={(level) => { onEdit((d) => void (d.rulesLevel = level)); }} />
         <YearEraFields record={record} onEdit={onEdit} hint="Needed above Introductory. The year decides which equipment exists." />
-        {book === undefined && record.cockpit !== "interface" && (levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "advanced") || record.techBase === "mixed") ? (
+        {book === undefined && !mixedCockpit(record) && (levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "advanced") || record.techBase === "mixed") ? (
           <SelectField id="field-techBase" label="Tech base" value={record.techBase} options={[{ value: "clan", label: "Clan" }, { value: "mixed", label: "Mixed" }]} onChange={(v) => { onEdit((d) => { d.techBase = v; eraFollowsBase(d); }); }} hint="Clan, or Mixed Technology at Advanced rules (Tactical Operations: Advanced Units and Equipment, p. 189)." />
         ) : (
           <div className="bt-field">
             <span className="bt-label">Tech base</span>
-            {record.cockpit === "interface" ? (
+            {mixedCockpit(record) ? (
               <>
                 <span id="field-techBase">Mixed</span>
-                <span className="bt-hint">The Inner Sphere interface cockpit makes the unit Mixed Technology (Interstellar Operations: Alternate Eras, p. 96).</span>
+                <span className="bt-hint">{record.cockpit === "interface" ? "The Inner Sphere interface cockpit makes the unit Mixed Technology (Interstellar Operations: Alternate Eras, p. 96)." : `The ${cockpitOf(record)?.label ?? "cockpit"} makes the unit Mixed Technology, as the interface cockpit does (Fan-made, Solaris7 page 703).`}</span>
               </>
             ) : (
               <>
@@ -93,7 +93,7 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
             value={record.configuration ?? "biped"}
             options={configChoices(record).map((c) => ({ value: c.id, label: c.label }))}
             onChange={(v) => { onEdit((d) => { setChassis(d, v); }); }}
-            hint="A quad has no arms; a glider flies by WiGE movement and has no jump jets, wing or booster (Interstellar Operations: Alternate Eras, p. 93)."
+            hint={isLapm(record) ? "A Land-Air ProtoMech carries conversion equipment of a tenth of its weight and flies as a fighter (Fan-made, Solaris7 page 676)." : "A quad has no arms; a glider flies by WiGE movement and has no jump jets, wing or booster (Interstellar Operations: Alternate Eras, p. 93)."}
           />
         )}
       </div>
@@ -117,10 +117,10 @@ export function ChassisPanel({ record, onEdit }: PartProps) {
     <section className="bt-panel" aria-labelledby="pm-chassis">
       <h2 id="pm-chassis">Engine, movement and heat sinks</h2>
       <div className="bt-grid">
-        <NumberField id="field-walk" label={labels.walk} value={record.walk} min={1} hint={glider ? `A glider flies at this speed and moves ${String(PROTO_GLIDER.groundMP)} MP on the ground; it needs a flanking speed of at least ${String(PROTO_PARTS.minGliderFlank)}.` : undefined} onValid={(v) => { onEdit((d) => void (d.walk = v ?? 1), "walk"); }} />
+        <NumberField id="field-walk" label={labels.walk} value={record.walk} min={1} hint={isLapm(record) ? `As a fighter: Safe Thrust ${String(lapmFighter(record).safe)}, Maximum Thrust ${String(lapmFighter(record).max)}, ${String(lapmFighter(record).fuel)} fuel points.` : glider ? `A glider flies at this speed and moves ${String(PROTO_GLIDER.groundMP)} MP on the ground; it needs a flanking speed of at least ${String(PROTO_PARTS.minGliderFlank)}.` : undefined} onValid={(v) => { onEdit((d) => void (d.walk = v ?? 1), "walk"); }} />
         {!glider && jumps.length > 1 && <SelectField id="field-jumpType" label="Jump system" value={record.jumpType ?? "standard"} options={jumps.map((j) => ({ value: j.id, label: j.label }))} onChange={(v) => { onEdit((d) => { setOption(d, "jumpType", v); }); }} />}
         {!glider && <NumberField id="field-jump" label={system?.unit ?? "Jumping MP"} value={record.jump} min={0} hint={`At most the ${system?.reach === "run" ? "Running MP" : "Walking MP"}, ${String(reach)}.`} onValid={(v) => { onEdit((d) => void (d.jump = v ?? 0), "jump"); }} />}
-        {cockpits.length > 1 && <SelectField id="field-cockpit" label="Cockpit" value={record.cockpit ?? "standard"} options={cockpits.map((c) => ({ value: c.id, label: c.label }))} onChange={(v) => { onEdit((d) => { setOption(d, "cockpit", v); if (v === "interface") d.techBase = "mixed"; else if (record.cockpit === "interface") d.techBase = "clan"; }); }} />}
+        {cockpits.length > 1 && <SelectField id="field-cockpit" label="Cockpit" value={record.cockpit ?? "standard"} options={cockpits.map((c) => ({ value: c.id, label: c.label }))} onChange={(v) => { onEdit((d) => { setOption(d, "cockpit", v); if (mixedCockpit({ cockpit: v })) d.techBase = "mixed"; else if (mixedCockpit(record)) d.techBase = "clan"; }); }} />}
         <NumberField id="field-heatSinks" label="Heat sinks" value={record.heatSinks} min={0} hint="One for each point of energy weapon heat." onValid={(v) => { onEdit((d) => void (d.heatSinks = v ?? 0), "heatSinks"); }} />
         {!glider && book === undefined && (
           <div className="bt-field">

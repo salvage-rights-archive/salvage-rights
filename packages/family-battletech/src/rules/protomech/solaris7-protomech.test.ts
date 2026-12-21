@@ -1,0 +1,74 @@
+// The two Fan-made ProtoMech rules built from Solaris7 Custom Weaponry pages: the Land-Air ProtoMech (page 676) and the Inner Sphere ProtoMech link
+// that came before the official interface cockpit (page 703). docs/solaris7-weapons-figures.md says which figures are the page's and which are ours.
+import { beforeAll, describe, expect, it } from "vitest";
+import { loadCatalog } from "../catalog";
+import type { Catalog } from "../catalog";
+import { tally } from "./build";
+import { checkProto, protoLowestLevel } from "./checks";
+import { lapmFighter } from "./config";
+import { cockpitChoices, configChoices } from "./options";
+import { isMixed } from "./offered";
+import { protoBattleValue, protoCost } from "./rating";
+import { newProtoRecord } from "./record";
+import type { ProtoRecord } from "./record";
+import { PROTO_LAPM } from "../../data/protomech";
+
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+
+/** A 6 ton ProtoMech, Walking MP 4, with 10 armor points, at Fan-made rules in 3067. */
+const proto = (extra: Partial<ProtoRecord> = {}): ProtoRecord => {
+  const record = { ...newProtoRecord({ chassis: "Fan", model: "1", tons: 6, walk: 4, year: 3067 }), rulesLevel: "fan-made" as const, ...extra };
+  record.armor = { ...record.armor, t: 10 };
+  return record;
+};
+const kgOf = (record: ProtoRecord, label: string) => tally(record, catalog).lines.find((l) => l.label === label)?.kg;
+const errors = (record: ProtoRecord, check: string) => checkProto(record, catalog).filter((f) => f.check === check && f.level === "error");
+
+describe("the Land-Air ProtoMech (Solaris7 page 676)", () => {
+  it("weighs, prices and flies as the page says", () => {
+    const plain = proto();
+    const lapm = proto({ configuration: "lapm" });
+    // conversion equipment of a tenth of the tonnage: 600 kg on 6 tons
+    expect(kgOf(lapm, "LAM conversion equipment")).toBe(600);
+    expect(kgOf(plain, "LAM conversion equipment")).toBeUndefined();
+    // priced as a Land-Air 'Mech's conversion: 0.75 of the structure and equipment, before the multiplier
+    const [a, b] = [protoCost(plain, catalog), protoCost(lapm, catalog)];
+    expect(b.conversion).toBeCloseTo(PROTO_LAPM.costShare * (b.structural + b.equipment), 6);
+    expect(b.total).toBeGreaterThan(a.total);
+    expect(a.conversion).toBe(0);
+    // thrust equals the Walking MP; 30 fuel points
+    expect(lapmFighter(lapm)).toEqual({ safe: 4, max: 6, fuel: 30 });
+    expect(protoBattleValue(lapm, catalog).total).toBe(protoBattleValue(plain, catalog).total);
+  });
+
+  it("is offered only at Fan-made rules from 3065", () => {
+    const ids = (r: ProtoRecord) => configChoices(r).map((c) => c.id);
+    expect(ids(proto())).toContain("lapm");
+    expect(ids(proto({ rulesLevel: "experimental" }))).not.toContain("lapm");
+    expect(ids(proto({ year: 3064 }))).not.toContain("lapm");
+    expect(protoLowestLevel(proto({ configuration: "lapm" }), catalog)).toBe("fan-made");
+  });
+});
+
+describe("the Inner Sphere ProtoMech link (Solaris7 page 703)", () => {
+  it("is built as the interface cockpit is, and makes the unit Mixed Technology", () => {
+    const link = proto({ cockpit: "is-link", techBase: "mixed" });
+    expect(kgOf(link, "Cockpit")).toBe(500);
+    expect(protoCost(link, catalog).lines.find((l) => l.label.startsWith("Inner Sphere ProtoMech link"))?.cost).toBe(1_000_000);
+    expect(isMixed({ techBase: "clan", cockpit: "is-link" })).toBe(true);
+    expect(errors(proto({ cockpit: "is-link" }), "tech-base")).toHaveLength(1);
+    expect(errors(link, "tech-base")).toHaveLength(0);
+    expect(protoLowestLevel(link, catalog)).toBe("fan-made");
+  });
+
+  it("is offered from 3060 and gives way to the interface cockpit in 3071", () => {
+    const ids = (r: ProtoRecord) => cockpitChoices(r).map((c) => c.id);
+    expect(ids(proto({ year: 3062 }))).toEqual(["standard", "is-link"]);
+    expect(ids(proto({ year: 3062, rulesLevel: "experimental" }))).toEqual(["standard"]);
+    expect(ids(proto({ year: 3059 }))).toEqual(["standard"]);
+    expect(ids(proto({ year: 3072 }))).toEqual(["standard", "interface"]);
+  });
+});

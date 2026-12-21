@@ -16,7 +16,8 @@ The data lives in `packages/family-battletech/src/data/solaris7-weapons.ts` (the
 | --- | --- | --- |
 | Built | 90 | At Fan-made: weapons and items for 'Mechs, ProtoMechs, ships and fighters. One page repeats another and shares its row |
 | Built at Unlimited | 22 | Jokes and unbalanced weapons (99,999 damage, WarShip guns far off the official ones), at our highest level. One also has a balanced version of ours at Fan-made |
-| Still to build | 106 | Personal weapons (23), a battle armor torpedo, two ProtoMech rules in the making, and 'Mech, ProtoMech and naval pages whose figures are partial or need a rule of ours |
+| Built as a rule | 2 | Two ProtoMech pages that are construction rules, in the ProtoMech editor at Fan-made (section 11) |
+| Still to build | 104 | Personal weapons (23), a battle armor torpedo, and 'Mech, ProtoMech and naval pages whose figures are partial or need a rule of ours |
 | Official gear under a maker's name | 2 | BBI BattleGrade (standard armor) and WF Special Blend (ferro-fibrous) |
 | Lost | 21 | The saved copy keeps only the reviews, not the weapon |
 
@@ -154,9 +155,9 @@ Every page with figures is now built.
 - **The BBI Manslaughter Rifle** is the Light Machine Gun's figures at half the reach (1/2/3), so its price is half.
 - **Two armors** (BBI BattleGrade, WF Special Blend) are makers' names for standard and ferro-fibrous armor. The list
   names the official armor each one is.
-- **Two ProtoMech pages become rules** in the making. The LAM conversion equipment filed under ProtoMechs becomes a
-  Land-Air ProtoMech. The Inner Sphere ProtoMech components page becomes Inner Sphere ProtoMechs, tied to the official
-  interface cockpit.
+- **Two ProtoMech pages became rules** (section 11). The LAM conversion equipment filed under ProtoMechs is the
+  Land-Air ProtoMech. The Inner Sphere ProtoMech components page is the Inner Sphere ProtoMech link, tied to the
+  official interface cockpit.
 
 ## 10. Dates and credit
 
@@ -164,3 +165,41 @@ Every page with figures is now built.
 - A page that calls its weapon a prototype gets that year as `prototypeYear`. Production follows two years later.
 - The credit names the armory that listed the weapon, where one did (73 pages). Otherwise it says the weapon was
   posted by an unnamed member. The old site showed designers' e-mail addresses; none is kept.
+
+## 11. ProtoMech rules from two pages
+
+Both are in `data/protomech.ts` at Fan-made, and the list shows them under "Built as a rule".
+
+**Land-Air ProtoMech (LAPM), page 676.** This is a chassis in the ProtoMech editor, a biped with arms.
+
+From the page:
+- The conversion equipment weighs a tenth of the tonnage (600 kg on a 6-ton ProtoMech).
+- The fighter mode carries 30 fuel points.
+- Its Safe Thrust is the Walking MP.
+
+Ours:
+- **Price.** The conversion costs 0.75 of the structure and equipment cost, added before the final multiplier. That is
+  what a Land-Air 'Mech's conversion costs (IO:AE p. 181); the page points to the Land-Air 'Mech rules for the rest.
+- **Maximum Thrust** is 1.5 times the Safe Thrust, rounded up, as a fighter's.
+- **Years.** It is on offer from 3065.
+- **Battle Value** is the ProtoMech's own, with nothing added for flight.
+- **The record sheet** shows the fighter mode on the options line, for example "fighter Safe/Max Thrust 4/6, 30 fuel".
+
+**Inner Sphere ProtoMech link (lenses and spinal chip), page 703.** This is a cockpit in the ProtoMech editor. Inner
+Sphere pilots without neurohelmets drive a copy of a Clan ProtoMech: contact lenses let them see as the unit does, and a
+chip in the spine moves it.
+
+It is built as the official interface cockpit is:
+- 500 kg, or 750 kg from 10 tons.
+- 1,000,000 C-bills.
+- No change to the Battle Value.
+- The unit is Mixed Technology.
+
+Ours:
+- **Years.** It is on offer from 3060 to 3070 and gives way to the interface, which comes in 3071 (IO:AE p. 33). The
+  page prints no years.
+- **Fan-made from the start.** It starts in production, because a prototype year would let Experimental rules use it.
+  The Land-Air ProtoMech starts in production for the same reason.
+
+The page's "2-9 tons" is the ProtoMech weight range of its day. The link is not limited to it: from 10 tons it weighs
+what the interface does.

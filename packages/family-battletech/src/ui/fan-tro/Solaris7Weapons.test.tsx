@@ -30,6 +30,10 @@ describe("the Solaris7 page's custom weaponry", () => {
     const laser = within(top).getByText("Artillery Laser").closest("details")!;
     expect(laser.textContent).toContain("Our balanced version, Horizon Laser (Fan-made):");
     expect(within(section).getByRole("heading", { name: "Official gear under a maker's name (2)" })).toBeTruthy();
+    // The two ProtoMech pages are construction rules in the ProtoMech editor.
+    const rules = within(section).getByRole("region", { name: "Built as a rule" });
+    expect(within(rules).getByRole("heading", { level: 3 }).textContent).toBe("Built as a rule (2)");
+    expect(within(rules).getByText("L.A.M. Conversion Equipment").closest("details")?.textContent).toContain("Built as a rule: Land-Air ProtoMech (LAPM) (Fan-made)");
     expect(section.textContent).not.toMatch(/@/);
   });
 });

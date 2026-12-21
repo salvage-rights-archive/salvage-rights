@@ -13,6 +13,8 @@ import { datesPhase, levelOfRecord } from "./offered";
 import type { ProtoRecord } from "./record";
 
 export const cockpitOf = (record: Pick<ProtoRecord, "cockpit">): ProtoCockpit | undefined => own(PROTO_COCKPITS, record.cockpit ?? "standard");
+/** True when the cockpit makes the unit Mixed Technology: the Inner Sphere interface (IO:AE p. 96), or the Fan-made Inner Sphere link before it (Solaris7 page 703). */
+export const mixedCockpit = (record: Pick<ProtoRecord, "cockpit">): boolean => cockpitOf(record)?.mixed === true;
 export const armorTypeOf = (record: Pick<ProtoRecord, "armorType">): ProtoArmorType | undefined => own(PROTO_ARMOR_TYPES, record.armorType ?? "standard");
 export const jumpSystemOf = (record: Pick<ProtoRecord, "jumpType">): ProtoJumpSystem | undefined => own(PROTO_JUMP_SYSTEMS, record.jumpType ?? "standard");
 
@@ -86,7 +88,7 @@ const offered = <T extends { label: string; level: RulesLevel; dates?: ProtoDate
 
 /** The cockpits, armor types and jump systems to offer: those the rules level and time allow, and the one the record already has. */
 export const cockpitChoices = (record: ProtoRecord): OptionChoice[] =>
-  offered(PROTO_COCKPITS, record, record.cockpit ?? "standard").filter((c) => c.id !== "interface" || record.cockpit === "interface" || record.techBase === "clan"); // the interface is for Clan ProtoMechs (IO:AE p. 96)
+  offered(PROTO_COCKPITS, record, record.cockpit ?? "standard").filter((c) => own(PROTO_COCKPITS, c.id)?.mixed !== true || c.id === record.cockpit || record.techBase === "clan" || mixedCockpit(record)); // the interface is for Clan ProtoMechs (IO:AE p. 96)
 export const armorChoices = (record: ProtoRecord): OptionChoice[] => offered(PROTO_ARMOR_TYPES, record, record.armorType ?? "standard");
 export const jumpChoices = (record: ProtoRecord): OptionChoice[] => offered(PROTO_JUMP_SYSTEMS, record, record.jumpType ?? "standard");
 export const wingOffered = (record: ProtoRecord): boolean => record.partialWing === true || (!isGlider(record) && inBook(record, "partial-wing") && optionOffered(record, PROTO_WING.level, PROTO_WING.dates));

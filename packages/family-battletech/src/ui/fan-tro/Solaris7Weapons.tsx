@@ -7,7 +7,7 @@ import { SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST, S
 import { Fields } from "./ArchaeologyEntries";
 import { armoryAuthorHref } from "./solaris7-authors";
 
-type Kind = "built" | "lost" | "not-playable" | "later" | "official";
+type Kind = "built" | "lost" | "not-playable" | "later" | "official" | "rule";
 
 /** One saved page of the list (digests/list/solaris7-weapons.json). */
 export interface Solaris7WeaponPage {
@@ -32,6 +32,9 @@ export interface Solaris7WeaponPage {
     level?: string;
     /** An official item the page names under a maker's name (kind "official"). */
     of?: string;
+    /** A page built as a construction rule, not a catalog row (kind "rule"): the rule's name and where it is in the app. */
+    name?: string;
+    where?: string;
     /** A balanced version of ours from the same page, at Fan-made. */
     revised?: { row: string; name: string; rule: string; ours: string; figures: Figures };
   };
@@ -48,6 +51,7 @@ const atUnlimited = (page: Solaris7WeaponPage): boolean => page.status.level ===
 const GROUPS: readonly { id: string; title: string; blurb: string; pick: (page: Solaris7WeaponPage) => boolean }[] = [
   { id: "built", title: "Built", blurb: "In the game at Fan-made: Classic rows for 'Mechs, ProtoMechs, ships and fighters with Battle Value and price, and Alpha Strike rows where the game has a rule for them.", pick: (page) => page.status.kind === "built" && !atUnlimited(page) },
   { id: "unlimited", title: "Built at Unlimited", blurb: "Jokes and unbalanced weapons: in the game too, but only at Unlimited, our highest level. Each says why it is there.", pick: (page) => page.status.kind === "built" && atUnlimited(page) },
+  { id: "rule", title: "Built as a rule", blurb: "Pages that are construction rules, not weapons: they are in the editors at Fan-made.", pick: (page) => page.status.kind === "rule" },
   { id: "later", title: "Still to build", blurb: "Battle armor and personal weapons, and weapons whose pages give too little to play by without more of our own reading.", pick: (page) => page.status.kind === "later" },
   { id: "not-playable", title: "Nothing to build from", blurb: "Pages that give nothing to build from.", pick: (page) => page.status.kind === "not-playable" },
   { id: "official", title: "Official gear under a maker's name", blurb: "Pages that give a maker's name to something the game already has.", pick: (page) => page.status.kind === "official" },
@@ -127,6 +131,19 @@ function WeaponEntry({ page }: { page: Solaris7WeaponPage }) {
                 <FigureFields figures={status.revised.figures} />
                 <p>{status.revised.ours}</p>
               </div>
+            )}
+          </>
+        ) : status.kind === "rule" ? (
+          <>
+            <p>
+              <strong>{`Built as a rule: ${status.name ?? ""} (Fan-made), in ${status.where ?? "the editor"}. `}</strong>
+              {status.rule}
+            </p>
+            {status.ours !== undefined && (
+              <p>
+                <strong>What is ours: </strong>
+                {status.ours}
+              </p>
             )}
           </>
         ) : (

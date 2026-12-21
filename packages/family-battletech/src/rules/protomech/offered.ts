@@ -6,7 +6,7 @@
 import { isStarLeagueTech } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
 import { asksLevels, inGame, lendsStarLeague, listsOpen, readLevel, reachesListed, rowOffered, rulesetOf } from "../../data/rulesets";
-import { PROTO_CONFIGS, PROTO_DATES, PROTO_EXCLUDED, PROTO_LAUNCHERS, PROTO_PLACEMENT } from "../../data/protomech";
+import { PROTO_COCKPITS, PROTO_CONFIGS, PROTO_DATES, PROTO_EXCLUDED, PROTO_LAUNCHERS, PROTO_PLACEMENT } from "../../data/protomech";
 import type { ProtoDates } from "../../data/protomech";
 import { baseFits, equipmentPhase, ownSpans, pastEraCap } from "../availability";
 import { mountableOn } from "../catalog";
@@ -20,8 +20,9 @@ import type { ProtoRecord } from "./record";
 
 type Subject = Parameters<typeof equipmentPhase>[1];
 
-/** True when the unit is Mixed Technology: the Inner Sphere interface cockpit makes it so (IO:AE p. 96), and Advanced rules let any ProtoMech be (TO:AUE p. 189). */
-export const isMixed = (record: Pick<ProtoRecord, "techBase" | "cockpit">): boolean => record.techBase === "mixed" || record.cockpit === "interface";
+/** True when the unit is Mixed Technology: the Inner Sphere interface cockpit makes it so (IO:AE p. 96), as does the Fan-made Inner Sphere link before it (Solaris7 page 703),
+ * and Advanced rules let any ProtoMech be (TO:AUE p. 189). */
+export const isMixed = (record: Pick<ProtoRecord, "techBase" | "cockpit">): boolean => record.techBase === "mixed" || own(PROTO_COCKPITS, record.cockpit ?? "standard")?.mixed === true;
 
 /** The record as the 'Mech-side availability rules read it: a Clan unit of the record's year, era, level and edition. */
 export const subjectOf = (record: ProtoRecord): Subject => ({

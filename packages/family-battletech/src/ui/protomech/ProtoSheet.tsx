@@ -4,7 +4,7 @@
 import { PROTO_GLIDER, PROTO_LOCATION_NAMES } from "../../data/protomech";
 import type { Catalog } from "../../rules/catalog";
 import { armorPoints, locationsOf, mountName, plainRun, rowOf, runMP, structurePoints, structureRow, takesPiercing } from "../../rules/protomech/build";
-import { isGlider, speedLabels } from "../../rules/protomech/config";
+import { isGlider, isLapm, lapmFighter, speedLabels } from "../../rules/protomech/config";
 import { jumpMP, jumpSystemOf, optionSummary, wingBonus } from "../../rules/protomech/options";
 import { protoBattleValueFor } from "../../rules/protomech/battle-value";
 import { protoCost } from "../../rules/protomech/rating";
@@ -52,6 +52,12 @@ export function inventoryOf(record: ProtoRecord, catalog: Catalog): { location: 
 }
 
 /** The facts of one block, in the sheet's words. */
+/** The fighter mode of a Land-Air ProtoMech, for the sheet: "fighter Safe/Max Thrust 5/8, 30 fuel". */
+export function fighterLine(record: ProtoRecord): string {
+  const f = lapmFighter(record);
+  return `fighter Safe/Max Thrust ${String(f.safe)}/${String(f.max)}, ${String(f.fuel)} fuel`;
+}
+
 export function protoFacts(record: ProtoRecord, catalog: Catalog) {
   const bv = protoBattleValueFor(record, catalog);
   const row = structureRow(record);
@@ -67,7 +73,8 @@ export function protoFacts(record: ProtoRecord, catalog: Catalog) {
     // A glider moves 1 MP on the ground and does not jump (IO:AE p. 93).
     jumpLabel: isGlider(record) ? "Ground MP" : (jumpSystemOf(record)?.unit ?? "Jumping MP"),
     jump: isGlider(record) ? String(PROTO_GLIDER.groundMP) : wingBonus(record) > 0 ? `${String(record.jump)} (${String(jumpMP(record))} with wing)` : String(record.jump),
-    options: optionSummary(record).join(", "),
+    // A Land-Air ProtoMech carries its fighter mode in the options line: there is no room for another row.
+    options: [...optionSummary(record), ...(isLapm(record) ? [fighterLine(record)] : [])].join(", "),
     heatSinks: String(record.heatSinks),
     bv: String(bv.total),
     cost: protoCost(record, catalog).total.toLocaleString("en-US"),
