@@ -21,7 +21,7 @@ import { SOLARIS7_PROTOS } from "../data/solaris7-units";
 interface ListedPage {
   id: number;
   name: string | null;
-  status: { kind: "built" | "lost" | "not-playable" | "later"; row?: string; noCard?: string };
+  status: { kind: "built" | "lost" | "not-playable" | "later"; row?: string; noCard?: string; level?: string; why?: string };
 }
 
 let catalog: Catalog;
@@ -33,8 +33,9 @@ beforeAll(async () => {
 
 const ROWS = expand(SOLARIS7_WEAPONS);
 const GEAR = ROWS.filter((row) => row.kind !== "ammunition");
-const FOR_MECH = ROWS.filter((row) => row.units?.includes("mech") ?? true);
-const FOR_PROTO = GEAR.filter((row) => row.units?.includes("protomech") === true);
+const UNLIMITED = ROWS.filter((row) => row.rulesLevel === "unlimited");
+const FOR_MECH = ROWS.filter((row) => (row.units?.includes("mech") ?? true) && row.rulesLevel !== "unlimited");
+const FOR_PROTO = GEAR.filter((row) => row.units?.includes("protomech") === true && row.rulesLevel !== "unlimited");
 const mechOf = (...ids: string[]): MechRecord => {
   const base = homebrewDesignOf("sampson-hudson-hud-5q", "total-warfare", catalog) as MechRecord;
   return { ...base, mounts: ids.map((id, i) => ({ ...base.mounts[0]!, id: `m-${String(i)}`, equipmentId: id, name: catalog.byId(id)?.name ?? id, location: "CT" as const })) };
@@ -52,6 +53,19 @@ describe("the Custom Weaponry rows", () => {
       // Master Rules, Revised keeps a list, so below Fan-made it offers none of them; the current rules list every row and leave the level to the record's check.
       if (edition === "master-rules-revised") expect([edition, FOR_MECH.filter((row) => below.has(row.id)).map((row) => row.id)]).toEqual([edition, []]);
     }
+  });
+
+  it("puts the jokes and the unbalanced at Unlimited: Master Rules, Revised offers them there and not at Fan-made", () => {
+    const mr = (level: "fan-made" | "unlimited") =>
+      new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => (["mech", "vehicle", "protomech", "ship"] as const).flatMap((unit) => catalog.offered("master-rules-revised", { techBase, year: 3075, unit, level }).map((row) => row.id))));
+    const fan = mr("fan-made");
+    const top = mr("unlimited");
+    expect(UNLIMITED.filter((row) => row.kind !== "ammunition").length).toBe(19);
+    expect(UNLIMITED.filter((row) => fan.has(row.id)).map((row) => row.id)).toEqual([]);
+    expect(UNLIMITED.filter((row) => !top.has(row.id) && !(row.units?.includes("protomech") ?? false) && !(row.units?.includes("ship") ?? false)).map((row) => row.id)).toEqual([]);
+    const why = new Map(pages.filter((page) => page.status.level === "unlimited").map((page) => [page.status.row, page.status.why]));
+    expect(UNLIMITED.filter((row) => row.kind !== "ammunition" && why.get(row.id) === undefined).map((row) => row.id)).toEqual([]);
+    expect(catalog.byId("elf-cannon-is")).toMatchObject({ damage: "16-C", bayClass: "Capital PPC", units: ["ship"] });
   });
 
   it("credit the old site and its armory, never an address, and print the page's rule in our words", () => {
@@ -104,6 +118,7 @@ describe("the Custom Weaponry on a ProtoMech", () => {
     const clanRows = FOR_PROTO.filter((row) => row.techBase === "clan").map((row) => row.id);
     expect(clanRows.filter((id) => !offered.has(id))).toEqual([]);
     expect(clanRows.length).toBe(12);
+    expect(offeredEquipment({ ...clan, rulesLevel: "unlimited" }, catalog).some((row) => row.id === "super-ppc-clan")).toBe(true);
     expect(offered.has("anti-protomech-missile-is")).toBe(false);
     expect(offeredEquipment({ ...clan, techBase: "mixed" }, catalog).some((row) => row.id === "anti-protomech-missile-is")).toBe(true);
   });
@@ -120,8 +135,9 @@ describe("the Custom Weaponry on a ProtoMech", () => {
 describe("the Custom Weaponry in the picker", () => {
   it("sorts every row into a group of its kind, the Sniper Rifle with the guns and not the artillery", () => {
     expect(ROWS.filter((row) => groupOf(row).id === "other").map((row) => row.id)).toEqual([]);
+    expect(groupOf({ id: "elf-cannon-is", kind: "weapon" }).id).toBe("capital");
     // The odd rounds go with the machine guns and flamers; the launchers' and guns' rounds go with theirs.
-    expect(ROWS.filter((row) => groupOf(row).id === "ammo-other").map((row) => row.id).sort()).toEqual(["ammo-ecm-cloud-launcher-is", "ammo-plasma-ejector-is", "ammo-rail-machine-gun-is", "ammo-daisy-cutter-is", "ammo-mine-driver-is", "ammo-bbi-heavy-toaster-is"].sort());
+    expect(ROWS.filter((row) => groupOf(row).id === "ammo-other").map((row) => row.id).sort()).toEqual(["ammo-ecm-cloud-launcher-is", "ammo-plasma-ejector-is", "ammo-rail-machine-gun-is", "ammo-daisy-cutter-is", "ammo-mine-driver-is", "ammo-bbi-heavy-toaster-is", "ammo-fusion-torch-clan"].sort());
     expect([groupOf({ id: "sniper-rifle-is", kind: "weapon" }).id, groupOf({ id: "ammo-sniper-rifle-is", kind: "ammunition" }).id, groupOf({ id: "sniper-is", kind: "weapon" }).id]).toEqual(["ballistic", "ammo-ballistic", "artillery"]);
   });
 });
@@ -134,7 +150,7 @@ describe("the Custom Weaponry in Alpha Strike", () => {
       const ours = FAN_AS_WEAPON_TABLE.find((row) => row.tech === entry?.tech && row.name === entry.name);
       expect([weapon.id, ours?.cite.book ?? (noCard.has(weapon.id) ? "none, said why" : "missing")]).toEqual([weapon.id, noCard.has(weapon.id) ? "none, said why" : SOLARIS7_WEAPONS_BOOK]);
     }
-    expect(SOLARIS7_AS_ROW_OF.length).toBe(69);
+    expect(SOLARIS7_AS_ROW_OF.length).toBe(80);
   });
 
   it("converts a Light LRM 20 as the book's LRM 20 converts, and a Gigas AC/5 at three rounds", () => {

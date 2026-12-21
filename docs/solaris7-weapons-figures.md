@@ -14,9 +14,10 @@ The data lives in `packages/family-battletech/src/data/solaris7-weapons.ts` (the
 
 | State | Pages | What it means |
 | --- | --- | --- |
-| Built | 89 | Weapons and items for 'Mechs, ProtoMechs, ships and fighters: 80 weapons and 8 other items, with 49 ammunition rows. One page repeats another and shares its row |
+| Built | 89 | At Fan-made: weapons and items for 'Mechs, ProtoMechs, ships and fighters. One page repeats another and shares its row |
+| Built at Unlimited | 19 | Jokes and unbalanced weapons (99,999 damage, WarShip guns far off the official ones), at our highest level |
 | Still to build | 104 | Personal weapons (23), a battle armor torpedo, and 'Mech (44), ProtoMech (3) and naval (33) pages whose figures are partial or need a rule of ours |
-| Not playable | 27 | Jokes (99,999 damage), WarShip guns far off the official ones, ranges garbled or not in hexes, a page with no figures, and pages that restate official gear |
+| Nothing to build from | 8 | Ranges garbled or not in hexes, a page with no figures, and pages that restate official gear |
 | Lost | 21 | The saved copy keeps only the reviews, not the weapon |
 
 Built rows are `rulesLevel: "fan-made"`: offered at Fan-made in every edition whose ladder has that level (owner
@@ -130,7 +131,21 @@ Some 'Mech pages leave a figure out or put a rule in place of one. Where the tex
 The Annihilator autocannon fires 12 shots a turn, of which 2D6 hit. The board fires a gun's shots one at a time, so that
 page waits.
 
-## 9. Dates and credit
+## 9. Jokes and unbalanced weapons, at Unlimited
+
+The owner's ruling (2026-12-21): jokes and unbalanced items are built too, at Unlimited, our highest level, so they sit
+out of the way of a Fan-made game. Each page's entry says why it is there. Their figures come by the same method.
+
+- **A figure the method would make absurd** is fixed. The 99,999-damage grenade's Battle Value is its damage again.
+- **The five WarShip guns** are capital rows. Their capital damage is the page's damage over 10, and each has a bay class
+  and range class like the official ones. Battle Value and price come from the nearest official capital weapon, per
+  capital point: NAC Long 189.6 BV, NAC Medium 141.6, NL and N-PPC Extreme 252. They have no Alpha Strike row: a
+  ship's capital attack counts them.
+
+Only pages with nothing to build from stay unbuilt: garbled ranges or ranges not in hexes, a story with no figures, and
+pages that restate what the game already has (LAM conversion equipment, the machine gun, standard and ferro-fibrous armor).
+
+## 10. Dates and credit
 
 - A page prints no year. A built row is available from **3060**, the site's own era, with `yearsInferred`.
 - A page that calls its weapon a prototype gets that year as `prototypeYear`. Production follows two years later.

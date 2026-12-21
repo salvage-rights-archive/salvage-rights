@@ -21,15 +21,18 @@ export interface Solaris7WeaponPage {
   armories: readonly { id: string; title: string }[];
   original: string;
   archive: string;
-  status: { kind: Kind; row?: string; rule?: string; ours?: string; noCard?: string; why?: string };
+  /** `level` is "unlimited" for a joke or an unbalanced item, built at our highest level; `why` then says why. */
+  status: { kind: Kind; row?: string; rule?: string; ours?: string; noCard?: string; why?: string; level?: string };
   figures?: { bv: number; cost: number; card?: readonly (number | null)[] | null };
 }
 
-const GROUPS: readonly { kind: Kind; title: string; blurb: string }[] = [
-  { kind: "built", title: "Built", blurb: "In the game at Fan-made: Classic rows for 'Mechs, ProtoMechs, ships and fighters with Battle Value and price, and Alpha Strike rows where the game has a rule for them." },
-  { kind: "later", title: "Still to build", blurb: "Battle armor and personal weapons, and weapons whose pages give too little to play by without more of our own reading." },
-  { kind: "not-playable", title: "Not playable", blurb: "Jokes, or figures the saved page garbled past reading." },
-  { kind: "lost", title: "Lost", blurb: "The saved copy keeps only the page's reviews, not the weapon." },
+const atUnlimited = (page: Solaris7WeaponPage): boolean => page.status.level === "unlimited";
+const GROUPS: readonly { id: string; title: string; blurb: string; pick: (page: Solaris7WeaponPage) => boolean }[] = [
+  { id: "built", title: "Built", blurb: "In the game at Fan-made: Classic rows for 'Mechs, ProtoMechs, ships and fighters with Battle Value and price, and Alpha Strike rows where the game has a rule for them.", pick: (page) => page.status.kind === "built" && !atUnlimited(page) },
+  { id: "unlimited", title: "Built at Unlimited", blurb: "Jokes and unbalanced weapons: in the game too, but only at Unlimited, our highest level. Each says why it is there.", pick: (page) => page.status.kind === "built" && atUnlimited(page) },
+  { id: "later", title: "Still to build", blurb: "Battle armor and personal weapons, and weapons whose pages give too little to play by without more of our own reading.", pick: (page) => page.status.kind === "later" },
+  { id: "not-playable", title: "Nothing to build from", blurb: "Ranges garbled or not in hexes, a page with no figures, and pages that restate what the game already has.", pick: (page) => page.status.kind === "not-playable" },
+  { id: "lost", title: "Lost", blurb: "The saved copy keeps only the page's reviews, not the weapon.", pick: (page) => page.status.kind === "lost" },
 ];
 
 const PRINTED: readonly [key: string, label: string][] = [
@@ -65,6 +68,12 @@ function WeaponEntry({ page }: { page: Solaris7WeaponPage }) {
         {page.notes !== null && <p>{`Notes: ${page.notes}`}</p>}
         {status.kind === "built" ? (
           <>
+            {status.level === "unlimited" && status.why !== undefined && (
+              <p>
+                <strong>At Unlimited: </strong>
+                {status.why}
+              </p>
+            )}
             {status.rule !== undefined && (
               <p>
                 <strong>Our rule: </strong>
@@ -130,9 +139,9 @@ function WeaponList() {
         {data === undefined
           ? open && <DigestStatus what="the list" problem={problem} retry={retry} />
           : GROUPS.map((group) => {
-              const pages = data.filter((page) => page.status.kind === group.kind);
+              const pages = data.filter(group.pick);
               return (
-                <section key={group.kind} aria-label={group.title}>
+                <section key={group.id} aria-label={group.title}>
                   <h3>{`${group.title} (${String(pages.length)})`}</h3>
                   <p>{group.blurb}</p>
                   {pages.map((page) => (
@@ -151,7 +160,7 @@ export default function Solaris7Weapons() {
     <section aria-labelledby="ft-solaris7-weapons">
       <h2 id="ft-solaris7-weapons">{`Custom weaponry from the old site (${String(SOLARIS7_WEAPON_PAGES)})`}</h2>
       <p>
-        {`Players posted their own weapons to the old site, each with its figures and a few lines of how it works. ${String(SOLARIS7_WEAPON_PAGES)} pages were saved; ${String(SOLARIS7_WEAPON_LOST)} kept only their reviews. The team has built ${String(SOLARIS7_WEAPON_BUILT)} of them so far, for 'Mechs, ProtoMechs, ships and fighters: they are offered at Fan-made, with Battle Value, price and an Alpha Strike row worked out by our own method from the nearest official weapon. Each says what the designer printed and what is ours.`}
+        {`Players posted their own weapons to the old site, each with its figures and a few lines of how it works. ${String(SOLARIS7_WEAPON_PAGES)} pages were saved; ${String(SOLARIS7_WEAPON_LOST)} kept only their reviews. The team has built ${String(SOLARIS7_WEAPON_BUILT)} of them so far, for 'Mechs, ProtoMechs, ships and fighters: they are offered at Fan-made, and the jokes and unbalanced ones at Unlimited, with Battle Value, price and an Alpha Strike row worked out by our own method from the nearest official weapon. Each says what the designer printed and what is ours.`}
       </p>
       <WeaponList />
     </section>
