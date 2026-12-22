@@ -1583,6 +1583,18 @@ Twenty-three designs that give their figures in a thread or on a sheet of their 
 - **No Alpha Strike card** for the Hornet: the conversion tables have no row for its RISC point defense system.
 - **OmniMechs.** The fourteen OmniMechs of the Nuts and Bolts books and the Archimedes were listed as separate 'Mechs for a day. Each is now one entry with its configurations, like every other OmniMech.
 
+### ProtoMechs, ships and an armored car from the designers' threads (22 December 2026)
+
+Twenty-two more designs are built. Mordel lists ships of no kind, and its ProtoMechs of these names have other layouts.
+
+- **ProtoMechs (16):** Luxan's Achillobator; Prince's Svartalfa 3, Minotaur P3, Commando II-P, Locust II-P, Urbanmech Proto (two), Thunder Quad and Eos in eight configurations. Six keep a rules error of their designer's, and
+  each says so: the Eos A, D and F have more than one weapon in the main gun mount, the Eos B carries a Nova CEWS and the second Urbanmech a rocket launcher, which no ProtoMech may, and the Minotaur is 140 kg over its 9 tons.
+- **Ships (5):** Captain's Metal Storm (the second version in its thread); Prince's Farragut II, Black Lion II, Speedy Boi and Great Spire.
+- **Vehicle:** Fabrizo's Armored Car Type D, which stands in a thread on tank armor.
+- **Battle Values.** The Metal Storm (57,324), the Great Spire (1,984), the Achillobator (590) and the Armored Car (301) come out exactly as printed. The Farragut II is 311,218 for 308,240 and the Speedy Boi 25,703 for 23,157.
+  The Black Lion II is 231,990 for 143,193, and we do not know why. Its light sub-capital cannons have no printed Battle Value, so ours leaves them out.
+- **Not built.** Basilisk 3 and the first Thunder: the weights on their pages do not add up, and with every part counted they are 492 and 300 kg too heavy.
+
 ### Lionel Industries (LoneWolf)
 
 Verified on both sides. The armory page of the old Solaris7 (ID 178, captures of 9 January and 7 June 2000) names LoneWolf as its president and links to

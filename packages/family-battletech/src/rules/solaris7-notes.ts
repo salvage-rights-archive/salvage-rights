@@ -43,6 +43,7 @@ export const SUIT_REMARKS: readonly Remark[] = [
   ["r", "The checks find a rules error in this design, such as more items in an arm than it has slots for. We kept it as its designer made it."],
 ];
 export const PROTO_REMARKS: readonly Remark[] = [
+  ["y", "The source gives no year. Set one in the editor."],
   ["r", "The checks find a rules error in this design. We kept it as its designer made it."],
 ];
 
