@@ -52,7 +52,6 @@ export const SOLARIS7_UNITS: readonly Solaris7UnitRow[] = [
   ["solaris7-10028","Awesome","AWS-J3",80,"Teufelhund",["new-1912"],1],
   ["solaris7-14745","Awesome II","AWS-2Z",85,"Breetai",["new-787"],1],
   ["solaris7-bay-the-awesome-ii","Awesome II Gods Mistake","",85,"Prince",[],1],
-  ["solaris7-10038","Axman","AXM-2N",65,"Crumb",["new-1930"],1],
   ["solaris7-7156","Axman","AXM-3GE",65,"Cowboy",["new-1533"],1],
   ["solaris7-19370","Azathoth","",100,"Mechwarrior Hajime Saito",[],1],
   ["solaris7-file-backfire6445","Backfire","BKF-2A",50,"",[],1],
@@ -340,7 +339,6 @@ export const SOLARIS7_UNITS: readonly Solaris7UnitRow[] = [
   ["solaris7-8955","Felis Domesticus","CT-003",35,"Queek One-Eye",["new-1788"],1],
   ["solaris7-9048","Felis Domesticus","CT-IIC",35,"Queek One-Eye",["new-1788","new-1798"],1],
   ["solaris7-file-ferropecker4884","Ferropecker","",20,"",[],1],
-  ["solaris7-9731","Fiery Rose","GZT-FRR-3D",25,"Fang",["new-1591"],1],
   ["solaris7-9093","Fire Panzer","PR2-S",65,"Toodles",["new-1610"],1],
   ["solaris7-8168","Fire Panzer","PR2-Y",65,"Toodles",["new-1610"],1],
   ["solaris7-7961","Firebee","ERS-3Q",30,"Toodles",["new-1610"],1],
@@ -366,7 +364,6 @@ export const SOLARIS7_UNITS: readonly Solaris7UnitRow[] = [
   ["solaris7-18800-configuration-e","Fox Hound","Configuration E",35,"boomboom517",[],1],
   ["solaris7-18800-prime","Fox Hound","Prime",35,"boomboom517",[],1],
   ["solaris7-file-foxbat6509","Foxbat","FXB-2A",90,"",[],1],
-  ["solaris7-bay-francisca","Francisca","FRC-5A",35,"Snowjeepney",[],1],
   ["solaris7-file-frogfoot6513","Frogfoot","FGT-2A",70,"",[],1],
   ["solaris7-1466-standard","Frost Wyrm","FW8-A",60,"OdMagnus",["new-400"],1],
   ["solaris7-9112","Fubuki","FBK-2",35,"Gunblade",["new-1809"],1],
@@ -713,7 +710,6 @@ export const SOLARIS7_UNITS: readonly Solaris7UnitRow[] = [
   ["solaris7-18461","Marksman","MRK-L",60,"DeepEcho",[],1],
   ["solaris7-18462","Marksman","MRK-L2",60,"JadeWolf",["new-2358"],1],
   ["solaris7-18453","Marshal","MHL-3",55,"Myrmidon",[],1],
-  ["solaris7-bay-marshall-msh-2l","Marshall","MSH-2L",55,"Snowjeepney",[],1],
   ["solaris7-18792","Maruda 2C","",75,"boomboom517",[],1],
   ["solaris7-8740","Mastiff","MST-5F",85,"Wallace-Stone",["new-1750"],1],
   ["solaris7-9086-alternate-configuration-b","Mauldin","MAU-243 Configuration B",50,"Queek One-Eye",["new-1788"],1],
@@ -773,7 +769,6 @@ export const SOLARIS7_UNITS: readonly Solaris7UnitRow[] = [
   ["solaris7-14506-alternate-e","Night Gyr","NGR-1M Configuration E",75,"Sturm-Krahe",[],1],
   ["solaris7-14506-alternate-f","Night Gyr","NGR-1M Configuration F",75,"Sturm-Krahe",[],1],
   ["solaris7-14506-primary","Night Gyr","NGR-1M Prime",75,"Sturm-Krahe",[],1],
-  ["solaris7-2416","Night Hawk","NTK-2Q",35,"Dark Vampire",[],1],
   ["solaris7-15079","Nightmare","Prime",100,"MechWarriorfreak",[],1],
   ["solaris7-bay-nightstar-nsr-9fs","Nightstar","NSR-9FS",95,"Snowjeepney",[],1],
   ["solaris7-1090","Nightstar","IIc",100,"Lando",["new-1000"],1],
@@ -1637,4 +1632,4 @@ export const SOLARIS7_OMNIS: readonly Solaris7OmniRow[] = [
   ["solaris7-vehicle-2236-omni","",["solaris7-vehicle-2236-prime","solaris7-vehicle-2236-a","solaris7-vehicle-2236-a2","solaris7-vehicle-2236-a3","solaris7-vehicle-2236-b","solaris7-vehicle-2236-b2","solaris7-vehicle-2236-b3","solaris7-vehicle-2236-c","solaris7-vehicle-2236-c2","solaris7-vehicle-2236-c3","solaris7-vehicle-2236-d","solaris7-vehicle-2236-d2","solaris7-vehicle-2236-d3","solaris7-vehicle-2236-prime-2"]],
 ];
 /** How many designs of an armory's list are built: in Classic or AeroTech, and with a complete Alpha Strike card. Then the built designs whose page names the armory while its saved list, of an earlier date, does not have them. */
-export const SOLARIS7_BUILT: Readonly<Record<string, readonly [classic: number, alphaStrike: number, unlisted: number]>> = {"new-1":[1,1,0],"new-1000":[2,2,0],"new-1007":[1,0,0],"new-102":[6,6,0],"new-1030":[4,4,0],"new-1031":[2,2,0],"new-1032":[1,0,0],"new-1034":[1,1,0],"new-1035":[5,5,0],"new-1050":[4,3,0],"new-1062":[3,2,0],"new-1069":[1,0,0],"new-1087":[9,9,0],"new-1100":[11,11,0],"new-112":[1,1,0],"new-1140":[1,1,0],"new-1148":[6,5,1],"new-1149":[1,1,0],"new-119":[1,1,0],"new-1274":[1,1,0],"new-1299":[7,4,0],"new-1397":[16,16,0],"new-1414":[6,6,0],"new-1418":[18,17,2],"new-1484":[1,1,0],"new-15":[17,17,0],"new-1531":[2,2,0],"new-1533":[25,25,0],"new-1550":[1,1,0],"new-1557":[9,9,0],"new-1562":[12,8,1],"new-1591":[0,0,5],"new-16":[2,1,0],"new-1610":[55,52,0],"new-1644":[17,17,0],"new-1676":[2,2,0],"new-1677":[2,2,0],"new-1704":[3,3,0],"new-1744":[9,9,0],"new-1747":[1,1,0],"new-1750":[65,65,0],"new-1753":[1,1,0],"new-1774":[10,10,0],"new-1788":[14,13,0],"new-1798":[8,7,0],"new-1806":[1,1,0],"new-1809":[2,2,0],"new-1810":[1,1,0],"new-1823":[1,1,0],"new-1912":[5,5,0],"new-1920":[2,2,0],"new-1928":[1,1,0],"new-1929":[1,1,0],"new-1930":[1,1,0],"new-1939":[4,4,0],"new-194":[6,2,0],"new-2007":[3,3,6],"new-2034":[1,1,1],"new-206":[0,0,1],"new-2102":[2,2,1],"new-2110":[4,4,0],"new-222":[0,0,3],"new-2326":[2,2,0],"new-2358":[4,4,8],"new-2359":[1,1,0],"new-2363":[1,1,0],"new-2368":[2,2,0],"new-2369":[5,5,0],"new-2370":[2,2,0],"new-2371":[1,1,0],"new-2376":[1,1,0],"new-2377":[2,2,0],"new-2406":[1,1,0],"new-2408":[4,4,0],"new-26":[0,0,1],"new-2647":[2,2,0],"new-27":[13,13,0],"new-2709":[2,2,0],"new-2710":[3,2,0],"new-28":[1,1,0],"new-345":[1,0,0],"new-400":[32,32,0],"new-401":[1,1,0],"new-409":[1,1,0],"new-42":[0,0,2],"new-486":[1,1,0],"new-529":[4,4,0],"new-53":[4,4,0],"new-532":[13,13,0],"new-545":[5,5,0],"new-571":[0,0,1],"new-58":[1,1,1],"new-649":[2,0,0],"new-697":[1,1,1],"new-711":[1,1,0],"new-761":[38,33,0],"new-765":[0,0,1],"new-77":[6,5,0],"new-771":[55,54,0],"new-787":[1,1,3],"new-810":[41,0,0],"new-818":[3,0,1],"new-849":[0,0,2],"new-875":[1,1,0],"new-898":[3,3,0],"new-948":[0,0,3],"new-958":[13,13,1],"new-960":[0,0,1],"new-981":[6,6,0],"new-994":[1,1,0],"old-1004":[1,1,0],"old-1006":[4,4,0],"old-1020":[3,3,0],"old-1086":[3,3,0],"old-1093":[1,1,0],"old-1105":[2,2,0],"old-1108":[1,1,0],"old-1120":[18,18,0],"old-1133":[4,4,0],"old-1196":[6,6,0],"old-1197":[4,4,0],"old-1238":[2,2,0],"old-1271":[1,1,0],"old-1282":[1,1,0],"old-1384":[1,1,0],"old-1425":[1,1,0],"old-1429":[4,4,0],"old-1465":[4,4,0],"old-1529":[4,4,0],"old-1554":[1,1,0],"old-1591":[1,1,0],"old-1650":[1,1,0],"old-703":[1,1,0]};
+export const SOLARIS7_BUILT: Readonly<Record<string, readonly [classic: number, alphaStrike: number, unlisted: number]>> = {"new-1":[1,1,0],"new-1000":[2,2,0],"new-1007":[1,0,0],"new-102":[6,6,0],"new-1030":[4,4,0],"new-1031":[2,2,0],"new-1032":[1,0,0],"new-1034":[1,1,0],"new-1035":[5,5,0],"new-1050":[4,3,0],"new-1062":[3,2,0],"new-1069":[1,0,0],"new-1087":[9,9,0],"new-1100":[11,11,0],"new-112":[1,1,0],"new-1140":[1,1,0],"new-1148":[6,5,1],"new-1149":[1,1,0],"new-119":[1,1,0],"new-1274":[1,1,0],"new-1299":[7,4,0],"new-1397":[16,16,0],"new-1414":[6,6,0],"new-1418":[18,17,2],"new-1484":[1,1,0],"new-15":[17,17,0],"new-1531":[2,2,0],"new-1533":[25,25,0],"new-1550":[1,1,0],"new-1557":[9,9,0],"new-1562":[12,8,1],"new-1591":[0,0,5],"new-16":[2,1,0],"new-1610":[55,52,0],"new-1644":[17,17,0],"new-1676":[2,2,0],"new-1677":[2,2,0],"new-1704":[3,3,0],"new-1744":[9,9,0],"new-1747":[1,1,0],"new-1750":[65,65,0],"new-1753":[1,1,0],"new-1774":[10,10,0],"new-1788":[14,13,0],"new-1798":[8,7,0],"new-1806":[1,1,0],"new-1809":[2,2,0],"new-1810":[1,1,0],"new-1823":[1,1,0],"new-1912":[5,5,0],"new-1920":[2,2,0],"new-1928":[1,1,0],"new-1929":[1,1,0],"new-1930":[1,1,0],"new-1939":[4,4,0],"new-194":[6,2,0],"new-2007":[3,3,6],"new-2034":[1,1,1],"new-206":[0,0,1],"new-2102":[2,2,1],"new-2110":[4,4,0],"new-222":[0,0,3],"new-2326":[2,2,0],"new-2358":[4,4,8],"new-2359":[1,1,0],"new-2363":[1,1,0],"new-2368":[2,2,0],"new-2369":[5,5,0],"new-2370":[2,2,0],"new-2371":[1,1,0],"new-2376":[1,1,0],"new-2377":[2,2,0],"new-2406":[1,1,0],"new-2408":[4,4,0],"new-26":[0,0,1],"new-2647":[2,2,0],"new-27":[13,13,0],"new-2709":[2,2,0],"new-2710":[3,2,0],"new-28":[1,1,0],"new-345":[1,0,0],"new-348":[1,1,0],"new-400":[32,32,0],"new-401":[1,1,0],"new-409":[1,1,0],"new-42":[0,0,2],"new-486":[1,1,0],"new-529":[4,4,0],"new-53":[10,10,0],"new-532":[13,13,0],"new-545":[5,5,0],"new-571":[0,0,1],"new-58":[2,2,1],"new-649":[2,0,0],"new-697":[1,1,1],"new-711":[1,1,0],"new-761":[38,33,0],"new-765":[0,0,1],"new-77":[6,5,0],"new-771":[55,54,0],"new-787":[1,1,3],"new-810":[41,0,0],"new-818":[3,0,1],"new-849":[0,0,2],"new-875":[1,1,0],"new-898":[3,3,0],"new-948":[0,0,3],"new-958":[13,13,1],"new-960":[0,0,1],"new-981":[6,6,0],"new-994":[1,1,0],"old-1004":[1,1,0],"old-1006":[4,4,0],"old-1020":[3,3,0],"old-1086":[3,3,0],"old-1093":[1,1,0],"old-1105":[2,2,0],"old-1108":[1,1,0],"old-1120":[18,18,0],"old-1133":[4,4,0],"old-1196":[6,6,0],"old-1197":[4,4,0],"old-1238":[2,2,0],"old-1271":[1,1,0],"old-1282":[1,1,0],"old-1335":[1,1,0],"old-1384":[1,1,0],"old-1425":[1,1,0],"old-1429":[4,4,0],"old-1465":[4,4,0],"old-1529":[4,4,0],"old-1554":[1,1,0],"old-1591":[1,1,0],"old-1650":[1,1,0],"old-703":[1,1,0]};

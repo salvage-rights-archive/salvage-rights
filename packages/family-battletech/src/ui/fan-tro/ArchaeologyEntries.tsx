@@ -3,7 +3,7 @@ import { Fragment, useState, type ComponentType } from "react";
 import type { ArchaeologyArmorMapping } from "../../data/archaeology-tro";
 import type { SampsonDesign, SampsonPage, SampsonTroLine } from "../../data/archaeology-sampson";
 import type { Solaris7Work } from "../../data/solaris7-bays";
-import { SOLARIS7_MORDEL, mordelPage } from "../../data/solaris7-mordel";
+import { SOLARIS7_MORDEL, mordelPage, mordelRefImport } from "../../data/solaris7-mordel";
 import type { MordelRef } from "../../data/solaris7-mordel";
 import type { Solaris7Command } from "../../data/solaris7-commands";
 import HexapodRules from "./HexapodRules";
@@ -143,7 +143,7 @@ function OnMordel({ refs }: { refs: readonly MordelRef[] }) {
             <a className="bt-button bt-button--secondary" aria-label={`${ref.name}: Mordel page`} href={mordelPage(ref)} target="_blank" rel="noreferrer">
               Mordel page
             </a>
-            <Link className="bt-button bt-button--secondary" aria-label={`${ref.name}: Import from Mordel`} to={mordelImportHref(ref)}>
+            <Link className="bt-button bt-button--secondary" aria-label={`${ref.name}: Import from Mordel`} to={mordelRefImport(ref)}>
               Import from Mordel
             </Link>
           </p>
@@ -213,9 +213,6 @@ function WorkBody({ work, author }: { work: Solaris7Work; author: string }) {
     </>
   );
 }
-
-/** The import page with a Mordel unit filled in. */
-export const mordelImportHref = (ref: MordelRef): string => `/battletech/classic/import?${new URLSearchParams({ ...(ref.unitType === "cv" ? { type: "vehicle" } : {}), ref: `${ref.unitType} ${String(ref.id)}` }).toString()}`;
 
 const workModel = (work: Solaris7Work): string => work.unit?.model ?? work.title;
 

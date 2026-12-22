@@ -1508,6 +1508,22 @@ Designer and armory corrections posted in the thread:
 5. If the creator says no or does not reply, leave the item out.
 6. Do not ingest TRO: Lords of the Battlefield units until the credited creators answer.
 
+## Solaris7: what Mordel holds, Mordel serves (22 December 2026)
+
+Every built Solaris7 unit (1,524) was compared with Mordel's whole list (57,655 units). A design is the same only when its
+tonnage, chassis, model, engine, structure, armor type and every item by location agree.
+
+- **Five of ours are on Mordel:** Axman AXM-2N, Fiery Rose GZT-FRR-3D, Night Hawk NTK-2Q, Francisca FRC-5A and Marshall MSH-2L.
+  We removed their sheets and cards. The lists keep their names, and the button opens our import, which loads the unit from
+  Mordel with the player's own key.
+- **143 share a name with a Mordel unit and have another layout.** Those are the players' own versions, so they stay.
+- **84 fighters and ships and 81 battle armor suits** have no counterpart: Mordel has no such types.
+- **Eight designs we had not built are there**, held by the same designer under the same name and tonnage: Devastator IIC,
+  Atlas AS7-U, Battle Mallet BMT-17, Hwacha HCH-8IPD, Light Bringer LB-X-IPD, Bolo Prime, Stooge Pigeon STP-30 and Ankt. The
+  same import serves them. We have no page that tells their layout, so this match is by name, not by layout.
+
+The list is `SOLARIS7_SERVED` in `data/solaris7-mordel.ts`.
+
 ## Solaris7: second check and Mordel (18 December 2026)
 
 Checked against every saved copy of the forum, and against Mordel's whole list of 57,534 units (BattleMechs, vehicles, IndustrialMechs, ProtoMechs; Mordel's API serves no

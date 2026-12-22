@@ -8,6 +8,8 @@ import type { ArmoryDigest } from "../../data/solaris7-armory-designs";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
 import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
+import { SOLARIS7_SERVED } from "../../data/solaris7-mordel";
+import { parseMordelRef } from "../../rules/mordel";
 import { ARMORIES_HOME, armoriesState, armoryArchive, armoryBay, armoryCount, armoryHref, armoryName, armoryState, armoryTotalLine, armoryTotals, armoryTypes, armoryWords } from "./armories";
 import { SOLARIS7_HOME } from "./archaeology";
 import Solaris7ArmoriesPage from "./Solaris7ArmoriesPage";
@@ -41,7 +43,25 @@ const sectionOf = (key: string): HTMLElement => {
   return section;
 };
 
-const BUILT_UNITS = [...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS];
+const BUILT_UNITS = [...SOLARIS7_SERVED.map((one) => one.row), ...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS];
+
+describe("The designs Mordel holds", () => {
+  it("are listed by name, open our import, and have no sheet or card of ours", async () => {
+    const stored = new Set([...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES].map((row) => row[0]));
+    for (const { row, ref } of SOLARIS7_SERVED) {
+      const unit = FAN_UNITS.find((one) => one.id === row[0]);
+      expect([row[0], stored.has(row[0]), unit?.sheet, unit?.card]).toEqual([row[0], false, undefined, undefined]);
+      expect(unit?.mordel).toContain(`id=${String(ref.id)}`);
+      const to = new URL(unit?.editor ?? "", "https://x.test");
+      expect(to.pathname).toBe("/battletech/classic/import");
+      expect(parseMordelRef(to.searchParams.get("ref") ?? "")).toEqual({ unitType: ref.unitType, id: ref.id });
+      for (const key of row[5]) {
+        const data = await loadDigest<{ mechs?: Record<string, unknown>; vehicles?: Record<string, unknown> }>(armoryDigest(key));
+        expect([key, row[0] in (data.mechs ?? {}), row[0] in (data.vehicles ?? {})]).toEqual([key, false, false]);
+      }
+    }
+  });
+});
 
 describe("What the Solaris7 tiles say is built", () => {
   const OMNI = new Map(SOLARIS7_OMNIS.flatMap((row) => row[2].map((id) => [id, row[0]] as const)));

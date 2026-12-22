@@ -10,6 +10,8 @@ import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
 import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import type { Solaris7OmniRow, Solaris7UnitRow } from "../../data/solaris7-units";
+import { SOLARIS7_SERVED, mordelPage, mordelRefImport } from "../../data/solaris7-mordel";
+import type { Solaris7Served } from "../../data/solaris7-mordel";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
 import { AERO_EDITOR, AERO_SHEET, editorHref, sheetHref } from "../aero/routes";
@@ -37,6 +39,8 @@ export interface FanUnit extends ChassisKey {
   /** Its Alpha Strike card, where the app makes a complete one. */
   readonly card?: string;
   readonly wiring: Wiring;
+  /** Its page on Mordel, where Mordel holds the design: `editor` is then our import, and we store no sheet or card. */
+  readonly mordel?: string;
   /** The Omni it is a configuration or the base of. */
   readonly omni?: string;
   /** The bare base of an Omni: no unit to play, so it has no card. */
@@ -202,9 +206,18 @@ function solaris7Family(family: Solaris7Family, rows: readonly Solaris7UnitRow[]
     return [...layouts.slice(0, 1).map((first) => baseUnit(first, omni[0], omni[1], SOLARIS7_PAGES[family])), ...layouts];
   });
 }
+/** A design Mordel holds: its name is ours to list, and the import brings the unit, for Classic and for its Alpha Strike card. */
+function servedUnit({ row, ref }: Solaris7Served): FanUnit {
+  const vehicle = ref.unitType === "cv";
+  const { chassis, type, mass, id, name, model, maker, about, by, wiring } = solaris7Unit(vehicle ? "vehicle" : "mech", vehicle ? "Vehicle" : "'Mech", row);
+  return { chassis, type, mass, id, name, model, maker, about, ...(by === undefined ? {} : { by }), wiring, editor: mordelRefImport(ref), mordel: mordelPage(ref) };
+}
+const servedUnits = (type: "bm" | "cv", wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => SOLARIS7_SERVED.filter(({ row, ref }) => ref.unitType === type && wanted(row)).map(servedUnit);
 const solaris7Units = (wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => [
   ...solaris7Family("mech", SOLARIS7_UNITS, () => "'Mech", wanted),
+  ...servedUnits("bm", wanted),
   ...solaris7Family("vehicle", SOLARIS7_VEHICLES, () => "Vehicle", wanted),
+  ...servedUnits("cv", wanted),
   ...solaris7Family("aero", SOLARIS7_FIGHTERS, (row) => row[7] ?? "Aerospace fighter", wanted),
   ...solaris7Family("battlearmor", SOLARIS7_SUITS, () => "Battle armor", wanted),
   ...solaris7Family("protomech", SOLARIS7_PROTOS, () => "ProtoMech", wanted),

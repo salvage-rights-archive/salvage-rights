@@ -2,6 +2,8 @@
 // where the same person holds it there, and its cost and Battle Value, or its whole build, agree; a design that only shares a name is not. `note` says where the two differ.
 // The figures stay on Mordel: the entry links its page and opens our import, which loads it with the player's own key.
 
+import type { Solaris7UnitRow } from "./solaris7-units";
+
 export interface MordelRef {
   readonly unitType: "bm" | "cv";
   readonly id: number;
@@ -30,4 +32,33 @@ export const SOLARIS7_MORDEL: Readonly<Record<string, readonly MordelRef[]>> = {
   "Fabrizo/list-of-other-people-s-designs-i-have-from-the-old-solaris-7": [{ unitType: "bm", id: 55655, name: "Battle Mallet BMT-17", designer: "Thunder" }],
 };
 
+/** A design of the old site that Mordel holds. We keep its name and where it stood, and no sheet or card: the import loads it from Mordel with the player's own key. */
+export interface Solaris7Served {
+  readonly row: Solaris7UnitRow;
+  readonly ref: MordelRef;
+  /** "layout": our reading of its page and Mordel's sheet agree in tonnage, chassis, model and every item by location. "name": no page of ours tells the design; the name,
+   * tonnage, tech base and designer agree. */
+  readonly by: "layout" | "name";
+}
+
+/** Checked on 2026-12-22 against Mordel's whole list (57,655 units). The owner's rule: what Mordel holds, Mordel serves. */
+export const SOLARIS7_SERVED: readonly Solaris7Served[] = [
+  { row: ["solaris7-10038", "Axman", "AXM-2N", 65, "Crumb", ["new-1930"], 1], ref: { unitType: "bm", id: 363, name: "Axman AXM-2N", designer: "Catalyst Game Labs" }, by: "layout" },
+  { row: ["solaris7-9731", "Fiery Rose", "GZT-FRR-3D", 25, "Fang", ["new-1591"], 1], ref: { unitType: "bm", id: 2185, name: "Fiery Rose GZT-FRR-3D", designer: "Fang" }, by: "layout" },
+  { row: ["solaris7-2416", "Night Hawk", "NTK-2Q", 35, "Dark Vampire", [], 1], ref: { unitType: "bm", id: 505, name: "Night Hawk NTK-2Q", designer: "Catalyst Game Labs" }, by: "layout" },
+  { row: ["solaris7-bay-francisca", "Francisca", "FRC-5A", 35, "Snowjeepney", [], 1], ref: { unitType: "bm", id: 5308, name: "Francisca FRC-5A", designer: "Snowjeepney" }, by: "layout" },
+  { row: ["solaris7-bay-marshall-msh-2l", "Marshall", "MSH-2L", 55, "Snowjeepney", [], 1], ref: { unitType: "bm", id: 6973, name: "Marshall MSH-2L", designer: "Snowjeepney" }, by: "layout" },
+  { row: ["solaris7-2896", "Devastator", "IIC", 100, "Lars", ["new-348"], 1], ref: { unitType: "bm", id: 2284, name: "Devastator IIC", designer: "Lars" }, by: "name" },
+  { row: ["solaris7-9809", "Atlas", "AS7-U", 100, "Thunder", ["new-53"], 1], ref: { unitType: "bm", id: 55656, name: "Atlas AS7-U", designer: "Thunder" }, by: "name" },
+  { row: ["solaris7-3052", "Battle Mallet", "BMT-17", 40, "Thunder", ["new-53"], 1], ref: { unitType: "bm", id: 55655, name: "Battle Mallet BMT-17", designer: "Thunder" }, by: "name" },
+  { row: ["solaris7-18563", "Hwacha", "HCH-8IPD", 75, "Thunder", ["new-53"], 1], ref: { unitType: "bm", id: 40086, name: "Hwacha HCH-8IPD", designer: "Thunder" }, by: "name" },
+  { row: ["solaris7-18844", "Light Bringer", "LB-X-IPD", 100, "Thunder", ["new-53"], 1], ref: { unitType: "bm", id: 39454, name: "Light Bringer LB-X-IPD", designer: "Thunder" }, by: "name" },
+  { row: ["solaris7-vehicle-257", "Bolo", "Prime", 50, "Thunder", ["new-53", "old-1335"], 1], ref: { unitType: "cv", id: 884, name: "Bolo Prime", designer: "Thunder" }, by: "name" },
+  { row: ["solaris7-vehicle-1732", "Stooge Pigeon", "STP-30", 13, "Thunder", ["new-53"], 1], ref: { unitType: "cv", id: 3529, name: "Stooge Pigeon STP-30", designer: "Thunder" }, by: "name" },
+  { row: ["solaris7-vehicle-1599", "Ankt", "", 30, "Thunder", ["new-58"], 1], ref: { unitType: "cv", id: 3362, name: "Ankt", designer: "Thunder" }, by: "name" },
+];
+
 export const mordelPage = (ref: MordelRef): string => `https://www.mordel.net/tro.php?a=vt&ut=${ref.unitType}&id=${String(ref.id)}`;
+
+/** Our import page with a Mordel unit filled in. */
+export const mordelRefImport = (ref: MordelRef): string => `/battletech/classic/import?${new URLSearchParams({ ...(ref.unitType === "cv" ? { type: "vehicle" } : {}), ref: `${ref.unitType} ${String(ref.id)}` }).toString()}`;

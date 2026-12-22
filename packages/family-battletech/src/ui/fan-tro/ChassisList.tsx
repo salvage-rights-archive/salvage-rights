@@ -44,9 +44,14 @@ function ChassisRow({ group, words }: { group: ChassisGroup<FanUnit>; words: rea
         />
       )}
       <p className="ft-links">
-        <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Open`} to={unit.editor}>
-          Open
+        <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: ${unit.mordel === undefined ? "Open" : "Import from Mordel"}`} to={unit.editor}>
+          {unit.mordel === undefined ? "Open" : "Import from Mordel"}
         </Link>
+        {unit.mordel !== undefined && (
+          <a className="bt-button bt-button--secondary" aria-label={`${unit.name}: Mordel page`} href={unit.mordel} target="_blank" rel="noreferrer">
+            Mordel page
+          </a>
+        )}
         {unit.sheet !== undefined && (
           <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Record sheet`} to={unit.sheet}>
             Record sheet

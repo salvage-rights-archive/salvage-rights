@@ -79,7 +79,7 @@ export const NUTS_AND_BOLTS = "Nuts and Bolts catalog";
 export const SOLARIS7_BAYS: readonly Solaris7BayRow[] = [
   { author: "LoneWolf", digest: "bay/lonewolf", works: 105, built: 11, stories: 1, kinds: [["BattleMech", 59], ["Vehicle", 19], ["Rules", 12]], state: "some" },
   { author: "Snowjeepney", digest: "bay/snowjeepney", works: 37, built: 32, stories: 2, kinds: [["BattleMech", 35], ["Faction", 4], ["Alternate universe", 2]], state: "some" },
-  { author: "Thunder", digest: "bay/thunder", works: 25, built: 3, stories: 2, kinds: [["BattleMech", 10], ["Fiction", 3], ["Rules", 3]], state: "some" },
+  { author: "Thunder", digest: "bay/thunder", works: 25, built: 6, stories: 2, kinds: [["BattleMech", 10], ["Fiction", 3], ["Rules", 3]], state: "some" },
   { author: "Prince", digest: "bay/prince", works: 22, built: 15, kinds: [["BattleMech", 16], ["Equipment", 4], ["Faction", 2]], state: "some" },
   { author: "Luxan", digest: "bay/luxan", works: 13, built: 5, kinds: [["BattleMech", 7], ["Vehicle", 4], ["Battle Armor / Infantry", 1]], state: "some" },
   { author: "Captain", digest: "bay/captain", works: 10, built: 0, stories: 1, kinds: [["BattleMech", 5], ["Rules", 3], ["Equipment", 2]], state: "none" },
@@ -99,7 +99,7 @@ export const SOLARIS7_BAYS: readonly Solaris7BayRow[] = [
   { author: "Lycaon", digest: "bay/lycaon", works: 4, built: 3, kinds: [["BattleMech", 4], ["Contest", 3], ["Alternate universe", 1]], state: "some" },
   { author: "Fabrizo", digest: "bay/fabrizo", works: 3, built: 0, kinds: [["BattleMech", 2], ["Archive", 1], ["Contest", 1]], state: "none" },
   { author: "OdMagnus", digest: "bay/odmagnus", works: 3, built: 1, kinds: [["BattleMech", 3], ["Contest", 3]], state: "some" },
-  { author: "Original_Lucho", digest: "bay/original-lucho", works: 3, built: 0, kinds: [["BattleMech", 3]], state: "none" },
+  { author: "Original_Lucho", digest: "bay/original-lucho", works: 3, built: 2, kinds: [["BattleMech", 3]], state: "some" },
   { author: "Gauntlet", digest: "bay/gauntlet", works: 2, built: 0, kinds: [["BattleMech", 2], ["Contest", 2]], state: "none" },
   { author: "Headhunter", digest: "bay/headhunter", works: 2, built: 0, kinds: [["BattleMech", 1], ["Fiction", 1], ["FrankenMech", 1]], state: "none" },
   { author: "Ironraven", digest: "bay/ironraven", works: 2, built: 2, kinds: [["BattleMech", 2], ["Contest", 2]], state: "all" },
