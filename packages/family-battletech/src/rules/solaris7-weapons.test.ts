@@ -96,9 +96,9 @@ describe("the Custom Weaponry rows", () => {
       new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => (["mech", "vehicle", "protomech", "ship"] as const).flatMap((unit) => catalog.offered("master-rules-revised", { techBase, year: 3075, unit, level }).map((row) => row.id))));
     const fan = mr("fan-made");
     const top = mr("unlimited");
-    expect(UNLIMITED.filter((row) => row.kind !== "ammunition").length).toBe(30);
+    expect(UNLIMITED.filter((row) => row.kind !== "ammunition").length).toBe(43);
     expect(UNLIMITED.filter((row) => fan.has(row.id)).map((row) => row.id)).toEqual([]);
-    expect(UNLIMITED.filter((row) => !top.has(row.id) && !(row.units?.includes("protomech") ?? false) && !(row.units?.includes("ship") ?? false)).map((row) => row.id)).toEqual([]);
+    expect(UNLIMITED.filter((row) => !top.has(row.id) && !(row.units?.includes("protomech") ?? false) && !(row.units?.includes("ship") ?? false) && !(row.units?.includes("aero") ?? false)).map((row) => row.id)).toEqual([]);
     const why = new Map(pages.filter((page) => page.status.level === "unlimited").map((page) => [page.status.row, page.status.why]));
     expect(UNLIMITED.filter((row) => row.kind !== "ammunition" && why.get(row.id) === undefined).map((row) => row.id)).toEqual([]);
     expect(catalog.byId("elf-cannon-is")).toMatchObject({ damage: "16-C", bayClass: "Capital PPC", units: ["ship"] });
@@ -173,7 +173,7 @@ describe("the Custom Weaponry in the picker", () => {
     expect(ROWS.filter((row) => groupOf(row).id === "other").map((row) => row.id)).toEqual([]);
     expect(groupOf({ id: "elf-cannon-is", kind: "weapon" }).id).toBe("capital");
     // The odd rounds go with the machine guns and flamers; the launchers' and guns' rounds go with theirs.
-    expect(ROWS.filter((row) => groupOf(row).id === "ammo-other").map((row) => row.id).sort()).toEqual(["ammo-ecm-cloud-launcher-is", "ammo-plasma-ejector-is", "ammo-rail-machine-gun-is", "ammo-daisy-cutter-is", "ammo-mine-driver-is", "ammo-boom-mines-is", "ammo-event-horizon-cannon-is", "ammo-bbi-heavy-toaster-is", "ammo-fusion-torch-clan"].sort());
+    expect(ROWS.filter((row) => groupOf(row).id === "ammo-other").map((row) => row.id).sort()).toEqual(["ammo-ecm-cloud-launcher-is", "ammo-plasma-ejector-is", "ammo-rail-machine-gun-is", "ammo-daisy-cutter-is", "ammo-mine-driver-is", "ammo-boom-mines-is", "ammo-event-horizon-cannon-is", "ammo-medium-naval-ion-cannon-is", "ammo-pdlm-is", "ammo-bbi-heavy-toaster-is", "ammo-fusion-torch-clan"].sort());
     expect([groupOf({ id: "sniper-rifle-is", kind: "weapon" }).id, groupOf({ id: "ammo-sniper-rifle-is", kind: "ammunition" }).id, groupOf({ id: "sniper-is", kind: "weapon" }).id]).toEqual(["ballistic", "ammo-ballistic", "artillery"]);
   });
 });
@@ -186,7 +186,7 @@ describe("the Custom Weaponry in Alpha Strike", () => {
       const ours = FAN_AS_WEAPON_TABLE.find((row) => row.tech === entry?.tech && row.name === entry.name);
       expect([weapon.id, ours?.cite.book ?? (noCard.has(weapon.id) ? "none, said why" : "missing")]).toEqual([weapon.id, noCard.has(weapon.id) ? "none, said why" : SOLARIS7_WEAPONS_BOOK]);
     }
-    expect(SOLARIS7_AS_ROW_OF.length).toBe(89);
+    expect(SOLARIS7_AS_ROW_OF.length).toBe(91);
   });
 
   it("converts a Light LRM 20 as the book's LRM 20 converts, and a Gigas AC/5 at three rounds", () => {
@@ -205,8 +205,9 @@ describe("the list of saved pages", () => {
     expect(built.filter((page) => catalog.byId(page.status.row ?? "") === undefined).map((page) => page.id)).toEqual([]);
     // One page repeats another (the beam saber, posted twice): both name the one row.
     // One page repeats another (one row for two pages) and one page has a balanced version of ours as well (two rows for one page).
-    // Five pages are munitions: special ammunition for a launcher family, with no weapon row of their own.
-    expect(GEAR.length + SOLARIS7_MUNITIONS.length).toBe(SOLARIS7_WEAPON_BUILT);
+    // Five pages are munitions (special ammunition for a launcher family, no weapon row of their own); three repeat another page and share its row
+    // (752, 1265, 1548); one has a balanced version of ours as a second row (1126).
+    expect(GEAR.length + SOLARIS7_MUNITIONS.length).toBe(SOLARIS7_WEAPON_BUILT - 3 + 1);
     expect(SOLARIS7_MUNITIONS.length).toBe(5);
     expect(catalog.byId("horizon-laser-is")?.rulesLevel).toBe("fan-made");
     expect(catalog.byId("artillery-laser-is")?.rulesLevel).toBe("unlimited");

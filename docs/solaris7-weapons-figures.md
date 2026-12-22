@@ -14,11 +14,12 @@ The data lives in `packages/family-battletech/src/data/solaris7-weapons.ts` (the
 
 | State | Pages | What it means |
 | --- | --- | --- |
-| Built | 118 | At Fan-made: weapons, munitions, physical weapons and items for 'Mechs, ProtoMechs, vehicles, ships and fighters. One page repeats another and shares its row |
-| Built at Unlimited | 30 | Jokes and unbalanced weapons (99,999 damage, WarShip guns far off the official ones), at our highest level. One also has a balanced version of ours at Fan-made |
+| Built | 126 | At Fan-made: weapons, munitions, physical weapons and items for 'Mechs, ProtoMechs, vehicles, ships and fighters. One page repeats another and shares its row |
+| Built at Unlimited | 45 | Jokes and unbalanced weapons (99,999 damage, WarShip guns far off the official ones), at our highest level. One also has a balanced version of ours at Fan-made |
 | Built as a rule | 2 | Two ProtoMech pages that are construction rules, in the ProtoMech editor at Fan-made (section 11) |
-| Still to build | 65 | Personal weapons (23), naval pages (34), a battle armor torpedo, and 'Mech and ProtoMech pages that wait for something the app lacks (section 12) |
-| Official gear under a maker's name | 5 | BBI BattleGrade (standard armor), WF Special Blend (ferro-fibrous), WF MechRoids (triple-strength myomer), the GoldenTriangle v3.4 (variable-range targeting) and the BBI BattleAxe (a hatchet, at -1 to hit) |
+| Still to build | 39 | Personal weapons (23), a battle armor torpedo, and pages that wait for something the app lacks (sections 12 and 13) |
+| Official gear under a maker's name | 6 | BBI BattleGrade (standard armor), WF Special Blend (ferro-fibrous), WF MechRoids (triple-strength myomer), the GoldenTriangle v3.4 (variable-range targeting) the BBI BattleAxe (a hatchet, at -1 to hit) and the Wing Fu Omega ER PPC (a Clan ER PPC for ships) |
+| Nothing to build from | 2 | The NPDC family page (its sizes are built from their own pages) and the Sea Wizz ("extremely high" damage, no figure) |
 | Lost | 21 | The saved copy keeps only the reviews, not the weapon |
 
 Built rows are `rulesLevel: "fan-made"`: offered at Fan-made in every edition whose ladder has that level (owner
@@ -244,3 +245,34 @@ for a ton) and the Wing Fu Cockpit Cooler (a six-pack cooler, no effect in play)
 - HE grenade rounds: the vehicular grenade launcher is not in the catalog yet.
 - The 'Mech main gun: it needs a new 'Mech location.
 - The Annihilator autocannon: the board needs a cluster rule for guns.
+
+## 13. Naval pages (batch 8)
+
+23 naval pages were built. Two more repeat an earlier page, and one is official gear under a maker's name.
+
+**Capital weapons** use the per-point Battle Value and price of section 7.
+- At Fan-made: the Heavy Rapid-Fire Pulse N-PPC (20 capital, 3,500 tons) and the David Antiship Ion Cannon (24 capital,
+  15,000 tons, halved for its two-turn charge), both near the official Heavy N-PPC's weight for their punch. Also the
+  Leviathan Capital Missile, a guided Killer Whale with three more attacks.
+- At Unlimited: the Naval Rail Gun (its 800 read as standard damage, 80 capital), the three NPDC sizes (Battle Value
+  and price count 12 hits, the 20 column's average) and the Yamato Cannon (100 capital, a third for one shot in three
+  turns).
+
+**Ship gear at Fan-made:** the Fire Blossom packs (one-use anti-fighter grenades), the Proximity Detonated Limpet Mine,
+the Naval C3 Computer (1 ton for every 100 tons of weapons, chosen) and the Assault Boarding Hatch.
+
+**At Unlimited:**
+- The Crusader Sphere (a WarShip Long Tom, 20 mapsheets).
+- The A.D.W., which does 500 damage.
+- The Medium Naval Ion Cannon (7,500 damage for 20 tons).
+- The Capweapon Aimer (-6 to hit for 1.5 tons).
+- The Paveway smart bomb, for fighters.
+- Three filed under naval but 'Mech-sized: the Lightning Blaster, the Heavily Focused Multiple Laser Array and the
+  Tri-Nova Bomb.
+
+**Waiting (still to build):**
+- The Quantum Jump Engine and the Bopper Drive: the app builds no ship drives as equipment.
+- The Overheater: it is a space station, so it waits for the units.
+- The naval autocannon shells (Splitter, Nicwiss) and the K-F Leech Mine: the catalog has no capital or Thunderbolt
+  munitions.
+- The Naval Gauss tractor beam: it needs a link to the rifle it reworks.
