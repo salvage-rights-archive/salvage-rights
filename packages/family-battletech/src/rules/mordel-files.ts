@@ -377,7 +377,7 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   const industrial = industrialStructure || /industrial/i.test(cockpit ?? "");
   const cockpitRead = industrialStructure && /^standard$/i.test(cockpit ?? "Standard") ? "Industrial AFC" : cockpit;
   // A Primitive 'Mech is known by its cockpit, which no other kind may have (IO:AE p.117). Its engine line holds the engine as built, a fifth above the rating of its speed.
-  const primitive = !mixed && unitTech !== "Clan" && /^primitive/i.test(cockpit ?? "");
+  const primitive = unitTech !== "Clan" && /^primitive/i.test(cockpit ?? "");
   const walkSaid = Number(/^\s*(\d+)/.exec(key("walk mp") ?? "")?.[1] ?? Number.NaN);
   const speed = primitive ? primitiveSpeedRating(Number(engine[1]), tons, Number.isFinite(walkSaid) ? walkSaid : undefined, industrial ? "primitive-industrialmech" : "primitive-mech") : undefined;
   if (speed && !speed.agrees) notes.push(`The file gives this Primitive 'Mech an engine rated ${engine[1] ?? ""}, but its walking speed of ${String(walkSaid)} needs one built as a ${String(speed.raised)}; the speed is kept.`);
@@ -392,7 +392,7 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
       designer,
       tons,
       year: Number.isFinite(year) ? year : null,
-      tech_base: mixed ? "Mixed" : primitive ? "Primitive" : (unitTech ?? null),
+      tech_base: primitive ? "Primitive" : mixed ? "Mixed" : (unitTech ?? null),
       mixed_tech: mixed,
       // MegaMek writes "Biped OmniMek" now, "Biped Omnimech" before, and "Biped FrankenMek" for a FrankenMech (read below).
       configuration: lamKind && /^lam\b/i.test(key("config") ?? "") ? `Land-Air (${lamKind})` : (key("config") ?? "").replace(/\s*(?:omni|franken)\s*me(?:c?h|k)\s*$/i, "").trim(),

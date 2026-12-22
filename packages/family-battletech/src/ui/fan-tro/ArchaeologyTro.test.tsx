@@ -38,7 +38,7 @@ describe("The Archaeology-TRO", () => {
       "/battletech/fan-tros/archaeology/site?id=pryderock",
       "/battletech/fan-tros/archaeology/solaris7",
     ]);
-    expect(within(card).getByRole("link", { name: /Solaris7.*49 author bays · 443 works/ })).toBeTruthy();
+    expect(within(card).getByRole("link", { name: /Solaris7.*\d+ authors · built so far: \d+ of \d+ works, [\d,]+ of [\d,]+ armory designs, \d+ more designs, \d+ of \d+ weapons/ })).toBeTruthy();
     expect(within(card).queryByText("Ultra PPC")).toBeNull();
     expect(within(card).queryByText("Snowjeepney")).toBeNull();
   });
@@ -191,8 +191,12 @@ describe("The Archaeology-TRO", () => {
       const counts = new Map<string, number>();
       for (const kind of bay.works.flatMap((work) => work.kinds)) counts.set(kind, (counts.get(kind) ?? 0) + 1);
       const kinds = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 3);
-      expect(row).toEqual({ author: bay.author, digest: row.digest, works: bay.works.length, kinds, state: familyState(bay.works.map((work) => wiringState(workWiring(work)))) });
-      expect(bayMeta(row)).toMatch(/^\d+ works? · /);
+      const stories = bay.works.filter((work) => work.story === true).length;
+      const built = bay.works.filter((work) => (work.builtIn ?? []).length > 0).length;
+      // A story is never marked built, and a built work says what it is built as.
+      for (const work of bay.works) expect([work.id, work.story === true && work.builtIn !== undefined, (work.builtIn === undefined) === (work.built === undefined)]).toEqual([work.id, false, true]);
+      expect(row).toEqual({ author: bay.author, digest: row.digest, works: bay.works.length, built, ...(stories === 0 ? {} : { stories }), kinds, state: familyState(bay.works.map((work) => wiringState(workWiring(work)))) });
+      expect(bayMeta(row)).toMatch(/^\d+ works?, (none built yet|\d+ built|all built|built|a story|all stories) · /);
     }
   });
 
@@ -257,7 +261,7 @@ describe("The Archaeology-TRO", () => {
     // Pleiades' battle armor and three of its 'Mechs have no Alpha Strike card; the team's units all do.
     expect(within(screen.getByRole("button", { name: /^Pleiades Mechworks/ })).getByRole("img", { name: SOME })).toBeTruthy();
     expect(within(screen.getByRole("button", { name: /^Salvage Rights Archive Team/ })).getByRole("img", { name: ALL })).toBeTruthy();
-    expect(within(screen.getByRole("list", { name: "What the marks mean" })).getAllByRole("listitem")).toHaveLength(3);
+    expect(within(screen.getByRole("list", { name: "What the marks mean" })).getAllByRole("listitem")).toHaveLength(4);
     cleanup();
     await opened(ArchaeologySitePage, "/?id=sampson");
     expect(screen.queryAllByRole("img", { name: SOME })).toHaveLength(0);

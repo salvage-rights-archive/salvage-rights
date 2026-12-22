@@ -24,7 +24,7 @@ export const armoryTypes = (row: ArmoryRow): [ArmoryType, number][] =>
   ARMORY_TYPES.flatMap((type, i): [ArmoryType, number][] => ((row[5][i] ?? 0) > 0 ? [[type, row[5][i] ?? 0]] : [])).sort((a, b) => b[1] - a[1]);
 
 /** How many of the list's designs are in each game, and how many more are built that the saved list does not have. */
-const armoryBuilt = (row: ArmoryRow) => SOLARIS7_BUILT[row[0]] ?? ([0, 0, 0] as const);
+export const armoryBuilt = (row: ArmoryRow) => SOLARIS7_BUILT[row[0]] ?? ([0, 0, 0] as const);
 const GROUND = new Set([...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS].flatMap((row) => row[5]));
 const AEROSPACE = new Set(SOLARIS7_FIGHTERS.flatMap((row) => row[5]));
 /** The game or games an armory's designs are built in: fighters and ships in AeroTech, the rest in Classic. */
@@ -49,9 +49,12 @@ export const armoryWords = (row: ArmoryRow): string => {
   return `${builtIn(row[0])}: ${String(classic)} of ${total}. Alpha Strike: ${String(alphaStrike)} of ${total}.${more}`;
 };
 
+/** "none built yet", "12 built", "all built": how many of a list are in our games. */
+export const builtWords = (built: number, of: number): string => (built === 0 ? "none built yet" : built >= of ? (of === 1 ? "built" : "all built") : `${built.toLocaleString("en-US")} built`);
+
 export const armoryMeta = (row: ArmoryRow): string => {
   const count = armoryCount(row);
-  return `${String(count)} ${count === 1 ? "design" : "designs"} · ${armoryTypes(row).slice(0, 3).map(([type, n]) => `${type} ${String(n)}`).join(" · ")}`;
+  return `${String(count)} ${count === 1 ? "design" : "designs"}, ${builtWords(armoryBuilt(row)[0], count)} · ${armoryTypes(row).slice(0, 3).map(([type, n]) => `${type} ${String(n)}`).join(" · ")}`;
 };
 
 /** Names compared ignoring case, spaces and punctuation. */
@@ -65,11 +68,11 @@ export const armoryBay = (row: ArmoryRow): string | undefined => {
 
 export function armoryTotals(rows: readonly ArmoryRow[] = SOLARIS7_ARMORIES) {
   const byType = ARMORY_TYPES.map((type, i) => [type, rows.reduce((sum, row) => sum + (row[5][i] ?? 0), 0)] as const).filter(([, n]) => n > 0);
-  return { armories: rows.length, designs: byType.reduce((sum, [, n]) => sum + n, 0), byType: [...byType].sort((a, b) => b[1] - a[1]) };
+  return { armories: rows.length, built: rows.reduce((sum, row) => sum + armoryBuilt(row)[0], 0), designs: byType.reduce((sum, [, n]) => sum + n, 0), byType: [...byType].sort((a, b) => b[1] - a[1]) };
 }
 
 export const ARMORY_BLURB =
   "These are the lists of designs players kept in their own armories on the old site. Some are variants of official units. The 'Mechs, vehicles, fighters, ships, battle armor and ProtoMechs whose archived page or builder file tells the whole design, and weigh what they should, are built: an armory's page lists them.";
 
 export const armoryTotalLine = (totals: ReturnType<typeof armoryTotals>): string =>
-  `${String(totals.armories)} armories. ${totals.designs.toLocaleString("en-US")} designs: ${totals.byType.map(([type, n]) => `${type} ${n.toLocaleString("en-US")}`).join(", ")}.`;
+  `${String(totals.armories)} armories. ${totals.built.toLocaleString("en-US")} of their ${totals.designs.toLocaleString("en-US")} designs are built so far. All the designs by type: ${totals.byType.map(([type, n]) => `${type} ${n.toLocaleString("en-US")}`).join(", ")}.`;

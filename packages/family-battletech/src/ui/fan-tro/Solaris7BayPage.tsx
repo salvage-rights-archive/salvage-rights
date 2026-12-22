@@ -8,9 +8,11 @@ import { SOLARIS7_HOME, bayByAuthor, bayMeta } from "./archaeology";
 import { CommandList, Solaris7WorkEntry } from "./ArchaeologyEntries";
 import { OwnersNote } from "./OwnersNote";
 import { BayEmblem } from "./ArchaeologyTiles";
-import { groupByChassis } from "./chassis-groups";
+import ChassisList from "./ChassisList";
+import { countText, groupByChassis } from "./chassis-groups";
+import { groupFanUnits, looseUnits } from "./fan-units";
 import Solaris7ArmorySection from "./Solaris7ArmorySection";
-import { authorByName, authorMeta, authorState } from "./solaris7-authors";
+import { UNNAMED_DESIGNER, authorByName, authorMeta, authorState } from "./solaris7-authors";
 import type { Solaris7Author } from "./solaris7-authors";
 import { SourceKey, SourceMark } from "./SourceMark";
 import { StateMark } from "./WiringMark";
@@ -89,6 +91,23 @@ function Armories({ author }: { author: Solaris7Author }) {
   );
 }
 
+/** The author's designs built from pages of the old site that name no armory we have. */
+function LooseDesigns({ author }: { author: Solaris7Author }) {
+  const groups = groupFanUnits(looseUnits(author.name));
+  return (
+    <section aria-labelledby="ft-author-loose">
+      <div className="ft-headed">
+        <h2 id="ft-author-loose">Designs from no saved armory</h2>
+        <SourceMark source="old-armory" />
+      </div>
+      <p>
+        {`${countText(groups)}, built from saved pages and builder files of the old site that ${author.name === UNNAMED_DESIGNER ? "name neither a designer nor" : "do not name"} an armory we have. A link opens a preview: nothing is saved until you press Save. None of these is OFFICIAL.`}
+      </p>
+      <ChassisList groups={groups} noun="chassis" />
+    </section>
+  );
+}
+
 export default function Solaris7BayPage() {
   const [params] = useSearchParams();
   const name = params.get("author");
@@ -111,7 +130,7 @@ export default function Solaris7BayPage() {
   }
   const title = author?.name ?? row?.author ?? "";
   const state = author !== undefined ? authorState(author) : (row?.state ?? "none");
-  const both = row !== undefined && (author?.armories.length ?? 0) > 0;
+  const both = row !== undefined && author !== undefined && (author.armories.length > 0 || author.loose.length > 0);
   return (
     <div className="sr-page ft-page">
       {back}
@@ -128,6 +147,7 @@ export default function Solaris7BayPage() {
       {both && <SourceKey />}
       {row !== undefined && <Bay row={row} />}
       {author !== undefined && author.armories.length > 0 && <Armories author={author} />}
+      {author !== undefined && author.loose.length > 0 && <LooseDesigns author={author} />}
       <OwnersNote />
     </div>
   );

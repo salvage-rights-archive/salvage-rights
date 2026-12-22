@@ -7,14 +7,15 @@ import { armoryDigest } from "../../data/solaris7-armory-designs";
 import type { ArmoryDigest } from "../../data/solaris7-armory-designs";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
-import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
+import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import { ARMORIES_HOME, armoriesState, armoryArchive, armoryBay, armoryCount, armoryHref, armoryName, armoryState, armoryTotalLine, armoryTotals, armoryTypes, armoryWords } from "./armories";
 import { SOLARIS7_HOME } from "./archaeology";
 import Solaris7ArmoriesPage from "./Solaris7ArmoriesPage";
 import Solaris7ArmoryPage from "./Solaris7ArmoryPage";
 import Solaris7BayPage from "./Solaris7BayPage";
 import Solaris7Page from "./Solaris7Page";
-import { AUTHOR_KINDS, SOLARIS7_AUTHORS, armoryAnchor, armoryAuthorHref, authorHref, authorKinds, authorOfArmory } from "./solaris7-authors";
+import { FAN_UNITS, SOLARIS7_MAKER, looseUnits } from "./fan-units";
+import { AUTHOR_KINDS, SOLARIS7_AUTHORS, SOLARIS7_LOOSE_COUNT, UNNAMED_DESIGNER, armoryAnchor, armoryAuthorHref, authorByName, authorDesignsBuilt, authorHref, authorKinds, authorMeta, authorOfArmory, authorState, solaris7State } from "./solaris7-authors";
 
 afterEach(cleanup);
 
@@ -41,6 +42,54 @@ const sectionOf = (key: string): HTMLElement => {
 };
 
 const BUILT_UNITS = [...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS];
+
+describe("What the Solaris7 tiles say is built", () => {
+  const OMNI = new Map(SOLARIS7_OMNIS.flatMap((row) => row[2].map((id) => [id, row[0]] as const)));
+
+  it("counts every built design once: in an armory, in a bay, or with its designer", () => {
+    const loose = new Set(BUILT_UNITS.filter((row) => row[5].length === 0 && !row[0].startsWith("solaris7-bay-")).map((row) => OMNI.get(row[0]) ?? row[0]));
+    expect(SOLARIS7_LOOSE_COUNT).toBe(loose.size);
+    expect(loose.size).toBeGreaterThan(0);
+    // Every built unit's "about" link opens the page of somebody who is listed.
+    const missing = FAN_UNITS.filter((unit) => unit.maker === SOLARIS7_MAKER).filter((unit) => authorByName(new URLSearchParams(unit.about.split("?")[1]?.split("#")[0]).get("author")) === undefined);
+    expect(missing.map((unit) => unit.id)).toEqual([]);
+  });
+
+  it("gives an author line the built counts of the bay, the armories and the designs of neither", () => {
+    const line = (name: string) => authorMeta(authorByName(name)!);
+    expect(line("LoneWolf")).toBe("New site: 105 works, 11 built");
+    expect(line("Teufelhund")).toBe("New site: 1 work, a story");
+    expect(line("Captain")).toBe("New site: 10 works, none built yet");
+    expect(line("master arminas")).toMatch(/^Old armory: \d+ designs built$/);
+    expect(line("Lycaon")).toMatch(/^New site: 4 works, 3 built · \d+ more designs built$/);
+    const all = SOLARIS7_AUTHORS.find((author) => author.bay !== undefined && author.armories.length > 0 && author.loose.length > 0)!;
+    expect(authorMeta(all)).toMatch(/^New site: .* · Old armory: .*(built|none built yet) · \d+ more designs? built$/);
+    for (const author of SOLARIS7_AUTHORS) {
+      const built = (author.bay?.built ?? 0) + authorDesignsBuilt(author) + author.loose.length;
+      // Orange means nothing is built; a list may still have a built design the saved copy does not name.
+      if (built > 0) expect([author.name, authorState(author)]).not.toEqual([author.name, "none"]);
+      if (authorState(author) === "none") expect([author.name, built]).toEqual([author.name, 0]);
+    }
+  });
+
+  it("lists a designer's built designs on their page, and those with no name on a page of their own", () => {
+    site(authorHref("master arminas"));
+    const part = screen.getByRole("region", { name: "Designs from no saved armory" });
+    expect(within(part).getAllByRole("link").length).toBeGreaterThan(0);
+    cleanup();
+    site(SOLARIS7_HOME);
+    expect(screen.getByRole("link", { name: new RegExp(`^${UNNAMED_DESIGNER}`) }).getAttribute("href")).toBe(authorHref(UNNAMED_DESIGNER));
+    cleanup();
+    site(authorHref(UNNAMED_DESIGNER));
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(UNNAMED_DESIGNER);
+    expect(looseUnits(UNNAMED_DESIGNER).length).toBeGreaterThan(0);
+  });
+
+  it("marks the whole site by all of it, not by its bays alone", () => {
+    expect(solaris7State()).toBe("some");
+    expect(armoryTotals().built).toBe(Object.values(SOLARIS7_BUILT).reduce((sum, [classic]) => sum + classic, 0));
+  });
+});
 
 describe("The armories of the old Solaris7 site", () => {
   it("has unique keys, sorted by designs then name, with counts that add up and no e-mail address", () => {

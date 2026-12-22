@@ -20,7 +20,7 @@ import { mountableOn } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, partLevel } from "./levels";
 import { SUPERHEAVY } from "../data/chassis";
-import { industrialRulesOf, mechTypeOf, isRetroTech, primitiveRulesOf, requiredCockpit, superheavyOf } from "./mech";
+import { industrialRulesOf, mechTypeOf, clanTooAdvanced, isRetroTech, primitiveBaseAllowed, primitiveRulesOf, requiredCockpit, superheavyOf } from "./mech";
 import type { MechRecord } from "./mech";
 import { mechOmni } from "./omni";
 import { datesText, eraOfRecord, eraOfYear, erasOfYear, partPrototype, partSpans, phaseIn, rowPhase, superheavyPhase, windowOf } from "./time";
@@ -177,7 +177,8 @@ export function equipmentBarredFor(row: EquipmentRow, record: Subject): boolean 
   if (stem === "wheels" && record.configuration !== "quadvee") return true;
   if (record.tons !== undefined && superheavyOf({ tons: record.tons }) && SUPERHEAVY.barred.some((b) => b.stems.includes(stem))) return true;
   const primitive = primitiveRulesOf(record);
-  if (!primitive || isRetroTech(record)) return false;
+  if (!primitive) return false;
+  if (isRetroTech(record)) return clanTooAdvanced(record, row);
   const first = row.availability.length === 0 ? undefined : Math.min(...row.availability.map((s) => s.from));
   return primitive.barredStems.includes(stem) || (first !== undefined && first > primitive.equipmentUntil);
 }
@@ -395,7 +396,8 @@ export function typeAvailable(id: MechType, record: Subject, everything = false)
   const ruleset = rulesetOf(record.editionId);
   if (!buildsUnitType(record.editionId, id) && !listsOpen(ruleset, record.rulesLevel)) return false;
   if (!levelAsked(record, row.rulesLevel)) return false;
-  if (row.industrial && !row.industrial.techBases.some((base) => base === record.techBase)) return false;
+  const asType = { ...record, unitType: row.id };
+  if (row.primitive ? !primitiveBaseAllowed(asType) : row.industrial && !row.industrial.techBases.some((base) => base === record.techBase)) return false;
   return lifted(record, everything) || fitsTime(typeFit(row, record), record, row.rulesLevel);
 }
 

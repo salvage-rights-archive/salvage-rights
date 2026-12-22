@@ -384,6 +384,19 @@ export function engineRatingOf(record: Pick<MechRecord, "unitType" | "chassis">)
 /** Whether a Primitive 'Mech is RetroTech: one built after the last true Primitives, which takes weapons, equipment and jump jets of any era on the same frame (IO:AE p.116). */
 export const isRetroTech = (record: Pick<MechRecord, "unitType"> & { year: number | null }): boolean => record.year !== null && record.year > (primitiveRulesOf(record)?.retroAfter ?? Infinity);
 
+/** Whether a Primitive 'Mech may be of this tech base: Inner Sphere, or Mixed for RetroTech with Clan weapons, built after 2850 (IO:AE p.116). */
+export function primitiveBaseAllowed(record: Pick<MechRecord, "unitType" | "techBase"> & { year: number | null }): boolean {
+  const rules = primitiveRulesOf(record);
+  if (!rules || rules.techBases.some((base) => base === record.techBase)) return true;
+  return record.techBase === "mixed" && record.year !== null && record.year > rules.clanWeapons.after;
+}
+
+/** Whether a RetroTech 'Mech is too primitive for a piece of Clan equipment: any but a weapon, its ammunition, or a weapon's accessory. */
+export const clanTooAdvanced = (record: Pick<MechRecord, "unitType">, row: { id: string; kind: string; techBase?: string }): boolean => {
+  const rules = primitiveRulesOf(record);
+  return rules !== undefined && row.techBase === "clan" && row.kind !== "weapon" && row.kind !== "ammunition" && !rules.clanWeapons.accessories.includes(row.id.replace(/-clan$/, ""));
+};
+
 /** The rating a Primitive 'Mech's speed asks for, from the raised one a MegaMek file keeps (its engine line holds the engine as built, 1.2 times over): the speed the file gives says it, else
  * the walking speed whose raised rating is the file's. `agrees` is false where the file's engine is neither the raised rating nor the plain one. */
 export function primitiveSpeedRating(built: number, tons: number, walk: number | undefined, unitType: MechRecord["unitType"]): { rating: number; raised: number; agrees: boolean } | undefined {

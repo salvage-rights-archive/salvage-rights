@@ -11,15 +11,20 @@ export interface GameWiring {
   readonly wired: boolean;
 }
 export type Wiring = readonly GameWiring[];
-export type WiringState = "all" | "some" | "none";
+/** "story": nothing in it is for a game (a thread that is a story or background), so it neither counts as built nor as missing. */
+export type WiringState = "all" | "some" | "none" | "story";
 
 export const wiringState = (wiring: Wiring): WiringState => {
   const wired = wiring.filter((one) => one.wired).length;
+  if (wiring.length === 0) return "story";
   return wired === 0 ? "none" : wired === wiring.length ? "all" : "some";
 };
-/** A family's state from its entries': all only when every one is, none only when every one is. */
-export const familyState = (states: readonly WiringState[]): WiringState =>
-  states.length > 0 && states.every((one) => one === "all") ? "all" : states.every((one) => one === "none") ? "none" : "some";
+/** A family's state from its entries': all only when every one is, none only when every one is. Stories are left out of it, unless there is nothing else. */
+export function familyState(entries: readonly WiringState[]): WiringState {
+  const states = entries.filter((one) => one !== "story");
+  if (states.length === 0) return entries.length === 0 ? "none" : "story";
+  return states.every((one) => one === "all") ? "all" : states.every((one) => one === "none") ? "none" : "some";
+}
 
 const AS_WEAPONS: readonly string[] = FAN_WEAPON_ROW_OF.map((one) => one.id);
 /** The fan-made catalog items a card takes notice of: a weapon with a row of ours and its ammunition, and gear that earns an ability. */

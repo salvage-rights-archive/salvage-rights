@@ -40,7 +40,7 @@ import { DEFAULT_LEVEL, heatSinkMixAllowed, levelAtLeast, levelItems, levelOfRec
 import type { PrototypeMark } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
-import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, rearArmorOwnMaximum, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, isRetroTech, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
+import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, rearArmorOwnMaximum, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, clanTooAdvanced, isRetroTech, primitiveBaseAllowed, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
 import { mechOmni } from "./omni";
 import { EXTENDABLE_TURRET_CITE, EXTENDABLE_TURRET_IDS } from "../data/extendable-turret";
@@ -1134,7 +1134,7 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
   const names = (table: { types: Record<string, { name: string }> }, keys: string[], renamed: Record<string, string> = {}) =>
     keys.map((key) => (own(renamed, key) ? (renamed[key] ?? key) : partName(table, key))).join(", ");
   const unit = type.label;
-  if (!rules.techBases.some((base) => base === record.techBase)) {
+  if (primitiveRulesOf(record) === undefined && !rules.techBases.some((base) => base === record.techBase)) {
     add(`A ${unit} is Inner Sphere or Clan; a ${techBaseName(record.techBase).toLowerCase()} technology 'Mech is not allowed.`, rules.cites.techBase, { field: "techBase" });
   }
   if (!rules.configurations.includes(record.configuration)) {
@@ -1780,7 +1780,7 @@ function primitiveCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const type = mechTypeOf(record);
   const add = (level: Finding["level"], message: string, where?: Finding["where"], cite: Cite = rules.cite) => out.push(finding("primitive", level, message, { where, cite }));
-  if (!rules.techBases.some((base) => base === record.techBase)) add("error", `A ${type.label} is Inner Sphere; a ${techBaseName(record.techBase).toLowerCase()} technology 'Mech is not allowed.`, { field: "techBase" });
+  if (!primitiveBaseAllowed(record)) add("error", `A ${type.label} is Inner Sphere; a ${techBaseName(record.techBase).toLowerCase()} technology 'Mech is not allowed${record.techBase === "mixed" ? `, but for RetroTech built after ${rules.clanWeapons.after} to carry Clan weapons` : ""}.`, { field: "techBase" });
   if (!rules.configurations.includes(record.configuration)) add("error", `A ${type.label} is a biped or a quad; the ${record.configuration} configuration is not allowed.`, { field: "configuration" });
   if (record.omni || record.unitType === "omnimech") add("error", `A ${type.label} cannot be an OmniMech.`, { field: "unitType" });
   const { chassis } = record;
@@ -1808,7 +1808,14 @@ function primitiveCheck({ record, catalog }: CheckInput): Finding[] {
   if (jets.length > 0 && own(ENGINE_TYPES.types, chassis.engine.type) && !rules.jumpEngines.includes(chassis.engine.type)) {
     add("error", `A Primitive 'Mech may mount jump jets only with a fusion or fission engine; this one has ${partName(ENGINE_TYPES, chassis.engine.type)}.`, { field: "chassis.engine" });
   }
-  if (isRetroTech(record)) return out; // weapons, equipment and jump jets of any era (IO:AE p.116)
+  // RetroTech takes weapons, equipment and jump jets of any era, of Clan make the weapons and their accessories alone (IO:AE p.116).
+  if (isRetroTech(record)) {
+    for (const mount of record.mounts) {
+      const row = rowOf(catalog, record, mount);
+      if (row && clanTooAdvanced(record, row)) add("error", `${mount.name} is too advanced for a RetroTech 'Mech, which takes no Clan equipment other than weapons, their ammunition, Artemis and targeting computers.`, { mountId: mount.id, location: mount.location ?? undefined }, rules.restrictedCite);
+    }
+    return out;
+  }
   for (const mount of record.mounts) {
     const row = rowOf(catalog, record, mount);
     if (!row) continue;

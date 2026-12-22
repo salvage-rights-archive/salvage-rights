@@ -23,9 +23,20 @@ export const bayByAuthor = (author: string | null) => SOLARIS7_BAYS.find((bay) =
 
 export const SOLARIS7_WORK_COUNT = SOLARIS7_BAYS.reduce((total, bay) => total + bay.works, 0);
 
-/** "12 works · BattleMech 9 · Rules 2": how many works a bay holds and its three most common kinds. */
-export function bayMeta({ works, kinds }: Solaris7BayRow): string {
-  return `${String(works)} ${works === 1 ? "work" : "works"} · ${kinds.map(([kind, count]) => `${kind} ${String(count)}`).join(" · ")}`;
+/** How many works of the bays are built, and how many there are to build (the stories left out). */
+export const SOLARIS7_WORKS_BUILT = SOLARIS7_BAYS.reduce((total, bay) => total + bay.built, 0);
+export const SOLARIS7_WORKS_TO_BUILD = SOLARIS7_BAYS.reduce((total, bay) => total + bay.works - (bay.stories ?? 0), 0);
+
+/** "12 works, 3 built", "5 works, none built yet", "1 work, a story": how many works a bay holds and how many are built. */
+export function worksWords({ works, built, stories = 0 }: Pick<Solaris7BayRow, "works" | "built" | "stories">): string {
+  const total = `${String(works)} ${works === 1 ? "work" : "works"}`;
+  if (stories === works) return `${total}, ${works === 1 ? "a story" : "all stories"}`;
+  return `${total}, ${built === 0 ? "none built yet" : built === works - stories ? (works === 1 ? "built" : "all built") : `${String(built)} built`}`;
+}
+
+/** "12 works, 3 built · BattleMech 9 · Rules 2": how many works a bay holds, how many are built, and its three most common kinds. */
+export function bayMeta({ works, built, stories = 0, kinds }: Solaris7BayRow): string {
+  return `${worksWords({ works, built, stories })} · ${kinds.map(([kind, count]) => `${kind} ${String(count)}`).join(" · ")}`;
 }
 
 /** The letters on an author's emblem: the first letter of each part of the name (at most three), or the first two letters of a one-part name. */
@@ -56,13 +67,14 @@ export function designWiring(id: string): Wiring {
     { game: "Alpha Strike", wired: units.length > 0 && units.every((unit) => unit.card !== undefined) },
   ];
 }
+/** A work: the games it is built into, of Classic and Alpha Strike at least. A story has none to be in. */
 export const workWiring = (work: Solaris7Work): Wiring => {
+  if (work.story === true) return [];
   const built = work.builtIn ?? [];
   return [...new Set<FanGame>(["Classic", "Alpha Strike", ...built])].map((game) => ({ game, wired: built.includes(game) }));
 };
 export const siteState = (site: ArchaeologySite): WiringState =>
   familyState([...site.itemIds.map(rowWiring), ...(site.armor ?? []).map(() => ARMOR_WIRING), ...(site.designIds ?? []).map(designWiring)].map(wiringState));
-export const solaris7State = (): WiringState => familyState(SOLARIS7_BAYS.map((bay) => bay.state));
 
 // The leads: fan sites found and archived but not built into any game (data/archaeology-leads.ts). Their mark comes from the same wiring code as the rest,
 // so a lead turns yellow or green when a game is added to its `builtIn`.

@@ -47,6 +47,11 @@ describe("the states", () => {
     expect([wiringState([game(true), game(true)]), wiringState([game(true), game(false)]), wiringState([game(false)])]).toEqual(["all", "some", "none"]);
     expect([familyState(["all", "all"]), familyState(["none", "none"]), familyState(["all", "none"]), familyState(["some"])]).toEqual(["all", "none", "some", "some"]);
   });
+
+  it("leave a story out: it is in no game because it has none to be in, so it does not hold its family back", () => {
+    expect(wiringState([])).toBe("story");
+    expect([familyState(["all", "story"]), familyState(["none", "story"]), familyState(["story", "story"]), familyState([])]).toEqual(["all", "none", "story", "none"]);
+  });
 });
 
 describe("the designs", () => {

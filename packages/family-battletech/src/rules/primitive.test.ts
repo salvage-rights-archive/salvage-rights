@@ -108,6 +108,28 @@ describe("a RetroTech 'Mech, a Primitive one built after 2520 (IO:AE p.116)", ()
     expect(partAvailable("armor", "ferro-fibrous", subject)).toBe(false);
   });
 
+  it("takes Clan weapons, their ammunition, Artemis and targeting computers as a Mixed 'Mech after 2850, and no other Clan equipment (IO:AE p.116)", () => {
+    const mixed = (year: number, ...ids: string[]) => retro((d) => {
+      d.year = year;
+      d.techBase = "mixed";
+      ids.forEach((id, at) => d.mounts.push({ ...mountAt(`c${String(at)}`, id, "RT", at * 3), techBase: "clan" }));
+    });
+    const said = (record: MechRecord) => messages(record).filter((m) => /primitive|retrotech|inner sphere;/i.test(m));
+    expect(said(mixed(3075, "er-medium-laser-clan", "lrm-10-clan", "ammo-lrm-10-clan", "artemis-iv-clan"))).toEqual([]);
+    expect(said(mixed(3075, "ecm-suite-clan")).join()).toMatch(/Clan equipment other than weapons/);
+    expect(said(mixed(2850)).join()).toMatch(/is Inner Sphere/);
+    expect(said(editRecord(mixed(3075), (d) => void (d.techBase = "clan"))).join()).toMatch(/is Inner Sphere/);
+    const subject = { ...mixed(3075), tons: 100 };
+    const offered = (id: string) => equipmentAvailable(catalog.byId(id)!, subject, catalog);
+    expect(["er-medium-laser-clan", "artemis-iv-clan", "targeting-computer-clan", "ecm-suite-clan"].map(offered)).toEqual([true, true, true, false]);
+    expect(["single", "double-clan"].map((key) => partAvailable("heatSink", key, subject))).toEqual([true, false]);
+    // the IndustrialMech too
+    const digger = newRecord({ chassis: "Digger", model: "D-2", tons: 40, walk: 2, techBase: "mixed", configuration: "biped", year: 3075, rulesLevel: "advanced", unitType: "primitive-industrialmech" }, "classic", "digger");
+    expect(said(digger)).toEqual([]);
+    expect(typeAvailable("primitive-industrialmech", digger)).toBe(true);
+    expect(typeAvailable("primitive-industrialmech", { ...digger, year: 2700 })).toBe(false);
+  });
+
   it("has the weight-free heat sinks of its engine type, as any Primitive 'Mech has: ten for fusion, five for fission, one for a fuel cell, none for internal combustion (TechManual p.71)", () => {
     const sinks = (type: string) => freeHeatSinks({ unitType: "primitive-mech", chassis: { ...mackie().chassis, engine: { type, rating: 300 } } });
     expect(["standard", "fission", "fuel-cell", "ice"].map(sinks)).toEqual([10, 5, 1, 0]);
@@ -138,6 +160,13 @@ describe("a Primitive 'Mech in a .mtf file", () => {
     const { text } = toMtf(mackie(), catalog);
     expect(read(text.replace(/^engine:360/m, "engine:300")).record.chassis.engine.rating).toBe(300);
     expect(read(text.replace(/^walk mp:.*$/m, "")).record.chassis.engine.rating).toBe(300);
+  });
+
+  it("reads and writes a Mixed RetroTech 'Mech with Clan weapons", () => {
+    const made = mackie({ year: 3075, techBase: "mixed" });
+    made.mounts.push({ ...mountAt("er", "er-medium-laser-clan", "RT", 0), techBase: "clan" });
+    const { record } = read(toMtf(made, catalog).text);
+    expect([record.unitType, record.techBase, record.chassis.engine.rating, record.mounts.map((m) => m.equipmentId)]).toEqual(["primitive-mech", "mixed", 300, ["er-medium-laser-clan"]]);
   });
 
   it("gives a dumper the cargo beside it, which no .mtf names, so that it weighs its share (TechManual p.243)", () => {

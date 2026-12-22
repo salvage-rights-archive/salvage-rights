@@ -628,7 +628,7 @@ export const COCKPITS: Sourced & { types: Record<string, CockpitType> } = {
       techBase: "inner-sphere",
       primitive: true,
       industrial: true,
-      availability: [{ from: 2350, to: 2520 }],
+      availability: [{ from: 2350, to: 2520 }, { from: 2521 }], // from 2521 on RetroTech (p.116)
       prototypeYear: 2300,
       cite: { book: IO, page: 117 },
       checked: "page",
@@ -1465,6 +1465,8 @@ export interface PrimitiveRules {
   equipmentUntil: number;
   /** The last year of true primitive construction. One built later is RetroTech (IO:AE p.116): the same frame, with weapons, equipment and jump jets of any era. */
   retroAfter: number;
+  /** A RetroTech 'Mech built after this year may be a Mixed one with Clan-made weapons and their accessories (these id stems); "other Clan components" are "simply too far advanced" (IO:AE p.116). */
+  clanWeapons: { after: number; accessories: string[] };
   /** Heat sinks that weigh nothing, by engine type "as per the normal rules in TechManual (see p. 71, TM)" (IO:AE p.118). */
   freeHeatSinks: Record<string, number>;
   /** The part keys the type may use, by table, the way an IndustrialMech's rules list them. */
@@ -1954,6 +1956,7 @@ const PRIMITIVE_COMMON = {
   ratingStep: 5,
   equipmentUntil: 2500,
   retroAfter: 2520,
+  clanWeapons: { after: 2850, accessories: ["artemis-iv", "artemis-v", "targeting-computer"] },
   freeHeatSinks: industrialRules.freeHeatSinks,
   jumpFrom: 2464,
   jumpEngines: ["standard", "fission"],

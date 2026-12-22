@@ -455,6 +455,10 @@
     color: var(--sr-danger);
     color: light-dark(#c75300, #ff9142);
   }
+
+  &--story {
+    color: var(--sr-ink-muted);
+  }
 }
 
 // A heading with its mark beside it: the mark is not part of the heading's name.
@@ -467,7 +471,7 @@
   }
 }
 
-// What the three marks mean, above the TROs.
+// What the marks mean, above the TROs.
 .ft-key {
   display: flex;
   flex-wrap: wrap;

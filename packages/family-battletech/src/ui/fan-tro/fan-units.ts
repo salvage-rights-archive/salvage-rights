@@ -15,8 +15,7 @@ import type { TeamSampleSpec } from "../../data/team-samples";
 import { AERO_EDITOR, AERO_SHEET, editorHref, sheetHref } from "../aero/routes";
 import { PROTO_EDITOR, PROTO_SHEET } from "../protomech/routes";
 import { FAN_TRO_HOME, siteHref } from "./archaeology";
-import { ARMORIES_HOME } from "./armories";
-import { armoryAuthorHref } from "./solaris7-authors";
+import { UNNAMED_DESIGNER, armoryAuthorHref, authorHref, isLoose, plainName } from "./solaris7-authors";
 import { groupByChassis, massText } from "./chassis-groups";
 import type { ChassisGroup, ChassisKey } from "./chassis-groups";
 import { SAMPSON_UNITS } from "./sampson-records";
@@ -175,7 +174,7 @@ function solaris7Unit(family: Solaris7Family, type: string, [id, chassis, model,
     name,
     model: modelOf({ model, name }),
     maker: SOLARIS7_MAKER,
-    about: armories[0] === undefined ? ARMORIES_HOME : armoryAuthorHref(armories[0]),
+    about: armories[0] === undefined ? authorHref(by === "" ? UNNAMED_DESIGNER : by) : armoryAuthorHref(armories[0]),
     ...(by === "" ? {} : { by }),
     editor: `${SOLARIS7_PAGES[family].editor}?${query}`,
     sheet: `${SOLARIS7_PAGES[family].sheet}?${query}`,
@@ -212,6 +211,8 @@ const solaris7Units = (wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => 
 ];
 /** An armory's designs that are built, the 'Mechs first, then the vehicles, the fighters, the battle armor and the ProtoMechs, each in the order of their names. */
 export const armoryUnits = (key: string): FanUnit[] => solaris7Units((row) => row[5].includes(key));
+/** An author's built designs whose saved page names no armory we have. */
+export const looseUnits = (author: string): FanUnit[] => solaris7Units((row) => isLoose(row) && plainName(row[4]) === (author === UNNAMED_DESIGNER ? "" : plainName(author)));
 
 export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];

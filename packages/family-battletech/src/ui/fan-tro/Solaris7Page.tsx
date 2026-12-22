@@ -4,7 +4,8 @@ import { Link } from "react-router";
 import { useState } from "react";
 import { DigestStatus, useDigest } from "@salvage-rights/shared";
 import { NUTS_AND_BOLTS, SOLARIS7_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
-import { FAN_TRO_HOME, SOLARIS7_WORK_COUNT, bayHref, bayMeta, solaris7State } from "./archaeology";
+import { FAN_TRO_HOME, SOLARIS7_WORKS_BUILT, SOLARIS7_WORKS_TO_BUILD, SOLARIS7_WORK_COUNT, bayHref, bayMeta } from "./archaeology";
+import { SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
 import { SOLARIS7_COMMANDS_DIGEST, SOLARIS7_COMMAND_COUNT } from "../../data/solaris7-commands";
 import type { Solaris7Command } from "../../data/solaris7-commands";
 import { ARMORY_BLURB, armoryTotalLine, armoryTotals } from "./armories";
@@ -14,7 +15,7 @@ import { BayEmblem, SiteEmblem, Tiles } from "./ArchaeologyTiles";
 import Solaris7MechRules from "./Solaris7MechRules";
 import Solaris7VehicleRules from "./Solaris7VehicleRules";
 import Solaris7Weapons from "./Solaris7Weapons";
-import { AUTHOR_KINDS, SOLARIS7_AUTHORS, authorHref, authorKinds, authorMeta, authorState } from "./solaris7-authors";
+import { AUTHOR_KINDS, SOLARIS7_AUTHORS, SOLARIS7_LOOSE_COUNT, SOLARIS7_UNNAMED, authorHref, authorKinds, authorMeta, authorState, solaris7State } from "./solaris7-authors";
 import { SourceKey } from "./SourceMark";
 import TileBrowser from "./TileBrowser";
 import type { BrowsableTile } from "./TileBrowser";
@@ -75,12 +76,15 @@ export default function Solaris7Page() {
           <p className="ft-banner__meta">
             {`Dead site · ${String(SOLARIS7_AUTHORS.length)} authors · ${String(SOLARIS7_WORK_COUNT)} works · ${totals.designs.toLocaleString("en-US")} armory designs`}
           </p>
+          <p className="ft-banner__meta">
+            {`In our games so far: ${String(SOLARIS7_WORKS_BUILT)} of the ${String(SOLARIS7_WORKS_TO_BUILD)} works there is something to build from, ${totals.built.toLocaleString("en-US")} armory designs, ${String(SOLARIS7_LOOSE_COUNT)} more designs from no saved armory, and ${String(SOLARIS7_WEAPON_BUILT)} of ${String(SOLARIS7_WEAPON_PAGES)} custom weapons.`}
+          </p>
         </div>
       </div>
       <section id="ft-authors" aria-labelledby="ft-authors-title">
         <h2 id="ft-authors-title">{`Authors (${String(SOLARIS7_AUTHORS.length)})`}</h2>
         <p>
-          {`Every author has one page, with everything saved of theirs from both sites: the works of their bay on the new site (${String(BAY_AUTHORS)} authors) and the armories they kept on the old one. A tag on each part says which.`}
+          {`Every author has one page, with everything saved of theirs from both sites: the works of their bay on the new site (${String(BAY_AUTHORS)} authors), the armories they kept on the old one, and the designs whose page names no armory. A tag on each part says which.`}
         </p>
         <SourceKey />
         <p>{ARMORY_BLURB}</p>
@@ -98,18 +102,25 @@ export default function Solaris7Page() {
         />
       </section>
       <section aria-labelledby="ft-solaris7-contests">
-        <h2 id="ft-solaris7-contests">Design contests</h2>
-        <p>The designs of the forum&apos;s Nuts and Bolts contests whose authors nobody could name. The others are on their authors&apos; pages.</p>
+        <h2 id="ft-solaris7-contests">Design contests and unnamed designs</h2>
+        <p>The designs of the forum&apos;s Nuts and Bolts contests whose authors nobody could name, and the old site&apos;s designs with no name on them. The others are on their authors&apos; pages.</p>
         <Tiles
           labelledBy="ft-solaris7-contests"
-          items={CONTEST_BAYS.map((bay) => ({
+          items={[...CONTEST_BAYS.map((bay) => ({
             id: bay.author,
             to: bayHref(bay.author),
             name: bay.author,
             meta: bayMeta(bay),
             emblem: <BayEmblem author={bay.author} state={bay.state} />,
             state: bay.state,
-          }))}
+          })), {
+            id: SOLARIS7_UNNAMED.name,
+            to: authorHref(SOLARIS7_UNNAMED.name),
+            name: SOLARIS7_UNNAMED.name,
+            meta: authorMeta(SOLARIS7_UNNAMED),
+            emblem: <BayEmblem author="?" state={authorState(SOLARIS7_UNNAMED)} />,
+            state: authorState(SOLARIS7_UNNAMED),
+          }]}
         />
       </section>
       <section aria-labelledby="ft-solaris7-commands">
