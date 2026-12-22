@@ -1,12 +1,12 @@
-// The two Fan-made ProtoMech rules built from Solaris7 Custom Weaponry pages: the ProtoLAM (page 676) and the Inner Sphere ProtoMech link
-// that came before the official interface cockpit (page 703). docs/solaris7-weapons-figures.md says which figures are the page's and which are ours.
+// The Fan-made ProtoMech rules built from Solaris7 Custom Weaponry pages: the ProtoLAM (page 676), the Inner Sphere ProtoMech link
+// that came before the official interface cockpit (page 703) and the hardened armor (page 1026). docs/solaris7-weapons-figures.md says which figures are the page's and which are ours.
 import { beforeAll, describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
 import { tally } from "./build";
 import { checkProto, protoLowestLevel } from "./checks";
 import { protoLamFighter } from "./config";
-import { cockpitChoices, configChoices } from "./options";
+import { armorChoices, cockpitChoices, configChoices } from "./options";
 import { isMixed } from "./offered";
 import { protoBattleValue, protoCost } from "./rating";
 import { newProtoRecord } from "./record";
@@ -54,6 +54,21 @@ describe("the ProtoLAM (Solaris7 page 676)", () => {
     expect(ids(proto({ year: 3059 }))).not.toContain("protolam");
     expect(protoLowestLevel(proto({ configuration: "protolam" }), catalog)).toBe("fan-made");
     expect(protoLowestLevel(proto({ configuration: "protolam", year: 3062 }), catalog)).toBe("fan-made");
+  });
+});
+
+describe("the hardened ProtoMech armor (Solaris7 page 1026)", () => {
+  it("weighs, costs and counts a third more than standard armor, at Fan-made rules only", () => {
+    const [plain, hard] = [proto(), proto({ armorType: "hardened" })];
+    const placed = kgOf(plain, "Standard ProtoMech armor") ?? 0;
+    expect(placed).toBeGreaterThan(0);
+    expect(kgOf(hard, "Hardened ProtoMech armor")).toBeCloseTo((placed * 4) / 3, 6);
+    expect(protoCost(hard, catalog).lines.find((l) => l.label === "Hardened ProtoMech armor")?.cost).toBeCloseTo(((protoCost(plain, catalog).lines.find((l) => l.label === "Standard ProtoMech armor")?.cost ?? 0) * 4) / 3, 6);
+    expect(protoBattleValue(hard, catalog).defensive.armor).toBeCloseTo((protoBattleValue(plain, catalog).defensive.armor * 4) / 3, 6);
+    const ids = (r: ProtoRecord) => armorChoices(r).map((c) => c.id);
+    expect(ids(plain)).toContain("hardened");
+    expect(ids(proto({ rulesLevel: "experimental" }))).not.toContain("hardened");
+    expect(protoLowestLevel(hard, catalog)).toBe("fan-made");
   });
 });
 

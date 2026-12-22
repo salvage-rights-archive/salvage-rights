@@ -104,7 +104,7 @@ export function protoBattleValue(record: ProtoRecord, catalog: Catalog): ProtoBv
   const systems = defensiveItems.reduce((sum, v) => sum + v.bv, 0);
   const defensiveAmmo = defensiveItems.filter((v) => v.defensiveAmmo).reduce((sum, v) => sum + (ammoKg(v.mount, { editionId: record.editionId, catalog }) / 1000) * v.ammoPerTon, 0);
   const equipment = systems + Math.min(defensiveAmmo, systems);
-  const armor = armorPoints(record) * PROTO_BV.armorFactor;
+  const armor = armorPoints(record) * (armorTypeOf(record)?.bvPoints ?? 1) * PROTO_BV.armorFactor;
   const structure = (structurePoints(record) ?? 0) * PROTO_BV.structureFactor;
   const subtotal = armor + structure + equipment;
   // A glider is read by its WiGE Flanking MP for the defensive and the speed factor (IO:AE p. 186); it has no jump jets or booster to count.

@@ -137,7 +137,7 @@ export interface EquipmentRow {
   /** Special munitions only: the launcher families the munition fits. A ton of it carries the shots a ton of that launcher's standard
    * ammunition does (Total Warfare p. 140: all of the slot's shots go to the special munition, except the half-count ones, which are
    * autocannon rounds), so it has no `shotsPerTon` of its own; see `ammoLines`. */
-  feeds?: ("lrm" | "srm" | "mml" | "atm" | "ac" | "elrm")[];
+  feeds?: ("lrm" | "srm" | "mml" | "atm" | "ac" | "elrm" | "mg")[];
   /** Special munitions only: the share of the launcher's standard shots a ton carries, where the alternative munitions tables of TO:AUE (pp. 226-229) print an Ammo (per Ton) multiplier of x0.5. Absent: x1. */
   shotsFactor?: number;
   /** A multi-mode launcher (MML) only: what each mode fires, as its own line under the weapon on the record sheet. `range` is as above. */
@@ -576,7 +576,7 @@ export interface AmmoLine {
 }
 
 /** A special munition's name in the sheet's short form: without "Ammo" and the launcher family word. */
-const shortMunition = (name: string) => name.replace(/ Ammo$/, "").replace(/ (Missile|LRM|SRM|ATM|Autocannon)$/, "").replace("-Capable", "-capable");
+const shortMunition = (name: string) => name.replace(/ Ammo$/, "").replace(/ (Missile|LRM|SRM|ATM|Autocannon|Machine Gun)$/, "").replace("-Capable", "-capable");
 
 /** One entry per distinct ammunition item, shots summed over its bins: a row's `shotsPerTon` times the bin's tons, or its
  * own `shots` where that is what the row carries (a half-ton bin row holds its own count). A special munition carries the shots
@@ -620,6 +620,9 @@ type Feed = NonNullable<EquipmentRow["feeds"]>[number];
 /** A launcher a special munition can feed: the family its `feeds` names, the stem of its standard ammunition rows (`ammo-<stem>-<size>-<side>`)
  * and its size. The iATM fires the ATM's ER and HE rounds (IO:AE p. 59) and has standard ammunition of its own. */
 export function launcherFamily(id: string): { feed: Feed; stem: string; size: string; side: string } | undefined {
+  // The standard machine gun has no size, and its rounds are sold as a bin of so many shots (the armor-piercing round of Solaris7 is for it alone).
+  const gun = /^machine-gun-(is|clan)$/.exec(id);
+  if (gun) return { feed: "mg", stem: "machine-gun", size: "", side: gun[1] ?? "" };
   const match = /^(lrm|srm|mml|atm|ac|improved-atm|extended-lrm)-(\d+)-(is|clan)$/.exec(id);
   if (!match) return undefined;
   const stem = match[1] ?? "";
@@ -635,8 +638,9 @@ function launcherShots(record: MechRecord, catalog: Catalog, feeds: NonNullable<
     if (!parts || !feeds.includes(parts.feed)) continue;
     const { feed: family, stem, size, side } = parts;
     for (const mode of family === "mml" ? ["lrm", "srm"] : [family]) {
-      const ammoId = family === "mml" ? `ammo-mml-${size}-${mode}-${side}` : `ammo-${stem}-${size}-${side}`;
-      const perTon = catalog.rowFor(ammoId, record.editionId)?.shotsPerTon;
+      const ammoId = family === "mml" ? `ammo-mml-${size}-${mode}-${side}` : size === "" ? `ammo-${stem}-${side}` : `ammo-${stem}-${size}-${side}`;
+      const bin = catalog.rowFor(ammoId, record.editionId);
+      const perTon = bin?.shotsPerTon ?? (bin?.tons === 1 ? bin.shots : undefined);
       // A standard autocannon is named as the sheet names it in its inventory, `Autocannon/10`; an iATM by its own name.
       const launcher = family === "mml" ? `MML ${size} ${mode.toUpperCase()}` : family === "ac" || stem !== family ? (catalog.byId(mount.equipmentId ?? "")?.name ?? `${stem} ${size}`) : `${family.toUpperCase()} ${size}`;
       if (perTon !== undefined) found.set(ammoId, { launcher, perTon });

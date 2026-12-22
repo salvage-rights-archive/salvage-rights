@@ -301,7 +301,7 @@ export interface ProtoDates {
   cite: ProtoCite;
   checked: ProtoChecked;
 }
-export const PROTO_DATES: Record<"unit" | "quad" | "glider" | "ultra" | "jumpJets" | "armor" | "booster" | "interface" | "edp" | "xjj" | "umu" | "wing" | "protolam" | "isLink", ProtoDates> = {
+export const PROTO_DATES: Record<"unit" | "quad" | "glider" | "ultra" | "jumpJets" | "armor" | "booster" | "interface" | "edp" | "xjj" | "umu" | "wing" | "protolam" | "isLink" | "hardened", ProtoDates> = {
   unit: { prototype: 3055, production: 3059, cite: { book: IO, page: 44 }, checked: "page" },
   // IO:AE printed p. 44 (Universal Technology Advancement Table): prototype 3075 for all three, production about 3083 (quad, ultraheavy) and 3084 (glider), common 3100.
   quad: { prototype: 3075, production: 3083, cite: { book: IO, page: 44 }, checked: "page" },
@@ -324,6 +324,7 @@ export const PROTO_DATES: Record<"unit" | "quad" | "glider" | "ultra" | "jumpJet
   // official interface cockpit (prototype 3071), and gives way to it: its last year is 3070.
   protolam: { prototype: 3060, production: 3065, cite: { book: S7, page: 676 }, checked: "text" },
   isLink: { prototype: 3058, production: 3060, extinct: 3070, cite: { book: S7, page: 703 }, checked: "text" },
+  hardened: { prototype: 3060, production: 3060, cite: { book: S7, page: 1026 }, checked: "text" },
 };
 /** The rules level of the ProtoMech rules in play: Total Warfare's standard rules (TechManual p. 80). */
 export const PROTO_LEVEL = "standard" as const;
@@ -445,10 +446,19 @@ export interface ProtoArmorType extends Sourced {
   torsoItems: number;
   /** Battle Value added as a weapon, with the armor points counted as standard armor (IO:AE p. 191, note to the table). */
   bvAsWeapon: number;
+  /** What a point of it counts for in the Battle Value, where that is not 1. */
+  bvPoints?: number;
+  /** Its rule in play, for the editor and the sheet. */
+  rules?: string;
 }
 export const PROTO_ARMOR_TYPES: Record<string, ProtoArmorType> = {
   standard: { label: "Standard ProtoMech armor", kgPerPoint: 50, costPerPoint: 625, level: "standard", dates: PROTO_DATES.armor, torsoItems: 0, bvAsWeapon: 0, cite: { book: TM, page: 86 }, checked: "page" },
   edp: { label: "Electric Discharge ProtoMech (EDP) armor", kgPerPoint: 75, costPerPoint: 1_250, level: "experimental", dates: PROTO_DATES.edp, torsoItems: 1, bvAsWeapon: 32, cite: { book: IO, page: 59 }, checked: "page" },
+  // Fan-made (Solaris7 page 1026): the page prints only "add 1/3 armor tonnage" and that it lasts longer. A third more weight, price and Battle Value for a third more protection.
+  hardened: {
+    label: "Hardened ProtoMech armor", kgPerPoint: 200 / 3, costPerPoint: 2_500 / 3, level: "fan-made", dates: PROTO_DATES.hardened, torsoItems: 0, bvAsWeapon: 0, bvPoints: 4 / 3,
+    rules: "Of every 4 points of damage a hit does to this armor, the ProtoMech loses 3 (round up).", cite: { book: S7, page: 1026 }, checked: "text",
+  },
 };
 
 /** The ways a ProtoMech jumps or moves under water. `kgFactor` multiplies the jump jet weight table; `costPerTonSquared` is C-bills per ton of unit per square of the count (TO:AUE p. 223 footnote; IO:AE p. 213); `reach` is what the count may not pass. */

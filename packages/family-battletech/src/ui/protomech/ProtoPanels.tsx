@@ -175,7 +175,7 @@ export function ArmorPanel({ record, onEdit, inError }: PartProps & { inError: s
           <SelectField id="field-armorType" label="Armor type" value={record.armorType ?? "standard"} options={types.map((t) => ({ value: t.id, label: t.label }))} onChange={(v) => { onEdit((d) => { setOption(d, "armorType", v); }); }} />
         </div>
       )}
-      <p className="bt-hint">{`${type ? `${type.label} weighs ${String(type.kgPerPoint)} kg a point` : "This armor type is not one we know"}. ${String(armorPoints(record))} points placed${row ? `, ${String(locations.reduce((s, c) => s + row.armor[c], 0))} at most` : ""}.`}</p>
+      <p className="bt-hint">{`${type ? `${type.label} weighs ${String(Math.round(type.kgPerPoint * 10) / 10)} kg a point` : "This armor type is not one we know"}. ${String(armorPoints(record))} points placed${row ? `, ${String(locations.reduce((s, c) => s + row.armor[c], 0))} at most` : ""}.${type?.rules === undefined ? "" : ` ${type.rules}`}`}</p>
       <div className="bt-grid">
         {locations.map((code) => (
           <NumberField

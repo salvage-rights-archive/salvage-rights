@@ -239,12 +239,9 @@ and Fear Factor.
 its averages), ArcBlast Siege Cannon, "Force" Hypercharge Module, Blow-Chunks Armor, Enigma Cloaking Device (invisibility
 for a ton) and the Wing Fu Cockpit Cooler (a six-pack cooler, no effect in play).
 
-**Waiting (still to build):**
-- Armor-piercing machine-gun rounds: the catalog has no machine-gun launcher family for special ammunition.
+**Waiting:**
 - Rocket spikes: the spike gun is not among the saved pages.
-- HE grenade rounds: the vehicular grenade launcher is not in the catalog yet.
 - The 'Mech main gun: it needs a new 'Mech location.
-- The Annihilator autocannon: the board needs a cluster rule for guns.
 
 ## 13. Naval pages (batch 8)
 
@@ -270,9 +267,24 @@ the Naval C3 Computer (1 ton for every 100 tons of weapons, chosen) and the Assa
 - Three filed under naval but 'Mech-sized: the Lightning Blaster, the Heavily Focused Multiple Laser Array and the
   Tri-Nova Bomb.
 
-**Waiting (still to build):**
-- The Quantum Jump Engine and the Bopper Drive: the app builds no ship drives as equipment.
-- The Overheater: it is a space station, so it waits for the units.
-- The naval autocannon shells (Splitter, Nicwiss) and the K-F Leech Mine: the catalog has no capital or Thunderbolt
-  munitions.
-- The Naval Gauss tractor beam: it needs a link to the rifle it reworks.
+## 14. The pages that waited for a rule of ours (batch 9)
+
+**Weapons and rounds**
+- The Annihilator autocannon fires 12 rounds a turn and 2D6 strike. Battle Value, price and card count the average, 7
+  rounds for 14 damage, scaled from the Autocannon/10. Its ammunition is 4 turns of fire a ton.
+- The Vulcan Fury (ProtoMech) does its damage by dice, up to 4D6. It counts at 14 damage, the ultra long burst's average,
+  and is at Unlimited: a 25 kg gun reaching 19 hexes.
+- The Flamer Sword (ProtoMech) does a 'Mech sword's damage for the ProtoMech's weight.
+- Armor-piercing machine-gun rounds fit the standard machine gun and are valued as its ammunition. They cost four times
+  the standard round, as armor-piercing autocannon rounds do.
+- The HE Grenade is a choice for the vehicular grenade launcher. It adds nothing to the Battle Value.
+- The Torpedo-2 is a battle armor weapon with its 40 torpedoes in it.
+
+**Hardened ProtoMech armor** is a construction rule. The page prints only "add 1/3 armor tonnage". Weight, price and
+Battle Value are a third more than standard armor's. In play the ProtoMech loses 3 points for every 4 of damage, rounded up.
+
+**Naval**
+- The Splitter and Nicwiss shells weigh what the gun's standard shell weighs, so the player chooses the tons.
+- The K-F Leech Mine is half a ton a mine, fired from a Thunderbolt 20.
+- The tractor beam is 5 percent of the rifle it is fitted to, also chosen.
+- At Unlimited: the Quantum Jump Engine, the Bopper Transit Drive and the Overheater, a space station that is one lens.

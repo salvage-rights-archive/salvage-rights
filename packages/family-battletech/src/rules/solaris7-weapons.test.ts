@@ -6,13 +6,14 @@ import { SOLARIS7_WEAPONS } from "../data/solaris7-weapons";
 import { SOLARIS7_MUNITIONS, SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK, SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST, SOLARIS7_WEAPON_PAGES, SOLARIS7_WEAPON_PRICES, SOLARIS7_WEAPON_VALUES } from "../data/solaris7-weapon-figures";
 import { convertClassicMech } from "./as-convert-all";
 import { bvEntryOf } from "./bv";
-import { expand, groupOf, loadCatalog } from "./catalog";
+import { ammoLines, expand, groupOf, loadCatalog } from "./catalog";
 import { levelIn, lowestLevelFor } from "./levels";
 import { battleValue } from "./bv";
 import type { Catalog } from "./catalog";
 import { priceOf } from "./cost";
 import { homebrewDesignOf } from "./homebrew-designs";
 import type { MechRecord } from "./mech";
+import { choicesFor } from "./munitions";
 import { stemOf } from "./walk";
 import { readDigest } from "./testdata/read-digest";
 import { tally } from "./protomech/build";
@@ -36,7 +37,8 @@ beforeAll(async () => {
 const ROWS = expand(SOLARIS7_WEAPONS);
 const GEAR = ROWS.filter((row) => row.kind !== "ammunition");
 const UNLIMITED = ROWS.filter((row) => row.rulesLevel === "unlimited");
-const FOR_MECH = ROWS.filter((row) => (row.units?.includes("mech") ?? true) && row.rulesLevel !== "unlimited");
+// A grenade is a choice for its launcher, never offered by itself.
+const FOR_MECH = ROWS.filter((row) => row.choiceFor === undefined && (row.units?.includes("mech") ?? true) && row.rulesLevel !== "unlimited");
 const FOR_PROTO = GEAR.filter((row) => row.units?.includes("protomech") === true && row.rulesLevel !== "unlimited");
 const mechOf = (...ids: string[]): MechRecord => {
   const base = homebrewDesignOf("sampson-hudson-hud-5q", "total-warfare", catalog) as MechRecord;
@@ -64,6 +66,35 @@ describe("batch 7: the pages whose rules are in their text", () => {
 
   it("files three pages as official gear under a maker's name", () => {
     expect(pages.filter((page) => [2206, 2208, 2227].includes(page.id)).map((page) => page.status.kind)).toEqual(["official", "official", "official"]);
+  });
+});
+
+describe("batch 9: the pages that waited for a rule of ours", () => {
+  it("gives armor-piercing machine-gun rounds half the machine gun's shots, its Battle Value, and the gun's minimum ammunition", () => {
+    const record = mechOf("machine-gun-is", "ammo-mg-armor-piercing-is");
+    expect(ammoLines(record, catalog).map((line) => line.shots)).toEqual([100]);
+    const [plain, pierce] = [battleValue(mechOf("machine-gun-is", "ammo-machine-gun-is"), catalog), battleValue(record, catalog)];
+    expect(pierce.total).toBe(plain.total);
+    expect(pierce.unvalued).toEqual(plain.unvalued);
+    // a light machine gun is another weapon: the round is not for it
+    expect(ammoLines(mechOf("light-machine-gun-is", "ammo-mg-armor-piercing-is"), catalog).map((line) => line.shots)).toEqual([null]);
+  });
+
+  it("offers the HE round as a choice of the vehicular grenade launcher, never as an item to mount", () => {
+    const launcher = catalog.byId("vehicular-grenade-launcher-is");
+    expect(choicesFor(launcher, catalog, "total-warfare").map((row) => row.id)).toContain("grenade-he-is");
+    expect(catalog.offered("total-warfare", { techBase: "inner-sphere", year: 3075, unit: "mech", level: "fan-made" }).map((row) => row.id)).not.toContain("grenade-he-is");
+  });
+
+  it("offers the Torpedo-2 to battle armor and the naval gear to ships", () => {
+    const to = (unit: "battlearmor" | "ship", level: "fan-made" | "unlimited") => catalog.offered("total-warfare", { techBase: "inner-sphere", year: 3075, unit, level }).map((row) => row.id);
+    expect(to("battlearmor", "fan-made")).toContain("ba-torpedo-2-is");
+    expect(to("ship", "unlimited")).toEqual(expect.arrayContaining(["nac-splitter-is", "nac-nicwiss-is", "thunderbolt-kf-leech-mine-is", "n-gauss-tractor-beam-is", "quantum-jump-engine-is", "bopper-transit-drive-is", "overheater-is"]));
+  });
+
+  it("counts the Annihilator at the average of its 2D6 rounds", () => {
+    expect(SOLARIS7_WEAPON_VALUES["annihilator-autocannon-is"]).toMatchObject({ bv: 207, ammoBv: 26 });
+    expect(card("annihilator-autocannon-is", "ammo-annihilator-autocannon-is")?.medium).toBeGreaterThan(1);
   });
 });
 
@@ -96,7 +127,7 @@ describe("the Custom Weaponry rows", () => {
       new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => (["mech", "vehicle", "protomech", "ship"] as const).flatMap((unit) => catalog.offered("master-rules-revised", { techBase, year: 3075, unit, level }).map((row) => row.id))));
     const fan = mr("fan-made");
     const top = mr("unlimited");
-    expect(UNLIMITED.filter((row) => row.kind !== "ammunition").length).toBe(43);
+    expect(UNLIMITED.filter((row) => row.kind !== "ammunition").length).toBe(47);
     expect(UNLIMITED.filter((row) => fan.has(row.id)).map((row) => row.id)).toEqual([]);
     expect(UNLIMITED.filter((row) => !top.has(row.id) && !(row.units?.includes("protomech") ?? false) && !(row.units?.includes("ship") ?? false) && !(row.units?.includes("aero") ?? false)).map((row) => row.id)).toEqual([]);
     const why = new Map(pages.filter((page) => page.status.level === "unlimited").map((page) => [page.status.row, page.status.why]));
@@ -153,7 +184,7 @@ describe("the Custom Weaponry on a ProtoMech", () => {
     const offered = new Set(offeredEquipment(clan, catalog).map((row) => row.id));
     const clanRows = FOR_PROTO.filter((row) => row.techBase === "clan").map((row) => row.id);
     expect(clanRows.filter((id) => !offered.has(id))).toEqual([]);
-    expect(clanRows.length).toBe(12);
+    expect(clanRows.length).toBe(13);
     expect(offeredEquipment({ ...clan, rulesLevel: "unlimited" }, catalog).some((row) => row.id === "super-ppc-clan")).toBe(true);
     expect(offered.has("anti-protomech-missile-is")).toBe(false);
     expect(offeredEquipment({ ...clan, techBase: "mixed" }, catalog).some((row) => row.id === "anti-protomech-missile-is")).toBe(true);
@@ -173,7 +204,7 @@ describe("the Custom Weaponry in the picker", () => {
     expect(ROWS.filter((row) => groupOf(row).id === "other").map((row) => row.id)).toEqual([]);
     expect(groupOf({ id: "elf-cannon-is", kind: "weapon" }).id).toBe("capital");
     // The odd rounds go with the machine guns and flamers; the launchers' and guns' rounds go with theirs.
-    expect(ROWS.filter((row) => groupOf(row).id === "ammo-other").map((row) => row.id).sort()).toEqual(["ammo-ecm-cloud-launcher-is", "ammo-plasma-ejector-is", "ammo-rail-machine-gun-is", "ammo-daisy-cutter-is", "ammo-mine-driver-is", "ammo-boom-mines-is", "ammo-event-horizon-cannon-is", "ammo-medium-naval-ion-cannon-is", "ammo-pdlm-is", "ammo-bbi-heavy-toaster-is", "ammo-fusion-torch-clan"].sort());
+    expect(ROWS.filter((row) => groupOf(row).id === "ammo-other").map((row) => row.id).sort()).toEqual(["ammo-mg-armor-piercing-is", "ammo-ecm-cloud-launcher-is", "ammo-plasma-ejector-is", "ammo-rail-machine-gun-is", "ammo-daisy-cutter-is", "ammo-mine-driver-is", "ammo-boom-mines-is", "ammo-event-horizon-cannon-is", "ammo-medium-naval-ion-cannon-is", "ammo-pdlm-is", "ammo-bbi-heavy-toaster-is", "ammo-fusion-torch-clan"].sort());
     expect([groupOf({ id: "sniper-rifle-is", kind: "weapon" }).id, groupOf({ id: "ammo-sniper-rifle-is", kind: "ammunition" }).id, groupOf({ id: "sniper-is", kind: "weapon" }).id]).toEqual(["ballistic", "ammo-ballistic", "artillery"]);
   });
 });
@@ -186,7 +217,7 @@ describe("the Custom Weaponry in Alpha Strike", () => {
       const ours = FAN_AS_WEAPON_TABLE.find((row) => row.tech === entry?.tech && row.name === entry.name);
       expect([weapon.id, ours?.cite.book ?? (noCard.has(weapon.id) ? "none, said why" : "missing")]).toEqual([weapon.id, noCard.has(weapon.id) ? "none, said why" : SOLARIS7_WEAPONS_BOOK]);
     }
-    expect(SOLARIS7_AS_ROW_OF.length).toBe(91);
+    expect(SOLARIS7_AS_ROW_OF.length).toBe(93);
   });
 
   it("converts a Light LRM 20 as the book's LRM 20 converts, and a Gigas AC/5 at three rounds", () => {
@@ -205,10 +236,10 @@ describe("the list of saved pages", () => {
     expect(built.filter((page) => catalog.byId(page.status.row ?? "") === undefined).map((page) => page.id)).toEqual([]);
     // One page repeats another (the beam saber, posted twice): both name the one row.
     // One page repeats another (one row for two pages) and one page has a balanced version of ours as well (two rows for one page).
-    // Five pages are munitions (special ammunition for a launcher family, no weapon row of their own); three repeat another page and share its row
+    // Six pages are munitions (special ammunition for a launcher family, no weapon row of their own); three repeat another page and share its row
     // (752, 1265, 1548); one has a balanced version of ours as a second row (1126).
     expect(GEAR.length + SOLARIS7_MUNITIONS.length).toBe(SOLARIS7_WEAPON_BUILT - 3 + 1);
-    expect(SOLARIS7_MUNITIONS.length).toBe(5);
+    expect(SOLARIS7_MUNITIONS.length).toBe(6);
     expect(catalog.byId("horizon-laser-is")?.rulesLevel).toBe("fan-made");
     expect(catalog.byId("artillery-laser-is")?.rulesLevel).toBe("unlimited");
     expect(built.filter((page) => page.status.row === "chaos-factor-beam-saber-clan").map((page) => page.id)).toEqual([751, 752]);

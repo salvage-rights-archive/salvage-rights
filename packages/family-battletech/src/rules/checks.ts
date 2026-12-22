@@ -1316,7 +1316,7 @@ export function ammoShortfalls(rules: EditionRules, weapons: AmmoWeapon[], bins:
   for (const w of weapons) {
     const key = w.row.kind !== "ammunition" ? ammoOfWeapon(catalog, w.row.id) : undefined;
     if (key !== undefined && !kinds.has(key)) {
-      kinds.set(key, { first: w, name: w.row.name, weapon: stemOf(w.row.id), machineGun: /machine-gun$/.test(stemOf(w.row.id)), missiles: /^(lrm|srm|mml|atm)-/.exec(w.row.id)?.[1] ?? (launcherFamily(w.row.id)?.feed === "atm" ? "atm" : undefined), carried: 0, count: 1 });
+      kinds.set(key, { first: w, name: w.row.name, weapon: stemOf(w.row.id), machineGun: /machine-gun$/.test(stemOf(w.row.id)), missiles: /^(lrm|srm|mml|atm)-/.exec(w.row.id)?.[1] ?? (["atm", "mg"].find((feed) => launcherFamily(w.row.id)?.feed === feed)), carried: 0, count: 1 });
     }
   }
   // How many weapons of each kind the unit mounts, for a book that asks the least of each weapon.
