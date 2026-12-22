@@ -1615,6 +1615,7 @@ export const SOLARIS7_FIGHTERS: readonly Solaris7UnitRow[] = [
   ["solaris7-fighter-697-dfc-pp-atmosphere","Defiance","DFC-PP Atmosphere",55,"Klinktastic",[],1,"Aerospace fighter"],
   ["solaris7-fighter-697-dfc-pp-space","Defiance","DFC-PP Space",55,"Klinktastic",[],1,"Aerospace fighter"],
   ["solaris7-ship-1167","Defiance MK VII Class (Destroyer)","",370000,"Kit",["new-1562"],1,"WarShip"],
+  ["solaris7-bay-devonshire","Devonshire","",180000,"wolfcannon",[],1,"WarShip"],
   ["solaris7-ship-496","Dragonfly Military Dropship","DFLY-100M",4800,"James the Dark",["new-1100"],1,"DropShip"],
   ["solaris7-fighter-65-f-15tar-alpha","Eagle","F-15TAR Alpha",90,"Ajac",["new-761"],1,"Aerospace fighter"],
   ["solaris7-fighter-65-f-15tar-beta","Eagle","F-15TAR Beta",90,"Ajac",["new-761"],1,"Aerospace fighter"],
