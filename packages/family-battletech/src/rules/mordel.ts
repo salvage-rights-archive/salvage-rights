@@ -13,7 +13,7 @@ import type { Item } from "./walk";
 import { levelAtLeast, lowestLevelFor } from "./levels";
 import { canonSheetActuators } from "./canon-actuators";
 import type { MtfActuators } from "./mtf";
-import { ARM_FULL, armorSpread, armsOf, configurationOf, layout, locationName, mountParts, partMountBase, slotsTaken, splitOf, spreadOf } from "./mech";
+import { ARM_FULL, armorSpread, armsOf, configurationOf, layout, locationName, mountParts, partMountBase, slotsFor, slotsTaken, splitOf, spreadOf, structureSlotsOf } from "./mech";
 import type { LocationCode, MechRecord, Mount, TechBase } from "./mech";
 import { canon, designKey } from "./official";
 import { defaultFixedMounts, resolveBase, resolveConfiguration, splitRecord } from "./omni";
@@ -434,9 +434,9 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     }
   };
   const structure = own(STRUCTURE_TYPES.types, chassis.structure);
-  if (structure) partMounts("structure", structure.name, structure.slots, partMountBase(structure, techBase));
+  if (structure) partMounts("structure", structure.name, structureSlotsOf({ tons: tons ?? 0, chassis }), partMountBase(structure, techBase));
   const armorType = own(ARMOR.types, chassis.armorType);
-  if (armorType) partMounts("armor", armorType.name, armorType.slots, partMountBase(armorType, techBase));
+  if (armorType) partMounts("armor", armorType.name, slotsFor({ tons: tons ?? 0 }, armorType.slots), partMountBase(armorType, techBase));
 
   const find = (name: string, tech: TechBase) => findMordelRow(name, tech, catalog);
 

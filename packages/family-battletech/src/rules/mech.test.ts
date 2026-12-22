@@ -212,14 +212,16 @@ describe("structure points, armor limits and speed", () => {
     },
   );
 
-  // A tripod's internal structure of any type weighs 10 percent more, rounded up to a half ton (IO:AE printed p.159); the
-  // 45-ton endo steel row shows the increase is made on the weight rounded to a half ton: 2.5 becomes 2.75, and so 3.
+  // A tripod's internal structure of any type weighs 10 percent more, rounded up to a half ton (IO:AE printed p.159), once (owner's ruling, 2026-12-22):
+  // 45 tons of endo steel are 2.25, so 2.475 and 2.5. The six printed 135-ton Ares weigh 135 tons only so: 20.25, so 22.275 and 22.5.
   eachRow<[string, number, string, number]>([
     ["standard", 55, "biped", 5.5],
     ["standard", 55, "tripod", 6.5],
     ["standard", 100, "tripod", 11],
     ["endo-steel", 45, "biped", 2.5],
-    ["endo-steel", 45, "tripod", 3],
+    ["endo-steel", 45, "tripod", 2.5],
+    ["endo-composite", 135, "biped", 20.5],
+    ["endo-composite", 135, "tripod", 22.5],
   ])("weighs %s structure on %i tons (%s) at %f tons", (type, tons, configuration, expected) => {
     expect(structureTons(type, tons, configuration)).toBe(expected);
   });

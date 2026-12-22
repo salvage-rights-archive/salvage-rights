@@ -121,6 +121,13 @@ describe("advanced armor on a combat vehicle (TO:AUE p. 92, IO:AE p. 82)", () =>
       expect(checks(build({ ...base, motive: "hover", armor: { ...base.armor, type: "hardened" } }))).toContain("armor:error");
       expect(checks(build({ ...base, omni: {}, armor: { ...base.armor, type: "hardened" } }))).toContain("armor:error");
     }
+    // a Blue Shield adds 0.2 to the armor and structure modifiers (TO:AUE pp. 192-193)
+    {
+      const line = (r: ReturnType<typeof build>, label: string) => vehicleBv(r, catalog).lines.find((l) => l.label === label)?.value ?? 0;
+      const [plain, shielded] = [build(base), build(base, [["b", "blue-shield-is"]])];
+      for (const label of ["Armor points", "Structure points"]) expect(line(shielded, label) / line(plain, label), label).toBeCloseTo(1.2, 6);
+      expect(vehicleBv(shielded, catalog).unvalued).toEqual([]);
+    }
     // modular armor adds its 10 points to the Battle Value without a value of its own, one to a location, and notes its penalties
     {
       const plain = build(base);

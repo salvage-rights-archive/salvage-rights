@@ -90,6 +90,20 @@ describe("TO:AUE turrets and armored components (pp. 95, 159, 217, 223)", () => 
       expect(catalog.factsOf(r.mounts[1] as Mount, r)).toEqual({ tons: 3.5, slots: 0 }); // an AC/10 takes 7 slots
       expect(unitCost(r, catalog).equipment).toBe(200_000 + 7 * 150_000);
     }],
+    ["an armored cockpit weighs a ton in every edition, a command console counts with it in the current books alone, and each slot costs 150,000 (Maximum Tech p. 62; TO:AUE p. 95)", () => {
+      const cockpit = { ...mount("a", "armored-component-is", "HD", null), amount: 1, armors: "Cockpit" };
+      const consoles = [mount("c", "cockpit-command-console-is", "HD", null), { ...mount("b", "armored-component-is", "HD", null), linkedTo: "c" }];
+      const tons = (editionId: string, mounts: Mount[]) => { const r = { ...bipedRecord(), editionId, mounts }; return mounts.filter((m) => m.equipmentId === "armored-component-is").map((m) => catalog.factsOf(m, r)?.tons); };
+      for (const edition of ["tw-tm-so", "master-rules-1998", "master-rules-revised"]) {
+        expect(tons(edition, [cockpit]), edition).toEqual([1]);
+        expect(tons(edition, [{ ...cockpit, armors: "Hip" }]), edition).toEqual([0.5]);
+      }
+      expect(tons("tw-tm-so", consoles)).toEqual([1]);
+      expect(tons("tw-tm-so", [cockpit, ...consoles])).toEqual([1, 0]);
+      expect(tons("master-rules-revised", [cockpit, ...consoles])).toEqual([1, 0.5]);
+      const price = (mounts: Mount[]) => unitCost({ ...bipedRecord(), mounts }, catalog).equipment;
+      expect([price([cockpit]), price(consoles) - price(consoles.slice(0, 1))]).toEqual([150_000, 150_000]);
+    }],
   ])("TO:AUE turrets and armored components (pp. 95, 159, 217, 223): %s", (_name, run) => run());
 });
 

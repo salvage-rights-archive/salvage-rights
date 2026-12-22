@@ -12,7 +12,7 @@ import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon
 import { OPTICAL_PROBE_CITE, SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_VALUES } from "./archaeology-sampson-figures";
 import type { SampsonValue } from "./archaeology-sampson-figures";
-import { PLEIADES_AC12, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM } from "./pleiades-books";
+import { PLEIADES_AC12, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM } from "./pleiades-books";
 
 export interface BvCite {
   book: string;
@@ -332,9 +332,7 @@ export const UNFIXED: Record<string, string> = {
   "docking-collar-pre-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   "docking-collar-post-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   // Items whose BV is a modifier or a figure that depends on the unit, which the BV rules here do not compute (TO:AUE pp.192-197).
-  "blue-shield-is": "it adds 0.2 to the armor type modifier and counts as a Gauss weapon for the defensive rating (TO:AUE pp.192, 194)",
   // Pleiades Mechworks homebrew with no figure of its own: the effect is not one the Battle Value tables price.
-  "blue-saviour-dispersion-field-is": "the dispersion field (halving energy damage, an anti-missile system and an ECM suite in one) is not an effect the Battle Value tables price, and the post prints no value",
   "alcyone-targeting-system-is": "it changes the cluster roll and the target's movement penalty for the launchers it fits, which the Battle Value tables do not price, and the post prints no value",
   "assault-smoke-launcher-is": "it lays smoke and does no damage, which the Battle Value tables do not price, and the post prints no value",
   "sr1-heat-sink-is": "its one jettison of heat is not an effect the Battle Value tables price, and the post prints no value",
@@ -509,12 +507,17 @@ export const BV_RULE_ITEMS: {
   drone: Sourced & { ids: string[]; weaponFactor: number; finalFactor: number };
   /** An armored component adds to the defensive rating a share of the protected item's BV for each slot it armors, or a flat figure a slot for an item with no BV (printed p.192, table note J on p.195). */
   armoredComponent: Sourced & { ids: string[]; share: number; noBvPerSlot: number };
+  /** The Blue Shield adds to the armor and the internal structure type modifiers of any unit (Structural Integrity for an aerospace one), and a 'Mech counts it as a Gauss weapon with a slot in every location but the head. */
+  blueShield: Sourced & { ids: string[]; modifier: number };
+  /** Pleiades' Blue Saviour builds on the Blue Shield; its post prints no Battle Value and this one is ours: the Blue Shield's rule with a slot in the head too, an anti-missile system's
+   * value once (the field works as one), and its 7 heat a turn beside the movement heat, as the Null-Signature System's is counted. That it halves its own energy fire is not counted: it can be switched off. */
+  blueSaviour: Sourced & { ids: string[]; modifier: number; antiMissile: number; heat: number };
 } = {
   signature: {
     cite: { book: TO, page: 193 },
     checked: "page",
     longRangeIds: ["chameleon-lps-is", "null-signature-system-is"], // Chameleon p.193, Null-Signature p.194
-    heat: { "null-signature-system-is": 10, "chameleon-lps-is": 6 }, // heat while active, added to movement heat together (TO:AUE p. 148 Null-Signature System, 10; p. 112 Chameleon LPS, 6; each entry says the two are cumulative)
+    heat: { "null-signature-system-is": 10, "void-signature-system-is": 10, "chameleon-lps-is": 6 }, // heat while active, added to movement heat together (TO:AUE p. 148 Null-Signature System, 10; p. 157 Void-Signature System, 10; p. 112 Chameleon LPS, 6; each entry says the two are cumulative)
     longRangeModifier: 2, // the long-range to-hit modifier (Total Warfare p. 142)
     voidIds: ["void-signature-system-is"], // p.194
     voidModifier: 3,
@@ -526,6 +529,8 @@ export const BV_RULE_ITEMS: {
   aes: { cite: { book: TO, page: 192 }, checked: "page", armIds: ["aes-arm-is", "aes-arm-clan"], legIds: ["aes-leg-is", "aes-leg-clan"], weaponFactor: 1.25, tonnageFactor: 0.1 },
   drone: { cite: { book: TO, page: 193 }, checked: "page", ids: ["drone-operating-system-is", "drone-operating-system-clan"], weaponFactor: 0.8, finalFactor: 0.95 },
   armoredComponent: { cite: { book: TO, page: 192 }, checked: "page", ids: ["armored-component-is", "armored-component-clan"], share: 0.05, noBvPerSlot: 5 },
+  blueShield: { cite: { book: TO, page: 192 }, checked: "page", ids: ["blue-shield-is"], modifier: 0.2 },
+  blueSaviour: { cite: { book: PLEIADES_BLUE_SAVIOUR, page: 1 }, checked: "text", ids: ["blue-saviour-dispersion-field-is"], modifier: 0.2, antiMissile: 32, heat: 7 },
 };
 /** Rows that add to Heat Efficiency (RISC emergency coolant system: +4, IO:AE p. 190). */
 export const HEAT_EFFICIENCY_BONUS: Record<string, number> = { "risc-emergency-coolant-system-is": 4 };
@@ -875,7 +880,7 @@ export const WEAPON_BV: BvGroup[] = [
 /** "Other Equipment" and the physical and industrial items: BV added in full, never sorted by heat. */
 export const EQUIPMENT_BV: BvGroup[] = [
   { ...SAMPSON_BV_CITE, rows: SAMPSON_BV_ROWS.filter(([id]) => !SAMPSON_WEAPON_IDS.has(id)) },
-  { cite: { book: PLEIADES_PERSONAL_ECM, page: 1 }, checked: "text", rows: [["personal-ecm-suite-is", 20, undefined, { defensive: true }]] },
+  { cite: { book: PLEIADES_PERSONAL_ECM, page: 1 }, checked: "text", rows: [["personal-ecm-suite-is", 20, undefined, { defensive: true }], ["blue-saviour-dispersion-field-is", 0, undefined, { none: true }]] },
   { cite: { book: PLEIADES_AMMO_FEED, page: 1 }, checked: "text", rows: [["advanced-ammunition-feed-is", 10]] },
   // Boosted autocannon rounds: the ammunition BV a ton the post's table prints, the entry that values the bin (kind ammunition rows are not added as equipment).
   { cite: { book: PLEIADES_BOOSTED_AMMO, page: 1 }, checked: "text", rows: [["ammo-boosted-ac-2-is", 0, 6, { ammo: ["ammo-boosted-ac-2-is"] }], ["ammo-boosted-ac-5-is", 0, 12, { ammo: ["ammo-boosted-ac-5-is"] }], ["ammo-boosted-ac-10-is", 0, 21, { ammo: ["ammo-boosted-ac-10-is"] }], ["ammo-boosted-ac-12-is", 0, 22, { ammo: ["ammo-boosted-ac-12-is"] }], ["ammo-boosted-ac-20-is", 0, 29, { ammo: ["ammo-boosted-ac-20-is"] }]] },
@@ -976,6 +981,8 @@ export const EQUIPMENT_BV: BvGroup[] = [
       // The Actuator Enhancement System, the Chameleon LPS and the signature systems have a letter or no figure in the tables (note G, pp. 193-194).
       ["aes-arm-is", 0, undefined, { none: true }], ["aes-arm-clan", 0, undefined, { none: true }], ["aes-leg-is", 0, undefined, { none: true }], ["aes-leg-clan", 0, undefined, { none: true }],
       ["chameleon-lps-is", 0, undefined, { none: true }], ["null-signature-system-is", 0, undefined, { none: true }], ["void-signature-system-is", 0, undefined, { none: true }],
+      // The Blue Shield has no BV of its own: it raises the armor and structure modifiers (BV_RULE_ITEMS.blueShield).
+      ["blue-shield-is", 0, undefined, { none: true }],
       // Supercharger: used in the unit ratings but with no BV of its own (note C, TO:AUE p.195)
       ["supercharger-is", 0, undefined, { none: true }], ["supercharger-clan", 0, undefined, { none: true }],
       // The Partial Wing: no BV of its own; its Jumping MP bonus counts in the speed and defensive factors (TO:AUE p.194).

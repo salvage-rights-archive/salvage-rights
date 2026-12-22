@@ -8,7 +8,9 @@ import {
 } from "../data/pleiades-mechworks";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
+import { battleValue } from "./bv";
 import { priceOf } from "./cost";
+import { bipedRecord, mount } from "./fixtures";
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -101,10 +103,15 @@ describe("Pleiades Mechworks equipment", () => {
     expect([catalog.byId("ammo-spitfire-lrm-is")?.feeds, catalog.byId("ammo-beehive-lrm-is")?.feeds]).toEqual([["lrm"], ["lrm"]]);
   });
 
-  it("gives the Personal ECM suite its defensive Battle Value and leaves the Blue Saviour unvalued with a note", () => {
+  it("gives the Personal ECM suite its defensive Battle Value and values the Blue Saviour as a Blue Shield, an anti-missile system and 7 heat", () => {
     const row = [...WEAPON_BV, ...EQUIPMENT_BV].flatMap((group) => group.rows).find(([id]) => id === "personal-ecm-suite-is");
     expect([row?.[1], row?.[3]?.defensive]).toEqual([20, true]);
-    expect([...WEAPON_BV, ...EQUIPMENT_BV].flatMap((group) => group.rows).some(([id]) => id === "blue-saviour-dispersion-field-is")).toBe(false);
+    const field = (["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL"] as const).map((l, i) => mount(`b${String(i)}`, "blue-saviour-dispersion-field-is", l, null));
+    const [plain, fitted] = [battleValue(bipedRecord({ mounts: [] }), catalog), battleValue(bipedRecord({ mounts: field }), catalog)];
+    expect(fitted.defensive.armor).toBeCloseTo(plain.defensive.armor * 1.2, 6);
+    expect(fitted.defensive.structure).toBeCloseTo(plain.defensive.structure * 1.2, 6);
+    expect([fitted.defensive.equipment - plain.defensive.equipment, fitted.defensive.explosiveAmmo, plain.offensive.heatEfficiency - fitted.offensive.heatEfficiency]).toEqual([32, 8, 7]);
+    expect([fitted.unvalued, fitted.zeroByRule]).toEqual([[], []]);
   });
 
   it("prices its own rows from the post and leaves the improved weapons' price to the book that prints it", () => {

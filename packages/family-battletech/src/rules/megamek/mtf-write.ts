@@ -8,7 +8,7 @@ import { quirkWarnings, unitQuirkWords, weaponQuirkWords, written } from "./quir
 import type { Catalog } from "../catalog";
 import { ARMOR as ARMOR_TYPES, STRUCTURE_TYPES } from "../../data/chassis";
 import { clanStructure } from "../case";
-import { LOCATION_NAMES, arcLocation, armorTypeAt, donorTons, industrialRulesOf, layout, maxArmor, patchworkActive, rearArmorOwnMaximum, splitOf, walkMP } from "../mech";
+import { LOCATION_NAMES, arcLocation, armorTypeAt, donorTons, engineRatingOf, industrialRulesOf, layout, maxArmor, patchworkActive, rearArmorOwnMaximum, splitOf, walkMP } from "../mech";
 import { REAR_ARMOR_OWN_MAXIMUM, alternativeRulesUsed } from "../../data/alternative-rules";
 import { rulesetOf } from "../../data/rulesets";
 import type { LocationCode, MechRecord, Mount } from "../mech";
@@ -149,7 +149,8 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   }
   lines.push("");
   put("mass", record.tons);
-  put("engine", `${String(ch.engine.rating)} ${word(ENGINE, ch.engine.type)}${engineClan ? " (Clan) Engine" : " Engine(IS)"}`);
+  // MegaMek keeps the engine as built: a Primitive 'Mech's is a fifth above the rating of its speed (IO:AE p.117).
+  put("engine", `${String(engineRatingOf(record))} ${word(ENGINE, ch.engine.type)}${engineClan ? " (Clan) Engine" : " Engine(IS)"}`);
   const structureWords = (type: string, clanType: boolean) => `${clanType ? "Clan" : "IS"} ${word(STRUCTURE, type)}`;
   const chassisClan = (type: string) => (clanPart(type, record) && type !== "standard") || clan;
   // A FrankenMech's hybrid structure: "structure:Hybrid", then each location's type and its donor's tons (Campaign Operations p.213).

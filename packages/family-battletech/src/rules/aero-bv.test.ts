@@ -47,6 +47,15 @@ describe("aerospace Battle Value", () => {
     expect(bv?.total).toBe(1932);
   });
 
+  it("a Blue Shield adds 0.2 to the armor and Structural Integrity modifiers (TO:AUE pp. 192-193)", () => {
+    const values = (r: AeroRecord) => aeroBattleValue(r, catalog)?.defensive.lines.slice(0, 2).map((l) => l.value) ?? [];
+    const plain = thunderbird();
+    const [armor = 0, si = 0] = values(plain);
+    const shielded = values({ ...plain, mounts: [...plain.mounts, { ...mountsOf([["NO", "blue-shield-is"]])[0]!, id: "bs" }] });
+    expect(shielded[0]).toBeCloseTo(armor * 1.2, 6);
+    expect(shielded[1]).toBeCloseTo(si * 1.2, 6);
+  });
+
   it("current rules: the Dragau II DropShip of the v4.1 example comes to 14,243, arc by arc", () => {
     const r = newAeroRecord({ id: "d", unitType: "dropship", shape: "aerodyne", use: "military", tons: 2000, safeThrust: 9, year: 3070 }, "tw-tm-so");
     const record: AeroRecord = {

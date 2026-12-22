@@ -46,6 +46,7 @@ import { ammoIdOf } from "./vehicle-shared";
 import { launcherFamily } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { CLAN_CASE_IDS, automaticCase, automaticCaseLocations } from "./case";
+import { armorsCockpit } from "./formulas";
 import { armoredParts, armorTypeAt, armorTypesUsed, armsOf, configurationOf, engineRatingOf, industrialRulesOf, patchworkActive, patchworkTons, primitiveRulesOf, superheavyOf } from "./mech";
 import type { LocationCode, MechRecord, Mount } from "./mech";
 import { equipmentItems, mascOf, own, stemOf, tsmOf, TSM_ROWS, weightLine } from "./walk";
@@ -591,7 +592,11 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     else if ("perUnitTon" in found.price) add(equipment, mount.name, found.price.perUnitTon * (tonsKnown ? tons : 0), `${money(found.price.perUnitTon)} x ${tons}`, found);
     else if ("perWeight" in found.price) {
       if (itemTons === undefined) skip(mount.name, "its weight could not be worked out", row.id);
-      else add(equipment, mount.name, found.price.perWeight * itemTons + (found.price.base ?? 0), `${found.price.base ? `${money(found.price.base)} + ` : ""}${money(found.price.perWeight)} x ${itemTons} tons`, found);
+      else if (stemOf(row.id) === "armored-component" && armorsCockpit(mount, record)) {
+        // A ton of armor, but priced by the slot like any other (TO:AUE p. 217).
+        const n = mount.linkedTo === undefined ? Math.max(1, mount.amount ?? 1) : 1;
+        add(equipment, mount.name, found.price.perWeight * 0.5 * n, `${money(found.price.perWeight * 0.5)} x ${String(n)}`, found);
+      } else add(equipment, mount.name, found.price.perWeight * itemTons + (found.price.base ?? 0), `${found.price.base ? `${money(found.price.base)} + ` : ""}${money(found.price.perWeight)} x ${itemTons} tons`, found);
     } else if ("perUnitTonAmountSquared" in found.price) {
       const n = mount.amount ?? row.amount?.min ?? 0;
       add(equipment, mount.name, found.price.perUnitTonAmountSquared * (tonsKnown ? tons : 0) * n * n, `${money(found.price.perUnitTonAmountSquared)} x ${tons} x ${n} x ${n}`, found);

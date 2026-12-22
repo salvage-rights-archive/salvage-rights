@@ -2,7 +2,7 @@
 import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import { runChecks } from "../checks";
-import { layout } from "../mech";
+import { layout, newRecord } from "../mech";
 import type { MechRecord } from "../mech";
 import { ARM, CENTER, HEAD, LEG, STRIDER, sections } from "../mordel-files.fixtures";
 import { fromMtf } from "../mordel-files";
@@ -403,6 +403,22 @@ describe("design quirks in a .mtf file", () => {
       const { text, warnings } = toMtf(record, catalog);
       expect(text).not.toContain("slow_traverse");
       expect(warnings).toContain("Slow Traverse has no MegaMek code, so it is not in the file.");
+    }
+  });
+});
+
+describe("a superheavy 'Mech's file", () => {
+  it("has the superheavy table's structure slots, endo steel 7 and endo composite 4 (IO:AE p.155), and half a Clan endo steel's 7, where the file puts them", () => {
+    for (const [structure, slots] of [["endo-steel", 7], ["endo-composite", 4], ["endo-steel-clan", 4]] as const) {
+      const made = newRecord({ chassis: "Colossus", model: "C-1", tons: 150, walk: 2, techBase: structure === "endo-steel-clan" ? "clan" : "inner-sphere", configuration: "tripod", year: 3140, rulesLevel: "advanced", unitType: "mech" }, "total-warfare", "colossus");
+      made.chassis.structure = structure;
+      for (let i = 0; i < slots; i += 1) made.mounts.push({ id: `structure-${String(i + 1)}`, equipmentId: null, part: "structure", name: structure, techBase: "inner-sphere", location: i < 4 ? "LT" : "RT", slot: 11 - (i % 4) });
+      let n = 0;
+      const back = fromMtf(toMtf(made, catalog).text, catalog, "total-warfare", "2026-12-22T00:00:00Z", () => `id-${String((n += 1))}`);
+      if (!back.ok) throw new Error(back.message);
+      const at = (r: MechRecord) => r.mounts.filter((m) => m.part === "structure").map((m) => `${String(m.location)}${String(m.slot)}`).sort();
+      expect(at(back.record)).toEqual(at(made));
+      expect(back.notes.join(" ")).not.toMatch(/do not add up/);
     }
   });
 });

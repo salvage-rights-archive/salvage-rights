@@ -2,7 +2,7 @@
 // Type Modifiers, Defensive Factors and Speed Factor tables (printed pp. 315-316) and the item values in data/bv.ts, which the 'Mech method
 // shares. Nothing here throws: an item the book prints no BV for is left out of the total and listed in `unvalued`, and `complete` says so.
 import { VEHICULAR_STEALTH } from "../../data/chassis";
-import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, LAUNCHER_MUNITIONS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS, UNFIXED, UNLISTED_IS_ZERO } from "../../data/bv";
+import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, BV_RULE_ITEMS, LAUNCHER_MUNITIONS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS, UNFIXED, UNLISTED_IS_ZERO } from "../../data/bv";
 import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, VEHICLE_CHASSIS_BV, motiveOf } from "../../data/vehicle";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../../data/control-systems";
@@ -190,8 +190,11 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
   const defensiveAmmoCounted = Math.min(defensiveAmmo, amsCap);
 
   // The armor type modifier (TM p. 315; TO:AUE p. 192 extends it to every unit but infantry); a type the tables do not list counts 1.
-  const armorModifier = own(ARMOR_BV_MODIFIER.values, record.armor.type) ?? own(ADVANCED_BV_MODIFIERS.armor, record.armor.type)?.value ?? 1;
-  const defensiveBase = armor * VEHICLE_BV.armorFactor * armorModifier + structure * VEHICLE_BV.structureFactor + defensiveEquipment + defensiveAmmoCounted;
+  // A Blue Shield adds 0.2 to it and to the structure's (TO:AUE pp. 192-193).
+  const blueShield = record.mounts.some((m) => m.equipmentId !== null && BV_RULE_ITEMS.blueShield.ids.includes(m.equipmentId)) ? BV_RULE_ITEMS.blueShield.modifier : 0;
+  const armorModifier = tidy((own(ARMOR_BV_MODIFIER.values, record.armor.type) ?? own(ADVANCED_BV_MODIFIERS.armor, record.armor.type)?.value ?? 1) + blueShield);
+  const structureModifier = 1 + blueShield;
+  const defensiveBase = armor * VEHICLE_BV.armorFactor * armorModifier + structure * VEHICLE_BV.structureFactor * structureModifier + defensiveEquipment + defensiveAmmoCounted;
   // The chassis modifications add to the unit type modifier (TO:AUE p. 193), each once.
   const chassisAdd = [...new Set(record.mounts.map((m) => stemOf(m.equipmentId ?? "")))].reduce((sum, s) => sum + (own(VEHICLE_CHASSIS_BV.add, s) ? (VEHICLE_CHASSIS_BV.add[s] ?? 0) : 0), 0);
   const typeModifier = tidy((motive?.bvModifier ?? 1) + chassisAdd);
@@ -199,7 +202,7 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
   const defensive = defensiveBase * typeModifier * factor;
   lines.push(
     { label: "Armor points", value: armor * VEHICLE_BV.armorFactor * armorModifier, note: `${String(armor)} x ${String(VEHICLE_BV.armorFactor)}${armorModifier === 1 ? "" : ` x ${String(armorModifier)} (armor type)`}` },
-    { label: "Structure points", value: structure * VEHICLE_BV.structureFactor, note: `${String(structure)} x ${String(VEHICLE_BV.structureFactor)}` },
+    { label: "Structure points", value: structure * VEHICLE_BV.structureFactor * structureModifier, note: `${String(structure)} x ${String(VEHICLE_BV.structureFactor)}${structureModifier === 1 ? "" : ` x ${String(structureModifier)} (Blue Shield)`}` },
     { label: "Defensive equipment", value: defensiveEquipment + defensiveAmmoCounted },
     { label: "Unit type modifier", value: typeModifier },
     { label: "Defensive factor", value: tidy(factor), note: `flank ${String(flankMP(record))} MP` },

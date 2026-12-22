@@ -40,7 +40,7 @@ import { DEFAULT_LEVEL, heatSinkMixAllowed, levelAtLeast, levelItems, levelOfRec
 import type { PrototypeMark } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
-import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, rearArmorOwnMaximum, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
+import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, rearArmorOwnMaximum, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, isRetroTech, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
 import { mechOmni } from "./omni";
 import { EXTENDABLE_TURRET_CITE, EXTENDABLE_TURRET_IDS } from "../data/extendable-turret";
@@ -1772,7 +1772,7 @@ function superheavyCheck({ record, catalog }: CheckInput): Finding[] {
 /**
  * The Primitive 'Mech construction changes (Interstellar Operations: Alternate Eras, printed pp.115-118): Inner Sphere, a biped or quad, the parts the type's rules
  * list, jump jets only from their prototype year and only on a fusion or fission engine, no improved jets, boosters or speed and strength enhancements, and equipment
- * introduced by 2500. The engine rating's rise is in `engineRatingOf`; the armor, cockpit and structure weights and prices are the standard ones.
+ * introduced by 2500, the last two not for RetroTech (one built after 2520). The engine rating's rise is in `engineRatingOf`; the armor, cockpit and structure weights and prices are the standard ones.
  */
 function primitiveCheck({ record, catalog }: CheckInput): Finding[] {
   const rules = primitiveRulesOf(record);
@@ -1808,6 +1808,7 @@ function primitiveCheck({ record, catalog }: CheckInput): Finding[] {
   if (jets.length > 0 && own(ENGINE_TYPES.types, chassis.engine.type) && !rules.jumpEngines.includes(chassis.engine.type)) {
     add("error", `A Primitive 'Mech may mount jump jets only with a fusion or fission engine; this one has ${partName(ENGINE_TYPES, chassis.engine.type)}.`, { field: "chassis.engine" });
   }
+  if (isRetroTech(record)) return out; // weapons, equipment and jump jets of any era (IO:AE p.116)
   for (const mount of record.mounts) {
     const row = rowOf(catalog, record, mount);
     if (!row) continue;

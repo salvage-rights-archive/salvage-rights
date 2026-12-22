@@ -5,7 +5,7 @@ import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../data/control-systems";
 import { AERO_BAY_PRICES, DROPSHIP_COLLAR_BY_YEAR, AERO_BV_METHOD, AERO_BV_OVERLAYS, AERO_CAPITAL_AMMO_PRICES, AERO_CAPITAL_COST, AT2R_LEAVES_OUT, AERO_COST, AERO_PRICE_OVERLAYS, AT2_BV_RULES, STATION_MULTIPLIERS, STATION_MULTIPLIER_CITE, TM_AERO_BV_RULES } from "../data/aero-bv";
 import type { AeroBvMethod, AeroCostFigures, CapitalCostFigures } from "../data/aero-bv";
 import { SMALL_AEROSPACE_COCKPIT, CAPITAL_FIGURES, CAPITAL_SYSTEMS, craftBaysFor, capitalSystemFigure, fighterArmorTypes, fighterPatchworkTypes, figureOf } from "../data/aero";
-import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, BV_METHOD, HEAT_MULTIPLIER, TARGETING_COMPUTER_IDS } from "../data/bv";
+import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, BV_METHOD, BV_RULE_ITEMS, HEAT_MULTIPLIER, TARGETING_COMPUTER_IDS } from "../data/bv";
 import { VEHICULAR_STEALTH } from "../data/chassis";
 import { modularPoints } from "./advanced-armor";
 import type { BvOptions } from "../data/bv";
@@ -335,7 +335,10 @@ function tmBv(record: AeroRecord, catalog: Catalog, method: AeroBvMethod, frame:
   // The Armor Type Modifier of a fighter's armor (TO:AUE p. 192: aerospace units apply the same table), the modular armor it carries (counted at that modifier, its penalties not counted),
   // and the 0.3 a fighter with vehicular stealth armor adds to its unit type modifier.
   const armorType = frame.kind === "fighter" && !fighterPatchworkActive(record) ? fighterArmorTypes(record.editionId).find((t) => t.id === record.armor.type) : undefined;
-  const armorMod = armorType === undefined ? 1 : (own(ARMOR_BV_MODIFIER.values, armorType.like) ?? own(ADVANCED_BV_MODIFIERS.armor, armorType.like)?.value ?? 1);
+  // A Blue Shield adds 0.2 to that modifier and to the Structural Integrity (TO:AUE pp. 192-193).
+  const blueShield = record.mounts.some((m) => m.equipmentId !== null && BV_RULE_ITEMS.blueShield.ids.includes(m.equipmentId)) ? BV_RULE_ITEMS.blueShield.modifier : 0;
+  const armorMod = tidy((armorType === undefined ? 1 : (own(ARMOR_BV_MODIFIER.values, armorType.like) ?? own(ADVANCED_BV_MODIFIERS.armor, armorType.like)?.value ?? 1)) + blueShield);
+  const siMod = 1 + blueShield;
   const modular = frame.kind === "fighter" ? modularPoints(record.mounts) : 0;
   const stealthExtra = frame.kind === "fighter" && record.armor.type === VEHICULAR_STEALTH.id && !fighterPatchworkActive(record) ? VEHICULAR_STEALTH.fighterTypeModifier : 0;
   if (fighterPatchworkActive(record)) notes.push("Patchwork armor: the aerospace method gives no armor type a modifier, so every armor point counts the same wherever it sits (TechManual Battle Value v4.1 p. 313, step 1; Tactical Operations: AUE p. 194 works the armor location by location, which here changes nothing).");
@@ -349,7 +352,7 @@ function tmBv(record: AeroRecord, catalog: Catalog, method: AeroBvMethod, frame:
   );
   const lines: AeroBvLine[] = [
     { label: `Armor (${String(frame.armor + modular)} x ${String(capital ? method.capitalArmor : method.armor)}${armorMod === 1 ? "" : ` x ${String(armorMod)} armor type`})`, value: (frame.armor + modular) * (capital ? method.capitalArmor : method.armor) * armorMod },
-    { label: `Structural Integrity (${String(frame.si)} x ${String(capital ? method.capitalSi : method.si)})`, value: frame.si * (capital ? method.capitalSi : method.si) },
+    { label: `Structural Integrity (${String(frame.si)} x ${String(capital ? method.capitalSi : method.si)}${siMod === 1 ? "" : ` x ${String(siMod)} Blue Shield`})`, value: frame.si * (capital ? method.capitalSi : method.si) * siMod },
     { label: "Defensive equipment and its ammunition", value: parts.defensiveEquipment + defensiveAmmo },
   ];
   const retro = Math.min(parts.retroStreak, retroStreakCap(parts.launchers));

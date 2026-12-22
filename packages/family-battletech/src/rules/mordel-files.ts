@@ -13,7 +13,7 @@ import { megamekRow, spellings } from "./megamek/names";
 import { standardAmmoOf } from "./megamek/munitions";
 import { armActuators, FIXED_LINES, hasShoulder, lineMarks, parseMtfActuators, plainLine, readMtf, SECTION_NAMES } from "./mtf";
 import { syncArmorMounts } from "./part-mounts";
-import { LOCATION_NAMES, layout, slotsFor } from "./mech";
+import { LOCATION_NAMES, layout, primitiveSpeedRating, slotsFor } from "./mech";
 import type { LocationCode, MechRecord, MordelSource } from "./mech";
 import { newAsUnit, parseDamage, parseMove, parseSpecials } from "./as-unit";
 import type { AsCard, AsDamage, AsUnit } from "./as-unit";
@@ -376,6 +376,11 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   const industrialStructure = /^industrial$/i.test(structure?.type ?? "") && tons <= 100;
   const industrial = industrialStructure || /industrial/i.test(cockpit ?? "");
   const cockpitRead = industrialStructure && /^standard$/i.test(cockpit ?? "Standard") ? "Industrial AFC" : cockpit;
+  // A Primitive 'Mech is known by its cockpit, which no other kind may have (IO:AE p.117). Its engine line holds the engine as built, a fifth above the rating of its speed.
+  const primitive = !mixed && unitTech !== "Clan" && /^primitive/i.test(cockpit ?? "");
+  const walkSaid = Number(/^\s*(\d+)/.exec(key("walk mp") ?? "")?.[1] ?? Number.NaN);
+  const speed = primitive ? primitiveSpeedRating(Number(engine[1]), tons, Number.isFinite(walkSaid) ? walkSaid : undefined, industrial ? "primitive-industrialmech" : "primitive-mech") : undefined;
+  if (speed && !speed.agrees) notes.push(`The file gives this Primitive 'Mech an engine rated ${engine[1] ?? ""}, but its walking speed of ${String(walkSaid)} needs one built as a ${String(speed.raised)}; the speed is kept.`);
   // A Land-Air 'Mech's kind is on its own line; Mordel spells the two kinds in the configuration (IO:AE p.108).
   const lamKind = key("lam");
   const response: Json = {
@@ -387,14 +392,14 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
       designer,
       tons,
       year: Number.isFinite(year) ? year : null,
-      tech_base: mixed ? "Mixed" : (unitTech ?? null),
+      tech_base: mixed ? "Mixed" : primitive ? "Primitive" : (unitTech ?? null),
       mixed_tech: mixed,
       // MegaMek writes "Biped OmniMek" now, "Biped Omnimech" before, and "Biped FrankenMek" for a FrankenMech (read below).
       configuration: lamKind && /^lam\b/i.test(key("config") ?? "") ? `Land-Air (${lamKind})` : (key("config") ?? "").replace(/\s*(?:omni|franken)\s*me(?:c?h|k)\s*$/i, "").trim(),
       rules_level: Number.isInteger(rulesNumber) && rulesNumber >= 1 && rulesNumber <= 4 ? LEVEL_NAMES[rulesNumber - 1] : (key("rules level") ?? null),
       era: era ?? null,
       // A Clan engine is written "XL (Clan) Engine": the tag inside the name is its tech base.
-      engine: { type: engine[2]?.replace(/\s*engine$/i, "").replace(/\s*\(clan\)/i, "").trim(), rating: Number(engine[1]), technology: /\(clan\)/i.test(engine[2] ?? "") ? "Clan" : (engineTech ?? null) },
+      engine: { type: engine[2]?.replace(/\s*engine$/i, "").replace(/\s*\(clan\)/i, "").trim(), rating: speed?.rating ?? Number(engine[1]), technology: /\(clan\)/i.test(engine[2] ?? "") ? "Clan" : (engineTech ?? null) },
       gyro: gyro ? { type: gyro } : null,
       cockpit: cockpitRead ? { type: cockpitRead } : null,
       structure: part(structure) ?? null,
@@ -558,6 +563,13 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
       }
     }
     if (fileFits) kept = kept.filter((n) => !/^Mordel does not say where the .* slots are\./.test(n));
+  }
+  // No .mtf says which cargo a dumper empties (TechManual p.243): the cargo in its own location, else the first on the unit.
+  for (const dumper of record.mounts) {
+    if (dumper.linkedTo !== undefined || !dumper.equipmentId?.startsWith("dumper-")) continue;
+    const cargo = record.mounts.filter((m) => m.equipmentId?.startsWith("cargo-"));
+    const near = cargo.find((m) => m.location === dumper.location) ?? cargo[0];
+    if (near) dumper.linkedTo = near.id;
   }
   // A part whose count is not the file's was placed before the items took the file's slots: each of its slots that an item now holds
   // moves to the first free one of the file's slots for that part, else the first free slot in its location, else any free slot.

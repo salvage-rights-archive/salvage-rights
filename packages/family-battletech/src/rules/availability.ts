@@ -20,7 +20,7 @@ import { mountableOn } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, partLevel } from "./levels";
 import { SUPERHEAVY } from "../data/chassis";
-import { industrialRulesOf, mechTypeOf, primitiveRulesOf, requiredCockpit, superheavyOf } from "./mech";
+import { industrialRulesOf, mechTypeOf, isRetroTech, primitiveRulesOf, requiredCockpit, superheavyOf } from "./mech";
 import type { MechRecord } from "./mech";
 import { mechOmni } from "./omni";
 import { datesText, eraOfRecord, eraOfYear, erasOfYear, partPrototype, partSpans, phaseIn, rowPhase, superheavyPhase, windowOf } from "./time";
@@ -177,7 +177,7 @@ export function equipmentBarredFor(row: EquipmentRow, record: Subject): boolean 
   if (stem === "wheels" && record.configuration !== "quadvee") return true;
   if (record.tons !== undefined && superheavyOf({ tons: record.tons }) && SUPERHEAVY.barred.some((b) => b.stems.includes(stem))) return true;
   const primitive = primitiveRulesOf(record);
-  if (!primitive) return false;
+  if (!primitive || isRetroTech(record)) return false;
   const first = row.availability.length === 0 ? undefined : Math.min(...row.availability.map((s) => s.from));
   return primitive.barredStems.includes(stem) || (first !== undefined && first > primitive.equipmentUntil);
 }

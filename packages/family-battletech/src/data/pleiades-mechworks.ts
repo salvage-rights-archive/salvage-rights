@@ -101,8 +101,8 @@ export const PLEIADES_EQUIPMENT: EquipmentGroup[] = [
   {
     // The Blue Saviour Dispersion Field (2026-05-31): 5 tons and one slot in every location of a 'Mech, the head included
     // (eight mounts, each carrying the weight, as the Blue Shield row is built), introduced 3151 as the post prints. Its play
-    // rules are kept as the printed note; its price is ours (the post prints none) and its Battle Value is left unvalued with
-    // a note (data/bv.ts), as the Blue Shield's is.
+    // rules are kept as the printed note; its price and its Battle Value are ours (the post prints neither): the Blue Shield's
+    // rule, an anti-missile system and 7 heat (BV_RULE_ITEMS.blueSaviour, data/bv.ts).
     defaults: { kind: "other", techBase: "inner-sphere", rulesLevel: "fan-made", credit: PLEIADES_CREDIT_TOGETHER, checked: "text", units: ["mech", "industrialmech"], cite: { book: PLEIADES_BLUE_SAVIOUR, page: 1 } },
     items: [
       {

@@ -1463,6 +1463,10 @@ export interface PrimitiveRules {
   ratingStep: number;
   /** The last year of introduction an item may have: "an introduction date of 2500 or earlier". */
   equipmentUntil: number;
+  /** The last year of true primitive construction. One built later is RetroTech (IO:AE p.116): the same frame, with weapons, equipment and jump jets of any era. */
+  retroAfter: number;
+  /** Heat sinks that weigh nothing, by engine type "as per the normal rules in TechManual (see p. 71, TM)" (IO:AE p.118). */
+  freeHeatSinks: Record<string, number>;
   /** The part keys the type may use, by table, the way an IndustrialMech's rules list them. */
   parts: Record<"structure" | "engine" | "gyro" | "cockpit" | "heatSink" | "myomer" | "armor", string[]>;
   /** The first year a primitive 'Mech may jump (the prototype jump jets, IO:AE p.114: introduced 2464) and the engines that may power jump jets. */
@@ -1949,6 +1953,8 @@ const PRIMITIVE_COMMON = {
   ratingFactor: 1.2,
   ratingStep: 5,
   equipmentUntil: 2500,
+  retroAfter: 2520,
+  freeHeatSinks: industrialRules.freeHeatSinks,
   jumpFrom: 2464,
   jumpEngines: ["standard", "fission"],
   barredStems: ["improved-jump-jet", "mechanical-jump-booster", "partial-wing", "jump-pack", "masc", "supercharger", "aes-arm", "aes-leg"],
@@ -1969,7 +1975,7 @@ MECH_TYPES.push(
     cite: IO_PRIMITIVE(116),
     availabilityCite: IO_PRIMITIVE(44),
     checked: "page",
-    availability: [{ from: 2443, to: 2520 }],
+    availability: [{ from: 2443, to: 2520 }, { from: 2521 }], // from 2521 as RetroTech (p.116)
     prototypeYear: 2439,
     tonnage: { min: 10, max: 100, step: 5, cite: IO_PRIMITIVE(116) },
     primitive: { ...PRIMITIVE_COMMON, parts: { structure: ["standard"], engine: ["standard", "ice", "fuel-cell", "fission"], gyro: ["standard"], cockpit: ["primitive"], heatSink: ["single"], myomer: ["standard"], armor: ["primitive"] } },
@@ -1984,7 +1990,7 @@ MECH_TYPES.push(
     cite: IO_PRIMITIVE(116),
     availabilityCite: IO_PRIMITIVE(44),
     checked: "page",
-    availability: [{ from: 2350, to: 2520 }],
+    availability: [{ from: 2350, to: 2520 }, { from: 2521 }], // from 2521 as RetroTech (p.116)
     prototypeYear: 2300,
     tonnage: { min: 10, max: 100, step: 5, cite: IO_PRIMITIVE(116) },
     primitive: { ...PRIMITIVE_COMMON, parts: { structure: ["industrial"], engine: ["standard", "ice", "fuel-cell", "fission"], gyro: ["standard"], cockpit: ["primitive-industrial"], heatSink: ["single"], myomer: ["standard"], armor: ["commercial"] } },

@@ -1371,8 +1371,8 @@ export const OTHER: EquipmentGroup[] = [
   },
   {
     // Armored components and the armored motive system (TO:AUE printed p. 95 rules, p. 217 construction data, read against the page images). An armored
-    // component is one mount linked to the item it armors: half a ton for each of that item's slots, at least half a ton (the cockpit's own extra ton
-    // is the chassis', not this row's), no slot of its own, 150,000 C-bills for each slot armored. Prototype ("P") years only (3061 for both tech
+    // component is one mount linked to the item it armors: half a ton for each of that item's slots, at least half a ton (the cockpit a ton, once:
+    // rules/formulas.ts `armorsCockpit`), no slot of its own, 150,000 C-bills for each slot armored. Prototype ("P") years only (3061 for both tech
     // bases; the motive system 3071 Inner Sphere and 3057 Clan). Experimental. Ammunition bins, CASE and "roll again" items cannot be armored (p. 95).
     defaults: { kind: "other", cite: { book: TO, page: 217 }, playCite: { book: TO, page: 95 }, checked: "page", slots: 0, rulesLevel: "experimental" },
     items: [

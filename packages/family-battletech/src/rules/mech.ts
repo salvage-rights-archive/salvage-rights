@@ -381,6 +381,21 @@ export function engineRatingOf(record: Pick<MechRecord, "unitType" | "chassis">)
   return Math.ceil(Math.round(rating * rules.ratingFactor * 1e4) / 1e4 / rules.ratingStep) * rules.ratingStep;
 }
 
+/** Whether a Primitive 'Mech is RetroTech: one built after the last true Primitives, which takes weapons, equipment and jump jets of any era on the same frame (IO:AE p.116). */
+export const isRetroTech = (record: Pick<MechRecord, "unitType"> & { year: number | null }): boolean => record.year !== null && record.year > (primitiveRulesOf(record)?.retroAfter ?? Infinity);
+
+/** The rating a Primitive 'Mech's speed asks for, from the raised one a MegaMek file keeps (its engine line holds the engine as built, 1.2 times over): the speed the file gives says it, else
+ * the walking speed whose raised rating is the file's. `agrees` is false where the file's engine is neither the raised rating nor the plain one. */
+export function primitiveSpeedRating(built: number, tons: number, walk: number | undefined, unitType: MechRecord["unitType"]): { rating: number; raised: number; agrees: boolean } | undefined {
+  const raise = (rating: number) => engineRatingOf({ unitType, chassis: { engine: { rating } } } as Pick<MechRecord, "unitType" | "chassis">);
+  if (walk !== undefined && walk > 0) {
+    const rating = walk * tons;
+    return { rating, raised: raise(rating), agrees: built === raise(rating) || built === rating };
+  }
+  for (let rating = tons; rating <= built; rating += tons) if (raise(rating) === built) return { rating, raised: built, agrees: true };
+  return undefined;
+}
+
 /** The superheavy rules (IO:AE pp.153-157) when the 'Mech is above the weight of a standard one, else undefined. A superheavy 'Mech is a
  * BattleMech or IndustrialMech of more than 100 tons; the weight check says whether the number is one the rules allow. */
 export const superheavyOf = (record: Pick<MechRecord, "tons">): SuperheavyRules | undefined => (record.tons > SUPERHEAVY.standardMaxTons ? SUPERHEAVY : undefined);
@@ -395,18 +410,19 @@ export const structureRowOf = (tons: number, editionId?: string): StructureRow |
   if (mine === undefined) return base;
   return base === undefined ? (mine as StructureRow) : { ...base, ...mine };
 };
-/** The critical slots a structure type takes on this 'Mech: the superheavy table's where it prints one (endo steel 7, endo composite 4), else the type's own. */
+/** The critical slots a structure type takes on this 'Mech: the superheavy table's where it prints one (endo steel 7, endo composite 4), else half
+ * the type's own there, as every item takes (a Clan endo steel's 7 make 4), and the type's own on any other 'Mech. */
 export function structureSlotsOf(record: Pick<MechRecord, "tons" | "chassis">): number {
   const type = own(STRUCTURE_TYPES.types, record.chassis.structure);
   if (!type) return 0;
-  return superheavyOf(record) ? (own(SUPERHEAVY.structure.slots, record.chassis.structure) ?? 0) : type.slots;
+  return superheavyOf(record) ? (own(SUPERHEAVY.structure.slots, record.chassis.structure) ?? slotsFor(record, type.slots)) : type.slots;
 }
 
 /** Heat sinks that cost no tonnage: ten with a fusion engine, and for an IndustrialMech what its engine type gives (TechManual p.71). */
 export function freeHeatSinks(record: Pick<MechRecord, "unitType" | "chassis">): number {
   if (own(ENGINE_TYPES.types, record.chassis.engine.type)?.iceMech === true) return 0; // an internal combustion 'Mech adds all its heat sinks (Maximum Tech p. 64)
   if (own(HEAT_SINKS.types, record.chassis.heatSinks.type)?.notInEngine) return 0; // a prototype double cannot sit in an engine (IO:AE p.65)
-  const free = industrialRulesOf(record)?.freeHeatSinks;
+  const free = (primitiveRulesOf(record) ?? industrialRulesOf(record))?.freeHeatSinks;
   return free === undefined ? HEAT_SINK_RULES.freeWithEngine : (own(free, record.chassis.engine.type) ?? HEAT_SINK_RULES.freeWithEngine);
 }
 
@@ -541,17 +557,16 @@ export function engineTons(type: string, rating: number, fractional = false, edi
 }
 
 /** Structure weight: a tenth of the tonnage, times the type's factor, rounded up to a half ton; a tripod's is then 10 percent
- * heavier, rounded up to a half ton again (IO:AE printed p.159). null if unknown. */
+ * heavier before that one rounding (IO:AE printed p.159; owner's ruling, 2026-12-22, by the printed Ares). null if unknown. */
 export function structureTons(type: string, tons: number, configuration = "biped", utilityShare: number | undefined = undefined, fractional = false, editionId?: string): number | null {
   const structure = own(STRUCTURE_TYPES.types, type);
   if (!structure || !structureRowOf(tons, editionId)) return null;
   // A superheavy 'Mech's structure weighs twice what the type's share of a standard one does (IO:AE printed p.155: 20, 10, 15 and 40 percent).
   // A utility 'Mech allocates a fixed share of its tonnage to internal structure, whatever the type (Maximum Tech p. 64, the share is the edition's data).
   const heavy = tons > SUPERHEAVY.standardMaxTons ? SUPERHEAVY.structure.weightMultiplier : 1;
-  const exact = utilityShare === undefined ? tons * STRUCTURE_WEIGHT.fractionOfTons * structure.weightFactor * heavy : tons * utilityShare;
-  const base = fractional ? Math.round(exact * 100) / 100 : ceilHalf(exact); // fractional accounting keeps the fraction (Maximum Tech p. 57)
-  const extra = configurationOf(configuration)?.structureExtra;
-  return extra === undefined ? base : ceilHalf(base * (1 + extra));
+  const share = utilityShare === undefined ? tons * STRUCTURE_WEIGHT.fractionOfTons * structure.weightFactor * heavy : tons * utilityShare;
+  const exact = share * (1 + (configurationOf(configuration)?.structureExtra ?? 0));
+  return fractional ? Math.round(exact * 100) / 100 : ceilHalf(exact); // fractional accounting keeps the fraction (Maximum Tech p. 57)
 }
 
 /** The tonnage of the donor 'Mech a location came from: the record's own, unless a FrankenMech names another donor. */

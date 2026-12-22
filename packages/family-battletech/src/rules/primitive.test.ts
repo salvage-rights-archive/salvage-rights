@@ -7,7 +7,9 @@ import { runChecks } from "./checks";
 import { unitCost } from "./cost";
 import { levelItems } from "./levels";
 import { equipmentAvailable, partAvailable, typeAvailable } from "./availability";
-import { editRecord, engineRatingOf, newRecord, weights } from "./mech";
+import { toMtf } from "./megamek/mtf-write";
+import { fromMtf } from "./mordel-files";
+import { editRecord, engineRatingOf, freeHeatSinks, newRecord, weights } from "./mech";
 import type { MechRecord, Mount } from "./mech";
 
 const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER]));
@@ -67,12 +69,12 @@ describe("a Primitive 'Mech", () => {
     expect(messages(editRecord(mackie({ year: 2480 }), (d) => void d.mounts.push(mountAt("er", "er-large-laser-is", "RA", 4)))).some((m) => m.includes("introduced by 2500"))).toBe(true);
   });
 
-  it("needs Advanced rules and its years: a BattleMech from 2443 (prototype 2439), an IndustrialMech from 2350, both gone after 2520 (and 2 more checks, each labelled in the body)", () => {
-    // needs Advanced rules and its years: a BattleMech from 2443 (prototype 2439), an IndustrialMech from 2350, both gone after 2520
+  it("needs Advanced rules and its years: a BattleMech from 2443 (prototype 2439), an IndustrialMech from 2350, both RetroTech after 2520 (and 2 more checks, each labelled in the body)", () => {
+    // needs Advanced rules and its years: a BattleMech from 2443 (prototype 2439), an IndustrialMech from 2350, both RetroTech after 2520
     {
       expect(levelItems(mackie(), catalog).find((i) => i.what === "type")?.level).toBe("advanced");
       const subject = (unitType: "primitive-mech" | "primitive-industrialmech", year: number) => ({ techBase: "inner-sphere" as const, year, rulesLevel: "advanced" as const, era: undefined, unitType });
-      expect([2438, 2439, 2443, 2521].map((year) => typeAvailable("primitive-mech", subject("primitive-mech", year)))).toEqual([false, false, true, false]);
+      expect([2438, 2439, 2443, 2521, 3075].map((year) => typeAvailable("primitive-mech", subject("primitive-mech", year)))).toEqual([false, false, true, true, true]); // after 2520 it is built as RetroTech (p.116)
       expect(typeAvailable("primitive-industrialmech", subject("primitive-industrialmech", 2351))).toBe(true);
       expect(typeAvailable("primitive-mech", { ...subject("primitive-mech", 2445), rulesLevel: "standard" })).toBe(false);
     }
@@ -90,5 +92,69 @@ describe("a Primitive 'Mech", () => {
       const row = (id: string) => catalog.byId(id)!;
       expect([equipmentAvailable(row("medium-laser-is"), subject, catalog), equipmentAvailable(row("er-large-laser-is"), subject, catalog), equipmentAvailable(row("improved-jump-jet-is"), subject, catalog)]).toEqual([true, false, false]);
     }
+  });
+});
+
+describe("a RetroTech 'Mech, a Primitive one built after 2520 (IO:AE p.116)", () => {
+  const retro = (patch: (d: MechRecord) => void = () => undefined) => editRecord(mackie({ year: 3075 }), patch);
+
+  it("mounts weapons, equipment and jump jets of any era, and no modern armor or structure", () => {
+    expect(messages(retro())).toEqual([]);
+    expect(messages(retro((d) => void d.mounts.push(mountAt("er", "er-large-laser-is", "RA", 4), mountAt("jj", "improved-jump-jet-is", "LL", 4)))).filter((m) => /primitive/i.test(m))).toEqual([]);
+    expect(messages(retro((d) => void (d.chassis.structure = "endo-steel"))).some((m) => m.includes("Endo Steel structure is not allowed"))).toBe(true);
+    expect(messages(retro((d) => void (d.chassis.armorType = "ferro-fibrous"))).some((m) => m.includes("armor is not allowed"))).toBe(true);
+    const subject = { ...mackie({ year: 3075 }), tons: 100 };
+    expect(equipmentAvailable(catalog.byId("er-large-laser-is")!, subject, catalog)).toBe(true);
+    expect(partAvailable("armor", "ferro-fibrous", subject)).toBe(false);
+  });
+
+  it("has the weight-free heat sinks of its engine type, as any Primitive 'Mech has: ten for fusion, five for fission, one for a fuel cell, none for internal combustion (TechManual p.71)", () => {
+    const sinks = (type: string) => freeHeatSinks({ unitType: "primitive-mech", chassis: { ...mackie().chassis, engine: { type, rating: 300 } } });
+    expect(["standard", "fission", "fuel-cell", "ice"].map(sinks)).toEqual([10, 5, 1, 0]);
+  });
+});
+
+describe("a Primitive 'Mech in a .mtf file", () => {
+  const read = (text: string) => {
+    let n = 0;
+    const result = fromMtf(text, catalog, "total-warfare", "2026-12-22T00:00:00Z", () => `id-${String((n += 1))}`);
+    if (!result.ok) throw new Error(result.message);
+    return result;
+  };
+
+  it("is written with the raised engine rating MegaMek keeps, and read back as the Primitive 'Mech it was, with the rating of its speed", () => {
+    const { text } = toMtf(mackie(), catalog);
+    expect(text).toMatch(/^engine:360 Fusion Engine/m);
+    expect(text).toMatch(/^cockpit:Primitive Cockpit$/m);
+    const { record } = read(text);
+    expect([record.unitType, record.techBase, record.chassis.engine.rating, record.chassis.cockpit, record.chassis.armorType]).toEqual(["primitive-mech", "inner-sphere", 300, "primitive", "primitive"]);
+    expect(weights(record, catalog.factsOf).total).toBe(weights(mackie(), catalog.factsOf).total);
+  });
+
+  it("reads a Primitive IndustrialMech, a file that gives the unraised rating, and one with no walking speed", () => {
+    const digger = newRecord({ chassis: "Digger", model: "D-1", tons: 40, walk: 2, techBase: "inner-sphere", configuration: "biped", year: 2360, rulesLevel: "advanced", unitType: "primitive-industrialmech" }, "classic", "digger");
+    const back = read(toMtf(digger, catalog).text).record;
+    expect([back.unitType, back.chassis.engine.rating, back.chassis.cockpit]).toEqual(["primitive-industrialmech", 80, "primitive-industrial"]);
+    const { text } = toMtf(mackie(), catalog);
+    expect(read(text.replace(/^engine:360/m, "engine:300")).record.chassis.engine.rating).toBe(300);
+    expect(read(text.replace(/^walk mp:.*$/m, "")).record.chassis.engine.rating).toBe(300);
+  });
+
+  it("gives a dumper the cargo beside it, which no .mtf names, so that it weighs its share (TechManual p.243)", () => {
+    const digger = newRecord({ chassis: "Digger", model: "D-1", tons: 40, walk: 2, techBase: "inner-sphere", configuration: "biped", year: 2360, rulesLevel: "advanced", unitType: "primitive-industrialmech" }, "classic", "digger");
+    digger.mounts.push({ ...mountAt("cargo", "cargo-standard-is", "RT", 0), amount: 4 }, { ...mountAt("dumper", "dumper-is", "RT", 4), linkedTo: "cargo" });
+    const back = read(toMtf(digger, catalog).text).record;
+    expect(weights(back, catalog.factsOf).total).toBe(weights(digger, catalog.factsOf).total);
+    expect(weights(back, catalog.factsOf).lines.find((l) => l.label.startsWith("Dumper"))?.tons).toBe(0.5);
+  });
+
+  it("says so when the engine and the speed do not agree, and leaves a standard 'Mech's rating alone", () => {
+    const { text } = toMtf(mackie(), catalog);
+    const odd = read(text.replace(/^engine:360/m, "engine:340"));
+    expect(odd.record.chassis.engine.rating).toBe(300);
+    expect(odd.notes.join(" ")).toMatch(/engine rated 340.*speed of 3 needs one built as a 360/);
+    const plain = newRecord({ chassis: "Plain", model: "P-1", tons: 50, walk: 4, techBase: "inner-sphere", configuration: "biped", year: 3025, rulesLevel: "standard", unitType: "mech" }, "classic", "plain");
+    const same = read(toMtf(plain, catalog).text).record;
+    expect([same.unitType, same.chassis.engine.rating]).toEqual(["mech", 200]);
   });
 });

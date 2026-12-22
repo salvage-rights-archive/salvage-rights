@@ -397,6 +397,11 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   // A torso-mounted cockpit doubles the center torso armor, front and rear together, before the armor modifier (TO:AUE p. 193).
   const torsoCockpit = chassis.cockpit === TORSO_COCKPIT_BV.cockpit;
   const centerTorso = record.armor.CT ? record.armor.CT.front + (record.armor.CT.rear ?? 0) : 0;
+  // A Blue Shield adds to the armor and the structure modifier, on top of the type's own (TO:AUE pp. 192-193).
+  const blueShield = has(BV_RULE_ITEMS.blueShield.ids);
+  const saviour = BV_RULE_ITEMS.blueSaviour;
+  const blueSaviour = has(saviour.ids);
+  const shieldMod = (blueShield ? BV_RULE_ITEMS.blueShield.modifier : 0) + (blueSaviour ? saviour.modifier : 0);
   const armorTotal = armorPoints(record) + (torsoCockpit ? centerTorso * (TORSO_COCKPIT_BV.armorFactor - 1) : 0);
   // HarJel II and III multiply the armor BV of the location they are in, on top of the armor type (IO:AE p.185).
   const harjel = new Map<LocationCode, number>();
@@ -416,16 +421,16 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       if (!a) continue;
       const points = a.front + (a.rear ?? 0);
       const cockpit = torsoCockpit && loc === "CT" ? TORSO_COCKPIT_BV.armorFactor : 1;
-      sum += (points * cockpit + points * cockpit * ((harjel.get(loc) ?? 1) - 1)) * (armorModOf(armorTypeAt(record, loc)) ?? 1);
+      sum += (points * cockpit + points * cockpit * ((harjel.get(loc) ?? 1) - 1)) * ((armorModOf(armorTypeAt(record, loc)) ?? 1) + shieldMod);
     }
     return sum * BV_METHOD.armorFactor;
   };
-  const armor = patchwork ? patchworkArmor() : (armorTotal + harjelArmor) * BV_METHOD.armorFactor * (armorMod ?? 1);
-  const structureBv = structure * BV_METHOD.structureFactor * (structureMod ?? 1) * (engineMod ?? 1);
+  const armor = patchwork ? patchworkArmor() : (armorTotal + harjelArmor) * BV_METHOD.armorFactor * ((armorMod ?? 1) + shieldMod);
+  const structureBv = structure * BV_METHOD.structureFactor * ((structureMod ?? 1) + shieldMod) * (engineMod ?? 1);
   const gyro = record.tons * (gyroMod ?? 1);
 
   // Defensive equipment: the items marked with a dagger, and the anti-missile ammunition up to the systems' own BV.
-  let defensiveEquipment = 0;
+  let defensiveEquipment = blueSaviour ? saviour.antiMissile : 0;
   let retroStreak = 0;
   const defensiveAmmo = new Map<string, { systems: number; ammo: number }>();
   for (const { row, tons } of items) {
@@ -503,6 +508,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     mountParts(item.mount, slots).reduce((sum, part) => sum + part.count * BV_METHOD.gaussPerSlot * (exposure(part.location) > 0 ? 1 : 0), 0);
 
   let explosive = 0;
+  // A Blue Shield counts as a Gauss weapon with a slot in every location but the head, however its mounts are written (TO:AUE p. 193); the Blue Saviour has one in the head too.
+  if (blueShield || blueSaviour) for (const loc of Object.keys(record.armor) as LocationCode[]) if ((loc !== "HD" || blueSaviour) && exposure(loc) > 0) explosive += BV_METHOD.gaussPerSlot;
   // A superheavy 'Mech's explosive slots count once each, however many rounds of ammunition share the cell (IO:AE printed p.188: "per slot").
   const packedCells = new Set<string>();
   // A PPC with its capacitor is treated as a Gauss weapon (the table's double dagger, TO:AUE p. 194): every slot of the pair.
@@ -560,7 +567,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const noMovementHeat = (chassis.myomer === cool.myomer || has(cool.ids)) && jumpMP === 0 && !has(cool.umuIds);
   // An IndustrialMech with an internal combustion engine makes no heat by moving (v4.1, Determine Movement Heat Value).
   const industrialNoHeat = INDUSTRIAL_BV.noMovementHeatEngines.includes(chassis.engine.type);
-  const movementHeat = industrialNoHeat ? 0 : (noMovementHeat ? 0 : Math.max(BV_METHOD.runningHeat, jumpHeat, airMechHeat)) + (stealth ? BV_METHOD.stealthHeat : 0) + signature.longRangeIds.reduce((sum, id) => sum + (has([id]) ? (own(signature.heat, id) ?? 0) : 0), 0);
+  const movementHeat = industrialNoHeat ? 0 : (noMovementHeat ? 0 : Math.max(BV_METHOD.runningHeat, jumpHeat, airMechHeat)) + (stealth ? BV_METHOD.stealthHeat : 0) + [...signature.longRangeIds, ...signature.voidIds].reduce((sum, id) => sum + (has([id]) ? (own(signature.heat, id) ?? 0) : 0), 0) + (blueSaviour ? saviour.heat : 0);
   const radical = has([RADICAL_HEAT_SINK.id]) ? totalHeatSinks(chassis.heatSinks) * RADICAL_HEAT_SINK.perSink : 0;
   const heatEfficiency = (isLam ? BV_METHOD.lamHeatEfficiency : BV_METHOD.baseHeatEfficiency) + capacity + radical - movementHeat;
 

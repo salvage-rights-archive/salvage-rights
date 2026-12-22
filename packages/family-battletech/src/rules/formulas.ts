@@ -9,6 +9,17 @@ import type { Catalog, EquipmentRow } from "./catalog";
 import { HEAT_SINK_RULES } from "../data/chassis";
 import type { MechRecord, Mount } from "./mech";
 
+/**
+ * Whether an armored component armors the cockpit, which takes a ton of armor where any other part takes half a ton a slot. Every edition that has the rule says so: Maximum Tech p. 62 ("The only
+ * exception is the cockpit, which takes 1 ton of armor"; 1999 and Revised alike), Tactical Operations p. 282 and TO:AUE p. 95. The current books count a command console as part of the cockpit
+ * ("cockpit systems (including Cockpit Command Consoles)", added to Tactical Operations by errata), the ton being added once to the cockpit's weight; Maximum Tech names the cockpit alone, so a
+ * console there pays by the slot. The price stays 150,000 a slot everywhere (Maximum Tech p. 87, TO:AUE p. 217).
+ */
+export const armorsCockpit = (mount: Pick<Mount, "armors" | "linkedTo">, record: Pick<MechRecord, "mounts" | "editionId">): boolean => {
+  if (mount.linkedTo === undefined) return /cockpit/i.test(mount.armors ?? "");
+  return rulesetOf(record.editionId).rules === undefined && record.mounts.some((m) => m.id === mount.linkedTo && m.equipmentId?.startsWith("cockpit-command-console") === true);
+};
+
 export type Formula = (row: EquipmentRow, record: MechRecord, catalog: Catalog, mount?: Mount) => number;
 
 type Rounding = "ceil" | "ceil-half" | "round";
@@ -179,8 +190,10 @@ export const FORMULAS: Record<string, Formula> = {
   },
   // Armored component (TO:AUE p. 95, Armored Components): half a ton for every slot of the component it armors, at least half a ton. The component is the
   // mount it is linked to; one linked to no item stands for that many slots of a fixed part (engine, gyro, cockpit, an actuator), its `amount`, at least one.
+  // The cockpit is the exception in every edition: a ton, once (see `armorsCockpit`).
   "armored-component-tons": (_row, record, catalog, mount) => {
     const armored = record.mounts.find((m) => m.id === mount?.linkedTo);
+    if (mount && armorsCockpit(mount, record)) return record.mounts.find((m) => m.equipmentId?.startsWith("armored-component") && armorsCockpit(m, record))?.id === mount.id ? 1 : 0;
     const slots = armored ? (catalog.factsOf(armored, record)?.slots ?? 0) : Math.max(1, mount?.amount ?? 1);
     return Math.max(0.5, slots * 0.5);
   },

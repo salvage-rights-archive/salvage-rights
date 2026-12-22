@@ -39,6 +39,7 @@ import { atLevelThree as atLevelThreeOf, rulesetOf } from "../data/rulesets";
 import type { RulesLevel } from "../data/chassis";
 import type { BvResult, PilotSkills, Unvalued, WeaponLine } from "./bv";
 import type { Catalog, EquipmentRow } from "./catalog";
+import { armorsCockpit } from "./formulas";
 import { armoredParts, armorTypeAt, armorTypesUsed, totalHeatSinks, walkMP } from "./mech";
 import type { LocationCode, MechRecord } from "./mech";
 import { equipmentItems, heatSinkCapacity, jumpMP as jumpJets, mascOf, own, roundHalfUp, stemOf, structureTotal, tidy, tsmOf } from "./walk";
@@ -289,7 +290,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   // Level Three additions to the base Defensive Battle Rating (Maximum Tech pp. 91-92): component armor 5 a slot (an armored item weighs half a ton a slot), the torso-mounted cockpit's center torso armor times 2,
   // enhanced imaging's -25, the command console's 25 and the heavy-duty gyro's 30.
   const parts = levelThree ? armoredParts(record) : {}; // the engine and cockpit the record armors (p. 62) count by the slots they protect
-  const componentSlots = (!levelThree ? [] : items).filter((i) => stemOf(i.row.id) === "armored-component").reduce((sum, i) => sum + Math.round((i.tons ?? 0) / 0.5), 0) + (parts.engine?.slots ?? 0) + (parts.cockpit?.slots ?? 0);
+  const componentSlots = (!levelThree ? [] : items).filter((i) => stemOf(i.row.id) === "armored-component").reduce((sum, i) => sum + (armorsCockpit(i.mount, record) ? Math.max(1, i.mount.amount ?? 1) : Math.round((i.tons ?? 0) / 0.5)), 0) + (parts.engine?.slots ?? 0) + (parts.cockpit?.slots ?? 0);
   const ei = hasThree(L3.eiIds);
   const torso = levelThree && chassis.cockpit === "torso-mounted";
   const levelThreeDefensive =

@@ -328,10 +328,10 @@ describe("the method's rules", () => {
 
 describe("what the book does not print", () => {
   it("is reported and left out, never thrown over or guessed; equipment in no table counts 0, a special munition does not", () => {
-    const mounts = [m("medium-laser-is", "RA"), m("blue-shield-is", "LT"), { ...m("x", null), equipmentId: null, name: "Frobnicator" }, m("ammo-inferno-is", "LT"), m("lift-hoist-is", "LA")];
+    const mounts = [m("medium-laser-is", "RA"), { ...m("x", null), equipmentId: null, name: "Frobnicator" }, m("ammo-inferno-is", "LT"), m("lift-hoist-is", "LA")];
     const bv = battleValue(biped(mounts, { chassis: { ...bipedRecord().chassis, gyro: "mystery", heatSinks: { type: "plasma", count: 10 } } }), catalog);
     expect(bv.complete).toBe(false);
-    expect(bv.unvalued.map((u) => u.name).sort()).toEqual(["Frobnicator", "ammo-inferno-is", "blue-shield-is", "gyro type \"mystery\"", "heat sink type \"plasma\""]);
+    expect(bv.unvalued.map((u) => u.name).sort()).toEqual(["Frobnicator", "ammo-inferno-is", "gyro type \"mystery\"", "heat sink type \"plasma\""]);
     expect(bv.zeroByRule.map((u) => u.name)).toEqual(["lift-hoist-is"]);
     expect(bv.offensive.weapons).toHaveLength(1);
   });
@@ -464,6 +464,26 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
       expect(bv.defensive.armor, id).toBe(armor);
       expect(bv.defensive.explosiveAmmo, id).toBe(slots);
     }
+  });
+
+  it("a Blue Shield adds 0.2 to the armor and structure modifiers and takes a point in every location but the head, less those CASE protects (TO:AUE pp. 192-193)", () => {
+    const shield = (["CT", "LT", "RT", "LA", "RA", "LL", "RL"] as const).map((l) => m("blue-shield-is", l));
+    const plain = battleValue(biped([]), catalog).defensive;
+    const bare = battleValue(biped(shield), catalog);
+    expect(bare.defensive.armor).toBeCloseTo(plain.armor * 1.2, 6);
+    expect(bare.defensive.structure).toBeCloseTo(plain.structure * 1.2, 6);
+    expect(bare.defensive.explosiveAmmo).toBe(7);
+    expect([bare.unvalued, bare.zeroByRule]).toEqual([[], []]);
+    // One mount standing for the whole system counts the same, and CASE in the left torso protects it and the arm that hangs on it.
+    expect(battleValue(biped([m("blue-shield-is", "CT"), m("case-is", "LT")]), catalog).defensive.explosiveAmmo).toBe(5);
+    // Added to the armor type's own modifier, not multiplied with it.
+    const reactive = (mounts: Mount[]) => battleValue(biped(mounts, { chassis: { ...bipedRecord().chassis, armorType: "reactive" } }), catalog).defensive.armor;
+    expect(reactive(shield) / reactive([])).toBeCloseTo(1.7 / 1.5, 6);
+  });
+
+  it("the Null and Void-Signature Systems take their 10 heat, and the Chameleon LPS its 6, from the heat efficiency (TO:AUE pp. 112, 148, 157)", () => {
+    const efficiency = (id?: string) => battleValue(biped(id === undefined ? [] : [m(id, "LT")]), catalog).offensive.heatEfficiency;
+    expect(["null-signature-system-is", "void-signature-system-is", "chameleon-lps-is"].map((id) => efficiency() - efficiency(id))).toEqual([10, 10, 6]);
   });
 
   it("super-cooled myomer counts movement heat as 0 unless the unit has jump jets or a UMU", () => {

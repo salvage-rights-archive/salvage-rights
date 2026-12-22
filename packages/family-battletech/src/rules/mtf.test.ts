@@ -62,13 +62,13 @@ describe("armored lines in a .mtf file", () => {
     ]);
   });
 
-  it("makes an armored component of each armored fixed part in the Mordel import: half a ton and 150,000 a slot, 5 defensive points a slot", () => {
+  it("makes an armored component of each armored fixed part in the Mordel import: half a ton a slot, a ton for the cockpit, 150,000 a slot, 5 defensive points a slot", () => {
     const mtf = parseMtfActuators(ARMORED);
     const result = fromMordel(mordelBiped(), catalog, "total-warfare", "2026-11-26T00:00:00Z", () => "id-1", "bm", mtf);
     if (!result.ok) throw new Error(result.message);
     const armor = result.record.mounts.filter((m) => m.equipmentId?.startsWith("armored-component"));
     expect(armor.map((m) => [m.location, m.amount, m.linkedTo])).toEqual([["HD", 1, undefined], ["CT", 2, undefined], ["CT", 1, undefined], ["LA", 1, undefined], ["LA", 1, undefined], ["LA", 1, undefined], ["LL", 1, undefined]]);
-    expect(armor.map((m) => catalog.factsOf(m, result.record)?.tons)).toEqual([0.5, 1, 0.5, 0.5, 0.5, 0.5, 0.5]);
+    expect(armor.map((m) => catalog.factsOf(m, result.record)?.tons)).toEqual([1, 1, 0.5, 0.5, 0.5, 0.5, 0.5]); // the cockpit takes a ton (TO:AUE p. 95)
     const plain = fromMordel(mordelBiped(), catalog, "total-warfare", "2026-11-26T00:00:00Z", () => "id-1", "bm", parseMtfActuators(ARMORED.replaceAll(" (armored)", "")));
     if (!plain.ok) throw new Error(plain.message);
     expect(unitCost(result.record, catalog).total - unitCost(plain.record, catalog).total).toBe(8 * 150_000 * 1.5); // a 50-ton frame: the final multiplier is 1.5
