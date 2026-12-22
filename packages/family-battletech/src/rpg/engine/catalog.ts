@@ -29,12 +29,12 @@ export function findItem(module: RpgModule, id: string): ItemDef | undefined {
   return def === undefined ? undefined : resolveItem(def, module.id);
 }
 
-/** The items a step of the given list offers in this edition: its own, and the shared gear where the canon table carries it (canon, or Licensed non-canon). */
-export function catalogFor(module: RpgModule, list: string, category?: GearCategory): CatalogEntry[] {
+/** The items a step of the given list offers in this edition: its own, and the shared gear where the canon table carries it (canon, or Licensed non-canon). Players' own gear comes along only when `fan` asks for it. */
+export function catalogFor(module: RpgModule, list: string, category?: GearCategory, fan = false): CatalogEntry[] {
   return [...nativeItems(module), ...SHARED_GEAR]
     .filter((i) => i.list === list && (category === undefined || i.category === category))
     .flatMap((def): CatalogEntry[] => {
       const standing = itemStanding(def, module.id);
-      return standing === undefined ? [] : [{ def: resolveItem(def, module.id), standing }];
+      return standing === undefined || (standing === "fan-made" && !fan) ? [] : [{ def: resolveItem(def, module.id), standing }];
     });
 }

@@ -165,4 +165,4 @@ export function npcBlock(npc: Npc, module: RpgModule): { title: string; identity
 }
 
 /** The gear a player may add to an NPC of this module: every catalog item the book carries. */
-export const gearChoices = (module: RpgModule) => catalogFor(module, "equipment");
+export const gearChoices = (module: RpgModule, fan = false) => catalogFor(module, "equipment", undefined, fan);

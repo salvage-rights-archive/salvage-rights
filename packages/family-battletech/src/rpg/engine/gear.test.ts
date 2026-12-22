@@ -36,6 +36,26 @@ describe("the RPG canon table", () => {
   });
 });
 
+describe("players' own gear", () => {
+  const FAN = SHARED_GEAR.filter((i) => i.fan === true);
+  it("is Fan-made in every edition and offered only when asked for", () => {
+    expect(FAN).toHaveLength(22);
+    for (const item of FAN) expect(RPG_EDITIONS.map((e) => itemStanding(item, e.id))).toEqual(Array(6).fill("fan-made"));
+    for (const module of [MW1, MW2]) {
+      expect(catalogFor(module, "equipment").some((e) => e.standing === "fan-made")).toBe(false);
+      expect(catalogFor(module, "equipment", undefined, true).filter((e) => e.standing === "fan-made")).toHaveLength(22);
+    }
+  });
+
+  it("names what its page does not print, and carries no figure for it", () => {
+    for (const item of FAN) {
+      expect([item.id, item.cost === undefined]).toEqual([item.id, item.unprinted?.includes("cost") === true]);
+      for (const key of item.unprinted ?? []) expect([item.id, key, item.stats[key]]).toEqual([item.id, key, undefined]);
+      expect([item.id, item.source, item.completed]).toEqual([item.id, undefined, undefined]);
+    }
+  });
+});
+
 describe("the catalog", () => {
   it("shows the five pistols where they are legal and hides them where they are not (the First Edition)", () => {
     expect(catalogFor(MW1, "equipment")).toEqual([]);

@@ -3,7 +3,7 @@
 import type { Cite } from "../types";
 import type { Built, RpgFinding } from "./build";
 import { findItem } from "./catalog";
-import { LICENSED_NON_CANON, isReconstructed, itemStanding } from "./canon";
+import { FAN_GEAR, LICENSED_NON_CANON, isReconstructed, itemStanding } from "./canon";
 import { diceText } from "./dice";
 import type { Requirement } from "./module";
 import { rollStatus, rollWords, splitStat, statLabel, statValue } from "./state";
@@ -138,6 +138,7 @@ function itemFindings(b: Built, id: string, field: string, add: (level: RpgFindi
   const standing = itemStanding(def, b.module.id);
   if (standing === undefined) add("warning", "item-not-in-book", `${def.name} was printed after this book, so this book does not carry it; it is kept as chosen.`, def.cite, field);
   else if (standing === "apocryphal") add("note", "item-apocryphal", `${def.name} is ${LICENSED_NON_CANON} in this book.`, def.cite, field);
+  else if (standing === "fan-made") add("note", "item-fan-made", `${def.name} is Fan-made: a player's own, from no licensed book.${b.character.books.includes(FAN_GEAR) ? "" : " Fan-made gear is turned off for this character; it is kept as chosen."}`, def.cite, field);
   if (isReconstructed(def)) add("note", "item-reconstructed", `${def.name}: ${Object.keys(def.completed ?? {}).join(", ")} was completed from the rules and outside references and is not printed in the source.`, def.cite, field);
   const missing = (def.unprinted ?? []).filter((k) => def.completed?.[k] === undefined);
   if (missing.length > 0) add("note", "item-unprinted", `${def.name}: the source does not print its ${missing.join(", ")}; the referee sets it.`, def.cite, field);

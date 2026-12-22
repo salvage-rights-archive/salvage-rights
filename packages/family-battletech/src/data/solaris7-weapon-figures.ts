@@ -11,6 +11,8 @@ export const SOLARIS7_WEAPONS_DIGEST = "list/solaris7-weapons";
 export const SOLARIS7_WEAPON_PAGES = 241;
 export const SOLARIS7_WEAPON_BUILT = 171;
 export const SOLARIS7_WEAPON_LOST = 21;
+/** Pages in our games in any form: rows, construction rules, and role-playing gear. */
+export const SOLARIS7_WEAPON_IN_GAMES = 195;
 /** The munitions (special ammunition for a launcher family), by row stem: each is valued as the ammunition of the launcher it fits (data/bv.ts). */
 export const SOLARIS7_MUNITIONS: readonly string[] = ["ammo-arctic-srm", "ammo-chainshot-ac", "ammo-amber-missile", "ammo-probe-lrm", "ammo-mass-reactive-ac"];
 

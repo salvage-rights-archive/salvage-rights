@@ -7,7 +7,7 @@ import { SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST, S
 import { Fields } from "./ArchaeologyEntries";
 import { armoryAuthorHref } from "./solaris7-authors";
 
-type Kind = "built" | "lost" | "not-playable" | "later" | "official" | "rule";
+type Kind = "built" | "gear" | "lost" | "not-playable" | "later" | "official" | "rule";
 
 /** One saved page of the list (digests/list/solaris7-weapons.json). */
 export interface Solaris7WeaponPage {
@@ -52,7 +52,8 @@ const GROUPS: readonly { id: string; title: string; blurb: string; pick: (page: 
   { id: "built", title: "Built", blurb: "In the game at Fan-made: Classic rows for 'Mechs, ProtoMechs, ships and fighters with Battle Value and price, and Alpha Strike rows where the game has a rule for them.", pick: (page) => page.status.kind === "built" && !atUnlimited(page) },
   { id: "unlimited", title: "Built at Unlimited", blurb: "Jokes and unbalanced weapons: in the game too, but only at Unlimited, our highest level. Each says why it is there.", pick: (page) => page.status.kind === "built" && atUnlimited(page) },
   { id: "rule", title: "Built as a rule", blurb: "Pages that are construction rules, not weapons: they are in the editors at Fan-made.", pick: (page) => page.status.kind === "rule" },
-  { id: "later", title: "Still to build", blurb: "Battle armor and personal weapons, and weapons whose pages give too little to play by without more of our own reading.", pick: (page) => page.status.kind === "later" },
+  { id: "gear", title: "Built as role-playing gear", blurb: "Personal weapons, armor and gear: in the character builder of the role-playing games. Turn on Fan-made gear in the personal equipment step to see them.", pick: (page) => page.status.kind === "gear" },
+  { id: "later", title: "Still to build", blurb: "A battle armor weapon, ship parts, special ammunition, and weapons whose pages give too little to play by without more of our own reading.", pick: (page) => page.status.kind === "later" },
   { id: "not-playable", title: "Nothing to build from", blurb: "Pages that give nothing to build from.", pick: (page) => page.status.kind === "not-playable" },
   { id: "official", title: "Official gear under a maker's name", blurb: "Pages that give a maker's name to something the game already has.", pick: (page) => page.status.kind === "official" },
   { id: "lost", title: "Lost", blurb: "The saved copy keeps only the page's reviews, not the weapon.", pick: (page) => page.status.kind === "lost" },
@@ -218,7 +219,7 @@ export default function Solaris7Weapons() {
     <section aria-labelledby="ft-solaris7-weapons">
       <h2 id="ft-solaris7-weapons">{`Custom weaponry from the old site (${String(SOLARIS7_WEAPON_PAGES)})`}</h2>
       <p>
-        {`Players posted their own weapons to the old site, each with its figures and a few lines of how it works. ${String(SOLARIS7_WEAPON_PAGES)} pages were saved; ${String(SOLARIS7_WEAPON_LOST)} kept only their reviews. The team has built ${String(SOLARIS7_WEAPON_BUILT)} of them so far, for 'Mechs, ProtoMechs, ships and fighters: they are offered at Fan-made, and the jokes and unbalanced ones at Unlimited, with Battle Value, price and an Alpha Strike row worked out by our own method from the nearest official weapon. Each says what the designer printed and what is ours.`}
+        {`Players posted their own weapons to the old site, each with its figures and a few lines of how it works. ${String(SOLARIS7_WEAPON_PAGES)} pages were saved; ${String(SOLARIS7_WEAPON_LOST)} kept only their reviews. The team has built ${String(SOLARIS7_WEAPON_BUILT)} of them so far, for 'Mechs, ProtoMechs, ships and fighters: they are offered at Fan-made, and the jokes and unbalanced ones at Unlimited, with Battle Value, price and an Alpha Strike row worked out by our own method from the nearest official weapon. The personal weapons, armor and gear are in the role-playing games' character builder. Each says what the designer printed and what is ours.`}
       </p>
       <WeaponList />
     </section>

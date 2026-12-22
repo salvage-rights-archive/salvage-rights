@@ -125,6 +125,10 @@ export interface ItemDef {
   category?: GearCategory;
   /** Set on an item printed in a magazine or sourcebook, not in the edition's own book. Its year decides where it is canon (rpg/engine/canon.ts). */
   source?: ItemSource;
+  /** Made by a player, not printed in any licensed book: Fan-made in every edition, and offered only where the player turns it on (rpg/engine/canon.ts). */
+  fan?: true;
+  /** What it does beyond its figures, in our words. */
+  note?: string;
   /** Stats the item needs for play that the source does not print (no damage figure, say). They stay blank and are reported until the data slice completes them. */
   unprinted?: string[];
   /** Figures completed from the rules and outside references because the source does not print them. Any entry makes the item reconstructed: apocryphal in every edition, never OFFICIAL. */

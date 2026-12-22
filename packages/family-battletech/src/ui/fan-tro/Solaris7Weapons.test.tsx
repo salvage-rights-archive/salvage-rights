@@ -2,6 +2,7 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
+import { SOLARIS7_PERSONAL } from "../../rpg/gear/solaris7-personal";
 import Solaris7Page from "./Solaris7Page";
 
 afterEach(cleanup);
@@ -34,6 +35,9 @@ describe("the Solaris7 page's custom weaponry", () => {
     const rules = within(section).getByRole("region", { name: "Built as a rule" });
     expect(within(rules).getByRole("heading", { level: 3 }).textContent).toBe("Built as a rule (2)");
     expect(within(rules).getByText("L.A.M. Conversion Equipment").closest("details")?.textContent).toContain("Built as a rule: ProtoLAM (Fan-made)");
+    // The personal pages are role-playing gear, one record each.
+    const gear = within(section).getByRole("region", { name: "Built as role-playing gear" });
+    expect(within(gear).getByRole("heading", { level: 3 }).textContent).toBe(`Built as role-playing gear (${String(SOLARIS7_PERSONAL.length)})`);
     expect(section.textContent).not.toMatch(/@/);
   });
 });

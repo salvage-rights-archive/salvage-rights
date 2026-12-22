@@ -2,7 +2,7 @@
 // attributes, skills, gear), the blocks that ship with the app, and opening an NPC or blocks file. Written once for every edition's module.
 import { useCallback, useEffect, useId, useState } from "react";
 import type { ChangeEvent } from "react";
-import { LICENSED_NON_CANON } from "../../rpg/engine/canon";
+import { LICENSED_NON_CANON, standingWords } from "../../rpg/engine/canon";
 import type { RpgModule } from "../../rpg/engine/module";
 import { npcBlocksFor } from "../../rpg/npc";
 import { MAX_NPC_FILE_BYTES, gearChoices, newNpc, npcBlock, npcFindings, npcStanding, readNpcBlocks, skillName } from "../../rpg/npc/npc";
@@ -20,7 +20,8 @@ function Editor({ module, initial, onSave, onCancel }: { module: RpgModule; init
   const [npc, setNpc] = useState<Npc>(initial);
   const [skill, setSkill] = useState(module.skills[0]?.id ?? "");
   const [level, setLevel] = useState("1");
-  const choices = gearChoices(module);
+  const [fan, setFan] = useState(false);
+  const choices = gearChoices(module, fan);
   const [gearId, setGearId] = useState(choices[0]?.def.id ?? "");
   const [line, setLine] = useState("");
   const change = (patch: Partial<Npc>) => { setNpc((n) => ({ ...n, ...patch })); };
@@ -110,13 +111,17 @@ function Editor({ module, initial, onSave, onCancel }: { module: RpgModule; init
             </li>
           ))}
         </ul>
+        <label className="bt-check">
+          <input type="checkbox" checked={fan} onChange={(e) => { setFan(e.target.checked); if (gearId === "" || !e.target.checked) setGearId(gearChoices(module, e.target.checked)[0]?.def.id ?? ""); }} />
+          Show Fan-made gear
+        </label>
         {choices.length > 0 && (
           <>
             <div className="bt-field">
               <label htmlFor={`${prefix}-gear`}>From the equipment list</label>
               <select id={`${prefix}-gear`} value={gearId} onChange={(e) => { setGearId(e.target.value); }}>
                 {choices.map(({ def, standing }) => (
-                  <option key={def.id} value={def.id}>{standing === "apocryphal" ? `${def.name} (${LICENSED_NON_CANON})` : def.name}</option>
+                  <option key={def.id} value={def.id}>{standing === "canon" ? def.name : `${def.name} (${standingWords(standing)})`}</option>
                 ))}
               </select>
             </div>

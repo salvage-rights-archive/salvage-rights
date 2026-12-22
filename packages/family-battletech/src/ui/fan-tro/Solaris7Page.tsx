@@ -5,7 +5,7 @@ import { useState } from "react";
 import { DigestStatus, useDigest } from "@salvage-rights/shared";
 import { NUTS_AND_BOLTS, SOLARIS7_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
 import { FAN_TRO_HOME, SOLARIS7_WORKS_BUILT, SOLARIS7_WORKS_TO_BUILD, SOLARIS7_WORK_COUNT, bayHref, bayMeta } from "./archaeology";
-import { SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
+import { SOLARIS7_WEAPON_IN_GAMES, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
 import { SOLARIS7_COMMANDS_DIGEST, SOLARIS7_COMMAND_COUNT } from "../../data/solaris7-commands";
 import type { Solaris7Command } from "../../data/solaris7-commands";
 import { ARMORY_BLURB, armoryTotalLine, armoryTotals } from "./armories";
@@ -77,7 +77,7 @@ export default function Solaris7Page() {
             {`Dead site · ${String(SOLARIS7_AUTHORS.length)} authors · ${String(SOLARIS7_WORK_COUNT)} works · ${totals.designs.toLocaleString("en-US")} armory designs`}
           </p>
           <p className="ft-banner__meta">
-            {`In our games so far: ${String(SOLARIS7_WORKS_BUILT)} of the ${String(SOLARIS7_WORKS_TO_BUILD)} works there is something to build from, ${totals.built.toLocaleString("en-US")} armory designs, ${String(SOLARIS7_LOOSE_COUNT)} more designs from no saved armory, and ${String(SOLARIS7_WEAPON_BUILT)} of ${String(SOLARIS7_WEAPON_PAGES)} custom weapons.`}
+            {`In our games so far: ${String(SOLARIS7_WORKS_BUILT)} of the ${String(SOLARIS7_WORKS_TO_BUILD)} works there is something to build from, ${totals.built.toLocaleString("en-US")} armory designs, ${String(SOLARIS7_LOOSE_COUNT)} more designs from no saved armory, and ${String(SOLARIS7_WEAPON_IN_GAMES)} of ${String(SOLARIS7_WEAPON_PAGES)} custom weapons.`}
           </p>
         </div>
       </div>

@@ -41,6 +41,37 @@ const ready = async (name: string) => {
 };
 const savedNpcs = async () => (await (await openNpcStorage()).list()).flatMap((e) => (e.record ? [e.record] : []));
 
+describe("Fan-made gear", () => {
+  it("stays hidden until the player turns it on, is marked, and what was taken stays when it is turned off", async () => {
+    const user = userEvent.setup();
+    await (await openCharacterStorage()).save({ ...newCharacter("mw2", "construction", "fan"), identity: { name: "Fan Lee" } });
+    open("mw2/character?id=fan");
+    await screen.findByRole("heading", { level: 1, name: "Fan Lee" });
+    await user.click(within(screen.getByRole("navigation", { name: "Steps" })).getByRole("button", { name: "Personal equipment" }));
+    expect(screen.queryByLabelText("AWI Auto-Pistol")).toBeNull();
+    await user.click(screen.getByRole("checkbox", { name: "Show Fan-made gear" }));
+    const hint = screen.getByLabelText("AWI Auto-Pistol").closest("li")?.textContent ?? "";
+    expect(hint).toContain("100 Cb each");
+    expect(hint).toContain("Fan-made.");
+    expect(hint).toContain("damage 3D6");
+    expect(hint).not.toContain("Licensed non-canon");
+    expect(screen.getByLabelText("Composite Armor").closest("li")?.textContent).toContain('The page prints the name as "composit armor".');
+    await user.click(screen.getByRole("button", { name: "Raise AWI Auto-Pistol" }));
+    await user.click(screen.getByRole("checkbox", { name: "Show Fan-made gear" }));
+    expect(screen.getByLabelText<HTMLInputElement>("AWI Auto-Pistol").value).toBe("1");
+    expect(screen.queryByLabelText("Composite Armor")).toBeNull();
+  });
+
+  it("is offered to an NPC only when asked for", async () => {
+    const user = userEvent.setup();
+    render(<NpcSection module={MW2} />);
+    await user.click(await ready("Add an NPC"));
+    expect(screen.queryByRole("option", { name: "Soviet Dragunov (Fan-made)" })).toBeNull();
+    await user.click(screen.getByRole("checkbox", { name: "Show Fan-made gear" }));
+    expect(screen.getByRole("option", { name: "Soviet Dragunov (Fan-made)" })).toBeTruthy();
+  });
+});
+
 describe("the equipment step", () => {
   it("offers the pistols with their printed figures, source page and a note that damage is not printed; buying one is saved and costs Cb", async () => {
     const user = userEvent.setup();
