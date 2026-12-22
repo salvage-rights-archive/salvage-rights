@@ -140,6 +140,15 @@ something major might have broken everything else. Every command below already t
 - An Omni has one edition. Where one configuration needs the current rules, all of them are built under those, and their
   notes say so.
 
+## Combined Unit List: one name, one layout (22 December 2026)
+
+- Two designs of one chassis and model name are the same design only when their layouts agree: armor type, structure type,
+  engine type and rating, and every weapon and item by its location (the location, not the slot; rear-firing is not
+  forward-firing). A second layout under a name already held takes the next number: ARC-3R, ARC-3R2, ARC-3R3 (a model
+  that ends in a digit takes a hyphen: DGN-1-2), as mordel.net's list does. `rules/layout-match.ts` is the rule.
+- When a player saves a design whose layout another model of the chassis already has, the editor says so and offers that
+  model; a name another layout holds gets the next number proposed. The player may save it as it is all the same.
+
 ## License guardrails
 
 - `packages/family-ten-thousand-fleets` and `docs/ten-thousand-fleets` are **proprietary, all rights reserved**

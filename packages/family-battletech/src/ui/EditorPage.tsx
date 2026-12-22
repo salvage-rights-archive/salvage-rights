@@ -68,6 +68,10 @@ import { printCorrectionsOf } from "../rules/ready-made-print-corrections";
 import SlotsPanel from "./editor/SlotsPanel";
 import { mordelPicture, readPicture } from "./picture";
 import RecordBoundary from "./RecordBoundary";
+import LayoutAdvicePanel from "./editor/LayoutAdvicePanel";
+import { listedDesigns } from "./editor/layoutListing";
+import { layoutAdvice } from "../rules/layout-match";
+import type { LayoutAdvice } from "../rules/layout-match";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadMech, downloadOmni, downloadText, isMechRecord, openFamilyStorage } from "./storage";
 import { conversionAlert } from "../rules/megamek/export-notes";
 import { mtfBlocked, toMtf } from "../rules/megamek/mtf-write";
@@ -632,8 +636,21 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
     });
   };
 
-  const save = async () => {
-    const toSave = doc;
+  /** The naming rule's answer for the design about to be saved (rules/layout-match.ts), shown until the player picks. */
+  const [advice, setAdvice] = useState<LayoutAdvice>();
+  const save = async (asked?: { keep?: boolean; model?: string }) => {
+    let toSave = doc;
+    if (asked?.model !== undefined && !isChassis(toSave)) toSave = { ...toSave, name: { ...toSave.name, model: asked.model } };
+    // A plain 'Mech is compared with the list once per press of Save; the player's choice in the panel saves it.
+    if (asked === undefined && !isChassis(toSave)) {
+      const found = layoutAdvice(toSave, await listedDesigns(toSave.name.chassis, storage, catalog));
+      if (found.match !== undefined || found.rename !== undefined) {
+        setAdvice(found);
+        return;
+      }
+    }
+    setAdvice(undefined);
+    if (toSave !== doc) setHistory((h) => ({ past: [...h.past, h.present].slice(-HISTORY_LIMIT), present: toSave, future: [] }));
     try {
       if (isChassis(toSave)) await storage.saveOmni(toSave);
       else await storage.save(toSave);
@@ -917,6 +934,19 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
           {problem}
         </div>
       </div>
+      {advice && !isChassis(doc) && (
+        <LayoutAdvicePanel
+          advice={advice}
+          model={doc.name.model}
+          onOpen={(id) => {
+            setAdvice(undefined);
+            void navigate(`${gameBase(record)}/editor?id=${encodeURIComponent(id)}`);
+          }}
+          onRename={(model) => void save({ model })}
+          onKeep={() => void save({ keep: true })}
+          onCancel={() => { setAdvice(undefined); }}
+        />
+      )}
 
       <div className="bt-editor__info">
         {source?.kind === "mordel" && <p className="bt-credit">Designed by {source.designer || "an unnamed designer"} on mordel.net</p>}

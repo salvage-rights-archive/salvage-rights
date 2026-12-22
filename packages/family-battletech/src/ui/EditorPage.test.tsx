@@ -255,6 +255,7 @@ describe("The 'Mech editor", () => {
     await user.click(screen.getByRole("button", { name: "Undo" }));
     expect(screen.getByRole("img", { name: "Test Walker TW-1, your picture" })).toBeTruthy();
     await user.click(screen.getByRole("button", { name: "Save" }));
+    await screen.findByText("Saved.");
     expect((await stored("imported-1"))?.picture).toEqual({ dataUrl: PICTURE });
   });
 
@@ -760,5 +761,36 @@ describe("The 'Mech editor: copy to another edition", () => {
     await open("g-1");
     await screen.findByRole("heading", { level: 1 });
     expect(screen.queryByRole("button", { name: "Copy to another edition" })).toBeNull();
+  });
+});
+
+describe("The Combined Unit List naming rule on Save", () => {
+  it("proposes the next number where another layout holds the name, and saves under it", async () => {
+    const mine = await saved(mordelBiped());
+    // Another design of the same chassis and model with one weapon fewer: another layout.
+    await (await openFamilyStorage()).save({ ...mine, id: "other-1", mounts: mine.mounts.slice(0, -1) });
+    const user = userEvent.setup();
+    await open("imported-1");
+    await user.type(await field("Tons"), "5");
+    await user.click(screen.getByRole("button", { name: "Save" }));
+    const panel = await screen.findByTestId("layout-advice");
+    const proposed = `${mine.name.model}${/\d$/.test(mine.name.model) ? "-" : ""}2`;
+    await user.click(within(panel).getByRole("button", { name: `Rename to ${proposed} and save` }));
+    expect((await screen.findByText("Saved.")).closest("[role=status]")).toBeTruthy();
+    expect((await stored("imported-1"))?.name.model).toBe(proposed);
+  });
+
+  it("offers the model that already has the layout, and Save as it is keeps the player's own", async () => {
+    const mine = await saved(mordelBiped());
+    await (await openFamilyStorage()).save({ ...mine, id: "twin-1", tons: 505, name: { ...mine.name, model: "TWIN-1" } });
+    const user = userEvent.setup();
+    await open("imported-1");
+    await user.type(await field("Tons"), "5");
+    await user.click(screen.getByRole("button", { name: "Save" }));
+    const panel = await screen.findByTestId("layout-advice");
+    expect(within(panel).getByRole("button", { name: `Open ${mine.name.chassis} TWIN-1` })).toBeTruthy();
+    await user.click(within(panel).getByRole("button", { name: "Save as it is" }));
+    expect((await screen.findByText("Saved.")).closest("[role=status]")).toBeTruthy();
+    expect((await stored("imported-1"))?.name.model).toBe(mine.name.model);
   });
 });

@@ -210,7 +210,7 @@ describe("The Archaeology-TRO", () => {
 
   it("puts an author's threads on two models of one chassis under one entry, with the model to choose", async () => {
     await opened(Solaris7BayPage, bayHref("Snowjeepney"));
-    const originals = () => [...document.querySelectorAll<HTMLAnchorElement>(".ft-bay-work a")].map((a) => a.href).filter((href) => href.includes("atlas"));
+    const originals = () => [...document.querySelectorAll<HTMLAnchorElement>(".ft-bay-work a")].map((a) => a.href).filter((href) => href.startsWith("http://solaris7.com/") && href.includes("atlas"));
     expect(originals()).toEqual(["http://solaris7.com/thread/atlas-as7-d3/"]);
     fireEvent.change(screen.getByRole("combobox", { name: "Atlas model" }), { target: { value: "atlas-as7-jb" } });
     expect(originals()).toEqual(["http://solaris7.com/thread/atlas-as7-jb/"]);
