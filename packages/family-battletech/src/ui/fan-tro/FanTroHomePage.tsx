@@ -13,6 +13,8 @@ import type { PleiadesDigest } from "../../data/pleiades-fluff";
 import { PLEIADES_EQUIPMENT, PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
+import { PLEIADES_AERO } from "../../data/pleiades-aero";
+import type { PleiadesAeroSpec } from "../../data/pleiades-aero";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { teamSamplesForUnit } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
@@ -141,12 +143,29 @@ function suitFields(spec: PleiadesSuitSpec): FanTroField[] {
   ];
 }
 
+function aeroFields(spec: PleiadesAeroSpec): FanTroField[] {
+  const sheet = spec.notes?.sheet;
+  return [
+    { label: "Type", value: `DropShip, ${spec.shape ?? "aerodyne"}, ${spec.tons.toLocaleString("en-US")} tons` },
+    { label: "Year", value: String(spec.year) },
+    { label: "Battle Value", value: spec.bv.toLocaleString("en-US") },
+    { label: "Thrust", value: `Safe ${String(spec.safe)}, Max ${String(Math.ceil(spec.safe * 1.5))}` },
+    { label: "Structural integrity", value: String(spec.si ?? 0) },
+    { label: "Armour", value: `${String(spec.armor.tons)} tons, ${String(points(spec.armor.points))} points, ${spec.armor.type}` },
+    { label: "Heat sinks", value: String(spec.heatSinks.count) + " added, single" },
+    ...(sheet === undefined ? [] : [{ label: "The sheet", value: sheet }]),
+    ...Object.entries(spec.notes ?? {}).filter(([key]) => key !== "sheet").map(([key, value]) => ({ label: `${key.charAt(0).toUpperCase()}${key.slice(1)}`, value })),
+    { label: "Source post", value: spec.book },
+  ];
+}
+
 /** The designs, one entry for each chassis (chassis-groups.ts); an OmniMech's configurations are its models. */
-const DESIGN_GROUPS = groupByChassis<AnySpec>([...PLEIADES_DESIGNS, ...PLEIADES_SUITS], pleiadesKey);
+const DESIGN_GROUPS = groupByChassis<AnySpec>([...PLEIADES_DESIGNS, ...PLEIADES_SUITS, ...PLEIADES_AERO], pleiadesKey);
 const DESIGN_KINDS = [
   { family: "mech", title: "BattleMechs" },
   { family: "vehicle", title: "Vehicles" },
   { family: "battlearmor", title: "Battle armor" },
+  { family: "aero", title: "DropShips" },
 ] as const;
 
 /** A team unit: each mode's own game (Classic, or AeroTech for a shuttle), and Alpha Strike, whose cards the samples carry (rules/team-samples.ts). */
@@ -159,7 +178,7 @@ function teamWiring(unitId: string): Wiring {
 const classState = (classId: string): WiringState => familyState(SALVAGE_RIGHTS_PUBLISHER.units.filter((unit) => unit.classId === classId).map((unit) => wiringState(teamWiring(unit.id))));
 const TEAM_STATE = familyState(SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => classState(type.id)));
 const PLEIADES_STATE = familyState([
-  ...[...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map((spec) => wiringState(pleiadesWiring(spec))),
+  ...[...PLEIADES_DESIGNS, ...PLEIADES_SUITS, ...PLEIADES_AERO].map((spec) => wiringState(pleiadesWiring(spec))),
   ...PLEIADES_ROWS.map((row) => wiringState(itemWiring(row.id, row.units))),
 ]);
 
@@ -190,6 +209,7 @@ function PostLink({ name, post }: { name: string; post: string }) {
 
 function metaOf(spec: AnySpec): string {
   if (spec.family === "battlearmor") return `Battle armor, PA(L), ${String(spec.year)}, BV ${String(spec.bv.squad)}`;
+  if (spec.family === "aero") return `DropShip, ${spec.shape ?? "aerodyne"}, ${spec.tons.toLocaleString("en-US")} t, ${String(spec.year)}, BV ${spec.bv.toLocaleString("en-US")}`;
   const kind = spec.family === "mech" ? mechKind(spec) : `Vehicle, ${motiveLabel(spec.motive)}`;
   const year = spec.year === undefined ? "" : `, ${String(spec.year)}`;
   return `${kind}, ${String(spec.tons)} t${year}${spec.bv === undefined ? "" : `, BV ${spec.bv.toLocaleString("en-US")}`}`;
@@ -200,11 +220,11 @@ const BASE = "base";
 const isOmni = (spec: AnySpec): spec is PleiadesMechSpec => spec.family === "mech" && spec.omni === true;
 
 /** The links of one design, or of one configuration or the base of an OmniMech. */
-function DesignLinks({ name, links: { editor, sheet, card } }: { name: string; links: { editor: string; sheet: string; card?: string } }) {
+function DesignLinks({ name, links: { editor, sheet, card }, game = "Classic" }: { name: string; links: { editor: string; sheet: string; card?: string }; game?: string }) {
   return (
     <>
-      <Link className="bt-button bt-button--secondary" aria-label={`${name}: Open in Classic`} to={editor}>
-        Open in Classic
+      <Link className="bt-button bt-button--secondary" aria-label={`${name}: Open in ${game}`} to={editor}>
+        {`Open in ${game}`}
       </Link>
       <Link className="bt-button bt-button--secondary" aria-label={`${name}: Record sheet`} to={sheet}>
         Record sheet
@@ -261,14 +281,14 @@ function ChassisEntry({ group }: { group: ChassisGroup<AnySpec> }) {
           </>
         )}
         <p className="ft-links">
-          {base && isOmni(spec) ? <DesignLinks name={`${name} Base`} links={pleiadesBaseLinks(spec)} /> : <DesignLinks name={spec.name} links={pleiadesLinks(spec)} />}
+          {base && isOmni(spec) ? <DesignLinks name={`${name} Base`} links={pleiadesBaseLinks(spec)} /> : <DesignLinks name={spec.name} links={pleiadesLinks(spec)} game={spec.family === "aero" ? "AeroTech" : "Classic"} />}
           {fluff !== undefined && <PostLink name={told} post={fluff.post} />}
         </p>
         {fluff !== undefined && <PostFluff name={told} fluff={fluff} />}
         {!base && (
           <>
             <h5>Figures</h5>
-            <Fields fields={spec.family === "mech" ? mechFields(spec) : spec.family === "vehicle" ? vehicleFields(spec) : suitFields(spec)} />
+            <Fields fields={spec.family === "mech" ? mechFields(spec) : spec.family === "vehicle" ? vehicleFields(spec) : spec.family === "aero" ? aeroFields(spec) : suitFields(spec)} />
           </>
         )}
         <Notes spec={omni ? { ...first, slips: spec.slips ?? [] } : spec} />

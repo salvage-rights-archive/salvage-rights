@@ -57,6 +57,9 @@ export const PLEIADES_WEASEL = "Pleiades Mechworks: Concept Vehicle - Weasel Lig
 export const PLEIADES_BULLSEYE = "Pleiades Mechworks: Concept Vehicle - Bullseye Strike Tank (r/NormalBattletech, 2026-10-04)";
 export const PLEIADES_BATTLELOADER = "Pleiades Mechworks: Concept Vehicle - BattleLoader System (r/NormalBattletech, 2026-07-20)";
 
+// DropShip posts.
+export const PLEIADES_AMPHISBAENA = "Pleiades Mechworks: Concept Dropship - The Amphisbaena (r/NormalBattletech, 2026-12-20)";
+
 // Battle armor posts.
 export const PLEIADES_HARDSUIT = "Pleiades Mechworks: Concept Battle Armor - Hardsuit (r/NormalBattletech, 2026-02-22)";
 
@@ -71,5 +74,5 @@ export const PLEIADES_BOOKS: Readonly<Record<string, string>> = {
   [PLEIADES_PIRANHA_IIC]: "2025-12", [PLEIADES_HAMMERHANDS_3H]: "2026-01", [PLEIADES_LINNORN]: "2026-01", [PLEIADES_HUNTSMAN]: "2026-02", [PLEIADES_ATLAS_KILLER_2]: "2026-03",
   [PLEIADES_GOTTERDAMMERUNG]: "2026-04", [PLEIADES_RIFLEMAN]: "2026-05", [PLEIADES_BLOOD_ASP]: "2026-05", [PLEIADES_MERMAN]: "2026-06", [PLEIADES_BLACKJACK]: "2026-06",
   [PLEIADES_BLACKBIRD]: "2026-07", [PLEIADES_THAGOMIZER_1]: "2026-08", [PLEIADES_HOLLANDER]: "2026-08", [PLEIADES_HUNTSMAN_3050]: "2026-08", [PLEIADES_HAMMERHANDS_4P]: "2026-09",
-  [PLEIADES_QUARTERBACK]: "2026-09", [PLEIADES_BATTLELOADER]: "2026-07", [PLEIADES_HARDSUIT]: "2026-02", [PLEIADES_SMOKE_LAUNCHER]: "2026-06", [PLEIADES_SR1]: "2026-08",
+  [PLEIADES_QUARTERBACK]: "2026-09", [PLEIADES_BATTLELOADER]: "2026-07", [PLEIADES_HARDSUIT]: "2026-02", [PLEIADES_AMPHISBAENA]: "2026-12", [PLEIADES_SMOKE_LAUNCHER]: "2026-06", [PLEIADES_SR1]: "2026-08",
 };

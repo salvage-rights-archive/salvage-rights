@@ -5,6 +5,7 @@ import { ARCHAEOLOGY_EQUIPMENT } from "../../data/archaeology-tro";
 import { DEFAULT_AERO_EDITION } from "../../data/aero";
 import { FAN_EQUIPMENT_SPECIALS } from "../../data/as-convert-fan";
 import { PLEIADES_WITHOUT_CARD, familyState, itemWiring, pleiadesWiring, wiringState } from "../../data/fan-tro-wiring";
+import { PLEIADES_AERO, pleiadesAeroId } from "../../data/pleiades-aero";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
@@ -18,6 +19,7 @@ import { expand, loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { homebrewDesignOf } from "../../rules/homebrew-designs";
 import type { MechRecord } from "../../rules/mech";
+import { pleiadesAeroOf } from "../../rules/pleiades-aero";
 import { sampsonAeroOf } from "../../rules/sampson-aero";
 import { teamSampleCardOf } from "../../rules/team-samples";
 import { equipmentOffered as vehicleOffered } from "../../rules/vehicle/availability";
@@ -65,6 +67,15 @@ describe("the designs", () => {
     }
     expect(PLEIADES_DESIGNS.filter((spec) => PLEIADES_WITHOUT_CARD.includes(spec.name))).toHaveLength(PLEIADES_WITHOUT_CARD.length);
     for (const suit of PLEIADES_SUITS) expect(wiringState(pleiadesWiring(suit))).toBe("some");
+  });
+
+  it("of Pleiades in AeroTech (the Amphisbaena DropShip) are built there and have a complete card, so they are all", () => {
+    expect(PLEIADES_AERO.length).toBeGreaterThan(0);
+    for (const spec of PLEIADES_AERO) {
+      const record = pleiadesAeroOf(pleiadesAeroId(spec), catalog);
+      expect([spec.name, pleiadesWiring(spec).map((one) => one.game), record !== undefined && complete(convertAero(record, catalog))]).toEqual([spec.name, ["AeroTech", "Alpha Strike"], true]);
+      expect(wiringState(pleiadesWiring(spec))).toBe("all");
+    }
   });
 
   it("of the team all have a card", () => {

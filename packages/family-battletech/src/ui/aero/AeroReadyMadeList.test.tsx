@@ -69,10 +69,10 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     for (const row of compendium) expect(row).toContain("OFFICIAL");
     expect(compendium.find((row) => row.includes("Wildcat"))).toMatch(/Corrected from the original print/);
     expect(compendium.find((row) => row.includes("Cerberus"))).toMatch(/Kept as printed: .*undetermined/);
-    // The current rules also list Sampson Mechanized Industries' four fighters and four large craft (the Archaeology-TRO), Fan-made.
+    // The current rules also list Sampson Mechanized Industries' four fighters and four large craft (the Archaeology-TRO) and Pleiades Mechworks' DropShip, Fan-made.
     const current = rowsOf("tw-tm-so").filter((row) => !row.includes("Fan-made"));
     expect(current).toHaveLength(6);
-    expect(rowsOf("tw-tm-so").filter((row) => row.includes("Fan-made, not OFFICIAL"))).toHaveLength(8);
+    expect(rowsOf("tw-tm-so").filter((row) => row.includes("Fan-made, not OFFICIAL"))).toHaveLength(9);
     for (const row of current) expect(row).toContain("Licensed non-canon here, not OFFICIAL");
     expect(rowsOf("aerotech2-revised").filter((row) => row.includes("Licensed non-canon"))).toHaveLength(6);
   });
@@ -122,8 +122,8 @@ describe("the AeroTech home", () => {
     expect(screen.queryByRole("button", { name: "Add Eagle" })).toBeNull();
     await user.click(screen.getByRole("button", { name: "Build a unit under Total Warfare / TechManual / Strategic Operations" }));
     await waitFor(() => { expect(screen.queryByRole("button", { name: "Add Mjolnir" })).toBeNull(); });
-    // The magazine's six and Sampson Mechanized Industries' eight (four fighters and four large craft), Fan-made.
+    // The magazine's six, Sampson Mechanized Industries' eight (four fighters and four large craft) and Pleiades Mechworks' DropShip, Fan-made.
     const shown = (await screen.findByRole("heading", { name: "Ready-made units" })).closest("div");
-    expect(everyDesign([...(shown?.querySelectorAll("li") ?? [])]).filter((row) => row.querySelector("button")?.textContent.startsWith("Add "))).toHaveLength(14);
+    expect(everyDesign([...(shown?.querySelectorAll("li") ?? [])]).filter((row) => row.querySelector("button")?.textContent.startsWith("Add "))).toHaveLength(15);
   });
 });

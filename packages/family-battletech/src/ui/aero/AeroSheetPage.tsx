@@ -8,6 +8,7 @@ import { DEFAULT_EDITION } from "../../data/editions";
 import { sheetProfileFor } from "../../data/aero-sheet";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleRecordOf } from "../../rules/team-samples";
+import { pleiadesAeroOf } from "../../rules/pleiades-aero";
 import { sampsonAeroOf } from "../../rules/sampson-aero";
 import { solaris7FighterOf } from "../../rules/solaris7-fighters";
 import { solaris7OmniFighterOf } from "../../rules/solaris7-omnis";
@@ -65,8 +66,8 @@ function SheetLoader({ id }: { id: string }) {
         };
         if (!entry) {
           const team = teamSampleSpecOf(id);
-          // A Sampson Mechanized Industries design (the Archaeology-TRO) prints straight from its spec, as a team sample does.
-          const sampson = sampsonAeroOf(id, catalog);
+          // A Sampson Mechanized Industries design (the Archaeology-TRO) or a Pleiades Mechworks one prints straight from its spec, as a team sample does.
+          const sampson = sampsonAeroOf(id, catalog) ?? pleiadesAeroOf(id, catalog);
           if (team?.family === "aero" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as AeroRecord, savedId: id, chassis: false });
           else if (sampson !== undefined) setLoaded({ state: "ready", catalog, record: sampson, savedId: id, chassis: false });
           else {

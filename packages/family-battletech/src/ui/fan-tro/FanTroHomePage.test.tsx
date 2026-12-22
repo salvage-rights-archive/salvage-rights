@@ -10,6 +10,8 @@ import { PLEIADES_DIGEST, pleiadesPostUrl } from "../../data/pleiades-fluff";
 import type { PleiadesDigest } from "../../data/pleiades-fluff";
 import { PLEIADES_BOOKS, PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
+import { PLEIADES_AERO } from "../../data/pleiades-aero";
+import { editorHref, sheetHref } from "../aero/routes";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import manifest from "../../index";
@@ -19,7 +21,7 @@ import FanTroHomePage from "./FanTroHomePage";
 
 afterEach(cleanup);
 
-const PLEIADES_UNITS = [...PLEIADES_DESIGNS, ...PLEIADES_SUITS];
+const PLEIADES_UNITS = [...PLEIADES_DESIGNS, ...PLEIADES_SUITS, ...PLEIADES_AERO];
 const GROUPS = groupByChassis(PLEIADES_UNITS, pleiadesKey);
 /** The entries' names: one for each chassis, named by it where it has several models. */
 const ENTRY_NAMES = GROUPS.map(entryName);
@@ -142,6 +144,13 @@ describe("Fan TROs home", () => {
     for (const spec of PLEIADES_UNITS) {
       await choose(user, spec);
       const id = encodeURIComponent(pleiadesDesignId(spec));
+      if (spec.family === "aero") {
+        // A DropShip opens in AeroTech.
+        expect(screen.getByRole("link", { name: `${spec.name}: Open in AeroTech` }).getAttribute("href")).toBe(editorHref(pleiadesDesignId(spec)));
+        expect(screen.getByRole("link", { name: `${spec.name}: Record sheet` }).getAttribute("href")).toBe(sheetHref(pleiadesDesignId(spec)));
+        expect(screen.getByRole("link", { name: `${spec.name}: Alpha Strike card` }).getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
+        continue;
+      }
       const kind = spec.family === "mech" ? "" : spec.family === "vehicle" ? "vehicle-" : "battlearmor-";
       const query = spec.family === "mech" && spec.omni === true ? `id=${pleiadesChassisId(spec)}&c=${pleiadesConfigurationId(spec)}` : `id=${id}`;
       const classic = screen.getByRole("link", { name: `${spec.name}: Open in Classic` });

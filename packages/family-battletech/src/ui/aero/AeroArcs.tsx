@@ -4,7 +4,7 @@
 import { useEffect, useRef, useState } from "react";
 import { TACTICAL_COMPUTER_IDS } from "../../data/control-systems";
 import { CAPITAL_FIGURES, CRAFT_FIGURES, capitalSystemFigure, FIGHTER_FIGURES, craftBaysFor, figureOf } from "../../data/aero";
-import { aeroLocationName, capitalKind, capitalSystems, capitalSystemsFor, craftAmmoShortfalls, craftKind, craftQuarters, fighterArcs, fighterKind, locationsOf, vessel, vesselGroup } from "../../rules/aero";
+import { aeroLocationName, capitalKind, capitalSystems, capitalSystemsFor, craftAmmoShortfalls, craftKind, craftQuarters, fighterArcs, fighterKind, inCraftHull, locationsOf, vessel, vesselGroup } from "../../rules/aero";
 import type { AeroMount, AeroRecord } from "../../rules/aero";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { aeroSystemOffered } from "../../rules/aero-checks";
@@ -224,14 +224,16 @@ export function WeaponsPanel({ record, catalog, onEdit }: { record: AeroRecord; 
       {arcs.map((arc) => {
         const mounts = record.mounts.filter((m) => m.arc === arc);
         const summary = arcSummary(record, arc, catalog);
-        const name = aeroLocationName(arc);
+        // A small craft's or DropShip's hull gear (MegaMek's Hull block) is in no weapon arc, and nothing there needs moving.
+        const hull = mounts.length > 0 && mounts.every((m) => inCraftHull(record, m, catalog));
+        const name = hull ? "Hull" : aeroLocationName(arc);
         return (
           <div key={arc} role="group" aria-labelledby={`${arcDomId(arc)}-name`}>
             <h3 id={arcDomId(arc)} tabIndex={-1}>
               <span id={`${arcDomId(arc)}-name`}>{name}</span>
               {summary && <span className="bt-hint">{` ${summary}`}</span>}
             </h3>
-            {stray.includes(arc) && <p className="bt-hint">This edition does not give the unit this arc. Move the items to one it does.</p>}
+            {stray.includes(arc) && !hull && <p className="bt-hint">This edition does not give the unit this arc. Move the items to one it does.</p>}
             {mounts.length > 0 && (
               <ul className="bt-list">
                 {mountGroups(mounts).map((group) => (

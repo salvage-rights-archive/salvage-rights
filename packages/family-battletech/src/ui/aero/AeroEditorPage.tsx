@@ -8,6 +8,7 @@ import { Link, useSearchParams } from "react-router";
 import { aeroEditionName } from "../../data/aero";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { teamSampleRecordOf } from "../../rules/team-samples";
+import { pleiadesAeroOf } from "../../rules/pleiades-aero";
 import { sampsonAeroOf } from "../../rules/sampson-aero";
 import { solaris7FighterOf } from "../../rules/solaris7-fighters";
 import { solaris7OmniFighterOf } from "../../rules/solaris7-omnis";
@@ -84,8 +85,8 @@ function Loader({ id }: { id: string }) {
             const record = teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as AeroRecord;
             setLoaded({ state: "ready", storage, catalog, doc: record, unsaved: true });
           } else {
-            // A Sampson Mechanized Industries design opens as an unsaved preview of its spec.
-            const sampson = sampsonAeroOf(id, catalog);
+            // A Sampson Mechanized Industries or Pleiades Mechworks design opens as an unsaved preview of its spec.
+            const sampson = sampsonAeroOf(id, catalog) ?? pleiadesAeroOf(id, catalog);
             // So does a fighter of the old Solaris7 armories, from its digest.
             const omni = sampson === undefined ? await solaris7OmniFighterOf(id, loadDigest) : undefined;
             const doc = sampson ?? omni?.chassis ?? (await solaris7FighterOf(id, loadDigest));

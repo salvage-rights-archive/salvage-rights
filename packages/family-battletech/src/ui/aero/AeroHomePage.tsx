@@ -24,6 +24,7 @@ import { ConfigurationRows } from "../editor/ConfigurationRows";
 import LevelSelect from "../editor/LevelSelect";
 import { downloadForMegaMekLab } from "../editor/megamekDownload";
 import { aeroMagazineList, aeroReadyMadeBuilder, aeroReadyMadeList } from "../../rules/aero-ready-made";
+import { pleiadesAeroListFor } from "../../rules/pleiades-aero";
 import { sampsonAeroListFor } from "../../rules/sampson-aero";
 import { aeroBvName } from "./AeroBvPanel";
 import GamePicture from "../GamePicture";
@@ -249,6 +250,7 @@ export default function AeroHomePage() {
                 {aeroReadyMadeList(edition.id).length > 0 && <p className="bt-hint">{`Ready-made: ${String(aeroReadyMadeList(edition.id).length)} designs the book prints, under Build a new unit.`}</p>}
                 {aeroMagazineList(edition.id).length > 0 && <p className="bt-hint">{`Magazine: ${String(aeroMagazineList(edition.id).length)} BattleTechnology designs, under Build a new unit.`}</p>}
                 {sampsonAeroListFor(edition.id).length > 0 && <p className="bt-hint">{`Fan-made: ${String(sampsonAeroListFor(edition.id).length)} Sampson Mechanized Industries designs (Archaeology-TRO), under Build a new unit.`}</p>}
+                {pleiadesAeroListFor(edition.id).length > 0 && <p className="bt-hint">{`Fan-made: ${String(pleiadesAeroListFor(edition.id).length)} Pleiades Mechworks ${pleiadesAeroListFor(edition.id).length === 1 ? "design" : "designs"} (Fan TROs), under Build a new unit.`}</p>}
                 <p className="bt-hint">{count === 0 ? "No units saved." : `${String(count)} ${count === 1 ? "unit" : "units"} saved.`}</p>
                 <button
                   type="button"

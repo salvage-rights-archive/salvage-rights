@@ -627,13 +627,14 @@ function directFireTons(record: Pick<AeroRecord, "editionId" | "unitType" | "ton
   return (record.mounts ?? []).reduce((sum, { equipmentId }) => (equipmentId !== null && catalog.byId(equipmentId)?.directFire === true ? sum + (aeroItemTons(equipmentId, record, catalog) ?? 0) : sum), 0);
 }
 
-/** The tons of an item that is not ammunition on this unit: the edition's weapon table, else the catalog row's figure, and for a control system the share of
- * the unit's tonnage its table gives the unit type. Undefined where no figure is known. */
+/** The tons of an item that is not ammunition on this unit: the edition's weapon table, else the catalog row's figure, an item sold by the ton (communications
+ * gear) the tons chosen for it, and for a control system the share of the unit's tonnage its table gives the unit type. Undefined where no figure is known. */
 export function aeroItemTons(id: string, record: Pick<AeroRecord, "editionId" | "unitType" | "tons"> & Partial<Pick<AeroRecord, "mounts">>, catalog: Catalog, drones?: number): number | undefined {
   const figure = (aeroWeaponFigures(catalog, id, record.editionId) ?? aeroCatalogFigures(catalog, id))?.tons;
   if (figure !== undefined) return figure;
   const formula = catalog.byId(id)?.tons;
   if (formula === "conversion-gear-tons") return Math.ceil(tidy((record.tons * (drones ?? 10)) / 100) * 2) / 2;
+  if (formula === "chosen-tons") return drones;
   const share = typeof formula === "string" ? own(TARGETING_COMPUTER_SHARE, formula) : undefined;
   if (share !== undefined) return Math.ceil(tidy(directFireTons(record, catalog) / share));
   return typeof formula === "string" ? controlSystemTons(formula, record.tons, record.unitType, drones) : undefined;
@@ -706,6 +707,13 @@ export function fighterPartsNotOffered(record: AeroRecord): ("engine" | "armor" 
 export function craftKind(record: Pick<AeroRecord, "unitType" | "editionId">): CraftKind | undefined {
   const kind: CraftKind | undefined = record.unitType === "small-craft" ? "small-craft" : record.unitType === "dropship" ? "dropship" : undefined;
   return kind !== undefined && figureOf(CRAFT_FIGURES.controlShare, record.editionId) !== undefined ? kind : undefined;
+}
+/** Whether a mount is gear in the hull of a small craft or DropShip: MegaMek's files keep what fires at nothing (life boats, escape pods, MASH,
+ * communications gear) in a Hull block, which our arc `FU` holds. It is no weapon arc, so it is not an arc the edition lacks. */
+export function inCraftHull(record: Pick<AeroRecord, "unitType" | "editionId">, mount: Pick<AeroMount, "arc" | "equipmentId">, catalog: Catalog): boolean {
+  if (mount.arc !== "FU" || craftKind(record) === undefined || mount.equipmentId === null) return false;
+  const kind = catalog.byId(mount.equipmentId)?.kind;
+  return kind !== undefined && kind !== "weapon" && kind !== "ammunition";
 }
 const craftShape = (record: Pick<AeroRecord, "shape">): AeroShape => (record.shape === "spheroid" ? "spheroid" : "aerodyne");
 const craftUse = (record: Pick<AeroRecord, "use">): CraftUse => (record.use === "military" ? "military" : "civilian");

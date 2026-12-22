@@ -4,6 +4,8 @@ import { pleiadesWiring } from "../../data/fan-tro-wiring";
 import type { Wiring } from "../../data/fan-tro-wiring";
 import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
+import { PLEIADES_AERO } from "../../data/pleiades-aero";
+import type { PleiadesAeroSpec } from "../../data/pleiades-aero";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
 import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
@@ -42,7 +44,7 @@ export interface FanUnit extends ChassisKey {
   readonly base?: true;
 }
 
-export type PleiadesAnySpec = PleiadesMechSpec | PleiadesVehicleSpec | PleiadesSuitSpec;
+export type PleiadesAnySpec = PleiadesMechSpec | PleiadesVehicleSpec | PleiadesSuitSpec | PleiadesAeroSpec;
 
 const CLASSIC = "/battletech/classic";
 const PAGES = {
@@ -59,6 +61,7 @@ export function pleiadesLinks(spec: PleiadesAnySpec): { editor: string; sheet: s
     spec.family === "mech" && spec.omni === true
       ? `id=${encodeURIComponent(pleiadesChassisId(spec))}&c=${encodeURIComponent(pleiadesConfigurationId(spec))}`
       : `id=${encodeURIComponent(id)}`;
+  if (spec.family === "aero") return { editor: editorHref(id), sheet: sheetHref(id), card: cardHref(id) };
   const pages = PAGES[spec.family];
   return { editor: `${pages.editor}?${query}`, sheet: `${pages.sheet}?${query}`, ...(spec.family === "battlearmor" ? {} : { card: cardHref(id) }) };
 }
@@ -72,7 +75,7 @@ export const pleiadesBaseLinks = (spec: PleiadesMechSpec): { editor: string; she
 
 export const pleiadesKey = (spec: PleiadesAnySpec): ChassisKey => ({
   chassis: spec.chassis,
-  type: spec.family === "mech" ? "'Mech" : spec.family === "vehicle" ? "Vehicle" : "Battle armor",
+  type: spec.family === "mech" ? "'Mech" : spec.family === "vehicle" ? "Vehicle" : spec.family === "aero" ? "DropShip" : "Battle armor",
   mass: spec.family === "battlearmor" ? "PA(L)" : massText(spec.tons),
 });
 export const modelOf = (spec: { model: string; name: string }): string => (spec.model === "" ? spec.name : spec.model);
@@ -104,7 +107,7 @@ function baseUnit(unit: FanUnit, omni: string, model: string, pages: { readonly 
 /** Pleiades's designs, each OmniMech with its base before its configurations. */
 const pleiadesUnits = (): FanUnit[] => {
   const seen = new Set<string>();
-  return [...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesUnit).flatMap((unit) => {
+  return [...PLEIADES_DESIGNS, ...PLEIADES_SUITS, ...PLEIADES_AERO].map(pleiadesUnit).flatMap((unit) => {
     if (unit.omni === undefined || seen.has(unit.omni)) return [unit];
     seen.add(unit.omni);
     return [baseUnit(unit, unit.omni, "", PAGES.mech), unit];

@@ -17,6 +17,7 @@ import { bsFromAero, bsLacksIn } from "./battlespace-copy";
 import { bsReadyMadeList, bsReadyMadeOf } from "./battlespace-ready-made";
 import { magazineLargeListFor, magazineLargeOf } from "./battletechnology-large";
 import { BATTLESPACE } from "./battlespace-section";
+import { pleiadesAeroListFor, pleiadesAeroOf } from "./pleiades-aero";
 import { sampsonAeroListFor, sampsonAeroOf } from "./sampson-aero";
 import type { Catalog } from "./catalog";
 
@@ -152,16 +153,22 @@ export function magazineAeroRecord(spec: MagazineAeroSpec, editionId: string, ca
   return record;
 }
 
-/** The builder of an AeroTech edition's list (its own books' designs, the magazine's and Sampson Mechanized Industries' from the Archaeology-TRO), or undefined for an edition whose books print none the app holds. */
+/** The builder of an AeroTech edition's list (its own books' designs, the magazine's, Sampson Mechanized Industries' from the Archaeology-TRO and Pleiades Mechworks'), or undefined for an edition whose books print none the app holds. */
 export function aeroReadyMadeBuilder(editionId: string | undefined): ((designId: string, catalog: Catalog) => AeroRecord) | undefined {
   if (editionId === undefined) return undefined;
   const own = editionId === BATTLESPACE ? (designId: string) => bsReadyMadeOf(designId) : AERO_READY_MADE_EDITIONS.includes(editionId) ? aeroReadyMadeOf : undefined;
   const magazine = aeroMagazineList(editionId);
   const sampson = sampsonAeroListFor(editionId);
-  if (own === undefined && magazine.length === 0 && sampson.length === 0) return undefined;
+  const pleiades = pleiadesAeroListFor(editionId);
+  if (own === undefined && magazine.length === 0 && sampson.length === 0 && pleiades.length === 0) return undefined;
+  const pleiadesIds = new Set(pleiades.map((design) => design.id));
   const magazineIds = new Set(magazine.map((design) => design.id));
   const sampsonIds = new Set(sampson.map((design) => design.id));
   return (designId, catalog) => {
+    if (pleiadesIds.has(designId)) {
+      const made = pleiadesAeroOf(designId, catalog);
+      if (made !== undefined) return made;
+    }
     if (sampsonIds.has(designId)) {
       const made = sampsonAeroOf(designId, catalog, editionId);
       if (made !== undefined) return made;

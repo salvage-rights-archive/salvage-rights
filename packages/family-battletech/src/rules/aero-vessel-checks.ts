@@ -5,7 +5,7 @@
 // not understand gets none from here.
 import { CAPITAL_FIGURES, CAPITAL_SYSTEMS, CRAFT_FIGURES, capitalSystemFigure, DEFAULT_AERO_EDITION, FIGHTER_ARMOR_TYPES, FIGHTER_EDITIONS, FIGHTER_PATCHWORK_TYPES, aeroEditionName } from "../data/aero";
 import type { FigureGroup } from "../data/aero";
-import { aeroLocationName, armorTypeAt, capitalSystemLimit, collarTotal, fighterPatchworkActive, capitalKind, capitalSystems, craftAmmoShortfalls, craftKind, heatByArc, locationsOf, stationKeeping, towingShare, vessel } from "./aero";
+import { aeroLocationName, armorTypeAt, capitalSystemLimit, collarTotal, fighterPatchworkActive, capitalKind, capitalSystems, craftAmmoShortfalls, craftKind, heatByArc, inCraftHull, locationsOf, stationKeeping, towingShare, vessel } from "./aero";
 import type { AeroRecord } from "./aero";
 import type { AeroCheck, AeroFinding } from "./aero-checks";
 import { tidy } from "./walk";
@@ -127,7 +127,7 @@ const vesselArcsCheck: AeroCheck = {
     for (const pair of v.unmatched) out.push({ check: "vessel-arcs", level: "error", message: `The ${arcNames(pair)} arcs must carry the same weapons in ${edition}; they differ.`, where: { arc: pair.split("|")[0] ?? "" }, ...withCite(matchedPage) });
     const locations = locationsOf(record);
     for (const mount of record.mounts) {
-      if (locations.arcs.length > 0 && !locations.arcs.includes(mount.arc)) out.push({ check: "vessel-arcs", level: "warning", message: `${mount.name || "An item"} is in the ${aeroLocationName(mount.arc)} arc, which ${edition} does not give this unit.`, where: { mountId: mount.id, arc: mount.arc } });
+      if (locations.arcs.length > 0 && !locations.arcs.includes(mount.arc) && !inCraftHull(record, mount, catalog)) out.push({ check: "vessel-arcs", level: "warning", message: `${mount.name || "An item"} is in the ${aeroLocationName(mount.arc)} arc, which ${edition} does not give this unit.`, where: { mountId: mount.id, arc: mount.arc } });
     }
     return out;
   },

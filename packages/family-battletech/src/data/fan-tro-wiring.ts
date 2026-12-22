@@ -41,8 +41,8 @@ export function itemWiring(id: string, units: readonly string[] | undefined): Wi
  * torpedo launchers have no row in the book's tables. */
 export const PLEIADES_WITHOUT_CARD: readonly string[] = ["Thagomizer 2", "Thagomizer 2.5", "Merman MMN-1"];
 
-/** A Pleiades design: battle armor has no Alpha Strike conversion in the app yet. */
+/** A Pleiades design: battle armor has no Alpha Strike conversion in the app yet. A DropShip is an AeroTech unit. */
 export const pleiadesWiring = (spec: { family: string; name: string }): Wiring => [
-  { game: "Classic", wired: true },
+  { game: spec.family === "aero" ? "AeroTech" : "Classic", wired: true },
   { game: "Alpha Strike", wired: spec.family !== "battlearmor" && !PLEIADES_WITHOUT_CARD.includes(spec.name) },
 ];

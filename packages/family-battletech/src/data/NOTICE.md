@@ -1,6 +1,6 @@
 # Pleiades Mechworks content
 
-The files `pleiades-mechworks.ts`, `pleiades-designs.ts`, `pleiades-suits.ts` and `pleiades-books.ts` in this
+The files `pleiades-mechworks.ts`, `pleiades-designs.ts`, `pleiades-suits.ts`, `pleiades-aero.ts` and `pleiades-books.ts` in this
 folder, and `site/pleiades.json` in the Dig Digests (`digests/`, a repository of its own), hold homebrew equipment, ready-made designs and their fluff from the r/NormalBattletech posts by
 **u/PleiadesMechworks** (Pleiades Mechworks). The author has authorised its use under the
 **Creative Commons Attribution-NonCommercial 4.0 International** licence (CC BY-NC 4.0).
@@ -73,6 +73,10 @@ Battle armor:
 
 - Hardsuit, 22 February 2026 (and the VTOL Hardsuit it links)
 
+DropShips:
+
+- Concept Dropship - The Amphisbaena, 20 December 2026
+
 ## What was changed
 
 The app keeps only the game figures the posts and their record sheets print (weight,
@@ -85,7 +89,8 @@ them, word for word, with a link to each post. Left out: the stat tables and pla
 are on the rows), and what other people wrote. Added by us: a short heading over each reply,
 and a note in square brackets at the two places where a post's own sentence breaks off (the
 Bishop and the Dart). The text was captured on 17 December 2026 from a public Reddit archive,
-which may hold a post as it stood before a later edit by the author.
+which may hold a post as it stood before a later edit by the author. The Amphisbaena's text was copied from the
+post's own page on 21 December 2026.
 
 Where a post prints no year, the app uses an inferred year and marks it in the
 row.
@@ -105,6 +110,13 @@ Blackjack's ten double heat sinks all sit outside its engine; the Thagomizer THA
 fractional accounting and weighs 70.5 tons when rounded to the half ton. The years of the
 Thagomizer THA-G (3060) and the Hardsuit (2766) are our choice, and the Rifleman's (2772) is the
 author's own correction of its sheet. Each design's note says so.
+
+The Amphisbaena DropShip is offered by the current AeroTech rules (Total Warfare / TechManual / Strategic
+Operations), at Fan-made level and never OFFICIAL. Its sheet prints no year (3025 is our choice, the era of its
+technology) and no quarters: the record spends the 530 tons the sheet's parts leave on quarters for 76 people,
+fewer than the crew, passengers and marines it counts, and its slip says the rules cannot settle which figure is
+short. Its 20 tons of communications gear are held as two pieces (15 and 5 tons), and our Battle Value (6,269)
+is above the sheet's MegaMekLab figure (6,173).
 
 ## Attribution
 
