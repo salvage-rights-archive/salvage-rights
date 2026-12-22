@@ -238,7 +238,7 @@ export function ammoBinPrice(
   if (found === undefined) return `${words.book ?? pricing?.name ?? "the edition"} prints no price for it${pricePage}`;
   const tons = binTons ?? row.tons;
   if (typeof tons !== "number") return "its weight could not be worked out";
-  if ("perTon" in found.price) return { cost: found.price.perTon * tons, how: `${money(found.price.perTon)} x ${String(tons)} t`, cite: found.cite, checked: found.checked };
+  if ("perTon" in found.price) return { cost: found.price.perTon * tons, how: `${money(found.price.perTon)} x ${String(Math.round(tons * 1e5) / 1e5)} t`, cite: found.cite, checked: found.checked };
   const standard = new Set<number>();
   for (const { row: weapon } of items) {
     // An iATM takes the ATM's ER and HE rounds (IO:AE p. 59), priced against its own standard bin.
@@ -249,7 +249,7 @@ export function ammoBinPrice(
     if (bin !== undefined && "perTon" in bin) standard.add(bin.perTon);
   }
   const [only] = [...standard];
-  if (standard.size === 1 && only !== undefined) return { cost: found.price.times * only * tons, how: `${String(found.price.times)} x ${money(only)} x ${String(tons)} t`, cite: found.cite, checked: found.checked };
+  if (standard.size === 1 && only !== undefined) return { cost: found.price.times * only * tons, how: `${String(found.price.times)} x ${money(only)} x ${String(Math.round(tons * 1e5) / 1e5)} t`, cite: found.cite, checked: found.checked };
   return `${standard.size === 0 ? `no weapon on the ${words.unit} fires it` : "the weapons that could fire it have different ammunition prices"}, so the standard round it is a multiple of is not known`;
 }
 

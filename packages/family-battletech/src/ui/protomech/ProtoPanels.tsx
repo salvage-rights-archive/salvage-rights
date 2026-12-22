@@ -5,7 +5,7 @@ import { PROTO_GLIDER, PROTO_PARTS, PROTO_WING, PROTO_LOCATION_NAMES, PROTO_REAR
 import { groupOf } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelAtLeast, levelRow } from "../../rules/levels";
-import { armorPoints, ammoKg, engineKg, engineRating, holdsAt, launcherOf, limitOf, locationsOf, mountKg, mountName, plainRun, rowOf, runMP, structurePoints, structureRow, tally, takesPiercing, tubesOf, usesAmmo } from "../../rules/protomech/build";
+import { armorPoints, ammoKg, engineKg, engineRating, holdsAt, kgText, launcherOf, limitOf, locationsOf, mountKg, mountName, plainRun, rowOf, runMP, structurePoints, structureRow, tally, takesPiercing, tubesOf, usesAmmo } from "../../rules/protomech/build";
 import { isGlider, isProtoLam, protoLamFighter, speedLabels } from "../../rules/protomech/config";
 import { armorChoices, armorTypeOf, cockpitChoices, cockpitOf, mixedCockpit, configChoices, jumpChoices, jumpMP, jumpReach, jumpSystemOf, tonnageChoices, wingBonus, wingOffered } from "../../rules/protomech/options";
 import { protoLowestLevel } from "../../rules/protomech/checks";
@@ -255,7 +255,7 @@ export function WeaponsPanel({ record, catalog, onEdit }: PartProps & { catalog:
                         <NumberField id={`${mountDomId(mount.id)}-tubes`} label="Tubes" value={tubesOf(mount)} min={1} hint={`1 to ${String(launch.launcher.maxTubes)}; ${String(launch.launcher.kgPerTube)} kg a tube.`} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) m.tubes = v ?? 1; }, `${mount.id}-tubes`); }} />
                       )}
                       {usesAmmo(mount, ammoCtx) && (
-                        <NumberField id={`${mountDomId(mount.id)}-shots`} label="Shots of ammunition" value={mount.shots ?? 0} min={0} hint={`${num(ammoKg(mount, ammoCtx))} kg.`} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) m.shots = v ?? 0; }, `${mount.id}-shots`); }} />
+                        <NumberField id={`${mountDomId(mount.id)}-shots`} label="Shots of ammunition" value={mount.shots ?? 0} min={0} hint={`${kgText(ammoKg(mount, ammoCtx))}.`} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) m.shots = v ?? 0; }, `${mount.id}-shots`); }} />
                       )}
                       {takesPiercing(mount, ammoCtx.editionId) && (
                         <NumberField id={`${mountDomId(mount.id)}-apshots`} label="Armor-piercing shots" value={mount.apShots ?? 0} min={0} hint={`Of the shots above (at most ${num(mount.shots ?? 0)}); each weighs twice a standard round (Total Warfare p. 140, Tactical Operations: Advanced Units and Equipment p. 98).`} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (!m) return; const n = Math.min(Math.max(0, v ?? 0), m.shots ?? 0); if (n > 0) m.apShots = n; else delete m.apShots; }, `${mount.id}-apshots`); }} />
@@ -353,7 +353,7 @@ export function RatingPanel({ record, catalog }: { record: ProtoRecord; catalog:
         <p className="bt-hint">{book === undefined ? `Cost: ${money(cost.structural)} structure and ${money(cost.equipment)} equipment, times ${num(cost.multiplier)}. Ammunition is not priced, as in the book's worked example.` : `Cost: ${money(cost.structural)} structure and ${money(cost.equipment)} equipment, including the ammunition carried, which the price list sells by the ton (${pageOf(book, book.pricePage)}), times ${num(cost.multiplier)} (the ProtoMech Cost Table, ${pageOf(book, book.costPage)}).`}</p>
         <ul className="bt-list">
           {weight.lines.map((line) => (
-            <li key={line.label} className="bt-hint">{`${line.label}: ${num(line.kg)} kg`}</li>
+            <li key={line.label} className="bt-hint">{`${line.label}: ${kgText(line.kg)}`}</li>
           ))}
         </ul>
       </details>

@@ -7,7 +7,7 @@ import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { conversionAlert } from "../../rules/megamek/export-notes";
 import { toProtoBlk } from "../../rules/protomech/blk";
-import { tally } from "../../rules/protomech/build";
+import { kgText, tally } from "../../rules/protomech/build";
 import { checkProto } from "../../rules/protomech/checks";
 import type { ProtoFinding } from "../../rules/protomech/checks";
 import type { ProtoRecord } from "../../rules/protomech/record";
@@ -203,7 +203,7 @@ function Editor({ initial, unsaved, catalog, storage }: { initial: ProtoRecord; 
         {weightOpen && (
           <ul id="pm-weight-lines" className="bt-list">
             {weight.lines.map((line) => (
-              <li key={line.label} className="bt-hint">{`${line.label}: ${String(line.kg)} kg`}</li>
+              <li key={line.label} className="bt-hint">{`${line.label}: ${kgText(line.kg)}`}</li>
             ))}
           </ul>
         )}

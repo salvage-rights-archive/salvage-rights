@@ -167,9 +167,9 @@ describe("the ProtoMech-only items", () => {
       const streak = mount("a", "streak-lrm-protomech-tube-clan", "t", { tubes: 7, shots: 12 });
       const flamer = mount("b", "heavy-flamer-clan", "t", { shots: 9 });
       record.mounts = [streak, flamer, mount("c", "vehicular-mine-dispenser-clan", "t")];
-      expect([ammoKg(streak), ammoKg(flamer)]).toEqual([700, 900]);
+      expect([ammoKg(streak), ammoKg(flamer)].map((kg) => Number(kg.toFixed(2)))).toEqual([699.72, 900]); // 12 x 7 x 8.33, kept exact
       const bv = protoBattleValue(record, catalog);
-      expect(bv.lines.map((l) => [l.bv, l.ammoBv])).toEqual([[120, 10.5], [15, 1.8], [8, 0]]);
+      expect(bv.lines.map((l) => [l.bv, Number(l.ammoBv.toFixed(4))])).toEqual([[120, 10.4958], [15, 1.8], [8, 0]]);
       expect(bv.unvalued).toEqual([]);
       expect(protoCost(record, catalog).lines.find((l) => l.label === "Streak LRM 7")?.cost).toBe(105_000);
     }
@@ -194,6 +194,16 @@ describe("the ProtoMech-only items", () => {
       // weighs chemical laser ammunition by the exact shot and rounds once, not each shot (owner's ruling of 2026-12-03, TO:AUE p. 131)
       const chem = (id: string, shots: number) => ammoKg(mount("a", id, "t", { shots }));
       expect([chem("chemical-laser-medium-clan", 3), chem("chemical-laser-small-clan", 6), chem("chemical-laser-large-clan", 2)]).toEqual([100, 100, 200]);
+    }
+    {
+      // adds up all of the unit's ammunition exactly and rounds it up once (owner's ruling of 2026-12-22, to match mordel.net): the Centaur (Fire Support), two LRM 3s with 13 shots each
+      const launcher = (id: string) => mount(id, "lrm-5-clan", "t", { tubes: 3, shots: 13 });
+      const centaur = { ...newProtoRecord({ tons: 5, walk: 6, year: 3090 }), mounts: [launcher("a"), launcher("b")] };
+      const empty = { ...centaur, mounts: centaur.mounts.map((m) => ({ ...m, shots: 0 })) };
+      expect(tally(centaur, catalog).total - tally(empty, catalog).total).toBe(650); // 649.74 once, where each 324.87 rounded by itself also gives 650
+      const odd = { ...centaur, mounts: centaur.mounts.map((m) => ({ ...m, shots: 5 })) };
+      expect(tally(odd, catalog).total - tally(empty, catalog).total).toBe(250); // 249.9
+      expect(protoBattleValue(centaur, catalog).offensive.ammunition).toBeCloseTo(2.599, 3);
     }
     {
       // weighs an armor-piercing round for a ProtoMech autocannon twice (a ton holds half as many shots, TW p. 140; the Proto-AC may use it, TO:AUE p. 98), and counts that weight in the ammunition Battle Value

@@ -272,9 +272,9 @@ describe("ammunition by the shot, in kilograms (p. 126)", () => {
       expect([kg("ultra-ac-2-clan"), kg("ultra-ac-5-clan"), kg("lb-2-x-ac-clan"), kg("lb-5-x-ac-clan")]).toEqual([80, 200, 80, 200]);
     }
     {
-      // weighs a missile of the LRM at a third of 25 kg, and carries the fraction: 5 volleys of an LRM-20 are 100 missiles, 833.33 rounded up to 834 (our reading of p. 126, which prints no rounding)
+      // weighs a missile of the LRM at a third of 25 kg, and carries the fraction: 5 volleys of an LRM-20 are 100 missiles, 833.33 kg (p. 126 prints no rounding)
       const lrm = mount("m", "lrm-5-clan", "mg", { tubes: 20, shots: 5 });
-      expect([ammoKg(lrm, ctx()), ammoKg(lrm)]).toEqual([834, 833]); // the current editions' 8.33 a missile gives 833
+      expect([ammoKg(lrm, ctx()), ammoKg(lrm)].map((kg) => Number(kg.toFixed(2)))).toEqual([833.33, 833]); // the current editions' 8.33 a missile gives 833
     }
     {
       // weighs a weapon the table does not list as its ton over its shots a ton, as the same ammunition weighs for other units

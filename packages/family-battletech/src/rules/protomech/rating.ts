@@ -196,7 +196,7 @@ function ammoPriceOfMount(mount: ProtoMount, catalog: Catalog, record: ProtoReco
   });
   const kg = ammoKg(mount, { editionId: record.editionId, catalog });
   const bin = ammoBinPrice(row, kg / 1000, record.editionId, items, catalog, { unit: "ProtoMech", book: protoBookOf(record.editionId)?.name ?? "the edition" });
-  return typeof bin === "string" ? bin : { cost: bin.cost, how: bin.how };
+  return typeof bin === "string" ? bin : { cost: tidy(bin.cost), how: bin.how };
 }
 
 export function protoCost(record: ProtoRecord, catalog: Catalog): ProtoCost {

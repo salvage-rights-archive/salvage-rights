@@ -159,21 +159,21 @@ function kgPerShot(mount: Pick<ProtoMount, "equipmentId">, ctx: AmmoContext | un
   return shots === undefined ? undefined : 1000 / shots;
 }
 
-/** The weight of the ammunition carried for a mount (the weight per shot x the shots, up to the next whole kilogram, TechManual p. 88; under Master Rules, Revised the table of its p. 126, whose page prints no rounding: the
- * whole kilogram is our reading, kept from TechManual, so an LRM bin that is not a multiple of 3 missiles weighs the next kilogram up, and Battle Value reads the weight so rounded); 0 for an item with none. */
+/** The exact weight of the ammunition carried for a mount: the weight per shot x the shots; 0 for an item with none. It is not rounded here: TechManual p. 88 rounds up to the whole kilogram, and the owner
+ * ruled on 2026-12-22 to match mordel.net, which adds up all of a unit's ammunition and rounds once (`tally`), and reads Battle Value from the exact weight. Master Rules, Revised (p. 126) prints no rounding. */
 export function ammoKg(mount: ProtoMount, ctx?: AmmoContext): number {
   const shots = mount.shots !== undefined && mount.shots > 0 ? mount.shots : 0;
   const launch = launcherOf(mount);
   if (launch) {
     const book = protoBookOf(ctx?.editionId);
     const per = book === undefined ? launch.launcher.kgPerMissile : book.rules.missileKg[launch.kind];
-    return per === undefined ? 0 : Math.ceil(tidy(shots * tubesOf(mount) * per));
+    return per === undefined ? 0 : shots * tubesOf(mount) * per;
   }
   const per = kgPerShot(mount, ctx);
   // An armor-piercing round for a ProtoMech autocannon weighs twice a standard one (a ton holds half as many shots, TW p. 140; the Proto-AC may use it, TO:AUE p. 98).
   // An edition with a ProtoMech book of its own (Master Rules, Revised) prints no such round, so none is counted there.
   const piercing = takesPiercing(mount, ctx?.editionId) ? Math.min(shots, Math.max(0, mount.apShots ?? 0)) : 0;
-  return per === undefined ? 0 : Math.ceil(tidy((shots + piercing) * per));
+  return per === undefined ? 0 : (shots + piercing) * per;
 }
 
 /** Whether an item takes ammunition (so the editor asks for shots): launchers and the weapons the Ammunition Weight Table lists (under an edition's own book, those whose ammunition the catalog has too). */
@@ -185,6 +185,9 @@ export function usesAmmo(mount: Pick<ProtoMount, "equipmentId">, ctx?: AmmoConte
   }
   return kgPerShot(mount, ctx) !== undefined;
 }
+
+/** A weight as the screens print it, to two decimals: ammunition keeps its fractions of a kilogram until all of it is added up. */
+export const kgText = (kg: number): string => `${String(Math.round(kg * 100) / 100)} kg`;
 
 /** An energy weapon, for the heat sinks it needs: the Energy group, and plasma weapons, which a ProtoMech treats as energy weapons (errata v8.0, p. 235). Not the
  * chemical lasers: a unit with no heat scale, which a ProtoMech is (TechManual p. 86), treats them as ballistic weapons and needs no sinks for them (TO:AUE p. 131). */
@@ -208,7 +211,7 @@ export interface WeightLine {
 }
 export interface Tally {
   lines: WeightLine[];
-  /** Kilograms spent; what could not be weighed is not in it. */
+  /** Kilograms spent, with all the ammunition together rounded up to the whole kilogram; what could not be weighed is not in it. */
   total: number;
   /** The names of items and parts that could not be weighed. */
   unknown: string[];
@@ -231,13 +234,16 @@ export function tally(record: ProtoRecord, catalog: Catalog): Tally {
   add("LAM conversion equipment", protoLamKg(record));
   add("Heat sinks", heatSinkKg(record));
   add(armorTypeOf(record)?.label ?? "Armor", armorKg(record));
+  let ammunition = 0;
   for (const mount of record.mounts) {
     const name = mountName(mount) || "Unnamed item";
     add(name, mountKg(mount, catalog, record));
     const ammo = ammoKg(mount, { editionId: record.editionId, catalog });
     if (ammo > 0) add(`${name} ammunition`, ammo);
+    ammunition += ammo;
   }
-  return { lines, total: lines.reduce((sum, line) => sum + line.kg, 0), unknown };
+  const rounding = Math.ceil(tidy(ammunition)) - ammunition;
+  return { lines, total: tidy(lines.reduce((sum, line) => sum + line.kg, 0) + rounding), unknown };
 }
 
 /** What a location holds: its items (a launcher counts as one) and their weight, ammunition not counted (p. 87). */

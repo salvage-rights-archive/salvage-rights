@@ -77,14 +77,14 @@ describe("the cost of a ProtoMech under the book", () => {
 describe("the Artemis IV in a ProtoMech's cost (p. 151)", () => {
   const torso = (artemis: boolean) => make({ tons: 9, walk: 3, mounts: [mount("l", "lrm-5-clan", "t", { tubes: 5, shots: 4 }), ...(artemis ? [mount("a", "artemis-iv-clan", "t", { name: "Artemis IV" })] : [])] });
   it("costs 100,000, and the ammunition of the launcher it serves costs twice the normal price (our reading of p. 151: the list prints 2 x normal for it, and p. 131 says it fires special missiles)", () => {
-    // The launcher's 4 volleys x 5 missiles x 25 / 3 = 166.67, 167 kg = 0.167 t at 30,000 a ton: 5,010, and twice that, 10,020, with the Artemis IV.
+    // The launcher's 4 volleys x 5 missiles x 25 / 3 = 166.67 kg, not rounded, at 30,000 a ton: 5,000, and twice that, 10,000, with the Artemis IV.
     const plain = protoCost(torso(false), catalog);
     const served = protoCost(torso(true), catalog);
-    expect(plain.lines.find((l) => l.label.endsWith("ammunition"))?.cost).toBeCloseTo(5_010, 6);
-    expect(served.lines.find((l) => l.label.endsWith("ammunition"))?.cost).toBeCloseTo(10_020, 6);
+    expect(plain.lines.find((l) => l.label.endsWith("ammunition"))?.cost).toBeCloseTo(5_000, 6);
+    expect(served.lines.find((l) => l.label.endsWith("ammunition"))?.cost).toBeCloseTo(10_000, 6);
     expect(served.lines.find((l) => l.label === "Artemis IV")?.cost).toBe(100_000);
     expect(served.unpriced).toEqual([]);
-    expect(served.equipment - plain.equipment).toBeCloseTo(105_010, 6);
+    expect(served.equipment - plain.equipment).toBeCloseTo(105_000, 6);
   });
 });
 
