@@ -552,8 +552,8 @@ describe("The size and link of a mount", () => {
     await withMounts(
       mount("l1", "lrm-5-is", "LT", 0),
       mount("l2", "lrm-5-is", "LT", 1),
-      mount("a1", "artemis-iv-is", "LT", 2),
-      mount("a2", "artemis-iv-is", "LT", 3),
+      { ...mount("a1", "artemis-iv-is", "LT", 2), linkedTo: "l1" },
+      { ...mount("a2", "artemis-iv-is", "LT", 3), linkedTo: "l1" }, // both on the first launcher, so the second is bare
     );
     const user = userEvent.setup();
     const bare = () => within(rules()).queryByText(/l2 in the Left Torso has no Artemis IV/);

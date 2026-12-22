@@ -13,12 +13,14 @@ import { eachRow } from "./each-row";
 const catalog = await loadCatalog();
 const ROW: Record<string, string> = { single: "heat-sink-is", double: "double-heat-sink-is", "double-clan": "double-heat-sink-clan", compact: "compact-heat-sink-is", laser: "laser-heat-sink-clan" };
 const PER_MOUNT: Record<string, number> = { compact: 2 };
+/** The sinks a 200 engine holds: 8, and 16 of the compact kind (TO:AUE p. 128). */
+const HELD: Record<string, number> = { compact: 16 };
 
 /** A 50-ton biped (a 200 engine holds 8 sinks) with the heat sink groups given, every sink beyond the engine's placed as its own mount. */
 function withSinks(main: [string, number], extra: [string, number][], patch: Partial<MechRecord> = {}): MechRecord {
   const base = bipedRecord();
   const mounts = base.mounts.filter((m) => m.equipmentId !== "heat-sink-is");
-  const groups: [string, number, number][] = [[main[0], main[1], 8], ...extra.map(([type, count]): [string, number, number] => [type, count, 0])];
+  const groups: [string, number, number][] = [[main[0], main[1], Math.min(main[1], HELD[main[0]] ?? 8)], ...extra.map(([type, count]): [string, number, number] => [type, count, 0])];
   for (const [type, count, held] of groups) {
     for (let n = 0; n < (count - held) / (PER_MOUNT[type] ?? 1); n += 1) mounts.push({ ...mount(`${type}-${n}`, ROW[type] ?? type, null, null), techBase: type === "double-clan" || type === "laser" ? "clan" : "inner-sphere" });
   }

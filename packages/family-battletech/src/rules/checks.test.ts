@@ -162,6 +162,24 @@ describe("heat-sinks", () => {
   ])("%s", (_name, edit, want) => {
     expectFinding(forCheck(editRecord(bipedRecord(), edit), "heat-sinks"), want);
   });
+
+  // "A 'Mech using Compact Heat Sinks also doubles the number of heat sinks that need not be allocated" (TO:AUE p. 128; Maximum Tech, Revised p. 80 says the same).
+  it.each(["classic", "master-rules-revised"])("lets the engine hold twice as many compact sinks (%s)", (editionId) => {
+    const compact = (rating: number, placed: number) =>
+      forCheck(
+        editRecord(bipedRecord({ editionId }), (d) => {
+          d.chassis.engine.rating = rating;
+          d.chassis.heatSinks = { type: "compact", count: 10 };
+          d.mounts = d.mounts.filter((m) => !m.id.startsWith("hs-"));
+          for (let n = 0; n < placed; n += 1) d.mounts.push(mount(`c-${String(n)}`, "compact-heat-sink-is", "LT", n));
+        }),
+        "heat-sinks",
+      ).filter((f) => f.message.includes("the engine can hold"));
+    // Rated 200 it holds 16, so all ten; rated 100 it holds 8, and one slot takes the other two.
+    expect(compact(200, 0)).toEqual([]);
+    expect(compact(100, 1)).toEqual([]);
+    expect(compact(100, 0)[0]?.message).toContain("0 heat sinks are placed and the engine can hold 8, which makes 8");
+  });
 });
 
 describe("jump", () => {
@@ -443,6 +461,12 @@ describe("myomer, stealth and Artemis rules", () => {
     const base = editRecord(bipedRecord(), (d) => void d.mounts.push(mount("l1", "lrm-5-is", "LT", 0), mount("l2", "lrm-5-is", "RT", 0), mount("a1", "artemis-iv-is", "LT", 1)));
     expectFinding(forCheck(base, "artemis"), { level: "error", text: "LRM", where: { mountId: "l2" }, page: 207 });
     expect(forCheck(editRecord(base, (d) => void d.mounts.push(mount("a2", "artemis-iv-is", "RT", 1))), "artemis")).toEqual([]);
+    // Two launchers and two Artemis systems in one location, none linked: each launcher has one.
+    const both = editRecord(bipedRecord(), (d) => void d.mounts.push(mount("s1", "srm-6-is", "LT", 0), mount("a1", "artemis-iv-is", "LT", 2), mount("l1", "lrm-5-is", "LT", 3), mount("a2", "artemis-iv-is", "LT", 4)));
+    expect(forCheck(both, "artemis")).toEqual([]);
+    expectFinding(forCheck(editRecord(both, (d) => void (d.mounts = d.mounts.filter((m) => m.id !== "a2"))), "artemis"), { level: "error", text: "LRM", where: { mountId: "l1" }, page: 207 });
+    // One that is linked keeps its launcher; the other takes the one left.
+    expect(forCheck(editRecord(both, (d) => void (d.mounts.find((m) => m.id === "a2")!.linkedTo = "s1")), "artemis")).toEqual([]);
   });
 
   // Core Rulebook printed pp. 186 and 197 (the FCS) and errata v0.2 p. 5 (Artemis IV missiles); TechManual p. 207 and TO:AUE p. 139 leave the Extended LRM out.

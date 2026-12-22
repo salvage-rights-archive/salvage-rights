@@ -40,7 +40,7 @@ import { DEFAULT_LEVEL, heatSinkMixAllowed, levelAtLeast, levelItems, levelOfRec
 import type { PrototypeMark } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
-import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, rearArmorOwnMaximum, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, clanTooAdvanced, isRetroTech, primitiveBaseAllowed, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
+import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, rearArmorOwnMaximum, sinksEngineHolds, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, clanTooAdvanced, isRetroTech, primitiveBaseAllowed, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
 import { mechOmni } from "./omni";
 import { EXTENDABLE_TURRET_CITE, EXTENDABLE_TURRET_IDS } from "../data/extendable-turret";
@@ -460,7 +460,7 @@ function heatSinkCheck({ record, catalog }: CheckInput): Finding[] {
       (own(HEAT_SINKS.types, type) ? HEAT_SINKS.types[type]?.notInEngine : undefined) === true
         ? 0
         : engineHolds === undefined
-          ? Math.min(record.omni ? record.omni.baseHeatSinks : count, count, Math.floor(rating / HEAT_SINK_RULES.ratingPerHeldSink))
+          ? Math.min(record.omni ? record.omni.baseHeatSinks : count, count, sinksEngineHolds(rating, type))
           : Math.min(record.omni ? record.omni.baseHeatSinks : count, count, engineHolds);
     const placed = sinks.reduce((n, m) => n + sinksOf(m), 0);
     if (placed + held !== count + extraCount) {
@@ -1245,7 +1245,18 @@ function artemisCheck({ record, catalog }: CheckInput): Finding[] {
   const elrm = ARTEMIS_ON_ELRM.includes(record.editionId);
   const launchers = record.mounts.filter((m) => (elrm ? LAUNCHER_WITH_ELRM : LAUNCHER).test(m.equipmentId ?? ""));
   const artemis = record.mounts.filter((m) => rowOf(catalog, record, m)?.needs === "launcher");
-  const hostOf = (a: Mount) => launchers.find((l) => l.id === a.linkedTo) ?? (a.linkedTo === undefined ? launchers.find((l) => l.location === a.location) : undefined);
+  // Each system is one launcher's: the one it is linked to, or the first in its location that no other system has.
+  const hosts = new Map<string, Mount>();
+  for (const a of artemis) {
+    const host = launchers.find((l) => l.id === a.linkedTo);
+    if (host) hosts.set(a.id, host);
+  }
+  for (const a of artemis.filter((x) => x.linkedTo === undefined)) {
+    const near = launchers.filter((l) => l.location === a.location);
+    const host = near.find((l) => ![...hosts.values()].includes(l)) ?? near[0];
+    if (host) hosts.set(a.id, host);
+  }
+  const hostOf = (a: Mount) => hosts.get(a.id);
   const isFixed = (m: Mount) => !m.pod;
   // TechManual's fixed-or-pod rule for an OmniMech is not in the edition's book, whose p. 131 lets each class of launcher decide for itself.
   if (record.omni && !rules && launchers.some(isFixed)) {

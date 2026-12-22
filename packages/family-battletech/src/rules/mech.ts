@@ -371,6 +371,8 @@ export const industrialRulesOf = (record: Pick<MechRecord, "unitType">): Industr
 
 /** The Primitive 'Mech rules (IO:AE pp.116-118) when the record is a Primitive BattleMech or IndustrialMech, else undefined. */
 export const primitiveRulesOf = (record: Pick<MechRecord, "unitType">): PrimitiveRules | undefined => mechTypeOf(record).primitive;
+/** The heat sinks of a type an engine of this rating holds without slots: one for every 25 of the rating (TechManual p. 53), two of the compact kind. */
+export const sinksEngineHolds = (rating: number, type: string): number => Math.floor(rating / HEAT_SINK_RULES.ratingPerHeldSink) * (own(HEAT_SINKS.types, type)?.engineHoldsTimes ?? 1);
 /** The engine rating the engine is built to: a Primitive 'Mech's rating times 1.2, rounded up to the next rating in the Master Engine Table (IO:AE printed
  * p.117), which sets the engine's weight and cost, the gyro's weight and the heat sinks it holds; any other 'Mech's is the rating itself. The speed is the
  * rating as entered over the tonnage. A rating that is not a number is returned as it is. */

@@ -33,9 +33,8 @@
 // What it does not guess. The book gives no price for a general refit (only a kit's cost: its parts plus ten percent, the Omni adaptation of an item at a quarter of its
 // base cost, and refurbishment at a tenth of the unit's value), no rule for changing a 'Mech's tonnage or body, and leaves extra time and rush jobs to the players. Those are
 // reported as "the book leaves this to the players" in `leftToPlayers`, not worked out. Nothing here throws on a record it does not understand.
-import { HEAT_SINK_RULES } from "../data/chassis";
 import type { Catalog } from "./catalog";
-import { armorTypeAt, armsOf, engineRatingOf, slotsTaken, type LocationCode, type MechRecord } from "./mech";
+import { armorTypeAt, armsOf, engineRatingOf, sinksEngineHolds, slotsTaken, type LocationCode, type MechRecord } from "./mech";
 
 export type RefitClass = "A" | "B" | "C" | "D" | "E" | "F";
 export const REFIT_CLASSES: readonly RefitClass[] = ["A", "B", "C", "D", "E", "F"];
@@ -184,8 +183,8 @@ export function refitSubjectOf(record: MechRecord, catalog: Pick<Catalog, "byId"
       ...(omni && m.pod !== true ? { fixed: true } : {}),
     });
   }
-  // The heat sinks the engine holds: one for every 25 of rating, up to the sinks the unit has.
-  const held = Math.min(record.chassis.heatSinks.count, Math.max(0, Math.floor(engineRatingOf(record) / HEAT_SINK_RULES.ratingPerHeldSink)));
+  // The heat sinks the engine holds: one for every 25 of rating (two of the compact kind), up to the sinks the unit has.
+  const held = Math.min(record.chassis.heatSinks.count, Math.max(0, sinksEngineHolds(engineRatingOf(record), record.chassis.heatSinks.type)));
   for (let n = 0; n < held; n += 1) {
     items.push({ key: `heat-sink:${record.chassis.heatSinks.type}`, name: "Heat Sink", location: "ENG", kind: "heat-sink", slots: 0, ...(omni ? { fixed: true } : {}) });
   }

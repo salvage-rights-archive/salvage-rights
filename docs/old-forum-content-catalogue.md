@@ -1569,6 +1569,20 @@ Warhound and Thunderbolt A-1. Mordel has none of them. The Glowworm GLM-1W, Ouro
 - **Not built.** Griffin A-1 (no armor by location, no heat sinks), Mongoose RF-1 (its engine, armor and tonnage do not agree), SnowLord SL-1PTP (its parts weigh more than its 20 tons), SC-5 Fox Scout and the
   MASH truck Mk-IV (no figures).
 
+### 'Mechs from the designers' threads, read by hand (22 December 2026)
+
+Twenty-three designs that give their figures in a thread or on a sheet of their own are now built. Mordel has none of them in these layouts.
+
+- **LoneWolf (Lionel Industries):** Yellowjacket YLJ-3, Lynx LNX-1, Riveter RVT-01B, Hunter HTR-3F and HTR-4B, Ranger R-1R, Coffin CFN-2E. The files of the Yellowjacket, the Lynx and the Ranger carry another player's signature,
+  so we name no designer for those three. The rest of the Lionel list gives names only.
+- **wolfcannon:** Raijin, Fujin, Defender DFNDR-1, Soldier SLDR-1, Ragnarok RGNRK-1S and RGNRK-1T.
+- **Tigershark:** Assassin ASN-AM03 and Warhammer WHM-6AM, which the armory counts as well, and Clint IIC 2.
+- **Others:** Atlas AS7-JB and Devastator DVS-1LBX (Snowjeepney), Hornet HNT-199 (Prince), Porcupine II PRC-II-3N (Luxan), Quickdraw QKD-1RVV (Headhunter), Pythos PYT-H5 (Thunder), Stalker II STK-9X (Captain).
+- **Battle Values.** Most come out exactly as printed. The exceptions, ours against the one printed: Yellowjacket 541 and 527, Hunter HTR-4B 1,171 and 1,174, Porcupine II 1,595 and 1,627, Stalker II 2,146 and 2,186,
+  Clint IIC 2 1,557 and 1,569. The Quickdraw prints none.
+- **No Alpha Strike card** for the Hornet: the conversion tables have no row for its RISC point defense system.
+- **OmniMechs.** The fourteen OmniMechs of the Nuts and Bolts books and the Archimedes were listed as separate 'Mechs for a day. Each is now one entry with its configurations, like every other OmniMech.
+
 ### Lionel Industries (LoneWolf)
 
 Verified on both sides. The armory page of the old Solaris7 (ID 178, captures of 9 January and 7 June 2000) names LoneWolf as its president and links to

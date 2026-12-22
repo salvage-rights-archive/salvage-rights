@@ -506,7 +506,10 @@ export function convertWeapons(record: MechRecord, catalog: Catalog): Step<Weapo
     const fc = own(FIRE_CONTROL, item.row.id);
     if (!fc) continue;
     const fits = (c: Candidate) => (fc.fits === "mrm" ? c.row.name.startsWith("MRM") : !c.row.name.startsWith("MRM") && Array.isArray(c.row.short));
-    const host = hostFor(item.mount, fits, fcTaken);
+    // With as many systems as launchers in the location, each launcher has one, so it does not matter which is whose.
+    const free = weapons.filter((c) => c.item.mount.location === item.mount.location && fits(c) && !items.some((i) => own(FIRE_CONTROL, i.row.id) !== undefined && i.mount.linkedTo === c.item.mount.id));
+    const oneEach = item.mount.linkedTo === undefined && free.length > 0 && items.filter((i) => i.row.id === item.row.id && i.mount.location === item.mount.location && i.mount.linkedTo === undefined).length >= free.length;
+    const host = oneEach ? free.find((c) => !fcTaken.has(c.item.mount.id)) : hostFor(item.mount, fits, fcTaken);
     if (host === "ambiguous") block({ code: "fire-control-host", part: item.mount.name, message: "More than one different launcher in its location could be the one it serves, so we cannot tell which one gets the higher value.", cite: WEAPON_PAGES.missiles });
     else if (host === undefined || !fits(host)) findings.push({ code: "fire-control-alone", part: item.mount.name, message: "No launcher it serves is linked to it or in its location, so it changes nothing here.", cite: WEAPON_PAGES.missiles });
     else {

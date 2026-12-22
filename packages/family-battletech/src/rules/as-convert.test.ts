@@ -260,6 +260,17 @@ describe("weapon damage by range (ASC pp. 99-110, errata v1.6)", () => {
     expect(sums(mech(60, 4, [...base, ppc, item("aes-arm-is", "RA")]))?.slice(0, 3)).toEqual([1.75, 1.55, 1.05]);
   });
 
+  it("two unlinked Artemis IV systems beside two different launchers serve one each; one alone cannot be told", () => {
+    const ammo = [...many(2, "ammo-lrm-15-is"), ...many(2, "ammo-srm-6-is")];
+    const pair = [item("srm-6-is", "LT"), item("lrm-15-is", "LT")];
+    const linked = pair.map((l) => ({ ...item("artemis-iv-is", "LT"), linkedTo: l.id }));
+    const both = sums(mech(100, 3, [...pair, item("artemis-iv-is", "LT"), item("artemis-iv-is", "LT"), ...ammo]));
+    expect(both).not.toBeNull();
+    expect(both).toEqual(sums(mech(100, 3, [...pair, ...linked, ...ammo])));
+    // One of the two is linked, so the other launcher is all that is left for the unlinked one, in either order.
+    expect(sums(mech(100, 3, [...pair, item("artemis-iv-is", "LT"), linked[0]!, ...ammo]))).toEqual(both);
+    expect(sums(mech(100, 3, [...pair, item("artemis-iv-is", "LT"), ...ammo]))).toBeNull();
+  });
   it("Artemis IV takes the second value of its launcher, and a Multi-Missile Launcher counts the average of both ammunition counts", () => {
     const lrm = item("lrm-15-is", "LT");
     const withArtemis = [lrm, { ...item("artemis-iv-is", "LT"), linkedTo: lrm.id }, ...many(2, "ammo-lrm-15-is")];
