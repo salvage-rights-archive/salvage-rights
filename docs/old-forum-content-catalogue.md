@@ -1542,6 +1542,21 @@ aerospace units or battle armor).
   owner is not among the books' writers by that name, or the armory may hold other people's designs.
 - **Not the same.** Units by other designers that only share a model number are different builds: AS7-D3, MAD-4D, UZL-4S, COM-9X, AS9-D, UM-R81, STK-10M, STK-9X, WHM-6AM and the six of the TRO 3050 Refit Guide.
 
+### The contest designs, built (22 December 2026)
+
+The 'Mechs of the two Nuts and Bolts books are in the games: 192 layouts of 135 designs, 14 of them OmniMechs. Eleven more were built before, from an armory page of the same design, and the Reaper comes from Mordel.
+None of the 192 is on Mordel. Six share a name and tonnage with another person's design whose layout is different.
+
+- **How they were read.** The books' tables, by the place of each word on the page. Each design was then built and compared with its page: tonnage, line by line, and the printed Battle Value where there is one.
+- **Under which book.** Mostly Master Rules, Revised, whose Battle Value the books print.
+- **Misprints put right.** Where the book's table contradicts its own story or tonnage, the unit's notes say what we changed. Example: the Aurora's table leaves out the MASC its story describes.
+- **Omni heat sinks.** The Necro Cat and the Steel Wyvern IIC list pod heat sinks for the main configuration only, or not at all. The other configurations have as many as their tonnage leaves. For the Necro Cat this brings
+  all three Battle Values within 3% of the printed ones.
+- **Tons left open or over.** Kept as the book has them, and shown on the unit.
+- **Not built, all from the book's joke and experimental chapter:** the Hollander III LAM (over its tonnage once its conversion gear is counted), the Ultimate Squirrel Gun (patchwork armor with no word on what
+  is where), the Archfiend (a mace by an older rule), the Mammoth Mk II (the book's own Rail Gun and Anti-Air LRM) and the Pogo-Mech-o-Death (jump boosters by an older rule).
+- **Still to do.** The second book's vehicles, fighters and ships.
+
 ### Lionel Industries (LoneWolf)
 
 Verified on both sides. The armory page of the old Solaris7 (ID 178, captures of 9 January and 7 June 2000) names LoneWolf as its president and links to

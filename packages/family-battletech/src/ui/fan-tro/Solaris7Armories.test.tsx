@@ -5,7 +5,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { loadDigest } from "@salvage-rights/shared";
 import { armoryDigest } from "../../data/solaris7-armory-designs";
 import type { ArmoryDigest } from "../../data/solaris7-armory-designs";
-import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
+import { NUTS_AND_BOLTS, SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
 import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import { SOLARIS7_SERVED } from "../../data/solaris7-mordel";
@@ -71,7 +71,7 @@ describe("What the Solaris7 tiles say is built", () => {
     expect(SOLARIS7_LOOSE_COUNT).toBe(loose.size);
     expect(loose.size).toBeGreaterThan(0);
     // Every built unit's "about" link opens the page of somebody who is listed.
-    const missing = FAN_UNITS.filter((unit) => unit.maker === SOLARIS7_MAKER).filter((unit) => authorByName(new URLSearchParams(unit.about.split("?")[1]?.split("#")[0]).get("author")) === undefined);
+    const missing = FAN_UNITS.filter((unit) => unit.maker === SOLARIS7_MAKER).filter((unit) => ![NUTS_AND_BOLTS, undefined].includes(unit.by) && authorByName(new URLSearchParams(unit.about.split("?")[1]?.split("#")[0]).get("author")) === undefined);
     expect(missing.map((unit) => unit.id)).toEqual([]);
   });
 

@@ -1,9 +1,14 @@
 // What the app says of a design from the old Solaris7 armories: whose it is, when it was posted, the rules it is built under here, and what was read, chosen or kept.
 import { SOLARIS7_ARMORIES } from "../data/solaris7-armories";
+import { NUTS_AND_BOLTS } from "../data/solaris7-bays";
 import type { Solaris7UnitRow } from "../data/solaris7-units";
 
 /** Whose design it is, as far as the old site told. */
-export function solaris7Credit([, , , , by, armories]: Solaris7UnitRow): string {
+export function solaris7Credit([id, , , , by, armories]: Solaris7UnitRow): string {
+  if (id.startsWith("solaris7-bay-nb-")) {
+    const book = "Technical Readout: Nuts & Bolts, which collects the design contests of the Solaris7 forum";
+    return by === NUTS_AND_BOLTS ? `From ${book}. The book names its writers together, not who designed which.` : `Designed by ${by}. From ${book}.`;
+  }
   const armory = SOLARIS7_ARMORIES.find((row) => row[0] === armories[0])?.[1];
   const where = armory === undefined ? "the old Solaris7 site" : `the armory "${armory}" of the old Solaris7 site`;
   return by === "" ? `From ${where}. The source does not name its designer.` : `Designed by ${by}. From ${where}.`;
