@@ -1,6 +1,7 @@
 // Every fighter and ship of the old Solaris7 armories that the lists offer opens as the app builds it: at its tonnage, with every item known, with a complete Alpha Strike
 // card exactly where the list says so, and with a note that owns up to what the checks find. And every Omni has a base and all its configurations in one chassis.
 import { beforeAll, describe, expect, it } from "vitest";
+import { NUTS_AND_BOLTS } from "../data/solaris7-bays";
 import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../data/solaris7-units";
 import type { Solaris7UnitRow } from "../data/solaris7-units";
 import { DEFAULT_AERO_EDITION } from "../data/aero";
@@ -57,7 +58,9 @@ describe("the Solaris7 armories' fighters and ships", () => {
       expect([id, marks.includes("r"), errors.map((one) => one.message)]).toEqual([id, errors.length > 0, errors.map((one) => one.message)]);
       // A type its book does not know counts for nothing: Clan double heat sinks are "double" here.
       expect([id, checkAero(record, catalog).filter((finding) => finding.message.includes("does not offer")).map((one) => one.message)]).toEqual([id, []]);
-      if (by !== "") expect(record.notes["notes"]).toContain(`Designed by ${by}.`);
+      // The Nuts & Bolts books name their writers together.
+      if (by === NUTS_AND_BOLTS) expect(record.notes["notes"]).toContain("The book names its writers together");
+      else if (by !== "") expect(record.notes["notes"]).toContain(`Designed by ${by}.`);
       expect(record.notes["notes"]).toContain("Source: https://web.archive.org/web/");
     }
   }, 120_000);
@@ -69,6 +72,12 @@ describe("the Solaris7 armories' fighters and ships", () => {
     expect(ours).toEqual(printed);
     const ships: readonly (readonly [string, number])[] = [["12", 58730], ["27", 303949], ["177", 8150], ["310", 301588], ["464", 5013], ["465", 2959], ["495", 1825], ["496", 7450]];
     expect(await Promise.all(ships.map(async ([id]) => [id, aeroBattleValue(await open(`solaris7-ship-${id}`), catalog)?.total]))).toEqual(ships);
+  });
+
+  it("come to the Battle Value Nuts & Bolts II prints", async () => {
+    const printed: readonly (readonly [string, number])[] = [["cameron-meteor-crm-1c", 445], ["jonas-jns-1n", 1062], ["hurricane-hr-c4n", 1624], ["skyscreamer", 1291], ["herlig", 987], ["flyswatter", 17076], ["junshi-tei", 12010], ["mammoth-sctv", 2199], ["ketsurui", 76980], ["bright-star", 2820], ["invincible", 72895]];
+    // The book has the Cameron Meteor at 444 and the Junshi-Tei at 12,009.
+    expect(await Promise.all(printed.map(async ([id]) => [id, aeroBattleValue(await open(`solaris7-bay-nb-${id}`), catalog)?.total]))).toEqual(printed);
   });
 
   it("keep a ship as its designer made it, and say so", async () => {

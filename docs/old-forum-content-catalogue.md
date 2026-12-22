@@ -1555,7 +1555,19 @@ None of the 192 is on Mordel. Six share a name and tonnage with another person's
 - **Tons left open or over.** Kept as the book has them, and shown on the unit.
 - **Not built, all from the book's joke and experimental chapter:** the Hollander III LAM (over its tonnage once its conversion gear is counted), the Ultimate Squirrel Gun (patchwork armor with no word on what
   is where), the Archfiend (a mace by an older rule), the Mammoth Mk II (the book's own Rail Gun and Anti-Air LRM) and the Pogo-Mech-o-Death (jump boosters by an older rule).
-- **Still to do.** The second book's vehicles, fighters and ships.
+- **The second book's vehicles, fighters and ships.** Seven vehicles, four fighters and twelve ships are in too, under Master Rules, Revised and AeroTech 2. The Yojimbo, the Crucible, the Piasa and Hyperborea were built before,
+  from their author's armory. Mordel has none of them. Fifteen come within a point of the Battle Value the book prints. The Flyabout (28, the book 30) and the Wolfpac VII (26,211, the book 27,183) do not, and the one figure for the Valiant (18,067) fits none of its three layouts.
+- **Misprints in the ships' tables.** The "tons of armor" in the notes are armor points. The Valiant I's 115,000 tons of cargo are read as 11,500, and the Valiant III's 17,000 as 10,000, the most that fits its tonnage. The units say so.
+
+### The last armory pages with figures (22 December 2026)
+
+Seven designs whose saved pages use a layout our first reader did not know are now built, read by hand: the Archimedes (an OmniMech with three configurations), Shikra, Skirmish (SKM-5H and SKM-5I), Vaquero, Mastiff,
+Warhound and Thunderbolt A-1. Mordel has none of them. The Glowworm GLM-1W, Ouroboros, Ringhal and Snake Charmer of truegrit's armory are the same designs as in the Nuts and Bolts books, so the armory now counts them too.
+
+- **Battle Values.** The Mastiff (1,118), the Warhound (1,959) and the Thunderbolt A-1 (1,155) come out exactly as their pages print them. The Archimedes agrees with its page line by line, but our Battle Values are 10 to 18 percent
+  above the ones printed there (1,047, 1,185 and 1,174). We do not know why.
+- **Not built.** Griffin A-1 (no armor by location, no heat sinks), Mongoose RF-1 (its engine, armor and tonnage do not agree), SnowLord SL-1PTP (its parts weigh more than its 20 tons), SC-5 Fox Scout and the
+  MASH truck Mk-IV (no figures).
 
 ### Lionel Industries (LoneWolf)
 

@@ -1,6 +1,7 @@
 // Every vehicle of the old Solaris7 armories that the lists offer is built here as the app builds it: under the book it was designed for, at its tonnage, within its
 // weight, with every item known, and with a complete Alpha Strike card exactly where the list says so.
 import { beforeAll, describe, expect, it } from "vitest";
+import { NUTS_AND_BOLTS } from "../data/solaris7-bays";
 import { SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../data/solaris7-units";
 import type { Solaris7OmniFile } from "../data/solaris7-fighter-files";
 import type { Solaris7VehicleFile } from "../data/solaris7-vehicle-files";
@@ -66,7 +67,9 @@ describe("the Solaris7 armories' vehicles", () => {
       // The note on a unit must own up to every error the checks will show.
       expect([id, marks.includes("y"), marks.includes("r")]).toEqual([id, record.year === null, faults(record).length > 0]);
       expect([id, record.rulesLevel]).toEqual([id, "fan-made"]);
-      if (by !== "") expect(record.notes["notes"]).toContain(`Designed by ${by}.`);
+      // The Nuts & Bolts books name their writers together.
+      if (by === NUTS_AND_BOLTS) expect(record.notes["notes"]).toContain("The book names its writers together");
+      else if (by !== "") expect(record.notes["notes"]).toContain(`Designed by ${by}.`);
       expect(record.notes["notes"]).toContain("Source: https://web.archive.org/web/");
     }
   }, 120_000);
@@ -82,6 +85,9 @@ describe("the Solaris7 armories' vehicles", () => {
     ];
     const ours = await Promise.all(printed.map(async ([id]) => [id, vehicleBattleValue(await open(id), catalog).total]));
     expect(ours).toEqual(printed);
+    // Nuts & Bolts II.
+    const book: readonly (readonly [string, number])[] = [["springer-personnel-hover-tank", 8], ["aztec-aero-tank", 851], ["cumberland-ii-assault-tank", 1037], ["inertia-h-13", 963]];
+    expect(await Promise.all(book.map(async ([id]) => [id, vehicleBattleValue((await solaris7VehicleOf(`solaris7-bay-nb-${id}`, catalog, readDigest)) as VehicleRecord, catalog).total]))).toEqual(book);
     // Two layouts of Omnis that open under the current rules, for the newer equipment of another layout: their pages follow the older book.
     const older = await Promise.all(["1850-prime", "1848-prime"].map(async (id) => vehicleBattleValue(await open(id, "master-rules-revised"), catalog).total));
     expect(older).toEqual([1008, 1298]);
