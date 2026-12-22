@@ -4,7 +4,7 @@
 // a table entry, not a function. The few that read other mounts or a printed band are plain functions. Pure; nothing throws.
 import { CONTROL_SYSTEM_WEIGHTS, controlSystemTons } from "../data/control-systems";
 import { rulesetOf } from "../data/rulesets";
-import { bodyOf, engineRatingOf, engineTons } from "./mech";
+import { bodyOf, engineRatingOf, engineTons, walkMP } from "./mech";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { HEAT_SINK_RULES } from "../data/chassis";
 import type { MechRecord, Mount } from "./mech";
@@ -98,6 +98,29 @@ const SCALED: Record<string, Scaled> = {
 
 export const FORMULAS: Record<string, Formula> = {
   ...Object.fromEntries(Object.entries(SCALED).map(([name, spec]) => [name, scaled(spec)])),
+  // Solaris7 Custom Weaponry (Fan-made; docs/solaris7-weapons-figures.md). Each is the page's own rule; the rounding is ours where the page gives none.
+  // Katana II (page 2657): 7 tons on a 100-ton 'Mech, so 7 percent of the tonnage, to the half ton.
+  "s7-katana-ii-tons": (_row, record) => ceilHalf(record.tons * 0.07),
+  // Heat Lance (page 2466): 1.5 tons for every 10 tons of 'Mech, or part of 10.
+  "s7-heat-lance-tons": (_row, record) => Math.ceil(record.tons / 10 - 1e-9) * 1.5,
+  // 'Mech Drill (page 2061): 1 ton and 1 slot on a light 'Mech, 2 on a medium, 3 on a heavy, 5 on an assault.
+  "s7-drill-tons": (_row, record) => [1, 2, 3, 5][weightClass(record.tons) - 1] ?? 5,
+  // Ram-fist Power-punch (page 2012) weighs four jump jets of the 'Mech's weight; the Ram-Kick Power-Kick (page 2007) two.
+  "s7-ram-fist-tons": (row, record, catalog, mount) => 4 * jumpJet(row, record, catalog, mount),
+  "s7-ram-kick-tons": (row, record, catalog, mount) => 2 * jumpJet(row, record, catalog, mount),
+  // Aquamech propulsion (page 1298): 1 ton for each Running MP (the Walking MP times 1.5, rounded up).
+  "s7-running-mp-tons": (_row, record) => Math.ceil((walkMP(record) ?? 0) * 1.5),
+  // Emergency cryogenic coolant (page 2178): the weight of the weapons that make more than 3 heat, over 10, rounded normally; its slots by weight class
+  // (light 9, medium 12, heavy 16, assault 19: the page's per-location counts summed).
+  "s7-cryo-tons": (_row, record, catalog) => {
+    let hot = 0;
+    for (const mount of record.mounts) {
+      const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+      if (row?.kind === "weapon" && (row.heat ?? 0) > 3) hot += catalog.factsOf(mount, record)?.tons ?? 0;
+    }
+    return Math.max(1, Math.round(hot / 10));
+  },
+  "s7-cryo-slots": (_row, record) => [9, 12, 16, 19][weightClass(record.tons) - 1] ?? 19,
   // Conversion gear (docs/fan-tro-transformables.md): the chosen share of the unit's mass, rounded up to the half ton.
   "conversion-gear-tons": (row, record, _catalog, mount) => ceilHalf((record.tons * (mount?.amount ?? row.amount?.min ?? 10)) / 100),
   // Jump pack (TO:AUE p. 105): the tons the player chose.

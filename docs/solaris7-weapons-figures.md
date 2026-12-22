@@ -14,11 +14,11 @@ The data lives in `packages/family-battletech/src/data/solaris7-weapons.ts` (the
 
 | State | Pages | What it means |
 | --- | --- | --- |
-| Built | 90 | At Fan-made: weapons and items for 'Mechs, ProtoMechs, ships and fighters. One page repeats another and shares its row |
-| Built at Unlimited | 22 | Jokes and unbalanced weapons (99,999 damage, WarShip guns far off the official ones), at our highest level. One also has a balanced version of ours at Fan-made |
+| Built | 118 | At Fan-made: weapons, munitions, physical weapons and items for 'Mechs, ProtoMechs, vehicles, ships and fighters. One page repeats another and shares its row |
+| Built at Unlimited | 30 | Jokes and unbalanced weapons (99,999 damage, WarShip guns far off the official ones), at our highest level. One also has a balanced version of ours at Fan-made |
 | Built as a rule | 2 | Two ProtoMech pages that are construction rules, in the ProtoMech editor at Fan-made (section 11) |
-| Still to build | 104 | Personal weapons (23), a battle armor torpedo, and 'Mech, ProtoMech and naval pages whose figures are partial or need a rule of ours |
-| Official gear under a maker's name | 2 | BBI BattleGrade (standard armor) and WF Special Blend (ferro-fibrous) |
+| Still to build | 65 | Personal weapons (23), naval pages (34), a battle armor torpedo, and 'Mech and ProtoMech pages that wait for something the app lacks (section 12) |
+| Official gear under a maker's name | 5 | BBI BattleGrade (standard armor), WF Special Blend (ferro-fibrous), WF MechRoids (triple-strength myomer), the GoldenTriangle v3.4 (variable-range targeting) and the BBI BattleAxe (a hatchet, at -1 to hit) |
 | Lost | 21 | The saved copy keeps only the reviews, not the weapon |
 
 Built rows are `rulesLevel: "fan-made"`: offered at Fan-made in every edition whose ladder has that level (owner
@@ -206,3 +206,41 @@ Ours:
 
 The page's "2-9 tons" is the ProtoMech weight range of its day. The link is not limited to it: from 10 tons it weighs
 what the interface does.
+
+## 12. 'Mech pages whose rules are in their text (batch 7)
+
+36 'Mech pages were built from their text, and three more are official gear under a maker's name. Each row's rule is
+the page's, in plain words, and the list says what is ours. Battle Value and price are ours throughout.
+
+**Munitions (5).** Arctic SRM, Chainshot and Mass-Reactive autocannon rounds, Amber and Probe missiles. Each is special
+ammunition for a launcher family (`feeds`), with the launcher's shots a ton (Chainshot half).
+- Battle Value: a missile munition is worth the ammunition of the launcher it fits, as the Artemis-capable rounds are
+  (data/bv.ts, `SOLARIS7_MUNITIONS`).
+- Autocannon rounds are reported unvalued, as the app does for the official autocannon munitions: their worth depends
+  on the gun's size.
+
+**Physical weapons (6)** are type "ME" rows with no range: Katana II, Heat Lance, Ram-Kick Power-Kick, Ram-fist
+Power-punch, 'Mech Drill and the vehicle ram. Their weights are formulas in rules/formulas.ts (`s7-...`):
+- Katana II: 7 percent of the tonnage, to the half ton.
+- Heat Lance: 1.5 tons for each 10 tons, or part of 10.
+- 'Mech Drill: 1, 2, 3 or 5 tons by weight class.
+- Ram-fist and Ram-Kick: four and two jump jets of the 'Mech's weight.
+
+Alpha Strike counts physical attacks from the unit's size, so they have no Alpha Strike row.
+
+**Equipment (17).** Shields, the Electric Shock Upgrade, Artemis IX, Aquamech propulsion and AC conversion, Tracker,
+AIES, the emergency cryogenic coolant, the Wing Fu circuits and computers, ECM-PRO, Meltdown Self Destruct, Boom Mines
+and Fear Factor.
+- Items the page sizes by another item (a quarter of a weapon's weight and the like) take a size chosen in the editor.
+- The cryogenic coolant's slots spread over the 'Mech as the page lists them by location: the app takes their number.
+
+**At Unlimited (8).** The Heavy Antimatter Cannon, Event Horizon Cannon, Hellfire Photon Torpedo (heat 11 and damage 50,
+its averages), ArcBlast Siege Cannon, "Force" Hypercharge Module, Blow-Chunks Armor, Enigma Cloaking Device (invisibility
+for a ton) and the Wing Fu Cockpit Cooler (a six-pack cooler, no effect in play).
+
+**Waiting (still to build):**
+- Armor-piercing machine-gun rounds: the catalog has no machine-gun launcher family for special ammunition.
+- Rocket spikes: the spike gun is not among the saved pages.
+- HE grenade rounds: the vehicular grenade launcher is not in the catalog yet.
+- The 'Mech main gun: it needs a new 'Mech location.
+- The Annihilator autocannon: the board needs a cluster rule for guns.

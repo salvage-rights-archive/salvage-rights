@@ -2,6 +2,7 @@
 // Interstellar Operations: Alternate Eras for the Land-Air 'Mech (p. 186) and the tripod (p. 188). The figures are in data/bv.ts.
 // Nothing here throws: an item the book prints no BV for is left out of the total and listed in `unvalued`, and `complete`
 // says so. The method is read as the book prints it; the places where the printed text is ambiguous are noted at the line.
+import { SOLARIS7_MUNITIONS } from "../data/solaris7-weapon-figures";
 import {
   ADVANCED_BV_MODIFIERS,
   ARMOR_BV_MODIFIER,
@@ -702,7 +703,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   for (const { mount, row, tons } of items) {
     if (row.kind !== "ammunition" || defensiveMunitionBv(row) !== undefined) continue;
     const apo = apocrypha.get(row.id);
-    const resolved = AMMO.get(row.id) ?? (apo !== undefined && row.feeds !== undefined ? launcherAmmo(row, items) : (LAUNCHER_MUNITIONS.stems.includes(stemOf(row.id)) ? launcherAmmo(row, items) : (deadFireAmmo(row, items) ?? factoredAmmo(row, items))));
+    const resolved = AMMO.get(row.id) ?? (apo !== undefined && row.feeds !== undefined ? launcherAmmo(row, items) : (LAUNCHER_MUNITIONS.stems.includes(stemOf(row.id)) || SOLARIS7_MUNITIONS.includes(stemOf(row.id)) ? launcherAmmo(row, items) : (deadFireAmmo(row, items) ?? factoredAmmo(row, items))));
     const entry = typeof resolved === "string" ? undefined : resolved;
     if (!entry) {
       unlisted({ mount, row }, typeof resolved === "string" ? resolved : "ammunition whose BV the books do not print");

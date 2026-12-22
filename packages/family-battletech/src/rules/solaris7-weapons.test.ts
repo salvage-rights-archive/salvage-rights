@@ -3,11 +3,12 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { FAN_AS_WEAPON_TABLE, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
 import { SOLARIS7_WEAPONS } from "../data/solaris7-weapons";
-import { SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK, SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST, SOLARIS7_WEAPON_PAGES, SOLARIS7_WEAPON_PRICES, SOLARIS7_WEAPON_VALUES } from "../data/solaris7-weapon-figures";
+import { SOLARIS7_MUNITIONS, SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK, SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST, SOLARIS7_WEAPON_PAGES, SOLARIS7_WEAPON_PRICES, SOLARIS7_WEAPON_VALUES } from "../data/solaris7-weapon-figures";
 import { convertClassicMech } from "./as-convert-all";
 import { bvEntryOf } from "./bv";
 import { expand, groupOf, loadCatalog } from "./catalog";
 import { levelIn, lowestLevelFor } from "./levels";
+import { battleValue } from "./bv";
 import type { Catalog } from "./catalog";
 import { priceOf } from "./cost";
 import { homebrewDesignOf } from "./homebrew-designs";
@@ -43,6 +44,29 @@ const mechOf = (...ids: string[]): MechRecord => {
 };
 const card = (...ids: string[]) => convertClassicMech(mechOf(...ids), catalog).weapons?.subtotal;
 
+describe("batch 7: the pages whose rules are in their text", () => {
+  it("weighs the scaled items by the pages' rules", () => {
+    const tonsOf = (id: string, tons: number) => {
+      const record = { ...mechOf(id), tons };
+      return catalog.factsOf(record.mounts[0]!, record)?.tons;
+    };
+    // Katana II: 7 percent, to the half ton; Heat Lance: 1.5 tons a 10 tons or part; the drill by weight class; the Ram-fist four jump jets (1 ton each from 60 tons)
+    expect([tonsOf("katana-ii-is", 100), tonsOf("katana-ii-is", 55), tonsOf("heat-lance-is", 55), tonsOf("mech-drill-is", 40), tonsOf("mech-drill-is", 80), tonsOf("ram-fist-is", 60)]).toEqual([7, 4, 9, 2, 5, 4]);
+  });
+
+  it("values a munition as the ammunition of the launcher it fits", () => {
+    const plain = battleValue(mechOf("srm-6-is", "ammo-srm-6-is"), catalog);
+    const arctic = battleValue(mechOf("srm-6-is", "ammo-arctic-srm-is"), catalog);
+    expect(arctic.unvalued.map((u) => u.name)).toEqual(plain.unvalued.map((u) => u.name));
+    expect(arctic.total).toBe(plain.total);
+    expect(catalog.byId("ammo-chainshot-ac-is")?.shotsFactor).toBe(0.5);
+  });
+
+  it("files three pages as official gear under a maker's name", () => {
+    expect(pages.filter((page) => [2206, 2208, 2227].includes(page.id)).map((page) => page.status.kind)).toEqual(["official", "official", "official"]);
+  });
+});
+
 describe("Fan-made prototypes", () => {
   it("stay at their own level in their prototype years: Experimental is below Fan-made", () => {
     expect([levelIn("fan-made", "prototype"), levelIn("unlimited", "prototype"), levelIn("standard", "prototype"), levelIn("advanced", "prototype", "advanced")]).toEqual(["fan-made", "unlimited", "experimental", "advanced"]);
@@ -72,7 +96,7 @@ describe("the Custom Weaponry rows", () => {
       new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => (["mech", "vehicle", "protomech", "ship"] as const).flatMap((unit) => catalog.offered("master-rules-revised", { techBase, year: 3075, unit, level }).map((row) => row.id))));
     const fan = mr("fan-made");
     const top = mr("unlimited");
-    expect(UNLIMITED.filter((row) => row.kind !== "ammunition").length).toBe(22);
+    expect(UNLIMITED.filter((row) => row.kind !== "ammunition").length).toBe(30);
     expect(UNLIMITED.filter((row) => fan.has(row.id)).map((row) => row.id)).toEqual([]);
     expect(UNLIMITED.filter((row) => !top.has(row.id) && !(row.units?.includes("protomech") ?? false) && !(row.units?.includes("ship") ?? false)).map((row) => row.id)).toEqual([]);
     const why = new Map(pages.filter((page) => page.status.level === "unlimited").map((page) => [page.status.row, page.status.why]));
@@ -149,7 +173,7 @@ describe("the Custom Weaponry in the picker", () => {
     expect(ROWS.filter((row) => groupOf(row).id === "other").map((row) => row.id)).toEqual([]);
     expect(groupOf({ id: "elf-cannon-is", kind: "weapon" }).id).toBe("capital");
     // The odd rounds go with the machine guns and flamers; the launchers' and guns' rounds go with theirs.
-    expect(ROWS.filter((row) => groupOf(row).id === "ammo-other").map((row) => row.id).sort()).toEqual(["ammo-ecm-cloud-launcher-is", "ammo-plasma-ejector-is", "ammo-rail-machine-gun-is", "ammo-daisy-cutter-is", "ammo-mine-driver-is", "ammo-bbi-heavy-toaster-is", "ammo-fusion-torch-clan"].sort());
+    expect(ROWS.filter((row) => groupOf(row).id === "ammo-other").map((row) => row.id).sort()).toEqual(["ammo-ecm-cloud-launcher-is", "ammo-plasma-ejector-is", "ammo-rail-machine-gun-is", "ammo-daisy-cutter-is", "ammo-mine-driver-is", "ammo-boom-mines-is", "ammo-event-horizon-cannon-is", "ammo-bbi-heavy-toaster-is", "ammo-fusion-torch-clan"].sort());
     expect([groupOf({ id: "sniper-rifle-is", kind: "weapon" }).id, groupOf({ id: "ammo-sniper-rifle-is", kind: "ammunition" }).id, groupOf({ id: "sniper-is", kind: "weapon" }).id]).toEqual(["ballistic", "ammo-ballistic", "artillery"]);
   });
 });
@@ -162,7 +186,7 @@ describe("the Custom Weaponry in Alpha Strike", () => {
       const ours = FAN_AS_WEAPON_TABLE.find((row) => row.tech === entry?.tech && row.name === entry.name);
       expect([weapon.id, ours?.cite.book ?? (noCard.has(weapon.id) ? "none, said why" : "missing")]).toEqual([weapon.id, noCard.has(weapon.id) ? "none, said why" : SOLARIS7_WEAPONS_BOOK]);
     }
-    expect(SOLARIS7_AS_ROW_OF.length).toBe(85);
+    expect(SOLARIS7_AS_ROW_OF.length).toBe(89);
   });
 
   it("converts a Light LRM 20 as the book's LRM 20 converts, and a Gigas AC/5 at three rounds", () => {
@@ -181,7 +205,9 @@ describe("the list of saved pages", () => {
     expect(built.filter((page) => catalog.byId(page.status.row ?? "") === undefined).map((page) => page.id)).toEqual([]);
     // One page repeats another (the beam saber, posted twice): both name the one row.
     // One page repeats another (one row for two pages) and one page has a balanced version of ours as well (two rows for one page).
-    expect(GEAR.length).toBe(SOLARIS7_WEAPON_BUILT);
+    // Five pages are munitions: special ammunition for a launcher family, with no weapon row of their own.
+    expect(GEAR.length + SOLARIS7_MUNITIONS.length).toBe(SOLARIS7_WEAPON_BUILT);
+    expect(SOLARIS7_MUNITIONS.length).toBe(5);
     expect(catalog.byId("horizon-laser-is")?.rulesLevel).toBe("fan-made");
     expect(catalog.byId("artillery-laser-is")?.rulesLevel).toBe("unlimited");
     expect(built.filter((page) => page.status.row === "chaos-factor-beam-saber-clan").map((page) => page.id)).toEqual([751, 752]);
