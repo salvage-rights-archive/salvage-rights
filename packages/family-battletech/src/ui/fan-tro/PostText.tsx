@@ -34,11 +34,11 @@ export function PostFluff({ name, fluff }: { name: string; fluff: PleiadesFluff 
   if (fluff.text.length === 0) return null;
   return (
     <section className="ft-fluff" aria-label={`${name} fluff`}>
-      <h5>Fluff</h5>
+      <h2>Fluff</h2>
       <Paragraphs text={fluff.text} />
       {fluff.quirks !== undefined && (
         <>
-          <h5>Quirks the post gives it</h5>
+          <h3>Quirks the post gives it</h3>
           <ul>
             {fluff.quirks.map((quirk) => (
               <li key={quirk}>{quirk}</li>
@@ -48,13 +48,13 @@ export function PostFluff({ name, fluff }: { name: string; fluff: PleiadesFluff 
       )}
       {fluff.designer !== undefined && (
         <>
-          <h5>{"Designer's note"}</h5>
+          <h3>{"Designer's note"}</h3>
           <Paragraphs text={fluff.designer} />
         </>
       )}
       {fluff.replies !== undefined && (
         <>
-          <h5>From the author's replies</h5>
+          <h3>From the author's replies</h3>
           {fluff.replies.map((reply) => (
             <div key={reply.about}>
               <p className="ft-fluff__about">{reply.about}:</p>

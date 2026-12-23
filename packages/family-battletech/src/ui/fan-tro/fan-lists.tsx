@@ -1,0 +1,189 @@
+// The rows of every Fan TROs list, each made from the data itself: a thing in the data is on its list, and a tile counts what its list holds.
+import { useDigest } from "@salvage-rights/shared";
+import type { ListRow } from "@salvage-rights/shared";
+import { ARCHAEOLOGY_LEADS } from "../../data/archaeology-leads";
+import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
+import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
+import { familyState, itemWiring, wiringState } from "../../data/fan-tro-wiring";
+import { LIVE_FICTION } from "../../data/live-fiction";
+import { PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
+import { SOLARIS7_META } from "../../data/solaris7-bays";
+import { SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
+import { SOLARIS7_WRITINGS_DIGEST } from "../../data/solaris7-writings";
+import type { Solaris7Writing } from "../../data/solaris7-writings";
+import { expand } from "../../rules/catalog";
+import type { EquipmentRow } from "../../rules/catalog";
+import { SOLARIS7_HOME, creatorHref, gearHref, leadMeta, leadState, leadWorkCount, ruleHref, rowWiring, siteHref, siteState, unitHref } from "./archaeology";
+import { equipmentLine } from "./ArchaeologyEntries";
+import type { ChassisGroup } from "./chassis-groups";
+import { matchesUnit } from "./ChassisList";
+import { FAN_UNITS, entryName, groupFanUnits } from "./fan-units";
+import type { FanUnit } from "./fan-units";
+import { GEAR_KINDS, PLEIADES_ROWS, amount, slotsText } from "./PleiadesParts";
+import { SOLARIS7_AUTHORS, authorHref, authorMeta, authorState, solaris7State } from "./solaris7-authors";
+import { WEAPON_GROUPS } from "./Solaris7Weapons";
+import type { Solaris7WeaponPage } from "./Solaris7Weapons";
+import { StateMark, WiringMark } from "./WiringMark";
+
+export const PLEIADES = "Pleiades Mechworks";
+export const TEAM = SALVAGE_RIGHTS_PUBLISHER.name;
+const SOLARIS7 = "Solaris7";
+const count = (n: number, one: string, many: string): string => `${n.toLocaleString("en-US")} ${n === 1 ? one : many}`;
+
+// Units: one row for each chassis (chassis-groups.ts).
+
+/** The types in the order the filter gives them. A test holds every unit to one of them. */
+export const UNIT_TYPES: readonly string[] = ["'Mech", "Vehicle", "Support vehicle", "Infantry", "Battle armor", "ProtoMech", "Transforming unit", "Aerospace fighter", "Conventional fighter", "Small craft", "DropShip", "JumpShip", "WarShip", "Space station"];
+
+export interface UnitRow extends ListRow {
+  readonly group: ChassisGroup<FanUnit>;
+}
+
+export const UNIT_ROWS: readonly UnitRow[] = groupFanUnits(FAN_UNITS)
+  .sort((a, b) => a.chassis.localeCompare(b.chassis, "en", { numeric: true }))
+  .map((group) => {
+    const makers = [...new Set(group.models.map((unit) => unit.maker))];
+    const designers = [...new Set(group.models.flatMap((unit) => unit.by ?? []))];
+    const models = group.models.filter((unit) => unit.base !== true).length;
+    return {
+      id: group.key,
+      group,
+      name: entryName(group),
+      meta: [`${group.type}, ${group.mass}`, ...(models > 1 ? [`${String(models)} models`] : []), designers.length === 1 ? `${makers.join(", ")}: ${designers[0] ?? ""}` : makers.join(", ")].join(" · "),
+      mark: <StateMark state={familyState(group.models.map((unit) => wiringState(unit.wiring)))} />,
+      search: group.models.map((unit) => `${unit.name} ${unit.model} ${unit.by ?? ""}`).join(" "),
+      values: { type: [group.type], maker: makers },
+    };
+  });
+
+/** A chassis opens on the model the words ask for, and on an Omni's base only when nothing else fits. */
+export function unitRowTo(row: ListRow, words: readonly string[]): string | undefined {
+  if (!("group" in row)) return undefined;
+  const { models } = (row as UnitRow).group;
+  const asked = models.filter((unit) => matchesUnit(unit, words));
+  return unitHref((asked.find((unit) => unit.base !== true) ?? asked[0] ?? models.find((unit) => unit.base !== true) ?? models[0]).id);
+}
+
+// Gear: the catalog rows of the makers and the recovered sites, then the old Solaris7 site's weapon pages, which are fetched.
+
+const BUILT = "Built";
+export const PILOT_SUIT = "pilot-suit-interface";
+export interface Gear {
+  readonly row: EquipmentRow;
+  readonly maker: string;
+  /** The recovered site it is from. */
+  readonly site?: string;
+}
+const siteRows = new Map(expand(ARCHAEOLOGY_EQUIPMENT).map((row) => [row.id, row]));
+export const GEAR: readonly Gear[] = [
+  ...PLEIADES_ROWS.map((row) => ({ row, maker: PLEIADES })),
+  ...ARCHAEOLOGY_SITES.flatMap((site) =>
+    site.itemIds.flatMap((id) => {
+      const row = siteRows.get(id);
+      return row === undefined ? [] : [{ row, maker: site.title, site: site.id }];
+    }),
+  ),
+];
+export const GEAR_ROWS: readonly ListRow[] = [
+  ...GEAR.map(({ row, maker, site }) => ({
+    id: row.id,
+    name: row.name,
+    meta: `${site === undefined ? `${GEAR_KINDS[row.kind]}, ${amount(row.tons)}, ${slotsText(row.slots)}` : equipmentLine(row)} · ${maker}`,
+    to: gearHref(row.id),
+    mark: <WiringMark wiring={site === undefined ? itemWiring(row.id, row.units) : rowWiring(row.id)} />,
+    values: { maker: [maker], state: [row.rulesLevel === "unlimited" ? "Built at Unlimited" : BUILT] },
+  })),
+  { id: PILOT_SUIT, name: "Pilot Suit Interface", meta: `Cockpit · ${PLEIADES}`, to: gearHref(PILOT_SUIT), search: PLEIADES_PILOT_SUIT, values: { maker: [PLEIADES], state: [BUILT] } },
+];
+/** How many the list holds when the weapon pages are here too. */
+export const GEAR_COUNT = GEAR_ROWS.length + SOLARIS7_WEAPON_PAGES;
+export const GEAR_STATES: readonly string[] = WEAPON_GROUPS.map((group) => group.title);
+const WEAPON_ID = "solaris7-page-";
+export const weaponIdOf = (id: string | null): number | undefined => (id?.startsWith(WEAPON_ID) === true ? Number(id.slice(WEAPON_ID.length)) : undefined);
+export const weaponRow = (page: Solaris7WeaponPage): ListRow => {
+  const id = `${WEAPON_ID}${String(page.id)}`;
+  const state = WEAPON_GROUPS.find((group) => group.pick(page))?.title ?? "";
+  return {
+    id,
+    name: page.name ?? `Page ${String(page.id)}`,
+    meta: [page.unit ?? "Weapon", state, SOLARIS7].join(" · "),
+    to: gearHref(id),
+    search: page.armories.map((armory) => armory.title).join(" "),
+    values: { maker: [SOLARIS7], state: [state] },
+  };
+};
+export const useWeaponPages = (wanted = true) => useDigest<readonly Solaris7WeaponPage[]>(wanted ? SOLARIS7_WEAPONS_DIGEST : undefined);
+
+// Rules: the team's write-ups of players' ideas, and the rules of the team's own unit classes.
+
+export const HOUSE_RULES = [
+  { id: "hexapod", name: "The hexapod", line: "Six-legged 'Mechs, from an idea by Thunder of Solaris7." },
+  { id: "extendable-turret", name: "The extendable turret", line: "A turret that rises above its 'Mech, from an idea by Thunder of Solaris7." },
+  { id: "solaris7-mechs", name: "Rules for the players' 'Mechs", line: "What some 'Mechs of the old Solaris7 armories need." },
+  { id: "solaris7-vehicles", name: "Rules for the players' vehicles", line: "What some vehicles of the old Solaris7 armories need." },
+] as const;
+export const RULE_ROWS: readonly ListRow[] = [
+  ...HOUSE_RULES.map(({ id, name, line }) => ({ id, name, meta: line, to: ruleHref(id), values: { maker: [SOLARIS7] } })),
+  ...SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => ({ id: type.id, name: type.name, meta: `Unit class: ${type.short} · ${TEAM}`, to: ruleHref(type.id), search: type.summary, values: { maker: [TEAM] } })),
+];
+
+// Fiction: works on sites still online, linked where they live, and the old Solaris7 site's stories that the Internet Archive still has.
+
+export const FICTION_ROWS: readonly ListRow[] = LIVE_FICTION.flatMap((site) =>
+  site.works.map(([title, credit, kind, url]) => ({ id: `${site.id} ${url}`, name: title, meta: [kind, credit, site.title].filter((part) => part !== "").join(" · "), href: url, values: { site: [site.title] } })),
+);
+const STORY_KINDS: Readonly<Record<string, string>> = { Novella: "Novella", "Short Stories": "Short story", "Story vault": "Story" };
+export const SOLARIS7_STORIES = "Solaris7 (saved copies)";
+export const storyRows = (works: readonly Solaris7Writing[]): ListRow[] =>
+  works.flatMap((work, i) => {
+    const kind = STORY_KINDS[work.kind ?? ""];
+    if (kind === undefined || work.read === undefined) return [];
+    return [{ id: `solaris7 ${String(i)}`, name: work.title, meta: [kind, ...(work.author === undefined ? [] : [work.author]), "Solaris7, saved copy"].join(" · "), href: work.read, search: work.blurb ?? "", values: { site: [SOLARIS7_STORIES] } }];
+  });
+export const useWritings = () => useDigest<readonly Solaris7Writing[]>(SOLARIS7_WRITINGS_DIGEST);
+
+// Recovered sites: those with a page of their own, those found and saved, and the live fiction sites that are neither.
+
+export const IN_APP = "In the app";
+export const FOUND = "Found, not built yet";
+export const LINKED = "Linked only";
+const LEAD_IDS = new Set(ARCHAEOLOGY_LEADS.map((lead) => lead.id));
+export const SITE_ROWS: readonly ListRow[] = [
+  { id: "solaris7", name: SOLARIS7_META.title, meta: `Dead site · ${count(SOLARIS7_AUTHORS.length, "author", "authors")}`, to: SOLARIS7_HOME, mark: <StateMark state={solaris7State()} />, values: { state: [IN_APP], kind: ["Units", "Equipment", "Rules", "Factions"] } },
+  ...ARCHAEOLOGY_SITES.map((site) => ({
+    id: site.id,
+    name: site.title,
+    meta: site.meta,
+    to: siteHref(site.id),
+    mark: <StateMark state={siteState(site)} />,
+    values: { state: [IN_APP], kind: [...((site.designIds ?? []).length > 0 ? ["Units"] : []), "Equipment"] },
+  })),
+  ...[...ARCHAEOLOGY_LEADS]
+    .sort((a, b) => leadWorkCount(b) - leadWorkCount(a) || a.title.localeCompare(b.title))
+    .map((lead) => ({ id: lead.id, name: lead.title, meta: leadMeta(lead), to: siteHref(lead.id), mark: <StateMark state={leadState(lead)} />, search: lead.credit, values: { state: [FOUND], kind: Object.keys(lead.counts) } })),
+  ...LIVE_FICTION.filter((site) => !LEAD_IDS.has(site.id)).map((site) => ({
+    id: `live ${site.id}`,
+    name: site.title,
+    meta: `Online · ${count(site.works.length, "work", "works")} of fiction or lore`,
+    href: site.url,
+    values: { state: [LINKED], kind: ["Fiction"] },
+  })),
+];
+
+// Creators.
+
+const chassisOf = (maker: string): string => count(UNIT_ROWS.filter((row) => row.values?.["maker"]?.includes(maker) === true).length, "chassis", "chassis");
+export const CREATOR_ROWS: readonly ListRow[] = [
+  { id: "pleiades", name: PLEIADES, meta: `${chassisOf(PLEIADES)}, ${count(PLEIADES_ROWS.length, "item", "items")} of equipment`, to: creatorHref("pleiades"), values: { from: ["Reddit posts"] } },
+  { id: "team", name: TEAM, meta: `${count(SALVAGE_RIGHTS_PUBLISHER.classes.length, "unit class", "unit classes")}, ${count(SALVAGE_RIGHTS_PUBLISHER.units.length, "unit", "units")}`, to: creatorHref("team"), values: { from: ["Our own team"] } },
+  ...ARCHAEOLOGY_SITES.map((site) => ({ id: `site ${site.id}`, name: site.title, meta: `Posted by ${site.postedBy}`, to: siteHref(site.id), values: { from: ["Recovered sites"] } })),
+  ...SOLARIS7_AUTHORS.map((author) => ({
+    id: `solaris7 ${author.name}`,
+    name: author.name,
+    meta: authorMeta(author),
+    to: authorHref(author.name),
+    mark: <StateMark state={authorState(author)} />,
+    search: author.armories.map((row) => row[1]).join(" "),
+    values: { from: [SOLARIS7] },
+  })),
+];

@@ -18,10 +18,12 @@ export function RuleList({ rules }: { rules: readonly HexapodRule[] }) {
   );
 }
 
-export default function HexapodRules() {
+export default function HexapodRules({ top = false }: { top?: boolean }) {
+  const Title = top ? "h2" : "h4";
+  const Part = top ? "h3" : "h5";
   return (
     <section className="ft-house-rule" aria-label="Hexapod rules as the team wrote them out">
-      <h4>The hexapod, in our words</h4>
+      <Title>The hexapod, in our words</Title>
       <p>
         <strong>{HEXAPOD_CREDIT}</strong>
       </p>
@@ -32,13 +34,13 @@ export default function HexapodRules() {
       </p>
       {HEXAPOD_FLUFF.map((part) => (
         <div key={part.heading}>
-          <h5>{part.heading}</h5>
+          <Part>{part.heading}</Part>
           <p>{part.text}</p>
         </div>
       ))}
-      <h5>Classic BattleTech</h5>
+      <Part>Classic BattleTech</Part>
       <RuleList rules={HEXAPOD_CLASSIC_RULES} />
-      <h5>Alpha Strike and Aces</h5>
+      <Part>Alpha Strike and Aces</Part>
       <RuleList rules={HEXAPOD_AS_RULES} />
     </section>
   );

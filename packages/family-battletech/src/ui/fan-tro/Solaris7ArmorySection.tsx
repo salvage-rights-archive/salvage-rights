@@ -7,7 +7,7 @@ import type { ArmoryRow } from "../../data/solaris7-armories";
 import { armoryDigest } from "../../data/solaris7-armory-designs";
 import type { ArmoryDesign, ArmoryDigest } from "../../data/solaris7-armory-designs";
 import { TEAM_SAMPLES } from "../../data/team-samples";
-import { FAN_TRO_HOME } from "./archaeology";
+import { creatorHref } from "./archaeology";
 import { armoryArchive, armoryCount, armoryMeta, armoryName, armoryState, armoryTypes, armoryUrl, armoryWords } from "./armories";
 import { Fields } from "./ArchaeologyEntries";
 import ChassisList from "./ChassisList";
@@ -90,7 +90,7 @@ export default function Solaris7ArmorySection({ row, open = false }: { row: Armo
       {ours.map((spec) => (
         <p key={spec.id}>
           {`The ${spec.inspiredBy?.original ?? ""} was never finished here. We made our own version, the ${spec.name}: see `}
-          <Link to={FAN_TRO_HOME}>the Salvage Rights Archive Team&apos;s TRO</Link>.
+          <Link to={creatorHref("team")}>the Salvage Rights Archive Team&apos;s TRO</Link>.
         </p>
       ))}
       <Designs row={row} open={open} />

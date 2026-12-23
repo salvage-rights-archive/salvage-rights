@@ -3,10 +3,12 @@
 import { EXTENDABLE_TURRET_AS_RULES, EXTENDABLE_TURRET_CLASSIC_RULES, EXTENDABLE_TURRET_CREDIT, EXTENDABLE_TURRET_FLUFF } from "../../data/extendable-turret";
 import { RuleList } from "./HexapodRules";
 
-export default function ExtendableTurretRules() {
+export default function ExtendableTurretRules({ top = false }: { top?: boolean }) {
+  const Title = top ? "h2" : "h4";
+  const Part = top ? "h3" : "h5";
   return (
     <section className="ft-house-rule" aria-label="Extendable turret rules as the team wrote them out">
-      <h4>The extendable turret, in our words</h4>
+      <Title>The extendable turret, in our words</Title>
       <p>
         <strong>{EXTENDABLE_TURRET_CREDIT}</strong>
       </p>
@@ -17,13 +19,13 @@ export default function ExtendableTurretRules() {
       </p>
       {EXTENDABLE_TURRET_FLUFF.map((part) => (
         <div key={part.heading}>
-          <h5>{part.heading}</h5>
+          <Part>{part.heading}</Part>
           <p>{part.text}</p>
         </div>
       ))}
-      <h5>Classic BattleTech</h5>
+      <Part>Classic BattleTech</Part>
       <RuleList rules={EXTENDABLE_TURRET_CLASSIC_RULES} />
-      <h5>Alpha Strike and Aces</h5>
+      <Part>Alpha Strike and Aces</Part>
       <RuleList rules={EXTENDABLE_TURRET_AS_RULES} />
     </section>
   );

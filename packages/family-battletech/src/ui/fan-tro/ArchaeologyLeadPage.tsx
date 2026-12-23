@@ -1,9 +1,9 @@
 // One found site on a page of its own: where it was, who the site credits, and how much of each kind of work it holds. Nothing from it is built yet.
-import { DigestStatus, useDigest } from "@salvage-rights/shared";
+import { BackToList, DigestStatus, useDigest } from "@salvage-rights/shared";
 import { Link } from "react-router";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
 import { LIVE_FICTION } from "../../data/live-fiction";
-import { FAN_TRO_HOME, LIVE_FICTION_PAGE, bayHref, leadDigest, leadKinds, leadMeta, leadState, leadWiring } from "./archaeology";
+import { LIVE_FICTION_PAGE, SITES_PAGE, bayHref, leadDigest, leadKinds, leadMeta, leadState, leadWiring } from "./archaeology";
 import { LiveWork } from "./LiveFictionPage";
 import { Fields } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
@@ -28,9 +28,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
   const fiction = lead.offline === true ? undefined : LIVE_FICTION.find((site) => site.id === lead.id);
   return (
     <div className="sr-page ft-page">
-      <Link className="bt-back" to={FAN_TRO_HOME}>
-        <span aria-hidden="true">&larr; </span>Fan TROs
-      </Link>
+      <BackToList to={SITES_PAGE} label="Recovered sites" />
       <div className="ft-banner">
         <BayEmblem author={lead.title.replace(/\s*[(（].*$/, "").trim() || lead.title} state={leadState(lead)} />
         <div>
@@ -81,7 +79,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
           <h2 id="ft-lead-fiction">{`Read it on the site (${String(fiction.works.length)})`}</h2>
           <p>
             Fiction and lore from this site, linked where it lives: the site is still online, so we keep none of its text. Every site&apos;s is listed
-            in <Link to={LIVE_FICTION_PAGE}>Fan fiction on live sites</Link>.
+            in <Link to={LIVE_FICTION_PAGE}>Fan fiction</Link>.
           </p>
           <ul className="ft-live-works" aria-labelledby="ft-lead-fiction">
             {fiction.works.map((work) => (

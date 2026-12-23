@@ -10,9 +10,8 @@ import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } 
 import type { Solaris7BayDigest } from "../../data/solaris7-bays";
 import AsFanMade from "../as/AsFanMade";
 import ChassisList from "./ChassisList";
-import FanUnitsPage from "./FanUnitsPage";
 import { countText, groupByChassis } from "./chassis-groups";
-import { FAN_UNITS, SOLARIS7_MAKER, armoryUnits, choiceWord, entryName, groupFanUnits, optionLabel } from "./fan-units";
+import { FAN_UNITS, SOLARIS7_MAKER, armoryUnits, choiceWord, groupFanUnits, optionLabel } from "./fan-units";
 import type { FanUnit } from "./fan-units";
 import { SAMPSON_INDEX } from "../../data/archaeology-sampson";
 import { sampsonUnitsOf } from "./sampson-records";
@@ -119,19 +118,7 @@ describe("the chassis rule", () => {
   });
 });
 
-describe("All fan units", () => {
-  const show = () => render(<MemoryRouter><FanUnitsPage /></MemoryRouter>);
-
-  it("lists every chassis once, the first 60 of a type until the player asks for more", () => {
-    show();
-    expect(screen.getByRole("status").textContent).toBe(`${countText(GROUPS)}.`);
-    const entries = () => screen.getAllByRole("heading", { level: 3 });
-    expect(entries().length).toBeLessThan(GROUPS.length);
-    // Each type has a button of its own.
-    for (let more = screen.queryAllByRole("button", { name: /^Show more/ })[0]; more !== undefined; more = screen.queryAllByRole("button", { name: /^Show more/ })[0]) fireEvent.click(more);
-    expect(entries().map((node) => node.textContent).sort()).toEqual(GROUPS.map(entryName).sort());
-  }, 60_000);
-
+describe("the chassis list", () => {
   it("opens every model of a chassis", async () => {
     const user = userEvent.setup();
     render(<MemoryRouter><ChassisList groups={MAKERS} noun="chassis" /></MemoryRouter>);
@@ -144,17 +131,6 @@ describe("All fan units", () => {
         expect(screen.queryByRole("link", { name: `${one.name}: Alpha Strike card` })?.getAttribute("href")).toBe(one.card);
       }
     }
-  });
-
-  it("finds a chassis by a model and shows that model", async () => {
-    const user = userEvent.setup();
-    show();
-    await user.type(screen.getByRole("searchbox"), "hmh-4p");
-    expect(screen.getAllByRole("heading", { level: 3 }).map((node) => node.textContent)).toEqual(["Hammerhands"]);
-    expect(screen.getByRole("link", { name: "Hammerhands HMH-4P: Open" })).toBeTruthy();
-    await user.clear(screen.getByRole("searchbox"));
-    await user.type(screen.getByRole("searchbox"), "no such thing");
-    expect(screen.getByRole("status").textContent).toBe("No fan unit matches.");
   });
 });
 

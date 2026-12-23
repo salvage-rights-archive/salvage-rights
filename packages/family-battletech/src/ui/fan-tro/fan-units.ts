@@ -20,7 +20,7 @@ import { AERO_EDITOR, AERO_SHEET, editorHref, sheetHref } from "../aero/routes";
 import { PROTO_EDITOR, PROTO_SHEET } from "../protomech/routes";
 import { INFANTRY_EDITOR, INFANTRY_SHEET } from "../infantry/routes";
 import { SV_EDITOR, SV_SHEET } from "../support-vehicle/routes";
-import { FAN_TRO_HOME, siteHref } from "./archaeology";
+import { creatorHref, siteHref } from "./archaeology";
 import { UNNAMED_DESIGNER, armoryAuthorHref, authorHref, isLoose, plainName } from "./solaris7-authors";
 import { groupByChassis, massText } from "./chassis-groups";
 import type { ChassisGroup, ChassisKey } from "./chassis-groups";
@@ -99,7 +99,7 @@ function pleiadesUnit(spec: PleiadesAnySpec): FanUnit {
     name: spec.name,
     model: modelOf(spec),
     maker: "Pleiades Mechworks",
-    about: FAN_TRO_HOME,
+    about: creatorHref("pleiades"),
     wiring,
     ...(spec.family === "mech" && spec.omni === true ? { omni: pleiadesChassisId(spec) } : {}),
   };
@@ -134,7 +134,7 @@ function teamUnit(spec: TeamSampleSpec): FanUnit {
     name: spec.mode === "" ? spec.name : `${spec.name} (${spec.mode})`,
     model: spec.mode === "" ? modelOf(spec) : `${modelOf(spec)}, ${spec.mode}`,
     maker: "Salvage Rights Archive Team",
-    about: FAN_TRO_HOME,
+    about: creatorHref("team"),
     editor: pages === undefined ? editorHref(spec.id) : `${pages.editor}?${query}`,
     ...(spec.recordSheet === true ? { sheet } : {}),
     card: cardHref(spec.id),

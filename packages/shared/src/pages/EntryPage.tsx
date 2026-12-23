@@ -1,8 +1,7 @@
 // One unit, item, rule or story, always in the same order: its name and maker, what it is, the ways to open it, the content, and where it came from.
 import type { ReactNode } from "react";
-import { useLocation } from "react-router";
 import type { BackLink } from "./list-state";
-import { Back, useStartAtTop } from "./PageTop";
+import { BackToList, useStartAtTop } from "./PageTop";
 
 interface Props {
   /** The list it belongs to. A reader who came from that list goes back to the same search and page. */
@@ -16,18 +15,11 @@ interface Props {
   readonly source?: ReactNode;
 }
 
-/** Where the reader was in this list, if that is where they came from. */
-function cameFrom(state: unknown, to: string): string {
-  const from = typeof state === "object" && state !== null && "from" in state ? state.from : undefined;
-  return typeof from === "string" && from.split("?")[0] === to.split("?")[0] ? from : to;
-}
-
 export function EntryPage({ back, title, by, line, actions, children, source }: Props) {
   useStartAtTop();
-  const { state } = useLocation();
   return (
     <div className="sr-page sr-entrypage">
-      <Back to={cameFrom(state, back.to)} label={back.label} />
+      <BackToList {...back} />
       <h1>{title}</h1>
       {by !== undefined && <p className="sr-entrypage__by">{by}</p>}
       <p className="sr-launcher__line">{line}</p>

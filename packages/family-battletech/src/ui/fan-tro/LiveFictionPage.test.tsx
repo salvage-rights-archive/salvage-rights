@@ -3,6 +3,7 @@ import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { LIVE_FICTION } from "../../data/live-fiction";
 import ArchaeologySitePage from "./ArchaeologySitePage";
+import { SOLARIS7_STORIES } from "./fan-lists";
 import LiveFictionPage from "./LiveFictionPage";
 
 afterEach(cleanup);
@@ -27,20 +28,19 @@ describe("Fan fiction on live sites", () => {
     expect(LIVE_FICTION.map((site) => site.id)).toContain("prideanthology");
   });
 
-  it("links every work on its own site, in a new tab, and narrows the list by a search", () => {
+  it("links each work on its own site, in a new tab, narrows the list by a search, and adds Solaris7's saved stories", async () => {
     show(<LiveFictionPage />);
-    expect(screen.getByRole("status").textContent).toBe(`${String(total)} works on ${String(LIVE_FICTION.length)} sites.`);
-    const pride = LIVE_FICTION.find((site) => site.id === "prideanthology");
-    if (pride === undefined) throw new Error("no Pride Anthology");
-    const list = screen.getByRole("list", { name: `${pride.title}: works` });
-    const links = within(list).getAllByRole("link");
-    expect(links.map((link) => link.getAttribute("href"))).toEqual(pride.works.map((work) => work[3]));
-    for (const link of links) expect(link.getAttribute("target")).toBe("_blank");
-    expect(screen.getByRole("link", { name: `${pride.title}: its Archaeology-TRO page` }).getAttribute("href")).toBe("/battletech/fan-tros/archaeology/site?id=prideanthology");
+    expect(screen.getByText(new RegExp(`^${String(total)} works\\.`))).toBeTruthy();
     fireEvent.change(screen.getByLabelText("Search by title, author, kind or site"), { target: { value: "pride 2024" } });
-    expect(screen.getByRole("status").textContent).toBe("1 work on 1 site.");
-    fireEvent.change(screen.getByLabelText("Search by title, author, kind or site"), { target: { value: "zzzqq" } });
-    expect(screen.getByRole("status").textContent).toBe("No work matches.");
+    const links = within(screen.getByRole("list", { name: "Fan fiction" })).getAllByRole("link");
+    expect(links).toHaveLength(1);
+    expect(links[0]?.getAttribute("target")).toBe("_blank");
+    fireEvent.change(screen.getByLabelText("Search by title, author, kind or site"), { target: { value: "" } });
+    await waitFor(() => {
+      expect(screen.queryByText(/^Loading /)).toBeNull();
+    });
+    fireEvent.change(screen.getByLabelText("Site"), { target: { value: SOLARIS7_STORIES } });
+    for (const link of within(screen.getByRole("list", { name: "Fan fiction" })).getAllByRole("link")) expect(link.getAttribute("href")).toMatch(/web\.archive\.org/);
   });
 
   it("lists a live site's fiction on its lead page as links, with a way to every site's", async () => {

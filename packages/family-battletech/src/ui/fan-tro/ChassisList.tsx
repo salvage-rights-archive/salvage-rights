@@ -16,6 +16,32 @@ export const matchesUnit = (unit: FanUnit, words: readonly string[]): boolean =>
   return words.every((word) => text.includes(word));
 };
 
+/** The ways to open one unit. */
+export function UnitLinks({ unit }: { unit: FanUnit }) {
+  return (
+    <p className="ft-links">
+      <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: ${unit.mordel === undefined ? "Open" : "Import from Mordel"}`} to={unit.editor}>
+        {unit.mordel === undefined ? "Open" : "Import from Mordel"}
+      </Link>
+      {unit.mordel !== undefined && (
+        <a className="bt-button bt-button--secondary" aria-label={`${unit.name}: Mordel page`} href={unit.mordel} target="_blank" rel="noreferrer">
+          Mordel page
+        </a>
+      )}
+      {unit.sheet !== undefined && (
+        <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Record sheet`} to={unit.sheet}>
+          Record sheet
+        </Link>
+      )}
+      {unit.card !== undefined && (
+        <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Alpha Strike card`} to={unit.card}>
+          Alpha Strike card
+        </Link>
+      )}
+    </p>
+  );
+}
+
 /** One chassis. Until the player picks a model, it shows the first one the search asks for, and an Omni's base only when nothing else fits. */
 function ChassisRow({ group, words }: { group: ChassisGroup<FanUnit>; words: readonly string[] }) {
   const [picked, setPicked] = useState<string>();
@@ -43,26 +69,7 @@ function ChassisRow({ group, words }: { group: ChassisGroup<FanUnit>; words: rea
           onChange={setPicked}
         />
       )}
-      <p className="ft-links">
-        <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: ${unit.mordel === undefined ? "Open" : "Import from Mordel"}`} to={unit.editor}>
-          {unit.mordel === undefined ? "Open" : "Import from Mordel"}
-        </Link>
-        {unit.mordel !== undefined && (
-          <a className="bt-button bt-button--secondary" aria-label={`${unit.name}: Mordel page`} href={unit.mordel} target="_blank" rel="noreferrer">
-            Mordel page
-          </a>
-        )}
-        {unit.sheet !== undefined && (
-          <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Record sheet`} to={unit.sheet}>
-            Record sheet
-          </Link>
-        )}
-        {unit.card !== undefined && (
-          <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Alpha Strike card`} to={unit.card}>
-            Alpha Strike card
-          </Link>
-        )}
-      </p>
+      <UnitLinks unit={unit} />
     </li>
   );
 }

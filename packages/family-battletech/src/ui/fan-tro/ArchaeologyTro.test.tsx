@@ -11,7 +11,7 @@ import { groupByChassis } from "./chassis-groups";
 import { bayHref, bayMeta, initials, workWiring } from "./archaeology";
 import { familyState, wiringState } from "../../data/fan-tro-wiring";
 import ArchaeologySitePage, { sectionOf } from "./ArchaeologySitePage";
-import FanTroHomePage from "./FanTroHomePage";
+import SitesPage from "./SitesPage";
 import Solaris7BayPage from "./Solaris7BayPage";
 import Solaris7Page from "./Solaris7Page";
 import { SOLARIS7_AUTHORS, authorByName, authorHref } from "./solaris7-authors";
@@ -30,17 +30,15 @@ const opened = async (page: () => React.JSX.Element, at: string) => {
 const worksOf = async (digest: string) => (await loadDigest<Solaris7BayDigest>(digest)).bay.works;
 
 describe("The Archaeology-TRO", () => {
-  it("is a card of its own on the Fan TROs page, with a tile for each site and none of their contents", () => {
-    show(FanTroHomePage);
-    const card = screen.getByRole("region", { name: "Archaeology-TRO" });
-    expect(within(card).getAllByRole("link").map((link) => link.getAttribute("href"))).toEqual([
+  it("lists the sites with a page of their own first, each with its mark", () => {
+    show(SitesPage);
+    const links = within(screen.getByRole("list", { name: "Recovered sites" })).getAllByRole("link").slice(0, 3);
+    expect(links.map((link) => link.getAttribute("href"))).toEqual([
+      "/battletech/fan-tros/archaeology/solaris7",
       "/battletech/fan-tros/archaeology/site?id=sampson",
       "/battletech/fan-tros/archaeology/site?id=pryderock",
-      "/battletech/fan-tros/archaeology/solaris7",
     ]);
-    expect(within(card).getByRole("link", { name: /Solaris7.*\d+ authors · built so far: \d+ of \d+ works, [\d,]+ of [\d,]+ armory designs, \d+ more designs, \d+ of \d+ weapons/ })).toBeTruthy();
-    expect(within(card).queryByText("Ultra PPC")).toBeNull();
-    expect(within(card).queryByText("Snowjeepney")).toBeNull();
+    expect(links.map((link) => within(link).getByRole("img").className)).toEqual(["ft-mark ft-mark--some", "ft-mark ft-mark--all", "ft-mark ft-mark--all"]);
   });
 
   it("opens each site on its own page with only that site's provenance and rows", async () => {
@@ -248,21 +246,6 @@ describe("The Archaeology-TRO", () => {
     expect(within(entry(/^Airships/)).getByRole("img", { name: "In some of its games, not all. Classic: yes. Alpha Strike: not yet." }).className).toContain("ft-mark--some");
     expect(within(entry(/^Groseisen/)).getByRole("img", { name: NONE }).className).toContain("ft-mark--none");
     expect(within(screen.getByRole("heading", { level: 1 }).parentElement!).getByRole("img", { name: SOME }).className).toContain("ft-mark--some");
-    cleanup();
-    show(FanTroHomePage);
-    const card = screen.getByRole("region", { name: "Archaeology-TRO" });
-    expect(within(within(card).getByRole("heading", { level: 2 }).parentElement!).getByRole("img", { name: SOME })).toBeTruthy();
-    expect(within(within(card).getByRole("link", { name: /Sampson/ })).getByRole("img", { name: ALL })).toBeTruthy();
-    const pryde = within(card).getByRole("link", { name: /Pryde Rock/ });
-    expect(within(pryde).getByRole("img", { name: ALL })).toBeTruthy();
-    expect(pryde.querySelector(".ft-emblem--built")).not.toBeNull();
-    const solaris7 = within(card).getByRole("link", { name: /Solaris7/ });
-    expect(within(solaris7).getByRole("img", { name: SOME })).toBeTruthy();
-    expect(solaris7.querySelector(".ft-emblem--built")).toBeNull();
-    // Pleiades' battle armor and three of its 'Mechs have no Alpha Strike card; the team's units all do.
-    expect(within(screen.getByRole("button", { name: /^Pleiades Mechworks/ })).getByRole("img", { name: SOME })).toBeTruthy();
-    expect(within(screen.getByRole("button", { name: /^Salvage Rights Archive Team/ })).getByRole("img", { name: ALL })).toBeTruthy();
-    expect(within(screen.getByRole("list", { name: "What the marks mean" })).getAllByRole("listitem")).toHaveLength(4);
     cleanup();
     await opened(ArchaeologySitePage, "/?id=sampson");
     expect(screen.queryAllByRole("img", { name: SOME })).toHaveLength(0);

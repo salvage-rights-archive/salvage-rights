@@ -55,7 +55,8 @@ export function Fields({ fields }: { fields: readonly Field[] }) {
   );
 }
 
-export function EquipmentEntry({ row }: { row: EquipmentRow }) {
+/** A catalog row's figures and note. */
+export function EquipmentBody({ row }: { row: EquipmentRow }) {
   const fields: Field[] = [
     { label: "Kind", value: KINDS[row.kind] },
     { label: "Mass", value: amount(row.tons) },
@@ -72,17 +73,27 @@ export function EquipmentEntry({ row }: { row: EquipmentRow }) {
   fields.push({ label: "Source", value: row.cite.book });
   if (row.credit !== undefined) fields.push({ label: "Credit", value: row.credit });
   return (
+    <>
+      <Fields fields={fields} />
+      {row.printedNote !== undefined && <p>{row.printedNote}</p>}
+    </>
+  );
+}
+
+export const equipmentLine = (row: EquipmentRow): string => `${KINDS[row.kind]}, ${amount(row.tons)}, ${slotsText(row.slots)}, ${rulesLevelText(row)}`;
+
+export function EquipmentEntry({ row }: { row: EquipmentRow }) {
+  return (
     <details className="ft-entry">
       <summary>
         <span className="ft-entry__name">
           {row.name}
           <WiringMark wiring={rowWiring(row.id)} />
         </span>
-        <span className="ft-entry__meta">{`${KINDS[row.kind]}, ${amount(row.tons)}, ${slotsText(row.slots)}, ${rulesLevelText(row)}`}</span>
+        <span className="ft-entry__meta">{equipmentLine(row)}</span>
       </summary>
       <div className="ft-entry__body">
-        <Fields fields={fields} />
-        {row.printedNote !== undefined && <p>{row.printedNote}</p>}
+        <EquipmentBody row={row} />
       </div>
     </details>
   );

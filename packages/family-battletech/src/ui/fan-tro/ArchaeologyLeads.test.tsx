@@ -6,19 +6,14 @@ import { afterEach, describe, expect, it } from "vitest";
 import { ARCHAEOLOGY_LEADS, LEAD_KINDS } from "../../data/archaeology-leads";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
 import { ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
-import { familyState } from "../../data/fan-tro-wiring";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
-import { bayHref, leadDigest, leadMeta, leadState, leadTotals, leadWorkCount, siteHref, siteState } from "./archaeology";
-import { solaris7State } from "./solaris7-authors";
+import { bayHref, leadDigest, leadMeta, leadState, leadTotals, leadWorkCount, siteHref, totalLine } from "./archaeology";
 import ArchaeologySitePage from "./ArchaeologySitePage";
-import { totalLine } from "./ArchaeologyLeads";
-import { FAMILY_STATE } from "./ArchaeologyTro";
-import FanTroHomePage from "./FanTroHomePage";
+import SitesPage from "./SitesPage";
 
 afterEach(cleanup);
 
 const show = (page: () => React.JSX.Element, at = "/") => render(<MemoryRouter initialEntries={[at]}>{createElement(page)}</MemoryRouter>);
-const section = () => screen.getByRole("region", { name: "Found, not built yet" });
 
 describe("The sites found but not built yet", () => {
   it("has unique ids that never repeat a site with a page of its own", () => {
@@ -58,42 +53,27 @@ describe("The sites found but not built yet", () => {
     expect(leadState({ ...sample, builtIn: ["Classic", "Alpha Strike"] })).toBe("all");
   });
 
-  it("keeps the family's own mark right: all only when every site and lead is, none only when none is", () => {
-    const own = [...ARCHAEOLOGY_SITES.map(siteState), solaris7State()];
-    expect(FAMILY_STATE).toBe(familyState([...own, "none"]));
-    expect(FAMILY_STATE).not.toBe("all");
-    expect(familyState([...own.map(() => "all" as const), ...ARCHAEOLOGY_LEADS.map(leadState)])).toBe("some");
-  });
-
   it("states the scope in one line: sites, works and the kinds", () => {
     const totals = leadTotals(ARCHAEOLOGY_LEADS);
     expect(totals.sites).toBe(ARCHAEOLOGY_LEADS.length);
     expect(totals.works).toBe(ARCHAEOLOGY_LEADS.reduce((sum, lead) => sum + leadWorkCount(lead), 0));
     expect(totals.kinds.reduce((sum, [, count]) => sum + count, 0)).toBe(totals.works);
-    show(FanTroHomePage);
-    expect(within(section()).getByText(totalLine(totals))).toBeTruthy();
+    show(SitesPage);
+    expect(screen.getByText(`Not built yet: ${totalLine(totals)}`)).toBeTruthy();
   });
 
-  it("shows a tile for each site on the Fan TROs page, each with the orange mark, beside the Archaeology-TRO's own tiles", () => {
-    show(FanTroHomePage);
-    const card = screen.getByRole("region", { name: "Archaeology-TRO" });
-    expect(within(card).getAllByRole("link")).toHaveLength(3);
-    const links = within(section()).getAllByRole("link");
-    expect(links).toHaveLength(ARCHAEOLOGY_LEADS.length);
-    expect(within(within(section()).getByRole("list")).getAllByRole("img", { name: /^Not in any game yet/ })).toHaveLength(ARCHAEOLOGY_LEADS.length);
-    expect(links.map((link) => link.getAttribute("href"))).toContain(siteHref("fanonwiki"));
-  });
-
-  it("filters the tiles by name or maker and by kind", () => {
-    show(FanTroHomePage);
-    fireEvent.change(within(section()).getByLabelText("Find a site by name or maker"), { target: { value: "fanon" } });
-    expect(within(section()).getAllByRole("link")).toHaveLength(1);
-    expect(within(section()).getByRole("status").textContent).toBe(`Showing 1 of ${String(ARCHAEOLOGY_LEADS.length)} sites.`);
-    fireEvent.change(within(section()).getByLabelText("Find a site by name or maker"), { target: { value: "" } });
-    fireEvent.change(within(section()).getByLabelText("Show sites with"), { target: { value: "Maps" } });
+  it("lists the sites with their marks, and filters them by name, maker, state and kind", () => {
+    show(SitesPage, "/?state=Found%2C+not+built+yet");
+    expect(screen.getByRole("status").textContent).toMatch(new RegExp(`^${String(ARCHAEOLOGY_LEADS.length)} sites\\.`));
+    const rows = within(screen.getByRole("list", { name: "Recovered sites" })).getAllByRole("link");
+    for (const row of rows) expect(within(row).getByRole("img", { name: /^Not in any game yet/ })).toBeTruthy();
+    fireEvent.change(screen.getByLabelText("Search by site or maker"), { target: { value: "fanon" } });
+    expect(screen.getByRole("link", { name: /^BattleTech Fanon Wiki/ }).getAttribute("href")).toBe(siteHref("fanonwiki"));
+    fireEvent.change(screen.getByLabelText("Search by site or maker"), { target: { value: "" } });
+    fireEvent.change(screen.getByLabelText("Sites with"), { target: { value: "Maps" } });
     const withMaps = ARCHAEOLOGY_LEADS.filter((lead) => lead.counts.Maps !== undefined);
     expect(withMaps.length).toBeGreaterThan(3);
-    expect(within(section()).getAllByRole("link")).toHaveLength(withMaps.length);
+    expect(screen.getByRole("status").textContent).toMatch(new RegExp(`^${String(withMaps.length)} sites\\.`));
   });
 
   it("opens a site on a page of its own with its credit, addresses and counts, and the orange mark", async () => {

@@ -1,15 +1,15 @@
 // One dead fan site of the Archaeology-TRO on a page of its own: where its work came from, then its entries under five headers as a TRO lays
 // them out ('Mechs, Aerospace, Vehicles, Equipment, Other). Each design is one entry holding everything that belongs to it: its readout,
 // its story, the units we built, the page it came from and the special equipment it carries.
-import { Link, useSearchParams } from "react-router";
+import { useSearchParams } from "react-router";
 import type { ReactNode } from "react";
-import { DigestStatus, useDigest } from "@salvage-rights/shared";
+import { BackToList, DigestStatus, useDigest } from "@salvage-rights/shared";
 import { ARCHAEOLOGY_EQUIPMENT } from "../../data/archaeology-tro";
 import type { ArchaeologySite } from "../../data/archaeology-tro";
 import type { SampsonDesign, SampsonDigest, SampsonPage } from "../../data/archaeology-sampson";
 import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
-import { FAN_TRO_HOME, leadById, siteById, siteState } from "./archaeology";
+import { SITES_PAGE, leadById, siteById, siteState } from "./archaeology";
 import ArchaeologyLeadPage from "./ArchaeologyLeadPage";
 import { ArmorEntry, DesignEntry, EquipmentEntry, Fields, PageEntry } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
@@ -220,11 +220,7 @@ export default function ArchaeologySitePage() {
   const [params] = useSearchParams();
   const site = siteById(params.get("id"));
   const { data, problem, retry } = useDigest<SampsonDigest>(site?.digest);
-  const back = (
-    <Link className="bt-back" to={FAN_TRO_HOME}>
-      <span aria-hidden="true">&larr; </span>Fan TROs
-    </Link>
-  );
+  const back = <BackToList to={SITES_PAGE} label="Recovered sites" />;
   const lead = leadById(params.get("id"));
   if (site === undefined && lead !== undefined) return <ArchaeologyLeadPage lead={lead} />;
   if (site === undefined) {
@@ -232,7 +228,7 @@ export default function ArchaeologySitePage() {
       <div className="sr-page ft-page">
         {back}
         <h1>Site not found</h1>
-        <p>The Archaeology-TRO has no site at this address. The Fan TROs page lists every site it holds.</p>
+        <p>The Archaeology-TRO has no site at this address. The list of recovered sites has every one.</p>
       </div>
     );
   }

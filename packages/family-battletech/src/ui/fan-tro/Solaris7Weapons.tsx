@@ -48,7 +48,7 @@ interface Figures {
 }
 
 const atUnlimited = (page: Solaris7WeaponPage): boolean => page.status.level === "unlimited";
-const GROUPS: readonly { id: string; title: string; blurb: string; pick: (page: Solaris7WeaponPage) => boolean }[] = [
+export const WEAPON_GROUPS: readonly { id: string; title: string; blurb: string; pick: (page: Solaris7WeaponPage) => boolean }[] = [
   { id: "built", title: "Built", blurb: "In the game at Fan-made: Classic rows for 'Mechs, ProtoMechs, ships and fighters with Battle Value and price, and Alpha Strike rows where the game has a rule for them.", pick: (page) => page.status.kind === "built" && !atUnlimited(page) },
   { id: "unlimited", title: "Built at Unlimited", blurb: "Jokes and unbalanced weapons: in the game too, but only at Unlimited, our highest level. Each says why it is there.", pick: (page) => page.status.kind === "built" && atUnlimited(page) },
   { id: "rule", title: "Built as a rule", blurb: "Pages that are construction rules, not weapons: they are in the editors at Fan-made.", pick: (page) => page.status.kind === "rule" },
@@ -82,9 +82,101 @@ function FigureFields({ figures, noCard }: { figures: Figures; noCard?: string |
   );
 }
 
-function WeaponEntry({ page }: { page: Solaris7WeaponPage }) {
+/** What a saved page says, and what the team made of it. */
+export function WeaponBody({ page }: { page: Solaris7WeaponPage }) {
   const { status, figures } = page;
   const printed = page.printed;
+  return (
+    <>
+      {printed !== null && (
+        <Fields
+          fields={[
+            ...PRINTED.flatMap(([key, label]) => (printed[key] === undefined ? [] : [{ label, value: printed[key] }])),
+            ...(page.cost === null ? [] : [{ label: "Cost", value: page.cost }]),
+          ]}
+        />
+      )}
+      {page.text !== null && <p>{page.text}</p>}
+      {page.notes !== null && <p>{`Notes: ${page.notes}`}</p>}
+      {status.kind === "built" ? (
+        <>
+          {status.level === "unlimited" && status.why !== undefined && (
+            <p>
+              <strong>At Unlimited: </strong>
+              {status.why}
+            </p>
+          )}
+          {status.rule !== undefined && (
+            <p>
+              <strong>Our rule: </strong>
+              {status.rule}
+            </p>
+          )}
+          {figures !== undefined && <FigureFields figures={figures} noCard={status.noCard} />}
+          {status.ours !== undefined && (
+            <p>
+              <strong>What is ours: </strong>
+              {status.ours}
+            </p>
+          )}
+          {status.revised !== undefined && (
+            <div className="ft-entry__revised">
+              <p>
+                <strong>{`Our balanced version, ${status.revised.name} (Fan-made): `}</strong>
+                {status.revised.rule}
+              </p>
+              <FigureFields figures={status.revised.figures} />
+              <p>{status.revised.ours}</p>
+            </div>
+          )}
+        </>
+      ) : status.kind === "rule" ? (
+        <>
+          <p>
+            <strong>{`Built as a rule: ${status.name ?? ""} (Fan-made), in ${status.where ?? "the editor"}. `}</strong>
+            {status.rule}
+          </p>
+          {status.ours !== undefined && (
+            <p>
+              <strong>What is ours: </strong>
+              {status.ours}
+            </p>
+          )}
+        </>
+      ) : (
+        <>
+          {status.of !== undefined && (
+            <p>
+              <strong>The game's own: </strong>
+              {status.of}
+            </p>
+          )}
+          {status.why !== undefined && <p>{status.why}</p>}
+        </>
+      )}
+      {page.armories.length > 0 && (
+        <p>
+          {"In the armories: "}
+          {page.armories.map((armory, i) => (
+            <span key={armory.id}>
+              {i > 0 && ", "}
+              <Link to={armoryAuthorHref(armory.id.replace(/^armory\//, ""))}>{armory.title}</Link>
+            </span>
+          ))}
+        </p>
+      )}
+      <p className="ft-links">
+        <a href={page.archive} target="_blank" rel="noreferrer">
+          Saved page
+        </a>
+        {" · "}
+        <span>{`Original address: ${page.original}`}</span>
+      </p>
+    </>
+  );
+}
+
+function WeaponEntry({ page }: { page: Solaris7WeaponPage }) {
   return (
     <details className="ft-entry">
       <summary>
@@ -92,90 +184,7 @@ function WeaponEntry({ page }: { page: Solaris7WeaponPage }) {
         {page.unit !== null && <span className="ft-entry__meta">{` ${page.unit}`}</span>}
       </summary>
       <div className="ft-entry__body">
-        {printed !== null && (
-          <Fields
-            fields={[
-              ...PRINTED.flatMap(([key, label]) => (printed[key] === undefined ? [] : [{ label, value: printed[key] }])),
-              ...(page.cost === null ? [] : [{ label: "Cost", value: page.cost }]),
-            ]}
-          />
-        )}
-        {page.text !== null && <p>{page.text}</p>}
-        {page.notes !== null && <p>{`Notes: ${page.notes}`}</p>}
-        {status.kind === "built" ? (
-          <>
-            {status.level === "unlimited" && status.why !== undefined && (
-              <p>
-                <strong>At Unlimited: </strong>
-                {status.why}
-              </p>
-            )}
-            {status.rule !== undefined && (
-              <p>
-                <strong>Our rule: </strong>
-                {status.rule}
-              </p>
-            )}
-            {figures !== undefined && <FigureFields figures={figures} noCard={status.noCard} />}
-            {status.ours !== undefined && (
-              <p>
-                <strong>What is ours: </strong>
-                {status.ours}
-              </p>
-            )}
-            {status.revised !== undefined && (
-              <div className="ft-entry__revised">
-                <p>
-                  <strong>{`Our balanced version, ${status.revised.name} (Fan-made): `}</strong>
-                  {status.revised.rule}
-                </p>
-                <FigureFields figures={status.revised.figures} />
-                <p>{status.revised.ours}</p>
-              </div>
-            )}
-          </>
-        ) : status.kind === "rule" ? (
-          <>
-            <p>
-              <strong>{`Built as a rule: ${status.name ?? ""} (Fan-made), in ${status.where ?? "the editor"}. `}</strong>
-              {status.rule}
-            </p>
-            {status.ours !== undefined && (
-              <p>
-                <strong>What is ours: </strong>
-                {status.ours}
-              </p>
-            )}
-          </>
-        ) : (
-          <>
-            {status.of !== undefined && (
-              <p>
-                <strong>The game's own: </strong>
-                {status.of}
-              </p>
-            )}
-            {status.why !== undefined && <p>{status.why}</p>}
-          </>
-        )}
-        {page.armories.length > 0 && (
-          <p>
-            {"In the armories: "}
-            {page.armories.map((armory, i) => (
-              <span key={armory.id}>
-                {i > 0 && ", "}
-                <Link to={armoryAuthorHref(armory.id.replace(/^armory\//, ""))}>{armory.title}</Link>
-              </span>
-            ))}
-          </p>
-        )}
-        <p className="ft-links">
-          <a href={page.archive} target="_blank" rel="noreferrer">
-            Saved page
-          </a>
-          {" · "}
-          <span>{`Original address: ${page.original}`}</span>
-        </p>
+        <WeaponBody page={page} />
       </div>
     </details>
   );
@@ -197,7 +206,7 @@ function WeaponList() {
       <div className="ft-entry__body">
         {data === undefined
           ? open && <DigestStatus what="the list" problem={problem} retry={retry} />
-          : GROUPS.map((group) => {
+          : WEAPON_GROUPS.map((group) => {
               const pages = data.filter(group.pick);
               return (
                 <section key={group.id} aria-label={group.title}>

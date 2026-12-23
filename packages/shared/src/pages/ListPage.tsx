@@ -6,6 +6,7 @@ import { Link, useLocation, useSearchParams } from "react-router";
 import { clampPage, filterRows, searchWords } from "./list-state";
 import type { BackLink, ListFilter, ListRow } from "./list-state";
 import { About, Back, useStartAtTop } from "./PageTop";
+import type { FromList } from "./PageTop";
 
 export const PHONE_ROWS = 8;
 export const WIDE_ROWS = 12;
@@ -20,11 +21,6 @@ function watchWidth(changed: () => void): () => void {
   };
 }
 const rowsPerPage = (): number => (typeof window.matchMedia !== "function" || window.matchMedia(WIDE).matches ? WIDE_ROWS : PHONE_ROWS);
-
-/** What a row's link carries, so that the entry's back link returns to this very list. */
-export interface FromList {
-  readonly from: string;
-}
 
 interface Props {
   readonly back: BackLink;
@@ -44,7 +40,7 @@ interface Props {
   readonly actions?: ReactNode;
 }
 
-function Row({ row, to, from }: { row: ListRow; to: string | undefined; from: string }) {
+function Row({ row, to, from }: { row: ListRow; to: string | undefined; from: FromList }) {
   const text = (
     <>
       <span className="sr-row__name">
@@ -56,7 +52,7 @@ function Row({ row, to, from }: { row: ListRow; to: string | undefined; from: st
   );
   if (to !== undefined) {
     return (
-      <Link className="sr-row" to={to} state={{ from } satisfies FromList}>
+      <Link className="sr-row" to={to} state={from}>
         {text}
       </Link>
     );
@@ -157,7 +153,7 @@ export function ListPage({ back, title, line, about, searchLabel, noun, rows, fi
         <ul className="sr-rows" aria-label={title}>
           {shown.map((row) => (
             <li key={row.id}>
-              <Row row={row} to={toOf?.(row, words) ?? row.to} from={`${pathname}${search}`} />
+              <Row row={row} to={toOf?.(row, words) ?? row.to} from={{ from: `${pathname}${search}`, label: title }} />
             </li>
           ))}
         </ul>

@@ -11,9 +11,19 @@ import { ARCHAEOLOGY_LEADS, LEAD_KINDS } from "../../data/archaeology-leads";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
 
 export const FAN_TRO_HOME = "/battletech/fan-tros/home";
-/** Every fan unit on one page, whoever made it. */
+/** Every fan unit, whoever made it. */
 export const FAN_UNITS_PAGE = "/battletech/fan-tros/units";
+export const MORDEL_UNITS_PAGE = "/battletech/fan-tros/units/mordel";
+export const GEAR_PAGE = "/battletech/fan-tros/gear";
+export const RULES_PAGE = "/battletech/fan-tros/rules";
 export const LIVE_FICTION_PAGE = "/battletech/fan-tros/fiction";
+export const SITES_PAGE = "/battletech/fan-tros/sites";
+export const CREATORS_PAGE = "/battletech/fan-tros/creators";
+export const FAN_SEARCH_PAGE = "/battletech/fan-tros/search";
+export const unitHref = (id: string): string => `${FAN_UNITS_PAGE}/unit?id=${encodeURIComponent(id)}`;
+export const gearHref = (id: string): string => `${GEAR_PAGE}/item?id=${encodeURIComponent(id)}`;
+export const ruleHref = (id: string): string => `${RULES_PAGE}/rule?id=${encodeURIComponent(id)}`;
+export const creatorHref = (id: "pleiades" | "team"): string => `${CREATORS_PAGE}/creator?id=${id}`;
 export const SOLARIS7_HOME = "/battletech/fan-tros/archaeology/solaris7";
 export const siteHref = (id: string): string => `/battletech/fan-tros/archaeology/site?id=${encodeURIComponent(id)}`;
 export const bayHref = (author: string): string => `${SOLARIS7_HOME}/bay?author=${encodeURIComponent(author)}`;
@@ -111,3 +121,7 @@ export function leadTotals(leads: readonly ArchaeologyLead[]) {
   const kinds = LEAD_KINDS.flatMap((kind): [LeadKind, number][] => (byKind.has(kind) ? [[kind, byKind.get(kind) ?? 0]] : [])).sort((a, b) => b[1] - a[1]);
   return { sites: leads.length, works: kinds.reduce((sum, [, count]) => sum + count, 0), kinds, uncounted };
 }
+
+export const totalLine = (totals: ReturnType<typeof leadTotals>): string =>
+  `${String(totals.sites)} sites found. ${totals.works.toLocaleString("en-US")} works counted: ${totals.kinds.map(([kind, count]) => `${kind} ${count.toLocaleString("en-US")}`).join(", ")}.` +
+  (totals.uncounted > 0 ? ` ${String(totals.uncounted)} more sites are saved but not yet counted by kind.` : "");

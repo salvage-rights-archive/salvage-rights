@@ -206,7 +206,7 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     file: "fan-tros-pages.jpg",
     src: fanTros,
     alt: "A desk lamp lights a stack of binder-clipped technical readout sheets with machine sketches, beside a small weathered model of a walking war machine on a cluttered workshop bench.",
-    appears: "The top of the Fan TROs home page.",
+    appears: "A band at the top of the Fan TROs page, on a wide screen.",
     prompt:
       "1980s retro sci-fi painted book cover art: a cluttered salvage workshop bench with a stack of worn binder-clipped technical readout sheets and blueprints, a small painted model of a custom battle machine beside them, desk lamp glow, warm rust, cream and teal tones, cinematic, no text, no logos, no readable lettering.",
     note: "Cropped from 3:2 to 4:3 and resized.",
@@ -335,7 +335,7 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     file: "fan-units.jpg",
     src: fanUnits,
     alt: "Five walking war machines of different sizes and colours lined up in a salvage yard at dusk, under gantry cranes.",
-    appears: NOT_SHOWN,
+    appears: "The Units tile on the Fan TROs page.",
     prompt: "A row of five mismatched walking war machines of different sizes parked in a salvage yard at dusk, each painted by a different owner, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
   }),
   nanoBanana3({
@@ -344,7 +344,7 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     file: "fan-gear.jpg",
     src: fanGear,
     alt: "Big gun barrels and clusters of missile tubes, each with a paper tag, on a riveted steel workbench in a repair shed.",
-    appears: NOT_SHOWN,
+    appears: "The Gear tile on the Fan TROs page.",
     prompt: "A workshop bench covered with oversized cannon barrels, missile tubes and ammunition drums, tagged and laid out for inspection, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
   }),
   nanoBanana3({
@@ -353,7 +353,7 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     file: "fan-rules.jpg",
     src: fanRules,
     alt: "An open spiral notebook of hexagon sketches on a scratched steel table, with dice, a mechanical pencil and a small metal war machine.",
-    appears: NOT_SHOWN,
+    appears: "The Rules tile on the Fan TROs page.",
     prompt: "A worn open notebook with hexagon sketches, dice and a mechanical pencil on a scratched steel table, small metal robot miniature beside it, unreadable scribbles, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
   }),
   nanoBanana3({
@@ -371,7 +371,7 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     file: "fan-fiction.jpg",
     src: fanFiction,
     alt: "A pilot sitting on the foot of a giant war machine at night, reading a paperback by the light of a lantern.",
-    appears: NOT_SHOWN,
+    appears: "The Fiction tile on the Fan TROs page.",
     prompt: "A pilot sitting on the foot of a giant war machine at night, reading a battered paperback by lantern light, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
   }),
   nanoBanana3({
@@ -380,7 +380,7 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     file: "fan-lore.jpg",
     src: fanLore,
     alt: "An old historian holding a lantern to a cracked war machine pilot's helmet in a glass case, in a vaulted library hung with banners.",
-    appears: NOT_SHOWN,
+    appears: "The By creator tile on the Fan TROs page.",
     prompt: "A dusty archive hall with faded banners, a cracked war machine helmet in a glass case and an old historian with a lamp, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
   }),
   nanoBanana3({
@@ -407,7 +407,7 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     file: "fan-sites.jpg",
     src: fanSites,
     alt: "A digger brushing sand off a half-buried old computer in a desert, with a giant robot hand rising from the sand behind.",
-    appears: NOT_SHOWN,
+    appears: "The Recovered sites tile on the Fan TROs page.",
     prompt: "An archaeologist brushing sand off a half-buried 1990s computer terminal in a desert dig, a giant robot hand rising from the sand behind, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
   }),
   nanoBanana3({
@@ -416,7 +416,7 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     file: "solaris7-bays.jpg",
     src: solaris7Bays,
     alt: "A long repair hangar with a different war machine in each bay on both sides, and floodlights at the far end.",
-    appears: NOT_SHOWN,
+    appears: "The Solaris7 tile on the Fan TROs page.",
     prompt: "Long underground hangar with numbered-style repair bays on both sides, a different custom war machine in each, arena lights at the far end, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
   }),
 ];

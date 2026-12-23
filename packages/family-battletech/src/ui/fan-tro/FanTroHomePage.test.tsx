@@ -1,36 +1,51 @@
-import { cleanup, render, screen, within } from "@testing-library/react";
-import userEvent from "@testing-library/user-event";
-import { MemoryRouter } from "react-router";
+import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { createElement } from "react";
+import { MemoryRouter, Route, Routes, useLocation } from "react-router";
 import { loadDigest } from "@salvage-rights/shared";
 import { afterEach, describe, expect, it } from "vitest";
 import { GAME_ART } from "../../artwork/games";
 import { battletechImage } from "../../artwork/images";
-import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesDesignId } from "../../data/pleiades-designs";
+import { ARCHAEOLOGY_LEADS } from "../../data/archaeology-leads";
+import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
+import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
+import { LIVE_FICTION } from "../../data/live-fiction";
+import { PLEIADES_AERO } from "../../data/pleiades-aero";
+import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import { PLEIADES_DIGEST, pleiadesPostUrl } from "../../data/pleiades-fluff";
 import type { PleiadesDigest } from "../../data/pleiades-fluff";
-import { PLEIADES_BOOKS, PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
+import { PLEIADES_BOOKS, PLEIADES_EQUIPMENT, PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
-import { PLEIADES_AERO } from "../../data/pleiades-aero";
-import { editorHref, sheetHref } from "../aero/routes";
-import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
+import { SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
+import { SOLARIS7_WRITINGS_DIGEST } from "../../data/solaris7-writings";
+import type { Solaris7Writing } from "../../data/solaris7-writings";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import manifest from "../../index";
-import { groupByChassis } from "./chassis-groups";
-import { entryName, pleiadesKey } from "./fan-units";
+import { CREATORS_PAGE, FAN_UNITS_PAGE, GEAR_PAGE, creatorHref, gearHref, ruleHref, siteHref, unitHref } from "./archaeology";
+import CreatorPage from "./CreatorPage";
 import FanTroHomePage from "./FanTroHomePage";
+import { CREATOR_ROWS, FICTION_ROWS, GEAR_COUNT, GEAR_ROWS, PILOT_SUIT, RULE_ROWS, SITE_ROWS, UNIT_ROWS, UNIT_TYPES, storyRows, unitRowTo, weaponRow } from "./fan-lists";
+import { FAN_UNITS, choiceWord, entryName } from "./fan-units";
+import FanUnitsPage from "./FanUnitsPage";
+import GearItemPage from "./GearItemPage";
+import GearPage from "./GearPage";
+import RulePage from "./RulePage";
+import SearchPage from "./SearchPage";
+import { SOLARIS7_AUTHORS, authorHref } from "./solaris7-authors";
+import type { Solaris7WeaponPage } from "./Solaris7Weapons";
+import UnitPage from "./UnitPage";
 
 afterEach(cleanup);
 
-const PLEIADES_UNITS = [...PLEIADES_DESIGNS, ...PLEIADES_SUITS, ...PLEIADES_AERO];
-const GROUPS = groupByChassis(PLEIADES_UNITS, pleiadesKey);
-/** The entries' names: one for each chassis, named by it where it has several models. */
-const ENTRY_NAMES = GROUPS.map(entryName);
-/** Choose this design in its chassis entry, where the entry has a choice. */
-async function choose(user: ReturnType<typeof userEvent.setup>, spec: (typeof PLEIADES_UNITS)[number]) {
-  if ((GROUPS.find((group) => group.models.includes(spec))?.models.length ?? 0) < 2) return;
-  const word = spec.family === "mech" && spec.omni === true ? "configuration" : "model";
-  await user.selectOptions(screen.getByRole("combobox", { name: `${spec.chassis} ${word}` }), pleiadesDesignId(spec));
-}
+const show = (page: () => React.JSX.Element, at = "/") => render(<MemoryRouter initialEntries={[at]}>{createElement(page)}</MemoryRouter>);
+/** A page whose text comes from the Dig Digests, once it is there. */
+const opened = async (page: () => React.JSX.Element, at: string) => {
+  show(page, at);
+  await waitFor(() => {
+    expect(screen.queryByText(/^Loading /)).toBeNull();
+  });
+};
+const tos = (rows: readonly { to?: string }[]) => rows.map((row) => row.to);
+const unique = (rows: readonly { id: string }[]) => new Set(rows.map((row) => row.id)).size === rows.length;
 
 describe("Fan TROs home", () => {
   it("is a ready game on the BattleTech tile, with its picture and icon", () => {
@@ -42,182 +57,216 @@ describe("Fan TROs home", () => {
     expect(GAME_ART["fan-tros"]?.artwork.alt.endsWith("(AI-generated)")).toBe(true);
   });
 
-  it("keeps each TRO behind its own clickable subcard", async () => {
-    const user = userEvent.setup();
-    render(
-      <MemoryRouter>
-        <FanTroHomePage />
-      </MemoryRouter>,
-    );
-    expect(screen.getByRole("heading", { level: 1, name: "Fan TROs" })).toBeTruthy();
-    const pleiades = screen.getByRole("button", { name: /^Pleiades Mechworks/ });
-    const team = screen.getByRole("button", { name: /^Salvage Rights Archive Team/ });
-    expect(pleiades.getAttribute("aria-expanded")).toBe("false");
-    expect(team.getAttribute("aria-expanded")).toBe("false");
-    expect(document.querySelectorAll(".ft-entry")).toHaveLength(0);
-    expect(screen.queryByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeNull();
+  it("has a tile for each kind of content, each to a page there is, with its count from the data", () => {
+    show(FanTroHomePage);
+    const tiles = within(screen.getByRole("list", { name: "Fan TROs" })).getAllByRole("link");
+    expect(tiles.map((tile) => tile.querySelector(".sr-launch__name")?.textContent)).toEqual(["Units", "Gear", "Rules", "Fiction", "Recovered sites", "Solaris7", "By creator"]);
+    const routes = manifest.games.find((game) => game.id === "fan-tros")?.routes.map((route) => `/battletech/fan-tros/${route.path}`);
+    for (const tile of tiles) expect(routes).toContain(tile.getAttribute("href"));
+    expect(tiles[0]?.textContent).toContain(`${UNIT_ROWS.length.toLocaleString("en-US")} chassis`);
+    expect(tiles[1]?.textContent).toContain(`${GEAR_COUNT.toLocaleString("en-US")} items`);
+    expect(within(screen.getByRole("list", { name: "What the marks mean" })).getAllByRole("listitem")).toHaveLength(4);
+  });
+});
 
-    await user.click(pleiades);
-    expect(pleiades.getAttribute("aria-expanded")).toBe("true");
-    expect(screen.queryByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeNull();
-    expect(pleiades.getAttribute("aria-controls")).toBe("ft-tro-pleiades-body");
-    expect(document.querySelectorAll(".ft-entry")).toHaveLength(
-      ENTRY_NAMES.length + PLEIADES_EQUIPMENT.flatMap((group) => group.items).length,
-    );
-
-    await user.click(team);
-    expect(team.getAttribute("aria-expanded")).toBe("true");
-    expect(team.getAttribute("aria-controls")).toBe("ft-tro-srat-body");
-    expect(screen.getByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeTruthy();
-
-    await user.click(pleiades);
-    expect(pleiades.getAttribute("aria-expanded")).toBe("false");
-    expect(document.querySelectorAll(".ft-entry")).toHaveLength(0);
-    expect(screen.getByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeTruthy();
+describe("everything in the data is on a list", () => {
+  it("units: every one in one row, of a type the filter has", () => {
+    expect(UNIT_ROWS.flatMap((row) => row.group.models.map((unit) => unit.id)).sort()).toEqual(FAN_UNITS.map((unit) => unit.id).sort());
+    expect(unique(FAN_UNITS)).toBe(true);
+    expect([...new Set(FAN_UNITS.map((unit) => unit.type))].filter((type) => !UNIT_TYPES.includes(type))).toEqual([]);
   });
 
-  it("lists every Pleiades Mechworks design and equipment row, and the team's own units", async () => {
-    const user = userEvent.setup();
-    render(
-      <MemoryRouter>
-        <FanTroHomePage />
-      </MemoryRouter>,
-    );
-    await user.click(screen.getByRole("button", { name: /^Pleiades Mechworks/ }));
-    await user.click(screen.getByRole("button", { name: /^Salvage Rights Archive Team/ }));
+  it("gear: every Pleiades and recovered row, and every saved Solaris7 weapon page", async () => {
+    const ids = [...PLEIADES_EQUIPMENT, ...ARCHAEOLOGY_EQUIPMENT].flatMap((group) => group.items.map((item) => item.id));
+    expect(GEAR_ROWS.map((row) => row.id).sort()).toEqual([...ids, PILOT_SUIT].sort());
+    const pages = await loadDigest<readonly Solaris7WeaponPage[]>(SOLARIS7_WEAPONS_DIGEST);
+    expect(pages).toHaveLength(SOLARIS7_WEAPON_PAGES);
+    const rows = pages.map(weaponRow);
+    expect(unique([...GEAR_ROWS, ...rows])).toBe(true);
+    for (const row of rows) expect(row.values?.["state"]?.[0], row.id).not.toBe("");
+  });
 
-    const listed = [...document.querySelectorAll(".ft-entry__name")].map((node) => node.textContent);
-    const equipment = PLEIADES_EQUIPMENT.flatMap((group) => group.items);
-    expect(listed).toHaveLength(ENTRY_NAMES.length + equipment.length);
-    for (const name of ENTRY_NAMES) expect(listed).toContain(name);
-    for (const item of equipment) expect(listed).toContain(item.name);
+  it("rules, fiction, sites and creators", async () => {
+    for (const type of SALVAGE_RIGHTS_PUBLISHER.classes) expect(tos(RULE_ROWS)).toContain(ruleHref(type.id));
+    expect(FICTION_ROWS.map((row) => row.href)).toEqual(LIVE_FICTION.flatMap((site) => site.works.map((work) => work[3])));
+    const writings = await loadDigest<readonly Solaris7Writing[]>(SOLARIS7_WRITINGS_DIGEST);
+    const stories = writings.filter((work) => work.read !== undefined && ["Novella", "Short Stories", "Story vault"].includes(work.kind ?? ""));
+    expect(stories.length).toBeGreaterThan(50);
+    expect(storyRows(writings).map((row) => row.href)).toEqual(stories.map((work) => work.read));
+    for (const site of [...ARCHAEOLOGY_SITES, ...ARCHAEOLOGY_LEADS]) expect(tos(SITE_ROWS)).toContain(siteHref(site.id));
+    // A live fiction site with no page of its own is linked itself.
+    for (const site of LIVE_FICTION) expect(SITE_ROWS.some((row) => row.href === site.url || row.id === site.id), site.id).toBe(true);
+    for (const to of [creatorHref("pleiades"), creatorHref("team"), ...SOLARIS7_AUTHORS.map((author) => authorHref(author.name))]) expect(tos(CREATOR_ROWS)).toContain(to);
+    for (const rows of [RULE_ROWS, FICTION_ROWS, SITE_ROWS, CREATOR_ROWS]) expect(unique(rows)).toBe(true);
+  });
+});
 
-    for (const unit of SALVAGE_RIGHTS_PUBLISHER.units) {
-      expect(screen.getByRole("heading", { level: 5, name: unit.name })).toBeTruthy();
+describe("Fan units", () => {
+  const names = () => [...document.querySelectorAll(".sr-row__name")].map((node) => node.textContent);
+
+  it("finds a chassis by a model, and opens it on that model", () => {
+    show(FanUnitsPage);
+    fireEvent.change(screen.getByRole("searchbox"), { target: { value: "hmh-4p" } });
+    expect(names()).toEqual(["Hammerhands"]);
+    const wanted = FAN_UNITS.find((unit) => unit.name === "Hammerhands HMH-4P");
+    expect(screen.getByRole("link", { name: /^Hammerhands/ }).getAttribute("href")).toBe(unitHref(wanted?.id ?? ""));
+    fireEvent.change(screen.getByRole("searchbox"), { target: { value: "no such thing" } });
+    expect(screen.getByRole("status").textContent).toBe("No chassis matches.");
+  });
+
+  it("opens an Omni on a configuration, and on its base only when that is asked for", () => {
+    const row = UNIT_ROWS.find((one) => one.name === "Ute");
+    if (row === undefined) throw new Error("no Ute");
+    const at = (words: string[]) => row.group.models.find((unit) => unitHref(unit.id) === unitRowTo(row, words));
+    expect(at([])?.base).toBeUndefined();
+    expect(at(["ute", "base"])?.base).toBe(true);
+  });
+
+  it("comes back from a unit to the same search, and a changed model keeps the way back", () => {
+    function Where() {
+      const { pathname, search } = useLocation();
+      return <i id="where">{`${pathname}${search}`}</i>;
     }
-    expect(screen.getByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeTruthy();
-    expect(screen.getAllByText(/Sniper artillery piece/).length).toBeGreaterThan(0);
-    expect(screen.getByText(/320 XL fusion, 17\.5 tons/)).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 5, name: "Ravelin RVL-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 5, name: "Glacis GLC-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 5, name: "Redoubt RDT-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 5, name: "Palisade PLS-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 5, name: "Bartizan BTZ-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 5, name: "Buttress BTS-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 5, name: "Moat DVB-1" })).toBeTruthy();
-    expect(screen.getByText("90 standard fusion, 4.5 tons")).toBeTruthy();
-  });
-
-  it("gives every SRAT unit class its own fluff and rules write-up, with its chassis under it", async () => {
-    const user = userEvent.setup();
     render(
-      <MemoryRouter>
-        <FanTroHomePage />
+      <MemoryRouter initialEntries={[`${FAN_UNITS_PAGE}?q=hammerhands`]}>
+        <Routes>
+          <Route path={FAN_UNITS_PAGE} element={<FanUnitsPage />} />
+          <Route path={`${FAN_UNITS_PAGE}/unit`} element={<UnitPage />} />
+        </Routes>
+        <Where />
       </MemoryRouter>,
     );
-    await user.click(screen.getByRole("button", { name: /^Salvage Rights Archive Team/ }));
-    const classIds = new Set(SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => type.id));
-    for (const unit of SALVAGE_RIGHTS_PUBLISHER.units) expect(classIds.has(unit.classId), unit.id).toBe(true);
-    for (const type of SALVAGE_RIGHTS_PUBLISHER.classes) {
-      const heading = screen.getByRole("heading", { level: 3, name: type.name });
-      const section = heading.closest("section");
-      if (section === null) throw new Error(`${type.id} has no section`);
-      expect(within(section).getByRole("heading", { level: 4, name: "Fluff" })).toBeTruthy();
-      expect(within(section).getByRole("heading", { level: 4, name: "Rules" })).toBeTruthy();
-      expect(within(section).getByText(type.summary)).toBeTruthy();
-      expect(type.fluff.length, type.id).toBeGreaterThan(0);
-      expect(type.rules.length, type.id).toBeGreaterThan(0);
-      const chassis = SALVAGE_RIGHTS_PUBLISHER.units.filter((unit) => unit.classId === type.id);
-      expect(chassis.length, type.id).toBeGreaterThan(0);
-      for (const unit of chassis) expect(within(section).getByRole("heading", { level: 5, name: unit.name })).toBeTruthy();
-    }
+    fireEvent.click(screen.getByRole("link", { name: /^Hammerhands/ }));
+    const wanted = FAN_UNITS.find((unit) => unit.name === "Hammerhands HMH-4P");
+    fireEvent.change(screen.getByRole("combobox", { name: "Hammerhands model" }), { target: { value: wanted?.id } });
+    expect(document.querySelector("#where")?.textContent).toBe(unitHref(wanted?.id ?? ""));
+    fireEvent.click(screen.getByRole("link", { name: "Fan units" }));
+    expect(document.querySelector("#where")?.textContent).toBe(`${FAN_UNITS_PAGE}?q=hammerhands`);
   });
+});
 
-  it("links every Pleiades design to its Classic build, its record sheet and its Alpha Strike card", async () => {
-    const user = userEvent.setup();
-    render(
-      <MemoryRouter>
-        <FanTroHomePage />
-      </MemoryRouter>,
-    );
-    await user.click(screen.getByRole("button", { name: /^Pleiades Mechworks/ }));
-    for (const spec of PLEIADES_UNITS) {
-      await choose(user, spec);
-      const id = encodeURIComponent(pleiadesDesignId(spec));
-      if (spec.family === "aero") {
-        // A DropShip opens in AeroTech.
-        expect(screen.getByRole("link", { name: `${spec.name}: Open in AeroTech` }).getAttribute("href")).toBe(editorHref(pleiadesDesignId(spec)));
-        expect(screen.getByRole("link", { name: `${spec.name}: Record sheet` }).getAttribute("href")).toBe(sheetHref(pleiadesDesignId(spec)));
-        expect(screen.getByRole("link", { name: `${spec.name}: Alpha Strike card` }).getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
-        continue;
+describe("a unit's page", () => {
+  it("offers every model of the makers' chassis, each with its own links", () => {
+    for (const { group } of UNIT_ROWS.filter((row) => row.group.models.length > 1 && !row.group.models.every((unit) => unit.id.startsWith("solaris7")))) {
+      show(UnitPage, unitHref(group.models[0].id));
+      const choice = screen.getByRole("combobox", { name: `${group.chassis} ${choiceWord(group)}` });
+      expect(within(choice).getAllByRole("option").map((one) => one.getAttribute("value"))).toEqual(group.models.map((unit) => unit.id));
+      for (const unit of group.models) {
+        fireEvent.change(choice, { target: { value: unit.id } });
+        expect(screen.getByRole("link", { name: `${unit.name}: ${unit.mordel === undefined ? "Open" : "Import from Mordel"}` }).getAttribute("href")).toBe(unit.editor);
+        expect(screen.queryByRole("link", { name: `${unit.name}: Alpha Strike card` })?.getAttribute("href")).toBe(unit.card);
+        expect(screen.queryByRole("link", { name: `${unit.name}: Record sheet` })?.getAttribute("href")).toBe(unit.sheet);
       }
-      const kind = spec.family === "mech" ? "" : spec.family === "vehicle" ? "vehicle-" : "battlearmor-";
-      const query = spec.family === "mech" && spec.omni === true ? `id=${pleiadesChassisId(spec)}&c=${pleiadesConfigurationId(spec)}` : `id=${id}`;
-      const classic = screen.getByRole("link", { name: `${spec.name}: Open in Classic` });
-      expect(classic.getAttribute("href")).toBe(`/battletech/classic/${kind}editor?${query}`);
-      expect(screen.getByRole("link", { name: `${spec.name}: Record sheet` }).getAttribute("href")).toBe(`/battletech/classic/${kind}sheet?${query}`);
-      const card = screen.queryByRole("link", { name: `${spec.name}: Alpha Strike card` });
-      if (spec.family === "battlearmor") expect(card).toBeNull();
-      else expect(card?.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
+      cleanup();
     }
   }, 60_000);
 
   it("tells the fluff of every Pleiades post, with a link to the post", async () => {
-    const { posts: PLEIADES_FLUFF, items: PLEIADES_ITEM_FLUFF } = await loadDigest<PleiadesDigest>(PLEIADES_DIGEST);
-    expect(Object.keys(PLEIADES_FLUFF).sort()).toEqual(Object.keys(PLEIADES_BOOKS).sort());
+    const { posts, items } = await loadDigest<PleiadesDigest>(PLEIADES_DIGEST);
+    expect(Object.keys(posts).sort()).toEqual(Object.keys(PLEIADES_BOOKS).sort());
     const ids = PLEIADES_EQUIPMENT.flatMap((group) => group.items).map((item) => item.id);
-    for (const id of Object.keys(PLEIADES_ITEM_FLUFF)) expect(ids).toContain(id);
-    const user = userEvent.setup();
-    render(
-      <MemoryRouter>
-        <FanTroHomePage />
-      </MemoryRouter>,
-    );
-    await user.click(screen.getByRole("button", { name: /^Pleiades Mechworks/ }));
-    await screen.findByRole("region", { name: "Pilot Suit and Cockpit fluff" });
-    for (const spec of PLEIADES_UNITS) {
-      await choose(user, spec);
-      const fluff = PLEIADES_FLUFF[spec.book];
+    for (const id of Object.keys(items)) expect(ids).toContain(id);
+    for (const spec of [...PLEIADES_DESIGNS, ...PLEIADES_SUITS, ...PLEIADES_AERO]) {
+      await opened(UnitPage, unitHref(pleiadesDesignId(spec)));
+      const fluff = posts[spec.book];
       if (fluff === undefined) throw new Error(`${spec.name} has no fluff`);
-      // An OmniMech has one entry, named by its chassis.
-      const name = spec.family === "mech" && spec.omni === true ? spec.chassis : spec.name;
-      const block = screen.getByRole("region", { name: `${name} fluff` });
-      expect(block.querySelectorAll("p").length, spec.name).toBeGreaterThanOrEqual(fluff.text.length);
+      const row = UNIT_ROWS.find((one) => one.group.models.some((unit) => unit.id === pleiadesDesignId(spec)));
+      const name = spec.family === "mech" && spec.omni === true && row !== undefined ? entryName(row.group) : spec.name;
+      expect(screen.getByRole("region", { name: `${name} fluff` }).querySelectorAll("p").length, spec.name).toBeGreaterThanOrEqual(fluff.text.length);
       expect(screen.getByRole("link", { name: `${name}: Original post` }).getAttribute("href")).toBe(pleiadesPostUrl(fluff.post));
+      expect(screen.getByRole("region", { name: "Figures" })).toBeTruthy();
+      // No markdown is left on the page.
+      expect(document.body.textContent, spec.name).not.toMatch(/\]\(|\*\w|&amp;/);
+      cleanup();
     }
-    // No markdown is left on the page, and a post's own links and emphasis work.
-    const body = document.querySelector("#ft-tro-pleiades-body");
-    expect(body?.textContent).not.toMatch(/\]\(|\*\w|&amp;/);
-    // The Thagomizer 2 and the 2.5 share a post, so its text stands in both entries.
-    for (const link of screen.getAllByRole("link", { name: "Thagomizer 1" })) expect(link.getAttribute("href")).toContain("/1vk21rd/");
-    expect(screen.getByText("Drakehammer").tagName).toBe("EM");
-    expect(screen.getByRole("region", { name: "Pilot Suit and Cockpit fluff" })).toBeTruthy();
-    expect(screen.getByText(/^A field refit of LRM ammunition/)).toBeTruthy();
   }, 60_000);
 
-  it("links every team sample mode to its Classic record and its Alpha Strike card", async () => {
-    const user = userEvent.setup();
-    render(
-      <MemoryRouter>
-        <FanTroHomePage />
-      </MemoryRouter>,
-    );
-    await user.click(screen.getByRole("button", { name: /^Salvage Rights Archive Team/ }));
+  it("shows the team's units with their figures, and the rules of their class", () => {
+    const shown = new Set<string>();
     for (const spec of TEAM_SAMPLES) {
+      show(UnitPage, unitHref(spec.id));
       const unit = SALVAGE_RIGHTS_PUBLISHER.units.find((one) => one.id === spec.unitId);
       if (unit === undefined) throw new Error(`${spec.unitId} is missing`);
-      const count = TEAM_SAMPLES.filter((one) => one.unitId === spec.unitId).length;
-      const suffix = count > 1 ? ` (${spec.mode})` : "";
-      const id = encodeURIComponent(spec.id);
-      const classicRoute = spec.family === "mech" ? "/battletech/classic/editor" : spec.family === "vehicle" ? "/battletech/classic/vehicle-editor" : "/battletech/aerotech/editor";
-      const classic = screen.getByRole("link", { name: `${unit.name}: Open in Classic${suffix}` });
-      expect(classic.getAttribute("href")).toBe(`${classicRoute}?id=${id}`);
-      const card = screen.getByRole("link", { name: `${unit.name}: Alpha Strike card${suffix}` });
-      expect(card.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
-      const sheet = screen.queryByRole("link", { name: `${unit.name}: Record sheet${suffix}` });
-      const sheetRoute = spec.family === "mech" ? "/battletech/classic/sheet" : spec.family === "vehicle" ? "/battletech/classic/vehicle-sheet" : "/battletech/aerotech/sheet";
-      if (spec.recordSheet === true) expect(sheet?.getAttribute("href")).toBe(`${sheetRoute}?id=${id}`);
-      else expect(sheet).toBeNull();
+      shown.add(unit.id);
+      expect(screen.getByText(unit.summary)).toBeTruthy();
+      for (const field of unit.fields) expect(screen.getAllByText(field.value).length, `${unit.id} ${field.label}`).toBeGreaterThan(0);
+      expect(screen.getByRole("link", { name: /: fluff and rules$/ }).getAttribute("href")).toBe(ruleHref(unit.classId));
+      cleanup();
     }
+    expect([...shown].sort()).toEqual(SALVAGE_RIGHTS_PUBLISHER.units.map((unit) => unit.id).sort());
+  });
+
+  it("says so when nothing is at the address", () => {
+    show(UnitPage, unitHref("no-such-unit"));
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Not found");
+    expect(screen.getByRole("link", { name: "Fan units" }).getAttribute("href")).toBe(FAN_UNITS_PAGE);
+  });
+});
+
+describe("gear", () => {
+  it("lists the catalog rows at once and the Solaris7 pages when they are here", async () => {
+    show(GearPage);
+    expect(screen.getAllByRole("status").some((one) => one.textContent.startsWith(`${String(GEAR_ROWS.length)} items.`))).toBe(true);
+    await waitFor(() => {
+      expect(screen.getByText(new RegExp(`^${GEAR_COUNT.toLocaleString("en-US")} items\\.`))).toBeTruthy();
+    });
+  });
+
+  it("opens every catalog row on a page of its own", async () => {
+    for (const row of GEAR_ROWS) {
+      await opened(GearItemPage, row.to ?? "");
+      expect(screen.getByRole("heading", { level: 1 }).textContent, row.id).toBe(row.name);
+      expect(screen.getByRole("region", { name: "Where it came from" })).toBeTruthy();
+      cleanup();
+    }
+  }, 60_000);
+
+  it("tells the posts' own words, the Pilot Suit's too, and a Solaris7 page with its saved copy", async () => {
+    const { posts } = await loadDigest<PleiadesDigest>(PLEIADES_DIGEST);
+    await opened(GearItemPage, gearHref(PILOT_SUIT));
+    expect(screen.getByRole("region", { name: "Pilot Suit and Cockpit fluff" })).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Pilot Suit Interface: Original post" }).getAttribute("href")).toBe(pleiadesPostUrl(posts[PLEIADES_PILOT_SUIT]?.post ?? ""));
+    cleanup();
+    await opened(GearItemPage, gearHref("solaris7-page-272"));
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("'Lightning' PPC");
+    expect(screen.getByRole("link", { name: "Saved page" }).getAttribute("href")).toMatch(/^https:\/\/web\.archive\.org\//);
+    cleanup();
+    await opened(GearItemPage, gearHref("solaris7-page-999999"));
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Not found");
+  });
+});
+
+describe("rules, creators and the search", () => {
+  it("opens every set of rules, and gives each of the team's classes its fluff, its rules and its units", () => {
+    for (const row of RULE_ROWS) {
+      show(RulePage, row.to);
+      expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(row.name);
+      expect(screen.getAllByRole("heading", { level: 2 }).length, row.id).toBeGreaterThan(0);
+      const type = SALVAGE_RIGHTS_PUBLISHER.classes.find((one) => one.id === row.id);
+      for (const text of type === undefined ? [] : [type.summary, ...type.fluff, ...type.rules]) expect(screen.getAllByText(text).length).toBeGreaterThan(0);
+      for (const unit of SALVAGE_RIGHTS_PUBLISHER.units.filter((one) => one.classId === row.id)) {
+        const id = new URLSearchParams(screen.getByRole("link", { name: unit.name }).getAttribute("href")?.split("?")[1]).get("id");
+        expect(FAN_UNITS.some((one) => one.id === id), unit.name).toBe(true);
+      }
+      cleanup();
+    }
+  });
+
+  it("gives a maker their terms and their lists", () => {
+    show(CreatorPage, creatorHref("pleiades"));
+    expect(screen.getByText(/CC BY-NC 4\.0/)).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Units" }).getAttribute("href")).toBe(`${FAN_UNITS_PAGE}?maker=Pleiades%20Mechworks`);
+    expect(screen.getByRole("link", { name: "Gear" }).getAttribute("href")).toBe(`${GEAR_PAGE}?maker=Pleiades%20Mechworks`);
+    cleanup();
+    show(CreatorPage, `${CREATORS_PAGE}/creator?id=nobody`);
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Not found");
+  });
+
+  it("searches every list at once, and one of them when asked", () => {
+    show(SearchPage, "/?q=sampson");
+    const all = screen.getByRole("status").textContent;
+    fireEvent.change(screen.getByLabelText("Look in"), { target: { value: "Sites" } });
+    expect(screen.getByRole("status").textContent).toBe("1 result.");
+    expect(all).not.toBe("1 result.");
   });
 });
