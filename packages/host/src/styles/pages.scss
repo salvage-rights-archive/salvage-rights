@@ -4,6 +4,7 @@
 .sr-back {
   display: inline-flex;
   align-items: center;
+  gap: var(--sr-space-1);
   min-height: 44px;
   font-size: .95rem;
 }
@@ -62,7 +63,7 @@
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 2 / 1;
     object-fit: cover;
   }
 
@@ -178,7 +179,7 @@ form.sr-list__search {
   display: block;
   height: 100%;
   min-height: 44px;
-  padding: var(--sr-space-2);
+  padding: var(--sr-space-1) var(--sr-space-2);
   background: var(--sr-surface);
   border: var(--sr-border) solid var(--sr-line);
   border-radius: var(--sr-radius);
@@ -249,6 +250,10 @@ a.sr-row:hover {
   .sr-launch {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: var(--sr-space-3);
+
+    &__picture {
+      aspect-ratio: 16 / 9;
+    }
   }
 
   .sr-list__controls {

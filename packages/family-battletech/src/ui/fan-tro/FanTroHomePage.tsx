@@ -14,7 +14,7 @@ const TILES: readonly LauncherTile[] = [
   tile("units", FAN_UNITS_PAGE, "Units", "fan-units", UNIT_ROWS.length, "chassis"),
   tile("gear", GEAR_PAGE, "Gear", "fan-gear", GEAR_COUNT, "items"),
   tile("rules", RULES_PAGE, "Rules", "fan-rules", RULE_ROWS.length, "write-ups"),
-  tile("fiction", LIVE_FICTION_PAGE, "Fiction", "fan-fiction", FICTION_ROWS.length, "works, and Solaris7's stories"),
+  tile("fiction", LIVE_FICTION_PAGE, "Fiction", "fan-fiction", FICTION_ROWS.length, "works and more"),
   tile("sites", SITES_PAGE, "Recovered sites", "fan-sites", SITE_ROWS.length, "sites"),
   tile("solaris7", SOLARIS7_HOME, "Solaris7", "solaris7-bays", SOLARIS7_AUTHORS.length, "authors"),
   tile("creators", CREATORS_PAGE, "By creator", "fan-lore", CREATOR_ROWS.length, "makers"),

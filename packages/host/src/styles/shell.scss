@@ -455,6 +455,22 @@ h1:focus {
   }
 }
 
+// On a phone every page carries the footer's height: two links to a row and smaller print.
+@media (max-width: 47.99rem) {
+  .sr-footer {
+    padding: var(--sr-space-2);
+    font-size: .8rem;
+
+    .sr-community--links {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 var(--sr-space-2);
+      justify-items: center;
+      margin-top: 0;
+    }
+  }
+}
+
 .sr-settings {
   &__warning {
     padding: var(--sr-space-2) var(--sr-space-3);
