@@ -60,9 +60,9 @@ export type Cell =
   | { kind: "fixed"; name: string; armored?: boolean }
   | { kind: "engine" | "gyro"; armored?: boolean }
   | { kind: "structure" }
-  | { kind: "armor"; type?: string }
-  | { kind: "sink"; tech?: Tech }
-  | { kind: "item"; name: string; tech: Tech; rear?: boolean; pod?: boolean; armored?: boolean };
+  | { kind: "armor"; type?: string; tech?: Tech }
+  | { kind: "sink"; tech?: Tech; pod?: boolean }
+  | { kind: "item"; name: string; tech: Tech; rear?: boolean; turret?: boolean; pod?: boolean; armored?: boolean; size?: number };
 export type Slots = Record<BuilderLocation, (Cell | null)[]>;
 
 export interface BuilderMech {
@@ -90,12 +90,20 @@ export interface BuilderMech {
   sinkKind: "Single" | "Double" | "Compact" | "Laser";
   /** Patchwork armor: the kind each location wears, in MegaMek's words ("Reactive"); absent: one kind all over. */
   patchwork?: Partial<Record<BuilderLocation, string>>;
+  /** Whose kind each location of patchwork armor wears, when they differ. */
+  patchworkTech?: Partial<Record<BuilderLocation, Tech>>;
   points: Record<BuilderLocation, number>;
   rear: { LT: number; RT: number; CT: number };
   slots: Slots;
   /** Whose parts they are, when the file says so; else the slots they take tell. */
   partTech?: Partial<Record<"engine" | "structure" | "armor" | "sinks", Tech>>;
   overview?: string;
+  /** The other parts of the write-up. */
+  fluff?: Partial<Record<"capabilities" | "deployment" | "variants" | "notables", string>>;
+  /** Design quirks, by id (data/quirks.ts). */
+  quirks?: string[];
+  /** A full-head ejection system, which takes no slot. */
+  headEjection?: boolean;
   /** What the reader could not settle from the file, for the player. */
   notes: string[];
 }
@@ -152,7 +160,10 @@ export function builderMtf(mech: BuilderMech): string {
   const sinkTech = all.reduce<Tech>((found, c) => (c?.kind === "sink" ? (c.tech ?? found) : found), mech.partTech?.sinks ?? unitTech);
   const word = (tech: Tech) => (tech === "clan" ? "Clan" : "IS");
   /** A patchwork location's line gives its armor kind before its points. */
-  const patchOf = (loc: BuilderLocation): string => (mech.patchwork?.[loc] ? `${word(armorTech)} ${mech.patchwork[loc]}(${armorTech === "clan" ? "Clan" : "Inner Sphere"}):` : "");
+  const patchOf = (loc: BuilderLocation): string => {
+    const tech = mech.patchworkTech?.[loc] ?? armorTech;
+    return mech.patchwork?.[loc] ? `${word(tech)} ${mech.patchwork[loc]}(${tech === "clan" ? "Clan" : "Inner Sphere"}):` : "";
+  };
 
   const line = (cell: Cell | null): string => {
     if (cell === null) return "-Empty-";
@@ -167,14 +178,15 @@ export function builderMtf(mech: BuilderMech): string {
       case "structure":
         return `${word(structureTech)} ${mech.structure}`;
       case "armor":
-        return `${word(armorTech)} ${cell.type ?? mech.armor}`;
+        return `${word(cell.tech ?? armorTech)} ${cell.type ?? mech.armor}`;
       case "sink":
-        return tagged(mech.sinkKind === "Single" ? "Heat Sink" : `${mech.sinkKind} Heat Sink`, cell.tech ?? sinkTech);
+        return `${tagged(mech.sinkKind === "Single" ? "Heat Sink" : `${mech.sinkKind} Heat Sink`, cell.tech ?? sinkTech)}${cell.pod ? " (OMNIPOD)" : ""}`;
       default:
-        return `${tagged(cell.name, cell.tech)}${cell.rear ? " (R)" : ""}${cell.pod ? " (OMNIPOD)" : ""}${armored}`;
+        return `${tagged(cell.name, cell.tech)}${cell.size === undefined ? "" : `:SIZE:${String(cell.size)}`}${cell.rear ? " (R)" : ""}${cell.turret ? " (T)" : ""}${cell.pod ? " (OMNIPOD)" : ""}${armored}`;
     }
   };
 
+  const rating = mech.rating ?? mech.tons * mech.walk;
   const lines = [
     `chassis:${oneLine(mech.chassis) || "Unnamed"}`,
     `model:${oneLine(mech.model)}`,
@@ -184,11 +196,13 @@ export function builderMtf(mech: BuilderMech): string {
     ...(mech.year ? [`era:${String(mech.year)}`] : []),
     "",
     `mass:${String(mech.tons)}`,
-    `engine:${String(mech.rating ?? mech.tons * mech.walk)} ${mech.engine}${engineTech === "clan" ? " (Clan) Engine" : " Engine(IS)"}`,
+    `engine:${String(rating)} ${rating > 400 ? "Large " : ""}${mech.engine}${engineTech === "clan" ? " (Clan) Engine" : " Engine(IS)"}`,
     `structure:${mech.structure === "Standard" ? "Standard" : `${word(structureTech)} ${mech.structure}`}`,
     `myomer:${mech.myomer ?? "Standard"}`,
     ...(mech.gyro ? [`gyro:${mech.gyro} Gyro`] : []),
     ...(mech.cockpit ? [`cockpit:${mech.cockpit}`] : []),
+    ...(mech.headEjection ? ["ejection:Full-Head Ejection System"] : []),
+    ...(mech.quirks ?? []).map((id) => `quirk:${id}`),
     "",
     `heat sinks:${String(mech.heatSinks)} ${mech.sinkKind === "Double" ? `${word(sinkTech)} Double` : mech.sinkKind}`,
     `walk mp:${String(mech.walk)}`,
@@ -206,6 +220,6 @@ export function builderMtf(mech: BuilderMech): string {
     const cells = mech.slots[loc];
     lines.push(`${mech.quad ? quad : biped}:`, ...Array.from({ length: size }, (_, i) => line(cells[i] ?? null)), "");
   }
-  if (mech.overview) lines.push(`overview:${oneLine(mech.overview)}`);
+  for (const [key, text] of Object.entries({ overview: mech.overview, ...mech.fluff })) if (text) lines.push(`${key}:${oneLine(text)}`);
   return `${lines.join("\n")}\n`;
 }

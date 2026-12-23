@@ -15,7 +15,7 @@ import { fromHmv, readHmv } from "./hmv";
 import { builderMtf } from "./mech";
 import type { BuilderMech } from "./mech";
 import { MEK_BYTES, readMek } from "./mek";
-import { readSsw } from "./ssw";
+import { readSsw, sswLoadouts } from "./ssw";
 
 export type BuilderKind = "hmp" | "dbm" | "bmi" | "mek" | "ssw" | "hmv" | "hma" | "hmb" | "hml";
 /** For the file picker. */
@@ -67,16 +67,18 @@ export function readBuilder(kind: Exclude<BuilderKind, "hmv" | "hma" | "hmb" | "
 }
 
 const NOT_OURS = /^(.+) (?:is|are) not in our equipment table\.$/;
+/** The file's own slots leave the hand out already, so the importer took nothing out. */
+const HAND_NOTE = /^The .+ in the (?:Left|Right) Arm replaces the .*hand actuators?, so (?:it was|they were) left out\.$/;
 const ARMORED_NOTE = /^The unit's \.mtf file marks (.+) as armored, which Mordel's record does not say\.$/;
 /** The importer's notes in the player's words here: without the items the record did find in the edition's own list, and without mordel.net or an .mtf file the player never saw. */
 function reworded(notes: readonly string[], record: MechRecord): string[] {
   const found = new Set(record.mounts.filter((m) => m.equipmentId !== null).map((m) => m.name));
   return notes.flatMap((note) => {
-    if (MORDEL_NOTE.test(note) || UNKNOWN_NOTE.test(note)) return [];
+    if (MORDEL_NOTE.test(note) || UNKNOWN_NOTE.test(note) || HAND_NOTE.test(note)) return [];
     const unmatched = NOT_OURS.exec(note)?.[1]?.split(", ");
     const left = unmatched?.filter((name) => !found.has(name.replace(/^(?:IS|CL) /, "")));
     if (unmatched && left && left.length < unmatched.length) return left.length === 0 ? [] : [`${left.join(", ")} ${left.length === 1 ? "is" : "are"} not in our equipment table.`];
-    return [note.replace(ARMORED_NOTE, "The file has $1 as an armored component.").replace(/^Mordel does/, "The file does")];
+    return [note.replace(ARMORED_NOTE, "The file has $1 as an armored component.").replace(/^Mordel did/, "The file did").replace(/^Mordel does/, "The file does").replace(/^Mordel's /, "The file's ")];
   });
 }
 
@@ -109,17 +111,48 @@ const NO_MECH = {
   hml: "This is a Heavy Metal Lite file (.hml). It holds a ProtoMech, not a 'Mech. Nothing was imported.",
 };
 
+/** `omni`: the base and every configuration of an OmniMech's file that holds them all, for `importOmniSet` (rules/mordel.ts); `record` is then the first configuration. */
+export type BuilderImport = Exclude<MtfImport, { ok: true }> | (Extract<MtfImport, { ok: true }> & { omni?: { base: MechRecord; variants: MechRecord[] } });
+
+/** An OmniMech's .ssw file: its base and each of its configurations as a record of its own. */
+function sswOmni(text: string, count: number, catalog: Catalog, editionId: string, now: string, newId: () => string): BuilderImport {
+  const read = ([...Array(count).keys(), "base"] as (number | "base")[]).map((which) => {
+    const mech = readSsw(text, catalog, which);
+    return { mech, result: recordOf(mech, catalog, editionId, now, newId) };
+  });
+  const made = read.flatMap(({ mech, result }) => (result.ok ? [{ mech, result }] : []));
+  const base = made.at(-1);
+  const first = made[0];
+  const failed = read.find((r) => !r.result.ok)?.result;
+  if (!base || !first || (failed && !failed.ok)) return failed ?? { ok: false, message: DAMAGED };
+  // A note that not every configuration has says whose it is. The base's own "no pods" note says nothing here.
+  const said = new Map<string, string[]>();
+  for (const { mech, result } of made.slice(0, -1)) for (const note of new Set(result.notes.slice(1))) said.set(note, [...(said.get(note) ?? []), mech.model]);
+  const notes = [...said].map(([note, of]) => (of.length === count ? note : `${of.join(", ")}: ${note}`));
+  return { ...first.result, notes: [first.result.notes[0] ?? "", ...notes], omni: { base: base.result.record, variants: made.slice(0, -1).map((m) => m.result.record) } };
+}
+
 /** An old builder's file as a record, unsaved, with notes for the player; undefined when the file is not one. */
-export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string): MtfImport | undefined {
+export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string): BuilderImport | undefined {
   const kind = builderKind(data);
   if (!kind) return undefined;
   if (kind === "hmv" || kind === "hma" || kind === "hmb" || kind === "hml") return { ok: false, message: NO_MECH[kind] };
   let mech: BuilderMech;
   try {
+    if (kind === "ssw") {
+      const text = new TextDecoder("utf-8").decode(data);
+      const count = sswLoadouts(text).length;
+      if (count > 0) return sswOmni(text, count, catalog, editionId, now, newId);
+    }
     mech = readBuilder(kind, data, catalog);
   } catch {
     return { ok: false, message: DAMAGED };
   }
+  return recordOf(mech, catalog, editionId, now, newId);
+}
+
+/** A design read from a file, as a record. */
+function recordOf(mech: BuilderMech, catalog: Catalog, editionId: string, now: string, newId: () => string): MtfImport {
   if (!(mech.tons > 0) || mech.tons > 200 || mech.walk > 40) return { ok: false, message: DAMAGED };
   const result = fromMtf(builderMtf(mech), catalog, editionId, now, newId);
   if (!result.ok) return { ok: false, message: `We read the file but could not build the 'Mech from it. ${result.message}` };

@@ -987,7 +987,7 @@ const mountKey = (m: Mount) => `${m.name}|${m.techBase}|${m.location ?? ""}`;
 
 /**
  * One chassis from a base and its variants, each already converted by `fromMordel`. The base's equipment is the fixed list. A variant's
- * pods are its equipment minus the base's, matched one for one on name, tech base and location (the slot is not compared: the importer
+ * pods are its equipment minus the base's, matched one for one on name, tech base and location (the slot only settles which of several like items is meant: the importer
  * places each unit's items itself, so two units' slots need not agree). A variant that lacks an item the base has, or whose chassis parts
  * differ from the base's, is reported in the notes and still imported. The first variant named Prime (else the first) is the Primary.
  */
@@ -1002,9 +1002,18 @@ export function importOmniSet(base: MechRecord, variants: MechRecord[], newId: (
     for (const m of baseMounts.filter((x) => x.part === undefined)) remaining.set(mountKey(m), [...(remaining.get(mountKey(m)) ?? []), m]);
     const asBase = new Map<string, string>();
     const pods: Mount[] = [];
+    // An item in the very slot of one of the base's is that one, before any other of its kind in the location.
+    const inPlace = new Map<string, Mount>();
+    for (const m of variant.mounts) {
+      if (m.part !== undefined || m.slot === null) continue;
+      const same = remaining.get(mountKey(m));
+      const at = same?.findIndex((b) => b.slot === m.slot) ?? -1;
+      const [found] = at >= 0 ? (same?.splice(at, 1) ?? []) : [];
+      if (found) inPlace.set(m.id, found);
+    }
     for (const m of variant.mounts) {
       if (m.part !== undefined) continue;
-      const match = remaining.get(mountKey(m))?.shift();
+      const match = inPlace.get(m.id) ?? remaining.get(mountKey(m))?.shift();
       if (match) asBase.set(m.id, match.id);
       else pods.push(structuredClone(m));
     }

@@ -190,6 +190,15 @@ ${(["LT", "RT", "LA", "RA"] as const).flatMap((loc) => WALKER[loc].flatMap((word
   <fluff><overview>:tab:A test of the old yards.:br:</overview></fluff>
 </mech>
 `;
+/** The same 'Mech as an OmniMech: its base, with a CASE of its own, and the configurations Prime (a flamer) and A (a small laser, and the base's CASE named again). */
+export const SSW_OMNI = SSW.replace('omnimech="FALSE"', 'omnimech="TRUE"')
+  .replace("  </baseloadout>", `    <equipment><name>CASE</name><location index="10">LT</location></equipment>\n  </baseloadout>`)
+  .replace(
+    "<fluff>",
+    `<loadout name="Prime"><loadout_year>3050</loadout_year><equipment><name>(IS) Flamer</name><location index="6">RA</location></equipment></loadout>
+  <loadout name="A"><equipment><name>(IS) Small Laser</name><location index="6">RA</location></equipment><equipment><name>CASE</name><location index="10">LT</location></equipment></loadout>
+  <fluff>`,
+  );
 export const sswFile = (text = SSW): Uint8Array<ArrayBuffer> => new TextEncoder().encode(text) as Uint8Array<ArrayBuffer>;
 
 /** What a test changes in the made-up vehicle below. */

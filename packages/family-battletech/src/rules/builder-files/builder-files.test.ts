@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import { layout, weights } from "../mech";
-import { bmiFile, dbmFile, hmpFile, mekFile, SSW, sswFile } from "./fixtures";
+import { importOmniSet } from "../mordel";
+import { bmiFile, dbmFile, hmpFile, mekFile, SSW, SSW_OMNI, sswFile } from "./fixtures";
 import type { DbmOptions, HmpOptions } from "./fixtures";
 import { builderKind, fromBuilderFile } from "./index";
 
@@ -54,12 +55,50 @@ describe("The files of the old 'Mech builders", () => {
     expect(notes.some((n) => n.includes("configurations"))).toBe(false);
   });
 
-  it("takes the first of an .ssw file's configurations", () => {
-    const loadout = (name: string, item: string) => `<loadout name="${name}"><equipment><name>${item}</name><location index="6">RA</location></equipment></loadout>`;
-    const omni = SSW.replace('omnimech="FALSE"', 'omnimech="TRUE"').replace("<fluff>", `${loadout("Prime", "(IS) Flamer")}${loadout("A", "(IS) Small Laser")}<fluff>`);
-    const { record, fixedIds, notes } = opened(sswFile(omni));
-    expect(record.mounts.filter((m) => !(fixedIds ?? []).includes(m.id)).map((m) => m.name)).toEqual(["Flamer"]);
-    expect(notes.join(" ")).toContain("We read the first, Prime; A is not read.");
+  it("reads the base and every configuration of an .ssw file's OmniMech", () => {
+    const result = opened(sswFile(SSW_OMNI));
+    if (!result.omni) throw new Error("no configurations");
+    const { chassis, notes } = importOmniSet(result.omni.base, result.omni.variants, () => `id-${String(++id)}`);
+    expect(chassis.name.chassis).toBe("Test Walker");
+    expect(chassis.configurations.map((c) => [c.code, c.year, c.mounts.map((m) => m.name)])).toEqual([
+      ["TW-1 Prime", 3050, ["Flamer"]],
+      ["TW-1 A", 3025, ["Small Laser"]],
+    ]);
+    // The CASE a configuration names again in the base's slot is the base's one.
+    expect(chassis.base.mounts.filter((m) => m.name === "CASE")).toHaveLength(1);
+    expect(result.notes.join(" ")).not.toContain("does not fit");
+    expect(notes.filter((n) => !n.startsWith("Mordel leaves out"))).toEqual([]);
+  });
+
+  it("tells an OmniMech's pod from the base's like item by the slot, whatever their order", () => {
+    const sink = (index: number) => `<equipment><name>(IS) Medium Laser</name><location index="${String(index)}">RT</location></equipment>`;
+    const omni = SSW_OMNI.replace("  </baseloadout>", `${sink(9)}</baseloadout>`).replace("(IS) Flamer</name><location index=\"6\">RA", "(IS) Medium Laser</name><location index=\"4\">RT");
+    const result = opened(sswFile(omni));
+    if (!result.omni) throw new Error("no configurations");
+    const { chassis } = importOmniSet(result.omni.base, result.omni.variants, () => `id-${String(++id)}`);
+    expect(chassis.configurations[0]?.mounts.map((m) => [m.name, m.location, m.slot])).toEqual([["Medium Laser", "RT", 4]]);
+  });
+
+  it("reads what else an .ssw file says of a 'Mech: its parts, turrets, armored slots, quirks and write-up", () => {
+    const put = (name: string, loc: string, index: number) => `<equipment><name>${name}</name><location index="${String(index)}">${loc}</location></equipment>`;
+    const text = SSW.replace('tons="20"', 'tons="90"')
+      .replace('<engine rating="100"', '<engine rating="450"')
+      .replace('commandconsole="FALSE"', 'commandconsole="TRUE" fhes="FALSE"')
+      .replace('solaris7id="0"', 'solaris7id="0" sswimage../Images/No_Image.png"')
+      .replace(">Single Heat Sink<", ">Double Heat Sink<")
+      .replace(/<location index="\d+">\w+<\/location>(?=.*<\/heatsinks>)/g, "")
+      .replace("  </baseloadout>", `${put("(CL) 'Mech Mortar/8", "RT", 5)}<turret type="head" index="10"/><armored_locations><location index="2">HD</location></armored_locations></baseloadout>`)
+      .replace("<fluff>", "<fluff><quirks><quirk><name>Command BattleMech</name></quirk></quirks><capabilities>Fast & loud.</capabilities>");
+    const { record, notes } = opened(sswFile(text));
+    expect(record.chassis.engine).toMatchObject({ type: "large", rating: 450 });
+    const at = (name: string) => record.mounts.filter((m) => m.name.startsWith(name)).map((m) => [m.location, m.slot]);
+    expect(at("'Mech Mortar/8")).toEqual([["RT", 5]]);
+    expect(at("BattleMech Turret (Head)")).toEqual([["CT", 10]]);
+    expect(at("Cockpit Command Console")).toEqual([["HD", 3]]);
+    expect(at("Armored Component (Cockpit)")).toHaveLength(1);
+    expect(record.quirks?.map((q) => (typeof q === "string" ? q : q.id))).toEqual(["command_mech"]);
+    expect(JSON.stringify(record.notes)).toContain("Fast & loud.");
+    expect(notes.join(" ")).not.toMatch(/not in our equipment table|does not fit/);
   });
 
   it("says what a vehicle or aerospace file is, and a cut file is damaged", () => {

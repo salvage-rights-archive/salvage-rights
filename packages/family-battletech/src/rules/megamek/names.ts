@@ -13,7 +13,7 @@ export function spellings(raw: string): { names: string[]; tech?: "inner-sphere"
   // A size MegaMek writes after the name (":SIZE:1.0") and a "(Clan)" tag inside an ammunition name are not part of the name.
   const tagged = /\s*\(Clan\)/i.test(raw);
   const line = raw.replace(/:SIZE:[\d.]+/i, "").replace(/\s*\(Clan\)/i, "").trim();
-  const prefixed = /^(IS|CL|Clan)\s*(?=[A-Z0-9(])(.+)$/.exec(line);
+  const prefixed = /^(IS|CL|Clan)\s*(?=[A-Z0-9('])(.+)$/.exec(line);
   const tech = prefixed ? ((prefixed[1] ?? "").toLowerCase() === "is" ? ("inner-sphere" as const) : ("clan" as const)) : tagged ? ("clan" as const) : undefined;
   const rest = prefixed ? (prefixed[2] ?? line) : line;
   const spaced = rest.replace(/([a-z0-9])([A-Z])/g, "$1 $2").replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2");

@@ -563,19 +563,22 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   // The wing's +3 heat modifier is our reading: the p. 194 BV entry names only the jump distance, and the heat bonus is on p. 107 (p. 106: it applies whether or not the unit can jump).
   const capacity = sinks + coolant + (partialWing ? PARTIAL_WING_BV.heat : 0) + items.reduce((sum, i) => sum + (own(HEAT_EFFICIENCY_BONUS, i.row.id) ?? 0), 0);
   // The wing's bonus MP makes no jump heat (TO:AUE p. 106). Prototype improved jets make 2 heat a hex, at least 6 (IO:AE p. 97).
+  const hotEngine = BV_METHOD.hotEngines.types.includes(chassis.engine.type) ? BV_METHOD.hotEngines : undefined;
   const jumpHeat =
     jumpBase === 0
       ? 0
       : prototypeJets
         ? Math.max(PROTOTYPE_IMPROVED_JUMP_JET.minimumHeat, jumpBase * PROTOTYPE_IMPROVED_JUMP_JET.heatPerMP)
-        : Math.max(BV_METHOD.jumpHeatMinimum, improvedJets ? Math.ceil(jumpBase / 2) : jumpBase);
+        : hotEngine && !improvedJets
+          ? Math.max(hotEngine.jumpMinimum, jumpBase * hotEngine.jumpFactor)
+          : Math.max(BV_METHOD.jumpHeatMinimum, improvedJets && !hotEngine ? Math.ceil(jumpBase / 2) : jumpBase);
   const airMechHeat = standardLam ? Math.round(flank / 3) : 0; // one heat per 3 MP, IO:AE p. 102
   // RISC super-cooled myomer: no movement heat for a unit with no jump jets or UMU (IO:AE p. 185).
   const cool = BV_RULE_ITEMS.superCooledMyomer;
   const noMovementHeat = (chassis.myomer === cool.myomer || has(cool.ids)) && jumpMP === 0 && !has(cool.umuIds);
   // An IndustrialMech with an internal combustion engine makes no heat by moving (v4.1, Determine Movement Heat Value).
   const industrialNoHeat = INDUSTRIAL_BV.noMovementHeatEngines.includes(chassis.engine.type);
-  const movementHeat = industrialNoHeat ? 0 : (noMovementHeat ? 0 : Math.max(BV_METHOD.runningHeat, jumpHeat, airMechHeat)) + (stealth ? BV_METHOD.stealthHeat : 0) + [...signature.longRangeIds, ...signature.voidIds].reduce((sum, id) => sum + (has([id]) ? (own(signature.heat, id) ?? 0) : 0), 0) + (blueSaviour ? saviour.heat : 0);
+  const movementHeat = industrialNoHeat ? 0 : (noMovementHeat ? 0 : Math.max(hotEngine?.running ?? BV_METHOD.runningHeat, jumpHeat, airMechHeat)) + (stealth ? BV_METHOD.stealthHeat : 0) + [...signature.longRangeIds, ...signature.voidIds].reduce((sum, id) => sum + (has([id]) ? (own(signature.heat, id) ?? 0) : 0), 0) + (blueSaviour ? saviour.heat : 0);
   const radical = has([RADICAL_HEAT_SINK.id]) ? totalHeatSinks(chassis.heatSinks) * RADICAL_HEAT_SINK.perSink : 0;
   const heatEfficiency = (isLam ? BV_METHOD.lamHeatEfficiency : BV_METHOD.baseHeatEfficiency) + capacity + radical - movementHeat;
 

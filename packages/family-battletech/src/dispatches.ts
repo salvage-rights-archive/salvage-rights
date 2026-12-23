@@ -7,6 +7,18 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "patched",
+    title: "XXL engines and Battle Value",
+    text: "A 'Mech with an XXL engine makes 6 heat running, and twice the usual heat jumping. Our Battle Value counted the heat of a normal engine, so many of these 'Mechs came out too high. They now count the engine's own heat, as Tactical Operations: Advanced Units and Equipment has it.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "news",
+    title: "Solaris Skunk Werks files, OmniMechs and all",
+    text: "The file import on the Classic BattleTech home page now reads the whole of a Solaris Skunk Werks file (.ssw): quads, patchwork armor, turrets, armored components, quirks, the write-up and nearly every item the program knows. An OmniMech comes in as one entry with its base and every configuration. We checked the reader on 3,358 of the program's own files, and all of them open.",
+  },
+  {
+    date: "2026-12-23",
     kind: "news",
     title: "The Drawing Board read properly, and Heavy Metal Lite's ProtoMechs",
     text: "Files of The Drawing Board (.dbm) now come in with their engine, gyro, cockpit, armor, structure, heat sink and targeting types, and with over 400 of the program's items, where before we knew only the common ones. We checked the reader on 2,362 designs saved from the old web. ProtoMechs of Heavy Metal Lite (.hml) open too: choose ProtoMechs on the Classic BattleTech home page and use the file import there.",

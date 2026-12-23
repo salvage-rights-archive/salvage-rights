@@ -505,6 +505,13 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
     for (const [label, mounts, patch, heat] of cases) expect(battleValue(biped(mounts, patch), catalog).offensive.movementHeat, label).toBe(heat);
   });
 
+  it("counts the extra heat an XXL engine makes moving: 6 running, twice a jump's and at least 6, which improved jump jets cancel (TO:AUE, XXL Fusion Engine)", () => {
+    const heat = (mounts: Mount[], type = "xxl") => battleValue(biped(mounts, { chassis: { ...bipedRecord().chassis, engine: { type, rating: 200 } } }), catalog).offensive.movementHeat;
+    expect([heat([]), heat([], "xxl-clan"), heat([], "xl"), heat([], "large-xxl")]).toEqual([6, 6, 2, 6]);
+    expect([heat(many(2, "jump-jet-is", "LL")), heat(many(4, "jump-jet-is", "LL")), heat(many(4, "jump-jet-is", "LL"), "xl")]).toEqual([6, 8, 4]);
+    expect(heat(many(7, "improved-jump-jet-is", "LL"))).toBe(7);
+  });
+
   it("a RISC laser pulse module makes its laser worth 15 percent more, and the heat sink override kit the whole BV 1 percent", () => {
     const laser = m("medium-laser-is", "RA");
     const module = battleValue(biped([laser, m("risc-laser-pulse-module-is", "RA", { linkedTo: laser.id })]), catalog);

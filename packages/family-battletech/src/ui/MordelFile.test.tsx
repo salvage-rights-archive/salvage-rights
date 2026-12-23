@@ -5,7 +5,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BLK, CRAWLER, STRIDER, TANK_BLK } from "../rules/mordel-files.fixtures";
-import { hmvFile, mekFile } from "../rules/builder-files/fixtures";
+import { hmvFile, mekFile, SSW_OMNI, sswFile } from "../rules/builder-files/fixtures";
 import { openVehicleStorage } from "./vehicle/storage";
 import EditorPage from "./EditorPage";
 import HomePage from "./HomePage";
@@ -70,6 +70,17 @@ describe("Importing a Mordel file on the Classic home", () => {
     expect(await screen.findByRole("heading", { level: 1, name: "Test Walker TW-1" })).toBeTruthy();
     expect(screen.getByText(/We read this from a file of the \.mek 'Mech builder/)).toBeTruthy();
     expect(screen.queryByText(/on mordel\.net/)).toBeNull();
+  });
+
+  it("saves an OmniMech's .ssw file as one chassis with every configuration", async () => {
+    const user = userEvent.setup();
+    renderClassic();
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([sswFile(SSW_OMNI)], "Walker.ssw"));
+    await waitFor(async () => {
+      const saved = await (await openFamilyStorage()).list();
+      expect(saved.map((s) => s.chassis?.configurations.map((v) => v.code))).toEqual([["TW-1 Prime", "TW-1 A"]]);
+    });
+    expect(screen.queryByText(/Mordel leaves out/)).toBeNull();
   });
 
   it("saves an old vehicle builder's file (.hmv) and opens it in the vehicle editor", async () => {

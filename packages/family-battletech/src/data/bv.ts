@@ -47,6 +47,8 @@ export const BV_METHOD: Sourced & {
   lamHeatEfficiency: number;
   runningHeat: number;
   jumpHeatMinimum: number;
+  /** An extra-extralight engine, large or not, runs at 6 heat and doubles a jump's heat, at least 6; improved jump jets cancel the doubling. */
+  hotEngines: { types: string[]; running: number; jumpFactor: number; jumpMinimum: number };
   stealthHeat: number;
   stealthTargetModifier: number;
   tsmWalkBonus: number;
@@ -73,6 +75,8 @@ export const BV_METHOD: Sourced & {
   lamHeatEfficiency: 9, // Interstellar Operations: Alternate Eras p. 186
   runningHeat: 2, // Total Warfare p. 53
   jumpHeatMinimum: 3, // Total Warfare p. 53
+  // TO:AUE, XXL Fusion Engine, Game Rules. The movement heat of a Battle Value is what the 'Mech makes moving "in the most heat-intensive manner possible" (TechManual p. 303).
+  hotEngines: { types: ["xxl", "xxl-clan", "large-xxl", "large-xxl-clan"], running: 6, jumpFactor: 2, jumpMinimum: 6 },
   stealthHeat: 10,
   stealthTargetModifier: 2, // the long-range modifier (Total Warfare p. 142: +1 medium, +2 long); the book's "maximum effect"
   // "The maximum MP it can legally generate": TSM's +2 Walking MP comes at 9 heat (Total Warfare p. 143), where the heat scale

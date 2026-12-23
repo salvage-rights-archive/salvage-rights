@@ -19,13 +19,14 @@ import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { mtfBlocked, toMtf } from "../rules/megamek/mtf-write";
 import { AERO_BUILDER_EXTENSIONS, BUILDER_EXTENSIONS, PROTO_BUILDER_EXTENSIONS, VEHICLE_BUILDER_EXTENSIONS, builderKind, fromBuilderFile, fromVehicleBuilderFile } from "../rules/builder-files";
+import type { BuilderImport } from "../rules/builder-files";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
 import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition, importEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
 import { DEFAULT_LEVEL } from "../rules/levels";
 import { fromBlk } from "../rules/vehicle/blk";
 import { vehicleChassisImportLacks, vehicleImportLacks } from "../rules/vehicle/copy";
 import { importVehicleOmniSingle } from "../rules/vehicle/mordel";
-import { importOmniSingle } from "../rules/mordel";
+import { importOmniSet, importOmniSingle } from "../rules/mordel";
 import type { Lack } from "../rules/copy-edition";
 import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
 import { duplicateChassis } from "../rules/omni-core";
@@ -793,12 +794,16 @@ function ClassicHome({ type }: { type: ClassicType }) {
         } else {
           const catalog = await loadCatalog();
           const now = new Date().toISOString();
-          const result = (builder ? fromBuilderFile(bytes, catalog, edition, now, () => crypto.randomUUID()) : undefined) ?? fromMtf(text, catalog, edition, now, () => crypto.randomUUID());
+          const result: BuilderImport = (builder ? fromBuilderFile(bytes, catalog, edition, now, () => crypto.randomUUID()) : undefined) ?? fromMtf(text, catalog, edition, now, () => crypto.randomUUID());
           if (!result.ok) message = result.message;
-          else if (result.fixedIds !== undefined) {
+          else if (result.fixedIds !== undefined || result.omni) {
             // An OmniMech file that marks its pods comes in as a chassis: the base and the file's configuration, saved and opened in the editor.
             // The store is opened here if the page has not opened it yet, so a file chosen at once is not read as a plain 'Mech.
-            const omni = importOmniSingle(result.record, catalog, () => crypto.randomUUID(), builder ? "We read one configuration." : "A unit file holds one configuration.", result.fixedIds);
+            // A builder's file that holds the base and every configuration gives them all; its arms are the file's own, so the note on Mordel's says nothing here.
+            const set = result.omni ? importOmniSet(result.omni.base, result.omni.variants, () => crypto.randomUUID()) : undefined;
+            const omni = set
+              ? { ...set, notes: set.notes.filter((note) => !note.startsWith("Mordel leaves out")) }
+              : importOmniSingle(result.record, catalog, () => crypto.randomUUID(), builder ? "We read one configuration." : "A unit file holds one configuration.", result.fixedIds);
             const chassis = fitToEdition(omni.chassis);
             try {
               await (storage ?? (await openFamilyStorage())).saveOmni(chassis);
@@ -1473,7 +1478,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
             {type === "mech"
-              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), .bmi, .bmc or .mek. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
+              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), .bmi, .bmc or .mek. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration a .ssw file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
               : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the .hmv file of the old Heavy Metal Vehicle builder" : type === "aero" ? ", or the .hma file of the old Heavy Metal Aero builder" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
           </p>
         </div>
