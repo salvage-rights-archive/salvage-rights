@@ -1,4 +1,5 @@
 import "fake-indexeddb/auto";
+import { jbtSave } from "../rules/builder-files/fixtures";
 import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
@@ -550,6 +551,18 @@ describe("Classic BattleTech home", () => {
       await waitFor(() => {
         expect(screen.getByRole("status").textContent).toBe(`'Mech imported. ${LACK}`);
       });
+    });
+
+    it("a file of Jeff's BattleTech Tools, every design in it", async () => {
+      await upload([jbtSave(), { ...jbtSave(), model: "TW-2", jumpSpeed: 5 }, { ...jbtSave(), model: "TW-3", tonnage: 0 }]);
+      await waitFor(() => {
+        const said = screen.getByRole("status").textContent;
+        expect(said).toContain("2 designs imported from Jeff's BattleTech Tools. Its files give no year, so set each design's year in the editor.");
+        expect(said).toContain("Test Walker TW-2: The file gives the design a Jumping MP of 5 but places no jump jets.");
+        expect(said).toContain("Test Walker TW-3: Not imported.");
+        expect(said).not.toContain("TW-1");
+      });
+      expect(await (await openFamilyStorage()).list()).toHaveLength(2);
     });
 
     it("an OmniMech file, each lack once", async () => {

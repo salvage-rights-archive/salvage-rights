@@ -663,8 +663,36 @@ function ClassicHome({ type }: { type: ClassicType }) {
         message = wrong;
         setOfferGothic(true);
       }
-      if (!message && kindOf !== "library" && chosen.size > MAX_IMPORT_BYTES) message = "That file is too large to be a 'Mech file.";
-      if (!message && kindOf === "library") {
+      // Jeff's BattleTech Tools writes a list of designs, without a kind of its own.
+      const jbt = !message && kindOf === undefined && typeof parsed === "object" ? await import("../rules/builder-files/jbt-file") : undefined;
+      const others = jbt?.jbtMechs(parsed);
+      if (!message && kindOf !== "library" && !others && chosen.size > MAX_IMPORT_BYTES) message = "That file is too large to be a 'Mech file.";
+      if (!message && jbt && others) {
+        const said: string[] = [];
+        let count = 0;
+        const done = await attempt(STORAGE_WRITE_FAILED, async () => {
+          const catalog = await loadCatalog();
+          for (const save of others) {
+            const design = jbt.fromJbt(save, catalog, edition, new Date().toISOString(), () => crypto.randomUUID());
+            const notes = [...design.notes];
+            if ("failed" in design) notes.push(`Not imported. ${design.failed}`);
+            else {
+              count += 1;
+              if ("chassis" in design) {
+                const chassis = fitToEdition(design.chassis);
+                await storage.saveOmni(chassis);
+                notes.unshift(...lackNotes(chassis.editionId, omniImportLacks(chassis, catalog)));
+              } else {
+                const record = fitToEdition(withLevel(design.record, catalog));
+                await storage.save(record);
+                notes.unshift(...lackNotes(record.editionId, importLacks(record, catalog)));
+              }
+            }
+            if (notes.length > 0) said.push(`${design.name}: ${notes.join(" ")}`);
+          }
+        });
+        if (done && (await reload(storage))) say(withLacks(`${plural(count, "design")} imported from Jeff's BattleTech Tools. Its files give no year, so set each design's year in the editor.`, said));
+      } else if (!message && kindOf === "library") {
         const library = fromLibraryFile(parsed);
         if (!library.ok) message = library.message;
         else {
@@ -1498,7 +1526,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
               }}
             />
             <p id="bt-file-hint" className="bt-hint">
-              One 'Mech or OmniMech, or the file Export all makes. Designs whose id you already have are added as new ones.
+              One 'Mech or OmniMech, the file Export all makes, or a file of 'Mechs from Jeff's BattleTech Tools (.json). Designs whose id you already have are added as new ones.
             </p>
           </div>
         )}

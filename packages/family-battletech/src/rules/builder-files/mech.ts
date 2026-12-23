@@ -76,6 +76,12 @@ export interface BuilderMech {
   year?: number;
   tech: Tech | "mixed";
   quad: boolean;
+  /** A body that is neither two- nor four-legged, in MegaMek's word for it; a QuadVee is `quad` too. */
+  body?: "Tripod" | "LAM" | "QuadVee";
+  lam?: "Standard" | "Bimodal";
+  motive?: "Track" | "Wheel";
+  /** A tripod's third leg. */
+  center?: { points: number; slots: (Cell | null)[] };
   omni: boolean;
   /** The engine's kind in MegaMek's words ("Fusion", "XL", "Light"); its rating is tons times walk unless the file gives one. */
   engine: string;
@@ -191,12 +197,14 @@ export function builderMtf(mech: BuilderMech): string {
     `chassis:${oneLine(mech.chassis) || "Unnamed"}`,
     `model:${oneLine(mech.model)}`,
     "",
-    `Config:${mech.quad ? "Quad" : "Biped"}${mech.omni ? " OmniMek" : ""}`,
+    `Config:${mech.body ?? (mech.quad ? "Quad" : "Biped")}${mech.omni ? " OmniMek" : ""}`,
     `techbase:${mech.tech === "mixed" ? `Mixed (${structureTech === "clan" ? "Clan" : "IS"} Chassis)` : mech.tech === "clan" ? "Clan" : "Inner Sphere"}`,
     ...(mech.year ? [`era:${String(mech.year)}`] : []),
     "",
     `mass:${String(mech.tons)}`,
     `engine:${String(rating)} ${rating > 400 ? "Large " : ""}${mech.engine}${engineTech === "clan" ? " (Clan) Engine" : " Engine(IS)"}`,
+    ...(mech.lam ? [`lam:${mech.lam}`] : []),
+    ...(mech.motive ? [`motive:${mech.motive}`] : []),
     `structure:${mech.structure === "Standard" ? "Standard" : `${word(structureTech)} ${mech.structure}`}`,
     `myomer:${mech.myomer ?? "Standard"}`,
     ...(mech.gyro ? [`gyro:${mech.gyro} Gyro`] : []),
@@ -210,6 +218,7 @@ export function builderMtf(mech: BuilderMech): string {
     "",
     mech.patchwork ? "armor:Patchwork" : `armor:${mech.armor}(${armorTech === "clan" ? "Clan" : "Inner Sphere"})`,
     ...HEADERS.map(([loc]) => `${(mech.quad ? QUAD_ARMOR[loc] : undefined) ?? loc} armor:${patchOf(loc)}${String(mech.points[loc])}`),
+    ...(mech.center ? [`CL armor:${String(mech.center.points)}`] : []),
     `RTL armor:${String(mech.rear.LT)}`,
     `RTR armor:${String(mech.rear.RT)}`,
     `RTC armor:${String(mech.rear.CT)}`,
@@ -220,6 +229,7 @@ export function builderMtf(mech: BuilderMech): string {
     const cells = mech.slots[loc];
     lines.push(`${mech.quad ? quad : biped}:`, ...Array.from({ length: size }, (_, i) => line(cells[i] ?? null)), "");
   }
+  if (mech.center) lines.push("Center Leg:", ...Array.from({ length: SIZE.LL }, (_, i) => line(mech.center?.slots[i] ?? null)), "");
   for (const [key, text] of Object.entries({ overview: mech.overview, ...mech.fluff })) if (text) lines.push(`${key}:${oneLine(text)}`);
   return `${lines.join("\n")}\n`;
 }

@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "added",
+    title: "'Mechs from Jeff's BattleTech Tools",
+    text: "The Classic home's Import a file now takes the .json files of Jeff's BattleTech Tools: the download of all your 'Mechs, a favorite group, or the settings backup. Every design in it is saved to your library with its slots, armor, quirks and write-up. We checked the reader on hundreds of record sheets saved by the program itself, in HeySporky's public version and in a later test version, whose OmniMechs come with every configuration. The files name an era but no year, so set the year in the editor. A part we do not know keeps its name, and the import says so.",
+  },
+  {
+    date: "2026-12-23",
     kind: "news",
     title: "813 Solaris7 designs are now on Mordel",
     text: "We put 813 designs of the old Solaris7 armories on mordel.net, 89 OmniMechs and OmniVehicles with all their configurations among them. All are public, and each names its designer and links the page it came from. We read every one back from Mordel and compared it with our build. In the Fan TRO they keep their places: Import from Mordel opens a design here with your own Mordel key, and Mordel page shows its sheet and card there. Old links to them lead to the import. Designs with parts that Mordel does not have stay in the app as before.",

@@ -294,3 +294,46 @@ export function hmlFile(o: { weapons?: [code: number, shots: number][] } = {}): 
   for (const text of ["Fast and small.", "None", "", "", "", "", "Made up for a test."]) out.text(text);
   return out.data;
 }
+
+interface JbtPart {
+  tag: string;
+  loc: string;
+  slot: number;
+  rear?: boolean;
+  crits?: number;
+  weight?: number;
+}
+
+/** The Test Walker as Jeff's BattleTech Tools saves it, with other parts or of the other side when asked. */
+export function jbtSave(o: { tech?: "is" | "clan"; parts?: JbtPart[] } = {}): Record<string, unknown> {
+  const parts: JbtPart[] = o.parts ?? [
+    { tag: "medium-laser", loc: "la", slot: 4 },
+    { tag: "medium-laser", loc: "ra", slot: 4 },
+    { tag: "medium-laser", loc: "rt", slot: 2 },
+    { tag: "medium-laser", loc: "lt", slot: 3, rear: true },
+    { tag: "lrm-5", loc: "lt", slot: 1 },
+    { tag: "ammo-lrm-5", loc: "lt", slot: 2 },
+  ];
+  const sinks: JbtPart[] = [3, 4, 5, 6, 7, 8].map((slot) => ({ tag: "heat-sink", loc: "rt", slot }));
+  return {
+    name: "Test Walker",
+    model: "TW-1",
+    tech: o.tech ?? "is",
+    tonnage: 20,
+    walkSpeed: 5,
+    jumpSpeed: 0,
+    mechType: "biped",
+    omnimech: false,
+    additionalHeatSinks: 0,
+    heat_sink_type: "single",
+    armor_type: "standard",
+    is_type: "standard",
+    engineType: "standard",
+    gyro: "standard",
+    era: "star-league",
+    features: [],
+    armor_allocation: { head: 9, centerTorso: 8, centerTorsoRear: 3, leftTorso: 7, leftTorsoRear: 2, rightTorso: 7, rightTorsoRear: 2, leftArm: 5, rightArm: 5, leftLeg: 8, rightLeg: 8 },
+    allocation: [...parts, ...sinks].map((part, i) => ({ uuid: `u${String(i)}`, tag: part.tag, loc: part.loc, slot: part.slot, crits: part.crits ?? 1 })),
+    equipment: parts.map((part, i) => ({ uuid: `u${String(i)}`, tag: part.tag, weight: part.weight ?? 1, rear: part.rear ?? false })),
+  };
+}

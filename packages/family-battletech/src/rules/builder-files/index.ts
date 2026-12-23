@@ -124,10 +124,10 @@ const NO_MECH = {
 /** `omni`: the base and every configuration of an OmniMech's file that holds them all, for `importOmniSet` (rules/mordel.ts); `record` is then the first configuration. */
 export type BuilderImport = Exclude<MtfImport, { ok: true }> | (Extract<MtfImport, { ok: true }> & { omni?: { base: MechRecord; variants: MechRecord[] } });
 
-/** An OmniMech's .ssw file: its base and each of its configurations as a record of its own. */
-function sswOmni(text: string, count: number, catalog: Catalog, editionId: string, now: string, newId: () => string): BuilderImport {
+/** An OmniMech's file that holds them all: its base and each of its configurations as a record of its own. */
+export function omniOf(design: (which: number | "base") => BuilderMech, count: number, catalog: Catalog, editionId: string, now: string, newId: () => string): BuilderImport {
   const read = ([...Array(count).keys(), "base"] as (number | "base")[]).map((which) => {
-    const mech = readSsw(text, catalog, which);
+    const mech = design(which);
     return { mech, result: recordOf(mech, catalog, editionId, now, newId) };
   });
   const made = read.flatMap(({ mech, result }) => (result.ok ? [{ mech, result }] : []));
@@ -152,7 +152,7 @@ export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: s
     if (kind === "ssw") {
       const text = new TextDecoder("utf-8").decode(data);
       const count = sswLoadouts(text).length;
-      if (count > 0) return sswOmni(text, count, catalog, editionId, now, newId);
+      if (count > 0) return omniOf((which) => readSsw(text, catalog, which), count, catalog, editionId, now, newId);
     }
     mech = readBuilder(kind, data, catalog);
   } catch {
@@ -162,7 +162,7 @@ export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: s
 }
 
 /** A design read from a file, as a record. */
-function recordOf(mech: BuilderMech, catalog: Catalog, editionId: string, now: string, newId: () => string): MtfImport {
+export function recordOf(mech: BuilderMech, catalog: Catalog, editionId: string, now: string, newId: () => string): MtfImport {
   if (!(mech.tons > 0) || mech.tons > 200 || mech.walk > 40) return { ok: false, message: DAMAGED };
   const result = fromMtf(builderMtf(mech), catalog, editionId, now, newId);
   if (!result.ok) return { ok: false, message: `We read the file but could not build the 'Mech from it. ${result.message}` };
