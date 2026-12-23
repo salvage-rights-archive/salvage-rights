@@ -64,6 +64,16 @@ describe("batch 7: the pages whose rules are in their text", () => {
     expect(catalog.byId("ammo-chainshot-ac-is")?.shotsFactor).toBe(0.5);
   });
 
+  it("has the two rounds of the site's articles, each ton worth a ton of the standard ones", () => {
+    const total = (weapon: string, ammo: string) => battleValue(mechOf(weapon, ammo), catalog).total;
+    expect(total("gauss-rifle-is", "ammo-gauss-rifle-penetrator-is")).toBe(total("gauss-rifle-is", "ammo-gauss-rifle-is"));
+    expect(total("lrm-20-is", "ammo-hyper-velocity-lrm-is")).toBe(total("lrm-20-is", "ammo-lrm-20-is"));
+    // Pleiades' boosted rounds have a figure of their own, which counts in full.
+    expect(battleValue(mechOf("ac-20-is", "ammo-boosted-ac-20-is"), catalog).total).toBeGreaterThan(total("ac-20-is", "ammo-ac-20-is"));
+    const shots = (weapon: string, ammo: string) => ammoLines(mechOf(weapon, ammo), catalog)[0]?.shots;
+    expect(shots("gauss-rifle-is", "ammo-gauss-rifle-penetrator-is")).toBe(4);
+    expect([5, 10, 15, 20].map((n) => shots(`lrm-${String(n)}-is`, "ammo-hyper-velocity-lrm-is"))).toEqual([12, 6, 4, 3]);
+  });
   it("files three pages as official gear under a maker's name", () => {
     expect(pages.filter((page) => [2206, 2208, 2227].includes(page.id)).map((page) => page.status.kind)).toEqual(["official", "official", "official"]);
   });

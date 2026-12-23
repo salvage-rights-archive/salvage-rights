@@ -69,7 +69,7 @@ describe("What the Solaris7 tiles say is built", () => {
   const OMNI = new Map(SOLARIS7_OMNIS.flatMap((row) => row[2].map((id) => [id, row[0]] as const)));
 
   it("counts every built design once: in an armory, in a bay, or with its designer", () => {
-    const loose = new Set(BUILT_UNITS.filter((row) => row[5].length === 0 && !row[0].startsWith("solaris7-bay-")).map((row) => OMNI.get(row[0]) ?? row[0]));
+    const loose = new Set(BUILT_UNITS.filter((row) => row[5].length === 0 && !/^solaris7-bay-(?!article-|forum-)/.test(row[0])).map((row) => OMNI.get(row[0]) ?? row[0]));
     expect(SOLARIS7_LOOSE_COUNT).toBe(loose.size);
     expect(loose.size).toBeGreaterThan(0);
     // Every built unit's "about" link opens the page of somebody who is listed.

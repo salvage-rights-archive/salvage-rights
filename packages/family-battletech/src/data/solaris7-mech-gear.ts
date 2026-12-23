@@ -13,11 +13,15 @@ export const RAIL_GUN_CITE = book("Rail Gun, from Technical Readout: Nuts & Bolt
 export const ANTI_AIR_LRM_CITE = book("Anti-Air LRM, from Technical Readout: Nuts & Bolts");
 export const IS_HEAVY_LASER_CITE = book("Inner Sphere Heavy Laser, by Captain");
 export const CAPTAIN_RAILGUN_CITE = book("Railgun, by Captain");
+export const PENETRATOR_CITE = book("Penetrator Gauss round, by Mark Tsunami");
+export const HYPER_VELOCITY_LRM_CITE = book("Hyper-velocity LRM, by Lancehead");
+/** Special munitions of this file that fit launchers of several sizes: each bin counts as the standard rounds of its launcher. */
+export const SOLARIS7_ARTICLE_MUNITIONS: readonly string[] = ["ammo-hyper-velocity-lrm"];
 
 const TEAM = "the Salvage Rights Archive Team wrote out the rules and filled the gaps";
 
 export const SOLARIS7_MECH_GEAR_CREDIT =
-  "These rules let the players' 'Mechs of the old Solaris7 armories be played as they were designed. The items are the old site's and its members' ideas: the Clan Rotary AC/10 and AC/20 stood in the site's own weapon list, Lonely Coyote put one-shot Thunderbolts on three designs, and the armory Kinnetic Impact Weapons Industries sold the Recon Pod. The Rail Gun and the Anti-Air LRM are from the forum's book of contest designs, Technical Readout: Nuts & Bolts. Captain posted the Inner Sphere Heavy Laser and the Railgun on the forum. The wording and everything marked \"Our part\" are ours.";
+  "These rules let the players' 'Mechs of the old Solaris7 armories be played as they were designed. The items are the old site's and its members' ideas: the Clan Rotary AC/10 and AC/20 stood in the site's own weapon list, Lonely Coyote put one-shot Thunderbolts on three designs, and the armory Kinnetic Impact Weapons Industries sold the Recon Pod. The Rail Gun and the Anti-Air LRM are from the forum's book of contest designs, Technical Readout: Nuts & Bolts. Captain posted the Inner Sphere Heavy Laser and the Railgun on the forum. Mark Tsunami and Lancehead described the Penetrator round and the hyper-velocity LRM in articles on the site. The wording and everything marked \"Our part\" are ours.";
 
 export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
   {
@@ -74,6 +78,18 @@ export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
     text: "30 tons, 22 slots. Heat 5, damage 50, minimum range 10, range 11/22/33, 2 shots to a ton. A critical hit makes it explode for 60 points. When it fires, a 'Mech that is not superheavy rolls Piloting to stay on its feet: at +1 for an assault 'Mech and +2 for a heavy one, twice that if it moved this turn, and a medium one falls without a roll. A superheavy 'Mech rolls only if it moved, with no penalty.",
     ours: "The figures and the rules are Captain's, in our words, after the weapon of that name in MechWarrior 4: Mercenaries. It is far stronger than anything its size, so it is in the list at Unlimited. It may be split over two places side by side, as other weapons too big for one are. The post does not speak of light 'Mechs: they fall as medium ones do. The price is ours, a million C-bills, as are the year, 3067, and the Battle Value of 1,600, worked out from the Gauss Rifle's by damage and range. The app does not roll the explosion or the fall: do that at the table.",
   },
+  {
+    letter: "",
+    title: "Penetrator Gauss rounds",
+    text: "Ammunition for the standard Gauss Rifle, not the Light or the Heavy one. A slug around a core of depleted uranium, 4 shots to a ton. Damage 15, minimum range 3, range 7/15/22. Every hit rolls for critical hits with +1 to the roll, even where armor is left. A hit that damages the internal structure rolls with +1 too.",
+    ours: "The figures and the rules are Mark Tsunami's, in our words. A ton costs 100,000 C-bills, five times the standard rounds, as the article says. The year, 3067, is ours, and so is the Battle Value, that of a ton of standard rounds. The app does not roll the critical hits: do that at the table.",
+  },
+  {
+    letter: "",
+    title: "Hyper-velocity LRMs",
+    text: "Ammunition for Inner Sphere LRM launchers. The missiles have a hard nose and no warhead, and weigh twice as much: a ton has half the shots. Each does 1 point of damage. They are so fast that attacks get -1 to hit, and an Anti-Missile System cannot stop them.",
+    ours: "The figures and the rules are Lancehead's, in our words, and so is the price of 90,000 C-bills a ton. The year, 3067, is ours, and so is the Battle Value, that of a ton of the launcher's standard rounds. The app does not apply the bonus to hit: do that at the table.",
+  },
 ];
 
 /** The items' Battle Value and that of a ton of their ammunition, under the old system and the new alike. The rotaries' are worked back from the Battle Values printed for the designs that carry them. */
@@ -96,6 +112,8 @@ const ROTARY_CREDIT = `The Clan Rotary AC/10 and AC/20 are from the old Solaris7
 const NB_CREDIT = (item: string) => `The ${item} is from Technical Readout: Nuts & Bolts, which collects the design contests of the Solaris7 forum; ${TEAM}.`;
 
 const CAPTAIN_CREDIT = (item: string) => `The ${item} is by Captain, from the Solaris7 forum; ${TEAM}.`;
+
+const ARTICLE_CREDIT = (item: string, by: string) => `The ${item} is by ${by}, from an article on the old Solaris7 site; ${TEAM}.`;
 
 export const SOLARIS7_MECH_GEAR: EquipmentGroup[] = [
   {
@@ -167,6 +185,24 @@ export const SOLARIS7_MECH_GEAR: EquipmentGroup[] = [
   {
     defaults: { kind: "ammunition", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", tons: 1, slots: 1, units: ["mech", "industrialmech"], yearsInferred: true, cite: RAIL_GUN_CITE, credit: NB_CREDIT("Rail Gun") },
     items: [{ id: "ammo-rail-gun-is", name: "Rail Gun Ammo", shotsPerTon: 12, availability: [{ from: 2437 }], reloadCostPerTon: 20_000 }],
+  },
+  {
+    defaults: { kind: "ammunition", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", tons: 1, slots: 1, units: ["mech", "industrialmech", "vehicle"], yearsInferred: true, cite: PENETRATOR_CITE, credit: ARTICLE_CREDIT("Penetrator Gauss round", "Mark Tsunami") },
+    items: [
+      {
+        id: "ammo-gauss-rifle-penetrator-is", name: "Penetrator Gauss Rifle Ammo", aliases: ["Gauss Rifle Penetrator Ammo"], shotsPerTon: 4, availability: [{ from: 3067 }], reloadCostPerTon: 100_000,
+        printedNote: "Damage 15, minimum range 3, range 7/15/22. Every hit rolls for critical hits at +1, even where armor is left (fan-made).",
+      },
+    ],
+  },
+  {
+    defaults: { kind: "ammunition", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", tons: 1, slots: 1, units: ["mech", "industrialmech", "vehicle"], yearsInferred: true, cite: HYPER_VELOCITY_LRM_CITE, credit: ARTICLE_CREDIT("hyper-velocity LRM", "Lancehead") },
+    items: [
+      {
+        id: "ammo-hyper-velocity-lrm-is", name: "Hyper-Velocity LRM Ammo", aliases: ["HVM LRM Ammo"], feeds: ["lrm"], shotsFactor: 0.5, availability: [{ from: 3067 }], reloadCostPerTon: 90_000,
+        printedNote: "Damage 1 a missile, -1 to hit. An Anti-Missile System cannot stop them (fan-made).",
+      },
+    ],
   },
   {
     defaults: {

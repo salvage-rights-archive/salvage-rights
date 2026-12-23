@@ -679,7 +679,7 @@ export const WEAPON_BV: BvGroup[] = [
       // Inner Sphere ballistic
       ["ac-2-is", 37, 5], ["ac-5-is", 70, 9], ["ac-10-is", 123, 15], ["ac-20-is", 178, 22],
       ["vehicle-flamer-is", 5, 1],
-      ["heavy-gauss-rifle-is", 346, 43, G], ["gauss-rifle-is", 320, 40, G], ["light-gauss-rifle-is", 159, 20, G], 
+      ["heavy-gauss-rifle-is", 346, 43, G], ["gauss-rifle-is", 320, 40, { ...G, ammo: ["ammo-gauss-rifle-is", "ammo-gauss-rifle-penetrator-is"] }], ["light-gauss-rifle-is", 159, 20, G], 
       ["lb-2-x-ac-is", 42, 5, { ammo: ["ammo-lb-2-x-is", "ammo-lb-2-x-cluster-is"] }],
       ["lb-5-x-ac-is", 83, 10, { ammo: ["ammo-lb-5-x-is", "ammo-lb-5-x-cluster-is"] }],
       ["lb-10-x-ac-is", 148, 19, { ammo: ["ammo-lb-10-x-is", "ammo-lb-10-x-cluster-is"] }],

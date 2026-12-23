@@ -45,7 +45,7 @@ describe("the Solaris7 armories' ProtoMechs", () => {
 
   it("from the designers' threads own up to a missing year and to every error the checks find", async () => {
     const bays = SOLARIS7_PROTOS.filter((row) => row[0].startsWith("solaris7-bay-"));
-    expect(bays.length).toBe(16);
+    expect(bays.length).toBe(20);
     for (const row of bays) {
       const [id, chassis, model, tons, by, armories, card] = row;
       const record = await open(id);
@@ -57,7 +57,7 @@ describe("the Solaris7 armories' ProtoMechs", () => {
       // Within a tenth of a ton of its tonnage; one is over it, and says so.
       expect([id, tons * 1000 - weight.total < 100, weight.total > tons * 1000]).toEqual([id, true, id === "solaris7-bay-minotaur-p3"]);
       expect(record.notes["notes"]).toContain(`Designed by ${by}.`);
-      expect(record.notes["notes"]).toContain("solaris7.com/thread/");
+      expect(record.notes["notes"]).toContain(id.includes("-article-") ? "solaris7.com/Fiction/" : "solaris7.com/thread/");
       expect(withDefaults(JSON.parse(JSON.stringify(record)))).toEqual(record);
     }
     // The one of them with a printed Battle Value.

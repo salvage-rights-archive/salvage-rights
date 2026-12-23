@@ -133,3 +133,18 @@ It is far stronger than anything its size, so it is in the equipment list at Unl
 
 **Ours:** the prices (267,000 and 1,000,000 C-bills), the years (3068 and 3067), the Battle Values, and that a light
 'Mech falls as a medium one does. The app does not roll the meltdown, the explosion or the fall: do that at the table.
+
+## Two rounds from the site's articles
+
+| | For | Shots a ton | C-bills a ton |
+| --- | --- | --- | --- |
+| Penetrator Gauss round, by Mark Tsunami | the standard Gauss Rifle | 4 | 100,000 |
+| Hyper-velocity LRM, by Lancehead | Inner Sphere LRM launchers | half the standard rounds | 90,000 |
+
+The Penetrator does 15 points of damage, with a minimum range of 3 and a range of 7/15/22. Every hit rolls for critical
+hits with +1 to the roll, even where armor is left.
+
+The hyper-velocity LRMs do 1 point each. Attacks with them get -1 to hit, and an Anti-Missile System cannot stop them.
+
+**Ours:** the year, 3067, and the Battle Values: a ton of either counts as a ton of standard rounds. The app does not roll
+the Penetrator's critical hits or apply the missiles' bonus to hit: do that at the table.

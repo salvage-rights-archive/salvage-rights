@@ -12,6 +12,7 @@ export function solaris7Credit([id, , , , by, armories]: Solaris7UnitRow): strin
   if (id.startsWith("solaris7-eo-")) return `Designed by ${by}, an author of the old Solaris7 site. From their own web site of the mercenary unit Executive Outcomes.`;
   if (/^solaris7-(?:(?:vehicle|fighter|bay|suit)-)?forum-/.test(id)) return `Designed by ${by}. From a thread of the old Solaris7 forum.`;
   if (/^solaris7-(?:vehicle|fighter)-story-/.test(id)) return `Designed by ${by}. From the story "Clan Moon Wyvern" on the old Solaris7 site.`;
+  if (/^solaris7-(?:(?:vehicle|bay)-)?article-/.test(id)) return `Designed by ${by}. From an article on the old Solaris7 site.`;
   const armory = SOLARIS7_ARMORIES.find((row) => row[0] === armories[0])?.[1];
   const where = armory === undefined ? "the old Solaris7 site" : `the armory "${armory}" of the old Solaris7 site`;
   return by === "" ? `From ${where}. The source does not name its designer.` : `Designed by ${by}. From ${where}.`;

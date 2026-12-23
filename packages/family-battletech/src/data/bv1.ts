@@ -56,7 +56,7 @@ export const TARGET_MOVEMENT = {
 export const MOVEMENT_HEAT = { page: 21, walking: 1, running: 2, jumpPerHex: 1, jumpMinimum: 3 };
 
 /** Ammunition that is not explosive for the Defensive Battle Rating: Gauss rifle ammunition does not explode (p. 137), the rifle itself counts as a ton instead (p. 153). */
-export const INERT_AMMO = { page: 137, stems: ["ammo-gauss-rifle", "ammo-heavy-gauss-rifle", "ammo-light-gauss-rifle"] };
+export const INERT_AMMO = { page: 137, stems: ["ammo-gauss-rifle", "ammo-heavy-gauss-rifle", "ammo-light-gauss-rifle", "ammo-gauss-rifle-penetrator"] };
 export const GAUSS = { page: 153, stems: ["gauss-rifle", "heavy-gauss-rifle", "light-gauss-rifle"] };
 /** CASE: the rows that protect a location's explosive ammunition (p. 153). */
 export const CASE_STEMS = ["case"];
@@ -435,7 +435,7 @@ for (const [key, entry] of BY_KEY) {
 /** Inferno fuel (Maximum Tech p. 78): the Level Three Battle Value tables print no figure for it, and a rule not addressed has no significant impact on BV (p. 90), so a ton is worth a ton of the standard fuel of its flamer
  * (our reading; the heavy flamer's is 3 a ton, p. 90). */
 const INFERNO_FUEL_OF: Record<string, string> = { "ammo-inferno-fuel-vehicle-flamer": "ammo-vehicle-flamer", "ammo-inferno-fuel-heavy-flamer": "ammo-heavy-flamer" };
-const AMMO_OF_THE_SAME_WEAPON: Record<string, string> = { "ammo-arrow-iv-homing": "ammo-arrow-iv", ...INFERNO_FUEL_OF };
+const AMMO_OF_THE_SAME_WEAPON: Record<string, string> = { "ammo-arrow-iv-homing": "ammo-arrow-iv", "ammo-gauss-rifle-penetrator": "ammo-gauss-rifle", ...INFERNO_FUEL_OF };
 /** Artemis-capable missile ammunition is an ordinary missile for every game purpose but price (p. 131), and note B (pp. 157-158) keeps only the ammunition out of the Artemis IV x1.2: it is worth
  * what the ammunition of the launcher it feeds is, which only the record knows (rules/bv1.ts). */
 export const ARTEMIS_AMMO = { stem: "ammo-artemis-capable", page: 131, /** Maximum Tech p. 75: the Artemis V follows the Artemis IV rules, so its rounds count as the Artemis-capable round does. */ levelThreeStems: ["ammo-artemis-v-capable"] as readonly string[] };

@@ -37,7 +37,7 @@ export interface LooseDesign {
 export const plainName = (text: string): string => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
 
 /** The built designs with no armory, whose bay does not hold them either, by their designer's name ("" where the page names none). */
-export const isLoose = (row: Solaris7UnitRow): boolean => row[5].length === 0 && !row[0].startsWith("solaris7-bay-");
+export const isLoose = (row: Solaris7UnitRow): boolean => row[5].length === 0 && !/^solaris7-bay-(?!article-|forum-)/.test(row[0]); // those of an article or the old forum stand in no bay
 const OMNI_OF = new Map<string, string>(SOLARIS7_OMNIS.flatMap((row) => row[2].map((id) => [id, row[0]] as const)));
 function looseDesigns(): Map<string, { name: string; designs: Map<string, LooseDesign> }> {
   const byName = new Map<string, { name: string; designs: Map<string, LooseDesign> }>();

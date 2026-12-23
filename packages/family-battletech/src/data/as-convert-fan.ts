@@ -133,6 +133,7 @@ export const FAN_LRM_AMMO_IDS: readonly string[] = ["ammo-spitfire-lrm-is", "amm
 /** More ammunition rows that feed an autocannon: an improved one fires the standard rounds, and the boosted rounds fit every standard, improved
  * or 12 bore (the post bars only light autocannons). */
 export function fanAmmoIds(weaponId: string): string[] {
+  if (weaponId === "gauss-rifle-is") return ["ammo-gauss-rifle-penetrator-is"]; // the Penetrator round of a Solaris7 article
   const [, improved, bore] = /^(improved-)?ac-(2|5|10|12|20)-is$/.exec(weaponId) ?? [];
   if (bore === undefined) return [];
   return [...(improved === undefined ? [] : [`ammo-ac-${bore}-is`, `ammo-ac-${bore}-half-is`]), `ammo-boosted-ac-${bore}-is`];
