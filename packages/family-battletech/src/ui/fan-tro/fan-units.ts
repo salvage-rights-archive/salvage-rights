@@ -210,23 +210,25 @@ function solaris7Family(family: Solaris7Family, rows: readonly Solaris7UnitRow[]
     return [...layouts.slice(0, 1).map((first) => baseUnit(first, omni[0], omni[1], SOLARIS7_PAGES[family])), ...layouts];
   });
 }
+const SERVED_AS = { bm: ["mech", "'Mech"], im: ["mech", "'Mech"], cv: ["vehicle", "Vehicle"], pm: ["protomech", "ProtoMech"] } as const;
 /** A design Mordel holds: its name is ours to list, and the import brings the unit, for Classic and for its Alpha Strike card. */
 function servedUnit({ row, ref }: Solaris7Served): FanUnit {
-  const vehicle = ref.unitType === "cv";
-  const { chassis, type, mass, id, name, model, maker, about, by, wiring } = solaris7Unit(vehicle ? "vehicle" : "mech", vehicle ? "Vehicle" : "'Mech", row);
+  const [family, word] = SERVED_AS[ref.unitType];
+  const { chassis, type, mass, id, name, model, maker, about, by, wiring } = solaris7Unit(family, word, row);
   return { chassis, type, mass, id, name, model, maker, about, ...(by === undefined ? {} : { by }), wiring, editor: mordelRefImport(ref), mordel: mordelPage(ref) };
 }
-const servedUnits = (type: "bm" | "cv", wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => SOLARIS7_SERVED.filter(({ row, ref }) => ref.unitType === type && wanted(row)).map(servedUnit);
+const servedUnits = (family: Solaris7Family, wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => SOLARIS7_SERVED.filter(({ row, ref }) => SERVED_AS[ref.unitType][0] === family && wanted(row)).map(servedUnit);
 const solaris7Units = (wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => [
   ...solaris7Family("mech", SOLARIS7_UNITS, () => "'Mech", wanted),
-  ...servedUnits("bm", wanted),
+  ...servedUnits("mech", wanted),
   ...solaris7Family("vehicle", SOLARIS7_VEHICLES, () => "Vehicle", wanted),
-  ...servedUnits("cv", wanted),
+  ...servedUnits("vehicle", wanted),
   ...solaris7Family("support", SOLARIS7_SUPPORT.map((one) => one.row), () => "Support vehicle", wanted),
   ...solaris7Family("infantry", SOLARIS7_INFANTRY.map((one) => one.row), () => "Infantry", wanted),
   ...solaris7Family("aero", SOLARIS7_FIGHTERS, (row) => row[7] ?? "Aerospace fighter", wanted),
   ...solaris7Family("battlearmor", SOLARIS7_SUITS, () => "Battle armor", wanted),
   ...solaris7Family("protomech", SOLARIS7_PROTOS, () => "ProtoMech", wanted),
+  ...servedUnits("protomech", wanted),
 ];
 /** An armory's designs that are built, the 'Mechs first, then the vehicles, the fighters, the battle armor and the ProtoMechs, each in the order of their names. */
 export const armoryUnits = (key: string): FanUnit[] => solaris7Units((row) => row[5].includes(key));

@@ -61,7 +61,7 @@ describe("the Solaris7 armories' fighters and ships", () => {
       // The Nuts & Bolts books name their writers together.
       if (by === NUTS_AND_BOLTS) expect(record.notes["notes"]).toContain("The book names its writers together");
       else if (by !== "") expect(record.notes["notes"]).toContain(`Designed by ${by}.`);
-      expect(record.notes["notes"]).toContain("Source: https://web.archive.org/web/");
+      expect(record.notes["notes"]).toMatch(/Source: https?:\/\//);
     }
   }, 120_000);
 

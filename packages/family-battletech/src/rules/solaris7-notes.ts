@@ -55,10 +55,10 @@ export const PROTO_REMARKS: readonly Remark[] = [
 const dayText = (day: string): string => new Date(`${day}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 const AERO_BOOKS: Readonly<Record<string, string>> = { aerotech2: "AeroTech 2", "aerotech2-revised": "AeroTech 2: Revised Edition" };
-/** When a design was posted ("" where only its file was saved) and the rules it is built under here. */
-export function solaris7Edition(posted: string, edition: string, fractional = false): string {
+/** When a design was posted (none where only its file was saved, or its book does not say) and the rules it is built under here. */
+export function solaris7Edition(posted: string | null, edition: string, fractional = false): string {
   const book = edition === "master-rules-revised" ? `Master Rules, Revised${fractional ? ", with Maximum Tech's fractional accounting" : ""}` : (AERO_BOOKS[edition] ?? "the current rules");
-  return posted === "" ? `Built here under ${book}.` : `Posted on ${dayText(posted)}, and built here under ${book}.`;
+  return posted === null || posted === "" ? `Built here under ${book}.` : `Posted on ${dayText(posted)}, and built here under ${book}.`;
 }
 
 /** What the house rule keeps of a design, by the start of the check's message. */
@@ -95,6 +95,7 @@ export function solaris7Notes([marks, unused, doubts, url, capture]: readonly [m
     ...(unused > 0 ? [`The design leaves ${String(unused)} ${unused === 1 ? "ton" : "tons"} unused, as its page prints it.`] : []),
     ...[solaris7Kept(designed)].filter((text) => text !== ""),
     ...doubts,
-    `Source: https://web.archive.org/web/${capture}/${url}`,
+    // A page nobody archived has its own address alone.
+    `Source: ${capture === "" ? "" : `https://web.archive.org/web/${capture}/`}${url}`,
   ].join(" ");
 }

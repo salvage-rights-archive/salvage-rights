@@ -6,6 +6,7 @@ import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
 import type { ArmoryRow, ArmoryType } from "../../data/solaris7-armories";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
+import { SOLARIS7_SERVED } from "../../data/solaris7-mordel";
 import { SOLARIS7_HOME } from "./archaeology";
 import { wiringWords } from "./WiringMark";
 
@@ -25,7 +26,7 @@ export const armoryTypes = (row: ArmoryRow): [ArmoryType, number][] =>
 
 /** How many of the list's designs are in each game, and how many more are built that the saved list does not have. */
 export const armoryBuilt = (row: ArmoryRow) => SOLARIS7_BUILT[row[0]] ?? ([0, 0, 0] as const);
-const GROUND = new Set([...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS].flatMap((row) => row[5]));
+const GROUND = new Set([...SOLARIS7_SERVED.map((one) => one.row), ...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS].flatMap((row) => row[5]));
 const AEROSPACE = new Set(SOLARIS7_FIGHTERS.flatMap((row) => row[5]));
 /** The game or games an armory's designs are built in: fighters and ships in AeroTech, the rest in Classic. */
 const builtIn = (key: string): string => (!AEROSPACE.has(key) ? "Classic" : GROUND.has(key) ? "Classic and AeroTech" : "AeroTech");

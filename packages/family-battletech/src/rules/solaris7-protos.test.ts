@@ -4,7 +4,6 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { SOLARIS7_PROTOS } from "../data/solaris7-units";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
-import { protoBattleValueFor } from "./protomech/battle-value";
 import { tally } from "./protomech/build";
 import { checkProto } from "./protomech/checks";
 import { withDefaults } from "./protomech/record";
@@ -26,7 +25,7 @@ const open = async (id: string): Promise<ProtoRecord> => {
 describe("the Solaris7 armories' ProtoMechs", () => {
   it("weigh what their pages print, with every item known and nothing the checks call an error", async () => {
     const armory = SOLARIS7_PROTOS.filter((row) => !row[0].startsWith("solaris7-bay-"));
-    expect(armory.length).toBe(5);
+    expect(armory.length).toBe(2);
     for (const row of armory) {
       const [id, chassis, model, tons, by, , card] = row;
       const record = await open(id);
@@ -45,7 +44,7 @@ describe("the Solaris7 armories' ProtoMechs", () => {
 
   it("from the designers' threads own up to a missing year and to every error the checks find", async () => {
     const bays = SOLARIS7_PROTOS.filter((row) => row[0].startsWith("solaris7-bay-"));
-    expect(bays.length).toBe(20);
+    expect(bays.length).toBe(7);
     for (const row of bays) {
       const [id, chassis, model, tons, by, armories, card] = row;
       const record = await open(id);
@@ -60,14 +59,10 @@ describe("the Solaris7 armories' ProtoMechs", () => {
       expect(record.notes["notes"]).toContain(id.includes("-article-") ? "solaris7.com/Fiction/" : "solaris7.com/thread/");
       expect(withDefaults(JSON.parse(JSON.stringify(record)))).toEqual(record);
     }
-    // The one of them with a printed Battle Value.
-    expect(protoBattleValueFor(await open("solaris7-bay-achillobator"), catalog).total).toBe(590);
   });
 
   it("says so where it read something its page left out", async () => {
     expect((await open("solaris7-proto-20")).notes["notes"]).toContain("Four, one for each point of heat");
-    const campe = await open("solaris7-proto-71");
-    expect([campe.year, campe.notes["notes"]]).toEqual([3078, expect.stringContaining("It is built for 3078")]);
   });
 
   it("is nothing for another id", async () => {

@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "news",
+    title: "813 Solaris7 designs are now on Mordel",
+    text: "We put 813 designs of the old Solaris7 armories on mordel.net, 89 OmniMechs and OmniVehicles with all their configurations among them. All are public, and each names its designer and links the page it came from. We read every one back from Mordel and compared it with our build. In the Fan TRO they keep their places: Import from Mordel opens a design here with your own Mordel key, and Mordel page shows its sheet and card there. Old links to them lead to the import. Designs with parts that Mordel does not have stay in the app as before.",
+  },
+  {
+    date: "2026-12-23",
     kind: "patched",
     title: "Vehicles: sealing, dune buggies, and what a supercharger is worth",
     text: "The vehicle editor has two chassis modifications it lacked: Environmental (Vacuum) Sealing and the Dune Buggy. A supercharger or a VTOL jet booster now shows the speed it gives, and the vehicle's Battle Value counts it, as Tactical Operations: Advanced Units and Equipment has it. The same goes for a PPC with a capacitor, Artemis V and the MRM Apollo on a vehicle. Arrow IV and other artillery cluster rounds now have a Battle Value on every unit.",

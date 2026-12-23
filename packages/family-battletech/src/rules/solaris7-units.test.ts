@@ -69,9 +69,9 @@ describe("the Solaris7 armories' 'Mechs", () => {
   it("come to the Battle Value their pages print, under the book each was built for", async () => {
     const printed: readonly (readonly [string, number])[] = [
       // Master Rules, Revised, 2003 to 2008.
-      ["solaris7-448", 3131], ["solaris7-2080", 970], ["solaris7-6269", 1367], ["solaris7-4461", 1412], ["solaris7-7210", 2221], ["solaris7-8674", 1059], ["solaris7-8997", 1749], ["solaris7-10029", 1469],
+      ["solaris7-448", 3131], ["solaris7-4461", 1412], ["solaris7-8674", 1059], ["solaris7-8997", 1749],
       // The current rules, 2007 to 2014.
-      ["solaris7-8618", 1030], ["solaris7-14620", 2205], ["solaris7-15069", 3010], ["solaris7-15105", 1477], ["solaris7-16370", 848], ["solaris7-17950", 1398], ["solaris7-18793", 2027], ["solaris7-18920", 1482],
+      ["solaris7-8618", 1030], ["solaris7-18920", 1482],
     ];
     const ours = await Promise.all(printed.map(async ([id]) => {
       const record = await solaris7MechOf(id, catalog, readDigest);
@@ -81,7 +81,11 @@ describe("the Solaris7 armories' 'Mechs", () => {
   });
 
   it("say when they were posted and by which rules they are built", async () => {
-    expect((await solaris7MechOf("solaris7-9861", catalog, readDigest))?.notes["overview"]).toMatch(/Posted on \d+ \w+ 20\d\d, and built here under the current rules\./);
+    expect((await solaris7MechOf("solaris7-16353", catalog, readDigest))?.notes["overview"]).toMatch(/Posted on \d+ \w+ 20\d\d, and built here under the current rules\./);
+    // A book that does not say when, and a page nobody archived.
+    const bear = (await solaris7MechOf("solaris7-bay-nb-blodig-bjorn-a", catalog, readDigest))?.notes["overview"];
+    expect(bear).toContain("Built here under the current rules.");
+    expect(bear).toMatch(/Source: https:\/\/battletechfanon\./);
     // Its page prints its heat sinks as "10 [20]": with ten double ones it fits the book of its own day.
     const venom = await solaris7MechOf("solaris7-8096", catalog, readDigest);
     expect(venom?.notes["overview"]).toMatch(/Posted on 22 March 2007, and built here under Master Rules, Revised\./);

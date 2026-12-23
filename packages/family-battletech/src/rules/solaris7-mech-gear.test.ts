@@ -28,13 +28,13 @@ const kept = (record: MechRecord) => runChecks(record, catalog).filter((f) => f.
 
 describe("the designs of the old forum", () => {
   it("open with the parts of Maximum Tech their file names, the Battle Values their posts print, and their poster's name", async () => {
-    // A combustion engine under Master Rules, Revised is Maximum Tech's (p. 64): no free heat sinks, so all fifty tons are there.
-    const forestry = await open("solaris7-forum-forestry-mech-mod");
-    expect([forestry.chassis.engine.type, errors(forestry), battleValueOf(forestry, catalog).total]).toEqual(["ice-low-tech", [], 690]);
+    // A combustion engine under Master Rules, Revised is Maximum Tech's (p. 64): no free heat sinks.
+    const besshi = await open("solaris7-article-besshi-bsi-1");
+    expect([besshi.chassis.engine.type, errors(besshi), battleValueOf(besshi, catalog).total]).toEqual(["ice-low-tech", [], 514]);
     // The variable-range system is a row of Master Rules, Revised alone.
     const gunslinger = await open("solaris7-forum-gunslinger-gun-erd");
     expect(gunslinger.mounts.map((m) => m.equipmentId)).toContain("variable-range-targeting-is");
-    expect((await open("solaris7-forum-dervish-dv-44e")).notes.overview).toContain("Designed by Fabrizo. From a thread of the old Solaris7 forum.");
+    expect((await open("solaris7-forum-mighty-titan")).notes.overview).toContain("Designed by Lonely Coyote. From a thread of the old Solaris7 forum.");
     expect((await open("solaris7-article-kriss")).notes.overview).toContain("Designed by Lonely Coyote. From an article on the old Solaris7 site.");
   });
 });
@@ -45,7 +45,7 @@ describe("the units of the old forum and of its story", () => {
     expect(credit("solaris7-suit-forum-hoplite")).toBe("Designed by Silent_Coyote. From a thread of the old Solaris7 forum.");
     expect(credit("solaris7-bay-forum-lone-wolf")).toContain("From a thread of the old Solaris7 forum.");
     for (const id of ["solaris7-vehicle-article-grizzly-avgp", "solaris7-bay-article-arsenal"]) expect(credit(id)).toContain("From an article on the old Solaris7 site.");
-    for (const id of ["solaris7-vehicle-story-moon-wyvern-apc", "solaris7-fighter-story-spad-moon-wyvern"]) expect(credit(id)).toContain('From the story "Clan Moon Wyvern"');
+    expect(credit("solaris7-fighter-story-spad-moon-wyvern")).toContain('From the story "Clan Moon Wyvern"');
   });
 });
 
@@ -88,8 +88,8 @@ describe("the \"as designed\" rule", () => {
     expect(record.notes["overview"]).toContain("it weighs 3.5 tons more than its tonnage");
   });
   it("keeps an item where its book bars it, and says so once for slots that are missing", async () => {
-    const pods = await open("solaris7-7684");
-    expect([errors(pods), kept(pods).every((message) => message.startsWith("Coolant Pod cannot go in"))]).toEqual([[], true]);
+    const pods = await open("solaris7-6223");
+    expect([errors(pods).filter((message) => message.startsWith("Coolant Pod")), kept(pods).some((message) => message.startsWith("Coolant Pod cannot go in"))]).toEqual([[], true]);
     const short = await open("solaris7-6272");
     expect([errors(short), kept(short).filter((message) => message.startsWith("Endo Steel")).length]).toEqual([[], 1]);
     const plain = { ...short };

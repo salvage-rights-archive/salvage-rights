@@ -5,7 +5,7 @@ import { loadDigest } from "@salvage-rights/shared";
 import { afterEach, describe, expect, it } from "vitest";
 import { SOLARIS7_AUTHOR_BAYS, SOLARIS7_BAYS } from "../../data/solaris7-bays";
 import type { Solaris7BayDigest } from "../../data/solaris7-bays";
-import { SOLARIS7_MORDEL } from "../../data/solaris7-mordel";
+import { servedOf, SOLARIS7_MORDEL } from "../../data/solaris7-mordel";
 import { parseMordelRef } from "../../rules/mordel";
 import { groupByChassis } from "./chassis-groups";
 import { bayHref, bayMeta, initials, workWiring } from "./archaeology";
@@ -292,9 +292,9 @@ describe("The Archaeology-TRO", () => {
     expect(within(work).getByRole("link", { name: "Trounce TRN-C3: Open" }).getAttribute("href")).toBe("/battletech/classic/editor?id=solaris7-4144");
     expect(within(work).getByRole("link", { name: "Trounce TRN-C3: Alpha Strike card" })).toBeTruthy();
     expect(SOLARIS7_BAYS.find((bay) => bay.author === "Ironraven")?.state).toBe("all");
-    // Every work built as a unit names one the app has.
+    // Every work built as a unit names one the app has, or one that Mordel serves.
     for (const bay of SOLARIS7_BAYS) {
-      for (const one of await worksOf(bay.digest)) if (one.builtAs !== undefined) expect(FAN_UNITS.some((unit) => unit.id === one.builtAs), one.builtAs).toBe(true);
+      for (const one of await worksOf(bay.digest)) if (one.builtAs !== undefined) expect(FAN_UNITS.some((unit) => unit.id === one.builtAs) || servedOf(one.builtAs) !== undefined, one.builtAs).toBe(true);
     }
   });
 

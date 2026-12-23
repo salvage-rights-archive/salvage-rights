@@ -3,7 +3,7 @@ import { Fragment, useState, type ComponentType } from "react";
 import type { ArchaeologyArmorMapping } from "../../data/archaeology-tro";
 import type { SampsonDesign, SampsonPage, SampsonTroLine } from "../../data/archaeology-sampson";
 import type { Solaris7Work } from "../../data/solaris7-bays";
-import { SOLARIS7_MORDEL, mordelPage, mordelRefImport } from "../../data/solaris7-mordel";
+import { SOLARIS7_MORDEL, mordelPage, mordelRefImport, servedOf } from "../../data/solaris7-mordel";
 import type { MordelRef } from "../../data/solaris7-mordel";
 import type { Solaris7Command } from "../../data/solaris7-commands";
 import HexapodRules from "./HexapodRules";
@@ -155,13 +155,20 @@ function OnMordel({ refs }: { refs: readonly MordelRef[] }) {
 
 /** The unit a work is built as, with its links: open it, its record sheet, its Alpha Strike card. */
 function BuiltAs({ id }: { id: string }) {
-  const unit = FAN_UNITS.find((one) => one.id === id);
+  const served = servedOf(id);
+  const unit = FAN_UNITS.find((one) => one.id === (served?.row[0] ?? id));
   if (unit === undefined) return null;
+  const open = unit.mordel === undefined ? "Open" : "Import from Mordel";
   return (
     <p className="ft-links">
-      <Link className="bt-button" to={unit.editor} aria-label={`${unit.name}: Open`}>
-        Open
+      <Link className="bt-button" to={unit.editor} aria-label={`${unit.name}: ${open}`}>
+        {open}
       </Link>
+      {unit.mordel !== undefined && (
+        <a className="bt-button bt-button--secondary" aria-label={`${unit.name}: Mordel page`} href={unit.mordel} target="_blank" rel="noreferrer">
+          Mordel page
+        </a>
+      )}
       {unit.sheet !== undefined && (
         <Link className="bt-button bt-button--secondary" to={unit.sheet} aria-label={`${unit.name}: Record sheet`}>
           Record sheet

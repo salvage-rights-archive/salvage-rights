@@ -1,6 +1,7 @@
 import type { FamilyManifest, FamilyRoute } from "@salvage-rights/shared";
 import { BATTLETECH_DISPATCHES } from "./dispatches";
 import { EDITIONS, ERAS } from "./data/editions";
+import { orServed } from "./ui/served";
 import "./ui/shared-styles";
 import { FAMILY_ART, GAME_ART } from "./artwork/games";
 import { BATTLETECH_IMAGES } from "./artwork/images";
@@ -9,14 +10,14 @@ import { RPG_EDITIONS } from "./rpg/convert";
 const classicRoutes: FamilyRoute[] = [
   { path: "home", label: "Classic BattleTech", section: "workshop", load: () => import("./ui/HomePage") },
   { path: "import", label: "Import from Mordel", section: "workshop", load: () => import("./ui/ImportPage") },
-  { path: "editor", label: "'Mech editor", section: "workshop", load: () => import("./ui/EditorPage") },
-  { path: "sheet", label: "Record sheet", section: "workshop", load: () => import("./ui/SheetPage") },
+  { path: "editor", label: "'Mech editor", section: "workshop", load: orServed(() => import("./ui/EditorPage")) },
+  { path: "sheet", label: "Record sheet", section: "workshop", load: orServed(() => import("./ui/SheetPage")) },
   { path: "infantry-editor", label: "Infantry editor", section: "workshop", load: () => import("./ui/infantry/InfantryEditorPage") },
   { path: "infantry-sheet", label: "Infantry record sheet", section: "workshop", load: () => import("./ui/infantry/InfantrySheetPage") },
-  { path: "protomech-editor", label: "ProtoMech editor", section: "workshop", load: () => import("./ui/protomech/ProtoEditorPage") },
-  { path: "protomech-sheet", label: "ProtoMech record sheet", section: "workshop", load: () => import("./ui/protomech/ProtoSheetPage") },
-  { path: "vehicle-editor", label: "Vehicle editor", section: "workshop", load: () => import("./ui/vehicle/VehicleEditorPage") },
-  { path: "vehicle-sheet", label: "Vehicle record sheet", section: "workshop", load: () => import("./ui/vehicle/VehicleSheetPage") },
+  { path: "protomech-editor", label: "ProtoMech editor", section: "workshop", load: orServed(() => import("./ui/protomech/ProtoEditorPage")) },
+  { path: "protomech-sheet", label: "ProtoMech record sheet", section: "workshop", load: orServed(() => import("./ui/protomech/ProtoSheetPage")) },
+  { path: "vehicle-editor", label: "Vehicle editor", section: "workshop", load: orServed(() => import("./ui/vehicle/VehicleEditorPage")) },
+  { path: "vehicle-sheet", label: "Vehicle record sheet", section: "workshop", load: orServed(() => import("./ui/vehicle/VehicleSheetPage")) },
   { path: "support-vehicle-editor", label: "Support vehicle editor", section: "workshop", load: () => import("./ui/support-vehicle/SvEditorPage") },
   { path: "support-vehicle-sheet", label: "Support vehicle record sheet", section: "workshop", load: () => import("./ui/support-vehicle/SvSheetPage") },
   { path: "building-editor", label: "Gun emplacement editor", section: "workshop", load: () => import("./ui/building/BuildingEditorPage") },
@@ -29,7 +30,7 @@ const classicRoutes: FamilyRoute[] = [
 
 const alphaStrikeRoutes: FamilyRoute[] = [
   { path: "home", label: "Alpha Strike", section: "workshop", load: () => import("./ui/as/AsHomePage") },
-  { path: "unit", label: "Alpha Strike unit", section: "workshop", load: () => import("./ui/as/AsUnitPage") },
+  { path: "unit", label: "Alpha Strike unit", section: "workshop", load: orServed(() => import("./ui/as/AsUnitPage")) },
   { path: "force", label: "Alpha Strike force", section: "workshop", load: () => import("./ui/as/AsForcePage") },
   { path: "table", label: "Alpha Strike table", section: "workshop", load: () => import("./ui/as/AsTablePage") },
   { path: "aids", label: "Alpha Strike play aids", section: "workshop", load: () => import("./ui/as/AsAidsPage") },
