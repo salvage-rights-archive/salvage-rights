@@ -304,6 +304,7 @@ test("pick an era and a tech base in the editor and see the picker's groups and 
   await form.getByLabel("Rules level").selectOption("experimental");
   await form.getByLabel("Year").fill("3060");
   await form.getByRole("button", { name: "Start building" }).click();
+  await expect(page.locator("#field-era")).toHaveValue("clan-invasion"); // the editor is open: the form before it has a Year of its own
   await page.getByLabel("Year").fill("3067");
   await expect(page.locator("#field-era")).toHaveValue("civil-war"); // one era holds the year: the era select takes it
 
