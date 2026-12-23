@@ -9,6 +9,7 @@ import type { AeroImport } from "../rules/aero-blk";
 import { fighterAllowed } from "../rules/aero-omni";
 import type { AeroRecord } from "../rules/aero";
 import { fromHmaFile } from "../rules/builder-files/hma";
+import { fromHmlFile } from "../rules/builder-files/hml";
 import { fromBaBlk, isBaBlk } from "../rules/battlearmor/blk";
 import { loadCatalog } from "../rules/catalog";
 import type { Catalog } from "../rules/catalog";
@@ -37,8 +38,8 @@ import { openSvStorage } from "./support-vehicle/storage";
 
 export type BlkOpened = { ok: true; href: string; notes: string[]; listedOffer?: ListedMatch<unknown> } | { ok: false; message: string };
 
-type Read<R> = (text: string, catalog: Catalog, editionId: string, now: string, newId: () => string) => { ok: true; record: R; notes: string[] } | { ok: false; message: string };
-type Opener = (text: string, edition: string) => Promise<BlkOpened>;
+type Read<R, D = string> = (data: D, catalog: Catalog, editionId: string, now: string, newId: () => string) => { ok: true; record: R; notes: string[] } | { ok: false; message: string };
+type Opener<D = string> = (data: D, edition: string) => Promise<BlkOpened>;
 
 const newId = () => crypto.randomUUID();
 
@@ -56,13 +57,13 @@ async function saved(write: () => Promise<void>, href: string, notes: string[]):
  * A family that saves one record at a time. The file lands in the chosen edition where that edition builds the family, else in the default one, and the note says so.
  * `listed`: an edition whose book lists fixed entries of the family holds no file's design either; where the design matches one of those entries, the entry is offered too.
  */
-function plain<R extends { id: string; editionId: string; year?: number | null }>(family: { read: Read<R>; unitType: string; what: string; listed?: (record: R, editionId: string, catalog: Catalog) => ListedMatch<R> | undefined; open: () => Promise<{ save(record: R): Promise<void> }>; href: (id: string) => string }): Opener {
-  return async (text, edition) => {
+function plain<R extends { id: string; editionId: string; year?: number | null }, D = string>(family: { read: Read<R, D>; unitType: string; what: string; listed?: (record: R, editionId: string, catalog: Catalog) => ListedMatch<R> | undefined; open: () => Promise<{ save(record: R): Promise<void> }>; href: (id: string) => string }): Opener<D> {
+  return async (data, edition) => {
     const offered = familyOffered(edition, family.unitType);
     const fixed = offered && family.listed !== undefined && listedUnits(rulesetOf(edition)) !== undefined;
     const editionId = offered && !fixed ? edition : DEFAULT_EDITION;
     const catalog = await loadCatalog();
-    const result = family.read(text, catalog, editionId, new Date().toISOString(), newId);
+    const result = family.read(data, catalog, editionId, new Date().toISOString(), newId);
     if (!result.ok) return result;
     const record = fitToEdition(result.record);
     const listedOffer = fixed ? family.listed?.(record, edition, catalog) : undefined;
@@ -88,6 +89,9 @@ export async function openHmaFile(data: Uint8Array, edition: string): Promise<Bl
   const catalog = await loadCatalog();
   return keepAero(fromHmaFile(data, catalog, new Date().toISOString(), newId), edition, catalog);
 }
+
+/** A Heavy Metal Lite file (.hml), which holds a ProtoMech. */
+export const openHmlFile = plain({ read: fromHmlFile, unitType: "protomech", what: "ProtoMechs", open: openProtoStorage, href: protoEditorHref });
 
 /** Saves an aerospace unit read from a file; an OmniFighter's is saved as a chassis. */
 async function keepAero(result: AeroImport, edition: string, catalog: Catalog): Promise<BlkOpened> {

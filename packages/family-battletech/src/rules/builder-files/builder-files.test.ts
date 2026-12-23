@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import { layout, weights } from "../mech";
 import { bmiFile, dbmFile, hmpFile, mekFile, SSW, sswFile } from "./fixtures";
-import type { HmpOptions } from "./fixtures";
+import type { DbmOptions, HmpOptions } from "./fixtures";
 import { builderKind, fromBuilderFile } from "./index";
 
 const catalog = await loadCatalog();
@@ -142,5 +142,47 @@ describe("Heavy Metal Pro's numbers", () => {
     expect(hmp({ body: 1 }).record.configuration).toBe("quad");
     expect(hmp({ tech: 1 }).record.techBase).toBe("clan");
     expect(hmp({ tech: 2, mixed: [0, 1, 0, 0, 0, 0, 0] }).record.techBase).toBe("mixed");
+  });
+});
+
+describe("The Drawing Board's numbers", () => {
+  const NONE = 65535;
+  const dbm = (options: DbmOptions, edition = "master-rules-revised") => {
+    const result = fromBuilderFile(dbmFile(options), catalog, edition, "2026-12-23T00:00:00.000Z", () => `id-${String(++id)}`);
+    if (!result?.ok) throw new Error(result ? result.message : "not a builder's file");
+    return result;
+  };
+
+  it("reads the kinds of engine, armor, structure, heat sink and gyro", () => {
+    expect(dbm({ header: { 7: 1, 10: 1, 11: 1, 12: 1 } }).record.chassis).toMatchObject({ engine: { type: "xl" }, armorType: "ferro-fibrous", structure: "endo-steel", heatSinks: { type: "double" } });
+    expect(dbm({ header: { 7: 13, 10: 2, 11: 2, 13: 3 } }).record.chassis).toMatchObject({ engine: { type: "light" }, armorType: "light-ferro-fibrous", structure: "composite", gyro: "xl" });
+    expect(dbm({ header: { 10: 6, 11: 3, 13: 2 } }).record.chassis).toMatchObject({ armorType: "hardened", structure: "reinforced", gyro: "heavy-duty" });
+    const { notes } = dbm({ header: { 7: 77, 10: 77, 11: 77, 12: 77, 13: 77 } });
+    for (const part of ["engine", "armor", "structure", "gyro"]) expect(notes.some((n) => n.includes(`${part} type (number 77)`))).toBe(true);
+  });
+
+  it("names items by the program's own list, special rounds and both ammunitions of an LB-X cannon with them", () => {
+    const { record, notes } = dbm({ put: [["LA", 5, "", 84], ["LA", 6, "", 86], ["LA", 7, "", 97], ["LA", 8, "", 228], ["RA", 5, "", 493]], header: { 4: 3 } });
+    expect(record.mounts.map((m) => m.name)).toEqual(expect.arrayContaining(["LB 10-X AC Cluster Ammo", "LB 10-X AC Ammo", "Swarm LRM Ammo", "Precision Autocannon Ammo"]));
+    expect(notes.join(" ")).not.toMatch(/Unknown item|slug or cluster/);
+  });
+
+  it("splits a PPC with a capacitor into the two", () => {
+    const { record } = dbm({ put: [5, 6, 7, 8].map((slot) => ["LA", slot, "", 214] as [string, number, string, number]) }, "total-warfare");
+    expect(record.mounts.filter((m) => m.location === "LA" && m.slot !== null && m.slot > 4).map((m) => `${m.name} ${String(m.slot)}`)).toEqual(["PPC 5", "PPC Capacitor 8"]);
+  });
+
+  it("reads the gear the file only words, and armored parts", () => {
+    const { record, notes } = dbm({ put: [["HD", 3, "Variable-Range Targeting", NONE], ["LT", 11, "Turret Mechanism", NONE], ["HD", 2, "Cockpit", NONE, true]] });
+    expect(record.mounts.map((m) => m.name)).toEqual(expect.arrayContaining(["Variable-Range Targeting System", "BattleMech Turret (Shoulder)"]));
+    expect(record.mounts.some((m) => /^Armored Component/.test(m.name))).toBe(true);
+    expect(notes.join(" ")).not.toMatch(/not in our equipment table|\.mtf/);
+  });
+
+  it("says when an item has no match among ours, by the program's own name, and when the weights are fractions", () => {
+    const { record, notes } = dbm({ engineTons: 3.25, put: [["LA", 5, "", 376]] });
+    expect(record.mounts.find((m) => m.slot === 5 && m.location === "LA")?.name).toBe("Cowl");
+    expect(notes.some((n) => n.includes('"Cowl"'))).toBe(true);
+    expect(notes.some((n) => n.includes("fractional accounting"))).toBe(true);
   });
 });

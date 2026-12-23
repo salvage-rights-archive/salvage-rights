@@ -20,6 +20,7 @@ import { readSsw } from "./ssw";
 export type BuilderKind = "hmp" | "dbm" | "bmi" | "mek" | "ssw" | "hmv" | "hma" | "hmb" | "hml";
 /** For the file picker. */
 export const AERO_BUILDER_EXTENSIONS = [".hma"];
+export const PROTO_BUILDER_EXTENSIONS = [".hml"];
 export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".bmi", ".bmc", ".mek", ".ssw"];
 export const VEHICLE_BUILDER_EXTENSIONS = [".hmv"];
 
@@ -65,6 +66,20 @@ export function readBuilder(kind: Exclude<BuilderKind, "hmv" | "hma" | "hmb" | "
   }
 }
 
+const NOT_OURS = /^(.+) (?:is|are) not in our equipment table\.$/;
+const ARMORED_NOTE = /^The unit's \.mtf file marks (.+) as armored, which Mordel's record does not say\.$/;
+/** The importer's notes in the player's words here: without the items the record did find in the edition's own list, and without mordel.net or an .mtf file the player never saw. */
+function reworded(notes: readonly string[], record: MechRecord): string[] {
+  const found = new Set(record.mounts.filter((m) => m.equipmentId !== null).map((m) => m.name));
+  return notes.flatMap((note) => {
+    if (MORDEL_NOTE.test(note) || UNKNOWN_NOTE.test(note)) return [];
+    const unmatched = NOT_OURS.exec(note)?.[1]?.split(", ");
+    const left = unmatched?.filter((name) => !found.has(name.replace(/^(?:IS|CL) /, "")));
+    if (unmatched && left && left.length < unmatched.length) return left.length === 0 ? [] : [`${left.join(", ")} ${left.length === 1 ? "is" : "are"} not in our equipment table.`];
+    return [note.replace(ARMORED_NOTE, "The file has $1 as an armored component.").replace(/^Mordel does/, "The file does")];
+  });
+}
+
 /** The old builders rounded a ferro-fibrous armor's points up, so many a design has one point more than its armor's weight buys, and is half a ton over here. */
 function pointTooMany(record: MechRecord, catalog: Catalog): boolean {
   const over = (of: MechRecord) => (weights(of, catalog.factsOf).total ?? 0) > of.tons;
@@ -86,12 +101,12 @@ export function fromVehicleBuilderFile(data: Uint8Array, catalog: Catalog, editi
   }
 }
 
-/** What the player is told of the builders' files that hold no 'Mech. An .hmv file has its own reader above, and an .hma file ./hma.ts, which the aerospace import calls. */
+/** What the player is told of the builders' files that hold no 'Mech. An .hmv file has its own reader above, and an .hma file ./hma.ts and an .hml file ./hml.ts, which the imports of those kinds call. */
 const NO_MECH = {
   hmv: "This is a Heavy Metal Vehicle file (.hmv). It holds a combat vehicle, not a 'Mech. Nothing was imported.",
   hma: "This is a Heavy Metal Aero file (.hma). It holds an aerospace unit, not a 'Mech. Nothing was imported.",
-  hmb: "This is a Heavy Metal Battle Armor file (.hmb). We cannot read those yet. Nothing was imported.",
-  hml: "This is a Heavy Metal Lite file (.hml), which holds a ProtoMech. We cannot read those yet. Nothing was imported.",
+  hmb: "This is a Heavy Metal Battle Armor file (.hmb). We have seen only one, too few to work out how the program wrote them, so we cannot read it yet. Nothing was imported.",
+  hml: "This is a Heavy Metal Lite file (.hml). It holds a ProtoMech, not a 'Mech. Nothing was imported.",
 };
 
 /** An old builder's file as a record, unsaved, with notes for the player; undefined when the file is not one. */
@@ -113,6 +128,6 @@ export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: s
   if (pointTooMany(result.record, catalog)) mech.notes.push("The design has one armor point more than the armor's weight buys, as its builder rounded up. By our rules that is half a ton too heavy; take one point off.");
   return {
     ...result,
-    notes: [`We read this from a file of ${mech.tool}. It is not saved until you save it. The file does not name its designer.`, ...mech.notes, ...result.notes.filter((note) => !MORDEL_NOTE.test(note) && !UNKNOWN_NOTE.test(note)).map((note) => note.replace(/^Mordel does/, "The file does"))],
+    notes: [`We read this from a file of ${mech.tool}. It is not saved until you save it. The file does not name its designer.`, ...mech.notes, ...reworded(result.notes, result.record)],
   };
 }

@@ -26,6 +26,10 @@ export class Bytes {
   peek(at: number): number {
     return this.view.getUint16(at, true);
   }
+  /** The 64-bit number at a place, without moving. */
+  real(at: number): number {
+    return this.view.getFloat64(at, true);
+  }
   skip(count: number): void {
     this.at += count;
   }
@@ -50,13 +54,15 @@ export interface Coded {
   doubt?: string;
 }
 
-/** One critical slot. `item` is our own name for what is there; a part of the chassis is named by its kind, since its tech base is only known when the whole file is read. */
+/** One critical slot. `item` is our own name for what is there; a part of the chassis is named by its kind, since its tech base is only known when the whole file is read.
+ * `armored`: an armored component. */
 export type Cell =
-  | { kind: "fixed"; name: string }
-  | { kind: "engine" | "gyro" | "structure" }
+  | { kind: "fixed"; name: string; armored?: boolean }
+  | { kind: "engine" | "gyro"; armored?: boolean }
+  | { kind: "structure" }
   | { kind: "armor"; type?: string }
   | { kind: "sink"; tech?: Tech }
-  | { kind: "item"; name: string; tech: Tech; rear?: boolean; pod?: boolean };
+  | { kind: "item"; name: string; tech: Tech; rear?: boolean; pod?: boolean; armored?: boolean };
 export type Slots = Record<BuilderLocation, (Cell | null)[]>;
 
 export interface BuilderMech {
@@ -150,13 +156,14 @@ export function builderMtf(mech: BuilderMech): string {
 
   const line = (cell: Cell | null): string => {
     if (cell === null) return "-Empty-";
+    const armored = "armored" in cell && cell.armored ? " (ARMORED)" : "";
     switch (cell.kind) {
       case "fixed":
-        return cell.name;
+        return `${cell.name}${armored}`;
       case "engine":
-        return "Fusion Engine";
+        return `Fusion Engine${armored}`;
       case "gyro":
-        return "Gyro";
+        return `Gyro${armored}`;
       case "structure":
         return `${word(structureTech)} ${mech.structure}`;
       case "armor":
@@ -164,7 +171,7 @@ export function builderMtf(mech: BuilderMech): string {
       case "sink":
         return tagged(mech.sinkKind === "Single" ? "Heat Sink" : `${mech.sinkKind} Heat Sink`, cell.tech ?? sinkTech);
       default:
-        return `${tagged(cell.name, cell.tech)}${cell.rear ? " (R)" : ""}${cell.pod ? " (OMNIPOD)" : ""}`;
+        return `${tagged(cell.name, cell.tech)}${cell.rear ? " (R)" : ""}${cell.pod ? " (OMNIPOD)" : ""}${armored}`;
     }
   };
 

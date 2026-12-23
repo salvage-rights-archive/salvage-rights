@@ -149,10 +149,10 @@ describe("The other Heavy Metal files with no 'Mech in them", () => {
   it("says what each one is", () => {
     const bytes = (text: string) => Uint8Array.from(text, (c) => c.charCodeAt(0));
     expect(message(hmaFile())).toContain("It holds an aerospace unit, not a 'Mech");
-    expect(message(bytes("HMBAV1.00\x01\x00"))).toContain("Heavy Metal Battle Armor file (.hmb). We cannot read those yet");
+    expect(message(bytes("HMBAV1.00\x01\x00"))).toContain("Heavy Metal Battle Armor file (.hmb). We have seen only one");
     // A ProtoMech's file has the first words of a vehicle's, then its tons and the length of its name.
     const lite = bytes("V2.00\x01\x00\x05\x00\x0a\x00Test Proto\x04\x00TP-1");
-    expect([builderKind(lite), message(lite)]).toEqual(["hml", expect.stringContaining("which holds a ProtoMech. We cannot read those yet")]);
+    expect([builderKind(lite), message(lite)]).toEqual(["hml", expect.stringContaining("It holds a ProtoMech, not a 'Mech")]);
     expect(builderKind(bytes("V2.00\x01\x00\x08\x00\x00\x00\x00\x00\x00\x00"))).toBe("hmv");
     expect(builderKind(hmpFile())).toBe("hmp");
   });

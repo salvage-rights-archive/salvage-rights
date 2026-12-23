@@ -14,6 +14,7 @@ import { toBaBlk } from "../rules/battlearmor/blk";
 import { toBuildingBlk } from "../rules/building/blk";
 import { newEmplacement } from "../rules/building/make";
 import { newBaRecord } from "../rules/battlearmor/record";
+import { hmlFile } from "../rules/builder-files/fixtures";
 import { hmaFile } from "../rules/builder-files/hma-fixture";
 import { loadCatalog } from "../rules/catalog";
 import { toInfantryBlk } from "../rules/infantry/blk";
@@ -151,6 +152,14 @@ describe("Importing a MegaMekLab .blk file on the Classic home", () => {
     expect(await screen.findByRole("heading", { level: 1, name: /Test Kestrel/ })).toBeTruthy();
     expect((await (await openAeroStorage()).list())[0]?.chassis?.configurations).toHaveLength(1);
     await nothingElse();
+  });
+
+  it("saves a Heavy Metal Lite file (.hml) and opens the ProtoMech editor with the reader's notes", async () => {
+    renderClassic("protomech");
+    await userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel.*\(\.hml\)$/), new File([hmlFile()], "Proto1.hml"));
+    expect(await screen.findByRole("heading", { level: 1, name: /Test Proto/ })).toBeTruthy();
+    expect(screen.getByText(/We read this from a file of Heavy Metal Lite/)).toBeTruthy();
+    expect(await (await openProtoStorage()).list()).toHaveLength(1);
   });
 
   it("offers the aerospace page for an .hma file dropped on the 'Mech page, and says a cut one is damaged", async () => {

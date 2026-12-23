@@ -108,18 +108,27 @@ export function hmpFile(o: HmpOptions = {}): Uint8Array<ArrayBuffer> {
   return out.data;
 }
 
-export function dbmFile(): Uint8Array<ArrayBuffer> {
+export interface DbmOptions {
+  /** Header numbers by place, over the plain ones. */
+  header?: Record<number, number>;
+  /** What the engine weighs, by the file. */
+  engineTons?: number;
+  /** A slot's words and number, over the plain ones. */
+  put?: [loc: string, slot: number, label: string, code: number, armored?: boolean][];
+}
+export function dbmFile(options: DbmOptions = {}): Uint8Array<ArrayBuffer> {
   const LABELS: Partial<Record<Word, string>> = { life: "Life Support", sensors: "Sensors", cockpit: "Cockpit", shoulder: "Shoulder", upper: "Upper Arm Actuator", lower: "Lower Arm Actuator", hand: "Hand Actuator", hip: "Hip", thigh: "Upper Leg Actuator", shin: "Lower Leg Actuator", foot: "Foot Actuator" };
   const CODES: Partial<Record<Word, number>> = { engine: 1011, gyro: 1012, sink: 1004, laser: 22, lrm: 36, ammo: 52 };
   const out = new Out().chars("Drawing Board Mech", 25).u16(2, 0).text("Test Walker").text("TW-1").text("").u16(20).f64(20).f64(0);
-  const header = Array.from({ length: 50 }, () => 0);
-  for (const [at, value] of [[0, 5], [1, 8], [2, 10], [23, 4], [24, 10], [30, 64]] as const) header[at] = value;
-  out.u16(...header);
+  const header = Array.from({ length: 38 }, () => 0);
+  for (const [at, value] of [[0, 5], [1, 8], [2, 10], [23, 4], [24, 10], [30, 64], ...Object.entries(options.header ?? {}).map(([k, v]) => [Number(k), v] as const)] as const) header[at] = value;
+  out.u16(...header).f64(options.engineTons ?? 0).u16(0, 0, 0, 0, 0, 0, 0, 0);
   out.u16(ARMOR.LA, ARMOR.LT, ARMOR.LL, ARMOR.RL, ARMOR.RT, ARMOR.RA, ARMOR.CT, ARMOR.HD, ARMOR.LTR, ARMOR.RTR, ARMOR.CTR, 0);
   for (const [place, loc] of (["LA", "LT", "LL", "RL", "RT", "RA", "CT", "HD"] as const).entries())
     for (const [slot, word] of slotsOf(loc).entries()) {
       const rear = loc === "LT" && word === "laser";
-      out.text((word && LABELS[word]) ?? "").u16(slot, place).u16(0, 0, 0, 0, 0, 0, rear ? 65535 : 0, 0, 0).text(word && CODES[word] ? "0" : "-1").u16((word && CODES[word]) ?? 65535);
+      const own = options.put?.find(([where, at]) => where === loc && at === slot);
+      out.text(own ? own[2] : ((word && LABELS[word]) ?? "")).u16(slot, place).u16(0, 0, 0, 0, own?.[4] ? 65535 : 0, 0, rear ? 65535 : 0, 0, 0).text(own || (word && CODES[word]) ? "0" : "-1").u16(own ? own[3] : ((word && CODES[word]) ?? 65535));
     }
   return out.data;
 }
@@ -229,5 +238,16 @@ export function hmvFile(parts: HmvParts = {}): Uint8Array<ArrayBuffer> {
   out.u16(parts.supercharger ?? 0, 0, parts.modification ?? 0, parts.special ?? 0, 0, 0, 0, 0, parts.theaters ?? 0).u8(...zeros(10)).u16(custom.length);
   for (const [name, tons] of custom) out.u8(...zeros(4)).text(name).text("").text("0").u8(...zeros(6)).text("0").u8(...zeros(16), ...f32(tons), ...zeros(14)).text("0").u16(0).text("3050").u8(...zeros(6));
   for (let i = 0; i < 7; i += 1) out.text("(Unknown)");
+  return out.data;
+}
+
+/** A made-up ProtoMech of Heavy Metal Lite: an SRM 2 in the right arm and an LRM 3 in the torso. Weapons are [number, shots] by place: main gun, right arm, left arm, torso, torso. */
+export function hmlFile(o: { weapons?: [code: number, shots: number][] } = {}): Uint8Array<ArrayBuffer> {
+  const weapons = o.weapons ?? [[0, 0], [79, 0], [0, 0], [235, 8], [0, 0]];
+  const out = new Out().chars("V2.00", 5).u16(1, 5).text("Test Proto").text("TP-1").u16(2);
+  out.u16(...Array.from({ length: 16 }, () => 0)).text("P  5 0 4 4 1").u16(0, 0, 45, 5, 4, 2);
+  out.u16(3, 2, 1, 1, 7, 4, weapons.filter(([code]) => code !== 0).length);
+  for (const [code, shots] of weapons) out.u16(code, 0, shots);
+  for (const text of ["Fast and small.", "None", "", "", "", "", "Made up for a test."]) out.text(text);
   return out.data;
 }

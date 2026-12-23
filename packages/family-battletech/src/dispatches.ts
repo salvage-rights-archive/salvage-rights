@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "news",
+    title: "The Drawing Board read properly, and Heavy Metal Lite's ProtoMechs",
+    text: "Files of The Drawing Board (.dbm) now come in with their engine, gyro, cockpit, armor, structure, heat sink and targeting types, and with over 400 of the program's items, where before we knew only the common ones. We checked the reader on 2,362 designs saved from the old web. ProtoMechs of Heavy Metal Lite (.hml) open too: choose ProtoMechs on the Classic BattleTech home page and use the file import there.",
+  },
+  {
+    date: "2026-12-23",
     kind: "patched",
     title: "Double heat sinks for designs we had read as single",
     text: "Some pages of the old Solaris7 site print a 'Mech's heat sinks as \"10 [20]\": ten double ones. We had read those as single. About 50 designs now carry the doubles their designers gave them, among them the Bartheon, the Maori, the Bond, the Tremor and the Warhammer WHM2-OKP. The Felis Domesticus CT-IIC is back on four legs, as its designer describes it, which is also why its front legs can carry 13 points of armor. New from the designers' own files: the Suicide and the Zoomer, and the Iai has its scabbard.",
