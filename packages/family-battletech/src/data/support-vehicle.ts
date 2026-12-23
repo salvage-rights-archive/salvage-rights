@@ -85,10 +85,10 @@ export interface SvMotive {
 }
 
 export const SV_MOTIVES: SvMotive[] = [
-  { id: "airship", label: "Airship", maxTons: 300, sheet: "airship", air: true, costDivisor: 10_000, bvModifier: 0.7, restricted: "Woods, hills and structures at the unit's altitude", hasLargeSheet: false, level: "standard" },
+  { id: "airship", label: "Airship", maxTons: 1000, sheet: "airship", air: true, costDivisor: 10_000, bvModifier: 0.7, restricted: "Woods, hills and structures at the unit's altitude", hasLargeSheet: false, level: "standard" },
   { id: "fixed-wing", label: "Fixed-wing", maxTons: 200, sheet: "fighter", air: true, costDivisor: 50, bvModifier: 1.0, restricted: "Woods, hills and structures at the unit's altitude", hasLargeSheet: false, level: "standard" },
   { id: "hover", label: "Hover", maxTons: 100, sheet: "ground", air: false, costDivisor: 50, bvModifier: 0.7, restricted: "Light and heavy woods", hasLargeSheet: true, level: "standard" },
-  { id: "naval", label: "Naval", maxTons: 300, sheet: "naval", air: false, costDivisor: 100_000, bvModifier: 0.6, restricted: "All but water of depth 1 or more", hasLargeSheet: false, level: "standard" },
+  { id: "naval", label: "Naval", maxTons: 100_000, sheet: "naval", air: false, costDivisor: 100_000, bvModifier: 0.6, restricted: "All but water of depth 1 or more", hasLargeSheet: true, level: "standard" },
   // TO:AUE p. 55 (types and record sheets: Ground, Large Ground over 300 tons), p. 229 (1 + tons / 250), p. 190 (unit type modifier 0.6).
   { id: "rail", label: "Rail", maxTons: 600, sheet: "ground", air: false, costDivisor: 250, bvModifier: 0.6, restricted: "All but rail hexes (MagLev rails for a MagLev unit)", hasLargeSheet: true, level: "advanced", cite: RAIL_PAGES.types },
   { id: "tracked", label: "Tracked", maxTons: 200, sheet: "ground", air: false, costDivisor: 100, bvModifier: 0.9, restricted: "Heavy woods, water of depth 1 or more", hasLargeSheet: true, level: "standard" },
@@ -116,6 +116,8 @@ export interface SvWeightRow {
 export const SV_WEIGHTS: SvWeightRow[] = [
   { motive: "airship", size: "small", min: 0.1, max: 4.999, minRating: "A", availability: "C-D-C", chassis: 0.2, engine: 0.004 },
   { motive: "airship", size: "medium", min: 5, max: 300, minRating: "B", availability: "D-E-D", chassis: 0.25, engine: 0.008 },
+  // The large airship and the large naval vessel: TO:AUE p. 57, Advanced Support Vehicle Weight Table.
+  { motive: "airship", size: "large", min: 300.5, max: 1000, minRating: "C", availability: "D-E-D", chassis: 0.3, engine: 0.012 },
   { motive: "fixed-wing", size: "small", min: 0.1, max: 4.999, minRating: "B", availability: "C-D-C", chassis: 0.08, engine: 0.005 },
   { motive: "fixed-wing", size: "medium", min: 5, max: 100, minRating: "B", availability: "C-D-C", chassis: 0.1, engine: 0.01 },
   { motive: "fixed-wing", size: "large", min: 100.5, max: 200, minRating: "B", availability: "D-E-D", chassis: 0.15, engine: 0.015 },
@@ -124,6 +126,7 @@ export const SV_WEIGHTS: SvWeightRow[] = [
   { motive: "hover", size: "large", min: 50.5, max: 100, minRating: "C", availability: "B-C-B", chassis: 0.3, engine: 0.008 },
   { motive: "naval", size: "small", min: 0.1, max: 4.999, minRating: "A", availability: "C-D-C", chassis: 0.12, engine: 0.004 },
   { motive: "naval", size: "medium", min: 5, max: 300, minRating: "A", availability: "C-D-C", chassis: 0.15, engine: 0.007 },
+  { motive: "naval", size: "large", min: 300.5, max: 100_000, minRating: "B", availability: "C-E-D", chassis: 0.17, engine: 0.009 },
   // TO:AUE p. 57, Advanced Support Vehicle Weight Table.
   { motive: "rail", size: "small", min: 0.1, max: 4.999, minRating: "A", availability: "C-C-C", chassis: 0.15, engine: 0.003 },
   { motive: "rail", size: "medium", min: 5, max: 300, minRating: "A", availability: "C-C-C", chassis: 0.2, engine: 0.004 },
@@ -275,6 +278,19 @@ export const SV_AIRSHIP_SI = { share: 0.02, min: 1 };
 export const SV_SPEED = { flank: 1.5, airshipStep: 0.25, airshipMaxSafe: 2 };
 
 /** Maximum armor factor, by motive type: a base of 4 and a share per ton, down (p. 134, errata for WiGE). */
+/** An airship or a naval vessel over 300 tons (TO:AUE pp. 53-73, Advanced): its item slots as a large rail unit's, its armor (p. 69), a naval vessel's structure
+ * in each location (p. 60), the base crew (p. 66), and the turrets of a naval vessel, one for each hex of its length (pp. 57, 60). */
+export const SV_VESSEL = {
+  over: 300,
+  armor: { base: 89, share: 0.05 },
+  structure: { base: 30, perTons: 2000 },
+  crew: { base: 3, perTons: { airship: 500, naval: 5000 } as Record<string, number> },
+  hexes: [{ upTo: 500, hexes: 1 }, { upTo: 6000, hexes: 3 }, { upTo: 12_000, hexes: 5 }, { upTo: 30_000, hexes: 7 }, { upTo: 100_000, hexes: 9 }],
+  /** A sub-capital weapon's gunners: one for each 50 tons of it (p. 222). */
+  subCapitalPerGunner: 50,
+  types: { book: "Tactical Operations: Advanced Units and Equipment", page: 55 },
+  turrets: { book: "Tactical Operations: Advanced Units and Equipment", page: 60 },
+} as const;
 export const SV_ARMOR_MAX: Record<SvMotiveId, number> = { airship: 0.334, naval: 0.334, wige: 0.5, rail: 0.5, "fixed-wing": 1, hover: 1, vtol: 1, tracked: 2, wheeled: 2 };
 export const SV_ARMOR_BASE = 4;
 export const SV_ROTOR_MAX = 2;

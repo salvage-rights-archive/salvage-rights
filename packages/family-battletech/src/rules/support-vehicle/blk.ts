@@ -437,6 +437,7 @@ export function toSvBlk(record: SupportVehicleRecord, catalog: Catalog): { fileN
     : (record.motive === "rail" && record.engine.type === "maglev") || hasMaglevCoupler(record) ? "MagLev"
     : (own(MOTION_WORDS, record.motive) ?? record.motive);
   put("motion_type", motion);
+  if ((record.turrets ?? 1) > 1) warnings.push("MegaMek's file has one turret for this unit, so what is in the others, and their armor, is not in the file.");
   if (record.motive === "airship") warnings.push("We have no airship file of MegaMek's to compare with, so check that MegaMek opens this one.");
 
   // Transporters first: what is not one goes into the equipment blocks.

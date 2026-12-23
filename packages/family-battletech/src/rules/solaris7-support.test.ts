@@ -4,7 +4,7 @@ import { SOLARIS7_SUPPORT } from "../data/solaris7-support";
 import { loadCatalog } from "./catalog";
 import { solaris7SupportOf } from "./solaris7-support";
 import { checkSv } from "./support-vehicle/checks";
-import { crewTally, engineTons, playFlank, structureTons, svTally } from "./support-vehicle/sv";
+import { armorLocations, crewTally, engineTons, playFlank, structurePoints, structureTons, svTally } from "./support-vehicle/sv";
 import type { SupportVehicleRecord } from "./support-vehicle/sv";
 
 const catalog = await loadCatalog();
@@ -38,6 +38,13 @@ describe("the support vehicles of the Solaris7 forum", () => {
     expect(tons("solaris7-bay-support-airship-trap")).toEqual([39, 22, 0.5, 73.5]);
     // with its fuel and power amplifiers; 33 lasers share one targeting computer of 9 tons
     expect(tons("solaris7-bay-support-airship-pulse")).toEqual([75, 54, 23, 66, 3, 3.5, 3.5, 72]);
+    expect(tons("solaris7-bay-support-airship-cargo")).toEqual([198, 24.5, 2.5, 775]);
+    expect(tons("solaris7-bay-support-airship-laser")).toEqual([198, 37.5, 528, 6.5, 18, 212]);
+  });
+  it("the Akula weighs as its thread prints it: two turrets of 3 tons each, 41 points of structure in each location", () => {
+    const akula = open("solaris7-bay-support-akula");
+    expect(svTally(akula, catalog).lines.map((line) => line.tons)).toEqual([8583.5, 5940, 66.5, 6, 126, 7278]);
+    expect([structurePoints(akula), playFlank(akula), armorLocations(akula)]).toEqual([41, 9, ["f", "fl", "fr", "bl", "br", "b", "t", "t2"]]);
   });
   it("are no other id's", () => {
     expect(solaris7SupportOf("solaris7-vehicle-1", catalog)).toBeUndefined();

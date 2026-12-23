@@ -131,9 +131,10 @@ export function svBv(record: SupportVehicleRecord, catalog: Catalog, pilot: Pilo
   }
   // Rear-firing weapons count half; where the forward-arc ones are worth less, they are halved instead. The turret is in no arc.
   const isRear = (w: { location: string }) => w.location === "b" || w.location === "bl" || w.location === "br";
+  const inTurret = (w: { location: string }) => /^t[2-9]?$/.test(w.location);
   const rear = weapons.filter(isRear).reduce((s, w) => s + w.bv, 0);
-  const forward = weapons.filter((w) => !isRear(w) && w.location !== "t").reduce((s, w) => s + w.bv, 0);
-  const halved = forward < rear ? (w: { location: string }) => !isRear(w) && w.location !== "t" : isRear;
+  const forward = weapons.filter((w) => !isRear(w) && !inTurret(w)).reduce((s, w) => s + w.bv, 0);
+  const halved = forward < rear ? (w: { location: string }) => !isRear(w) && !inTurret(w) : isRear;
   let weaponBv = 0;
   for (const w of weapons) weaponBv += halved(w) ? w.bv * SV_BV.rearFactor : w.bv;
   const ammoByModel = new Map<string, number>();

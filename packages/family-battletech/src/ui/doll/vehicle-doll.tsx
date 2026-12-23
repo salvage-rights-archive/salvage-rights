@@ -6,8 +6,8 @@ import { bareDeck, chinTurret, emplacementGear, rotorHub, tandemRotorHubs, tande
 /*
  * The vehicle paper doll: a hull seen from above for each motive type, with the locations the unit lists. `unit.layout` is
  * the motive type (tracked, wheeled, hover, wige, vtol, naval, hydrofoil, submarine); the turrets come from the locations:
- * `t` is one turret (on a VTOL, the chin turret), `ft` and `bt` are a front and a rear turret, and with neither the deck is
- * bare. Location codes: `f` front, `l` left side, `r` right side, `b` rear, `rot` rotor; a large vehicle whose sides are two
+ * `t` is one turret (on a VTOL, the chin turret), `ft` and `bt` are a front and a rear turret, `t` with `t2`, `t3` and so on are a
+ * ship's turrets in a row from the bow, and with none the deck is bare. Location codes: `f` front, `l` left side, `r` right side, `b` rear, `rot` rotor; a large vehicle whose sides are two
  * locations each lists `fl`, `fr`, `bl` and `br` in place of `l` and `r`. Armor and structure are the same figure, the
  * structure one drawn smaller by its frame. A VTOL with a rotor fore and aft has a hull of its own, under the layout id
  * `TANDEM_VTOL_LAYOUT`: its `rot` location is the two rotor heads together. `unit.fittings` names what else the hull carries
@@ -57,9 +57,10 @@ const built = new Map<string, IFigureLayout>();
 export const vehicleLayout = (unit: IFigureUnit): IFigureLayout => {
     const hull = hullFor(unit.layout);
     const has = (code: string): boolean => unit.locations.some((each) => each.code === code);
-    const dual = has("ft") && has("bt"), single = !dual && has("t"), vtol = hull.motive === "vtol", tandem = hull.tandem === true, split = has("fl") || has("fr") || has("bl") || has("br");
+    const row = has("t") && has("t2") ? unit.locations.filter((each) => /^t[2-9]?$/.test(each.code)).map((each) => each.code) : [];
+    const dual = has("ft") && has("bt"), single = !dual && row.length === 0 && has("t"), vtol = hull.motive === "vtol", tandem = hull.tandem === true, split = has("fl") || has("fr") || has("bl") || has("br");
     const gear = unit.fittings?.includes(EMPLACEMENT_FITTING) ? emplacementGear(hull) : undefined;
-    const key = `${hull.motive}${tandem ? "-tandem" : ""}|${dual ? 2 : single ? 1 : 0}|${has("rot") ? "rot" : ""}|${split ? "split" : ""}|${gear ? EMPLACEMENT_FITTING : ""}`;
+    const key = `${hull.motive}${tandem ? "-tandem" : ""}|${row.length > 0 ? `row${String(row.length)}` : dual ? 2 : single ? 1 : 0}|${has("rot") ? "rot" : ""}|${split ? "split" : ""}|${gear ? EMPLACEMENT_FITTING : ""}`;
     const known = built.get(key);
     if (known) return known;
 
@@ -123,6 +124,16 @@ export const vehicleLayout = (unit: IFigureUnit): IFigureLayout => {
     } else if (single) {
         const top = column.top + BARREL.single;
         locations.push({ code: "t", part: turret(width, column.bottom - (split ? LABEL_STRIP.splitSingle : LABEL_STRIP.single) - top, BARREL.single), at: { x: 0, y: top }, label: ["TURRET", ""], labelAt: [0, column.bottom + TURRET_NAME_DROP], labelAnchor: "middle", labelStands: true });
+    } else if (row.length > 0) {
+        // A ship's turrets, bow to stern, named by their numbers to the left and the right in turn.
+        const zone = length / row.length, barrel = Math.min(BARREL.dual, zone * 0.25), shell = zone - barrel - DUAL_TURRETS.gap;
+        const out = reach + DUAL_TURRETS.out;
+        row.forEach((code, i) => {
+            const at = column.top + i * zone + barrel, left = i % 2 === 0;
+            locations.push({
+                code, part: turret(width, shell, barrel), at: { x: 0, y: at }, label: ["TURRET", String(i + 1), ""], labelAt: [left ? -out : out, at + shell / 2 - DUAL_TURRETS.rise], labelAnchor: left ? "end" : "start",
+            });
+        });
     } else if (dual) {
         const zone = length / 2, shell = zone - BARREL.dual - DUAL_TURRETS.gap;
         // Beyond everything drawn beside the hull, the jack pads of emplacement gear too.

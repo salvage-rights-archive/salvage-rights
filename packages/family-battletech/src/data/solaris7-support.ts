@@ -9,7 +9,7 @@ export interface Solaris7Support {
   /** The day it was posted. */
   readonly posted: string;
   readonly url: string;
-  readonly build: Pick<SupportVehicleRecord, "motive" | "tons" | "structure" | "cruise" | "engine" | "fuelTons" | "turret" | "armor" | "fireControl"> & Partial<Pick<SupportVehicleRecord, "year" | "extraCrew" | "heatSinks">>;
+  readonly build: Pick<SupportVehicleRecord, "motive" | "tons" | "structure" | "cruise" | "engine" | "fuelTons" | "turret" | "armor" | "fireControl"> & Partial<Pick<SupportVehicleRecord, "year" | "techBase" | "extraCrew" | "heatSinks" | "turrets">>;
   readonly items: readonly SupportItem[];
   /** What its thread leaves out, and where we differ from it. */
   readonly remarks: readonly string[];
@@ -78,7 +78,7 @@ export const SOLARIS7_SUPPORT: readonly Solaris7Support[] = [
       ["drone-carrier-control-system-is", "body", 1, 5], ["ammo-machine-gun-is", "body", 1, 0.5],
     ],
     remarks: ["The rules keep sub-capital weapons for large ground and naval vehicles: an airship with one is the designer's idea. The post prints a Battle Value of 388; ours is 298."],
-    breaks: ["SCL/1 is not printed for Support Vehicles."],
+    breaks: ["SCL/1 is for Large tracked, rail and naval Support Vehicles only."],
   },
   {
     row: ["solaris7-bay-support-airship-trap", "Booby Trap Airship", "", 135, "Thunder", [], 0],
@@ -101,5 +101,46 @@ export const SOLARIS7_SUPPORT: readonly Solaris7Support[] = [
     },
     items: [["small-pulse-laser-is", "f", 33], ["targeting-computer-is", "body"], ["cargo-standard-is", "body", 1, 30]],
     remarks: ["The post gives it no name, and no places for its armor and lasers: those are ours, with every laser in front."],
+  },
+  {
+    row: ["solaris7-bay-support-airship-cargo", "Cargo Airship", "", 1000, "Thunder", [], 0],
+    posted: "2019-07-23",
+    url: "http://solaris7.com/thread/airships-what-could-possibly-go-wrong/",
+    build: {
+      motive: "airship", tons: 1000, structure: { rating: "F", mods: [] }, cruise: 0.25, engine: { type: "fusion", rating: "F" }, fuelTons: 0, turret: false,
+      armor: { bar: 5, rating: "F", points: { f: 23, l: 23, r: 22, b: 22 } }, fireControl: "none",
+    },
+    items: [["bay-mech-is", "body", 5], ["bay-door-is", "f"], ["bay-door-is", "l", 2], ["bay-door-is", "r", 2], ["compartment-infantry-is", "body", 1, 25]],
+    remarks: ["The post gives no places for its armor and its five doors: those are ours."],
+  },
+  {
+    row: ["solaris7-bay-support-airship-laser", "Laser Airship", "", 1000, "Thunder", [], 0],
+    posted: "2019-07-23",
+    url: "http://solaris7.com/thread/airships-what-could-possibly-go-wrong/",
+    build: {
+      motive: "airship", tons: 1000, techBase: "clan", structure: { rating: "F", mods: [] }, cruise: 1.5, engine: { type: "fusion", rating: "F" }, fuelTons: 0, heatSinks: { count: 528 }, turret: false,
+      armor: { bar: 6, rating: "C", points: { f: 34, l: 34, r: 34, b: 33 } }, fireControl: "advanced",
+    },
+    items: [["er-large-laser-clan", "f", 44], ["targeting-computer-clan", "body"]],
+    remarks: ["The post gives it no name, and no places for its armor and lasers: those are ours, with every laser in front."],
+  },
+  {
+    row: ["solaris7-bay-support-akula", "Akula", "Missile Submarine", 22_000, "Luxan", [], 0],
+    posted: "2017-10-06",
+    url: "http://solaris7.com/thread/akula-missile-submarine/",
+    build: {
+      motive: "naval", tons: 22_000, structure: { rating: "E", mods: ["submersible", "armored"] }, cruise: 6, engine: { type: "fusion", rating: "E" }, fuelTons: 0, turret: true, turrets: 2,
+      armor: { bar: 10, rating: "E", points: { f: 170, fl: 160, fr: 160, bl: 160, br: 160, b: 137, t: 120, t2: 120 } }, fireControl: "advanced",
+    },
+    items: [
+      ["piranha-is", "body", 12], ["ammo-piranha-is", "body", 1, 3600], ["lrt-15-is", "t", 4], ["lrt-15-is", "t2", 4], ["ammo-lrt-15-is", "body", 2, 12], ["remote-sensor-dispenser-is", "b", 2], ["guardian-ecm-suite-is", "body"],
+      ["cargo-standard-is", "body", 1, 1980], ["field-kitchen-is", "body"], ["escape-pod-maritime-is", "body", 7], ["quarters-second-class-is", "body", 40], ["quarters-first-class-is", "body", 7], ["mash-core-unit-is", "body"],
+      ["communications-equipment-is", "body", 1, 10],
+    ],
+    remarks: [
+      "Its turrets are over the second and the fifth hex of its length, and its launchers fire straight up from the hull. Luxan counted 254 of its 255 item slots; by our count its items take 262 and its armor 2.",
+      "The thread prints a Battle Value of 45,562. Ours leaves the torpedoes out: no Battle Value table has a line for them.",
+    ],
+    breaks: ["The items use 262 slots, but the unit has 253 (255 for its weight, less 2 slots to the armor).", "Piranha is a weapon in the body, which has no firing arc; put it in a side, the rear, the front or the turret."],
   },
 ];

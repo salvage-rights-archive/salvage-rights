@@ -9,7 +9,7 @@ import { mountableOn } from "../catalog";
 import { DEFAULT_LEVEL, levelAtLeast } from "../levels";
 import { phaseIn, windowOf } from "../time";
 import { subjectOf } from "../vehicle/availability";
-import { isFlatCar, isSmall, largeOnly, sizeOf, svSlotsOf } from "./sv";
+import { isFlatCar, isSmall, isSubCapital, largeOnly, sizeOf, svSlotsOf, takesSubCapital } from "./sv";
 import type { SupportVehicleRecord } from "./sv";
 
 const level = (record: Pick<SupportVehicleRecord, "rulesLevel">) => record.rulesLevel ?? DEFAULT_LEVEL;
@@ -22,6 +22,7 @@ export function lightMedium(row: EquipmentRow): boolean {
 /** True when the row is one the unit's size may carry at all (before any level, tech base or year): printed for Support Vehicles, light or medium weapons on a Small unit, never on a larger one. */
 export function mountsOnSize(row: EquipmentRow, record: Pick<SupportVehicleRecord, "tons" | "motive">): boolean {
   if (row.infantry !== undefined) return isSmall(record) && lightMedium(row);
+  if (isSubCapital(row)) return takesSubCapital(record);
   if (row.choiceFor !== undefined || !mountableOn(row, "vehicle") || svSlotsOf(row) === null) return false;
   if (isSmall(record) && row.kind === "weapon") return false;
   if (largeOnly(row) && sizeOf(record) !== "large") return false;

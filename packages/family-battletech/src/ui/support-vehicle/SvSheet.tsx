@@ -12,7 +12,7 @@ import { svBv } from "../../rules/support-vehicle/bv";
 import { svOfficialState } from "../../rules/support-vehicle/checks";
 import { svCost } from "../../rules/support-vehicle/cost";
 import {
-  armorLocations, armorTons, assignedArmor, crewTally, engineTons, flankMP, flatCarWord, fuelPoints, hasMaglevCoupler, isAir, isFlatCar, itemFacts, playCruise, playFlank, rangeKm, rowOf, sizeOf, structuralIntegrity, structurePoints, structureTons, svLocationName, svTally,
+  armorLocations, turretLocations, armorTons, assignedArmor, crewTally, engineTons, flankMP, flatCarWord, fuelPoints, hasMaglevCoupler, isAir, isFlatCar, itemFacts, playCruise, playFlank, rangeKm, rowOf, sizeOf, structuralIntegrity, structurePoints, structureTons, svLocationName, svTally,
 } from "../../rules/support-vehicle/sv";
 import type { SupportVehicleRecord } from "../../rules/support-vehicle/sv";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
@@ -121,7 +121,7 @@ export function svSheetQuirks(record: SupportVehicleRecord): SheetQuirks | undef
 }
 
 const TECH = { "inner-sphere": "Inner Sphere", clan: "Clan", mixed: "Mixed" } as const;
-const BLANKS: Record<string, string> = { ground: "Ground Vehicle", "large-ground": "Large Ground Vehicle", naval: "Naval Vehicle", vtol: "VTOL", airship: "Airship", fighter: "Conventional Fighter" };
+const BLANKS: Record<string, string> = { ground: "Ground Vehicle", "large-ground": "Large Ground Vehicle", "large-naval": "Large Naval Vessel", naval: "Naval Vehicle", vtol: "VTOL", airship: "Airship", fighter: "Conventional Fighter" };
 
 /** `quirksInPlay` marks the heat a quirk changes and adds the page of quirk effects. */
 export default function SvSheet({ record, catalog, textHeading, quirksInPlay = false }: { record: SupportVehicleRecord; catalog: Catalog; textHeading?: string; quirksInPlay?: boolean }) {
@@ -141,10 +141,10 @@ export default function SvSheet({ record, catalog, textHeading, quirksInPlay = f
   const engineWeight = engineTons(record);
   const range = rangeKm(record);
   const points = fuelPoints(record);
-  const sheetKind = motive === undefined ? "ground" : motive.hasLargeSheet && sizeOf(record) === "large" ? "large-ground" : motive.sheet;
+  const sheetKind = motive === undefined ? "ground" : motive.hasLargeSheet && sizeOf(record) === "large" ? (record.motive === "naval" ? "large-naval" : "large-ground") : motive.sheet;
   const si = structuralIntegrity(record);
   const data: [string, string][] = [
-    ["Type", `${motive?.label ?? record.motive}, ${sizeOf(record)}${record.turret ? ", with a turret" : ""}${isFlatCar(record) ? `, ${hasMaglevCoupler(record) ? "MagLev " : ""}${flatCarWord(record)}` : ""}`],
+    ["Type", `${motive?.label ?? record.motive}, ${sizeOf(record)}${record.turret ? (turretLocations(record).length > 1 ? `, with ${String(turretLocations(record).length)} turrets` : ", with a turret") : ""}${isFlatCar(record) ? `, ${hasMaglevCoupler(record) ? "MagLev " : ""}${flatCarWord(record)}` : ""}`],
     ["Tonnage", `${String(record.tons)} tons`],
     ["Tech base", TECH[record.techBase]],
     ["Year", record.year === null ? "not set" : String(record.year)],

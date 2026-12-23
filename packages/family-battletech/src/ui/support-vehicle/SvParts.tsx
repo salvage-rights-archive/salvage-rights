@@ -6,13 +6,13 @@ import { useState } from "react";
 import { useEraRoom } from "../eraChoice";
 import { bookName } from "../../data/editions";
 import type { TechRating } from "../../data/support-vehicle";
-import { RAIL_PAGES, SV_PAGES, SV_FIRE_CONTROL, TECH_LEVEL_TEXT, TECH_RATINGS, svEngineOf, svMotiveOf } from "../../data/support-vehicle";
+import { RAIL_PAGES, SV_PAGES, SV_FIRE_CONTROL, SV_VESSEL, TECH_LEVEL_TEXT, TECH_RATINGS, svEngineOf, svMotiveOf } from "../../data/support-vehicle";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { DEFAULT_LEVEL, techBaseChoices } from "../../rules/levels";
 import { chosenMunition, munitionShort, reloadCost } from "../../rules/munitions";
 import { barChoices, engineChoices, modChoices, motiveChoices } from "../../rules/support-vehicle/availability";
 import {
-  amplifierTons, canBeFlatCar, countsHalves, mountQty, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, crewTally, energyHeat, engineMinimumNote, engineRating, engineTons, flankMP, fuelPercent, fuelPoints, fuelPointKg, fuelTonsForRange, isAir, isSmall, itemFacts, maxArmorPoints, maxTonsOf, minRatingOf,
+  amplifierTons, canBeFlatCar, countsHalves, mountQty, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, maxTurrets, crewTally, energyHeat, engineMinimumNote, engineRating, engineTons, flankMP, fuelPercent, fuelPoints, fuelPointKg, fuelTonsForRange, isAir, isSmall, itemFacts, maxArmorPoints, maxTonsOf, minRatingOf,
   mountLocations, needsFuel, pointsPerTon, rangeKm, sizeOf, slotTally, structuralIntegrity, structurePoints, structureTons, svLocationName, weightRowOf,
 } from "../../rules/support-vehicle/sv";
 import type { SupportVehicleRecord } from "../../rules/support-vehicle/sv";
@@ -125,8 +125,18 @@ export function ChassisPanel({ record, onEdit }: PartProps) {
         {canHaveTurret(record) && (
           <label className="bt-check bt-grid__wide" htmlFor="field-turret">
             <input id="field-turret" type="checkbox" checked={record.turret} onChange={(event) => { onEdit((d) => { d.turret = event.target.checked; syncArmorLocations(d); }); }} />
-            Turret (one, in its own location)
+            {maxTurrets(record) > 1 ? "Turrets (each its own location)" : "Turret (one, in its own location)"}
           </label>
+        )}
+        {record.turret && (maxTurrets(record) > 1 || (record.turrets ?? 1) > 1) && (
+          <NumberField
+            id="field-turrets"
+            label="Number of turrets"
+            value={record.turrets ?? 1}
+            min={1}
+            hint={`At most ${String(maxTurrets(record))}: one for each hex of the vessel's length. ${bookName(SV_VESSEL.turrets.book)}, p. ${String(SV_VESSEL.turrets.page)}.`}
+            onValid={(n) => { onEdit((d) => { const count = Math.max(1, Math.min(9, Math.floor(n ?? 1))); if (count > 1) d.turrets = count; else delete d.turrets; syncArmorLocations(d); }, "turrets"); }}
+          />
         )}
         {canBeFlatCar(record) && (record.engine.type === "none" || record.flatCar === true) && (
           <label className="bt-check bt-grid__wide" htmlFor="field-flatCar">
@@ -236,7 +246,7 @@ export function ArmorPanel({ record, onEdit, selected, onSelect }: PartProps & {
   const assigned = assignedArmor(record);
   const extra = Object.entries(record.armor.points).filter(([loc, n]) => !here.includes(loc) && n !== 0).map(([loc]) => loc);
   const max = maxArmorPoints(record);
-  const cell = armorCell(record.armor.bar, record.armor.rating, record.motive);
+  const cell = armorCell(record.armor.bar, record.armor.rating, record.motive, record.tons);
   const weight = armorTons(record);
   const slots = armorSlots(record);
   return (

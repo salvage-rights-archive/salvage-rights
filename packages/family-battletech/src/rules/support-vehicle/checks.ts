@@ -1,7 +1,7 @@
 // The rules check for Support Vehicles: what is illegal or does not add up, each finding with the printed page it rests on. Findings are advice, never refusals:
 // nothing is removed from a record and nothing throws on one this version does not understand. They share the 'Mech check's `Finding` shape, so the same panel
 // shows them. Messages are our own words and state the numbers.
-import { RAIL_PAGES, RAIL_PAGE_FOR, SV_ARMOR_DATES, SV_PAGES, SV_ROTOR_MAX, SV_WEIGHT_RULES, ULTRA_LIGHT_BAR, svEngineOf, svModOf } from "../../data/support-vehicle";
+import { RAIL_PAGES, RAIL_PAGE_FOR, SV_ARMOR_DATES, SV_PAGES, SV_ROTOR_MAX, SV_VESSEL, SV_WEIGHT_RULES, ULTRA_LIGHT_BAR, svEngineOf, svModOf } from "../../data/support-vehicle";
 import type { SvMod } from "../../data/support-vehicle";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { mountableOn } from "../catalog";
@@ -20,7 +20,7 @@ import { svQuirkFindings } from "./quirks";
 import { fittingProblems } from "../vehicle-fittings";
 import {
   AMMO_MIN_TONS, AMMO_SMALL_MIN_TONS, SMALL_BIN, ammoIdOf, amplifierTons, armoredOnlyBar, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, crewTally, energyHeat, engineMinimumNote, engineMultiplier, engineTons,
-  flankMP, flatCarSpareTons, flatCarWord, fuelPercent, fuelPoints, hasMaglevCoupler, isAir, isFlatCar, isMaglevTrailer, isSmall, itemFacts, largeOnly, maxArmorPoints, maxTonsOf, minRatingOf, mountLocations, needsFuel, rangeKm, rowOf, seatsAboard, sizeOf, slotTally, svSlotsOf,
+  flankMP, flatCarSpareTons, flatCarWord, fuelPercent, fuelPoints, hasMaglevCoupler, isAir, isFlatCar, isLargeVessel, isMaglevTrailer, isSmall, isSubCapital, takesSubCapital, maxTurrets, itemFacts, largeOnly, maxArmorPoints, maxTonsOf, minRatingOf, mountLocations, needsFuel, rangeKm, rowOf, seatsAboard, sizeOf, slotTally, svSlotsOf,
   structureTons, svLocationName, svMotiveRowOf, svTally, weightRowOf,
 } from "./sv";
 import type { SupportVehicleRecord } from "./sv";
@@ -48,6 +48,8 @@ const typeCheck: SvCheck = {
     else if (isSmall(record) ? !Number.isInteger(tidy(record.tons * 1000)) : !Number.isInteger(tidy(record.tons * 2))) out.push(finding("type", "error", isSmall(record) ? "A Small Support Vehicle is weighed to the kilogram." : "A Support Vehicle of 5 tons or more is weighed in half tons.", { where: { field: "tons" }, cite: SV_PAGES.weights }));
     else if (weightRowOf(record) === undefined) out.push(finding("type", "warning", `The Master Support Vehicle Weight Table has no ${row.label} row for ${tons(record.tons)}.`, { where: { field: "tons" }, cite: SV_PAGES.weights }));
     if (!levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, row.level)) out.push(finding("type", "warning", `A ${row.label} Support Vehicle needs ${levelRow(row.level).label} rules.`, { where: { field: "rulesLevel" }, cite: row.cite ?? SV_PAGES.motives }));
+    if (isLargeVessel(record) && !levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "advanced")) out.push(finding("type", "warning", `A ${row.label} Support Vehicle over ${tons(SV_VESSEL.over)} needs ${levelRow("advanced").label} rules.`, { where: { field: "rulesLevel" }, cite: SV_VESSEL.types }));
+    if (record.turret && (record.turrets ?? 1) > maxTurrets(record)) out.push(finding("type", "error", `A unit of this type and weight has at most ${plural(maxTurrets(record), "turret")}; this one is given ${String(record.turrets)}.`, { where: { field: "turret" }, cite: SV_VESSEL.turrets }));
     // The turret flag is kept when the choice is hidden (a switch to a VTOL and back); it does nothing while the unit cannot carry one.
     if (record.turret && !canHaveTurret(record)) out.push(finding("type", "note", `A ${record.motive === "vtol" ? "VTOL" : row.air ? row.label.toLowerCase() : "convertible"} Support Vehicle carries no turret, so the turret setting is kept but counts for nothing.`, { where: { field: "turret" }, cite: SV_PAGES.structure }));
     return out;
@@ -201,7 +203,7 @@ const armorCheck: SvCheck = {
   run({ record }) {
     const out: Finding[] = [];
     const { bar, rating } = record.armor;
-    const cell = armorCell(bar, rating, record.motive);
+    const cell = armorCell(bar, rating, record.motive, record.tons);
     // On a rail unit the armor's Tech Rating may not be above the chassis's (TO:AUE p. 68).
     if (record.motive === "rail" && /^[A-F]$/.test(rating) && /^[A-F]$/.test(record.structure.rating) && rating > record.structure.rating) out.push(finding("armor", "error", `The armor's Tech Rating (${rating}) may not be above the chassis's (${record.structure.rating}) on a rail unit.`, { where: { field: "armor.rating" }, cite: RAIL_PAGES.armorRules }));
     if (!/^[A-F]$/.test(rating) || !Number.isInteger(bar) || bar < 2 || bar > 10) out.push(finding("armor", "error", `Support Vehicle armor is BAR 2 to 10 at Tech Rating A to F; BAR ${num(bar)} at ${quoted(rating)} is not in the table.`, { where: { field: "armor.bar" }, cite: SV_PAGES.armor }));
@@ -292,6 +294,13 @@ const equipmentCheck: SvCheck = {
         if (row.infantry !== undefined) {
           if (!small) out.push(finding("equipment", "error", `${row.name} is a Light or Medium weapon; a Support Vehicle of 5 tons or more mounts Heavy weapons only.`, { where: at, cite: { book: "TechManual", page: 136 } }));
           else if (!lightMedium(row)) out.push(finding("equipment", "error", `${row.name} is a melee weapon; a Small Support Vehicle mounts the Standard and Support weapons of the infantry table.`, { where: at, cite: { book: "TechManual", page: 136 } }));
+        } else if (isSubCapital(row)) {
+          if (!takesSubCapital(record)) out.push(finding("equipment", "error", `${row.name} is for Large tracked, rail and naval Support Vehicles only.`, { where: at, cite: row.cite }));
+          else if (row.kind === "weapon") {
+            if (!["fusion", "fission"].includes(record.engine.type) || record.engine.rating < "D") out.push(finding("equipment", "error", `${row.name} needs a fusion or fission engine of Tech Rating D or better.`, { where: at, cite: row.cite }));
+            if (record.fireControl !== "advanced") out.push(finding("equipment", "error", `${row.name} needs advanced fire control.`, { where: at, cite: row.cite }));
+            if (/^t[2-9]?$/.test(m.location)) out.push(finding("equipment", "error", `${row.name} may not be in a turret.`, { where: at, cite: row.cite }));
+          }
         } else if (row.choiceFor !== undefined || !mountableOn(row, "vehicle") || svSlotsOf(row) === null) {
           out.push(finding("equipment", "error", `${row.name} is not printed for Support Vehicles.`, { where: at, cite: row.cite }));
         } else if (largeOnly(row) && sizeOf(record) !== "large") {
