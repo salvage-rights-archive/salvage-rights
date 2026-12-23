@@ -1,6 +1,6 @@
 // The gear and the "as designed" rule that the Solaris7 players' 'Mechs need (data/solaris7-mech-gear.ts, docs/house-rule-solaris7-mechs.md), tried on the designs that need them.
 import { beforeAll, describe, expect, it } from "vitest";
-import { SOLARIS7_MECH_GEAR, SOLARIS7_MECH_RULES } from "../data/solaris7-mech-gear";
+import { SOLARIS7_MECH_GEAR, SOLARIS7_MECH_GEAR_BV, SOLARIS7_MECH_RULES } from "../data/solaris7-mech-gear";
 import { SOLARIS7_FIGHTERS, SOLARIS7_SUITS, SOLARIS7_VEHICLES } from "../data/solaris7-units";
 import { battleValueOf } from "./battle-value";
 import { convertClassicMech } from "./as-convert-all";
@@ -59,7 +59,16 @@ describe("the fan-made gear", () => {
     }
   });
   it("has each item in the players' write-up", () => {
-    expect(SOLARIS7_MECH_RULES.map((rule) => rule.title)).toEqual(["As designed", "Clan Rotary AC/10", "Clan Rotary AC/20", "Thunderbolt (OS)", "Recon Pod"]);
+    expect(SOLARIS7_MECH_RULES.map((rule) => rule.title)).toEqual(["As designed", "Clan Rotary AC/10", "Clan Rotary AC/20", "Thunderbolt (OS)", "Recon Pod", "Rail Gun", "Anti-Air LRM"]);
+  });
+  it("has the Rail Gun and the Anti-Air LRMs of Nuts & Bolts, with the book's own Battle Values", () => {
+    const row = (id: string) => catalog.rowFor(id, MR);
+    expect([row("rail-gun-is")?.damage, row("rail-gun-is")?.range, row("ammo-rail-gun-is")?.shotsPerTon]).toEqual(["14", [0, 5, 8, 12], 12]);
+    for (const n of [5, 10, 15, 20]) {
+      const figures = (id: string) => [row(id)?.tons, row(id)?.slots, row(id)?.heat, row(id)?.range];
+      expect(figures(`anti-air-lrm-${String(n)}-is`)).toEqual(figures(`lrm-${String(n)}-is`));
+    }
+    expect([SOLARIS7_MECH_GEAR_BV["rail-gun-is"], SOLARIS7_MECH_GEAR_BV["anti-air-lrm-15-is"]]).toEqual([[145, 18], [193, 24]]);
   });
 });
 

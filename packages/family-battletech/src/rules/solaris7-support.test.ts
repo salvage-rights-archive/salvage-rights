@@ -1,0 +1,33 @@
+// The Support Vehicles of the Solaris7 forum: each weighs what its thread prints, line by line.
+import { describe, expect, it } from "vitest";
+import { SOLARIS7_SUPPORT } from "../data/solaris7-support";
+import { loadCatalog } from "./catalog";
+import { solaris7SupportOf } from "./solaris7-support";
+import { checkSv } from "./support-vehicle/checks";
+import { crewTally, engineTons, playFlank, structureTons, svTally } from "./support-vehicle/sv";
+import type { SupportVehicleRecord } from "./support-vehicle/sv";
+
+const catalog = await loadCatalog();
+const open = (id: string): SupportVehicleRecord => {
+  const record = solaris7SupportOf(id, catalog);
+  if (record === undefined) throw new Error(id);
+  return record;
+};
+
+describe("the support vehicles of the Solaris7 forum", () => {
+  it("weigh what they should, and the checks find no error in them", () => {
+    for (const { row } of SOLARIS7_SUPPORT) {
+      const record = open(row[0]);
+      expect([row[0], svTally(record, catalog).total, checkSv(record, catalog).filter((f) => f.level === "error").map((f) => f.message)]).toEqual([row[0], row[3], []]);
+    }
+  });
+  it("have the chassis, the engine, the speed and the crew their threads print", () => {
+    const scorpion = open("solaris7-bay-support-scorpion-mgs");
+    expect([structureTons(scorpion), engineTons(scorpion), playFlank(scorpion), crewTally(scorpion, catalog).crew]).toEqual([10.5, 17.5, 8, 5]);
+    const scooter = open("solaris7-bay-support-scooter");
+    expect([structureTons(scooter), engineTons(scooter), playFlank(scooter), crewTally(scooter, catalog).crew]).toEqual([0.004, 0.002, 2, 1]);
+  });
+  it("are no other id's", () => {
+    expect(solaris7SupportOf("solaris7-vehicle-1", catalog)).toBeUndefined();
+  });
+});

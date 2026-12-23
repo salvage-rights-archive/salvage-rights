@@ -7,6 +7,7 @@ import { armoryDigest } from "../../data/solaris7-armory-designs";
 import type { ArmoryDigest } from "../../data/solaris7-armory-designs";
 import { NUTS_AND_BOLTS, SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
+import { SOLARIS7_SUPPORT } from "../../data/solaris7-support";
 import { SOLARIS7_BUILT, SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import { SOLARIS7_SERVED } from "../../data/solaris7-mordel";
 import { parseMordelRef } from "../../rules/mordel";
@@ -43,7 +44,7 @@ const sectionOf = (key: string): HTMLElement => {
   return section;
 };
 
-const BUILT_UNITS = [...SOLARIS7_SERVED.map((one) => one.row), ...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS];
+const BUILT_UNITS = [...SOLARIS7_SERVED.map((one) => one.row), ...SOLARIS7_UNITS, ...SOLARIS7_VEHICLES, ...SOLARIS7_SUPPORT.map((one) => one.row), ...SOLARIS7_FIGHTERS, ...SOLARIS7_SUITS, ...SOLARIS7_PROTOS];
 
 describe("The designs Mordel holds", () => {
   it("are listed by name, open our import, and have no sheet or card of ours", async () => {
@@ -79,7 +80,7 @@ describe("What the Solaris7 tiles say is built", () => {
     const line = (name: string) => authorMeta(authorByName(name)!);
     expect(line("LoneWolf")).toBe("New site: 105 works, 18 built");
     expect(line("Teufelhund")).toBe("New site: 1 work, a story");
-    expect(line("Captain")).toBe("New site: 10 works, 2 built");
+    expect(line("Captain")).toBe("New site: 10 works, 3 built");
     expect(line("magermh")).toMatch(/^New site: 2 works, none built yet/);
     expect(line("master arminas")).toMatch(/^Old armory: \d+ designs built$/);
     expect(line("Lycaon")).toMatch(/^New site: 4 works, 3 built · \d+ more designs built$/);

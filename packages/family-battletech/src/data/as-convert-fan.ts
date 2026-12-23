@@ -21,7 +21,7 @@ import {
   PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM,
   PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1,
 } from "./pleiades-books";
-import { CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE } from "./solaris7-mech-gear";
+import { CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RAIL_GUN_CITE, RECON_POD_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_AS_ROWS, SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK } from "./solaris7-weapon-figures";
 
 const SAMPSON = { book: SAMPSON_FIGURES_BOOK, page: 1, checked: "text" as const };
@@ -69,6 +69,8 @@ export const FAN_AS_WEAPON_TABLE: AsWeaponRow[] = [
   { ...fan("ballistic", "Rotary Autocannon/10", 18, [4, 4, 4, null], true, [], false, post(CLAN_ROTARY_CITE.book)), tech: "clan" },
   { ...fan("ballistic", "Rotary Autocannon/20", 42, [8, 8, null, null], true, [], false, post(CLAN_ROTARY_CITE.book)), tech: "clan" },
   fan("missile", "Disposable Thunderbolt", 0, [0.029, 0.05, 0.05, null], false, ["Indirect Fire"], true, post(ONE_SHOT_THUNDERBOLT_CITE.book)),
+  // The Rail Gun of Nuts & Bolts: 14 damage at 5/8/12.
+  fan("ballistic", "Rail Gun", 1, [1.4, 1.4, null, null], true, [], false, post(RAIL_GUN_CITE.book)),
   // The old site's Custom Weaponry: built the same way, scaled from the canon weapon each is most like (docs/solaris7-weapons-figures.md).
   ...SOLARIS7_AS_ROWS.map((r): AsWeaponRow => ({ ...fan(r.section, r.name, r.heat, [r.short, r.medium, r.long, r.extreme], r.tc, [...r.notes], false, post(SOLARIS7_WEAPONS_BOOK)), tech: r.tech })),
 ];
@@ -162,6 +164,7 @@ export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string 
   { id: "rotary-ac-10-clan", tech: "clan", name: "Rotary Autocannon/10" },
   { id: "rotary-ac-20-clan", tech: "clan", name: "Rotary Autocannon/20" },
   { id: "thunderbolt-5-one-shot-is", tech: "is", name: "Disposable Thunderbolt" },
+  { id: "rail-gun-is", tech: "is", name: "Rail Gun" },
   ...SOLARIS7_AS_ROW_OF,
 ];
 

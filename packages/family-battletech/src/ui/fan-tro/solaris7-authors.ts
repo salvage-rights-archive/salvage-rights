@@ -3,6 +3,7 @@
 // designer, who may have nothing else here. The armory and bay pages of earlier versions now open the author's page.
 import { familyState } from "../../data/fan-tro-wiring";
 import type { WiringState } from "../../data/fan-tro-wiring";
+import { SOLARIS7_SUPPORT } from "../../data/solaris7-support";
 import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import type { Solaris7UnitRow } from "../../data/solaris7-units";
 import { SOLARIS7_SERVED } from "../../data/solaris7-mordel";
@@ -52,7 +53,7 @@ function looseDesigns(): Map<string, { name: string; designs: Map<string, LooseD
   // What Mordel holds counts with the rest: its import brings the unit.
   const served = (type: "bm" | "cv") => SOLARIS7_SERVED.filter((one) => one.ref.unitType === type).map((one) => one.row);
   add([...SOLARIS7_UNITS, ...served("bm")], () => "BattleMech");
-  add([...SOLARIS7_VEHICLES, ...served("cv")], () => "Vehicle");
+  add([...SOLARIS7_VEHICLES, ...SOLARIS7_SUPPORT.map((one) => one.row), ...served("cv")], () => "Vehicle");
   add(SOLARIS7_FIGHTERS, (row) => (/fighter$/.test(row[7] ?? "fighter") ? "Fighter" : "Ship"));
   add(SOLARIS7_SUITS, () => "Battle armor");
   add(SOLARIS7_PROTOS, () => "ProtoMech");

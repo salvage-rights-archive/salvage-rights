@@ -9,11 +9,13 @@ const book = (what: string): Cite => ({ book: `Solaris7: ${what}; house rule wri
 export const CLAN_ROTARY_CITE = book("Clan Rotary AC/10 and AC/20, from the site's own weapon list");
 export const ONE_SHOT_THUNDERBOLT_CITE = book("Thunderbolt (OS), as Lonely Coyote used it");
 export const RECON_POD_CITE = book("Recon Pod, by the armory Kinnetic Impact Weapons Industries");
+export const RAIL_GUN_CITE = book("Rail Gun, from Technical Readout: Nuts & Bolts");
+export const ANTI_AIR_LRM_CITE = book("Anti-Air LRM, from Technical Readout: Nuts & Bolts");
 
 const TEAM = "the Salvage Rights Archive Team wrote out the rules and filled the gaps";
 
 export const SOLARIS7_MECH_GEAR_CREDIT =
-  "These rules let the players' 'Mechs of the old Solaris7 armories be played as they were designed. The items are the old site's and its members' ideas: the Clan Rotary AC/10 and AC/20 stood in the site's own weapon list, Lonely Coyote put one-shot Thunderbolts on three designs, and the armory Kinnetic Impact Weapons Industries sold the Recon Pod. The wording and everything marked \"Our part\" are ours.";
+  "These rules let the players' 'Mechs of the old Solaris7 armories be played as they were designed. The items are the old site's and its members' ideas: the Clan Rotary AC/10 and AC/20 stood in the site's own weapon list, Lonely Coyote put one-shot Thunderbolts on three designs, and the armory Kinnetic Impact Weapons Industries sold the Recon Pod. The Rail Gun and the Anti-Air LRM are from the forum's book of contest designs, Technical Readout: Nuts & Bolts. The wording and everything marked \"Our part\" are ours.";
 
 export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
   {
@@ -46,6 +48,18 @@ export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
     text: "Half a ton, 1 slot. A video camera for all weathers that sees ultraviolet and infrared, with a range of 22/44/66 hexes and its own navigation computer.",
     ours: "The weight, slot, range and description are the armory's. The rest is ours: it works as the Recon Camera of Tactical Operations does, it costs the same, it adds no Battle Value, and on an Alpha Strike card it gives the Recon ability (RCN).",
   },
+  {
+    letter: "",
+    title: "Rail Gun",
+    text: "15 tons, 7 slots. Heat 1, damage 14, range 5/8/12, 12 shots to a ton. A forerunner of the Gauss rifle, made to go through one tank and into the next. If a vehicle stands in the line of fire, make a to-hit roll for each one in the way as well as for the target. A vehicle hit in the front, the rear or the turret takes 6 points to its armor and 6 to its structure. One hit in a side takes 4 points to both sides and a critical hit on everything in that place. A turret hit on a vehicle with no turret goes on without harm. It does 4 points to conventional infantry. Its critical hits and heat are those of a Gauss rifle.",
+    ours: "The figures and the rules are the book's, in our words. The price is ours, a Gauss Rifle's 300,000 C-bills. So is the year, the time of its story: 2437, two years before the Mackie. The app does not play the shot through several vehicles: do that at the table.",
+  },
+  {
+    letter: "",
+    title: "Anti-Air LRM",
+    text: "The launchers of 5, 10, 15 and 20 missiles have the weight, slots, heat, range and ammunition of the LRMs of their size. They fire only at units that use VTOL or WiGE movement and at aerospace units, with -2 to hit, and never at a target on the ground.",
+    ours: "The figures and the rules are the book's, in our words. The price is ours, half as much again as an LRM of the size. So is the year, 2437. They have no Alpha Strike figures: a 'Mech that carries one gets no card.",
+  },
 ];
 
 /** The items' Battle Value and that of a ton of their ammunition, under the old system and the new alike. The rotaries' are worked back from the Battle Values printed for the designs that carry them. */
@@ -54,9 +68,16 @@ export const SOLARIS7_MECH_GEAR_BV: Readonly<Record<string, readonly [bv: number
   "rotary-ac-20-clan": [878, 110],
   "thunderbolt-5-one-shot-is": [13],
   "recon-pod-is": [0],
+  "rail-gun-is": [145, 18],
+  "anti-air-lrm-5-is": [64, 8],
+  "anti-air-lrm-10-is": [128, 16],
+  "anti-air-lrm-15-is": [193, 24],
+  "anti-air-lrm-20-is": [258, 32],
 };
 
 const ROTARY_CREDIT = `The Clan Rotary AC/10 and AC/20 are from the old Solaris7 site's weapon list; ${TEAM}.`;
+
+const NB_CREDIT = (item: string) => `The ${item} is from Technical Readout: Nuts & Bolts, which collects the design contests of the Solaris7 forum; ${TEAM}.`;
 
 export const SOLARIS7_MECH_GEAR: EquipmentGroup[] = [
   {
@@ -91,6 +112,40 @@ export const SOLARIS7_MECH_GEAR: EquipmentGroup[] = [
         credit: `The Recon Pod is from the armory Kinnetic Impact Weapons Industries of the old Solaris7 site; ${TEAM}.`,
         printedNote: "A camera with a range of 22/44/66 hexes, in any weather and light; works as a Recon Camera (fan-made).",
       },
+    ],
+  },
+  {
+    defaults: { kind: "weapon", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", units: ["mech", "industrialmech"], yearsInferred: true, cite: RAIL_GUN_CITE, credit: NB_CREDIT("Rail Gun") },
+    items: [
+      {
+        id: "rail-gun-is", name: "Rail Gun", aliases: [], type: "DB, X", heat: 1, damage: "14", range: [0, 5, 8, 12], directFire: true, tons: 15, slots: 7, availability: [{ from: 2437 }],
+        printedNote: "Goes through a vehicle in its line of fire and on to the target; 4 damage to conventional infantry; critical hits as a Gauss rifle (fan-made).",
+      },
+    ],
+  },
+  {
+    defaults: { kind: "ammunition", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", tons: 1, slots: 1, units: ["mech", "industrialmech"], yearsInferred: true, cite: RAIL_GUN_CITE, credit: NB_CREDIT("Rail Gun") },
+    items: [{ id: "ammo-rail-gun-is", name: "Rail Gun Ammo", shotsPerTon: 12, availability: [{ from: 2437 }], reloadCostPerTon: 20_000 }],
+  },
+  {
+    defaults: {
+      kind: "weapon", techBase: "inner-sphere", type: "M, C, S, F", rulesLevel: "fan-made", checked: "text", units: ["mech", "industrialmech"], yearsInferred: true, cite: ANTI_AIR_LRM_CITE, credit: NB_CREDIT("Anti-Air LRM"),
+      printedNote: "Fires only at units that use VTOL or WiGE movement and at aerospace units, with -2 to hit; never at a target on the ground (fan-made).",
+    },
+    items: [
+      { id: "anti-air-lrm-5-is", name: "Anti-Air LRM 5", aliases: ["AA LRM 5"], tons: 2, slots: 1, heat: 2, damage: "1/Msl", range: [6, 7, 14, 21], availability: [{ from: 2437 }] },
+      { id: "anti-air-lrm-10-is", name: "Anti-Air LRM 10", aliases: ["AA LRM 10"], tons: 5, slots: 2, heat: 4, damage: "1/Msl", range: [6, 7, 14, 21], availability: [{ from: 2437 }] },
+      { id: "anti-air-lrm-15-is", name: "Anti-Air LRM 15", aliases: ["AA LRM 15"], tons: 7, slots: 3, heat: 5, damage: "1/Msl", range: [6, 7, 14, 21], availability: [{ from: 2437 }] },
+      { id: "anti-air-lrm-20-is", name: "Anti-Air LRM 20", aliases: ["AA LRM 20"], tons: 10, slots: 5, heat: 6, damage: "1/Msl", range: [6, 7, 14, 21], availability: [{ from: 2437 }] },
+    ],
+  },
+  {
+    defaults: { kind: "ammunition", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", tons: 1, slots: 1, units: ["mech", "industrialmech"], yearsInferred: true, cite: ANTI_AIR_LRM_CITE, credit: NB_CREDIT("Anti-Air LRM") },
+    items: [
+      { id: "ammo-anti-air-lrm-5-is", name: "Anti-Air LRM 5 Ammo", aliases: ["AA LRM 5 Ammo"], shotsPerTon: 24, availability: [{ from: 2437 }], reloadCostPerTon: 45_000 },
+      { id: "ammo-anti-air-lrm-10-is", name: "Anti-Air LRM 10 Ammo", aliases: ["AA LRM 10 Ammo"], shotsPerTon: 12, availability: [{ from: 2437 }], reloadCostPerTon: 45_000 },
+      { id: "ammo-anti-air-lrm-15-is", name: "Anti-Air LRM 15 Ammo", aliases: ["AA LRM 15 Ammo"], shotsPerTon: 8, availability: [{ from: 2437 }], reloadCostPerTon: 45_000 },
+      { id: "ammo-anti-air-lrm-20-is", name: "Anti-Air LRM 20 Ammo", aliases: ["AA LRM 20 Ammo"], shotsPerTon: 6, availability: [{ from: 2437 }], reloadCostPerTon: 45_000 },
     ],
   },
 ];

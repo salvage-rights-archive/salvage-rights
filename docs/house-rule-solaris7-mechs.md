@@ -85,3 +85,30 @@ Half a ton, 1 slot. A camera for all weathers that sees ultraviolet and infrared
 
 **Ours:** it works as the Recon Camera of Tactical Operations does and costs the same, it adds no Battle Value,
 and on an Alpha Strike card it gives Recon (RCN).
+
+## Rail Gun and Anti-Air LRM, from Technical Readout: Nuts & Bolts
+
+| | Tons | Slots | Heat | Damage | Range | Shots a ton | Battle Value | Ammunition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Rail Gun | 15 | 7 | 1 | 14 | 5/8/12 | 12 | 145 | 18 |
+| Anti-Air LRM 5 | 2 | 1 | 2 | 1 a missile | 7/14/21, minimum 6 | 24 | 64 | 8 |
+| Anti-Air LRM 10 | 5 | 2 | 4 | 1 a missile | 7/14/21, minimum 6 | 12 | 128 | 16 |
+| Anti-Air LRM 15 | 7 | 3 | 5 | 1 a missile | 7/14/21, minimum 6 | 8 | 193 | 24 |
+| Anti-Air LRM 20 | 10 | 5 | 6 | 1 a missile | 7/14/21, minimum 6 | 6 | 258 | 32 |
+
+The Rail Gun goes through one tank and into the next. If a vehicle stands in the line of fire, make a to-hit roll
+for each one in the way as well as for the target.
+
+- Hit in the front, the rear or the turret, a vehicle takes 6 points to its armor and 6 to its structure.
+- Hit in a side, it takes 4 points to both sides and a critical hit on everything in that place.
+- A turret hit on a vehicle with no turret goes on without harm.
+- Conventional infantry takes 4 points.
+
+Its critical hits and heat are those of a Gauss rifle.
+
+The Anti-Air LRMs fire only at units that use VTOL or WiGE movement and at aerospace units, with -2 to hit, and
+never at a target on the ground.
+
+**Ours:** the prices (300,000 C-bills for the Rail Gun, and half as much again as an LRM of the size for the
+Anti-Air LRMs) and the year, 2437, when the book's story has them. The app does not play a rail gun's shot through
+several vehicles, and the Anti-Air LRMs have no Alpha Strike figures, so a 'Mech that carries one gets no card.

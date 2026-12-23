@@ -15,6 +15,7 @@ import "./fan-tro.scss";
 const TYPES: readonly (readonly [type: string, heading: string])[] = [
   ["'Mech", "'Mechs"],
   ["Vehicle", "Vehicles"],
+  ["Support vehicle", "Support vehicles"],
   ["Battle armor", "Battle armor"],
   ["ProtoMech", "ProtoMechs"],
   ["Transforming unit", "Transforming units"],

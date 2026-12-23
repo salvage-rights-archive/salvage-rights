@@ -11,7 +11,7 @@
 // book prints one cost for a part both tech bases share. Where the book does not say the Clan version costs the same, the
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
-import { CLAN_ROTARY_CITE } from "./solaris7-mech-gear";
+import { CLAN_ROTARY_CITE, RAIL_GUN_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_PRICES } from "./solaris7-weapon-figures";
 import { LUXURY_BAY_PRICE, OPTICAL_PROBE_CITE } from "./solaris7-vehicle-gear";
 import type { Cite, Checked } from "./chassis";
@@ -633,6 +633,12 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     cite: CLAN_ROTARY_CITE,
     checked: "text",
     prices: { "rotary-ac-10": 400_000, "rotary-ac-20": 600_000, "thunderbolt-5-one-shot": 25_000, "recon-pod": 10_000 },
+  },
+  {
+    // The Rail Gun and the Anti-Air LRMs of the same file. Ours: a Gauss Rifle's price, and half as much again as an LRM's.
+    cite: RAIL_GUN_CITE,
+    checked: "text",
+    prices: { "rail-gun": 300_000, "anti-air-lrm-5": 45_000, "anti-air-lrm-10": 150_000, "anti-air-lrm-15": 262_500, "anti-air-lrm-20": 375_000 },
   },
   {
     // The old Solaris7 site's Custom Weaponry (data/solaris7-weapon-figures.ts): a page's own price where it prints one, else ours, scaled from the canon weapon it is most like (docs/solaris7-weapons-figures.md).

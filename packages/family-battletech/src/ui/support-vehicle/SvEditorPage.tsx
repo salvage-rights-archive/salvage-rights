@@ -3,6 +3,7 @@
 import { useEffect, useId, useMemo, useState } from "react";
 import { Link, useLocation, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
+import { solaris7SupportOf } from "../../rules/solaris7-support";
 import type { Catalog } from "../../rules/catalog";
 import type { Finding } from "../../rules/checks";
 import { conversionAlert } from "../../rules/megamek/export-notes";
@@ -34,7 +35,7 @@ type Loaded =
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "failed" }
-  | { state: "ready"; storage: SvStorage; catalog: Catalog; record: SupportVehicleRecord };
+  | { state: "ready"; storage: SvStorage; catalog: Catalog; record: SupportVehicleRecord; unsaved?: boolean };
 
 /** The editor for the Support Vehicle named in the address; whatever goes wrong while showing it is caught and offered a way out. */
 export default function SvEditorPage() {
@@ -56,7 +57,11 @@ function Loader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openSvStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
+        if (!entry) {
+          // A design of the Solaris7 forum opens as it is until it is saved on this device.
+          const design = solaris7SupportOf(id, catalog);
+          setLoaded(design === undefined ? { state: "missing" } : { state: "ready", storage, catalog, record: design, unsaved: true });
+        }
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, record: entry.record });
       } catch {
@@ -68,7 +73,7 @@ function Loader({ id }: { id: string }) {
     };
   }, [id]);
 
-  if (loaded.state === "ready") return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") return <Editor key={loaded.record.id} initial={loaded.record} unsaved={loaded.unsaved} catalog={loaded.catalog} storage={loaded.storage} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the vehicle's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
@@ -110,8 +115,8 @@ export function targetFor(where: Finding["where"], record: SupportVehicleRecord)
   return undefined;
 }
 
-function Editor({ initial, catalog, storage }: { initial: SupportVehicleRecord; catalog: Catalog; storage: SvStorage }) {
-  const { record, dirty, canUndo, canRedo, edit: editRecord, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
+function Editor({ initial, unsaved, catalog, storage }: { initial: SupportVehicleRecord; unsaved?: boolean | undefined; catalog: Catalog; storage: SvStorage }) {
+  const { record, dirty, neverSaved, canUndo, canRedo, edit: editRecord, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r), unsaved === true);
   // After any edit, a custom quirk's definition that nothing names any more goes with it.
   const edit: SvOnEdit = (change, field) => {
     editRecord((draft) => {
@@ -210,7 +215,7 @@ function Editor({ initial, catalog, storage }: { initial: SupportVehicleRecord; 
             ))}
           </ul>
         )}
-        {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+        {dirty && <p className="bt-hint">{neverSaved ? "This Support Vehicle is not saved yet. Review it, then press Save." : "You have changes that are not saved."}</p>}
         {notes.length > 0 && (
           <details className="bt-notes" aria-labelledby={notesId}>
             <summary id={notesId}>{notesTitle}</summary>

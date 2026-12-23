@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
+import { solaris7SupportOf } from "../../rules/solaris7-support";
 import type { Catalog } from "../../rules/catalog";
 import type { SupportVehicleRecord } from "../../rules/support-vehicle/sv";
 import { checkSv } from "../../rules/support-vehicle/checks";
@@ -41,7 +42,10 @@ function SheetLoader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openSvStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
+        if (!entry) {
+          const design = solaris7SupportOf(id, catalog);
+          setLoaded(design === undefined ? { state: "missing" } : { state: "ready", catalog, record: design });
+        }
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", catalog, record: entry.record });
       } catch {
