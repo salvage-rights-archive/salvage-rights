@@ -4,6 +4,10 @@
 // construction block, weapon records, a crew/bay/text block, and the trailing
 // component strings plus image path. Opaque construction and crew/bay blocks are
 // preserved as raw bytes so a converted file round-trips byte-for-byte.
+// The meanings of the numbers were proven against stat blocks printed for the same files and against
+// the weights of 134 designs (packages/family-battletech/src/rules/builder-files/hma.ts reads all of it).
+// Armor values: nose, one side's front, middle and aft, the craft's aft, then the other side's three.
+// V0.80 files store six armor values instead of eight. A weapon count of 65535 means no weapons.
 import { Reader, Writer, asBuffer, base64, unbase64, decodeLatin1, encodeLatin1, hex, findTrailingStrings, narrativeSpans, replaceNarrativeTexts } from "./binary.mjs";
 import { badDocument, badInput } from "./errors.mjs";
 import { HMA_MAPS, HMA_OVERRIDES, HMP_CRIT_MAPS } from "./maps.mjs";
@@ -11,8 +15,8 @@ import { prettyEquipmentName, isWeaponName } from "./names.mjs";
 
 export const HMA_TECH = ["Inner Sphere", "Clan", "Mixed"];
 export const HMA_VESSEL = {
-  0: "Aerospace Fighter",
-  1: "Small Craft",
+  0: "Conventional Fighter",
+  1: "Aerospace Fighter",
   2: "Small Craft",
   3: "Small Craft",
   4: "DropShip",
@@ -20,7 +24,17 @@ export const HMA_VESSEL = {
   6: "JumpShip",
   7: "WarShip",
   8: "Space Station",
+  9: "Monitor",
 };
+/** Where the construction block holds what is decoded, from its start. The last three move by 8 bytes in a mixed-tech file. */
+const MID = { heatSinks: 10, fuelTons: 14, structuralIntegrity: 26, dockingCollars: 36, engineCode: 50, safeThrust: 52, armorCode: 58 };
+const AFTER_TECH = 50;
+const midAt = (block, key) => MID[key] + (MID[key] >= AFTER_TECH ? block.length - 60 : 0);
+const NO_WEAPONS = 0xffff;
+/** A Visual Basic currency value: a 64-bit count of ten-thousandths. */
+const readCurrency = (block, at) => Number(block.readBigInt64LE(at)) / 10000;
+const writeCurrency = (block, at, value) => block.writeBigInt64LE(BigInt(Math.round(value * 10000)), at);
+const armorValueCount = (version) => (version.startsWith("V0") ? 6 : 8);
 export const HMA_LOCATION = { 1: "Nose", 2: "Sides/Wings", 3: "Broadside", 4: "Aft sides", 5: "Aft" };
 const REVERSE = (table) => Object.fromEntries(Object.entries(table).map(([code, label]) => [label, Number(code)]));
 const RV = { tech: REVERSE(HMA_TECH), location: REVERSE(HMA_LOCATION) };
@@ -104,10 +118,11 @@ export function readHma(input) {
   const midPrefixLength = midFlag === 2 ? 68 : 60;
   const midPrefix = r.take(midPrefixLength);
   const midPrefixHex = hex(midPrefix);
-  const heatSinks = midPrefix.readUInt16LE(10);
-  const armorArcValues = Array.from({ length: 8 }, () => r.u32());
+  const midValue = (key) => midPrefix.readUInt16LE(midAt(midPrefix, key));
+  const armorArcValues = Array.from({ length: armorValueCount(version) }, () => r.u32());
   const armorReserved = r.u16();
-  const weaponCount = r.u16();
+  const storedCount = r.u16();
+  const weaponCount = storedCount === NO_WEAPONS ? 0 : storedCount;
   if (weaponCount > 500) badInput("HMA", `implausible weapon count ${weaponCount}`, r.offset - 2);
   const weapons = [];
   for (let i = 0; i < weaponCount; i += 1) {
@@ -152,7 +167,7 @@ export function readHma(input) {
     version,
     name,
     model,
-    mass: null,
+    mass: readCurrency(headerExtra, 10),
     tech: HMA_TECH[techCode] ?? `Tech code ${techCode}`,
     techCode,
     year,
@@ -160,8 +175,14 @@ export function readHma(input) {
     vesselTypeCode,
     vesselType: HMA_VESSEL[vesselTypeCode] ?? `Vessel code ${vesselTypeCode}`,
     bf2,
-    isOmni: /omni/i.test(bf2),
-    heatSinks,
+    isOmni: armorReserved === 1,
+    heatSinks: midValue("heatSinks"),
+    fuelTons: readCurrency(midPrefix, MID.fuelTons),
+    structuralIntegrity: midValue("structuralIntegrity"),
+    dockingCollars: midValue("dockingCollars"),
+    engineCode: midValue("engineCode"),
+    safeThrust: midValue("safeThrust"),
+    armorCode: midValue("armorCode"),
     midFlag,
     armorArcValues,
     armorReserved,
@@ -173,8 +194,7 @@ export function readHma(input) {
     componentManufacturers,
     imagePath,
     warnings: [
-      "HeavyMetal Aero files do not store mass; use the archived stat page or master list for tonnage.",
-      "HMA header construction and crew/bay/transport records are preserved in raw bytes; only heat sinks and weapon records are decoded.",
+      "HMA crew, bay and transport records are preserved in raw bytes and are not decoded here.",
     ],
     raw: {
       flags,
@@ -182,6 +202,7 @@ export function readHma(input) {
       constructionBlockHex,
       postBf2FlagsHex,
       midPrefixHex,
+      ...(storedCount === NO_WEAPONS ? { noWeaponsMark: true } : {}),
       postWeaponsBase64: base64(postWeapons),
     },
   };
@@ -205,6 +226,7 @@ export function writeHma(doc) {
     headerExtra[8] = techCode;
   }
   headerExtra[8] = techCode;
+  if (Number.isFinite(doc.mass) && doc.mass >= 0) writeCurrency(headerExtra, 10, doc.mass);
   w.bytes(headerExtra);
   w.str(doc.name ?? "");
   w.str(doc.model ?? "");
@@ -223,15 +245,20 @@ export function writeHma(doc) {
     midPrefix = Buffer.alloc(length);
     if (length === 68) midPrefix.writeUInt16LE(2, 42);
   }
-  const heatSinks = doc.heatSinks;
-  if (Number.isInteger(heatSinks) && heatSinks >= 0 && heatSinks <= 0xffff) midPrefix.writeUInt16LE(heatSinks, 10);
+  for (const key of Object.keys(MID)) {
+    const value = doc[key];
+    if (key === "fuelTons") {
+      if (Number.isFinite(value) && value >= 0) writeCurrency(midPrefix, MID.fuelTons, value);
+    } else if (Number.isInteger(value) && value >= 0 && value <= 0xffff) midPrefix.writeUInt16LE(value, midAt(midPrefix, key));
+  }
   w.bytes(midPrefix);
   const armorValues = doc.armorArcValues ?? [];
-  for (let i = 0; i < 8; i += 1) w.u32(armorValues[i] ?? 0);
-  w.u16(doc.armorReserved ?? 0);
+  for (let i = 0; i < armorValueCount(doc.version ?? "V1.00"); i += 1) w.u32(armorValues[i] ?? 0);
+  const omniWord = doc.armorReserved ?? 0;
+  w.u16(typeof doc.isOmni === "boolean" && doc.isOmni !== (omniWord === 1) ? (doc.isOmni ? 1 : 0) : omniWord);
   const weapons = doc.weapons ?? [];
   if (weapons.length > 0xffff) badDocument("HMA", "too many weapons for a HMA file");
-  w.u16(weapons.length);
+  w.u16(weapons.length === 0 && raw.noWeaponsMark ? NO_WEAPONS : weapons.length);
   for (const weapon of weapons) {
     const locCode = codeFor(weapon.location, RV.location, weapon.locationCode);
     w.u16(weapon.count ?? 1);

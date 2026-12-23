@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
     kind: "added",
+    title: "Heavy Metal Aero files, and 19 vehicles from the designers' own files",
+    text: "Your old Heavy Metal Aero designs (.hma) now open from the aerospace file import on the Classic BattleTech home page: fighters, small craft and DropShips. The Solaris7 armories gain 19 vehicles that we read from their designers' own files, among them the Bradley 2, the Kiowa scout helicopter and the engineering vehicles of Caterpillar Heavy Industries, whose page is lost. A VTOL with a mast mount may now carry a probe or a TAG above its rotor.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
     title: "Open Heavy Metal Vehicle files, and more of Heavy Metal Pro",
     text: "Your old Heavy Metal Vehicle designs (.hmv) now open in the vehicle editor, from the vehicle file import on the Classic BattleTech home page. Heavy Metal Pro files (.hmp) come in far more complete: nine in ten of the 3,310 files we tried now have every item named, where it was about one in three. We also read the kind of gyro, cockpit and heat sinks, patchwork armor, and weapons that face the rear. If we cannot identify an item, a note tells you which one to replace. An OmniMech's pods still need marking by hand.",
   },

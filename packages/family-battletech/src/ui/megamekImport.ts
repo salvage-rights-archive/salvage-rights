@@ -5,8 +5,10 @@ import { DEFAULT_AERO_EDITION, aeroEditionName } from "../data/aero";
 import { DEFAULT_EDITION, editionName } from "../data/editions";
 import { familyOffered, listedUnits, rulesetOf } from "../data/rulesets";
 import { aeroOmniChassis, fromAeroBlk, isAeroBlk } from "../rules/aero-blk";
+import type { AeroImport } from "../rules/aero-blk";
 import { fighterAllowed } from "../rules/aero-omni";
 import type { AeroRecord } from "../rules/aero";
+import { fromHmaFile } from "../rules/builder-files/hma";
 import { fromBaBlk, isBaBlk } from "../rules/battlearmor/blk";
 import { loadCatalog } from "../rules/catalog";
 import type { Catalog } from "../rules/catalog";
@@ -75,10 +77,20 @@ const CHASSIS_NOTE = "An OmniFighter is saved as a chassis, which does not keep 
 /** Whether the record holds what a chassis has no place for: design quirks, or file-only details beyond the Omni mark and the pod heat sinks (which the chassis does hold). */
 const losesOnChassis = (record: AeroRecord): boolean => (record.quirks?.length ?? 0) > 0 || Object.keys(record.megamek ?? {}).some((key) => key !== "omni" && key !== "podHeatSinks");
 
-/** Aerospace is built under the AeroTech editions, so a file lands in the current rules there, as a new unit made on this page does. An OmniFighter's file is saved as a chassis. */
+/** Aerospace is built under the AeroTech editions, so a file lands in the current rules there, as a new unit made on this page does. */
 const aero: Opener = async (text, edition) => {
   const catalog = await loadCatalog();
-  const result = fromAeroBlk(text, catalog, DEFAULT_AERO_EDITION, new Date().toISOString(), newId);
+  return keepAero(fromAeroBlk(text, catalog, DEFAULT_AERO_EDITION, new Date().toISOString(), newId), edition, catalog);
+};
+
+/** A Heavy Metal Aero file (.hma), which its reader puts under the rules that program built by. */
+export async function openHmaFile(data: Uint8Array, edition: string): Promise<BlkOpened> {
+  const catalog = await loadCatalog();
+  return keepAero(fromHmaFile(data, catalog, new Date().toISOString(), newId), edition, catalog);
+}
+
+/** Saves an aerospace unit read from a file; an OmniFighter's is saved as a chassis. */
+async function keepAero(result: AeroImport, edition: string, catalog: Catalog): Promise<BlkOpened> {
   if (!result.ok) return result;
   const record = fitToEdition(result.record);
   const placed = familyOffered(edition, "aero") ? [] : [`${editionName(edition)} does not build aerospace units, so this one is imported under ${aeroEditionName(record.editionId)}.`];
@@ -88,7 +100,7 @@ const aero: Opener = async (text, edition) => {
     return saved(async () => (await openAeroStorage()).saveChassis(chassis), aeroEditorHref(chassis.id), losesOnChassis(record) ? [...notes, CHASSIS_NOTE] : notes);
   }
   return saved(async () => (await openAeroStorage()).save(record), aeroEditorHref(record.id), notes);
-};
+}
 
 const ROUTES: [is: (text: string) => boolean, open: Opener][] = [
   [isSvBlk, plain({ read: fromSvBlk, unitType: "support-vehicle", what: "Support Vehicles", open: openSvStorage, href: svEditorHref })],

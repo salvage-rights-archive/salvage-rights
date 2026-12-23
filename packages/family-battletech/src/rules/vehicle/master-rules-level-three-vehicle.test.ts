@@ -262,6 +262,11 @@ describe("where the additions go (p. 67): one item in a named location", () => {
       expect(errors(vehicle("tracked", [["motive", "snowmobile-equipment-is"]]), "level-three")).toEqual([]);
       expect(errors(vehicle("vtol", [["body", "vtol-mast-mount-is"]], { cruise: 5, tons: 20 }), "level-three")).toEqual([]);
       expect(errors(vehicle("tracked", [["body", "vtol-mast-mount-is"]]), "level-three").length).toBe(1);
+      // The mast carries sensors above the rotor, and never a weapon.
+      const vtol = (id: string, mast: boolean) => errors(build("total-warfare", { motive: "vtol", tons: 20, cruise: 5 }, [["rot", id], ...(mast ? [["body", "vtol-mast-mount-is"] as [string, string]] : [])])).filter((f) => JSON.stringify(f).includes("rotor carries"));
+      expect(vtol("tag-is", true)).toEqual([]);
+      expect(vtol("tag-is", false).length).toBe(1);
+      expect(vtol("machine-gun-is", true).length).toBe(1);
     }
     // bars vehicle jump jets from naval and VTOL vehicles, and from one with sponsons
     {

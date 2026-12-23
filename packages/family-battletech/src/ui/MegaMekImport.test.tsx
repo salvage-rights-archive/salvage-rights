@@ -14,6 +14,7 @@ import { toBaBlk } from "../rules/battlearmor/blk";
 import { toBuildingBlk } from "../rules/building/blk";
 import { newEmplacement } from "../rules/building/make";
 import { newBaRecord } from "../rules/battlearmor/record";
+import { hmaFile } from "../rules/builder-files/hma-fixture";
 import { loadCatalog } from "../rules/catalog";
 import { toInfantryBlk } from "../rules/infantry/blk";
 import { newInfantryRecord } from "../rules/infantry/platoon";
@@ -132,6 +133,38 @@ describe("Importing a MegaMekLab .blk file on the Classic home", () => {
     const [entry] = await (await openAeroStorage()).list();
     expect(entry?.chassis?.configurations).toHaveLength(1);
     expect(screen.getByText("An OmniFighter is saved as a chassis, which does not keep the file's design quirks and file-only details. Keep the file if you need them.")).toBeTruthy();
+  });
+
+  it("saves a Heavy Metal Aero file (.hma) and opens the aerospace editor with the reader's notes, an OmniFighter as a chassis", async () => {
+    const aeroFile = async (data: Uint8Array<ArrayBuffer>) => userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel.*\(\.hma\)$/), new File([data], "Fighter1.hma"));
+    const router = renderClassic("aero");
+    await aeroFile(hmaFile());
+    expect(await screen.findByRole("heading", { level: 1, name: "Test Kestrel TK-1" })).toBeTruthy();
+    const [entry] = await (await openAeroStorage()).list();
+    expect(router.state.location.pathname + router.state.location.search).toBe(`${AERO_EDITOR}?id=${entry?.id ?? ""}`);
+    expect(entry?.record).toMatchObject({ tons: 50, editionId: "aerotech2-revised" });
+    expect(screen.getByText(/We read this from a file of Heavy Metal Aero/)).toBeTruthy();
+    cleanup();
+    globalThis.indexedDB = new IDBFactory();
+    renderClassic("aero");
+    await aeroFile(hmaFile({ omni: true }));
+    expect(await screen.findByRole("heading", { level: 1, name: /Test Kestrel/ })).toBeTruthy();
+    expect((await (await openAeroStorage()).list())[0]?.chassis?.configurations).toHaveLength(1);
+    await nothingElse();
+  });
+
+  it("offers the aerospace page for an .hma file dropped on the 'Mech page, and says a cut one is damaged", async () => {
+    const user = userEvent.setup({ applyAccept: false });
+    renderClassic();
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([hmaFile()], "Fighter1.hma"));
+    expect(await screen.findByText(/This file holds a.* aerospace unit, and this page imports 'Mechs/)).toBeTruthy();
+    expect(await (await openAeroStorage()).list()).toEqual([]);
+    cleanup();
+    renderClassic("aero");
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([hmaFile().slice(0, 300)], "Fighter1.hma"));
+    expect(await screen.findByText(/Heavy Metal Aero file \(\.hma\), but we could not read it to the end/)).toBeTruthy();
+    expect(await (await openAeroStorage()).list()).toEqual([]);
+    await nothingElse();
   });
 
   for (const [type, what] of [["HandheldWeapon", "handheld weapons"]] as const) {

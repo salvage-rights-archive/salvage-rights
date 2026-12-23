@@ -321,6 +321,11 @@ const heatCheck: VehicleCheck = {
 };
 
 const BAD_PLACE: Record<string, string> = { rot: "The rotor carries no equipment." };
+/** Tactical Operations p. 222: a mast mount holds sensors and the like above a VTOL's rotor. No weapon goes there. */
+const onMast = (record: VehicleRecord, m: VehicleRecord["mounts"][number], catalog: Catalog): boolean => {
+  const kind = rowOf(m, record, catalog)?.kind;
+  return m.location === "rot" && kind !== undefined && kind !== "weapon" && kind !== "ammunition" && record.mounts.some((other) => (other.equipmentId ?? "").startsWith("vtol-mast-mount-"));
+};
 
 /** Why a row the vehicle may not have is not offered: the rules level it needs, or its tech base, year or era. */
 function unavailableReason(row: EquipmentRow, record: VehicleRecord, catalog: Catalog): string {
@@ -422,8 +427,8 @@ const equipmentCheck: VehicleCheck = {
         }
         if (m.location === "body" && facts.weapon) out.push(finding("equipment", "error", `${name} is a weapon in the body, which has no firing arc; put it in a side, the rear, the front or the turret.`, { where: at, cite: tm(107), rule: "equipment-place" }));
       }
-      if (own(BAD_PLACE, m.location)) out.push(finding("equipment", "error", `${name}: ${BAD_PLACE[m.location]}`, { where: at, cite: tm(107), rule: "equipment-place" }));
-      else if (!places.includes(m.location)) out.push(finding("equipment", "error", m.location === "t" ? `${name} is in the turret, and the vehicle has none.` : `${name} is in ${quoted(m.location)}, which this vehicle does not have.`, { where: at, cite: tm(107), rule: "equipment-place" }));
+      if (own(BAD_PLACE, m.location) && !onMast(record, m, catalog)) out.push(finding("equipment", "error", `${name}: ${BAD_PLACE[m.location]}`, { where: at, cite: tm(107), rule: "equipment-place" }));
+      else if (!places.includes(m.location) && !own(BAD_PLACE, m.location)) out.push(finding("equipment", "error", m.location === "t" ? `${name} is in the turret, and the vehicle has none.` : `${name} is in ${quoted(m.location)}, which this vehicle does not have.`, { where: at, cite: tm(107), rule: "equipment-place" }));
     }
     // Ammunition: each ammunition-fed weapon needs a bin of its ammunition, and a bin needs a weapon.
     const weapons = new Set<string>();

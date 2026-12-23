@@ -19,7 +19,7 @@ const ARMOR = { HD: 9, CT: 8, LT: 7, RT: 7, LA: 5, RA: 5, LL: 8, RL: 8, LTR: 2, 
 const size = (loc: BuilderLocation) => (loc === "HD" || loc === "LL" || loc === "RL" ? 6 : 12);
 const slotsOf = (loc: BuilderLocation): (Word | undefined)[] => Array.from({ length: size(loc) }, (_, i) => WALKER[loc][i]);
 
-class Out {
+export class Out {
   bytes: number[] = [];
   u8(...values: number[]): this {
     this.bytes.push(...values);

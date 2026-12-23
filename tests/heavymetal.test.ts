@@ -108,6 +108,7 @@ function hmaFixture(): Doc {
     kind: "hma",
     version: "V1.00",
     name: "Test Aero",
+    mass: 250000,
     model: " ",
     tech: "Inner Sphere",
     techCode: 0,
@@ -322,8 +323,23 @@ describe("HeavyMetal format detection and round-trip", () => {
     expect(field<Array<Record<string, unknown>>>(doc, "weapons")[0]?.name).toBe("NAC/10");
     expect(field<string[]>(doc, "narrativeTexts")[0]).toMatch(/sample narrative/i);
     expect(field<string[]>(doc, "warnings").join(" ")).toMatch(/raw bytes/i);
+    expect(field<number>(doc, "mass")).toBe(250000);
 
     expect(api.writeHeavyMetal(doc).equals(bytes)).toBe(true);
+
+    // The figures of the construction block, in a file of one tech base and in a mixed one, where the last ones sit 8 bytes further on.
+    const figures = { mass: 310000, fuelTons: 1016.6667, structuralIntegrity: 60, dockingCollars: 2, engineCode: 0, safeThrust: 4, armorCode: 3, isOmni: true };
+    for (const midFlag of [0, 2]) expect(api.readHeavyMetal(api.writeHeavyMetal({ ...hmaFixture(), midFlag, ...figures }))).toMatchObject({ midFlag, ...figures });
+
+    // An empty OmniFighter base says 65535 weapons for none, and version 0.80 has six armor values.
+    const empty = { ...hmaFixture(), weapons: [], raw: { noWeaponsMark: true } };
+    const early = { ...hmaFixture(), version: "V0.80", armorArcValues: [10, 12, 0, 10, 12, 0] };
+    for (const [whole, expected] of [[empty, { weapons: [] }], [early, { version: "V0.80", armorArcValues: [10, 12, 0, 10, 12, 0] }]] as const) {
+      const written = api.writeHeavyMetal(whole);
+      const again = api.readHeavyMetal(written);
+      expect(again).toMatchObject(expected);
+      expect(api.writeHeavyMetal(again).equals(written)).toBe(true);
+    }
 
     const edited = {
       ...doc,

@@ -50,7 +50,7 @@ export function detectHeavyMetalFormat(input) {
   if (b.length >= 9 && b.subarray(0, 4).toString("latin1") === "HMBA") return "hmba";
   if (b.length >= 5) {
     const version = b.subarray(0, 5).toString("latin1");
-    if (version === "V1.00") return "hma";
+    if (version === "V1.00" || /^V0\.\d\d$/.test(version)) return "hma";
     if (version === "V5.00") return "hmp";
     if (version === "V2.00") {
       if (b.length >= 11) {

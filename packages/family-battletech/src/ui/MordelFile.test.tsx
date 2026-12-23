@@ -97,7 +97,7 @@ describe("Importing a Mordel file on the Classic home", () => {
     renderClassic("?type=vehicle");
     const input = await screen.findByLabelText(/^Import a MegaMekLab or Mordel/);
     await user.upload(input, file("V1.00\u0001 the rest of it", "Fighter1.hma"));
-    expect(await screen.findByText(/Heavy Metal Aero file \(\.hma\)\. We cannot read those yet/)).toBeTruthy();
+    expect(await screen.findByText(/This file holds an aerospace unit, and this page imports/)).toBeTruthy();
     await user.upload(input, new File([mekFile()], "Walker123.mek"));
     expect(await screen.findByText(/This file holds a 'Mech, and this page imports/)).toBeTruthy();
     cleanup();
