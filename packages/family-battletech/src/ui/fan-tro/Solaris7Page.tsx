@@ -15,6 +15,7 @@ import { BayEmblem, SiteEmblem, Tiles } from "./ArchaeologyTiles";
 import Solaris7MechRules from "./Solaris7MechRules";
 import Solaris7VehicleRules from "./Solaris7VehicleRules";
 import Solaris7Weapons from "./Solaris7Weapons";
+import Solaris7Writings from "./Solaris7Writings";
 import { AUTHOR_KINDS, SOLARIS7_AUTHORS, SOLARIS7_LOOSE_COUNT, SOLARIS7_UNNAMED, authorHref, authorKinds, authorMeta, authorState, solaris7State } from "./solaris7-authors";
 import { SourceKey } from "./SourceMark";
 import TileBrowser from "./TileBrowser";
@@ -134,6 +135,7 @@ export default function Solaris7Page() {
       <Solaris7MechRules />
       <Solaris7VehicleRules />
       <Solaris7Weapons />
+      <Solaris7Writings />
       <section className="ft-panel" aria-labelledby="ft-solaris7-about">
         <h2 id="ft-solaris7-about">Where it came from</h2>
         <p className="ft-links">
@@ -149,7 +151,7 @@ export default function Solaris7Page() {
             { label: "Original URL", value: SOLARIS7_META.url },
             {
               label: "What was gathered",
-              value: `${String(SOLARIS7_WORK_COUNT)} fan works, ${String(SOLARIS7_WORK_COUNT - CONTEST_WORKS)} of them by ${String(BAY_AUTHORS)} named authors, from the surviving forum, the books of its design contests and the old site's saved pages; ${armoryTotalLine(totals)} Also the old site's list of players' commands.`,
+              value: `${String(SOLARIS7_WORK_COUNT)} fan works, ${String(SOLARIS7_WORK_COUNT - CONTEST_WORKS)} of them by ${String(BAY_AUTHORS)} named authors, from the surviving forum, the books of its design contests and the old site's saved pages; ${armoryTotalLine(totals)} Also the old site's lists of players' commands and of their stories and articles.`,
             },
             { label: "Rights", value: SOLARIS7_META.rights },
           ]}
