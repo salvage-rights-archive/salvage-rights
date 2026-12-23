@@ -9,7 +9,7 @@ export interface Solaris7Support {
   /** The day it was posted. */
   readonly posted: string;
   readonly url: string;
-  readonly build: Pick<SupportVehicleRecord, "motive" | "tons" | "structure" | "cruise" | "engine" | "fuelTons" | "turret" | "armor" | "fireControl"> & Partial<Pick<SupportVehicleRecord, "year" | "extraCrew">>;
+  readonly build: Pick<SupportVehicleRecord, "motive" | "tons" | "structure" | "cruise" | "engine" | "fuelTons" | "turret" | "armor" | "fireControl"> & Partial<Pick<SupportVehicleRecord, "year" | "extraCrew" | "heatSinks">>;
   readonly items: readonly SupportItem[];
   /** What its thread leaves out, and where we differ from it. */
   readonly remarks: readonly string[];
@@ -37,5 +37,30 @@ export const SOLARIS7_SUPPORT: readonly Solaris7Support[] = [
     },
     items: [["cargo-standard-is", "body", 1, 0.1]],
     remarks: ["Its cargo is its rider, who stands on it."],
+  },
+  {
+    row: ["solaris7-bay-support-merkava", "Merkava Heavy Tank", "", 75, "Luxan", [], 0],
+    posted: "2017-09-16",
+    url: "http://solaris7.com/thread/merkava/",
+    build: {
+      motive: "tracked", tons: 75, year: 2294, structure: { rating: "C", mods: ["armored"] }, cruise: 3, engine: { type: "ice", rating: "C" }, fuelTons: 1.5, turret: true,
+      armor: { bar: 7, rating: "C", points: { f: 32, l: 26, r: 26, b: 19, t: 30 } }, fireControl: "basic",
+    },
+    items: [
+      ["heavy-rifle-is", "t"], ["primitive-prototype-lrm-5-is", "t", 2], ["machine-gun-is", "t"], ["machine-gun-is", "f"],
+      ["ammo-heavy-rifle-is", "body", 1, 3], ["ammo-primitive-prototype-lrm-5-is", "body", 1, 2], ["ammo-machine-gun-is", "body", 1, 0.5],
+    ],
+    remarks: [],
+  },
+  {
+    row: ["solaris7-bay-support-octopus", "Octopus Hovertank", "", 50, "Luxan", [], 0],
+    posted: "2017-09-16",
+    url: "http://solaris7.com/thread/octopus-hovertank/",
+    build: {
+      motive: "hover", tons: 50, year: 2317, structure: { rating: "D", mods: [] }, cruise: 9, engine: { type: "fusion", rating: "D" }, fuelTons: 0, heatSinks: { count: 8 }, turret: true,
+      armor: { bar: 7, rating: "D", points: { f: 14, l: 10, r: 10, b: 8, t: 12 } }, fireControl: "advanced",
+    },
+    items: [["large-laser-is", "t"], ["machine-gun-is", "t", 2], ["prototype-rocket-launcher-10-is", "t", 3], ["ammo-machine-gun-is", "body", 1, 0.5]],
+    remarks: ["Its thread gives its two machine guns 2 tons. They weigh one ton, and with that it weighs its 50 tons."],
   },
 ];

@@ -26,6 +26,10 @@ describe("the support vehicles of the Solaris7 forum", () => {
     expect([structureTons(scorpion), engineTons(scorpion), playFlank(scorpion), crewTally(scorpion, catalog).crew]).toEqual([10.5, 17.5, 8, 5]);
     const scooter = open("solaris7-bay-support-scooter");
     expect([structureTons(scooter), engineTons(scooter), playFlank(scooter), crewTally(scooter, catalog).crew]).toEqual([0.004, 0.002, 2, 1]);
+    const merkava = open("solaris7-bay-support-merkava");
+    expect([structureTons(merkava), engineTons(merkava), playFlank(merkava), crewTally(merkava, catalog).crew]).toEqual([19.5, 25.5, 5, 9]);
+    const octopus = open("solaris7-bay-support-octopus");
+    expect([structureTons(octopus), engineTons(octopus), playFlank(octopus), crewTally(octopus, catalog).crew]).toEqual([12.5, 17, 14, 5]);
   });
   it("are no other id's", () => {
     expect(solaris7SupportOf("solaris7-vehicle-1", catalog)).toBeUndefined();
