@@ -2,6 +2,7 @@
 // after a stretch whose length changes from file to file, so they are looked for: each names its own place, so a wrong start is not mistaken for the right one.
 // The type numbers were settled over 2,361 saved files by those stated weights and by the slots each part takes: an engine of type 1 always weighs half a standard one.
 import { DBM, DBM_UNMATCHED, DBM_WITH_CAPACITOR } from "./dbm-codes";
+import { addWriteUp, readHst } from "./hst";
 import { Bytes, codedItem, emptySlots, fixed, tell } from "./mech";
 import type { BuilderLocation, BuilderMech, Cell, Tech } from "./mech";
 
@@ -81,7 +82,8 @@ function findSlots(r: Bytes, from: number): { start: number; slots: Slot[][] } |
   return undefined;
 }
 
-export function readDbm(data: Uint8Array): BuilderMech {
+/** `writeUp`: the design's history file, when the player chose it too. */
+export function readDbm(data: Uint8Array, writeUp?: Uint8Array): BuilderMech {
   const r = new Bytes(data);
   r.skip(25);
   const version = r.u16();
@@ -131,6 +133,9 @@ export function readDbm(data: Uint8Array): BuilderMech {
     notes: [],
     ...(mixed ? { partTech: { engine: whose(ENGINES[engine]?.[1]), structure: whose(STRUCTURES[structure]?.[1]), armor: whose(ARMORS[armor]?.[1]), sinks: sinks === 3 || sinks === 4 ? "clan" : "inner-sphere" } } : {}),
   };
+  const history = /([^\\/]+\.hst)$/i.exec(variant)?.[1];
+  if (writeUp) addWriteUp(mech, readHst(writeUp));
+  else if (history) tell(mech, `The design's write-up is in a file of its own, ${history}. To bring it in, choose both files together.`);
   const known = ENGINES[engine];
   if (known) mech.engine = known[0];
   else {

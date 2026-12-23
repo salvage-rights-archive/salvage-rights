@@ -754,13 +754,20 @@ function ClassicHome({ type }: { type: ClassicType }) {
   /** A file downloaded from a Mordel unit page: a 'Mech file opens in the editor, unsaved, for the player to review. */
   const uploadMordel = async (event: ChangeEvent<HTMLInputElement>) => {
     const input = event.target;
-    const chosen = input.files?.[0];
+    const picked = [...(input.files ?? [])];
+    // The one second file that goes with a design is The Drawing Board's write-up.
+    const isWriteUp = (file: File) => /\.hst$/i.test(file.name);
+    const writeUpFile = picked.length === 2 ? picked.find(isWriteUp) : undefined;
+    const chosen = picked.find((file) => file !== writeUpFile);
     if (!chosen) return;
     say("");
     setOfferAs(false);
     setElsewhere(undefined);
     let message = "";
-    if (chosen.size > MAX_IMPORT_BYTES) message = "That file is too large to be a Mordel file.";
+    const oneAtATime = "Choose one design at a time. Only a Drawing Board design (.dbm) takes a second file, its write-up (.hst). Nothing was imported.";
+    if (picked.length > 1 && !(writeUpFile && /\.dbm$/i.test(chosen.name))) message = oneAtATime;
+    else if (writeUpFile && writeUpFile.size > MAX_IMPORT_BYTES) message = "That write-up is too large to be a Drawing Board file.";
+    else if (chosen.size > MAX_IMPORT_BYTES) message = "That file is too large to be a Mordel file.";
     else if (/\.pdf$/i.test(chosen.name)) message = wrongFileMessage("pdf", "mtf");
     else {
       try {
@@ -824,7 +831,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
         } else {
           const catalog = await loadCatalog();
           const now = new Date().toISOString();
-          const result: BuilderImport = (builder ? fromBuilderFile(bytes, catalog, edition, now, () => crypto.randomUUID()) : undefined) ?? fromMtf(text, catalog, edition, now, () => crypto.randomUUID());
+          const result: BuilderImport = (builder ? fromBuilderFile(bytes, catalog, edition, now, () => crypto.randomUUID(), writeUpFile ? new Uint8Array(await writeUpFile.arrayBuffer()) : undefined) : undefined) ?? fromMtf(text, catalog, edition, now, () => crypto.randomUUID());
           if (!result.ok) message = result.message;
           else if (result.fixedIds !== undefined || result.omni) {
             // An OmniMech file that marks its pods comes in as a chassis: the base and the file's configuration, saved and opened in the editor.
@@ -1500,6 +1507,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
           <input
             id="bt-mordel-file"
             type="file"
+            multiple={type === "mech"}
             accept={type === "mech" ? [".mtf", ".txt", "text/plain", ...BUILDER_EXTENSIONS].join(",") : [".blk", ".txt", "text/plain", ...(type === "vehicle" ? VEHICLE_BUILDER_EXTENSIONS : type === "aero" ? AERO_BUILDER_EXTENSIONS : type === "protomech" ? PROTO_BUILDER_EXTENSIONS : [])].join(",")}
             aria-describedby="bt-mordel-file-hint"
             onChange={(event) => {
@@ -1508,7 +1516,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
             {type === "mech"
-              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), the first Heavy Metal (.__!), MechWork (.mek), MechEngineer Professional (.mep), RemLab (.xml), .bmi or .bmc. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration a .ssw file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
+              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm, with its .hst write-up if you choose both together), Solaris Skunk Werks (.ssw), the first Heavy Metal (.__!), MechWork (.mek), MechEngineer Professional (.mep), RemLab (.xml), .bmi or .bmc. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration a .ssw file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
               : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the file of an old vehicle builder: Heavy Metal Vehicle (.hmv) or Solaris Armor Werks (.saw)" : type === "aero" ? ", or the .hma file of the old Heavy Metal Aero builder" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
           </p>
         </div>

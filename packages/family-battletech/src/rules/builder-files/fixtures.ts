@@ -182,7 +182,19 @@ export function hmpFile(o: HmpOptions = {}): Uint8Array<ArrayBuffer> {
   return out.data;
 }
 
+/** A .hst file, the write-up of a .dbm design; `tail` stands in for the makes of its weapons. */
+export function hstFile(texts: Partial<Record<number, string>> = {}, weapons: [code: number, count: number, make: string][] = [[22, 2, "Test Optics"]]): Uint8Array<ArrayBuffer> {
+  const all = { 0: "Test Yards", 1: "Testburg", 2: "GM", 3: "Unknown", 4: "TestFrame 20", 5: "Neil 9000", 6: "Unknown", 7: "RCA Mark X", 8: "Der Läufer ist leicht.", 9: "Er schießt.", 10: "Everywhere.", 11: "It won once.", 12: "", ...texts };
+  const out = new Out().chars("Drawing Board History File", 30).u16(2);
+  for (let i = 0; i < 13; i += 1) out.text(all[i as keyof typeof all] ?? "");
+  out.u16(1, weapons.length, 0, 0, 0);
+  for (const [code, count, make] of weapons) out.u16(code, count).text(make);
+  return out.data;
+}
+
 export interface DbmOptions {
+  /** The history file the design names. */
+  history?: string;
   /** Header numbers by place, over the plain ones. */
   header?: Record<number, number>;
   /** What the engine weighs, by the file. */
@@ -193,7 +205,7 @@ export interface DbmOptions {
 export function dbmFile(options: DbmOptions = {}): Uint8Array<ArrayBuffer> {
   const LABELS: Partial<Record<Word, string>> = { life: "Life Support", sensors: "Sensors", cockpit: "Cockpit", shoulder: "Shoulder", upper: "Upper Arm Actuator", lower: "Lower Arm Actuator", hand: "Hand Actuator", hip: "Hip", thigh: "Upper Leg Actuator", shin: "Lower Leg Actuator", foot: "Foot Actuator" };
   const CODES: Partial<Record<Word, number>> = { engine: 1011, gyro: 1012, sink: 1004, laser: 22, lrm: 36, ammo: 52 };
-  const out = new Out().chars("Drawing Board Mech", 25).u16(2, 0).text("Test Walker").text("TW-1").text("").u16(20).f64(20).f64(0);
+  const out = new Out().chars("Drawing Board Mech", 25).u16(2, 0).text("Test Walker").text("TW-1").text(options.history ?? "").u16(20).f64(20).f64(0);
   const header = Array.from({ length: 38 }, () => 0);
   for (const [at, value] of [[0, 5], [1, 8], [2, 10], [23, 4], [24, 10], [30, 64], ...Object.entries(options.header ?? {}).map(([k, v]) => [Number(k), v] as const)] as const) header[at] = value;
   out.u16(...header).f64(options.engineTons ?? 0).u16(0, 0, 0, 0, 0, 0, 0, 0);

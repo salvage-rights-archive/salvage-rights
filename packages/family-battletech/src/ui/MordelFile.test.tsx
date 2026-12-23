@@ -5,7 +5,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BLK, CRAWLER, STRIDER, TANK_BLK } from "../rules/mordel-files.fixtures";
-import { hmvFile, mekFile, SAW_OMNI, sawFile, SSW_OMNI, sswFile } from "../rules/builder-files/fixtures";
+import { dbmFile, hmvFile, hstFile, mekFile, SAW_OMNI, sawFile, SSW_OMNI, sswFile } from "../rules/builder-files/fixtures";
 import { openVehicleStorage } from "./vehicle/storage";
 import EditorPage from "./EditorPage";
 import HomePage from "./HomePage";
@@ -70,6 +70,17 @@ describe("Importing a Mordel file on the Classic home", () => {
     expect(await screen.findByRole("heading", { level: 1, name: "Test Walker TW-1" })).toBeTruthy();
     expect(screen.getByText(/We read this from a file of MechWork/)).toBeTruthy();
     expect(screen.queryByText(/on mordel\.net/)).toBeNull();
+  });
+
+  it("takes a Drawing Board design with its write-up, and no other two files", async () => {
+    const user = userEvent.setup();
+    renderClassic();
+    const input = await screen.findByLabelText(/^Import a MegaMekLab or Mordel/);
+    await user.upload(input, [new File([mekFile()], "One.mek"), new File([mekFile()], "Two.mek")]);
+    expect(await screen.findByText(/^Choose one design at a time\./)).toBeTruthy();
+    await user.upload(input, [new File([hstFile()], "Walker.HST"), new File([dbmFile()], "Walker.dbm")]);
+    expect(await screen.findByRole("heading", { level: 1, name: "Test Walker TW-1" })).toBeTruthy();
+    expect(screen.getByDisplayValue(/^Manufacturer: Test Yards, Testburg\./)).toBeTruthy();
   });
 
   it("saves an OmniMech's .ssw file as one chassis with every configuration", async () => {

@@ -10,6 +10,7 @@ import type { MtfImport } from "../mordel-files";
 import { readBmi } from "./bmi";
 import { readDbm } from "./dbm";
 import { isOldHmp, readHmp } from "./hmp";
+import { isHst } from "./hst";
 import { fromHmv, readHmv } from "./hmv";
 import { builderMtf } from "./mech";
 import type { BuilderMech } from "./mech";
@@ -20,11 +21,11 @@ import type { SawImport } from "./saw";
 import { readRemlab, remlabKind } from "./remlab";
 import { readSsw, sswLoadouts } from "./ssw";
 
-export type BuilderKind = "hmp" | "dbm" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-other" | "saw" | "hmv" | "hma" | "hmb" | "hml";
+export type BuilderKind = "hmp" | "dbm" | "hst" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-other" | "saw" | "hmv" | "hma" | "hmb" | "hml";
 /** For the file picker. */
 export const AERO_BUILDER_EXTENSIONS = [".hma"];
 export const PROTO_BUILDER_EXTENSIONS = [".hml"];
-export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".bmi", ".bmc", ".mek", ".mep", ".ssw", ".__!", ".xml"];
+export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".hst", ".bmi", ".bmc", ".mek", ".mep", ".ssw", ".__!", ".xml"];
 export const VEHICLE_BUILDER_EXTENSIONS = [".hmv", ".saw"];
 
 /** Heavy Metal Lite's ProtoMechs start with the same words as Heavy Metal Vehicle's files, but then have the tons (a few) and the name's length where those have the kind of motion and zeros. */
@@ -38,6 +39,7 @@ function isLite(data: Uint8Array): boolean {
 export function builderKind(data: Uint8Array): BuilderKind | undefined {
   const head = new TextDecoder("windows-1252").decode(data.subarray(0, 400));
   if (head.startsWith("Drawing Board Mech")) return "dbm";
+  if (isHst(head)) return "hst";
   if (head.startsWith("V5.00") || isOldHmp(data, head)) return "hmp";
   if (head.startsWith("V2.00")) return isLite(data) ? "hml" : "hmv";
   if (/^V(?:1\.00|0\.\d\d)/.test(head)) return "hma";
@@ -58,12 +60,12 @@ const UNKNOWN_NOTE = /^(?:Unknown item \d+(?:, )?)+ (?:is|are) not in our equipm
 const MORDEL_NOTE = /^We read this from a (?:file downloaded from mordel\.net|unit file)/;
 
 /** The design a file holds, before it becomes a record. Throws on a damaged file. */
-export function readBuilder(kind: Exclude<BuilderKind, keyof typeof NO_MECH>, data: Uint8Array, catalog: Catalog): BuilderMech {
+export function readBuilder(kind: Exclude<BuilderKind, keyof typeof NO_MECH>, data: Uint8Array, catalog: Catalog, writeUp?: Uint8Array): BuilderMech {
   switch (kind) {
     case "hmp":
       return readHmp(data);
     case "dbm":
-      return readDbm(data);
+      return readDbm(data, writeUp);
     case "bmi":
       return readBmi(data);
     case "mek":
@@ -123,6 +125,7 @@ export function fromVehicleBuilderFile(data: Uint8Array, catalog: Catalog, editi
 
 /** What the player is told of the builders' files that hold no 'Mech. An .hmv or .saw file has its own reader above, and an .hma file ./hma.ts and an .hml file ./hml.ts, which the imports of those kinds call. */
 const NO_MECH = {
+  hst: "This is The Drawing Board's write-up of a 'Mech (.hst), without the 'Mech. Choose it together with the design's own file (.dbm). Nothing was imported.",
   saw: "This is a Solaris Armor Werks file (.saw). It holds a combat vehicle, not a 'Mech. Nothing was imported.",
   hmv: "This is a Heavy Metal Vehicle file (.hmv). It holds a combat vehicle, not a 'Mech. Nothing was imported.",
   hma: "This is a Heavy Metal Aero file (.hma). It holds an aerospace unit, not a 'Mech. Nothing was imported.",
@@ -152,11 +155,11 @@ export function omniOf(design: (which: number | "base") => BuilderMech, count: n
   return { ...first.result, notes: [first.result.notes[0] ?? "", ...notes], omni: { base: base.result.record, variants: made.slice(0, -1).map((m) => m.result.record) } };
 }
 
-/** An old builder's file as a record, unsaved, with notes for the player; undefined when the file is not one. */
-export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string): BuilderImport | undefined {
+/** An old builder's file as a record, unsaved, with notes for the player; undefined when the file is not one. `writeUp`: a Drawing Board design's history file. */
+export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string, writeUp?: Uint8Array): BuilderImport | undefined {
   const kind = builderKind(data);
   if (!kind) return undefined;
-  if (kind === "saw" || kind === "hmv" || kind === "hma" || kind === "hmb" || kind === "hml" || kind === "remlab-other") return { ok: false, message: NO_MECH[kind] };
+  if (kind === "saw" || kind === "hmv" || kind === "hma" || kind === "hmb" || kind === "hml" || kind === "remlab-other" || kind === "hst") return { ok: false, message: NO_MECH[kind] };
   let mech: BuilderMech;
   try {
     if (kind === "ssw") {
@@ -168,7 +171,7 @@ export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: s
       const blocks = mekLoadouts(data);
       if (blocks.length > 0) return omniOf((which) => readMek(data, which === "base" ? undefined : blocks[which]), blocks.length, catalog, editionId, now, newId);
     }
-    mech = readBuilder(kind, data, catalog);
+    mech = readBuilder(kind, data, catalog, writeUp);
   } catch {
     return { ok: false, message: DAMAGED };
   }

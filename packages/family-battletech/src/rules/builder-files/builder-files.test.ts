@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import { layout, weights } from "../mech";
 import { importOmniSet } from "../mordel";
-import { bmiFile, dbmFile, hmpFile, mekFile, mepFile, SSW, SSW_OMNI, sswFile } from "./fixtures";
+import { bmiFile, dbmFile, hmpFile, hstFile, mekFile, mepFile, SSW, SSW_OMNI, sswFile } from "./fixtures";
 import type { DbmOptions, HmpOptions } from "./fixtures";
 import { builderKind, fromBuilderFile } from "./index";
 import { mepName } from "./mep";
@@ -48,6 +48,27 @@ describe("The files of the old 'Mech builders", () => {
     const { record, notes } = opened(mekFile(499));
     expect(record.mounts.filter((m) => m.name === "Unknown item 499").map((m) => m.location).sort()).toEqual(["LA", "LT", "RA", "RT"]);
     expect(notes.filter((n) => n.includes("499"))).toHaveLength(1);
+  });
+
+  it("brings in a Drawing Board design's write-up, makes first, and names the file when it is missing", () => {
+    const design = dbmFile({ history: ".\\\\TW-1 Test Walker.HST" });
+    const of = (writeUp?: Uint8Array) => {
+      const result = fromBuilderFile(design, catalog, "total-warfare", "2026-12-23T00:00:00.000Z", () => `id-${String(++id)}`, writeUp);
+      if (!result?.ok) throw new Error("not read");
+      return result;
+    };
+    const { record, notes } = of(hstFile());
+    expect(record.name).toMatchObject({ chassis: "Test Walker", model: "TW-1" });
+    expect(record.notes).toMatchObject({
+      overview: "Manufacturer: Test Yards, Testburg. Chassis: TestFrame 20. Engine: GM. Armament: 2 Medium Laser (Test Optics). Communications: Neil 9000. Targeting and tracking: RCA Mark X. Der Läufer ist leicht.",
+      capabilities: "Er schießt. It won once.",
+      deployment: "Everywhere.",
+    });
+    expect(notes.join(" ")).not.toMatch(/write-up/);
+    expect(of().notes.join(" ")).toMatch(/write-up is in a file of its own, TW-1 Test Walker\.HST/);
+    expect(read(hstFile())).toEqual({ ok: false, message: expect.stringMatching(/together with the design's own file/) as string });
+    expect(read(design)?.ok).toBe(true);
+    expect(fromBuilderFile(design, catalog, "total-warfare", "", () => "x", hstFile().slice(0, 60))).toMatchObject({ ok: false });
   });
 
   it("takes a .mek file's double heat sinks from their own bit, not from one every file has", () => {
