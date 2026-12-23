@@ -6,6 +6,12 @@ import type { Dispatch } from "@salvage-rights/shared";
  */
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
+    date: "2026-12-23",
+    kind: "added",
+    title: "Open Heavy Metal Vehicle files, and more of Heavy Metal Pro",
+    text: "Your old Heavy Metal Vehicle designs (.hmv) now open in the vehicle editor, from the vehicle file import on the Classic BattleTech home page. Heavy Metal Pro files (.hmp) come in far more complete: nine in ten of the 3,310 files we tried now have every item named, where it was about one in three. We also read the kind of gyro, cockpit and heat sinks, patchwork armor, and weapons that face the rear. If we cannot identify an item, a note tells you which one to replace. An OmniMech's pods still need marking by hand.",
+  },
+  {
     date: "2026-12-20",
     kind: "patched",
     title: "Fan TRO sites: every spacecraft under Aerospace",
@@ -105,7 +111,7 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
     date: "2026-12-19",
     kind: "added",
     title: "Open the files of the old 'Mech builders",
-    text: "If you still have designs from Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), or the builders that wrote .bmi, .bmc and .mek files, you can bring them in. Use the 'Mech file import on the Classic BattleTech home page. The design opens in the editor with its armor, its equipment and every slot where the file has it. Some rare item numbers we could not identify: they keep their slots, and a note tells you which to replace. An OmniMech comes in with its first configuration. Heavy Metal Vehicle and Heavy Metal Aero files cannot be read yet.",
+    text: "If you still have designs from Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), or the builders that wrote .bmi, .bmc and .mek files, you can bring them in. Use the 'Mech file import on the Classic BattleTech home page. The design opens in the editor with its armor, its equipment and every slot where the file has it. Some rare item numbers we could not identify: they keep their slots, and a note tells you which to replace. An OmniMech comes in with its first configuration.",
   },
   {
     date: "2026-12-19",

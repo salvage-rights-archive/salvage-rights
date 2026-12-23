@@ -2284,6 +2284,7 @@ export const SOLARIS7_FIGHTERS: readonly Solaris7UnitRow[] = [
   ["solaris7-fighter-424","Venture","VEN-1D",55,"Knightmare",[],1,"Aerospace fighter"],
   ["solaris7-fighter-5","Verreaux","VER-2D",85,"Knightmare",["new-710"],1,"Aerospace fighter"],
   ["solaris7-ship-879","Vigilance Class Battlecruiser","",800000,"Kit",["new-1562"],1,"WarShip"],
+  ["solaris7-ship-1226","Warlord class Dropship","",9700,"serack",[],1,"DropShip"],
   ["solaris7-fighter-16","Warthog II","A-102",50,"Ajac",["new-761"],1,"Conventional fighter"],
   ["solaris7-bay-nb-wolfpac-vii","Wolfpac","VII",120000,"Nuts and Bolts catalog",[],1,"WarShip"],
   ["solaris7-ship-465","Zhukov","",300000,"Undertaker",["new-1031"],1,"JumpShip"],

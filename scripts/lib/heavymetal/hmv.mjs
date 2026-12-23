@@ -1,5 +1,7 @@
 // HeavyMetal Vee (.hmv): bidirectional reader/writer.
-// Layout follows MegaMek's HmvFile.java plus the recovered custom-definition and tail blocks.
+// Layout follows MegaMek's HmvFile.java plus the recovered custom-definition and tail blocks. The mass, the engine and armor
+// numbers, places 6 to 8 and the engineers' gear in the tail were proved by the designs' weights and the Solaris7 stat pages
+// (the player's importer reads the same facts: packages/family-battletech/src/rules/builder-files/hmv.ts).
 import { Reader, Writer, asBuffer, base64, unbase64, decodeLatin1, encodeLatin1, hex, unhex, findTrailingStrings } from "./binary.mjs";
 import { badDocument, badInput, HeavyMetalError } from "./errors.mjs";
 import { HMV_MAPS } from "./maps.mjs";
@@ -15,9 +17,15 @@ export const HMV_MOVEMENT = {
   256: "Submarine",
   512: "Displacement Hull",
 };
-export const HMV_ENGINE = { 0: "I.C.E.", 1: "Fusion" };
-export const HMV_ARMOR = { 0: "Standard" };
-export const HMV_LOCATION = { 0: "Turret", 1: "Front", 2: "Left", 3: "Right", 4: "Rear", 5: "Body" };
+export const HMV_ENGINE = { 0: "I.C.E.", 1: "Fusion", 2: "XL Fusion", 3: "XXL Fusion", 4: "Light Fusion" };
+export const HMV_ARMOR = { 0: "Standard", 1: "Ferro-Fibrous", 2: "Reactive", 3: "Laser Reflective", 5: "Heavy Ferro-Fibrous" };
+export const HMV_LOCATION = { 0: "Turret", 1: "Front", 2: "Left", 3: "Right", 4: "Rear", 5: "Body", 6: "Turret 2", 7: "Rear Left", 8: "Rear Right" };
+/** Chassis modification, and the engineers' and medics' gear: ones, tens. */
+const HMV_MODIFICATION = { 1: "Fully Amphibious", 4: "Tractor", 5: "Trailer" };
+const HMV_SPECIAL_ONES = { 3: "Heavy Bridgelayer", 4: "Minesweeper", 5: "Bulldozer", 6: "Trailer Hitch" };
+const HMV_SPECIAL_TENS = { 5: "MASH Core Unit", 6: "Trailer Hitch" };
+/** Where the mass sits in the twelve bytes after the movement code: a 32-bit float. */
+const MASS_AT = 8;
 const REVERSE = (table) => Object.fromEntries(Object.entries(table).map(([code, label]) => [label, Number(code)]));
 const RV = {
   tech: REVERSE(HMV_TECH),
@@ -102,6 +110,13 @@ function equipmentOf(doc) {
   else if (mast === 2) items.push(key === "clan" ? "Clan Light Active Probe" : "Bloodhound Active Probe");
   else if (mast === 3) items.push("C3 Slave");
   if ((doc.supercharger ?? 0) > 0) items.push("Supercharger");
+  const tail = unhex(doc.raw?.tailPrefixHex ?? "00".repeat(26));
+  const [modification, special, theaters] = [tail.readUInt16LE(2), tail.readUInt16LE(4), tail.readUInt16LE(14)];
+  if (HMV_MODIFICATION[modification]) items.push(HMV_MODIFICATION[modification]);
+  if (HMV_SPECIAL_ONES[special % 10]) items.push(HMV_SPECIAL_ONES[special % 10]);
+  const tens = Math.floor(special / 10) % 10;
+  if (HMV_SPECIAL_TENS[tens]) items.push(HMV_SPECIAL_TENS[tens]);
+  if (tens === 5 && theaters > 0) items.push(`MASH Theaters: ${theaters}`);
   for (const bay of doc.bays ?? []) items.push(`Transport bay (${bay.sizeTons} ${bay.sizeTons === 1 ? "ton" : "tons"}): ${bay.name}`);
   return items;
 }
@@ -112,7 +127,9 @@ export function readHmv(input) {
   const version = decodeLatin1(r.take(5));
   const preMovementHex = hex(r.take(2));
   const movementCode = r.u16();
-  const movementExtraHex = hex(r.take(12));
+  const movementExtra = r.take(12);
+  const movementExtraHex = hex(movementExtra);
+  const mass = movementExtra.readFloatLE(MASS_AT);
   const name = r.str();
   const model = r.str();
   const rulesLevel = r.u16();
@@ -125,6 +142,7 @@ export function readHmv(input) {
   const techCode = r.u16();
   if (techCode > 2) badInput("HMV", `unsupported tech code ${techCode}`, r.offset - 2);
   let mixedTech = null;
+  // Whose the chassis, the engine, the armor and the targeting computer are.
   if (techCode === 2) mixedTech = [r.u16(), r.u16(), r.u16(), r.u16()];
   const preEngineHex = hex(r.take(4));
   const engineRating = r.u16();
@@ -213,7 +231,7 @@ export function readHmv(input) {
     version,
     name,
     model,
-    mass: null,
+    mass: Number.isFinite(mass) && mass > 0 ? mass : null,
     tech: HMV_TECH[techCode] ?? `Tech code ${techCode}`,
     techCode,
     mixedTech,
@@ -249,7 +267,7 @@ export function readHmv(input) {
     notes,
     imagePath,
     componentManufacturers,
-    warnings: ["HeavyMetal Vee files do not store mass; use the archived stat page or master list for tonnage."],
+    warnings: Number.isFinite(mass) && mass > 0 ? [] : ["This HeavyMetal Vee file stores no mass; use the archived stat page or master list for tonnage."],
     raw: {
       preMovementHex,
       movementExtraHex,
@@ -288,7 +306,9 @@ export function writeHmv(doc) {
   w.bytes(encodeLatin1((doc.version ?? "V2.00").slice(0, 5).padEnd(5, " ")));
   w.hex(raw.preMovementHex ?? "0000");
   w.u16(movementCode);
-  w.hex(raw.movementExtraHex ?? "00".repeat(12));
+  const movementExtra = unhex(raw.movementExtraHex ?? "00".repeat(12));
+  if (typeof doc.mass === "number" && doc.mass !== movementExtra.readFloatLE(MASS_AT)) movementExtra.writeFloatLE(doc.mass, MASS_AT);
+  w.bytes(movementExtra);
   w.str(doc.name ?? "");
   w.str(doc.model ?? "");
   w.u16(doc.rulesLevel ?? 0);

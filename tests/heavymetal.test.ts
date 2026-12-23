@@ -54,7 +54,7 @@ function hmpFixture(): Doc {
     armor: { la: 10, lt: 10, ll: 12, ra: 10, rt: 10, rl: 12, hd: 9, ct: 16, ltr: 3, rtr: 3, ctr: 5 },
     myomerType: "Standard",
     myomerTypeCode: 0,
-    weapons: [{ count: 1, typeCode: 0x38, name: "Medium Laser", locationCode: 4, location: "Center Torso", ammo: 0, manufacturer: "Acme" }],
+    weapons: [{ count: 1, typeCode: 0x38, name: "Medium Laser", locationCode: 4, location: "Right Arm", ammo: 0, manufacturer: "Acme" }],
     criticals,
     fluff: ["Overview text", "Capabilities text", "Battle history text", "Variants text", "Famous pilots text", "Deployment text"],
     notes: ["", ""],
@@ -69,6 +69,7 @@ function hmvFixture(): Doc {
     version: "V2.00",
     name: "Test Vee",
     model: "TV-1",
+    mass: 20,
     tech: "Inner Sphere",
     techCode: 0,
     year: 3025,
@@ -272,13 +273,15 @@ describe("HeavyMetal format detection and round-trip", () => {
     expect(field<Array<Record<string, unknown>>>(doc, "weapons")[0]?.name).toBe("Machine Gun");
     expect(field<Array<Record<string, unknown>>>(doc, "bays")[0]?.name).toBe("Infantry Bay");
     expect(field<string[]>(doc, "equipment")).toContain("Transport bay (1 ton): Infantry Bay");
-    expect(field<string[]>(doc, "warnings").join(" ")).toMatch(/do not store mass/i);
+    expect(field<number>(doc, "mass")).toBe(20);
+    expect(field<string[]>(doc, "warnings")).toEqual([]);
 
     expect(api.writeHeavyMetal(doc).equals(bytes)).toBe(true);
 
     const edited = {
       ...doc,
       name: "Test Hover",
+      mass: 35,
       cruiseMP: 10,
       armor: { ...field<Record<string, number>>(doc, "armor"), front: 12 },
       weapons: [{ ...field<Array<Record<string, unknown>>>(doc, "weapons")[0], count: 1, ammo: 50 }],
@@ -286,6 +289,7 @@ describe("HeavyMetal format detection and round-trip", () => {
     const changed = api.writeHeavyMetal(edited);
     const reread = api.readHeavyMetal(changed);
     expect(field<string>(reread, "name")).toBe("Test Hover");
+    expect(field<number>(reread, "mass")).toBe(35);
     expect(field<number>(reread, "cruiseMP")).toBe(10);
     expect(field<Record<string, number>>(reread, "armor").front).toBe(12);
     expect(field<Array<Record<string, unknown>>>(reread, "weapons")[0]?.ammo).toBe(50);
@@ -296,6 +300,14 @@ describe("HeavyMetal format detection and round-trip", () => {
     expect(field<string>(retyped, "engineType")).toBe("Fusion");
     expect(field<number>(retyped, "engineTypeCode")).toBe(1);
     expect(() => api.writeHeavyMetal({ ...doc, isOmni: true })).toThrow(/conflicts with bf2/i);
+
+    // A tractor (4) with a minesweeper, a trailer hitch (64), a light engine and heavy ferro-fibrous armor.
+    const tail = Buffer.alloc(26);
+    tail.writeUInt16LE(4, 2);
+    tail.writeUInt16LE(64, 4);
+    const engineer = api.readHeavyMetal(api.writeHeavyMetal({ ...doc, engineType: "Light Fusion", armorType: "Heavy Ferro-Fibrous", raw: { ...field<Doc>(doc, "raw"), tailPrefixHex: tail.toString("hex") } }));
+    expect([field<number>(engineer, "engineTypeCode"), field<number>(engineer, "armorTypeCode")]).toEqual([4, 5]);
+    expect(field<string[]>(engineer, "equipment")).toEqual(expect.arrayContaining(["Tractor", "Minesweeper", "Trailer Hitch"]));
   });
 
   it("reads, writes and edits HeavyMetal Aero fields, armor arcs and weapons", () => {

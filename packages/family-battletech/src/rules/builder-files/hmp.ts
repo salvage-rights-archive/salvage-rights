@@ -1,13 +1,24 @@
-// Heavy Metal Pro's 'Mech file (.hmp, "V5.00"): a header, the armor, a weapon list, then twelve slots for each of eight locations.
-import { HMP_CLAN, HMP_IS, HMP_MIXED } from "./codes";
+// Heavy Metal Pro's 'Mech file (.hmp, "V5.00"): a header, the armor, a weapon list, then twelve slots for each of eight locations, then the write-up, the gyro and cockpit, and the
+// definitions of the items the player made up. The layout is confirmed by MegaMek's old HMP loader (facts only: the byte order and the meaning of the numbers) and by reading
+// 3,000 saved files back to the same bytes; most numbers below were checked against MegaMek's own unit file for the same canon design. Light and heavy ferro-fibrous,
+// compact heat sinks, the heavy-duty gyro and some cockpits come from the loader alone.
+import { HMP_CLAN, HMP_IS, HMP_MIXED, HMP_PARTS } from "./codes";
+import type { HmpPartTech } from "./codes";
 import { Bytes, codedItem, emptySlots, fixed, tell } from "./mech";
 import type { BuilderLocation, BuilderMech, Cell, Coded, Tech } from "./mech";
 
 const LOCATIONS: BuilderLocation[] = ["LA", "LT", "LL", "RA", "RT", "RL", "HD", "CT"];
-const ENGINES: Record<number, string> = { 0: "Fusion", 1: "XL", 2: "XXL", 4: "ICE", 5: "Light" };
-const STRUCTURES: Record<number, string> = { 0: "Standard", 1: "Endo Steel", 2: "Composite", 4: "Industrial" };
-const ARMORS: Record<number, string> = { 0: "Standard", 1: "Ferro-Fibrous" };
-/** Slots that are the chassis' own, whatever the tech base. */
+const ENGINES: Record<number, string> = { 0: "Fusion", 1: "XL", 2: "XXL", 3: "Compact", 4: "ICE", 5: "Light" };
+const STRUCTURES: Record<number, string> = { 0: "Standard", 1: "Endo Steel", 2: "Composite", 3: "Reinforced", 4: "Industrial" };
+/** The armor kinds by number. Number 7 is patchwork: eleven more numbers follow, one for each place armor goes. */
+const ARMORS: Record<number, string> = { 0: "Standard", 1: "Ferro-Fibrous", 2: "Reactive", 3: "Reflective", 4: "Hardened", 5: "Light Ferro-Fibrous", 6: "Heavy Ferro-Fibrous", 8: "Stealth" };
+const PATCHWORK = 7;
+const SINKS: Record<number, BuilderMech["sinkKind"]> = { 0: "Single", 1: "Double", 2: "Compact", 3: "Laser" };
+/** Number 2 is MASC, which the file also shows as an item in the slots; the myomer itself is the standard one. */
+const MYOMERS: Record<number, string | undefined> = { 0: undefined, 1: "Triple-Strength", 2: undefined };
+const GYROS: Record<number, string> = { 0: "Standard", 1: "XL", 2: "Compact", 3: "Heavy-Duty" };
+const COCKPITS: Record<number, string> = { 0: "Standard", 1: "Torso-Mounted", 2: "Small", 3: "Command Console" };
+/** Slots that are the chassis' own, whatever the tech base. 42 is the second cockpit line of a command console. */
 const FIXED: Record<number, string> = {
   1: "Shoulder",
   2: "Upper Arm Actuator",
@@ -20,26 +31,18 @@ const FIXED: Record<number, string> = {
   12: "Life Support",
   13: "Sensors",
   14: "Cockpit",
+  42: "Cockpit",
 };
-/** Equipment under a number both tech bases use. */
-const SHARED: Record<number, string> = {
-  11: "Jump Jet",
-  18: "Targeting Computer",
-  22: "Triple-Strength Myomer",
-  23: "MASC",
-  24: "Artemis IV",
-  25: "CASE",
-  31: "Sword",
-  40: "Coolant Pod",
-  249: "Lift Hoist",
-  431: "CASE",
-};
+/** The slots of the armor, whatever its kind (the kind is the header's): standard-weight ferro-fibrous, reactive, reflective, light, heavy and stealth. */
+const ARMOR_SLOTS = new Set([21, 28, 29, 33, 34, 35]);
 const AMMO = 400;
+/** Where a weapon's number is not the same on a Clan base as 400 less its ammunition's: the Clan base's own long-range-missile ammunition, and the torpedo ammunition of the Inner Sphere on it, are not in step. */
+const NO_AMMO_STEP = new Set([496, 497, 498, 499, 626, 627, 628, 629, 630, 631]);
 
-/** The weapon a number stands for: the chassis' own tech base first, then the other's on a mixed-tech 'Mech. */
+/** The weapon a number stands for: the chassis' own tech base first, then the other's on a mixed-tech 'Mech (numbers from 247 up are the same on both bases). */
 function weaponOf(code: number, base: Tech, mixed: boolean): Coded | undefined {
   const [own, other, shift] = base === "clan" ? [HMP_CLAN, HMP_IS, HMP_MIXED.innerSphere] : [HMP_IS, HMP_CLAN, HMP_MIXED.clan];
-  return own.get(code) ?? (mixed ? other.get(code - shift) : undefined);
+  return own.get(code) ?? (mixed ? (code >= 247 ? other.get(code) : other.get(code - shift)) : undefined);
 }
 
 export function readHmp(data: Uint8Array): BuilderMech {
@@ -49,12 +52,16 @@ export function readHmp(data: Uint8Array): BuilderMech {
   const chassis = r.text();
   const model = r.text();
   const year = r.u16();
-  r.skip(2 + 4 + 2 + 20); // rules level, cost, battle value, unused
+  const rulesLevel = r.u16();
+  r.skip(4 + 2 + 20); // cost, battle value, unused
   r.text();
   const techCode = r.u16();
   const bases = techCode === 2 ? Array.from({ length: 7 }, () => r.u16()) : [techCode];
   const base: Tech = bases[0] === 1 ? "clan" : "inner-sphere";
   const mixed = techCode === 2;
+  /** A mixed-tech file's seven words: the chassis, then the engine, heat sinks, physical weapons, myomer, targeting computer and armor. */
+  const techOf = (at: number): Tech => (mixed ? (bases[at] === 1 ? "clan" : "inner-sphere") : base);
+  const partTechOf: Record<HmpPartTech, Tech> = { base, physical: techOf(3), targeting: techOf(5), myomer: techOf(4) };
   const body = r.u16();
   const structure = r.u16();
   const rating = r.u16();
@@ -62,13 +69,18 @@ export function readHmp(data: Uint8Array): BuilderMech {
   const walk = r.u16();
   const jump = r.u16();
   const heatSinks = r.u16();
-  const sinkKind = r.u16() === 1 ? "Double" : "Single";
+  const sinkCode = r.u16();
   const armor = r.u16();
+  const patchworkKinds = armor === PATCHWORK ? Array.from({ length: 11 }, () => r.u16()) : [];
   r.skip(2);
   const points = { HD: 0, CT: 0, LT: 0, RT: 0, LA: 0, RA: 0, LL: 0, RL: 0 };
+  let jumpJets = 0;
   for (const loc of LOCATIONS) {
     points[loc] = r.u16();
-    r.skip(loc === "CT" ? 2 : 4);
+    if (loc === "RT") {
+      r.skip(2);
+      jumpJets = r.u16();
+    } else r.skip(loc === "CT" ? 2 : 4);
   }
   const rear = { LT: r.u16(), RT: r.u16(), CT: r.u16() };
   const myomer = r.u16();
@@ -81,6 +93,13 @@ export function readHmp(data: Uint8Array): BuilderMech {
     const loc = LOCATIONS[place - 9];
     if (loc) rearward.set(`${loc} ${String(code)}`, quantity);
   }
+  const cells = LOCATIONS.map((loc) => [loc, Array.from({ length: 12 }, () => [r.u16(), r.u16()] as const)] as const);
+  // After the slots: four unknown bytes, the write-up (six texts), two private notes and eight more unknown bytes; then, in a file that says it was made for the advanced rules, the gyro and the cockpit.
+  r.skip(4);
+  for (let i = 0; i < 8; i += 1) r.text();
+  r.skip(8);
+  const gyro = rulesLevel > 2 && r.at + 4 <= r.length ? r.u16() : undefined;
+  const cockpit = rulesLevel > 2 && r.at + 2 <= r.length ? r.u16() : undefined;
 
   const mech: BuilderMech = {
     tool: "Heavy Metal Pro",
@@ -91,51 +110,75 @@ export function readHmp(data: Uint8Array): BuilderMech {
     jump,
     ...(year > 0 ? { year } : {}),
     tech: mixed ? "mixed" : base,
-    quad: body === 1,
-    omni: body === 10,
+    quad: body === 1 || body === 11,
+    omni: body === 10 || body === 11,
     engine: ENGINES[engine] ?? "Fusion",
     ...(rating > 0 ? { rating } : {}),
     structure: STRUCTURES[structure] ?? "Standard",
     armor: ARMORS[armor] ?? "Standard",
-    ...(myomer === 1 ? { myomer: "Triple-Strength" } : {}),
+    ...(MYOMERS[myomer] ? { myomer: MYOMERS[myomer] } : {}),
+    ...(gyro !== undefined && GYROS[gyro] && gyro !== 0 ? { gyro: GYROS[gyro] } : {}),
+    ...(cockpit !== undefined && COCKPITS[cockpit] && cockpit !== 0 ? { cockpit: COCKPITS[cockpit] } : {}),
     heatSinks,
-    sinkKind,
+    sinkKind: SINKS[sinkCode] ?? "Single",
     points,
     rear,
     slots: emptySlots(),
     notes: [],
+    ...(mixed ? { partTech: { structure: techOf(0), engine: techOf(1), sinks: techOf(2), armor: techOf(6) } } : {}),
   };
+  if (armor === PATCHWORK) {
+    const order: (BuilderLocation | "LTR" | "RTR" | "CTR")[] = ["LA", "LT", "LL", "RA", "RT", "RL", "HD", "CT", "LTR", "RTR", "CTR"];
+    mech.armor = "Patchwork";
+    mech.patchwork = {};
+    order.forEach((where, at) => {
+      const kind = ARMORS[patchworkKinds[at] ?? 0];
+      if (!kind && where.length === 2) tell(mech, `We do not know the armor type (number ${String(patchworkKinds[at])}) of the ${where}, so it is read as standard.`);
+      if (where.length === 2 && mech.patchwork) mech.patchwork[where as BuilderLocation] = kind ?? "Standard";
+    });
+  } else if (!(armor in ARMORS)) tell(mech, `We do not know the file's armor type (number ${String(armor)}), so it is read as standard.`);
   if (!(engine in ENGINES)) tell(mech, `We do not know the file's engine type (number ${String(engine)}), so it is read as standard fusion.`);
   if (!(structure in STRUCTURES)) tell(mech, `We do not know the file's structure type (number ${String(structure)}), so it is read as standard.`);
-  if (!(armor in ARMORS)) tell(mech, `We do not know the file's armor type (number ${String(armor)}), so it is read as standard.`);
+  if (!(sinkCode in SINKS)) tell(mech, `We do not know the file's heat sink type (number ${String(sinkCode)}), so it is read as single.`);
+  if (gyro !== undefined && !(gyro in GYROS)) tell(mech, `We do not know the file's gyro type (number ${String(gyro)}), so it is read as standard.`);
+  if (cockpit !== undefined && !(cockpit in COCKPITS)) tell(mech, `We do not know the file's cockpit type (number ${String(cockpit)}), so it is read as standard.`);
+  if (jumpJets > 1) tell(mech, `We do not know the file's jump jet type (number ${String(jumpJets)}), so its jump jets are read as standard ones.`);
+  if (body === 3) tell(mech, "The file says this 'Mech has no arms; it is read with arms, so take them off in the editor.");
 
   const ammo = (code: number, rounds: number): Cell | undefined => {
+    if (base === "clan" && NO_AMMO_STEP.has(code)) return undefined;
     const weapon = weaponOf(code - AMMO, base, mixed);
-    if (!weapon) return undefined;
+    // A one-shot launcher has no ammunition of its own, and neither has a laser: the number is then not an ammunition's.
+    if (!weapon || /\((?:I-)?OS\)/.test(weapon.name)) return undefined;
     if (weapon.name.startsWith("LB ")) tell(mech, `Check the ${weapon.name} Ammo: the file does not say whether it is slug or cluster ammunition.`);
-    if (weapon.name === "Arrow IV") tell(mech, "Check the Arrow IV (Homing) Ammo: the file does not say whether the missiles are homing.");
-    const name = weapon.name === "Arrow IV" ? "Arrow IV (Homing) Ammo" : `${weapon.name} Ammo${weapon.name === "Machine Gun" && rounds === 100 ? " (Half Ton)" : ""}`;
+    if (weapon.name === "Arrow IV") tell(mech, "Check the Arrow IV Ammo: the file does not say whether the missiles are homing.");
+    if (weapon.name.startsWith("ATM ")) tell(mech, "Check the ATM ammunition: the file does not say which bins are standard, extended-range or high-explosive.");
+    const half = /Machine Gun$/.test(weapon.name) && rounds === 100;
+    const name = `${weapon.name} Ammo${half ? " (Half Ton)" : ""}`;
     return { kind: "item", name, tech: weapon.tech };
   };
-  for (const loc of LOCATIONS) {
-    const cells = Array.from({ length: 12 }, (): Cell | null => {
-      const code = r.u16();
-      const extra = r.u16();
-      const part = FIXED[code];
-      const shared = SHARED[code];
+  const jumpJetName = jumpJets === 1 ? "Improved Jump Jet" : "Jump Jet";
+  for (const [loc, slots] of cells) {
+    mech.slots[loc] = slots.map(([code, extra]): Cell | null => {
       if (code === 0) return null;
+      const part = FIXED[code];
       if (part) return fixed(part);
-      if (code === 9 || code === 10) return { kind: "sink" };
+      if (code === 9 || code === 10 || code === 37) return { kind: "sink" };
       if (code === 15) return { kind: "engine" };
       if (code === 16) return { kind: "gyro" };
       if (code === 20) return { kind: "structure" };
-      if (code === 21) return { kind: "armor" };
-      if (shared) return { kind: "item", name: shared, tech: base };
+      if (ARMOR_SLOTS.has(code)) {
+        // Patchwork armor: the slot says which kind it holds.
+        const kind = code === 35 ? "Stealth" : code === 33 ? "Light Ferro-Fibrous" : code === 34 ? "Heavy Ferro-Fibrous" : code === 28 ? "Reactive" : code === 29 ? "Reflective" : "Ferro-Fibrous";
+        return mech.patchwork ? { kind: "armor", type: kind } : { kind: "armor" };
+      }
+      const shared = HMP_PARTS.get(code);
+      if (shared) return { kind: "item", name: code === 11 ? jumpJetName : shared.name, tech: partTechOf[shared.by] };
       const weapon = weaponOf(code, base, mixed);
-      if (weapon) return { kind: "item", name: weapon.name, tech: weapon.tech, ...(rearward.has(`${loc} ${String(code)}`) ? { rear: true } : {}) };
+      // The slot's second number is 1 on a weapon that faces the rear.
+      if (weapon) return { kind: "item", name: weapon.name, tech: weapon.tech, ...(extra === 1 || rearward.has(`${loc} ${String(code)}`) ? { rear: true } : {}) };
       return (code > AMMO ? ammo(code, extra & 0x7ff) : undefined) ?? codedItem(mech, new Map(), code);
     });
-    mech.slots[loc] = cells;
   }
   return mech;
 }

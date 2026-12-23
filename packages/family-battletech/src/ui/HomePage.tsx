@@ -18,7 +18,7 @@ import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { mtfBlocked, toMtf } from "../rules/megamek/mtf-write";
-import { BUILDER_EXTENSIONS, builderKind, fromBuilderFile } from "../rules/builder-files";
+import { BUILDER_EXTENSIONS, VEHICLE_BUILDER_EXTENSIONS, builderKind, fromBuilderFile, fromVehicleBuilderFile } from "../rules/builder-files";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
 import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition, importEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
 import { DEFAULT_LEVEL } from "../rules/levels";
@@ -735,15 +735,15 @@ function ClassicHome({ type }: { type: ClassicType }) {
     else if (/\.pdf$/i.test(chosen.name)) message = wrongFileMessage("pdf", "mtf");
     else {
       try {
-        // An old 'Mech builder's file is told by its first bytes; it holds a 'Mech and goes the way of a 'Mech file.
+        // An old builder's file is told by its first bytes; it holds a 'Mech and goes the way of a 'Mech file, or a vehicle (.hmv) and goes the way of a vehicle file.
         const bytes = new Uint8Array(await chosen.arrayBuffer());
         const builder = builderKind(bytes);
         const text = builder ? "" : await chosen.text();
-        const kind = builder ? "mtf" : fileKind(text, chosen.name);
+        const kind = builder === "hmv" ? "blk" : builder ? "mtf" : fileKind(text, chosen.name);
         // A file of another kind than this page's is not imported, silently or otherwise: the page says what it holds and offers to switch to that kind.
-        const holds = builder ? (builder === "hmv" || builder === "hma" ? undefined : "mech") : kind === "mtf" || kind === "blk" ? fileUnitType(text, kind) : undefined;
+        const holds = builder ? (builder === "hmv" ? "vehicle" : builder === "hma" ? undefined : "mech") : kind === "mtf" || kind === "blk" ? fileUnitType(text, kind) : undefined;
         const otherKind = holds !== undefined && holds !== type ? holds : undefined;
-        const opened = kind === "blk" && otherKind === undefined ? openBlkFile(text, edition) : undefined;
+        const opened = kind === "blk" && !builder && otherKind === undefined ? openBlkFile(text, edition) : undefined;
         if (otherKind !== undefined) {
           message = `This file holds a ${classicTypeRow(otherKind).one}, and this page imports ${here.lower}. Nothing was imported.`;
           setElsewhere(otherKind);
@@ -758,7 +758,9 @@ function ClassicHome({ type }: { type: ClassicType }) {
           const catalog = await loadCatalog();
           const place = importEdition(edition, "vehicle");
           const newId = () => crypto.randomUUID();
-          const result = fromBlk(text, catalog, place.editionId, new Date().toISOString(), newId);
+          const now = new Date().toISOString();
+          const old = builder ? fromVehicleBuilderFile(bytes, catalog, place.editionId, now, newId) : undefined;
+          const result = old ?? fromBlk(text, catalog, place.editionId, now, newId);
           if (!result.ok) message = result.message;
           else {
             const vehicles = await openVehicleStorage();
@@ -773,7 +775,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
                   return false;
                 },
               );
-            if (result.fixedIds !== undefined) {
+            if (result.fixedIds !== undefined || (old?.ok && old.omni)) {
               const omni = importVehicleOmniSingle(result.record, catalog, newId, "A vehicle file holds one configuration.", result.fixedIds);
               const chassis = fitToEdition(omni.chassis);
               if (await saved(() => vehicles.saveChassis(chassis)))
@@ -1458,11 +1460,11 @@ function ClassicHome({ type }: { type: ClassicType }) {
           <p className="bt-hint">{`mordel.net serves no ${here.lower}; import a MegaMekLab file below.`}</p>
         )}
         <div className="bt-field">
-          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf), or an old builder's" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)`}</label>
+          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf), or an old builder's" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)${type === "vehicle" ? ", or a Heavy Metal Vehicle file (.hmv)" : ""}`}</label>
           <input
             id="bt-mordel-file"
             type="file"
-            accept={type === "mech" ? [".mtf", ".txt", "text/plain", ...BUILDER_EXTENSIONS].join(",") : ".blk,.txt,text/plain"}
+            accept={type === "mech" ? [".mtf", ".txt", "text/plain", ...BUILDER_EXTENSIONS].join(",") : [".blk", ".txt", "text/plain", ...(type === "vehicle" ? VEHICLE_BUILDER_EXTENSIONS : [])].join(",")}
             aria-describedby="bt-mordel-file-hint"
             onChange={(event) => {
               void uploadMordel(event);
@@ -1471,7 +1473,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
           <p id="bt-mordel-file-hint" className="bt-hint">
             {type === "mech"
               ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), .bmi, .bmc or .mek. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
-              : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
+              : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the .hmv file of the old Heavy Metal Vehicle builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
           </p>
         </div>
         {type === "mech" && (

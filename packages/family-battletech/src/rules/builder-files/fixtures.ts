@@ -64,17 +64,47 @@ export function mekFile(laser = 94): Uint8Array<ArrayBuffer> {
   return out.data;
 }
 
-export function hmpFile(): Uint8Array<ArrayBuffer> {
+/** What a test can change in a made-up .hmp file; the numbers are the ones the file uses. `put` sets a slot (location, place, number, second number); `weapons` replaces the weapon list. */
+export interface HmpOptions {
+  tech?: number;
+  mixed?: number[];
+  body?: number;
+  structure?: number;
+  engine?: number;
+  sinks?: number;
+  armor?: number;
+  patchwork?: number[];
+  myomer?: number;
+  jumpJets?: number;
+  rulesLevel?: number;
+  gyro?: number;
+  cockpit?: number;
+  put?: [loc: BuilderLocation, at: number, code: number, extra?: number][];
+  weapons?: [quantity: number, code: number, place: number][];
+}
+
+export function hmpFile(o: HmpOptions = {}): Uint8Array<ArrayBuffer> {
   const CODES: Record<Word, number> = { life: 12, sensors: 13, cockpit: 14, shoulder: 1, upper: 2, lower: 3, hand: 4, hip: 5, thigh: 6, shin: 7, foot: 8, gyro: 16, engine: 15, sink: 9, laser: 56, lrm: 96, ammo: 496 };
   const places = ["LA", "LT", "LL", "RA", "RT", "RL", "HD", "CT"] as const;
-  const out = new Out().chars("V5.00", 17).u16(20).text("Test Walker").text("TW-1").u16(3025, 1, 0, 0, 0);
+  const rulesLevel = o.rulesLevel ?? 1;
+  const out = new Out().chars("V5.00", 17).u16(20).text("Test Walker").text("TW-1").u16(3025, rulesLevel, 0, 0, 0);
   while (out.bytes.length < 17 + 2 + 13 + 6 + 2 + 8 + 20) out.u8(0);
-  out.text("").u16(0, 0, 0, 100, 0, 5, 0, 10, 0, 0, 0);
-  for (const loc of places) out.u16(ARMOR[loc], ...(loc === "CT" ? [0] : [0, 0]));
-  out.u16(ARMOR.LTR, ARMOR.RTR, ARMOR.CTR, 0);
+  out.text("").u16(o.tech ?? 0, ...(o.tech === 2 ? (o.mixed ?? [0, 0, 0, 0, 0, 0, 0]) : []));
+  out.u16(o.body ?? 0, o.structure ?? 0, 100, o.engine ?? 0, 5, 0, 10, o.sinks ?? 0, o.armor ?? 0, ...(o.patchwork ?? []), 0);
+  for (const loc of places) out.u16(ARMOR[loc], ...(loc === "CT" ? [0] : loc === "RT" ? [0, o.jumpJets ?? 0] : [0, 0]));
+  out.u16(ARMOR.LTR, ARMOR.RTR, ARMOR.CTR, o.myomer ?? 0);
   // Quantity, number, place, rounds, the ammunition's place; place 10 is the left torso, facing the rear.
-  out.u16(3).u16(1, 56, 1, 0, 0).text("").u16(1, 56, 10, 0, 0).text("").u16(1, 96, 2, 24, 2).text("");
-  for (const loc of places) for (let i = 0; i < 12; i += 1) out.u16(WALKER[loc][i] ? CODES[WALKER[loc][i] as Word] : 0, WALKER[loc][i] === "ammo" ? 0x800 + 24 : 0);
+  const weapons = o.weapons ?? [[1, 56, 1], [1, 56, 10], [1, 96, 2]];
+  out.u16(weapons.length);
+  for (const [quantity, code, place] of weapons) out.u16(quantity, code, place, code === 96 ? 24 : 0, 0).text("");
+  const cells = places.map((loc) => Array.from({ length: 12 }, (_, i): [number, number] => [WALKER[loc][i] ? CODES[WALKER[loc][i] as Word] : 0, WALKER[loc][i] === "ammo" ? 0x800 + 24 : 0]));
+  for (const [loc, at, code, extra] of o.put ?? []) (cells[places.indexOf(loc)] as [number, number][])[at] = [code, extra ?? 0];
+  for (const slots of cells) for (const [code, extra] of slots) out.u16(code, extra);
+  // The write-up: four unknown bytes, eight texts and eight more bytes; then, in a file made for the advanced rules, the gyro and the cockpit.
+  out.u8(0, 0, 0, 0);
+  for (let i = 0; i < 8; i += 1) out.text("");
+  out.u8(0, 0, 0, 0, 0, 0, 0, 0);
+  if (rulesLevel > 2) out.u16(o.gyro ?? 0, o.cockpit ?? 0).u8(...Array.from({ length: 18 }, () => 0));
   return out.data;
 }
 
@@ -152,3 +182,52 @@ ${(["LT", "RT", "LA", "RA"] as const).flatMap((loc) => WALKER[loc].flatMap((word
 </mech>
 `;
 export const sswFile = (text = SSW): Uint8Array<ArrayBuffer> => new TextEncoder().encode(text) as Uint8Array<ArrayBuffer>;
+
+/** What a test changes in the made-up vehicle below. */
+export interface HmvParts {
+  motive?: number;
+  /** 0 Inner Sphere, 1 Clan, 2 mixed: then whose the chassis, engine, armor and targeting computer are. */
+  tech?: number;
+  mixed?: [number, number, number, number];
+  omni?: boolean;
+  rating?: number;
+  engine?: number;
+  armorType?: number;
+  /** Turret, front, left, right, rear, second turret. */
+  armor?: number[];
+  weapons?: [count: number, code: number, place: number, rounds: number][];
+  bays?: [tons: number, name: string][];
+  computer?: number;
+  artemis?: number;
+  fractional?: boolean;
+  rotors?: number;
+  supercharger?: number;
+  modification?: number;
+  special?: number;
+  theaters?: number;
+  custom?: [name: string, tons: number][];
+}
+
+/** A .hmv file. The Test Crawler TC-1 is a 40-ton tracked vehicle, 4/6, fusion, with 6 tons of armor, an AC/5 in its turret, an SRM 4 and a Machine Gun in front, a ton of ammunition for each, CASE and 4 tons of cargo: exactly 40 tons. */
+export function hmvFile(parts: HmvParts = {}): Uint8Array<ArrayBuffer> {
+  const f32 = (value: number) => [...new Uint8Array(new Float32Array([value]).buffer)];
+  const zeros = (count: number) => Array.from({ length: count }, () => 0);
+  const { motive = 8, tech = 0, mixed = [0, 0, 0, 0], omni = false, rating = 160, engine = 1, armorType = 0, armor = [20, 26, 18, 18, 14, 0], custom = [], bays = [[4, "Cargo Bay Capacity"]] } = parts;
+  const { weapons = [[1, 63, 0, 20], [1, 104, 1, 25], [1, 79, 1, 200]] } = parts;
+  const out = new Out().chars("V2.00").u8(0, 0).u16(motive).u8(...zeros(8), ...f32(40)).text("Test Crawler").text("TC-1");
+  out.u16(parts.fractional ? 13 : 1, 3025).u8(...zeros(32)).text(omni ? "GL Omni" : "GL").u16(tech);
+  if (tech === 2) out.u16(...mixed);
+  out.u8(...zeros(4)).u16(rating, engine, 4, 0, 10, armorType);
+  // Structure and armor of each facing; the rear sides have neither, as the vehicle is not a super-heavy.
+  for (const points of armor) out.u16(4, points);
+  out.u8(...zeros(8)).u16(0, weapons.length);
+  for (const [count, code, place, rounds] of weapons) out.u16(count, code).text("Test Yards").u16(place, rounds).u8(...zeros(4));
+  out.u16(bays.length);
+  for (const [tons, name] of bays) out.u8(...f32(tons)).text(name);
+  out.u8(...zeros(12)).u16(65535, parts.computer ?? 0, parts.artemis ?? 0, parts.fractional ? 2 : 1, 0, parts.rotors ?? 0).u8(...zeros(4));
+  for (const text of ["A test.", "", "", "", "", "", ""]) out.text(text);
+  out.u16(parts.supercharger ?? 0, 0, parts.modification ?? 0, parts.special ?? 0, 0, 0, 0, 0, parts.theaters ?? 0).u8(...zeros(10)).u16(custom.length);
+  for (const [name, tons] of custom) out.u8(...zeros(4)).text(name).text("").text("0").u8(...zeros(6)).text("0").u8(...zeros(16), ...f32(tons), ...zeros(14)).text("0").u16(0).text("3050").u8(...zeros(6));
+  for (let i = 0; i < 7; i += 1) out.text("(Unknown)");
+  return out.data;
+}

@@ -5,7 +5,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BLK, CRAWLER, STRIDER, TANK_BLK } from "../rules/mordel-files.fixtures";
-import { mekFile } from "../rules/builder-files/fixtures";
+import { hmvFile, mekFile } from "../rules/builder-files/fixtures";
 import { openVehicleStorage } from "./vehicle/storage";
 import EditorPage from "./EditorPage";
 import HomePage from "./HomePage";
@@ -72,14 +72,39 @@ describe("Importing a Mordel file on the Classic home", () => {
     expect(screen.queryByText(/on mordel\.net/)).toBeNull();
   });
 
-  it("says a Heavy Metal Vehicle file cannot be read yet, and offers the 'Mech page for an old 'Mech file", async () => {
+  it("saves an old vehicle builder's file (.hmv) and opens it in the vehicle editor", async () => {
+    const user = userEvent.setup();
+    renderClassic("?type=vehicle");
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([hmvFile()], "Tank1.hmv"));
+    const where = await screen.findByTestId("where");
+    const saved = await (await openVehicleStorage()).list();
+    expect(where.textContent).toBe(`/battletech/classic/vehicle-editor?id=${saved[0]?.id ?? ""}`);
+    expect(saved[0]?.record).toMatchObject({ tons: 40, motive: "tracked", name: { chassis: "Test Crawler", model: "TC-1" } });
+    expect(screen.getByTestId("notes").textContent).toContain("We read this from a file of Heavy Metal Vehicle.");
+  });
+
+  it("opens an OmniVehicle's .hmv file as a chassis, and says which items are fixed is a guess", async () => {
+    const user = userEvent.setup();
+    renderClassic("?type=vehicle");
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([hmvFile({ omni: true })], "Omni1.hmv"));
+    const where = await screen.findByTestId("where");
+    expect(await (await openVehicleStorage()).getChassis(where.textContent.split("id=")[1] ?? "")).toMatchObject({ name: { chassis: "Test Crawler" } });
+    expect(screen.getByTestId("notes").textContent).toContain("which items are fixed in the base is a guess");
+  });
+
+  it("says where an old builder's file belongs when it is dropped on the other page", async () => {
     const user = userEvent.setup({ applyAccept: false });
     renderClassic("?type=vehicle");
     const input = await screen.findByLabelText(/^Import a MegaMekLab or Mordel/);
-    await user.upload(input, file("V2.00\u0001 the rest of it", "Tank1.hmv"));
-    expect(await screen.findByText(/Heavy Metal Vehicle file \(\.hmv\)\. We cannot read those yet/)).toBeTruthy();
+    await user.upload(input, file("V1.00\u0001 the rest of it", "Fighter1.hma"));
+    expect(await screen.findByText(/Heavy Metal Aero file \(\.hma\)\. We cannot read those yet/)).toBeTruthy();
     await user.upload(input, new File([mekFile()], "Walker123.mek"));
     expect(await screen.findByText(/This file holds a 'Mech, and this page imports/)).toBeTruthy();
+    cleanup();
+    renderClassic();
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([hmvFile()], "Tank1.hmv"));
+    expect(await screen.findByText(/This file holds a combat vehicle, and this page imports/i)).toBeTruthy();
+    expect(await (await openVehicleStorage()).list()).toEqual([]);
   });
 
   it("opens an OmniMek file that marks its pods as a saved chassis, and the editor offers it back as a MegaMekLab file", async () => {

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import { layout, weights } from "../mech";
 import { bmiFile, dbmFile, hmpFile, mekFile, SSW, sswFile } from "./fixtures";
+import type { HmpOptions } from "./fixtures";
 import { builderKind, fromBuilderFile } from "./index";
 
 const catalog = await loadCatalog();
@@ -61,13 +62,85 @@ describe("The files of the old 'Mech builders", () => {
     expect(notes.join(" ")).toContain("We read the first, Prime; A is not read.");
   });
 
-  it("says a vehicle or aerospace file cannot be read yet, and a cut file is damaged", () => {
-    expect(read(new TextEncoder().encode("V2.00\x01 the rest of it"))).toEqual({ ok: false, message: "This is a Heavy Metal Vehicle file (.hmv). We cannot read those yet. Nothing was imported." });
+  it("says what a vehicle or aerospace file is, and a cut file is damaged", () => {
+    expect(read(new TextEncoder().encode("V2.00\x01 the rest of it"))).toMatchObject({ ok: false, message: expect.stringContaining("It holds a combat vehicle, not a 'Mech") as string });
     expect(read(new TextEncoder().encode("V1.00\x01 the rest of it"))).toMatchObject({ ok: false, message: expect.stringContaining("Heavy Metal Aero") as string });
     for (const whole of [hmpFile(), dbmFile(), bmiFile()]) expect(read(whole.slice(0, 200))).toMatchObject({ ok: false, message: expect.stringContaining("damaged") as string });
   });
 
   it("leaves every other file to the other importers", () => {
     for (const text of ["chassis:Test\nmass:20\n", "BMW is a car", "", "<BlockVersion>\n1\n</BlockVersion>"]) expect(read(new TextEncoder().encode(text))).toBeUndefined();
+  });
+});
+
+describe("Heavy Metal Pro's numbers", () => {
+  const hmp = (options: HmpOptions) => opened(hmpFile(options));
+  const named = (options: HmpOptions) => items(hmpFile(options));
+
+  it("names the weapons and the equipment the file numbers, by the tech base of the chassis", () => {
+    const { record, notes } = hmp({ put: [["LA", 5, 71], ["LA", 6, 25], ["RA", 5, 23], ["RA", 6, 24], ["RA", 7, 11]] });
+    expect(record.mounts.map((m) => m.name)).toEqual(expect.arrayContaining(["Gauss Rifle", "CASE", "MASC", "Artemis IV", "Jump Jet"]));
+    expect(notes.join(" ")).not.toContain("Unknown item");
+    // Number 52 is an ER Medium Laser on a Clan base and an ER PPC on an Inner Sphere one.
+    expect(named({ tech: 1, put: [["LA", 5, 52]], weapons: [] })).toContain("ER Medium Laser LA 5");
+    expect(named({ put: [["LA", 5, 52]], weapons: [] })).toContain("ER PPC LA 5");
+  });
+
+  it("reads a mixed-tech 'Mech's other-tech items by their shifted numbers", () => {
+    // On a Clan base an Inner Sphere item is its number plus 80 (56 + 80 = 136, the Medium Laser); on an Inner Sphere base a Clan item is its number plus 116.
+    const clanBase = hmp({ tech: 2, mixed: [1, 0, 0, 0, 0, 0, 0], put: [["LA", 5, 136]], weapons: [] });
+    expect(clanBase.record.mounts.find((m) => m.location === "LA" && m.slot === 5)).toMatchObject({ name: "Medium Laser", techBase: "inner-sphere" });
+    const innerSphereBase = hmp({ tech: 2, mixed: [0, 0, 0, 0, 0, 0, 0], put: [["LA", 5, 52 + 116]], weapons: [] });
+    expect(innerSphereBase.record.mounts.find((m) => m.location === "LA" && m.slot === 5)).toMatchObject({ name: "ER Medium Laser", techBase: "clan" });
+  });
+
+  it("finds a weapon's ammunition 400 numbers above it, and says where the file is not clear", () => {
+    const { record, notes } = hmp({ put: [["LA", 5, 77], ["LA", 6, 477], ["LA", 7, 79], ["LA", 8, 479, 0x800 + 100], ["RA", 5, 113], ["RA", 6, 513]] });
+    expect(record.mounts.map((m) => m.name)).toEqual(expect.arrayContaining(["LB 10-X AC Ammo", "Machine Gun Ammo (Half Ton)", "Arrow IV (Non-Homing) Ammo"]));
+    expect(notes.filter((n) => n.includes("slug or cluster"))).toHaveLength(1);
+    expect(notes.filter((n) => n.includes("homing"))).toHaveLength(1);
+    expect(notes.join(" ")).not.toContain("Unknown item");
+  });
+
+  it("keeps a number it cannot prove as an unknown item, even next to known ones", () => {
+    const { record, notes } = hmp({ put: [["LA", 5, 9999]] });
+    expect(record.mounts.filter((m) => m.name === "Unknown item 9999")).toHaveLength(1);
+    expect(notes.filter((n) => n.includes("9999"))).toHaveLength(1);
+  });
+
+  it("reads a weapon that faces the rear from the slot's second number", () => {
+    expect(named({ put: [["RA", 5, 56, 1]] })).toContain("Medium Laser RA 5 rear");
+    expect(named({ put: [["RA", 5, 56, 0]] })).toContain("Medium Laser RA 5");
+  });
+
+  it("reads the kinds of engine, structure, armor, myomer, heat sink, gyro and cockpit", () => {
+    const { record, notes } = hmp({ rulesLevel: 3, engine: 1, structure: 1, armor: 1, myomer: 1, sinks: 2, gyro: 1, cockpit: 2 });
+    expect(record.chassis).toMatchObject({ engine: { type: "xl" }, structure: "endo-steel", armorType: "ferro-fibrous", myomer: "tsm", heatSinks: { type: "compact" }, gyro: "xl", cockpit: "small" });
+    expect(notes.join(" ")).not.toMatch(/do not know/);
+    expect(hmp({ rulesLevel: 3, gyro: 3, cockpit: 1, sinks: 3, armor: 8 }).record.chassis).toMatchObject({ gyro: "heavy-duty", cockpit: "torso-mounted", heatSinks: { type: "laser" }, armorType: "stealth" });
+    // A file made for the basic rules has no gyro or cockpit number: both are standard.
+    expect(hmp({ rulesLevel: 1 }).record.chassis).toMatchObject({ gyro: "standard", cockpit: "standard" });
+  });
+
+  it("names a jump jet by the type the file gives it", () => {
+    expect(hmp({ jumpJets: 1, put: [["LA", 5, 11]] }).record.mounts.map((m) => m.name)).toContain("Improved Jump Jet");
+    expect(hmp({ jumpJets: 0, put: [["LA", 5, 11]] }).record.mounts.map((m) => m.name)).toContain("Jump Jet");
+  });
+
+  it("says once, plainly, what it does not know instead of guessing", () => {
+    const { notes } = hmp({ rulesLevel: 3, gyro: 9, cockpit: 9, engine: 9, structure: 9, sinks: 9, armor: 9, jumpJets: 3, body: 3 });
+    for (const word of ["armor type (number 9)", "engine type (number 9)", "structure type (number 9)", "heat sink type (number 9)", "gyro type (number 9)", "cockpit type (number 9)", "jump jet type (number 3)", "no arms"]) expect(notes.filter((n) => n.includes(word))).toHaveLength(1);
+  });
+
+  it("gives each location of patchwork armor its own kind", () => {
+    // The kinds go in the order left arm, left torso, left leg, right arm, right torso, right leg, head, center torso, then the three rear torsos.
+    const { record } = hmp({ armor: 7, patchwork: [0, 1, 2, 3, 4, 8, 0, 0, 0, 0, 0] });
+    expect(record.patchwork).toEqual({ LT: "ferro-fibrous", LL: "reactive", RA: "laser-reflective", RT: "hardened", RL: "stealth" });
+  });
+
+  it("reads the body and the tech base", () => {
+    expect(hmp({ body: 1 }).record.configuration).toBe("quad");
+    expect(hmp({ tech: 1 }).record.techBase).toBe("clan");
+    expect(hmp({ tech: 2, mixed: [0, 1, 0, 0, 0, 0, 0] }).record.techBase).toBe("mixed");
   });
 });

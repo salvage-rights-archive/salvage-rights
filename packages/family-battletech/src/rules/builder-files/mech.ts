@@ -53,7 +53,8 @@ export interface Coded {
 /** One critical slot. `item` is our own name for what is there; a part of the chassis is named by its kind, since its tech base is only known when the whole file is read. */
 export type Cell =
   | { kind: "fixed"; name: string }
-  | { kind: "engine" | "gyro" | "structure" | "armor" }
+  | { kind: "engine" | "gyro" | "structure" }
+  | { kind: "armor"; type?: string }
   | { kind: "sink"; tech?: Tech }
   | { kind: "item"; name: string; tech: Tech; rear?: boolean; pod?: boolean };
 export type Slots = Record<BuilderLocation, (Cell | null)[]>;
@@ -80,7 +81,9 @@ export interface BuilderMech {
   myomer?: string;
   cockpit?: string;
   heatSinks: number;
-  sinkKind: "Single" | "Double";
+  sinkKind: "Single" | "Double" | "Compact" | "Laser";
+  /** Patchwork armor: the kind each location wears, in MegaMek's words ("Reactive"); absent: one kind all over. */
+  patchwork?: Partial<Record<BuilderLocation, string>>;
   points: Record<BuilderLocation, number>;
   rear: { LT: number; RT: number; CT: number };
   slots: Slots;
@@ -142,6 +145,8 @@ export function builderMtf(mech: BuilderMech): string {
   const armorTech = bySlots("armor", "Ferro-Fibrous");
   const sinkTech = all.reduce<Tech>((found, c) => (c?.kind === "sink" ? (c.tech ?? found) : found), mech.partTech?.sinks ?? unitTech);
   const word = (tech: Tech) => (tech === "clan" ? "Clan" : "IS");
+  /** A patchwork location's line gives its armor kind before its points. */
+  const patchOf = (loc: BuilderLocation): string => (mech.patchwork?.[loc] ? `${word(armorTech)} ${mech.patchwork[loc]}(${armorTech === "clan" ? "Clan" : "Inner Sphere"}):` : "");
 
   const line = (cell: Cell | null): string => {
     if (cell === null) return "-Empty-";
@@ -155,9 +160,9 @@ export function builderMtf(mech: BuilderMech): string {
       case "structure":
         return `${word(structureTech)} ${mech.structure}`;
       case "armor":
-        return `${word(armorTech)} ${mech.armor}`;
+        return `${word(armorTech)} ${cell.type ?? mech.armor}`;
       case "sink":
-        return tagged(mech.sinkKind === "Double" ? "Double Heat Sink" : "Heat Sink", cell.tech ?? sinkTech);
+        return tagged(mech.sinkKind === "Single" ? "Heat Sink" : `${mech.sinkKind} Heat Sink`, cell.tech ?? sinkTech);
       default:
         return `${tagged(cell.name, cell.tech)}${cell.rear ? " (R)" : ""}${cell.pod ? " (OMNIPOD)" : ""}`;
     }
@@ -178,12 +183,12 @@ export function builderMtf(mech: BuilderMech): string {
     ...(mech.gyro ? [`gyro:${mech.gyro} Gyro`] : []),
     ...(mech.cockpit ? [`cockpit:${mech.cockpit}`] : []),
     "",
-    `heat sinks:${String(mech.heatSinks)} ${mech.sinkKind === "Double" ? `${word(sinkTech)} Double` : "Single"}`,
+    `heat sinks:${String(mech.heatSinks)} ${mech.sinkKind === "Double" ? `${word(sinkTech)} Double` : mech.sinkKind}`,
     `walk mp:${String(mech.walk)}`,
     `jump mp:${String(mech.jump)}`,
     "",
-    `armor:${mech.armor}(${armorTech === "clan" ? "Clan" : "Inner Sphere"})`,
-    ...HEADERS.map(([loc]) => `${(mech.quad ? QUAD_ARMOR[loc] : undefined) ?? loc} armor:${String(mech.points[loc])}`),
+    mech.patchwork ? "armor:Patchwork" : `armor:${mech.armor}(${armorTech === "clan" ? "Clan" : "Inner Sphere"})`,
+    ...HEADERS.map(([loc]) => `${(mech.quad ? QUAD_ARMOR[loc] : undefined) ?? loc} armor:${patchOf(loc)}${String(mech.points[loc])}`),
     `RTL armor:${String(mech.rear.LT)}`,
     `RTR armor:${String(mech.rear.RT)}`,
     `RTC armor:${String(mech.rear.CT)}`,
