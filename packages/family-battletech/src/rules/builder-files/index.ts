@@ -50,7 +50,7 @@ export function builderKind(data: Uint8Array): BuilderKind | undefined {
 const DAMAGED = "That file looks like an old unit builder's, but we could not read it to the end. It may be damaged.";
 /** Said already, with what to do about it, by the reader's own note on an unknown number. */
 const UNKNOWN_NOTE = /^(?:Unknown item \d+(?:, )?)+ (?:is|are) not in our equipment table/;
-const MORDEL_NOTE = /^We read this from a file downloaded from mordel\.net/;
+const MORDEL_NOTE = /^We read this from a (?:file downloaded from mordel\.net|unit file)/;
 
 /** The design a file holds, before it becomes a record. Throws on a damaged file. */
 export function readBuilder(kind: Exclude<BuilderKind, "saw" | "hmv" | "hma" | "hmb" | "hml">, data: Uint8Array, catalog: Catalog): BuilderMech {

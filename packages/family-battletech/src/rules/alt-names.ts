@@ -28,7 +28,7 @@ function rowOf(id: string, tech: TechBase, catalog: Catalog): EquipmentRow | und
 export function altRow(source: AltSource, name: string, tech: TechBase, catalog: Catalog, year?: number | null): EquipmentRow | undefined {
   for (const entry of index.get(`${source}|${normalize(name)}`) ?? []) {
     if (year != null && ((entry.from !== undefined && year < entry.from) || (entry.to !== undefined && year > entry.to))) continue;
-    const row = rowOf(entry.id, tech, catalog);
+    const row = entry.bothSides ? catalog.byId(entry.id) : rowOf(entry.id, tech, catalog);
     if (row) return row;
   }
   return undefined;

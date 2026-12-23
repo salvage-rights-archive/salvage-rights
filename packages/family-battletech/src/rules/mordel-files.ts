@@ -187,7 +187,7 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
     // other where the line names none.
     for (const t of tech ? [tech] : [...order, ...(["inner-sphere", "clan"] as const).filter((x) => !order.includes(x))]) {
       const row = megamekRow(line, t, catalog, Number.isFinite(unitYear) ? unitYear : null);
-      if (row) return { row, tech: t };
+      if (row) return { row, tech: row.techBase === "clan" || row.techBase === "inner-sphere" ? row.techBase : t };
     }
     // An item we do not know keeps the file's own words, less a tech prefix, so it is written back as it came (not a respelling of it).
     return { row: undefined, tech: order[0] ?? defaultTech, name: line.replace(/^(IS|CL|Clan)\s*(?=[A-Z0-9(])/, "") };
@@ -603,6 +603,8 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   // A file that marks no pod at all gives its whole equipment to the base, as MegaMek reads it: an OmniMech with empty pod space.
   const fixedIds = omni ? record.mounts.filter((m) => !pods.has(m.id)).map((m) => m.id) : undefined;
   if (omni && pods.size === 0) notes.push("This OmniMech's file marks none of its items as pods, so all of them are the base's, as MegaMek reads it. Use the editor to move items into pods.");
+  // A Land-Air 'Mech's landing gear and avionics are in its layout already (rules/mordel.ts leaves the file's out), so they are no unknown items.
+  if (/lam|land-air/i.test(key("config") ?? "")) for (const name of unmatched) if (/^(?:landing gear|avionics)$/i.test(name)) unmatched.delete(name);
   if (unmatched.size > 0 && !kept.some((n) => /not in our equipment table/.test(n))) kept.push(`${[...unmatched].join(", ")} ${unmatched.size === 1 ? "is" : "are"} not in our equipment table.`);
 
   // Design quirks: read from the lines themselves, since `readMtf` keeps one value a key. A weapon's go to the mount whose slots cover
@@ -622,7 +624,10 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
     }
   }
 
+  // Mordel writes its name in its files ("generator:Mordel.Net Code Release ..."). MegaMekLab's and any other tool's file did not come from there, so it carries no credit to a member of that site.
+  const mordelFile = /^\s*mordel/i.test(key("generator") ?? "");
   const designerNamed = designer !== UNNAMED_MEMBER;
+  if (!mordelFile) delete record.source;
   if (record.source?.kind === "mordel") {
     const source: MordelSource = { ...record.source, unitType: industrial ? "im" : "bm", id: 0, designer, original: { file: "mtf", text } };
     record.source = source;
@@ -632,7 +637,7 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   return {
     ok: true,
     record,
-    notes: [...new Set([`We read this from a file downloaded from mordel.net${designerNamed ? "" : ", which does not name its designer"}. It is not saved until you save it.`, ...kept, ...notes])],
+    notes: [...new Set([`We read this from ${mordelFile ? "a file downloaded from mordel.net" : "a unit file (.mtf)"}${designerNamed ? "" : ", which does not name its designer"}. It is not saved until you save it.`, ...kept, ...notes])],
     ...(fixedIds === undefined ? {} : { fixedIds }),
   };
 }

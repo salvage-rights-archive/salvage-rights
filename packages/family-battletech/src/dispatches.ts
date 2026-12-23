@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "patched",
+    title: "MegaMekLab 'Mech files: credit and small faults",
+    text: "We opened all 11,248 unit files MegaMek ships: every one opens here except its 32 handheld weapons. Four faults are gone. A 'Mech file from MegaMekLab no longer credits a mordel.net member; only Mordel's own files do. A Land-Air 'Mech's landing gear and avionics are no longer called unknown. A ram plate over three torsos weighs as one item. A heavy flamer on a combustion engine needs no power amplifiers.",
+  },
+  {
+    date: "2026-12-23",
     kind: "added",
     title: "'Mechs from Jeff's BattleTech Tools",
     text: "The Classic home's Import a file now takes the .json files of Jeff's BattleTech Tools: the download of all your 'Mechs, a favorite group, or the settings backup. Every design in it is saved to your library with its slots, armor, quirks and write-up. We checked the reader on hundreds of record sheets saved by the program itself, in HeySporky's public version and in a later test version, whose OmniMechs come with every configuration. The files name an era but no year, so set the year in the editor. A part we do not know keeps its name, and the import says so.",

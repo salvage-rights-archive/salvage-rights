@@ -18,6 +18,8 @@ export interface AltName {
   name: string;
   /** Our row: a full id, or an id without its `-is`/`-clan` ending for an item both tech bases have under the one name. */
   id: string;
+  /** The row stands for the name whichever side the unit or the line names: the tool has one item for both, and we have it for one. */
+  bothSides?: true;
   /** Read only for a unit of these years: one name of theirs that covers two of our rows told apart by date. */
   from?: number;
   to?: number;
@@ -195,6 +197,8 @@ export const ALT_NAMES: Record<AltSource, AltName[]> = {
     // MegaMek's one prototype double heat sink is our two by date: the Age of War kind (IO:AE p. 65) and the Succession Wars' recovered one (p. 97).
     { name: "DoubleHeatSinkPrototype", id: "double-heat-sink-prototype-is", to: 2999 },
     { name: "DoubleHeatSinkPrototype", id: "double-heat-sink-recovered-is", from: 3000 },
+    // MegaMek's ram plate is that of Operational Turning Points: Hanseatic Crusade p. 30, not the one BattleTechnology printed.
+    { name: "Ram Plate", id: "ram-plate-clan", bothSides: true },
     { name: "AES", id: "aes-leg-is", writeOnly: true, note: "MegaMek's one AES item; in a leg it is the leg's" },
   ],
 };

@@ -365,7 +365,9 @@ describe("design quirks in a .mtf file", () => {
       expect(written.indexOf("quirk:easy_maintain")).toBeLessThan(written.indexOf("\nmass:"));
       expect(again.quirks).toEqual(first.quirks);
       expect(again.mounts.find((m) => m.equipmentId === "medium-laser-is")?.quirks).toEqual(["imp_cooling"]);
-      expect(first.source?.baseline?.quirks).toEqual(first.quirks);
+      // only a file Mordel wrote keeps what it said to compare with, and credits that site
+      expect(first.source).toBeUndefined();
+      expect(roundTrip(`generator:Mordel.Net Code Release 2.26.30\n${file(lines)}`).first.source?.baseline?.quirks).toEqual(first.quirks);
     }
     // leaves out, and says so, a weapon quirk that names no weapon of the file
     {

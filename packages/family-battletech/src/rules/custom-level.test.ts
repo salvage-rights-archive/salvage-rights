@@ -37,6 +37,8 @@ describe("claws and a combustion engine at the Custom levels", () => {
     expect(freeHeatSinks(ice("ice"))).toBe(0);
     expect(weights(ice("ice"), catalog.factsOf).lines.find((l) => l.label === "Power amplifiers")?.tons).toBe(0.5);
     expect(freeHeatSinks(bipedRecord({ rulesLevel: "fan-made" }))).toBe(10);
+    // The heavy flamer burns fuel, as the vehicle flamer does, so it wants none.
+    expect(weights(ice("ice", { mounts: [mount("flamer", "heavy-flamer-is", "LA", 4)] }), catalog.factsOf).lines.find((l) => l.label === "Power amplifiers")).toBeUndefined();
   });
 
   it("counts the claw in the old Battle Value", () => {

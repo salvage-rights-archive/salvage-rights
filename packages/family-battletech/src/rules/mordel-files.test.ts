@@ -115,6 +115,30 @@ describe("a 'Mech file from Mordel", () => {
   });
 });
 
+describe("a 'Mech file from MegaMekLab", () => {
+  const FROM_LAB = STRIDER.replace(/^generator:.*$/m, "generator:MegaMekLab 0.50.10");
+
+  it("credits nobody on mordel.net, as the file did not come from there", () => {
+    const { record: r, notes } = record(FROM_LAB);
+    expect(r.source).toBeUndefined();
+    expect(notes[0]).toBe("We read this from a unit file (.mtf), which does not name its designer. It is not saved until you save it.");
+  });
+
+  it("does not call a Land-Air 'Mech's landing gear and avionics unknown items", () => {
+    const lam = FROM_LAB.replace("Config:Biped", "Config:LAM").replace("Left Torso:\nHeat Sink\nHeat Sink", "Left Torso:\nLanding Gear\nAvionics");
+    expect(lam).toContain("Landing Gear");
+    expect(record(lam).notes.join(" ")).not.toMatch(/Landing Gear|Avionics/);
+    expect(record(FROM_LAB.replace("Left Torso:\nHeat Sink", "Left Torso:\nMystery Box")).notes.join(" ")).toContain("Mystery Box is not in our equipment table");
+  });
+
+  it("reads MegaMek's ram plate as the Hanseatic Crusade's one item over the torsos, on a 'Mech of either side", () => {
+    const { record: r } = record(FROM_LAB.replace("Config:Biped", "Config:Quad").replace("Left Torso:\nHeat Sink", "Left Torso:\nRam Plate").replace("Right Torso:\nAC/5\nAC/5\nAC/5\nAC/5", "Right Torso:\nRam Plate").replace("Fusion Engine\nJump Jet", "Fusion Engine\nRam Plate"));
+    const plates = r.mounts.filter((m) => m.name === "Ram Plate");
+    expect(plates.map((m) => m.equipmentId)).toEqual(["ram-plate-clan", "ram-plate-clan", "ram-plate-clan"]);
+    expect(plates.reduce((sum, m) => sum + (catalog.factsOf(m, r)?.tons ?? 0), 0)).toBeCloseTo(4);
+  });
+});
+
 describe("telling the files apart", () => {
   it("names a vehicle file, a record sheet and a conversion text, and says where each can go", () => {
     expect(fileKind(BLK, "Test_Crawler.blk.txt")).toBe("blk");

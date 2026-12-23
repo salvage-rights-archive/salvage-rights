@@ -273,8 +273,8 @@ export function expand(groups: EquipmentGroup[]): EquipmentRow[] {
 }
 
 /** Whether an item draws on a unit's power as a heavy energy weapon does, wanting power amplifiers from an engine that is not fusion or fission (and, on a unit with no heat
- * scale, heat sinks): the energy weapons, save the vehicle flamer, which fires as one in play and needs neither (TechManual p. 218). */
-export const needsEnergy = (row: EquipmentRow): boolean => !/^vehicle-flamer-(is|clan)$/.test(row.id) && (row.heavyEnergy === true || (row.kind === "weapon" && groupOf(row).id === "energy"));
+ * scale, heat sinks): the energy weapons, save the vehicle flamer, which fires as one in play and needs neither (TechManual p. 218), and the heavy flamer, which burns fuel as that one does (Tactical Operations: AUE p. 124). */
+export const needsEnergy = (row: EquipmentRow): boolean => !/^(?:vehicle|heavy)-flamer-(?:is|clan)$/.test(row.id) && (row.heavyEnergy === true || (row.kind === "weapon" && groupOf(row).id === "energy"));
 
 export interface Catalog {
   all(): EquipmentRow[];
