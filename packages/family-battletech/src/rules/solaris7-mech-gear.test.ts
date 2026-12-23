@@ -1,6 +1,7 @@
 // The gear and the "as designed" rule that the Solaris7 players' 'Mechs need (data/solaris7-mech-gear.ts, docs/house-rule-solaris7-mechs.md), tried on the designs that need them.
 import { beforeAll, describe, expect, it } from "vitest";
 import { SOLARIS7_MECH_GEAR, SOLARIS7_MECH_RULES } from "../data/solaris7-mech-gear";
+import { battleValueOf } from "./battle-value";
 import { convertClassicMech } from "./as-convert-all";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
@@ -23,6 +24,18 @@ const open = async (id: string): Promise<MechRecord> => {
 };
 const errors = (record: MechRecord) => runChecks(record, catalog).filter((f) => f.level === "error").map((f) => f.message);
 const kept = (record: MechRecord) => runChecks(record, catalog).filter((f) => f.level === "note" && f.message.includes("house rule")).map((f) => f.message);
+
+describe("the designs of the old forum", () => {
+  it("open with the parts of Maximum Tech their file names, the Battle Values their posts print, and their poster's name", async () => {
+    // A combustion engine under Master Rules, Revised is Maximum Tech's (p. 64): no free heat sinks, so all fifty tons are there.
+    const forestry = await open("solaris7-forum-forestry-mech-mod");
+    expect([forestry.chassis.engine.type, errors(forestry), battleValueOf(forestry, catalog).total]).toEqual(["ice-low-tech", [], 690]);
+    // The variable-range system is a row of Master Rules, Revised alone.
+    const gunslinger = await open("solaris7-forum-gunslinger-gun-erd");
+    expect(gunslinger.mounts.map((m) => m.equipmentId)).toContain("variable-range-targeting-is");
+    expect((await open("solaris7-forum-dervish-dv-44e")).notes.overview).toContain("Designed by Fabrizo. From a thread of the old Solaris7 forum.");
+  });
+});
 
 describe("the fan-made gear", () => {
   it("is offered to 'Mechs only, in both editions the designs use, with the old site's weights and slots", () => {

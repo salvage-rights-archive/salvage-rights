@@ -42,6 +42,8 @@ export async function solaris7MechOf(id: string, catalog: Catalog, read: DigestR
   delete record.source;
   unmarkOfficial(record);
   record.rulesLevel = "fan-made";
+  // Under Master Rules, Revised a combustion engine in a 'Mech is Maximum Tech's low-tech one (p. 64), which the file's words do not tell apart.
+  if (edition === "master-rules-revised" && record.chassis.engine.type === "ice") record.chassis.engine.type = "ice-low-tech";
   if (designed !== undefined || file[1] > 0) record.asDesigned = { ...(designed?.over ? { overTons: designed.over } : {}), ...(file[1] > 0 ? { unusedTons: file[1] } : {}), ...(designed?.kept ? { kept: [...designed.kept] } : {}) };
   if (fractional === 1) record.levelThree = { ...record.levelThree, fractional: true };
   record.notes = { ...record.notes, overview: `${solaris7Credit(row)} ${solaris7Edition(posted, edition, fractional === 1)} ${solaris7Notes(file, MECH_REMARKS, designed)}` };

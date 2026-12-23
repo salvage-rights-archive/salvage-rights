@@ -233,9 +233,9 @@ const FLUID_TAGS: [RegExp, string][] = [
 
 /** Catalog row for a name Mordel gives an item: exactly, else "<weapon> (Ammo <shots>)" as the bin of that weapon with that many shots. A
  * trailing "[LRM]" or "[SRM]" (a multiple-missile launcher's bin) names the ammunition; any other tag ("[Water]") is dropped. Shared by the
- * 'Mech and the vehicle importers. `shots` is the bin's shot count where the name is a bin. */
-export function findMordelRow(name: string, tech: TechBase, catalog: Catalog): { row?: EquipmentRow; why?: string; shots?: number } {
-  const direct = catalog.match(name, tech);
+ * 'Mech and the vehicle importers. With `editionId`, a row only that edition prints is found too. `shots` is the bin's shot count where the name is a bin. */
+export function findMordelRow(name: string, tech: TechBase, catalog: Catalog, editionId?: string): { row?: EquipmentRow; why?: string; shots?: number } {
+  const direct = catalog.match(name, tech, editionId);
   if (direct) return { row: direct };
   const bin = /^(.*\S)\s*\(Ammo\s+(\d+)\)(?:\s*\[([^\]]+)\])?$/i.exec(name);
   if (!bin) {
@@ -438,7 +438,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
   const armorType = own(ARMOR.types, chassis.armorType);
   if (armorType) partMounts("armor", armorType.name, slotsFor({ tons: tons ?? 0 }, armorType.slots), partMountBase(armorType, techBase));
 
-  const find = (name: string, tech: TechBase) => findMordelRow(name, tech, catalog);
+  const find = (name: string, tech: TechBase) => findMordelRow(name, tech, catalog, editionId);
 
   // Mordel lists an industrial cockpit's Advanced Fire Control as an item with no location and no slots; here it is the cockpit's variant.
   let advancedFireControl = false;
