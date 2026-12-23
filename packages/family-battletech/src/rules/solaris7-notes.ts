@@ -9,6 +9,7 @@ export function solaris7Credit([id, , , , by, armories]: Solaris7UnitRow): strin
     const book = "Technical Readout: Nuts & Bolts, which collects the design contests of the Solaris7 forum";
     return by === NUTS_AND_BOLTS ? `From ${book}. The book names its writers together, not who designed which.` : `Designed by ${by}. From ${book}.`;
   }
+  if (id.startsWith("solaris7-eo-")) return `Designed by ${by}, an author of the old Solaris7 site. From their own web site of the mercenary unit Executive Outcomes.`;
   const armory = SOLARIS7_ARMORIES.find((row) => row[0] === armories[0])?.[1];
   const where = armory === undefined ? "the old Solaris7 site" : `the armory "${armory}" of the old Solaris7 site`;
   return by === "" ? `From ${where}. The source does not name its designer.` : `Designed by ${by}. From ${where}.`;

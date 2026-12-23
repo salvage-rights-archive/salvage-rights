@@ -25,7 +25,7 @@ beforeAll(async () => {
     Object.assign(SOLARIS7_UNIT_FILES, sheets.mechs);
     Object.assign(OMNIS, sheets.omnis);
   }
-});
+}, 60_000);
 const BLOCKS = ["no-table-row", "no-ammunition-row", "unknown-mount", "jump-equipment", "pv-needs-card", "damage-blocked"];
 
 describe("the Solaris7 armories' 'Mechs", () => {

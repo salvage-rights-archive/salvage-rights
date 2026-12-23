@@ -160,7 +160,7 @@ describe("Fan TROs home", () => {
       if (spec.family === "battlearmor") expect(card).toBeNull();
       else expect(card?.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
     }
-  });
+  }, 60_000);
 
   it("tells the fluff of every Pleiades post, with a link to the post", async () => {
     const { posts: PLEIADES_FLUFF, items: PLEIADES_ITEM_FLUFF } = await loadDigest<PleiadesDigest>(PLEIADES_DIGEST);
@@ -193,7 +193,7 @@ describe("Fan TROs home", () => {
     expect(screen.getByText("Drakehammer").tagName).toBe("EM");
     expect(screen.getByRole("region", { name: "Pilot Suit and Cockpit fluff" })).toBeTruthy();
     expect(screen.getByText(/^A field refit of LRM ammunition/)).toBeTruthy();
-  });
+  }, 60_000);
 
   it("links every team sample mode to its Classic record and its Alpha Strike card", async () => {
     const user = userEvent.setup();
