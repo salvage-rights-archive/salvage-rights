@@ -52,20 +52,92 @@ export class Out {
   }
 }
 
-/** A .mek file. `laser` is the number it gives its Medium Lasers, so a test can use one we do not know. */
-export function mekFile(laser = 94): Uint8Array<ArrayBuffer> {
+/** A .mek file. `laser` is the number it gives its Medium Lasers, so a test can use one we do not know. `flags`: the header's bits. `omni`: with the five blocks of an
+ * OmniMech, of which the primary holds a rear-facing ER PPC (Clan, two slots) and two heat sinks, B a jump jet in each leg, and the others an arm actuator at most. */
+export function mekFile(laser = 94, o: { flags?: number; omni?: boolean } = {}): Uint8Array<ArrayBuffer> {
   const CODES: Record<Word, number> = { life: 1, sensors: 2, cockpit: 3, shoulder: 4, upper: 5, lower: 6, hand: 7, hip: 8, thigh: 9, shin: 10, foot: 11, gyro: 12, engine: 13, sink: 76, laser, lrm: 123, ammo: 23 };
   const words = Object.keys(CODES) as Word[];
   const out = new Out().chars("BM").chars("Test Walker", 26).chars("TW-1", 16).u16(20, 5, 0, 10);
   out.u16(ARMOR.HD, ARMOR.LA, ARMOR.LT, ARMOR.CT, ARMOR.RT, ARMOR.RA, ARMOR.LL, ARMOR.RL, ARMOR.LTR, ARMOR.CTR, ARMOR.RTR);
   for (const loc of ["HD", "LA", "LT", "CT", "RT", "RA", "LL", "RL"] as const) for (const word of slotsOf(loc)) out.u16(word ? words.indexOf(word) + 1 : 0);
+  // The list gives each item its location, inverted when it faces the rear; the walker's medium laser in the left torso shares its number with the others here.
   for (const word of words) out.u16(CODES[word], 0);
-  while (out.bytes.length < 530) out.u8(0);
+  while (out.bytes.length < 0x20e) out.u8(0);
+  out.u16((o.flags ?? 0) & 0xffff, (o.flags ?? 0) >>> 16);
+  if (!o.omni) return out.data;
+  const blocks: { sinks?: number; at?: [slot: number, item: number][]; items?: [code: number, place: number][] }[] = [
+    { sinks: 2, at: [[52, 1], [53, 1]], items: [[262, 0xffff - 4]] },
+    { at: [[8, 1]], items: [[6, 1]] },
+    { at: [[70, 1], [76, 2]], items: [[14, 6], [14, 7]] },
+    {},
+    {},
+  ];
+  for (const block of blocks) {
+    const slots = Array.from({ length: 78 }, () => 0);
+    for (const [slot, item] of block.at ?? []) slots[slot] = item;
+    const items = Array.from({ length: 74 }, (_, i) => block.items?.[i] ?? [0, 0]);
+    out.u16(0, block.sinks ?? 0, ...slots, ...items.flat(), 0, 0);
+  }
   return out.data;
 }
 
+/** A .mep file. `slots` replaces a slot's line: "LT03" to the item's number and words. */
+export function mepFile(o: { name?: string; tech?: string; kind?: string; listed?: string[]; slots?: Record<string, string> } = {}): Uint8Array<ArrayBuffer> {
+  const WORDS: Record<Word, string> = { life: "Life Support", sensors: "Sensors", cockpit: "CockPit", shoulder: "Shoulder", upper: "Upper Arm", lower: "Lower Arm", hand: "Hand", hip: "Hip", thigh: "Upper Leg", shin: "Lower Leg", foot: "Foot", gyro: "Gyro", engine: "Engine", sink: "Heat Sink         ", laser: "Medium Laser     ", lrm: "LRM-5            ", ammo: " Ammo LRM-5      " };
+  const armor = ([["HD", "HD"], ["LA", "LA"], ["LT", "LF"], ["LTR", "LB"], ["CT", "CF"], ["CTR", "CB"], ["RT", "RF"], ["RTR", "RB"], ["RA", "RA"], ["LL", "LL"], ["RL", "RL"]] as const).map(
+    ([loc, key]) => `${key}${String(ARMOR[loc]).padStart(2, "0")}${key.endsWith("B") ? "" : "MAX20INT10"}`,
+  );
+  const listed = ["LRM-5", " Ammo LRM-5", "Medium Laser", ...(o.listed ?? [])].map((name) => `E01  ${name.padEnd(23)}  5    -    01-03  04-06  07-09    1   1     -   031`);
+  let item = 0;
+  const slots = (["LA", "RA", "LT", "RT", "CT", "LL", "RL", "HD"] as const).flatMap((loc) =>
+    slotsOf(loc).map((word, i) => {
+      const at = `${loc}${String(i).padStart(2, "0")}`;
+      const own = o.slots?.[at];
+      if (own !== undefined) return `${own.slice(0, 3)}${at}${own.slice(3)}`;
+      if (!word) return `000${at}-----------------`;
+      const loose = ["sink", "laser", "lrm", "ammo"].includes(word);
+      if (loose) item += 1;
+      return `${loose ? String(item).padStart(3, "0") : "000"}${at}${word === "laser" && loc === "LT" ? "(R) Medium Laser " : WORDS[word]}`;
+    }),
+  );
+  const lines = ["MEP1", `Name:${(o.name ?? "TW-1 Test Walker").padEnd(26)}`, "00", "00", "00", "01", "00", "1234", o.tech ?? "InnerSphere", "3025", o.kind ?? "Biped", " 20 ", "Regular", "Single", "Regular", "Regular", " 5 ", " 0 ", " 10 ", "Energy", " 80", "80", "80", ...armor, `M${String(listed.length).padStart(2, "0")}`, ...listed, "05.00", "06", " 0 ", ...slots, ""];
+  return new TextEncoder().encode(lines.join("\r\n")) as Uint8Array<ArrayBuffer>;
+}
+
 /** What a test can change in a made-up .hmp file; the numbers are the ones the file uses. `put` sets a slot (location, place, number, second number); `weapons` replaces the weapon list. */
+/** A RemLab export, laid out as the program's own template has it. */
+export function remlabFile(o: { name?: string; root?: string; tech?: string; kind?: string; legs?: number; arms?: [string, string]; engine?: string; advanced?: string; sinks?: [string, number]; jump?: number; structure?: string; gyro?: string; cockpit?: string; aim?: string; armor?: string; overview?: string; items?: [name: string, at: string][] } = {}): Uint8Array<ArrayBuffer> {
+  const root = o.root ?? "mech";
+  const tag = (name: string, value: string | number) => `<${name}>${String(value)}</${name}>`;
+  const armor = Object.entries({ hd: 9, la: 6, ra: 6, lt: 7, ltr: 2, rt: 7, rtr: 2, ct: 9, ctr: 3, ll: 8, rl: 8 }).map(([key, value]) => tag(key, value)).join("\n\t\t");
+  const items = (o.items ?? [["Medium Laser", "RA"]]).map(([name, at], i) => `<item><id>${String(i + 1)}</id><type>${name}</type><loc>${at}</loc><crits>1</crits></item>`).join("");
+  return new TextEncoder().encode(`<?xml version="1.0" encoding="iso-8859-1"?>
+<${root}>
+	<generator>
+		<program>REMLAB 2.9.12 BETA</program>
+		<url>http://remlab.sourceforge.net/</url>
+		<date>Mar 3, 2010</date>
+	</generator>
+	<chassis>${tag("type", o.name ?? "Test Walker TW-1")}${tag("technology", o.tech ?? "Inner Sphere")}<rules>2</rules><edition>5</edition><era>3058</era>${tag("class", o.kind ?? "BattleMech")}<tonnage>50</tonnage><cost>1</cost><bv>1</bv></chassis>
+	<limbs>${tag("legs", o.legs ?? 2)}${tag("leftarm", o.arms?.[0] ?? "Full Arm")}${tag("rightarm", o.arms?.[1] ?? "Full Arm")}</limbs>
+	<engine>${tag("type", o.engine ?? "Fusion")}<walking>5</walking>${tag("advanced", o.advanced ?? "none")}</engine>
+	<heatsinks>${tag("type", o.sinks?.[0] ?? "Single")}${tag("quantity", o.sinks?.[1] ?? 10)}</heatsinks>
+	<jumpjets><type>Standard</type>${tag("quantity", o.jump ?? 0)}</jumpjets>
+	<internal>${tag("is", o.structure ?? "Standard")}${tag("gyro", o.gyro ?? "Standard")}${tag("cockpit", o.cockpit ?? "Standard")}${tag("targerting", o.aim ?? "Standard")}</internal>
+	<armor>${tag("type", o.armor ?? "Standard")}
+		${armor}
+	</armor>
+	<armament>
+${items}
+	</armament>
+	<history>${tag("overview", o.overview ?? "")}<capabilities></capabilities><deployment></deployment><varients></varients><battle></battle><warriors></warriors></history>
+</${root}>`) as Uint8Array<ArrayBuffer>;
+}
+
 export interface HmpOptions {
+  /** A file of the first Heavy Metal, which has a shorter header and other numbers for ammunition. */
+  old?: boolean;
+  name?: [chassis: string, model: string];
   tech?: number;
   mixed?: number[];
   body?: number;
@@ -84,19 +156,21 @@ export interface HmpOptions {
 }
 
 export function hmpFile(o: HmpOptions = {}): Uint8Array<ArrayBuffer> {
-  const CODES: Record<Word, number> = { life: 12, sensors: 13, cockpit: 14, shoulder: 1, upper: 2, lower: 3, hand: 4, hip: 5, thigh: 6, shin: 7, foot: 8, gyro: 16, engine: 15, sink: 9, laser: 56, lrm: 96, ammo: 496 };
+  const CODES: Record<Word, number> = { life: 12, sensors: 13, cockpit: 14, shoulder: 1, upper: 2, lower: 3, hand: 4, hip: 5, thigh: 6, shin: 7, foot: 8, gyro: 16, engine: 15, sink: 9, laser: 56, lrm: 96, ammo: o.old ? 246 : 496 };
+  const [chassis, model] = o.name ?? ["Test Walker", "TW-1"];
   const places = ["LA", "LT", "LL", "RA", "RT", "RL", "HD", "CT"] as const;
   const rulesLevel = o.rulesLevel ?? 1;
-  const out = new Out().chars("V5.00", 17).u16(20).text("Test Walker").text("TW-1").u16(3025, rulesLevel, 0, 0, 0);
-  while (out.bytes.length < 17 + 2 + 13 + 6 + 2 + 8 + 20) out.u8(0);
-  out.text("").u16(o.tech ?? 0, ...(o.tech === 2 ? (o.mixed ?? [0, 0, 0, 0, 0, 0, 0]) : []));
+  const out = new Out().chars(o.old ? "V3.92\u0001" : "V5.00", 17).u16(20).text(chassis).text(model).u16(o.old ? 1 : 3025, rulesLevel, 0, 0, 0);
+  for (let i = 0; i < (o.old ? 8 : 20); i += 1) out.u8(0);
+  if (!o.old) out.text("");
+  out.u16(o.tech ?? 0, ...(o.tech === 2 ? (o.mixed ?? [0, 0, 0, 0, 0, 0, 0]) : []));
   out.u16(o.body ?? 0, o.structure ?? 0, 100, o.engine ?? 0, 5, 0, 10, o.sinks ?? 0, o.armor ?? 0, ...(o.patchwork ?? []), 0);
-  for (const loc of places) out.u16(ARMOR[loc], ...(loc === "CT" ? [0] : loc === "RT" ? [0, o.jumpJets ?? 0] : [0, 0]));
+  for (const loc of places) out.u16(ARMOR[loc], ...(loc === "CT" ? [0] : loc === "RT" ? [0, o.old ? 4 : (o.jumpJets ?? 0)] : [0, 0]));
   out.u16(ARMOR.LTR, ARMOR.RTR, ARMOR.CTR, o.myomer ?? 0);
   // Quantity, number, place, rounds, the ammunition's place; place 10 is the left torso, facing the rear.
   const weapons = o.weapons ?? [[1, 56, 1], [1, 56, 10], [1, 96, 2]];
   out.u16(weapons.length);
-  for (const [quantity, code, place] of weapons) out.u16(quantity, code, place, code === 96 ? 24 : 0, 0).text("");
+  for (const [quantity, code, place] of weapons) out.u16(quantity, code, place, code === 96 ? 24 : 0, 0).chars(o.old ? "" : "\0\0");
   const cells = places.map((loc) => Array.from({ length: 12 }, (_, i): [number, number] => [WALKER[loc][i] ? CODES[WALKER[loc][i] as Word] : 0, WALKER[loc][i] === "ammo" ? 0x800 + 24 : 0]));
   for (const [loc, at, code, extra] of o.put ?? []) (cells[places.indexOf(loc)] as [number, number][])[at] = [code, extra ?? 0];
   for (const slots of cells) for (const [code, extra] of slots) out.u16(code, extra);

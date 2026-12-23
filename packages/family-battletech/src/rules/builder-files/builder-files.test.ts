@@ -2,9 +2,10 @@ import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import { layout, weights } from "../mech";
 import { importOmniSet } from "../mordel";
-import { bmiFile, dbmFile, hmpFile, mekFile, SSW, SSW_OMNI, sswFile } from "./fixtures";
+import { bmiFile, dbmFile, hmpFile, mekFile, mepFile, SSW, SSW_OMNI, sswFile } from "./fixtures";
 import type { DbmOptions, HmpOptions } from "./fixtures";
 import { builderKind, fromBuilderFile } from "./index";
+import { mepName } from "./mep";
 
 const catalog = await loadCatalog();
 let id = 0;
@@ -23,7 +24,9 @@ describe("The files of the old 'Mech builders", () => {
     ["hmp", hmpFile(), "Heavy Metal Pro", " rear"],
     ["dbm", dbmFile(), "The Drawing Board", " rear"],
     ["bmi", bmiFile(), "the .bmi/.bmc 'Mech builder", " rear"],
-    ["mek", mekFile(), "the .mek 'Mech builder", ""],
+    ["hmp", hmpFile({ old: true }), "Heavy Metal.", " rear"],
+    ["mek", mekFile(), "MechWork", ""],
+    ["mep", mepFile(), "MechEngineer Professional", " rear"],
     ["ssw", sswFile(), "Solaris Skunk Werks", " rear"],
   ] as const)("reads a .%s file whole", (kind, data, tool, rear) => {
     expect(builderKind(data)).toBe(kind);
@@ -45,6 +48,54 @@ describe("The files of the old 'Mech builders", () => {
     const { record, notes } = opened(mekFile(499));
     expect(record.mounts.filter((m) => m.name === "Unknown item 499").map((m) => m.location).sort()).toEqual(["LA", "LT", "RA", "RT"]);
     expect(notes.filter((n) => n.includes("499"))).toHaveLength(1);
+  });
+
+  it("takes a .mek file's double heat sinks from their own bit, not from one every file has", () => {
+    const sinks = (flags: number) => opened(mekFile(94, { flags })).record.chassis.heatSinks.type;
+    expect([sinks(0x827), sinks(0x10827)]).toEqual(["single", "double"]);
+  });
+
+  it("reads the base and every filled configuration of a .mek file's OmniMech", () => {
+    const result = opened(mekFile(260, { omni: true }));
+    if (!result.omni) throw new Error("no configurations");
+    const { chassis } = importOmniSet(result.omni.base, result.omni.variants, () => `id-${String(++id)}`);
+    const pods = chassis.configurations.map((c) => [c.code, c.mounts.filter((m) => m.name !== "Heat Sink").map((m) => `${m.name} ${String(m.location)}${m.rear ? " rear" : ""}`)]);
+    expect(pods).toEqual([["Prime", ["ER PPC RT rear"]], ["B", ["Jump Jet LL", "Jump Jet RL"]]]);
+    expect(result.omni.variants.map((v) => v.chassis.heatSinks.count)).toEqual([12, 10]);
+  });
+
+  it("reads the first Heavy Metal's OmniMech name and its half ton of machine gun ammunition", () => {
+    const { record } = opened(hmpFile({ old: true, body: 10, name: ["Fire Walker P", " "], put: [["LT", 6, 351]] }));
+    expect(record.name).toMatchObject({ chassis: "Fire Walker", model: "Prime" });
+    expect(record.mounts.map((m) => m.name)).toContain("Machine Gun Ammo (Half Ton)");
+  });
+
+  it("does not take the first Heavy Metal's list of a folder for a 'Mech", () => {
+    expect(builderKind(new Uint8Array([...new TextEncoder().encode("V4.00"), 0xb5, 0, 6, 0]))).toBeUndefined();
+  });
+
+  it("reads a .mep file's cut names, split weapon, special ammunition, own item and spotlight", () => {
+    const { record, notes } = opened(
+      mepFile({
+        listed: ["Anti-Missile System", "Arrow IV System", " Ammo SRM-6 (IF)", " Ammo SRM-6 (AP)", "(U)HQ Bunker"],
+        slots: { RT06: "041Anti-Missile Syst", RA05: "042Arrow IV System", RA06: "042   ''", RT07: "042(C)Arrow IV Syste", RT08: "042   ''", LT06: "043 Ammo SRM-6 (IF)", LT07: "044 Ammo SRM-6 (AP)", LT08: "045(U)HQ Bunker", LT09: "046SpotLight" },
+      }),
+    );
+    const names = record.mounts.map((m) => m.name);
+    expect(names).toEqual(expect.arrayContaining(["Anti-Missile System", "Arrow IV", "Inferno SRM Ammo", "SRM 6 Ammo", "HQ Bunker"]));
+    expect(names.join()).not.toMatch(/spotlight/i);
+    expect(record.quirks?.map((q) => (typeof q === "string" ? q : q.id))).toContain("searchlight");
+    expect(notes.join(" ")).toMatch(/special ammunition \(AP\)/);
+  });
+
+  it.each([
+    ["CP 10-Z Cyclops", false, "Cyclops", "CP 10-Z"],
+    ["Rifleman IIC Anti-Aircraft", false, "Rifleman IIC Anti-Aircraft", ""],
+    ["(Night Gyr)-Primary", true, "Night Gyr", "Prime"],
+    ["BHKU-0 Black Hawk-Ku-Prima", true, "Black Hawk-Ku", "BHKU-0 Prime"],
+    ["AV1-0 Avatar-B", true, "Avatar", "AV1-0 B"],
+  ])("reads the .mep name %s", (name, omni, chassis, model) => {
+    expect(mepName(name, omni)).toEqual({ chassis, model });
   });
 
   it("reads an OmniMech's first configuration as pods and names the ones it leaves out", () => {

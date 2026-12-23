@@ -1,6 +1,7 @@
-// What Solaris Skunk Werks' 'Mech files (.ssw) and Solaris Armor Werks' vehicle files (.saw) share: the XML, and the programs' names for equipment and quirks as our tables spell them.
+// What the XML files of the old builders share, Solaris Skunk Werks' 'Mechs (.ssw), Solaris Armor Werks' vehicles (.saw) and RemLab's 'Mechs: the XML, and the programs' names for equipment and quirks as our tables spell them.
 import { QUIRKS } from "../../data/quirks";
 import type { Catalog, EquipmentRow } from "../catalog";
+import type { MechRecord, Mount } from "../mech";
 import { megamekRow } from "../megamek/names";
 import type { Tech } from "./mech";
 
@@ -124,3 +125,34 @@ export const rowFinder =
       }
     return undefined;
   };
+
+const ENGINE_TYPES: Record<string, string> = { XL: "xl", XXL: "xxl", Light: "light", Compact: "compact", ICE: "ice", "Fuel Cell": "fuel-cell", Fission: "fission" };
+/** How many slots our items take in a design whose file does not say: some take more on a heavier 'Mech, and a targeting computer more for the weapons it aims
+ * (rules/formulas.ts), so `arm` tells it each weapon first. */
+export function slotCounter(catalog: Catalog, of: { tech: Tech; tons: number; quad: boolean; engine: string; rating: number }) {
+  const stand: MechRecord = {
+    schema: 1,
+    id: "",
+    editionId: "total-warfare",
+    name: { chassis: "", model: "" },
+    techBase: of.tech,
+    year: null,
+    unitType: "mech",
+    tons: of.tons,
+    configuration: of.quad ? "quad" : "biped",
+    chassis: { engine: { type: ENGINE_TYPES[of.engine] ?? "standard", rating: of.rating }, gyro: "standard", cockpit: "standard", structure: "standard", armorType: "standard", myomer: "standard", heatSinks: { type: "single", count: 10 } },
+    armor: {},
+    mounts: [],
+    notes: {},
+  };
+  const mountOf = (found: EquipmentRow, tech: Tech, amount?: number): Mount => ({ id: `m${String(stand.mounts.length + 1)}`, equipmentId: found.id, name: found.name, techBase: tech, location: null, slot: null, ...(amount === undefined ? {} : { amount }) });
+  return {
+    arm(found: EquipmentRow, tech: Tech): void {
+      if (found.directFire) stand.mounts.push(mountOf(found, tech));
+    },
+    slotsOf(found: EquipmentRow, tech: Tech, amount?: number): number {
+      if (typeof found.slots === "number") return Math.max(1, found.slots);
+      return Math.max(1, Math.ceil(catalog.factsOf(mountOf(found, tech, amount), stand)?.slots ?? 1));
+    },
+  };
+}

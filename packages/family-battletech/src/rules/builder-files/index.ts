@@ -1,5 +1,5 @@
 // Reading the files of the old 'Mech builders, the ones the old Solaris7 armories offer for download: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), a builder
-// that wrote .bmi and .bmc, one that wrote .mek, and Solaris Skunk Werks (.ssw). The kind is told by the file's first bytes, not by its name. A file becomes the
+// that wrote .bmi and .bmc, MechWork (.mek), MechEngineer Professional (.mep), Solaris Skunk Werks (.ssw) and RemLab (.xml). The kind is told by the file's first bytes, not by its name. A file becomes the
 // text of a MegaMek unit file and goes through that importer (rules/mordel-files.ts), so its equipment matching, notes and rules level are the same.
 // Heavy Metal Vehicle (.hmv) and Solaris Armor Werks (.saw) hold a combat vehicle, which has an entry of its own here.
 import type { Catalog } from "../catalog";
@@ -9,20 +9,22 @@ import { fromMtf } from "../mordel-files";
 import type { MtfImport } from "../mordel-files";
 import { readBmi } from "./bmi";
 import { readDbm } from "./dbm";
-import { readHmp } from "./hmp";
+import { isOldHmp, readHmp } from "./hmp";
 import { fromHmv, readHmv } from "./hmv";
 import { builderMtf } from "./mech";
 import type { BuilderMech } from "./mech";
-import { MEK_BYTES, readMek } from "./mek";
+import { isMek, mekLoadouts, readMek } from "./mek";
+import { isMep, readMep } from "./mep";
 import { fromSaw } from "./saw";
 import type { SawImport } from "./saw";
+import { readRemlab, remlabKind } from "./remlab";
 import { readSsw, sswLoadouts } from "./ssw";
 
-export type BuilderKind = "hmp" | "dbm" | "bmi" | "mek" | "ssw" | "saw" | "hmv" | "hma" | "hmb" | "hml";
+export type BuilderKind = "hmp" | "dbm" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-other" | "saw" | "hmv" | "hma" | "hmb" | "hml";
 /** For the file picker. */
 export const AERO_BUILDER_EXTENSIONS = [".hma"];
 export const PROTO_BUILDER_EXTENSIONS = [".hml"];
-export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".bmi", ".bmc", ".mek", ".ssw"];
+export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".bmi", ".bmc", ".mek", ".mep", ".ssw", ".__!", ".xml"];
 export const VEHICLE_BUILDER_EXTENSIONS = [".hmv", ".saw"];
 
 /** Heavy Metal Lite's ProtoMechs start with the same words as Heavy Metal Vehicle's files, but then have the tons (a few) and the name's length where those have the kind of motion and zeros. */
@@ -36,14 +38,17 @@ function isLite(data: Uint8Array): boolean {
 export function builderKind(data: Uint8Array): BuilderKind | undefined {
   const head = new TextDecoder("windows-1252").decode(data.subarray(0, 400));
   if (head.startsWith("Drawing Board Mech")) return "dbm";
-  if (head.startsWith("V5.00")) return "hmp";
+  if (head.startsWith("V5.00") || isOldHmp(data, head)) return "hmp";
   if (head.startsWith("V2.00")) return isLite(data) ? "hml" : "hmv";
   if (/^V(?:1\.00|0\.\d\d)/.test(head)) return "hma";
   if (head.startsWith("HMBA")) return "hmb";
-  if (head.startsWith("BM") && data.length === MEK_BYTES) return "mek";
+  if (isMek(data)) return "mek";
+  if (isMep(head)) return "mep";
   if (data[0] === 7 && data[1] === 9) return "bmi";
   if (/<mech\s[^>]*\bomnimech=/i.test(head)) return "ssw";
   if (/<combatvehicle\s/i.test(head)) return "saw";
+  const remlab = remlabKind(head);
+  if (remlab) return remlab === "mech" ? "remlab" : "remlab-other";
   return undefined;
 }
 
@@ -53,7 +58,7 @@ const UNKNOWN_NOTE = /^(?:Unknown item \d+(?:, )?)+ (?:is|are) not in our equipm
 const MORDEL_NOTE = /^We read this from a (?:file downloaded from mordel\.net|unit file)/;
 
 /** The design a file holds, before it becomes a record. Throws on a damaged file. */
-export function readBuilder(kind: Exclude<BuilderKind, "saw" | "hmv" | "hma" | "hmb" | "hml">, data: Uint8Array, catalog: Catalog): BuilderMech {
+export function readBuilder(kind: Exclude<BuilderKind, keyof typeof NO_MECH>, data: Uint8Array, catalog: Catalog): BuilderMech {
   switch (kind) {
     case "hmp":
       return readHmp(data);
@@ -63,8 +68,12 @@ export function readBuilder(kind: Exclude<BuilderKind, "saw" | "hmv" | "hma" | "
       return readBmi(data);
     case "mek":
       return readMek(data);
+    case "mep":
+      return readMep(new TextDecoder("windows-1252").decode(data));
     case "ssw":
       return readSsw(new TextDecoder("utf-8").decode(data), catalog);
+    case "remlab":
+      return readRemlab(new TextDecoder("windows-1252").decode(data), catalog);
   }
 }
 
@@ -118,6 +127,7 @@ const NO_MECH = {
   hmv: "This is a Heavy Metal Vehicle file (.hmv). It holds a combat vehicle, not a 'Mech. Nothing was imported.",
   hma: "This is a Heavy Metal Aero file (.hma). It holds an aerospace unit, not a 'Mech. Nothing was imported.",
   hmb: "This is a Heavy Metal Battle Armor file (.hmb). We have seen only one, too few to work out how the program wrote them, so we cannot read it yet. Nothing was imported.",
+  "remlab-other": "This is a RemLab file of a vehicle, fighter, ProtoMech or building. We read only its 'Mechs so far. Nothing was imported.",
   hml: "This is a Heavy Metal Lite file (.hml). It holds a ProtoMech, not a 'Mech. Nothing was imported.",
 };
 
@@ -146,13 +156,17 @@ export function omniOf(design: (which: number | "base") => BuilderMech, count: n
 export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string): BuilderImport | undefined {
   const kind = builderKind(data);
   if (!kind) return undefined;
-  if (kind === "saw" || kind === "hmv" || kind === "hma" || kind === "hmb" || kind === "hml") return { ok: false, message: NO_MECH[kind] };
+  if (kind === "saw" || kind === "hmv" || kind === "hma" || kind === "hmb" || kind === "hml" || kind === "remlab-other") return { ok: false, message: NO_MECH[kind] };
   let mech: BuilderMech;
   try {
     if (kind === "ssw") {
       const text = new TextDecoder("utf-8").decode(data);
       const count = sswLoadouts(text).length;
       if (count > 0) return omniOf((which) => readSsw(text, catalog, which), count, catalog, editionId, now, newId);
+    }
+    if (kind === "mek") {
+      const blocks = mekLoadouts(data);
+      if (blocks.length > 0) return omniOf((which) => readMek(data, which === "base" ? undefined : blocks[which]), blocks.length, catalog, editionId, now, newId);
     }
     mech = readBuilder(kind, data, catalog);
   } catch {

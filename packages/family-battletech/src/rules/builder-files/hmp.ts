@@ -2,6 +2,8 @@
 // definitions of the items the player made up. The layout is confirmed by MegaMek's old HMP loader (facts only: the byte order and the meaning of the numbers) and by reading
 // 3,000 saved files back to the same bytes; most numbers below were checked against MegaMek's own unit file for the same canon design. Light and heavy ferro-fibrous,
 // compact heat sinks, the heavy-duty gyro and some cockpits come from the loader alone.
+// The first Heavy Metal (1997 to 1999, "V3.92" and "V4.01") wrote the same file with a shorter header, no names in the weapon list and other numbers for ammunition; its files
+// have endings of their own (".__!", "._A!"). Read on 853 of them, each to its last byte; the weapon table its 4.01 update carries has the numbers we use.
 import { HMP_CLAN, HMP_IS, HMP_MIXED, HMP_PARTS } from "./codes";
 import type { HmpPartTech } from "./codes";
 import { Bytes, codedItem, emptySlots, fixed, tell } from "./mech";
@@ -36,6 +38,12 @@ const FIXED: Record<number, string> = {
 /** The slots of the armor, whatever its kind (the kind is the header's): standard-weight ferro-fibrous, reactive, reflective, light, heavy and stealth. */
 const ARMOR_SLOTS = new Set([21, 28, 29, 33, 34, 35]);
 const AMMO = 400;
+/** In the first Heavy Metal an ammunition's number is its weapon's plus this, and no weapon's is as high as the first of them. */
+const OLD_AMMO = 150;
+/** There a half ton of machine gun ammunition has a number of its own, the same for both tech bases. */
+const OLD_HALF_TON = 351;
+/** The first Heavy Metal's 'Mech file; its list of a folder's files (MECH.BIN) starts with the same letters. */
+export const isOldHmp = (data: Uint8Array, head: string): boolean => /^V[34]\.\d\d/.test(head) && data[6] === 0 && (data[5] === 1 || data[5] === 2);
 /** Where a weapon's number is not the same on a Clan base as 400 less its ammunition's: the Clan base's own long-range-missile ammunition, and the torpedo ammunition of the Inner Sphere on it, are not in step. */
 const NO_AMMO_STEP = new Set([496, 497, 498, 499, 626, 627, 628, 629, 630, 631]);
 
@@ -47,14 +55,15 @@ function weaponOf(code: number, base: Tech, mixed: boolean): Coded | undefined {
 
 export function readHmp(data: Uint8Array): BuilderMech {
   const r = new Bytes(data);
-  r.skip(17);
+  const old = r.chars(5) !== "V5.00";
+  r.skip(12);
   const tons = r.u16();
   const chassis = r.text();
   const model = r.text();
   const year = r.u16();
   const rulesLevel = r.u16();
-  r.skip(4 + 2 + 20); // cost, battle value, unused
-  r.text();
+  r.skip(4 + 2 + (old ? 8 : 20)); // cost, battle value, unused
+  if (!old) r.text();
   const techCode = r.u16();
   const bases = techCode === 2 ? Array.from({ length: 7 }, () => r.u16()) : [techCode];
   const base: Tech = bases[0] === 1 ? "clan" : "inner-sphere";
@@ -79,7 +88,8 @@ export function readHmp(data: Uint8Array): BuilderMech {
     points[loc] = r.u16();
     if (loc === "RT") {
       r.skip(2);
-      jumpJets = r.u16();
+      // In the old file this is the next leg's internal structure.
+      jumpJets = old ? (r.skip(2), 0) : r.u16();
     } else r.skip(loc === "CT" ? 2 : 4);
   }
   const rear = { LT: r.u16(), RT: r.u16(), CT: r.u16() };
@@ -89,7 +99,7 @@ export function readHmp(data: Uint8Array): BuilderMech {
   for (let left = r.u16(); left > 0; left -= 1) {
     const [quantity, code, place] = [r.u16(), r.u16(), r.u16()];
     r.skip(4);
-    r.text();
+    if (!old) r.text();
     const loc = LOCATIONS[place - 9];
     if (loc) rearward.set(`${loc} ${String(code)}`, quantity);
   }
@@ -101,17 +111,21 @@ export function readHmp(data: Uint8Array): BuilderMech {
   const gyro = rulesLevel > 2 && r.at + 4 <= r.length ? r.u16() : undefined;
   const cockpit = rulesLevel > 2 && r.at + 2 <= r.length ? r.u16() : undefined;
 
+  const omni = body === 10 || body === 11;
+  // The old program has an OmniMech's configuration at the end of its name: "Vulture A", "Fire Falcon P".
+  const configured = old && omni && model.trim() === "" ? /^(.+?)[ -]+(P(?:rime|RIME)?(?:ary|ARY)?|[A-Z])$/.exec(chassis.trim()) : null;
+  const letter = configured?.[2] ?? "";
+  const named = configured ? { chassis: configured[1] ?? chassis, model: letter.startsWith("P") ? "Prime" : letter } : { chassis, model };
   const mech: BuilderMech = {
-    tool: "Heavy Metal Pro",
-    chassis,
-    model,
+    tool: old ? "Heavy Metal" : "Heavy Metal Pro",
+    ...named,
     tons,
     walk,
     jump,
-    ...(year > 0 ? { year } : {}),
+    ...(year >= 1950 ? { year } : {}),
     tech: mixed ? "mixed" : base,
     quad: body === 1 || body === 11,
-    omni: body === 10 || body === 11,
+    omni,
     engine: ENGINES[engine] ?? "Fusion",
     ...(rating > 0 ? { rating } : {}),
     structure: STRUCTURES[structure] ?? "Standard",
@@ -146,8 +160,8 @@ export function readHmp(data: Uint8Array): BuilderMech {
   if (body === 3) tell(mech, "The file says this 'Mech has no arms; it is read with arms, so take them off in the editor.");
 
   const ammo = (code: number, rounds: number): Cell | undefined => {
-    if (base === "clan" && NO_AMMO_STEP.has(code)) return undefined;
-    const weapon = weaponOf(code - AMMO, base, mixed);
+    if (!old && base === "clan" && NO_AMMO_STEP.has(code)) return undefined;
+    const weapon = weaponOf(code - (old ? OLD_AMMO : AMMO), base, mixed);
     // A one-shot launcher has no ammunition of its own, and neither has a laser: the number is then not an ammunition's.
     if (!weapon || /\((?:I-)?OS\)/.test(weapon.name)) return undefined;
     if (weapon.name.startsWith("LB ")) tell(mech, `Check the ${weapon.name} Ammo: the file does not say whether it is slug or cluster ammunition.`);
@@ -161,6 +175,8 @@ export function readHmp(data: Uint8Array): BuilderMech {
   for (const [loc, slots] of cells) {
     mech.slots[loc] = slots.map(([code, extra]): Cell | null => {
       if (code === 0) return null;
+      if (old && code === OLD_HALF_TON) return { kind: "item", name: "Machine Gun Ammo (Half Ton)", tech: base };
+      if (old && code > OLD_AMMO + 50) return ammo(code, 0) ?? codedItem(mech, new Map(), code);
       const part = FIXED[code];
       if (part) return fixed(part);
       if (code === 9 || code === 10 || code === 37) return { kind: "sink" };

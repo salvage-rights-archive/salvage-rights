@@ -1508,7 +1508,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
             {type === "mech"
-              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), .bmi, .bmc or .mek. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration a .ssw file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
+              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), the first Heavy Metal (.__!), MechWork (.mek), MechEngineer Professional (.mep), RemLab (.xml), .bmi or .bmc. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration a .ssw file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
               : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the file of an old vehicle builder: Heavy Metal Vehicle (.hmv) or Solaris Armor Werks (.saw)" : type === "aero" ? ", or the .hma file of the old Heavy Metal Aero builder" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
           </p>
         </div>

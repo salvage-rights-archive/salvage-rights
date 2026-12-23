@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "added",
+    title: "Four more old builders: MechEngineer Professional, MechWork, the first Heavy Metal and RemLab",
+    text: "The 'Mech file import on the Classic BattleTech home page now reads MechEngineer Professional (.mep) and the first Heavy Metal, versions 3.92 to 4.01, whose files have odd endings such as .__! or ._A! (choose All files if your file picker hides them). MechWork files (.mek) now come in whole: every weapon in our samples is known, rear-facing weapons face the rear, and an OmniMech brings all its configurations. We also fixed a fault: a .mek 'Mech with single heat sinks was read as having double ones, so import such a design again. We checked these three on 2,149 saved files, and every one opens. New too is the XML file of RemLab, the web designer. It says where each item is but not in which slot, so we choose the slots. We built this one from the program's own layout and have not seen a file a player saved: if you have one and it reads wrong, tell us.",
+  },
+  {
+    date: "2026-12-23",
     kind: "patched",
     title: "MegaMekLab 'Mech files: credit and small faults",
     text: "We opened all 11,248 unit files MegaMek ships: every one opens here except its 32 handheld weapons. Four faults are gone. A 'Mech file from MegaMekLab no longer credits a mordel.net member; only Mordel's own files do. A Land-Air 'Mech's landing gear and avionics are no longer called unknown. A ram plate over three torsos weighs as one item. A heavy flamer on a combustion engine needs no power amplifiers.",

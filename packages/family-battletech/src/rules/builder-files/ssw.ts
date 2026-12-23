@@ -1,11 +1,10 @@
 // Solaris Skunk Werks' 'Mech file (.ssw): XML that names each item and the first slot it takes. The slots it fills are our equipment table's, since the file does
 // not say how many there are, and the engine, gyro, cockpit and actuators have their usual places. An OmniMech's file holds the base and every configuration.
 // Worked out from the 3,358 record sheet files of the program's own data set, whose Battle Values and tonnages it was checked against.
-import type { Catalog, EquipmentRow } from "../catalog";
-import type { MechRecord, Mount } from "../mech";
+import type { Catalog } from "../catalog";
 import { emptySlots, fixed, tell } from "./mech";
 import type { BuilderLocation, BuilderMech, Cell, Slots, Tech } from "./mech";
-import { child, childrenOf, numberOf, ours, parseXml, plainText, quirksOf, rowFinder, said, spelled, techOf, words } from "./skunkworks";
+import { child, childrenOf, numberOf, ours, parseXml, plainText, quirksOf, rowFinder, said, slotCounter, spelled, techOf, words } from "./skunkworks";
 import type { Spelled } from "./skunkworks";
 
 const LOCATIONS: BuilderLocation[] = ["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL"];
@@ -179,34 +178,15 @@ export function readSsw(text: string, catalog: Catalog, which: number | "base" =
       if (!s.ammo && s.tech) weaponTech.set((s.names[0] ?? "").replace(/ Rifle$/, ""), s.tech);
     }
   const row = rowFinder(catalog, year);
-  /** The design so far, for the slots of an item that takes more on a heavier 'Mech or with more weapons (rules/formulas.ts). */
-  const stand: MechRecord = {
-    schema: 1,
-    id: "",
-    editionId: "total-warfare",
-    name: { chassis: "", model: "" },
-    techBase: unitTech,
-    year: null,
-    unitType: "mech",
-    tons,
-    configuration: quad ? "quad" : "biped",
-    chassis: { engine: { type: ({ XL: "xl", XXL: "xxl", Light: "light", Compact: "compact", ICE: "ice", "Fuel Cell": "fuel-cell", Fission: "fission" } as Record<string, string>)[engineKind] ?? "standard", rating }, gyro: "standard", cockpit: "standard", structure: "standard", armorType: "standard", myomer: "standard", heatSinks: { type: "single", count: 10 } },
-    armor: {},
-    mounts: [],
-    notes: {},
-  };
-  const mountOf = (found: EquipmentRow, tech: Tech, amount?: number): Mount => ({ id: `m${String(stand.mounts.length + 1)}`, equipmentId: found.id, name: found.name, techBase: tech, location: null, slot: null, ...(amount === undefined ? {} : { amount }) });
+  const counter = slotCounter(catalog, { tech: unitTech, tons, quad, engine: engineKind, rating });
   const techFor = (s: Spelled): Tech => s.tech ?? (s.ammo ? weaponTech.get((s.names.at(-1) ?? "").replace(/ Ammo$/, "").replace(/ Rifle$/, "")) : undefined) ?? unitTech;
   for (const from of [base, chosen])
     for (const equipment of childrenOf(from, "equipment")) {
       const s = spelled(words(equipment, "name").split(" + ")[0] ?? "");
       const found = row(s.names, techFor(s));
-      if (found?.directFire) stand.mounts.push(mountOf(found, techFor(s)));
+      if (found) counter.arm(found, techFor(s));
     }
-  const slotsOf = (found: EquipmentRow, tech: Tech, amount?: number): number => {
-    if (typeof found.slots === "number") return Math.max(1, found.slots);
-    return Math.max(1, Math.ceil(catalog.factsOf(mountOf(found, tech, amount), stand)?.slots ?? 1));
-  };
+  const { slotsOf } = counter;
   /** An OmniMech's file may name an item of the base again in a configuration, in the same slot: that is the one item. */
   const again = (name: string, loc: BuilderLocation, at: number, marks: { pod?: boolean }): boolean => {
     const cell = slots[loc][at];
