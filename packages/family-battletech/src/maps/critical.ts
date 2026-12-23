@@ -201,7 +201,11 @@ const hittable = (slot: CritSlot): boolean => slot.kind !== "none" && slot.hit !
 /** True for a slot that can explode (p. 124: only these are checked in a destroyed location). */
 const explosive = (slot: CritSlot): boolean => (slot.boom ?? 0) > 0;
 
-/** Picks a slot by the dice (p. 124): 1D6 in six slots, two dice in twelve. Rolled again until a slot can take the hit. */
+/**
+ * Picks a slot by the dice (p. 124): 1D6 in six slots, two dice in twelve. Rolled again until a slot can take the hit. A fan-made Narrow Hull
+ * (data/narrow-hull.ts) has a center torso of three or four groups of six: the first die names one of three by pairs, or one of four, a 5 or 6
+ * being rolled again. Its side torsos of nine slots take the usual two dice, and a slot past the ninth is rolled again.
+ */
 function pickSlot(list: readonly CritSlot[], seed: number): { index: number; seed: number } {
   let next = seed;
   for (let tries = 0; tries < 200; tries += 1) {
@@ -210,7 +214,8 @@ function pickSlot(list: readonly CritSlot[], seed: number): { index: number; see
       const half = rollValue(next, 6);
       const slot = rollValue(half.seed, 6);
       next = slot.seed;
-      index = (half.value < 3 ? 0 : 6) + slot.value;
+      const group = list.length <= 12 ? Math.floor(half.value / 3) : list.length <= 18 ? Math.floor(half.value / 2) : half.value;
+      index = group * 6 + slot.value;
     } else {
       const slot = rollValue(next, 6);
       next = slot.seed;

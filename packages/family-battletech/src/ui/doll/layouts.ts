@@ -525,7 +525,7 @@ export const dollLocationName = (loc: string, arms?: 2 | 4): string => {
 };
 
 /** The layout each configuration draws with; none is drawn for the rest yet. */
-const LAYOUT_OF_CONFIGURATION: Record<string, DollLayoutId> = { biped: "biped", quad: "quad", quadvee: "quad", tripod: "tripod", hexapod: "hexapod", lam: "biped", "bimodal-lam": "biped" };
+const LAYOUT_OF_CONFIGURATION: Record<string, DollLayoutId> = { biped: "biped", quad: "quad", quadvee: "quad", tripod: "tripod", hexapod: "hexapod", lam: "biped", "bimodal-lam": "biped", "narrow-hull": "biped", "extreme-narrow-hull": "biped" };
 
 /** The Land-Air 'Mech picture (canopy head, folded wings, fighter-mode inset) for the configurations that are one. */
 const LAM_VARIANT: Record<string, IDollVariant["lam"]> = { lam: "lam", "bimodal-lam": "bimodal" };

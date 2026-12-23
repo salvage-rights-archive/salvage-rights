@@ -3,6 +3,7 @@
  * record the server never sees, so these are sanity checks: it must be fresh, and nothing on it may be more than the
  * construction rules could give a unit of its kind and tonnage. Both players then see both forces and accept them.
  */
+import { narrowHullOf } from "../data/narrow-hull";
 import { HEAD_MAX_ARMOR, HEAD_STRUCTURE, INTERNAL_STRUCTURE, SUPERHEAVY, type StructureRow } from "../data/chassis";
 import { LEGACY_EDITIONS } from "../data/editions";
 import { rulesetOf } from "../data/rulesets";
@@ -151,7 +152,7 @@ function parts(unit: BoardUnit): string | null {
 }
 
 function fault(unit: BoardUnit, weapons: ReadonlyMap<string, readonly WeaponRow[]>, scenario: Scenario | undefined): string | null {
-  if (!ROLES.includes(unit.role) || (unit.weight !== undefined && !WEIGHT_CLASSES.includes(unit.weight)) || (unit.body !== undefined && !BODIES.includes(unit.body))) {
+  if (!ROLES.includes(unit.role) || (unit.weight !== undefined && !WEIGHT_CLASSES.includes(unit.weight)) || (unit.body !== undefined && !BODIES.includes(unit.body)) || (unit.hull !== undefined && narrowHullOf(unit.hull) === undefined)) {
     return "the board does not know this kind of unit.";
   }
   const { tons } = unit;

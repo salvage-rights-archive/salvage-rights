@@ -148,3 +148,38 @@ The hyper-velocity LRMs do 1 point each. Attacks with them get -1 to hit, and an
 
 **Ours:** the year, 3067, and the Battle Values: a ton of either counts as a ton of standard rounds. The app does not roll
 the Penetrator's critical hits or apply the missiles' bonus to hit: do that at the table.
+
+## Claws and combustion engines at the Custom levels
+
+At Fan-made and Unlimited, a BattleMech of any edition may mount Claws, and under the current rules it may run on an
+internal combustion engine. The two may be used together, as the Besshi by Ice Hellion does.
+
+- With that engine a BattleMech has no free heat sinks. It carries power amplifiers for a tenth of the weight of its
+  energy weapons, as an IndustrialMech does (TechManual, pp. 71 and 74).
+- Under Master Rules, Revised the engine is the low-tech one of Maximum Tech (p. 64), with that book's amplifiers.
+- The claw has the weight, damage and Battle Value factor of Tactical Operations: Advanced Units and Equipment.
+
+**Ours:** all of it. No edition has both.
+
+## Narrow Hulls, by Coalition
+
+Two bodies for a two-legged 'Mech, from an article of 7 August 2005. They are in the 'Mech editor under Configuration, at
+the Fan-made level.
+
+| | Slots in each side torso | Slots in the center torso | To hit, from the front or rear | To hit, from a side | Price |
+| --- | --- | --- | --- | --- | --- |
+| Narrow Hull | 9 | 18 | +1 | | +20% |
+| Narrow Hull, second generation | 6 | 24 | +2 | -1 | +40% |
+
+Front and rear go by the way the torso faces. The map board applies the modifiers to shots.
+
+For a critical hit in the center torso, the first die picks the group of six slots and the second the slot. With three
+groups that is 1-2, 3-4 or 5-6.
+
+**Ours:**
+
+- With four groups the first die picks 1 to 4, and a 5 or 6 is rolled again. The article leaves this to the players.
+- In a side torso of 9 slots, use the usual two dice and roll again past the ninth slot.
+- The years are 2612 and 3053, when the Marauder and the Bushwacker came out. The article names them as examples.
+- Each hull counts as 1 more in the Target Movement Modifier of the Battle Value.
+- The Alpha Strike card does not count the hull, and MegaMek has no such body, so there is no MegaMekLab download.

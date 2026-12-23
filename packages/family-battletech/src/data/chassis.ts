@@ -12,6 +12,7 @@ import type { EditionLamMode, EditionLamTable, LamMovement } from "./master-rule
 import { IO_AE_LAM_TABLES } from "./lam-tables";
 import { PLEIADES_PILOT_SUIT } from "./pleiades-books";
 import { HEXAPOD_CITE } from "./hexapod";
+import { NARROW_HULLS, NARROW_HULL_CITE } from "./narrow-hull";
 import type { GameId } from "./rulesets";
 import type { UnitId } from "./units";
 
@@ -1346,6 +1347,15 @@ const LAM_ROW = {
   size: BIPED_SIZE,
   fixed: { LA: ARM, RA: ARM, LL: LEG, RL: LEG },
 } as const;
+// The fan-made Narrow Hulls (data/narrow-hull.ts): a biped with slots moved from its side torsos to its center torso.
+const NARROW_HULL_ROW = {
+  body: "biped",
+  rulesLevel: "fan-made",
+  levelCite: NARROW_HULL_CITE,
+  construction: { cite: NARROW_HULL_CITE, checked: "text" },
+  fixed: { LA: ARM, RA: ARM, LL: LEG, RL: LEG },
+  games: WITH_GOTHIC,
+} as const;
 export const SHEET = {
   // Labels and their order rest on the record sheet (p.24); the slot counts on the Critical Space Table (p.45).
   cites: { labels: { book: "TechManual", page: 24 }, counts: { book: "TechManual", page: 45 } } satisfies Record<string, Cite>,
@@ -1399,6 +1409,9 @@ export const SHEET = {
       size: { HD: 6, CT: 12, LT: 12, RT: 12, FLL: 6, FRL: 6, RLL: 6, RRL: 6 },
       fixed: { FLL: QUADVEE_LEG, FRL: QUADVEE_LEG, RLL: QUADVEE_LEG, RRL: QUADVEE_LEG },
     },
+    // The years are ours: the Marauder and the Bushwacker are the article's own examples of the two hulls, and these are the years they came out.
+    "narrow-hull": { ...NARROW_HULL_ROW, name: NARROW_HULLS["narrow-hull"].name, availability: [{ from: 2612 }], size: { ...BIPED_SIZE, CT: 18, LT: 9, RT: 9 } },
+    "extreme-narrow-hull": { ...NARROW_HULL_ROW, name: NARROW_HULLS["extreme-narrow-hull"].name, availability: [{ from: 3053 }], size: { ...BIPED_SIZE, CT: 24, LT: 6, RT: 6 } },
     // The hexapod: Thunder's six-legged 'Mech (Solaris7, "6 Legged mechs", 2 August 2020), formalized by the team in data/hexapod.ts. Fan-made, so every
     // edition offers it at the Fan-made level (owner ruling 2026-12-03). A quad with a middle pair of legs: each leg 6 slots with the four leg actuators,
     // and each leg the structure of an arm (Thunder's rule E). Standard structure weight (rule N). The post names no year; it takes the quad's.

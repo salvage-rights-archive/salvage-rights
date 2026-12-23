@@ -14,7 +14,7 @@ import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, isStarLeagueTech, MEC
 import type { ConfigurationRow, MechType, MechTypeRow, PartFacts, PartUnit, RulesLevel, Span } from "../data/chassis";
 import { CLAN_SUB_ERAS } from "../data/editions";
 import type { EraRow } from "../data/editions";
-import { apocryphalIn, asksLevels, buildsUnitType, inGame, lendsStarLeague, listsOpen, partOffered, readLevel, rowOffered, rulesetOf } from "../data/rulesets";
+import { apocryphalIn, asksLevels, buildsUnitType, customLevel, inGame, lendsStarLeague, listsOpen, partOffered, readLevel, rowOffered, rulesetOf } from "../data/rulesets";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { mountableOn } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -277,7 +277,7 @@ function partLevelOffered(kind: PartKind, key: string, record: Subject, unit: Pa
     if (!primitive.parts[kind].includes(key)) return undefined;
   } else if (part.primitive) return undefined;
   else if (!heavy || (kind !== "cockpit" && kind !== "gyro")) {
-    if (industrial ? !industrial.parts[kind].includes(key) : part.industrial) return undefined;
+    if (industrial ? !industrial.parts[kind].includes(key) : part.industrial && !(kind === "engine" && key === "ice" && customLevel(rulesetOf(record.editionId), record.rulesLevel))) return undefined;
   }
   if (heavy) {
     const allowed = (heavy.parts[industrial ? "industrialmech" : "mech"] as Partial<Record<PartKind, string[]>>)[kind];

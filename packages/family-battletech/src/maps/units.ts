@@ -14,6 +14,7 @@
  * ground the unit can stand on, and one unit to a hex. It draws nothing and keeps nothing; the board draws a unit and
  * the page keeps the list on the device.
  */
+import { NARROW_HULLS, type NarrowHullId } from "../data/narrow-hull";
 import type { ExtendableTurret } from "./extendable-turret";
 import type { UnitModes } from "./modes";
 import { inBounds, terrainAt, type MapFile } from "./format";
@@ -60,6 +61,8 @@ export interface BoardUnit {
   weight?: WeightClass;
   /** A 'Mech's body; absent on everything else. */
   body?: MechBody;
+  /** The fan-made narrow hull of a two-legged 'Mech (data/narrow-hull.ts); absent on every other unit. */
+  hull?: NarrowHullId;
   /** The movement points the unit has for a turn. */
   move: number;
   /** The movement points it has spent this turn. */
@@ -485,6 +488,7 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   };
   if (typeof weight === "string" && (WEIGHT_CLASSES as readonly string[]).includes(weight)) unit.weight = weight as WeightClass;
   if (typeof body === "string" && (BODIES as readonly string[]).includes(body)) unit.body = body as MechBody;
+  if (typeof value.hull === "string" && Object.hasOwn(NARROW_HULLS, value.hull)) unit.hull = value.hull as NarrowHullId;
   if (Array.isArray(weapons)) {
     const kept = weapons.filter(isWeapon);
     if (kept.length > 0) unit.weapons = kept;

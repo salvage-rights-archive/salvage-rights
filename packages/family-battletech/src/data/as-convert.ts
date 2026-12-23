@@ -209,6 +209,7 @@ export interface EngineMapping {
 export const ENGINE_MAPPING: EngineMapping[] = [
   { engineType: "standard", tech: "any", kind: "standard", cite: T, checked: "page" },
   { engineType: "ice", tech: "any", kind: "standard", cite: T, checked: "page" },
+  { engineType: "ice-low-tech", tech: "any", kind: "standard", note: "Maximum Tech's combustion engine, read as the table's own", cite: T, checked: "page" },
   { engineType: "fuel-cell", tech: "any", kind: "standard", note: "read as the table's combat vehicle fuel cell footnote", cite: T, checked: "page" },
   { engineType: "fission", tech: "any", kind: "standard", note: "read as the table's combat vehicle fission footnote", cite: T, checked: "page" },
   { engineType: "compact", tech: "inner-sphere", kind: "compact", cite: T, checked: "page" },

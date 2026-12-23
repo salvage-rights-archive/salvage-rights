@@ -5,6 +5,7 @@
 // (Master Rules, Revised pp. 149-151; The BattleTech Compendium pp. 128-131) the edition's list and parts gate every price, its page cites replace TechManual's,
 // and the OmniMech's quarter is its own "OmniMech conversion" line (Master Rules, Revised p. 149; The BattleTech Compendium p. 128) where the
 // current books multiply the whole sum by 1.25.
+import { NARROW_HULL_CITE, narrowHullOf } from "../data/narrow-hull";
 import { quirksOffered, reputationFactor } from "./quirks";
 import { CONVERSION_GEAR_COST } from "../data/transformable-gear";
 import { conversionGearCost, conversionGearShareOf, isConversionGear } from "./conversion-gear";
@@ -680,12 +681,15 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   // differences from MegaMek, kept: it charges 25% at level 2 where the book gives 20%, and it prices the quirk on 'Mechs only.
   const reputation = quirksOffered(record.editionId) ? reputationFactor(record.quirks, record.techBase === "clan" || record.chassis.base === "clan") : 1;
   const reputationLines: CostLine[] = reputation === 1 ? [] : [{ label: "Good Reputation", cost: 0, how: `x ${String(reputation)}`, cite: { book: "BattleMech Manual", page: 84 }, checked: "text" }];
-  const total = roundUpCents((structuralTotal + equipmentTotal + conversion) * multiplier * reputation);
+  // A fan-made Narrow Hull raises the price of the whole 'Mech (data/narrow-hull.ts).
+  const hull = narrowHullOf(record.configuration);
+  const hullLines: CostLine[] = hull === undefined ? [] : [{ label: hull.name, cost: 0, how: `x ${String(hull.costFactor)}`, cite: NARROW_HULL_CITE, checked: "text" }];
+  const total = roundUpCents((structuralTotal + equipmentTotal + conversion) * multiplier * reputation * (hull?.costFactor ?? 1));
   // The box's own sheet prints one total where the edition's book prints none: kept beside ours, with the gap (owner rulings 21 and 28).
   const printed = record.source?.kind === "book" ? record.source.values.cost : undefined;
   return {
     total,
-    lines: [...structural, ...equipment, ...conversionLines, ...reputationLines],
+    lines: [...structural, ...equipment, ...conversionLines, ...hullLines, ...reputationLines],
     structural: structuralTotal,
     equipment: equipmentTotal,
     conversion,

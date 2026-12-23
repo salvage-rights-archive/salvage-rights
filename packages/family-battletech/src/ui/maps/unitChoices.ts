@@ -2,6 +2,7 @@
  * The units a player can put on the map board, read from the saved records: what each record gives the board. The page
  * offers these, and the board's checks (maps/board-check.ts) are tested against what this makes.
  */
+import { NARROW_HULLS, type NarrowHullId } from "../../data/narrow-hull";
 import { modeName, wearMode } from "../../maps/modes";
 import type { ModeSheet } from "../../maps/modes";
 import { binDamage, slotsFrom } from "../../maps/critical";
@@ -129,6 +130,7 @@ function mechFromRecord(record: MechRecord, catalog: Catalog | null): { weapons:
       ...(jump === undefined || jump <= 0 ? {} : { jump }),
       ...(sinks === undefined ? {} : { sinks }),
       ...(canFlip ? { canFlip } : {}),
+      ...(Object.hasOwn(NARROW_HULLS, record.configuration) ? { hull: record.configuration as NarrowHullId } : {}),
       ...(hasPowerPacks(record) ? { powerPack: true } : {}),
       ...(extTurret === undefined ? {} : { extTurret }),
       ...(locations === undefined ? {} : { locations }),

@@ -2,6 +2,7 @@
 // Interstellar Operations: Alternate Eras for the Land-Air 'Mech (p. 186) and the tripod (p. 188). The figures are in data/bv.ts.
 // Nothing here throws: an item the book prints no BV for is left out of the total and listed in `unvalued`, and `complete`
 // says so. The method is read as the book prints it; the places where the printed text is ambiguous are noted at the line.
+import { narrowHullOf } from "../data/narrow-hull";
 import { SOLARIS7_ARTICLE_MUNITIONS } from "../data/solaris7-mech-gear";
 import { SOLARIS7_MUNITIONS } from "../data/solaris7-weapon-figures";
 import {
@@ -546,7 +547,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const signature = BV_RULE_ITEMS.signature;
   // The two long-range systems are cumulative when both are fitted (TO:AUE pp. 112 and 148, owner ruling 2026-11-26): each adds its own modifier.
   const longRangeSystems = signature.longRangeIds.filter((id) => has([id])).length;
-  let targetModifier = Math.max(...modifiers) + (stealth ? BV_METHOD.stealthTargetModifier : 0) + longRangeSystems * signature.longRangeModifier;
+  let targetModifier = Math.max(...modifiers) + (stealth ? BV_METHOD.stealthTargetModifier : 0) + (narrowHullOf(record.configuration)?.bvModifier ?? 0) + longRangeSystems * signature.longRangeModifier;
   if (has(signature.voidIds)) targetModifier = Math.max(targetModifier, signature.voidModifier) + (targetModifier === signature.voidModifier ? 1 : 0);
   const factor = 1 + targetModifier / 10;
   const defensiveRating = defensiveSubtotal * factor;

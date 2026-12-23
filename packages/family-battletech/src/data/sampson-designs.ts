@@ -416,7 +416,7 @@ const NOT_IN = (item: string) => `The Master Rules books (1998 and Revised) prin
 
 /** What the Master Rules books (1998 and Revised) make of a design where the current rules make something else, by design name. */
 export const MASTER_RULES_SLIPS: Readonly<Record<string, readonly string[]>> = {
-  "Azheel AZH-666": [NOT_IN("claws and no mace")],
+  "Azheel AZH-666": [NOT_IN("mace")],
   "Avenger AVG-4": [UNUSED("half ton")],
   "Avenger AVG-5": [UNUSED("ton")],
   "Paranoia Hovertank": [UNUSED("half ton")],
@@ -425,7 +425,6 @@ export const MASTER_RULES_SLIPS: Readonly<Record<string, readonly string[]>> = {
   "Stone Rhino I2": [
     "The Master Rules books (1998 and Revised) weigh the Clan laser anti-missile system at 1.5 tons and 2 slots, where the current rules give 1 ton and 1 slot: the parts come to 100.5 tons, and the system finds no slot in a sheet already full. Our corrections follow the current rules.",
   ],
-  "Akuma Y": [NOT_IN("claws")],
 };
 
 /** The year a design's page was published, by its first capture in the archive; 1998 (the site's first captures) for a design whose page is not found. */

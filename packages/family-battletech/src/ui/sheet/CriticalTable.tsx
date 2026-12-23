@@ -3,6 +3,7 @@
 // more lines and pushes the slots under it down; a column that then runs past the frame is drawn a little smaller. When the
 // middle column leaves the damage transfer diagram too little room, the diagram moves under another column: to the right first,
 // nearer the diagrams, then to the left.
+import { HULL_GROUP_MARKS } from "../../data/narrow-hull";
 import { criticalBoxes, EMPTY_SLOT, lamCriticalBoxes, SHEET_COLUMNS } from "../../data/sheet";
 import type { SheetOwn } from "../../data/sheet";
 import { bodyOf, locationName } from "../../rules/mech";
@@ -72,7 +73,7 @@ function Location({ code, layout, labels, fixed, x, y, width, marks }: { code: L
           <g key={group}>
             {groups > 1 && (
               <text x={x + 24} y={top + groupHeight(rows) / 2 + 4} fontSize={28} fontWeight={700} textAnchor="middle" fill={INK} {...(marks ? { "data-group-mark": "" } : {})}>
-                {marks?.[group] ?? `${String(group * 3 + 1)}-${String(group * 3 + 3)}`}
+                {marks?.[group] ?? HULL_GROUP_MARKS[groups]?.[group] ?? `${String(group * 3 + 1)}-${String(group * 3 + 3)}`}
               </text>
             )}
             {rows.map((row, index) => {

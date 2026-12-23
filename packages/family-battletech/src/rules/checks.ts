@@ -30,7 +30,7 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { apocryphalAt, buildsUnitType, fanMadeOpen, lendsStarLeague, levelThreeFor, levelThreeRules, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { apocryphalAt, buildsUnitType, customLends, fanMadeOpen, lendsStarLeague, levelThreeFor, levelThreeRules, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { REAR_ARMOR_OWN_MAXIMUM, alternativeRule, alternativeRulesUsed, ruleCite } from "../data/alternative-rules";
 import { ALL_EDITIONS, ARTEMIS_ON_ELRM, editionName, RETIRED_ERA_IDS } from "../data/editions";
@@ -40,7 +40,7 @@ import { DEFAULT_LEVEL, heatSinkMixAllowed, levelAtLeast, levelItems, levelOfRec
 import type { PrototypeMark } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
-import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, rearArmorOwnMaximum, sinksEngineHolds, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, clanTooAdvanced, isRetroTech, primitiveBaseAllowed, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
+import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, customCombustion, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, rearArmorOwnMaximum, sinksEngineHolds, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, clanTooAdvanced, isRetroTech, primitiveBaseAllowed, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
 import { mechOmni } from "./omni";
 import { EXTENDABLE_TURRET_CITE, EXTENDABLE_TURRET_IDS } from "../data/extendable-turret";
@@ -676,7 +676,7 @@ function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
     }
     // An edition with its own book builds from that book's list alone, and the book keeps each base to its own equipment. An item of another game is already refused above.
     // What an older book lists and this one does not is offered at Licensed non-canon (data/apocryphal.ts), so a unit at that level may carry it.
-    if (edition && !otherGame && !rowListed(row.id, ruleset) && !listsOpen(ruleset, record.rulesLevel) && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel) && apocryphalAt(row.id, record.editionId, record.rulesLevel) === undefined) {
+    if (edition && !otherGame && !rowListed(row.id, ruleset) && !customLends(row.id, ruleset, record.rulesLevel) && !listsOpen(ruleset, record.rulesLevel) && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel) && apocryphalAt(row.id, record.editionId, record.rulesLevel) === undefined) {
       // A row the book deliberately does not list for this base names its reason (the 1998 Inner Sphere targeting computer is Clan only).
       const why = edition.unlistedWhy?.[stemOf(row.id)];
       out.push(
@@ -1026,7 +1026,7 @@ function partsCheck({ record, catalog }: CheckInput): Finding[] {
       const said = prototypeNote(`${part.name} ${what}`, record, datesText(partPrototype(part, record.techBase), spans?.[0]?.from), part.prototypeLevel);
       out.push(finding("parts", "note", said.message, { where, cite: said.cite, prototype: said.prototype }));
     }
-    if (part.industrial && industrialRulesOf(record) === undefined && primitiveRulesOf(record) === undefined) {
+    if (part.industrial && !(kind === "engine" && customCombustion(record)) && industrialRulesOf(record) === undefined && primitiveRulesOf(record) === undefined) {
       out.push(finding("parts", "error", `${part.name} ${what} is printed for IndustrialMechs; a ${mechTypeOf(record).label} may not use it.`, { where, cite }));
     }
     if (part.units !== undefined && !part.units.includes("mech")) {

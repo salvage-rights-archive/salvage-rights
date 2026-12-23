@@ -86,6 +86,7 @@ const clanArmor = (type: string, record: MechRecord): boolean => {
  * (owner, 2026-12-17): a quad file would drop its middle legs and change its structure. */
 export function mtfBlocked(record: Pick<MechRecord, "configuration" | "mounts">): string | undefined {
   if (record.configuration === "hexapod") return "MegaMek has no six-legged body, so a hexapod cannot be downloaded for MegaMekLab.";
+  if (/narrow-hull$/.test(record.configuration)) return "MegaMek has no narrow hull, so a 'Mech with one cannot be downloaded for MegaMekLab.";
   const turrets: readonly string[] = EXTENDABLE_TURRET_IDS;
   if (record.mounts.some((m) => turrets.includes(m.equipmentId ?? ""))) return "MegaMek has no extendable turret, so a 'Mech that mounts one cannot be downloaded for MegaMekLab.";
   return undefined;

@@ -190,7 +190,7 @@ export function refitSubjectOf(record: MechRecord, catalog: Pick<Catalog, "byId"
   }
   const arms = armsOf(record);
   for (const loc of ["LA", "RA"] as const) {
-    if (arms === undefined && record.configuration !== "biped" && record.configuration !== "tripod") continue;
+    if (arms === undefined && record.configuration !== "biped" && record.configuration !== "tripod" && !/narrow-hull$/.test(record.configuration)) continue;
     if (!(loc in record.armor)) continue;
     const have = arms?.[loc] ?? { lowerArm: true, hand: true };
     if (have.lowerArm) items.push({ key: "actuator:lower-arm", name: "Lower Arm Actuator", location: loc, kind: "actuator", slots: 1, ...(omni ? { fixed: true } : {}) });

@@ -90,6 +90,24 @@ export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
     text: "Ammunition for Inner Sphere LRM launchers. The missiles have a hard nose and no warhead, and weigh twice as much: a ton has half the shots. Each does 1 point of damage. They are so fast that attacks get -1 to hit, and an Anti-Missile System cannot stop them.",
     ours: "The figures and the rules are Lancehead's, in our words, and so is the price of 90,000 C-bills a ton. The year, 3067, is ours, and so is the Battle Value, that of a ton of the launcher's standard rounds. The app does not apply the bonus to hit: do that at the table.",
   },
+  {
+    letter: "",
+    title: "Claws and combustion engines",
+    text: "At the Custom levels, Fan-made and Unlimited, a BattleMech of any edition may mount Claws, and under the current rules it may run on an internal combustion engine. The two may be used together. With that engine it has no free heat sinks, and it carries a tenth of its energy weapons' weight in power amplifiers, as an IndustrialMech does.",
+    ours: "All of it. The Besshi by Ice Hellion needs it: no edition has both the claw and the engine. Under Master Rules, Revised the engine is Maximum Tech's, and the claw has the weight, damage and Battle Value factor of Tactical Operations.",
+  },
+  {
+    letter: "",
+    title: "Narrow Hull",
+    text: "A body for a two-legged 'Mech, chosen in the 'Mech editor under Configuration. Each side torso loses its last 3 critical slots and has 9. The center torso gains them and has 18. Shots from the front or the rear, by the way the torso faces, get +1 to hit. The 'Mech costs 20% more. For a critical hit in the center torso the first die picks the group of six slots: 1-2, 3-4 or 5-6.",
+    ours: "The rule is Coalition's, in our words. The year is ours: 2612, when the Marauder came out, which the article names as an example. So is the Battle Value: the hull counts as 1 more in the Target Movement Modifier. A side torso takes the usual two dice, and a roll past the ninth slot is made again. The Alpha Strike card does not count the hull.",
+  },
+  {
+    letter: "",
+    title: "Narrow Hull, second generation",
+    text: "As the Narrow Hull, but each side torso has only 6 critical slots and the center torso has 24. Shots from the front or the rear get +2 to hit, and shots from a side get -1. The 'Mech costs 40% more.",
+    ours: "The rule is Coalition's, in our words. The article leaves the critical roll in the center torso to the players: we let the first die pick the group of six slots, 1 to 4, and roll a 5 or 6 again. The year is ours: 3053, when the Bushwacker came out, which the article names as an example. The Battle Value counts the hull as 1 in the Target Movement Modifier, since what it gains from the front and the rear it partly loses from the sides.",
+  },
 ];
 
 /** The items' Battle Value and that of a ton of their ammunition, under the old system and the new alike. The rotaries' are worked back from the Battle Values printed for the designs that carry them. */

@@ -264,6 +264,12 @@ export const listsOpen = (ruleset: Ruleset, level: RulesLevel | undefined): bool
 export const fanMadeOpen = (rowLevel: RulesLevel | undefined, ruleset: Ruleset, level: RulesLevel | undefined): boolean =>
   rowLevel === "fan-made" && level !== undefined && ruleset.levels.includes("fan-made") && rank(readLevel(level, ruleset)) >= rank("fan-made");
 
+/** Items the Custom levels (Fan-made and up) lend to a unit of any Classic edition, though its book does not list them (owner, 2026-12-23): the claw. */
+const CUSTOM_ITEMS: ReadonlySet<string> = new Set(["claws-is", "claws-clan"]);
+/** Whether the unit is at a Custom level, where our own allowances hold. */
+export const customLevel = (ruleset: Ruleset, level: RulesLevel | undefined): boolean => ruleset.game === "classic" && fanMadeOpen("fan-made", ruleset, level);
+export const customLends = (id: string, ruleset: Ruleset, level: RulesLevel | undefined): boolean => CUSTOM_ITEMS.has(id) && customLevel(ruleset, level);
+
 /** Whether a row tagged with `games` (absent: Classic only) is on the game's list. */
 export const listed = (games: readonly GameId[] | undefined, ruleset: Ruleset): boolean => (games ?? DEFAULT_GAMES).includes(ruleset.game);
 
@@ -286,7 +292,7 @@ export const rowOffered = (row: { id: string; onlyEditions?: readonly string[]; 
   const ruleset = rulesetOf(editionId);
   // What an older edition listed and this one dropped is offered at Licensed non-canon (plan 1998, task 5), cited to the older book: the row's own `onlyEditions` names that older edition, so the apocryphal offer stands before it.
   if (apocryphalAt(row.id, editionId, level) !== undefined) return true;
-  return (rowListed(row.id, ruleset) || listsOpen(ruleset, level) || fanMadeOpen(row.rulesLevel, ruleset, level)) && onlyEditionsAllow(row.onlyEditions, editionId);
+  return (rowListed(row.id, ruleset) || customLends(row.id, ruleset, level) || listsOpen(ruleset, level) || fanMadeOpen(row.rulesLevel, ruleset, level)) && onlyEditionsAllow(row.onlyEditions, editionId);
 };
 
 /** Whether a Clan 'Mech takes Star League Inner Sphere technology as its own: yes, unless the edition's book keeps each base to its own equipment (Master Rules, Revised p. 115). */

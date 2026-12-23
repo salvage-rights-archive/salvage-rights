@@ -2,6 +2,7 @@
 // in data/bv1.ts. It shares nothing with Battle Value 2 (rules/bv.ts) but the record it reads, the result's shape and the neutral helpers of
 // rules/walk.ts. Nothing here throws: an item the tables print no figure for is left out of the total and listed in `unvalued`, and
 // `complete` says so. Where the book's text is ambiguous the reading taken is noted at the line as "our reading of p. N".
+import { narrowHullOf } from "../data/narrow-hull";
 import {
   ARTEMIS,
   ARTEMIS_AMMO,
@@ -189,7 +190,8 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const fastest = Math.max(runMP, masc ? walk * ENHANCED_MOVEMENT.mascRunFactor - runPenalty : 0, superRun - runPenalty, tsm ? Math.ceil((walk + ENHANCED_MOVEMENT.tsmWalkBonus) * 1.5) - runPenalty : 0);
   const targetModifier = Math.max(movementModifier(fastest), jumpMP > 0 ? movementModifier(jumpMP) + TARGET_MOVEMENT.jumpBonus : 0);
   const hidden = hasThree(L3.nullSignature.ids); // the null-signature system adds 0.5 to the factor (p. 92)
-  const factor = (DEFENSIVE_MOVEMENT_FACTOR.factors[Math.min(targetModifier, DEFENSIVE_MOVEMENT_FACTOR.factors.length - 1)] ?? 1) + (hidden ? L3.nullSignature.factor : 0) + (levelThree && record.levelThree?.armless === true ? L3.armless.factor : 0);
+  const hull = (narrowHullOf(record.configuration)?.bvModifier ?? 0) / 10; // a fan-made Narrow Hull (data/narrow-hull.ts): 0.1 for each point it is harder to hit
+  const factor = hull + (DEFENSIVE_MOVEMENT_FACTOR.factors[Math.min(targetModifier, DEFENSIVE_MOVEMENT_FACTOR.factors.length - 1)] ?? 1) + (hidden ? L3.nullSignature.factor : 0) + (levelThree && record.levelThree?.armless === true ? L3.armless.factor : 0);
   // The most heat movement can make in a turn: running, or jumping (p. 21). An extra-extralight engine runs at 6 and doubles a jump's heat, at least 6 (p. 58); improved jump jets halve a jump's heat, a point for every 2 hexes or
   // part of 2, at least 3 (p. 81), counted as standard jets are otherwise (p. 92). With both, the improved jets' figure is doubled (our reading of pp. 58 and 81, which do not say how the two meet).
   const hot = levelThree && L3.movementHeat.hotEngines.includes(chassis.engine.type);

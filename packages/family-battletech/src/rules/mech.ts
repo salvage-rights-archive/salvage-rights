@@ -31,7 +31,7 @@ import type { ArmorType, ConfigurationRow, IndustrialRules, MechType, MechTypeRo
 import { REAR_ARMOR_OWN_MAXIMUM, ruleInForce } from "../data/alternative-rules";
 import type { EditionRules } from "../data/master-rules";
 import { stemOf } from "./munitions";
-import { levelThreeFor, rulesetOf } from "../data/rulesets";
+import { customLevel, levelThreeFor, rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import type { OmniLinkCore } from "./omni-core";
 
@@ -433,9 +433,15 @@ export function structureSlotsOf(record: Pick<MechRecord, "tons" | "chassis">): 
   return superheavyOf(record) ? (own(SUPERHEAVY.structure.slots, record.chassis.structure) ?? slotsFor(record, type.slots)) : type.slots;
 }
 
+/** Whether a BattleMech runs on the TechManual's internal combustion engine, which our Custom levels allow (owner, 2026-12-23): it is built as an
+ * IndustrialMech with that engine is, with no free heat sinks and with power amplifiers for its energy weapons (TechManual pp. 71 and 74). */
+export const customCombustion = (record: Pick<MechRecord, "unitType" | "chassis"> & { editionId?: string; rulesLevel?: RulesLevel }): boolean =>
+  record.chassis.engine.type === "ice" && industrialRulesOf(record) === undefined && primitiveRulesOf(record) === undefined && customLevel(rulesetOf(record.editionId), record.rulesLevel);
+
 /** Heat sinks that cost no tonnage: ten with a fusion engine, and for an IndustrialMech what its engine type gives (TechManual p.71). */
 export function freeHeatSinks(record: Pick<MechRecord, "unitType" | "chassis">): number {
   if (own(ENGINE_TYPES.types, record.chassis.engine.type)?.iceMech === true) return 0; // an internal combustion 'Mech adds all its heat sinks (Maximum Tech p. 64)
+  if (customCombustion(record)) return 0;
   if (own(HEAT_SINKS.types, record.chassis.heatSinks.type)?.notInEngine) return 0; // a prototype double cannot sit in an engine (IO:AE p.65)
   const free = (primitiveRulesOf(record) ?? industrialRulesOf(record))?.freeHeatSinks;
   return free === undefined ? HEAT_SINK_RULES.freeWithEngine : (own(free, record.chassis.engine.type) ?? HEAT_SINK_RULES.freeWithEngine);
@@ -832,7 +838,7 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
     if (facts?.energy) energyTons += facts.tons;
   }
   // An IndustrialMech with an internal combustion or fuel cell engine carries power amplifiers for its energy weapons (TechManual p.74).
-  const amplifier = industrialRulesOf(record)?.powerAmplifier;
+  const amplifier = industrialRulesOf(record)?.powerAmplifier ?? (customCombustion(record) ? { engines: ["ice"], share: 0.1 } : undefined);
   if (amplifier?.engines.includes(chassis.engine.type) && energyTons > 0) {
     lines.push({ label: "Power amplifiers", tons: ceilHalf(energyTons * amplifier.share) });
   }

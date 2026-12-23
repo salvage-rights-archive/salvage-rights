@@ -44,7 +44,7 @@ export function powerPackBar(record: MechRecord): string | null {
   if (record.omni !== undefined || type.id === "omnimech") return "An OmniMech already swaps its pods, so its engine is fixed.";
   if (type.id !== "mech") return `Only a BattleMech may have one, not ${/^[AEIOU]/.test(type.label) ? "an" : "a"} ${type.label}.`;
   if (record.frankenmech !== undefined) return "A FrankenMech may not have one.";
-  if (!["biped", "quad", "tripod"].includes(record.configuration)) return "A 'Mech that changes shape may not have one.";
+  if (!["biped", "quad", "tripod", "narrow-hull", "extreme-narrow-hull"].includes(record.configuration)) return "A 'Mech that changes shape may not have one.";
   if (record.tons > 100) return "A superheavy 'Mech may not have one.";
   return null;
 }

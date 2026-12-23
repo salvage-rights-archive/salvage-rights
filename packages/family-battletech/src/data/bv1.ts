@@ -155,6 +155,8 @@ export const PHYSICAL = {
   rows: {
     hatchet: { factor: 1.5, tonsPerPoint: 5, bonus: 0, damagePage: 40 },
     sword: { factor: 1.725, tonsPerPoint: 10, bonus: 1, damagePage: 147 },
+    // The claw, which only our Custom levels lend to this book: 1 for every 7 tons, times the factor Tactical Operations: AUE gives it (pp. 100 and 195).
+    claws: { factor: 1.275, tonsPerPoint: 7, bonus: 0, damagePage: 0 },
   } as Record<string, { factor: number; tonsPerPoint: number; bonus: number; damagePage: number }>,
 };
 /** Artillery weapons, which the C3 share leaves out and which carry the two Arrow IV rules. */

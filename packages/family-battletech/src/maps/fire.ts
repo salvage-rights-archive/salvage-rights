@@ -34,6 +34,7 @@ import {
   minimumRangeModifier,
   targetMovementModifier,
 } from "../data/tw-attack-modifiers";
+import { narrowHullOf } from "../data/narrow-hull";
 import { arcLabel, attackDirection, vehicleAttackDirection, weaponCovers } from "./arcs";
 import { armModifier, hitsOn, locationGone, mountLost } from "./critical";
 import { armourLeft, groupings, isOut, strike } from "./damage";
@@ -380,6 +381,11 @@ export function toHitTerms(
   else if (turretOnly) terms.push({ label: "partial cover, only the raised turret seen", value: TW_TERRAIN_MODIFIER.partialCover, page: 0, cite: `${TURRET_CITE}, rule E` });
   if (target.prone === true) terms.push({ label: range <= 1 ? "prone target, adjacent" : "prone target", value: range <= 1 ? -2 : 1, page: 117 });
   if (isImmobile(target)) terms.push({ label: "immobile target", value: TW_TARGET_STATE.immobile, page: 117 });
+  // A fan-made Narrow Hull: harder to hit from the front and the rear (data/narrow-hull.ts).
+  const hull = narrowHullOf(target.hull);
+  const arc = hull === undefined ? undefined : attackDirection(target, shooter);
+  const slim = hull === undefined ? 0 : arc === "front" || arc === "rear" ? hull.frontRear : hull.side;
+  if (slim !== 0 && arc !== undefined) terms.push({ label: `narrow hull, ${arcLabel(arc)}`, value: slim, page: 0, cite: "Narrow Hulls, Solaris7" });
   const heat = heatModifier(shooter.heat ?? 0);
   if (heat !== 0) terms.push({ label: `heat ${String(shooter.heat ?? 0)}`, value: heat, page: 118 });
   // Damage to the shooter: a sensor hit (+2, p. 128), arm actuators for an arm weapon (pp. 127-128), a vehicle's crew and sensors (pp. 195-198).

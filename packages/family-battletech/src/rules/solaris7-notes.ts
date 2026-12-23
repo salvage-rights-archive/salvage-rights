@@ -78,10 +78,12 @@ export interface Solaris7Designed {
   readonly over?: number;
   readonly kept?: readonly string[];
 }
+/** The kept fault of a design that gives every heat sink a slot, though its engine could hold some: the start of the check's message. */
+const MORE_SINKS = /^\d+ heat sinks are placed and the engine can hold/;
 const listed = (parts: readonly string[]): string => (parts.length < 2 ? parts.join("") : `${parts.slice(0, -1).join(", ")} and ${parts.at(-1) ?? ""}`);
 /** What our "as designed" house rule allows this design, in the player's words; "" for a design that does not need it. */
 export function solaris7Kept({ over = 0, kept = [] }: Solaris7Designed): string {
-  const names = kept.map((name) => (name.includes("heat sinks are placed") ? "heat sinks with no slots left" : (KEPT_WORDS[name] ?? name))).filter((text) => text !== "");
+  const names = kept.map((name) => (MORE_SINKS.test(name) ? "all its heat sinks in slots, where the engine could hold some" : name.includes("heat sinks are placed") ? "heat sinks with no slots left" : (KEPT_WORDS[name] ?? name))).filter((text) => text !== "");
   const parts = [...(over > 0 ? [`it weighs ${String(over)} ${over === 1 ? "ton" : "tons"} more than its tonnage`] : []), ...(names.length > 0 ? [`it has ${listed(names)}`] : [])];
   return parts.length === 0 ? "" : `Our "as designed" house rule keeps what its book does not allow: ${parts.join(", and ")}.`;
 }
