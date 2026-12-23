@@ -13,3 +13,4 @@ export * from "./table-server";
 export * from "./community";
 export * from "./digests";
 export * from "./digest-status";
+export * from "./pages";

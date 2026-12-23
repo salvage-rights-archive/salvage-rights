@@ -8,6 +8,7 @@ import { startupProblems } from "./startup";
 import "./styles/tokens.scss";
 import "./styles/shell.scss";
 import "./styles/landing.scss";
+import "./styles/pages.scss";
 import { editionId, families } from "virtual:families";
 
 // public/404.html leaves the address the visitor asked for here before sending them to the base path.
