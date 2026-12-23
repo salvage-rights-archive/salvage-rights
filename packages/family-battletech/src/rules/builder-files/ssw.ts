@@ -1,134 +1,27 @@
 // Solaris Skunk Werks' 'Mech file (.ssw): XML that names each item and the first slot it takes. The slots it fills are our equipment table's, since the file does
 // not say how many there are, and the engine, gyro, cockpit and actuators have their usual places. An OmniMech's file holds the base and every configuration.
 // Worked out from the 3,358 record sheet files of the program's own data set, whose Battle Values and tonnages it was checked against.
-import { QUIRKS } from "../../data/quirks";
 import type { Catalog, EquipmentRow } from "../catalog";
-import { megamekRow } from "../megamek/names";
 import type { MechRecord, Mount } from "../mech";
 import { emptySlots, fixed, tell } from "./mech";
 import type { BuilderLocation, BuilderMech, Cell, Slots, Tech } from "./mech";
+import { child, childrenOf, numberOf, ours, parseXml, plainText, quirksOf, rowFinder, said, spelled, techOf, words } from "./skunkworks";
+import type { Spelled } from "./skunkworks";
 
 const LOCATIONS: BuilderLocation[] = ["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL"];
 /** A quad's legs go by the arms' and legs' codes in the slots here. */
 const QUAD_LEGS: Record<string, BuilderLocation> = { FLL: "LA", FRL: "RA", RLL: "LL", RRL: "RL" };
 const place = (text: string | null | undefined): BuilderLocation | undefined => LOCATIONS.find((l) => l === (text ?? "").trim()) ?? QUAD_LEGS[(text ?? "").trim()];
 
-const child = (of: Element | undefined, name: string): Element | undefined => (of ? [...of.children].find((c) => c.tagName.toLowerCase() === name) : undefined);
-const childrenOf = (of: Element | undefined, name: string): Element[] => (of ? [...of.children].filter((c) => c.tagName.toLowerCase() === name) : []);
-const words = (of: Element | undefined, name: string): string => (child(of, name)?.textContent ?? "").trim();
-const numberOf = (text: string | null | undefined): number => {
-  const n = Number(text);
-  return Number.isFinite(n) ? n : 0;
-};
-const said = (of: Element | undefined, name: string): boolean => of?.getAttribute(name)?.toUpperCase() === "TRUE";
-const techOf = (of: Element | undefined, name = "techbase"): Tech | undefined => (of?.getAttribute(name) === "1" ? "clan" : of?.getAttribute(name) === "0" ? "inner-sphere" : undefined);
-
-/** The program's names that are not ours, as patterns on the name without its marks. */
-const NAMES: [RegExp, string][] = [
-  // Missile launchers are written "LRM-10" there and "LRM 10" in our tables.
-  [/\b(LRM|SRM|MRM|LRT|SRT|MML|ATM|Streak|Thunderbolt)-(\d+)/g, "$1 $2"],
-  [/^AC\//, "Autocannon/"],
-  [/^i(ATM|LRM|SRM)\b/, "Improved $1"],
-  [/^E(LRM)\b/, "Extended $1"],
-  [/^N(LRM)\b/, "Enhanced $1"],
-  [/^HVAC\//, "Hyper-Velocity AC/"],
-  [/^iNarc(?: Launcher)?/, "Improved Narc Launcher"],
-  [/^iGauss Rifle/, "Improved Gauss Rifle"],
-  [/^Hyper Assault/, "Hyper-Assault"],
-  [/^ER (Small|Medium|Large) Pulse Laser$/, "ER Pulse Laser, $1"],
-  [/^Heavy (Small|Medium|Large) Laser$/, "Heavy $1 Laser"],
-  [/^(Small|Medium|Large) Variable Speed Pulse Laser$/, "Variable Speed Laser, $1"],
-  [/^(Small|Medium|Large) R-e Laser$/, "$1 Re-Engineered Laser"],
-  [/^(Small|Medium|Large) Chemical Laser$/, "Chemical Laser, $1"],
-  [/^TSEMP ?OS$/, "TSEMP One-Shot"],
-  [/^TSEMP$/, "TSEMP Cannon"],
-  [/^BattleMech Taser/, "Taser (BattleMech)"],
-  [/^'?Mech Mortar[ -](\d)/, "'Mech Mortar/$1"],
-  [/^Enhanced ER PPC$/, "Enhanced PPC"],
-  // "Prototype" alone is the Primitive kind, "CP" a Clan prototype and "PP" the rocket launchers'.
-  [/^Prototype (Autocannon\/\d+|AC\/\d+|PPC)$/, "Primitive Prototype $1"],
-  [/^Primitive Prototype AC\//, "Primitive Prototype Autocannon/"],
-  [/^Ultra AC\/(\d+) CP$/, "Prototype Ultra Autocannon/$1"],
-  [/^(.+) (?:CP|PP)$/, "Prototype $1"],
-  [/^C3 Boosted Computer \((Master|Slave)\)$/, "C3 Boosted $1"],
-  [/^C3 Remote Launcher$/, "C3 Remote Sensor Launcher"],
-  [/^MW Aquatic/, "MechWarrior Aquatic"],
-  [/^Bridgelayer, (\w+)$/, "Bridgelayer ($1)"],
-  [/^Fluid Suction System, Light$/, "Light Fluid Suction System"],
-  [/^Extra Double Heat Sink \(Freezers\)$/, "Double Heat Sink (Recovered Prototype)"],
-];
-const ours = (name: string): string => NAMES.reduce((text, [from, to]) => text.replace(from, to), name);
-
-interface Spelled {
-  /** Our names to try, in order. */
-  names: string[];
-  /** The tech base the file names. */
-  tech?: Tech;
-  rear: boolean;
-  turret: boolean;
-  insulated: boolean;
-  ammo: boolean;
-}
-
-/** "(R) (IS) @ MML-7 (LRM)" as our tables spell it. */
-function spelled(raw: string): Spelled {
-  let name = raw.trim();
-  const has = (mark: string): boolean => {
-    const found = name.startsWith(`(${mark})`);
-    if (found) name = name.slice(mark.length + 2).trim();
-    return found;
-  };
-  const rear = has("R");
-  const turret = has("T");
-  const tech: Tech | undefined = has("IS") ? "inner-sphere" : has("CL") ? "clan" : undefined;
-  const ammo = name.startsWith("@");
-  const insulated = / \(Insulated\)$/.test(name);
-  name = name.replace(/^@\s*/, "").replace(/ \(Insulated\)$/, "");
-  const marks = { ...(tech ? { tech } : {}), rear, turret, insulated, ammo };
-  if (!ammo) return { names: [ours(name)], ...marks };
-  const kind = /\s*\(([^)]*)\)\s*$/.exec(name);
-  const what = kind?.[1] ?? "";
-  const weapon = ours(kind ? name.slice(0, kind.index) : name);
-  // An ATM's other missiles go by MegaMek's words, which the importer reads as the launcher's ammunition of that kind.
-  const special = /^ATM (\d+)$/.exec(weapon);
-  if (special && /^(?:ER|HE)$/.test(what)) return { names: [`Ammo ATM-${special[1] ?? ""} ${what}`, `${weapon} Ammo`], ...marks };
-  const load = /\bLRM\b/.test(what) ? " LRM" : /\bSRM\b/.test(what) ? " SRM" : /^(?:Cluster|Explosive)$/.test(what) ? ` ${what}` : "";
-  const exact = [`${weapon} (${what}) Ammo`, ...(what === "1/2" ? [`${weapon} Ammo (Half Ton)`] : [])];
-  return { names: [...(kind ? exact : []), `${weapon}${load} Ammo`, `${weapon} Ammo`], ...marks };
-}
-
-const quirkIds = new Map(QUIRKS.filter((q) => q.scope === "unit").map((q) => [q.name.toLowerCase().replace(/[^a-z0-9]/g, ""), q.id]));
-/** A quirk's id by the name the program gives it. */
-function quirksOf(name: string, clan: boolean): string[] {
-  const plain = name.toLowerCase().replace(/[^a-z0-9]/g, "");
-  if (plain === "battlefists") return ["battle_fists_la", "battle_fists_ra"];
-  if (plain === "commandbattlemech") return ["command_mech"];
-  if (plain === "rugged") return ["rugged_1"];
-  if (plain === "ubiquitous") return [clan ? "ubiquitous_clan" : "ubiquitous_is"];
-  if (plain === "badreputation") return [clan ? "bad_rep_clan" : "bad_rep_is"];
-  const id = quirkIds.get(plain);
-  return id === undefined ? [] : [id];
-}
-
 /** The configurations of an OmniMech's file, by name; empty for any other 'Mech. */
 export const sswLoadouts = (text: string): string[] => {
-  const root = parse(text);
+  const root = parseXml(text, "mech");
   return said(root, "omnimech") ? childrenOf(root, "loadout").map((l) => l.getAttribute("name") ?? "") : [];
 };
 
-function parse(text: string): Element {
-  // Some of the program's files hold an "&" it did not escape, and a few lost the start of the picture's attribute.
-  const sound = text.replace(/&(?!(?:#\d+|#x[0-9a-f]+|\w+);)/gi, "&amp;").replace(/\bsswimage(?!\s*=)[^"<>]*"/, "");
-  const root = new DOMParser().parseFromString(sound, "text/xml").documentElement as Element | null;
-  if (root?.tagName.toLowerCase() !== "mech") throw new RangeError("no mech element");
-  return root;
-}
-
-const plainText = (text: string): string => text.replace(/:(?:br|tab):/g, " ").trim();
-
 /** The 'Mech a file holds: an OmniMech's configuration by its place in the file, or its base alone with "base". */
 export function readSsw(text: string, catalog: Catalog, which: number | "base" = 0): BuilderMech {
-  const root = parse(text);
+  const root = parseXml(text, "mech");
   const omni = said(root, "omnimech");
   const base = child(root, "baseloadout");
   const chosen = omni && which !== "base" ? childrenOf(root, "loadout")[which] : undefined;
@@ -285,14 +178,7 @@ export function readSsw(text: string, catalog: Catalog, which: number | "base" =
       const s = spelled(words(equipment, "name").split(" + ")[0] ?? "");
       if (!s.ammo && s.tech) weaponTech.set((s.names[0] ?? "").replace(/ Rifle$/, ""), s.tech);
     }
-  const row = (names: string[], tech: Tech): EquipmentRow | undefined => {
-    for (const t of [tech, tech === "clan" ? "inner-sphere" : "clan"] as const)
-      for (const name of names) {
-        const found = megamekRow(`${t === "clan" ? "CL" : "IS"} ${name}`, t, catalog, year > 0 ? year : null);
-        if (found) return found;
-      }
-    return undefined;
-  };
+  const row = rowFinder(catalog, year);
   /** The design so far, for the slots of an item that takes more on a heavier 'Mech or with more weapons (rules/formulas.ts). */
   const stand: MechRecord = {
     schema: 1,

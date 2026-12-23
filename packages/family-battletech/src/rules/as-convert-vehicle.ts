@@ -554,8 +554,9 @@ export function convertVehicleSpecials(record: VehicleRecord, catalog: Catalog, 
   }
 
   for (const e of fanGearSpecials(count)) add(make(e.code, e.values), e.because, e.cite);
+  if (count(["vacuum-sealing-is", "vacuum-sealing-clan"]) > 0) add(make("SEAL"), "environmental sealing", INDUSTRIAL_ENV.cite);
   // As for a sealed IndustrialMech: with an engine that needs no air it works in a vacuum.
-  if (count(["vehicle-environmental-sealing-is"]) > 0 && INDUSTRIAL_ENV.soaEngines.includes(record.engine.type)) add(make("SOA"), "sealing and a fusion, fission or fuel cell engine", INDUSTRIAL_ENV.soa);
+  if (count(["vehicle-environmental-sealing-is", "vacuum-sealing-is", "vacuum-sealing-clan"]) > 0 && INDUSTRIAL_ENV.soaEngines.includes(record.engine.type)) add(make("SOA"), "sealing and a fusion, fission or fuel cell engine", INDUSTRIAL_ENV.soa);
 
   // ---- Armor, engine, size, Omni ----
   const armorType = record.armor.type;

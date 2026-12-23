@@ -473,7 +473,7 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
     } else if (stem === "mash-core-unit") {
       list?.push(`${megamekName(row)}${marks}:SIZE:${decimal(1 + theaters)}`);
       theaters = 0;
-    } else if (stem === "environmental-sealing") {
+    } else if (stem === "environmental-sealing" || stem === "vacuum-sealing") {
       // MegaMek's vehicle item is the chassis modification; its "Environmental Sealing" is another item.
       list?.push(`Environmental Sealed Chassis${marks}`);
     } else list?.push(`${machineGunArrayName(m, record.mounts) ?? megamekName(row)}${marks}${row.amount && m.amount !== undefined ? `:SIZE:${decimal(m.amount)}` : ""}`);

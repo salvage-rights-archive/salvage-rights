@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
     kind: "patched",
+    title: "Vehicles: sealing, dune buggies, and what a supercharger is worth",
+    text: "The vehicle editor has two chassis modifications it lacked: Environmental (Vacuum) Sealing and the Dune Buggy. A supercharger or a VTOL jet booster now shows the speed it gives, and the vehicle's Battle Value counts it, as Tactical Operations: Advanced Units and Equipment has it. The same goes for a PPC with a capacitor, Artemis V and the MRM Apollo on a vehicle. Arrow IV and other artillery cluster rounds now have a Battle Value on every unit.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "news",
+    title: "Solaris Armor Werks files open too",
+    text: "The vehicle file import on the Classic BattleTech home page now reads the files of Solaris Armor Werks (.saw), the vehicle half of Solaris Skunk Werks. An OmniVehicle comes in as one entry with its base and every configuration. We checked the reader on 952 of the program's own files, 1,045 designs, and all of them open.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "patched",
     title: "XXL engines and Battle Value",
     text: "A 'Mech with an XXL engine makes 6 heat running, and twice the usual heat jumping. Our Battle Value counted the heat of a normal engine, so many of these 'Mechs came out too high. They now count the engine's own heat, as Tactical Operations: Advanced Units and Equipment has it.",
   },

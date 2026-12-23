@@ -356,7 +356,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armament", value: "2 medium lasers, 1 LRM-10, 1 TAG; a small shield on each arm in 'Mech mode" },
         { label: "Ammunition", value: "3 tons LRM-10 (36 shots), with CASE in both side torsos" },
         { label: "Armour", value: "11 tons standard (176 points)" },
-        { label: "Battle Value", value: "VTOL 1,223; 'Mech 1,335" },
+        { label: "Battle Value", value: "VTOL 1,350; 'Mech 1,335" },
         { label: "Cost", value: "23,166,080 C-bills" },
         { label: "Manufacturer", value: "Halloran Rotorcraft, Skye" },
       ],

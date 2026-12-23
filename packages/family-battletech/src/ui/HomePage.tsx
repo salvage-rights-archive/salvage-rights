@@ -25,7 +25,7 @@ import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition,
 import { DEFAULT_LEVEL } from "../rules/levels";
 import { fromBlk } from "../rules/vehicle/blk";
 import { vehicleChassisImportLacks, vehicleImportLacks } from "../rules/vehicle/copy";
-import { importVehicleOmniSingle } from "../rules/vehicle/mordel";
+import { importVehicleOmniSet, importVehicleOmniSingle } from "../rules/vehicle/mordel";
 import { importOmniSet, importOmniSingle } from "../rules/mordel";
 import type { Lack } from "../rules/copy-edition";
 import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
@@ -736,13 +736,13 @@ function ClassicHome({ type }: { type: ClassicType }) {
     else if (/\.pdf$/i.test(chosen.name)) message = wrongFileMessage("pdf", "mtf");
     else {
       try {
-        // An old builder's file is told by its first bytes; it holds a 'Mech and goes the way of a 'Mech file, a vehicle (.hmv) and goes the way of a vehicle file, or an aerospace unit (.hma) or ProtoMech (.hml), each with its own way.
+        // An old builder's file is told by its first bytes; it holds a 'Mech and goes the way of a 'Mech file, a vehicle (.hmv, .saw) and goes the way of a vehicle file, or an aerospace unit (.hma) or ProtoMech (.hml), each with its own way.
         const bytes = new Uint8Array(await chosen.arrayBuffer());
         const builder = builderKind(bytes);
         const text = builder ? "" : await chosen.text();
-        const kind = builder === "hmv" ? "blk" : builder ? "mtf" : fileKind(text, chosen.name);
+        const kind = builder === "hmv" || builder === "saw" ? "blk" : builder ? "mtf" : fileKind(text, chosen.name);
         // A file of another kind than this page's is not imported, silently or otherwise: the page says what it holds and offers to switch to that kind.
-        const holds = builder ? (builder === "hma" ? "aero" : builder === "hmv" ? "vehicle" : builder === "hml" ? "protomech" : builder === "hmb" ? undefined : "mech") : kind === "mtf" || kind === "blk" ? fileUnitType(text, kind) : undefined;
+        const holds = builder ? (builder === "hma" ? "aero" : builder === "hmv" || builder === "saw" ? "vehicle" : builder === "hml" ? "protomech" : builder === "hmb" ? undefined : "mech") : kind === "mtf" || kind === "blk" ? fileUnitType(text, kind) : undefined;
         const otherKind = holds !== undefined && holds !== type ? holds : undefined;
         const opened = otherKind !== undefined ? undefined : builder === "hma" ? openHmaFile(bytes, edition) : builder === "hml" ? openHmlFile(bytes, edition) : kind === "blk" && !builder ? openBlkFile(text, edition) : undefined;
         if (otherKind !== undefined) {
@@ -777,8 +777,10 @@ function ClassicHome({ type }: { type: ClassicType }) {
                   return false;
                 },
               );
-            if (result.fixedIds !== undefined || (old?.ok && old.omni)) {
-              const omni = importVehicleOmniSingle(result.record, catalog, newId, "A vehicle file holds one configuration.", result.fixedIds);
+            const set = old?.ok ? old.set : undefined;
+            if (set !== undefined || result.fixedIds !== undefined || (old?.ok && old.omni)) {
+              // A Solaris Armor Werks file holds the base and every configuration.
+              const omni = set !== undefined ? importVehicleOmniSet(set.base, set.variants, catalog, newId) : importVehicleOmniSingle(result.record, catalog, newId, "A vehicle file holds one configuration.", result.fixedIds);
               const chassis = fitToEdition(omni.chassis);
               if (await saved(() => vehicles.saveChassis(chassis)))
                 void navigate(vehicleEditorHref(chassis.id), { state: { notes: [...placed, ...levelNote(chassis.rulesLevel, chassis.editionId), ...lackNotes(chassis.editionId, vehicleChassisImportLacks(chassis, catalog)), ...omni.notes, ...result.notes] } });
@@ -1466,7 +1468,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
           <p className="bt-hint">{`mordel.net serves no ${here.lower}; import a MegaMekLab file below.`}</p>
         )}
         <div className="bt-field">
-          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf), or an old builder's" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)${type === "vehicle" ? ", or a Heavy Metal Vehicle file (.hmv)" : type === "aero" ? ", or a Heavy Metal Aero file (.hma)" : type === "protomech" ? ", or a Heavy Metal Lite file (.hml)" : ""}`}</label>
+          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf), or an old builder's" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)${type === "vehicle" ? ", or an old builder's (.hmv, .saw)" : type === "aero" ? ", or a Heavy Metal Aero file (.hma)" : type === "protomech" ? ", or a Heavy Metal Lite file (.hml)" : ""}`}</label>
           <input
             id="bt-mordel-file"
             type="file"
@@ -1479,7 +1481,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
           <p id="bt-mordel-file-hint" className="bt-hint">
             {type === "mech"
               ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), .bmi, .bmc or .mek. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration a .ssw file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
-              : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the .hmv file of the old Heavy Metal Vehicle builder" : type === "aero" ? ", or the .hma file of the old Heavy Metal Aero builder" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
+              : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the file of an old vehicle builder: Heavy Metal Vehicle (.hmv) or Solaris Armor Werks (.saw)" : type === "aero" ? ", or the .hma file of the old Heavy Metal Aero builder" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
           </p>
         </div>
         {type === "mech" && (

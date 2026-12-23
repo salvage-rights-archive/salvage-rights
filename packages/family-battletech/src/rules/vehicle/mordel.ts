@@ -21,7 +21,7 @@ import { vehicleLowestLevel } from "./copy";
 import { vehicleCost } from "./cost";
 import { vehicleOmni } from "./omni";
 import type { VehicleChassis, VehicleConfiguration } from "./omni";
-import { NO_ENGINE, TURRET_ITEMS, armorLocations, armorTonsFor, baseRating, engineRating, levelThreeOf, newVehicleRecord, vehicleRulesOf } from "./vehicle";
+import { NO_ENGINE, TURRET_ITEMS, armorLocations, armorTonsFor, baseRating, engineRating, levelThreeOf, newVehicleRecord, vehicleItemId, vehicleRulesOf } from "./vehicle";
 import type { VehicleMount, VehicleRecord } from "./vehicle";
 
 export type VehicleMordelImport = { ok: true; record: VehicleRecord; notes: string[]; fixedIds?: string[] } | { ok: false; message: string };
@@ -252,7 +252,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, _now: s
         note(`Mordel calls ${name} ${tech === "clan" ? "Clan" : "Inner Sphere"}, and the books print it for ${other === "clan" ? "Clan" : "Inner Sphere"} technology only; it was read as that.`);
       }
     }
-    let row: EquipmentRow | undefined = looked.row;
+    let row: EquipmentRow | undefined = looked.row && (catalog.byId(vehicleItemId(looked.row.id)) ?? looked.row);
     if (!row) note(looked.why ?? `${name} is not in our equipment table.`);
     const fixedFlag = entry["fixed"];
     // An ammunition bin: so many shots of the row's ton, added to the bin of that row in that place.

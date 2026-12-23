@@ -5,7 +5,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BLK, CRAWLER, STRIDER, TANK_BLK } from "../rules/mordel-files.fixtures";
-import { hmvFile, mekFile, SSW_OMNI, sswFile } from "../rules/builder-files/fixtures";
+import { hmvFile, mekFile, SAW_OMNI, sawFile, SSW_OMNI, sswFile } from "../rules/builder-files/fixtures";
 import { openVehicleStorage } from "./vehicle/storage";
 import EditorPage from "./EditorPage";
 import HomePage from "./HomePage";
@@ -92,6 +92,16 @@ describe("Importing a Mordel file on the Classic home", () => {
     expect(where.textContent).toBe(`/battletech/classic/vehicle-editor?id=${saved[0]?.id ?? ""}`);
     expect(saved[0]?.record).toMatchObject({ tons: 40, motive: "tracked", name: { chassis: "Test Crawler", model: "TC-1" } });
     expect(screen.getByTestId("notes").textContent).toContain("We read this from a file of Heavy Metal Vehicle.");
+  });
+
+  it("saves an OmniVehicle's .saw file as one chassis with every configuration", async () => {
+    const user = userEvent.setup();
+    renderClassic("?type=vehicle");
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([sawFile(SAW_OMNI)], "Crawler.saw"));
+    const where = await screen.findByTestId("where");
+    const chassis = await (await openVehicleStorage()).getChassis(where.textContent.split("id=")[1] ?? "");
+    expect(chassis?.configurations.map((c) => c.code)).toEqual(["Prime", "A"]);
+    expect(screen.getByTestId("notes").textContent).toContain("We read this from a file of Solaris Armor Werks.");
   });
 
   it("opens an OmniVehicle's .hmv file as a chassis, and says which items are fixed is a guess", async () => {

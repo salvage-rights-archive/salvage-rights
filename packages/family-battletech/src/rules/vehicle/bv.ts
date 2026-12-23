@@ -2,7 +2,7 @@
 // Type Modifiers, Defensive Factors and Speed Factor tables (printed pp. 315-316) and the item values in data/bv.ts, which the 'Mech method
 // shares. Nothing here throws: an item the book prints no BV for is left out of the total and listed in `unvalued`, and `complete` says so.
 import { VEHICULAR_STEALTH } from "../../data/chassis";
-import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, BV_RULE_ITEMS, LAUNCHER_MUNITIONS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS, UNFIXED, UNLISTED_IS_ZERO } from "../../data/bv";
+import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, BV_RULE_ITEMS, CAPACITOR, LAUNCHER_MUNITIONS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS, UNFIXED, UNLISTED_IS_ZERO } from "../../data/bv";
 import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, VEHICLE_CHASSIS_BV, motiveOf } from "../../data/vehicle";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../../data/control-systems";
@@ -15,7 +15,7 @@ import type { PilotSkills } from "../bv";
 import { isModularArmor, modularPoints } from "../advanced-armor";
 import type { Catalog } from "../catalog";
 import { own, roundHalfUp, stemOf, tidy } from "../walk";
-import { assignedArmor, flankMP, itemFacts, rowOf, structurePoints } from "./vehicle";
+import { assignedArmor, itemFacts, playMovement, rowOf, structurePoints } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 import { armorLocations } from "./vehicle";
 
@@ -43,17 +43,24 @@ export interface VehicleBvResult {
   derivedItems?: string[];
 }
 
+type Moving = Pick<VehicleRecord, "cruise" | "motive"> & Partial<Pick<VehicleRecord, "editionId" | "rulesLevel" | "mounts">> & { armor?: { type: string } };
+/** The most hexes the vehicle moves: its Flank MP, or the boosted speed of a supercharger or VTOL jet booster, which the Defensive and Speed Factors both use (TO:AUE p. 194). */
+export const fastestMP = (record: Omit<Moving, "motive">): number => {
+  const move = playMovement(record);
+  return Math.max(move.flank, move.boosted?.flank ?? 0);
+};
+
 /** Target Movement Modifier for the hexes moved at flank (Total Warfare p. 117), and 1 more for a VTOL or WiGE (Total Warfare pp. 55 and 117; TechManual p. 316 note). A vehicle with
  * vehicular stealth armor uses the modifiers of a 'Mech with stealth armor (TO:AUE p. 192), which add the stealth armor's long-range modifier of 2; modular armor does not take it
  * off, since stealth is counted as if it worked at full effect (same page). */
-export function targetModifier(record: Pick<VehicleRecord, "cruise" | "motive"> & { armor?: { type: string } }): number {
-  const hexes = flankMP(record);
+export function targetModifier(record: Moving): number {
+  const hexes = fastestMP(record);
   const band = TARGET_MODIFIER.bands.find(([most]) => hexes <= most)?.[1] ?? 0;
   const stealth = record.armor?.type === VEHICULAR_STEALTH.id ? BV_METHOD.stealthTargetModifier : 0;
   return band + (AIRBORNE_MOTIVES.includes(record.motive as never) ? TARGET_MODIFIER.jumpBonus : 0) + stealth;
 }
 /** Defensive Factor: 1 + the modifier over 10 (the table's rows run 1.0 to 1.8, then 1 + modifier / 10). */
-export const defensiveFactor = (record: Pick<VehicleRecord, "cruise" | "motive"> & { armor?: { type: string } }): number => 1 + targetModifier(record) / 10;
+export const defensiveFactor = (record: Moving): number => 1 + targetModifier(record) / 10;
 
 export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotSkills = { gunnery: 4, piloting: 5 }): VehicleBvResult {
   const lines: VehicleBvLine[] = [];
@@ -71,7 +78,9 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
   // Offensive: each weapon's unmodified BV, by firing place.
   const weapons: { id: string; location: string; bv: number; direct: boolean }[] = [];
   const ammoBins: { weapon: string; bv: number }[] = [];
-  const artemis: Record<string, number> = {};
+  /** The guidance systems of each place, by what each multiplies its launcher by, and the PPC capacitors of each place. */
+  const guidance: { location: string; id: string; factor: number }[] = [];
+  const capacitors: string[] = [];
   let targetingComputer = false;
   let otherEquipment = 0;
   let retroStreak = 0;
@@ -125,8 +134,13 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
     if (own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(row.id)) !== undefined) continue; // no value of its own: it multiplies the total, below
     // Cargo space has no Battle Value either: the book's Hephaestus example (BV v4.1 p. 308, `VEHICLE_BV2_NO_BV`) counts none for the 4 tons its base keeps.
     if (VEHICLE_BV2_NO_BV.stems.includes(stemOf(row.id))) continue;
-    if (ARTEMIS_IDS[row.id] !== undefined) {
-      artemis[m.location] = (artemis[m.location] ?? 0) + 1;
+    const guides = own(ARTEMIS_IDS, row.id);
+    if (guides !== undefined) {
+      guidance.push({ location: m.location, id: row.id, factor: guides });
+      continue;
+    }
+    if (CAPACITOR.ids.includes(row.id)) {
+      capacitors.push(m.location);
       continue;
     }
     if (TARGETING_COMPUTER_IDS.includes(row.id)) {
@@ -147,15 +161,22 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
     else if (row.kind === "weapon") weapons.push({ id: row.id, location: m.location, bv, direct: row.directFire === true });
     else otherEquipment += bv;
   }
-  // Artemis IV on the launchers of the same place, one system to a launcher (+20 percent of the launcher, not its ammunition).
-  for (const [location, count] of Object.entries(artemis)) {
-    let left = count;
-    for (const w of weapons) {
-      if (left > 0 && w.location === location && /^(lrm|srm|mml)-\d+-(is|clan)$/.test(w.id)) {
-        w.bv *= VEHICLE_BV.artemis;
-        left -= 1;
-      }
-    }
+  // A PPC and its capacitor are worth the table's figure for the pair (TO:AUE p. 194), one capacitor to a PPC of the same place.
+  const charged = new Set<object>();
+  for (const location of capacitors) {
+    const host = weapons.find((w) => w.location === location && !charged.has(w) && own(CAPACITOR.bv, w.id) !== undefined);
+    if (host === undefined) continue;
+    charged.add(host);
+    host.bv = own(CAPACITOR.bv, host.id) ?? host.bv;
+  }
+  // Artemis IV and V on the missile launchers of the same place, Apollo on the MRM racks, one system to a launcher: a share more of the launcher, not of its ammunition.
+  const guided = new Set<object>();
+  for (const { location, id, factor: gain } of guidance) {
+    const fits = id.startsWith("mrm-") ? /^mrm-\d+-/ : /^(lrm|srm|mml|lrt|srt)-\d+-(is|clan)$/;
+    const host = weapons.find((w) => w.location === location && !guided.has(w) && fits.test(w.id));
+    if (host === undefined) continue;
+    guided.add(host);
+    host.bv *= gain;
   }
   if (targetingComputer) for (const w of weapons) if (w.direct) w.bv *= VEHICLE_BV.targetingComputer;
   // An older edition's targeting system (Maximum Tech, Revised p. 91): its share applies to the direct-fire weapons it links.
@@ -205,11 +226,11 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
     { label: "Structure points", value: structure * VEHICLE_BV.structureFactor * structureModifier, note: `${String(structure)} x ${String(VEHICLE_BV.structureFactor)}${structureModifier === 1 ? "" : ` x ${String(structureModifier)} (Blue Shield)`}` },
     { label: "Defensive equipment", value: defensiveEquipment + defensiveAmmoCounted },
     { label: "Unit type modifier", value: typeModifier },
-    { label: "Defensive factor", value: tidy(factor), note: `flank ${String(flankMP(record))} MP` },
+    { label: "Defensive factor", value: tidy(factor), note: `${fastestMP(record) > playMovement(record).flank ? "boosted " : ""}flank ${String(fastestMP(record))} MP` },
     { label: "Defensive Battle Rating", value: tidy(defensive) },
   );
   const weaponRating = weaponBv + ammoBv + otherEquipment + record.tons / VEHICLE_BV.tonsDivisor;
-  const speed = speedFactor(flankMP(record));
+  const speed = speedFactor(fastestMP(record));
   const offensive = weaponRating * speed;
   lines.push(
     { label: "Weapons, ammunition and equipment", value: tidy(weaponBv + ammoBv + otherEquipment) },

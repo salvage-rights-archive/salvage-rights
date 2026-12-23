@@ -1,13 +1,12 @@
 // Reading the files of the old 'Mech builders, the ones the old Solaris7 armories offer for download: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), a builder
 // that wrote .bmi and .bmc, one that wrote .mek, and Solaris Skunk Werks (.ssw). The kind is told by the file's first bytes, not by its name. A file becomes the
 // text of a MegaMek unit file and goes through that importer (rules/mordel-files.ts), so its equipment matching, notes and rules level are the same.
-// Heavy Metal Vehicle (.hmv) holds a combat vehicle, which has an entry of its own here.
+// Heavy Metal Vehicle (.hmv) and Solaris Armor Werks (.saw) hold a combat vehicle, which has an entry of its own here.
 import type { Catalog } from "../catalog";
 import { weights } from "../mech";
 import type { MechRecord } from "../mech";
 import { fromMtf } from "../mordel-files";
 import type { MtfImport } from "../mordel-files";
-import type { VehicleMordelImport } from "../vehicle/mordel";
 import { readBmi } from "./bmi";
 import { readDbm } from "./dbm";
 import { readHmp } from "./hmp";
@@ -15,14 +14,16 @@ import { fromHmv, readHmv } from "./hmv";
 import { builderMtf } from "./mech";
 import type { BuilderMech } from "./mech";
 import { MEK_BYTES, readMek } from "./mek";
+import { fromSaw } from "./saw";
+import type { SawImport } from "./saw";
 import { readSsw, sswLoadouts } from "./ssw";
 
-export type BuilderKind = "hmp" | "dbm" | "bmi" | "mek" | "ssw" | "hmv" | "hma" | "hmb" | "hml";
+export type BuilderKind = "hmp" | "dbm" | "bmi" | "mek" | "ssw" | "saw" | "hmv" | "hma" | "hmb" | "hml";
 /** For the file picker. */
 export const AERO_BUILDER_EXTENSIONS = [".hma"];
 export const PROTO_BUILDER_EXTENSIONS = [".hml"];
 export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".bmi", ".bmc", ".mek", ".ssw"];
-export const VEHICLE_BUILDER_EXTENSIONS = [".hmv"];
+export const VEHICLE_BUILDER_EXTENSIONS = [".hmv", ".saw"];
 
 /** Heavy Metal Lite's ProtoMechs start with the same words as Heavy Metal Vehicle's files, but then have the tons (a few) and the name's length where those have the kind of motion and zeros. */
 function isLite(data: Uint8Array): boolean {
@@ -42,6 +43,7 @@ export function builderKind(data: Uint8Array): BuilderKind | undefined {
   if (head.startsWith("BM") && data.length === MEK_BYTES) return "mek";
   if (data[0] === 7 && data[1] === 9) return "bmi";
   if (/<mech\s[^>]*\bomnimech=/i.test(head)) return "ssw";
+  if (/<combatvehicle\s/i.test(head)) return "saw";
   return undefined;
 }
 
@@ -51,7 +53,7 @@ const UNKNOWN_NOTE = /^(?:Unknown item \d+(?:, )?)+ (?:is|are) not in our equipm
 const MORDEL_NOTE = /^We read this from a file downloaded from mordel\.net/;
 
 /** The design a file holds, before it becomes a record. Throws on a damaged file. */
-export function readBuilder(kind: Exclude<BuilderKind, "hmv" | "hma" | "hmb" | "hml">, data: Uint8Array, catalog: Catalog): BuilderMech {
+export function readBuilder(kind: Exclude<BuilderKind, "saw" | "hmv" | "hma" | "hmb" | "hml">, data: Uint8Array, catalog: Catalog): BuilderMech {
   switch (kind) {
     case "hmp":
       return readHmp(data);
@@ -89,10 +91,17 @@ function pointTooMany(record: MechRecord, catalog: Catalog): boolean {
   return center !== undefined && over(record) && !over({ ...record, armor: { ...record.armor, CT: { ...center, front: center.front - 1 } } });
 }
 
-/** A vehicle builder's file as a record, unsaved, with notes for the player; `omni` marks an OmniVehicle. Undefined when the file is not one. */
-export function fromVehicleBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string): (VehicleMordelImport & { omni?: boolean }) | undefined {
-  if (builderKind(data) !== "hmv") return undefined;
+/** A vehicle builder's file as a record, unsaved, with notes for the player; `omni` marks an OmniVehicle's one configuration, and `set` is its base and every
+ * configuration where the file holds them, for `importVehicleOmniSet` (rules/vehicle/mordel.ts). Undefined when the file is not one. */
+export function fromVehicleBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string): (SawImport & { omni?: boolean }) | undefined {
+  const kind = builderKind(data);
+  if (kind !== "hmv" && kind !== "saw") return undefined;
   try {
+    if (kind === "saw") {
+      const made = fromSaw(new TextDecoder("utf-8").decode(data), catalog, editionId, now, newId);
+      if (!made.ok) return { ok: false, message: DAMAGED };
+      return { ...made, notes: ["We read this from a file of Solaris Armor Werks. The file does not name its designer.", ...made.notes] };
+    }
     const file = readHmv(data);
     if (!(file.tons > 0) || file.tons > 1000 || file.cruise > 40) return { ok: false, message: DAMAGED };
     const result = fromHmv(file, catalog, editionId, now, newId);
@@ -103,8 +112,9 @@ export function fromVehicleBuilderFile(data: Uint8Array, catalog: Catalog, editi
   }
 }
 
-/** What the player is told of the builders' files that hold no 'Mech. An .hmv file has its own reader above, and an .hma file ./hma.ts and an .hml file ./hml.ts, which the imports of those kinds call. */
+/** What the player is told of the builders' files that hold no 'Mech. An .hmv or .saw file has its own reader above, and an .hma file ./hma.ts and an .hml file ./hml.ts, which the imports of those kinds call. */
 const NO_MECH = {
+  saw: "This is a Solaris Armor Werks file (.saw). It holds a combat vehicle, not a 'Mech. Nothing was imported.",
   hmv: "This is a Heavy Metal Vehicle file (.hmv). It holds a combat vehicle, not a 'Mech. Nothing was imported.",
   hma: "This is a Heavy Metal Aero file (.hma). It holds an aerospace unit, not a 'Mech. Nothing was imported.",
   hmb: "This is a Heavy Metal Battle Armor file (.hmb). We have seen only one, too few to work out how the program wrote them, so we cannot read it yet. Nothing was imported.",
@@ -136,7 +146,7 @@ function sswOmni(text: string, count: number, catalog: Catalog, editionId: strin
 export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string): BuilderImport | undefined {
   const kind = builderKind(data);
   if (!kind) return undefined;
-  if (kind === "hmv" || kind === "hma" || kind === "hmb" || kind === "hml") return { ok: false, message: NO_MECH[kind] };
+  if (kind === "saw" || kind === "hmv" || kind === "hma" || kind === "hmb" || kind === "hml") return { ok: false, message: NO_MECH[kind] };
   let mech: BuilderMech;
   try {
     if (kind === "ssw") {

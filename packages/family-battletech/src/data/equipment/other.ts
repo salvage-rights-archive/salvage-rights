@@ -1412,7 +1412,8 @@ export const OTHER: EquipmentGroup[] = [
   {
     // Combat vehicle chassis modifications (TO:AUE printed p. 219 construction data, p. 218 play table, rules pp. 114-115): no slot ("0*"), type PE, B/B-B-B,
     // 2470 for both tech bases, Advanced. The flotation hull weighs nothing and multiplies the vehicle's final cost by 1.25 (data/vehicle.ts VEHICLE_CHASSIS_COST);
-    // limited amphibious weighs the vehicle's tonnage over 25 and fully amphibious over 10, each up to the half ton, at 10,000 a ton. Which motive types may
+    // limited amphibious weighs the vehicle's tonnage over 25 and fully amphibious over 10, each up to the half ton, at 10,000 a ton. The dune buggy weighs nothing and
+    // costs 10 x tonnage x tonnage; the sealing weighs a tenth, up to the half ton, and multiplies the final cost by 1.25 as the flotation hull does. Which motive types may
     // carry each is the vehicle check's (rules/vehicle/checks.ts).
     defaults: { kind: "other", cite: { book: TO, page: 219 }, playCite: { book: TO, page: 218 }, checked: "page", slots: 0, type: "PE", availability: [{ from: 2470 }], rulesLevel: "advanced", units: ["vehicle"] },
     items: [
@@ -1422,6 +1423,10 @@ export const OTHER: EquipmentGroup[] = [
       { id: "limited-amphibious-clan", name: "Limited Amphibious", techBase: "clan", tons: "limited-amphibious-tons" },
       { id: "fully-amphibious-is", name: "Fully Amphibious", techBase: "inner-sphere", tons: "tenth-tons" },
       { id: "fully-amphibious-clan", name: "Fully Amphibious", techBase: "clan", tons: "tenth-tons" },
+      { id: "dune-buggy-is", name: "Dune Buggy", techBase: "inner-sphere", tons: 0 },
+      { id: "dune-buggy-clan", name: "Dune Buggy", techBase: "clan", tons: 0 },
+      { id: "vacuum-sealing-is", name: "Environmental (Vacuum) Sealing", aliases: ["Enviro (Vacuum) Sealing"], techBase: "inner-sphere", tons: "tenth-tons" },
+      { id: "vacuum-sealing-clan", name: "Environmental (Vacuum) Sealing", aliases: ["Enviro (Vacuum) Sealing"], techBase: "clan", tons: "tenth-tons" },
     ],
   },
   {

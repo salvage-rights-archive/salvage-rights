@@ -10,7 +10,7 @@ import { LASER_INSULATOR_IDS } from "../../data/bv";
 import { DEFAULT_EDITION } from "../../data/editions";
 import type { EditionVehicleLevelThree, EditionVehicleRules } from "../../data/master-rules";
 import { atLevelThree, rulesetOf } from "../../data/rulesets";
-import { LARGE_VEHICLE_ENGINE, SUPER_HEAVY, VEHICLE_ARMOR, VEHICLE_ENGINES, VEHICLE_RULES, motiveOf } from "../../data/vehicle";
+import { LARGE_VEHICLE_ENGINE, SUPER_HEAVY, VEHICLE_ARMOR, VEHICLE_ENGINES, VEHICLE_MOVEMENT, VEHICLE_RULES, motiveOf } from "../../data/vehicle";
 import type { MotiveId, MotiveRow, VehicleEngineRow } from "../../data/vehicle";
 import { ammoFamily, groupOf } from "../catalog";
 import type { Catalog, EquipmentRow } from "../catalog";
@@ -218,8 +218,11 @@ function part<T>(v: unknown, known: readonly (keyof T & string)[], fill: (o: Rec
 }
 
 const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "amount", "munition", "pod", "quirks"] as const;
+/** A combat vehicle's environmental sealing is a chassis modification of its own (TO:AUE p. 115), not the IndustrialMech's item, which other tools and our older records name for it. */
+export const vehicleItemId = (id: string): string => id.replace(/^environmental-sealing-(?=is$|clan$)/, "vacuum-sealing-");
+
 function mountOf(v: Record<string, unknown>, index: number): VehicleMount {
-  const mount: VehicleMount = { ...unknownKeys(v, MOUNT_KEYS), id: str(v.id, `mount-${String(index + 1)}`), equipmentId: isString(v.equipmentId) ? v.equipmentId : null, name: str(v.name, ""), location: str(v.location, "body") };
+  const mount: VehicleMount = { ...unknownKeys(v, MOUNT_KEYS), id: str(v.id, `mount-${String(index + 1)}`), equipmentId: isString(v.equipmentId) ? vehicleItemId(v.equipmentId) : null, name: str(v.name, ""), location: str(v.location, "body") };
   if (isNumber(v.amount)) mount.amount = v.amount;
   if (isString(v.munition)) mount.munition = v.munition;
   if (v.pod === true) mount.pod = true;
@@ -410,17 +413,20 @@ export interface PlayMovement {
 }
 export function playMovement(record: Pick<VehicleRecord, "cruise"> & Partial<Pick<VehicleRecord, "editionId" | "rulesLevel" | "mounts">>): PlayMovement {
   const plain: PlayMovement = { cruise: record.cruise, flank: flankMP(record), notes: [] };
-  const book = record.editionId === undefined ? undefined : levelThreeOf({ editionId: record.editionId });
-  if (book === undefined || record.editionId === undefined || !atLevelThree(rulesetOf(record.editionId), record.rulesLevel)) return plain;
+  if (record.editionId === undefined) return plain;
+  const older = levelThreeOf({ editionId: record.editionId });
+  // An older book without Level Three movement rules has none; the current rules' are Tactical Operations: Advanced Units and Equipment's.
+  if (older === undefined ? vehicleRulesOf({ editionId: record.editionId }) !== undefined : !atLevelThree(rulesetOf(record.editionId), record.rulesLevel)) return plain;
+  const book = older === undefined ? { book: VEHICLE_MOVEMENT.book, movement: { cruiseCut: VEHICLE_MOVEMENT.cruiseCut, boost: VEHICLE_MOVEMENT.boost, flankLimit: undefined } } : older;
   const stems = (record.mounts ?? []).map((m) => stemOf(m.equipmentId ?? ""));
-  const cut = stems.reduce((sum, stem) => sum + (own(book.movement.cruiseCut, stem)?.mp ?? 0), 0);
+  const cut = [...new Set(stems)].reduce((sum, stem) => sum + (own(book.movement.cruiseCut, stem)?.mp ?? 0), 0);
   const cruise = Math.max(0, record.cruise - cut);
   const out: PlayMovement = { cruise, flank: flankMP({ cruise }), notes: [] };
   for (const stem of new Set(stems)) {
     const rule = own(book.movement.cruiseCut, stem);
     if (rule !== undefined) out.notes.push(`Cruising MP ${String(rule.mp)} lower, and the Flank MP with it (${book.book}, p. ${String(rule.page)}).`);
   }
-  if (stems.includes(book.movement.flankLimit.stem)) out.notes.push(`Flank speed only in deep snow or ice; elsewhere the most it moves is its Cruising MP (${book.book}, p. ${String(book.movement.flankLimit.page)}).`);
+  if (book.movement.flankLimit !== undefined && stems.includes(book.movement.flankLimit.stem)) out.notes.push(`Flank speed only in deep snow or ice; elsewhere the most it moves is its Cruising MP (${book.book}, p. ${String(book.movement.flankLimit.page)}).`);
   const boosts = stems.map((stem) => own(book.movement.boost, stem)).filter((rule): rule is { factor: number; page: number } => rule !== undefined);
   const best = boosts.reduce<{ factor: number; page: number } | undefined>((most, rule) => (most === undefined || rule.factor > most.factor ? rule : most), undefined);
   if (best !== undefined) {

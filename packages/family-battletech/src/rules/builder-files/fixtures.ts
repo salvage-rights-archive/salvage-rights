@@ -201,6 +201,40 @@ export const SSW_OMNI = SSW.replace('omnimech="FALSE"', 'omnimech="TRUE"')
   );
 export const sswFile = (text = SSW): Uint8Array<ArrayBuffer> => new TextEncoder().encode(text) as Uint8Array<ArrayBuffer>;
 
+/** One item of a .saw file. */
+export const sawItem = (name: string, type: string, where: string, tons?: number): string =>
+  `    <equipment><name manufacturer="">${name}</name><type>${type}</type><location>${where}</location>${tons === undefined ? "" : `<tons>${String(tons)}</tons>`}</equipment>`;
+/** A Solaris Armor Werks file. The Test Crawler TC-2 is a 40-ton tracked vehicle, 4/6, fusion, with 6 tons of armor, an AC/5 in its turret, an LRM 10 with Artemis IV in front, a ton of ammunition for each and 2 tons of cargo: exactly 40 tons. */
+export const SAW = `<?xml version="1.0" encoding ="UTF-8"?>
+<combatvehicle name="Test Crawler" model="TC-2" tons="40" motive="Tracked" omni="FALSE" solaris7id="0" sswimage="">
+  <motive type="Tracked" cruise="4" turret="Single Turret" />
+  <techbase manufacturer="" location="">Inner Sphere</techbase>
+  <year restricted="FALSE">3055</year>
+  <structure manufacturer="" techbase="2"><type>Standard Structure</type><mods flotation="false" limitedamph="false" fullamph="false" dunebuggy="false" enviroseal="false" trailer="false" /></structure>
+  <engine rating="160" manufacturer="" techbase="2">Fusion Engine</engine>
+  <armor manufacturer="" techbase="2"><type>Standard Armor</type><front>26</front><left>18</left><right>18</right><rear>14</rear><primaryturret>20</primaryturret><secondaryturret>0</secondaryturret><rotor>0</rotor></armor>
+  <baseloadout fcsa4="TRUE" fcsa5="FALSE" fcsapollo="FALSE" turretlimit="0.0">
+    <heatsinks number="10" techbase="2"><type>Single Heat Sink</type></heatsinks>
+${[
+  sawItem("Autocannon/5", "ballistic", "Turret"),
+  sawItem("(IS) LRM-10", "missile", "Front"),
+  sawItem("(IS) @ Autocannon/5", "ammunition", "Body"),
+  sawItem("(IS) @ LRM-10", "ammunition", "Body"),
+  sawItem("Cargo, Standard, Vehicular", "equipment", "Body", 2),
+].join("\n")}
+  </baseloadout>
+  <fluff><overview>:tab:A test of the old yards.:br:</overview></fluff>
+</combatvehicle>
+`;
+/** The same vehicle as an OmniVehicle, with the configurations Prime (a medium laser) and A (two small lasers). */
+export const SAW_OMNI = SAW.replace('omni="FALSE"', 'omni="TRUE"').replace(
+  "<fluff>",
+  `<loadout name="Prime" fcsa4="FALSE"><loadout_year>3056</loadout_year>${sawItem("(IS) Medium Laser", "energy", "Turret")}</loadout>
+  <loadout name="A" fcsa4="FALSE">${sawItem("(IS) Small Laser", "energy", "Front").repeat(2)}</loadout>
+  <fluff>`,
+);
+export const sawFile = (text = SAW): Uint8Array<ArrayBuffer> => new TextEncoder().encode(text) as Uint8Array<ArrayBuffer>;
+
 /** What a test changes in the made-up vehicle below. */
 export interface HmvParts {
   motive?: number;

@@ -175,9 +175,9 @@ describe("what MegaMekLab read differently from the file it came from", () => {
   it("what MegaMekLab read differently from the file it came from", () => {
     // writes a vehicle's environmental sealing as the chassis modification
     {
-      const record = tank({ mounts: [mount("environmental-sealing-is", "body")] });
+      const record = tank({ mounts: [mount("vacuum-sealing-is", "body")] });
       expect(block(written(record), "Body Equipment")).toEqual(["Environmental Sealed Chassis"]);
-      expect(again(record).mounts.map((m) => m.equipmentId)).toEqual(["environmental-sealing-is"]);
+      expect(again(record).mounts.map((m) => m.equipmentId)).toEqual(["vacuum-sealing-is"]);
     }
     // names two arrays in one turret each by its own size of gun
     {

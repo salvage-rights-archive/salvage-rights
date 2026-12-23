@@ -229,8 +229,15 @@ export const VEHICLE_BV2_NO_BV = { cite: { book: BV, page: 308 }, stems: ["cargo
 /** Combat vehicle chassis modifications that change the whole vehicle (TO:AUE): the flotation hull multiplies its final cost by 1.25 (Construction Data, printed
  * p. 219, "1.25xTC"); the flotation hull and limited amphibious add 0.1 to the unit type modifier and fully amphibious 0.2 (BV tables, printed p. 193). Keyed by
  * catalog id stem. */
-export const VEHICLE_CHASSIS_COST = { cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 219 }, factor: { "flotation-hull": 1.25 } as Record<string, number> };
-export const VEHICLE_CHASSIS_BV = { cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 193 }, add: { "flotation-hull": 0.1, "limited-amphibious": 0.1, "fully-amphibious": 0.2 } as Record<string, number> };
+export const VEHICLE_CHASSIS_COST = { cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 219 }, factor: { "flotation-hull": 1.25, "vacuum-sealing": 1.25 } as Record<string, number> };
+export const VEHICLE_CHASSIS_BV = { cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 193 }, add: { "flotation-hull": 0.1, "limited-amphibious": 0.1, "fully-amphibious": 0.2, "dune-buggy": 0.1, "vacuum-sealing": 0.1 } as Record<string, number> };
+/** What the equipment of Tactical Operations: Advanced Units and Equipment does to a combat vehicle's movement in play: the supercharger and the VTOL jet booster each let it flank at twice its Cruising MP, and the dune buggy
+ * modification takes 1 off the Cruising MP, the Flank MP with it. Battle Value uses the boosted speed (p. 194). */
+export const VEHICLE_MOVEMENT = {
+  book: "Tactical Operations: Advanced Units and Equipment",
+  boost: { supercharger: { factor: 2, page: 157 }, "vtol-jet-booster": { factor: 2, page: 162 } } as Record<string, { factor: number; page: number }>,
+  cruiseCut: { "dune-buggy": { mp: 1, page: 115 } } as Record<string, { mp: number; page: number }>,
+};
 
 export const VEHICLE_BV = {
   cite: { book: BV, page: 302 },

@@ -743,13 +743,13 @@ export const EQUIPMENT_COST: PriceGroup[] = [
   },
   {
     // Tactical Operations: Advanced Units and Equipment, Construction Data table (printed p. 219): the drone operating system 5,000 + (10,000 x item tonnage), the
-    // drone carrier control system and the amphibious chassis 10,000 x item tonnage, the escape pod 10,000; the flotation hull's price is the vehicle's final cost
+    // drone carrier control system and the amphibious chassis 10,000 x item tonnage, the escape pod 10,000; the dune buggy 10 x tonnage x tonnage; the flotation hull's price and the vacuum sealing's are the vehicle's final cost
     // x 1.25 (data/vehicle.ts VEHICLE_CHASSIS_COST), so the item itself is 0.
     cite: { book: TO, page: 219 },
     checked: "page",
     prices: {
       "drone-operating-system": { base: 5_000, perWeight: 10_000 }, "drone-carrier-control-system": { perWeight: 10_000 },
-      "limited-amphibious": { perWeight: 10_000 }, "fully-amphibious": { perWeight: 10_000 }, "flotation-hull": 0, "combat-vehicle-escape-pod": 10_000,
+      "limited-amphibious": { perWeight: 10_000 }, "fully-amphibious": { perWeight: 10_000 }, "flotation-hull": 0, "dune-buggy": { perUnitTonSquared: 10 }, "vacuum-sealing": 0, "combat-vehicle-escape-pod": 10_000,
     },
   },
   {

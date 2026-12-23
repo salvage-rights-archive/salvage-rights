@@ -105,6 +105,7 @@ const typeCheck: VehicleCheck = {
     const named = (stem: string) => record.mounts.filter((m) => (m.equipmentId ?? "").startsWith(`${stem}-`));
     if (!edition && named("flotation-hull").length > 0 && !["hover", "wige", "vtol"].includes(record.motive)) out.push(finding("type", "error", "A flotation hull is for hover, WiGE and VTOL vehicles.", { where: { field: "mounts" }, cite: toa(114) }));
     if (!edition && named("limited-amphibious").length + named("fully-amphibious").length > 0 && !["tracked", "wheeled"].includes(record.motive)) out.push(finding("type", "error", "The amphibious options are for tracked and wheeled vehicles.", { where: { field: "mounts" }, cite: toa(114) }));
+    if (!edition && named("dune-buggy").length > 0 && record.motive !== "wheeled") out.push(finding("type", "error", "The dune buggy modification is for wheeled vehicles.", { where: { field: "mounts" }, cite: toa(114) }));
     const hitches = named("trailer-hitch");
     if (hitches.length > 0 && !["tracked", "wheeled"].includes(record.motive)) out.push(finding("type", "error", "A trailer hitch is for tracked and wheeled vehicles.", { where: { field: "mounts" }, cite: tm(98) }));
     if (hitches.some((m) => m.location !== "f" && m.location !== "b")) out.push(finding("equipment", "error", "A trailer hitch goes in the front or the rear.", { where: { field: "mounts" }, cite: tm(98) }));
@@ -174,9 +175,9 @@ const flatbedCheck: VehicleCheck = {
     const error = (message: string) => out.push(finding("flatbed", "error", message, at));
     if (!unpowered(record)) error("A flatbed is a trailer with no engine.");
     if (record.armor.tons > 0 || assignedArmor(record) > 0) error("A flatbed may not be armored.");
-    if (record.mounts.some((m) => m.equipmentId?.startsWith("environmental-sealing"))) error("A flatbed may not have environmental sealing.");
+    if (record.mounts.some((m) => /^(environmental|vacuum)-sealing/.test(m.equipmentId ?? ""))) error("A flatbed may not have environmental sealing.");
     if (!levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "advanced")) out.push(finding("flatbed", "warning", "A flatbed needs Advanced rules.", { ...at, where: { field: "rulesLevel" } }));
-    const others = record.mounts.filter((m) => !/^(cargo-|trailer-hitch|environmental-sealing)/.test(m.equipmentId ?? "")).map((m) => m.name || "an unnamed item");
+    const others = record.mounts.filter((m) => !/^(cargo-|trailer-hitch|environmental-sealing|vacuum-sealing)/.test(m.equipmentId ?? "")).map((m) => m.name || "an unnamed item");
     if (record.turret) others.push("a turret");
     if (others.length > 0) out.push(finding("flatbed", "warning", `A flatbed is a vehicle without engines or other components; besides cargo space and the hitch this one carries ${[...new Set(others)].join(", ")}.`, at));
     out.push(finding("flatbed", "note", `A flatbed carries its cargo outside, with no bay doors needed. Its ${num(flatbedSpareTons(record, catalog))} unused tons come off the weight of the cargo or units it carries, down to nothing.`, at));

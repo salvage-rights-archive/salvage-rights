@@ -108,6 +108,8 @@ export const ALT_NAMES: Record<AltSource, AltName[]> = {
     { name: "FlotationHull", id: "flotation-hull" },
     { name: "LimitedAmphibiousChassis", id: "limited-amphibious" },
     { name: "FullyAmphibiousChassis", id: "fully-amphibious" },
+    { name: "Dune Buggy", id: "dune-buggy", bare: true },
+    { name: "Environmental Sealed Chassis", id: "vacuum-sealing", bare: true },
     { name: "DroneCarrierControlSystem", id: "drone-carrier-control-system" },
     { name: "CombatVehicleEscapePod", id: "combat-vehicle-escape-pod" },
     { name: "SmartRoboticControlSystem", id: "smart-robotic-control-system", bare: true },

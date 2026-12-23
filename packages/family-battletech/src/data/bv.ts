@@ -369,12 +369,13 @@ export const SPECIAL_MUNITIONS: Sourced & { stems: string[]; why: string } = {
     "ammo-retro-streak-srm", "ammo-shoot-and-sit-narc", "ammo-improved-magnetic-pulse-atm", "ammo-improved-inferno-atm",
     // TO:AUE pp. 164-175 and 225-227: autocannon, artillery and flamer/fluid gun munitions. The Alternative Munitions Table (p. 198) prints a modifier for caseless (1.0),
     // tracer (0.25), corrosive (2.0), inferno fuel (2.0) and Thunder/FASCAM (mine points per ton); the rest print none. Same reason as the missile munitions.
-    "ammo-caseless-ac", "ammo-flak-ac", "ammo-tracer-ac", "ammo-air-defense-arrow", "ammo-arrow-iv-cluster", "ammo-cluster-long-tom", "ammo-cluster-sniper",
-    "ammo-cluster-thumper", "ammo-flechette-artillery", "ammo-arrow-iv-illumination", "ammo-illumination-artillery", "ammo-arrow-iv-laser-inhibiting",
-    "ammo-inferno-iv", "ammo-arrow-iv-smoke", "ammo-smoke-artillery", "ammo-thunder-fascam-artillery", "ammo-thunder-active-iv", "ammo-thunder-vibrabomb-iv",
+    "ammo-caseless-ac", "ammo-flak-ac", "ammo-tracer-ac", "ammo-flechette-artillery", "ammo-illumination-artillery",
+    "ammo-inferno-iv", "ammo-smoke-artillery", "ammo-thunder-fascam-artillery", "ammo-thunder-active-iv", "ammo-thunder-vibrabomb-iv",
   ],
   why: "a special munition: its BV comes from its launcher's ammunition BV (TO:AUE p. 198), the row does not say which launcher, and the book does not say how its modifier is applied",
 };
+// An artillery munition made for one launcher (Arrow IV cluster, a Long Tom's cluster shells) and given no modifier by that table is worth a ton of the launcher's standard ammunition: its row is named in the
+// launcher's `ammo` below.
 /** The Alternative Munitions Table (TO:AUE printed p. 198): a modifier "applied to each ton of ammunition to find the additional base BV value for the ammunition". The page sits under
  * the force-building rules and says the base BV is raised "before any other modifiers"; owner ruling 2026-12-07, to match Mordel (whose author follows MegaMekLab): the extra is added
  * to the bin's own ammunition BV, so a bin is worth (1 + modifier) times its launcher's ammunition BV, inside the Offensive Battle Rating. `tag` matches the munition word a Mordel
@@ -787,7 +788,7 @@ export const WEAPON_BV: BvGroup[] = [
       ["enhanced-lrm-5-is", 52, 7], ["enhanced-lrm-10-is", 104, 13], ["enhanced-lrm-15-is", 157, 20], ["enhanced-lrm-20-is", 210, 26],
       ["extended-lrm-5-is", 67, 8], ["extended-lrm-10-is", 133, 17], ["extended-lrm-15-is", 200, 25], ["extended-lrm-20-is", 268, 34],
       ["thunderbolt-5-is", 64, 8, { ammo: ["ammo-thunderbolt-5-is", "ammo-thunderbolt-5-falcon-is"] }], ["thunderbolt-10-is", 127, 16], ["thunderbolt-15-is", 229, 29], ["thunderbolt-20-is", 305, 38],
-      ["arrow-iv-is", 240, 30, { ammo: ["ammo-arrow-iv-is", "ammo-arrow-iv-homing-is", "ammo-arrow-iv-falcon-is"] }], ["long-tom-artillery-is", 368, 46], ["sniper-artillery-is", 85, 11], ["thumper-artillery-is", 43, 5],
+      ["arrow-iv-is", 240, 30, { ammo: ["ammo-arrow-iv-is", "ammo-arrow-iv-homing-is", "ammo-arrow-iv-falcon-is", "ammo-arrow-iv-cluster-is", "ammo-arrow-iv-illumination-is", "ammo-arrow-iv-smoke-is", "ammo-arrow-iv-laser-inhibiting-is", "ammo-air-defense-arrow-is"] }], ["long-tom-artillery-is", 368, 46, { ammo: ["ammo-long-tom-artillery-is", "ammo-cluster-long-tom-is"] }], ["sniper-artillery-is", 85, 11, { ammo: ["ammo-sniper-artillery-is", "ammo-cluster-sniper-is"] }], ["thumper-artillery-is", 43, 5, { ammo: ["ammo-thumper-artillery-is", "ammo-cluster-thumper-is"] }],
     ],
   },
   {
@@ -807,7 +808,7 @@ export const WEAPON_BV: BvGroup[] = [
       ["long-tom-cannon-clan", 329, 41], ["sniper-cannon-clan", 77, 10], ["thumper-cannon-clan", 41, 5],
       ["streak-lrm-5-clan", 86, 11, { heat: "streak" }], ["streak-lrm-10-clan", 173, 22, { heat: "streak" }],
       ["streak-lrm-15-clan", 259, 32, { heat: "streak" }], ["streak-lrm-20-clan", 345, 43, { heat: "streak" }],
-      ["arrow-iv-clan", 240, 30, { ammo: ["ammo-arrow-iv-clan", "ammo-arrow-iv-homing-clan", "ammo-arrow-iv-falcon-clan"] }], ["long-tom-artillery-clan", 560, 46], ["sniper-artillery-clan", 96, 11], ["thumper-artillery-clan", 48, 5],
+      ["arrow-iv-clan", 240, 30, { ammo: ["ammo-arrow-iv-clan", "ammo-arrow-iv-homing-clan", "ammo-arrow-iv-falcon-clan", "ammo-arrow-iv-cluster-clan", "ammo-arrow-iv-illumination-clan", "ammo-arrow-iv-smoke-clan"] }], ["long-tom-artillery-clan", 560, 46, { ammo: ["ammo-long-tom-artillery-clan", "ammo-cluster-long-tom-clan"] }], ["sniper-artillery-clan", 96, 11, { ammo: ["ammo-sniper-artillery-clan", "ammo-cluster-sniper-clan"] }], ["thumper-artillery-clan", 48, 5, { ammo: ["ammo-thumper-artillery-clan", "ammo-cluster-thumper-clan"] }],
     ],
   },
   {
