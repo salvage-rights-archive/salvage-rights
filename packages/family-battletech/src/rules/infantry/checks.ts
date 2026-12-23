@@ -77,7 +77,7 @@ function checksOf(record: InfantryRecord, catalog: Catalog): InfantryFinding[] {
   const secondary = p.secondary;
   if (secondary?.infantry) {
     if (record.secondary.perSquad < 1) add("warning", "secondary-count", "A Secondary Weapon is chosen but none are assigned to a squad.", at(TM, 151), "secondary");
-    if (record.secondary.perSquad > p.secondaryLimit) add("error", "secondary-limit", `A squad of ${String(record.perSquad)} may carry ${String(p.secondaryLimit)} of ${secondary.name} (2 a squad at most, and one a crew of ${secondary.infantry.crew} allows).`, at(TM, 152), "secondary");
+    if (record.secondary.perSquad > p.secondaryLimit) add("error", "secondary-limit", `A squad of ${String(record.perSquad)} may carry ${String(p.secondaryLimit)} of ${secondary.name} (${p.beast && p.beast.size !== "Large" ? "as many as the creature carries, each with half its crew" : `2 a squad at most, and one a crew of ${secondary.infantry.crew} allows`}).`, at(TM, 152), "secondary");
     if (primary?.infantry?.mode === "Melee" && secondary.infantry.mode === "Support") add("error", "melee-support", "A platoon with a Melee primary weapon may take only a Melee or Standard Secondary Weapon.", at(TM, 152), "secondary");
     if (record.motive === "microlite") add("error", "microlite-support", "Microlite VTOL platoons carry no Support Weapons.", at(TO, 136), "secondary");
     if (record.motive === "microcopter" && record.secondary.perSquad > 1) add("error", "microcopter-support", "Micro-copter VTOL platoons carry at most 1 Support Weapon a squad.", at(TO, 136), "secondary");

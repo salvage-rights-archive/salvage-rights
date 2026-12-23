@@ -13,6 +13,8 @@ export interface Solaris7Support {
   readonly items: readonly SupportItem[];
   /** What its thread leaves out, and where we differ from it. */
   readonly remarks: readonly string[];
+  /** The rules errors its designer meant: the checks find these and no others. */
+  readonly breaks?: readonly string[];
 }
 
 export const SOLARIS7_SUPPORT: readonly Solaris7Support[] = [
@@ -62,5 +64,42 @@ export const SOLARIS7_SUPPORT: readonly Solaris7Support[] = [
     },
     items: [["large-laser-is", "t"], ["machine-gun-is", "t", 2], ["prototype-rocket-launcher-10-is", "t", 3], ["ammo-machine-gun-is", "body", 1, 0.5]],
     remarks: ["Its thread gives its two machine guns 2 tons. They weigh one ton, and with that it weighs its 50 tons."],
+  },
+  {
+    row: ["solaris7-bay-support-autobot-warden", "Autobot Warden", "", 293, "Thunder", [], 0],
+    posted: "2019-07-17",
+    url: "http://solaris7.com/thread/airships-what-could-possibly-go-wrong/",
+    build: {
+      motive: "airship", tons: 293, structure: { rating: "F", mods: [] }, cruise: 2, engine: { type: "fusion", rating: "F" }, fuelTons: 0, heatSinks: { count: 24 }, turret: false,
+      armor: { bar: 9, rating: "F", points: { f: 20, l: 20, r: 20, b: 35 } }, fireControl: "advanced",
+    },
+    items: [
+      ["scl-1-is", "f"], ["machine-gun-is", "b", 3], ["guardian-ecm-suite-is", "body"], ["drone-operating-system-is", "body"], ["compartment-infantry-is", "body", 1, 3],
+      ["drone-carrier-control-system-is", "body", 1, 5], ["ammo-machine-gun-is", "body", 1, 0.5],
+    ],
+    remarks: ["The rules keep sub-capital weapons for large ground and naval vehicles: an airship with one is the designer's idea. The post prints a Battle Value of 388; ours is 298."],
+    breaks: ["SCL/1 is not printed for Support Vehicles."],
+  },
+  {
+    row: ["solaris7-bay-support-airship-trap", "Booby Trap Airship", "", 135, "Thunder", [], 0],
+    posted: "2019-07-19",
+    url: "http://solaris7.com/thread/airships-what-could-possibly-go-wrong/",
+    build: {
+      motive: "airship", tons: 135, structure: { rating: "C", mods: [] }, cruise: 0.25, engine: { type: "solar", rating: "C" }, fuelTons: 0, turret: false,
+      armor: { bar: 2, rating: "C", points: { f: 4, l: 4, r: 3, b: 3 } }, fireControl: "none",
+    },
+    items: [["booby-trap-is", "body"], ["compartment-infantry-is", "body", 1, 60]],
+    remarks: ["The post gives it no name, and 14 points of armor with no places: both are ours."],
+  },
+  {
+    row: ["solaris7-bay-support-airship-pulse", "Pulse Laser Airship", "", 300, "Thunder", [], 0],
+    posted: "2019-07-24",
+    url: "http://solaris7.com/thread/airships-what-could-possibly-go-wrong/",
+    build: {
+      motive: "airship", tons: 300, structure: { rating: "D", mods: [] }, cruise: 2, engine: { type: "steam", rating: "D" }, fuelTons: 23, heatSinks: { count: 66 }, turret: false,
+      armor: { bar: 5, rating: "D", points: { f: 23, l: 23, r: 22, b: 22 } }, fireControl: "advanced",
+    },
+    items: [["small-pulse-laser-is", "f", 33], ["targeting-computer-is", "body"], ["cargo-standard-is", "body", 1, 30]],
+    remarks: ["The post gives it no name, and no places for its armor and lasers: those are ours, with every laser in front."],
   },
 ];

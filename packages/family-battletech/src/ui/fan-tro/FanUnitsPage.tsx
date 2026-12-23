@@ -16,6 +16,7 @@ const TYPES: readonly (readonly [type: string, heading: string])[] = [
   ["'Mech", "'Mechs"],
   ["Vehicle", "Vehicles"],
   ["Support vehicle", "Support vehicles"],
+  ["Infantry", "Infantry"],
   ["Battle armor", "Battle armor"],
   ["ProtoMech", "ProtoMechs"],
   ["Transforming unit", "Transforming units"],

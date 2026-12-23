@@ -539,7 +539,8 @@ function pseudoMount(mount: SvMount, row: EquipmentRow): Mount {
 function pseudoRecord(record: SupportVehicleRecord, row: EquipmentRow, catalog: Catalog): MechRecord {
   const mounts = record.mounts.flatMap((m) => {
     const r = rowOf(m, record, catalog);
-    return r === undefined ? [] : [pseudoMount(m, r)];
+    // One mount may be several of a weapon, and a targeting computer weighs a share of them all.
+    return r === undefined ? [] : Array.from({ length: Math.ceil(mountQty(m.equipmentId, m.qty)) }, () => pseudoMount(m, r));
   });
   return { editionId: record.editionId, tons: record.tons, configuration: "biped", mounts, chassis: { engine: { type: "standard", rating: engineTons(record) ?? 0 } }, id: row.id } as unknown as MechRecord;
 }

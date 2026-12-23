@@ -51,7 +51,7 @@ describe("the fan-made gear", () => {
   it("is offered to 'Mechs only, in both editions the designs use, with the old site's weights and slots", () => {
     const ids = SOLARIS7_MECH_GEAR.flatMap((group) => group.items.map((item) => item.id));
     for (const edition of [MR, TW]) {
-      const offered = (unit: "vehicle" | "mech") => new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => catalog.offered(edition, { techBase, year: 3070, unit, level: "fan-made" }).map((row) => row.id)));
+      const offered = (unit: "vehicle" | "mech") => new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => catalog.offered(edition, { techBase, year: 3070, unit, level: "unlimited" }).map((row) => row.id)));
       expect(ids.filter((id) => !offered("mech").has(id))).toEqual([]);
       expect(ids.filter((id) => offered("vehicle").has(id))).toEqual([]);
       const figures = (id: string) => [catalog.rowFor(id, edition)?.tons, catalog.rowFor(id, edition)?.slots];
@@ -59,7 +59,13 @@ describe("the fan-made gear", () => {
     }
   });
   it("has each item in the players' write-up", () => {
-    expect(SOLARIS7_MECH_RULES.map((rule) => rule.title)).toEqual(["As designed", "Clan Rotary AC/10", "Clan Rotary AC/20", "Thunderbolt (OS)", "Recon Pod", "Rail Gun", "Anti-Air LRM"]);
+    expect(SOLARIS7_MECH_RULES.map((rule) => rule.title)).toEqual(["As designed", "Clan Rotary AC/10", "Clan Rotary AC/20", "Thunderbolt (OS)", "Recon Pod", "Rail Gun", "Anti-Air LRM", "Inner Sphere Heavy Laser", "Railgun"]);
+  });
+  it("has Captain's two weapons, the laser worth what the Clans' own of the same damage and range is", () => {
+    const row = (id: string) => catalog.rowFor(id, "total-warfare");
+    expect([row("inner-sphere-heavy-laser-is")?.damage, row("inner-sphere-heavy-laser-is")?.range]).toEqual([row("improved-heavy-laser-large-clan")?.damage, row("improved-heavy-laser-large-clan")?.range]);
+    expect([row("captain-railgun-is")?.slots, row("captain-railgun-is")?.rulesLevel, row("ammo-captain-railgun-is")?.shotsPerTon]).toEqual([22, "unlimited", 2]);
+    expect([SOLARIS7_MECH_GEAR_BV["inner-sphere-heavy-laser-is"], SOLARIS7_MECH_GEAR_BV["captain-railgun-is"]]).toEqual([[296], [1600, 200]]);
   });
   it("has the Rail Gun and the Anti-Air LRMs of Nuts & Bolts, with the book's own Battle Values", () => {
     const row = (id: string) => catalog.rowFor(id, MR);

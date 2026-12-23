@@ -245,7 +245,8 @@ describe("The Archaeology-TRO", () => {
     await opened(Solaris7BayPage, bayHref("Thunder"));
     const entry = (title: RegExp) => screen.getByText(title, { selector: ".ft-entry__name" });
     expect(within(entry(/^6 Legged mechs/)).getByRole("img", { name: "In every game it applies to. Classic: yes. Alpha Strike: yes." }).className).toContain("ft-mark--all");
-    expect(within(entry(/^Airships/)).getByRole("img", { name: "Not in any game yet. Classic: not yet. Alpha Strike: not yet." }).className).toContain("ft-mark--none");
+    expect(within(entry(/^Airships/)).getByRole("img", { name: "In some of its games, not all. Classic: yes. Alpha Strike: not yet." }).className).toContain("ft-mark--some");
+    expect(within(entry(/^Groseisen/)).getByRole("img", { name: NONE }).className).toContain("ft-mark--none");
     expect(within(screen.getByRole("heading", { level: 1 }).parentElement!).getByRole("img", { name: SOME }).className).toContain("ft-mark--some");
     cleanup();
     show(FanTroHomePage);

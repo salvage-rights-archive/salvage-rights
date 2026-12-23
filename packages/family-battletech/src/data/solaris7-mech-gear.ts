@@ -11,11 +11,13 @@ export const ONE_SHOT_THUNDERBOLT_CITE = book("Thunderbolt (OS), as Lonely Coyot
 export const RECON_POD_CITE = book("Recon Pod, by the armory Kinnetic Impact Weapons Industries");
 export const RAIL_GUN_CITE = book("Rail Gun, from Technical Readout: Nuts & Bolts");
 export const ANTI_AIR_LRM_CITE = book("Anti-Air LRM, from Technical Readout: Nuts & Bolts");
+export const IS_HEAVY_LASER_CITE = book("Inner Sphere Heavy Laser, by Captain");
+export const CAPTAIN_RAILGUN_CITE = book("Railgun, by Captain");
 
 const TEAM = "the Salvage Rights Archive Team wrote out the rules and filled the gaps";
 
 export const SOLARIS7_MECH_GEAR_CREDIT =
-  "These rules let the players' 'Mechs of the old Solaris7 armories be played as they were designed. The items are the old site's and its members' ideas: the Clan Rotary AC/10 and AC/20 stood in the site's own weapon list, Lonely Coyote put one-shot Thunderbolts on three designs, and the armory Kinnetic Impact Weapons Industries sold the Recon Pod. The Rail Gun and the Anti-Air LRM are from the forum's book of contest designs, Technical Readout: Nuts & Bolts. The wording and everything marked \"Our part\" are ours.";
+  "These rules let the players' 'Mechs of the old Solaris7 armories be played as they were designed. The items are the old site's and its members' ideas: the Clan Rotary AC/10 and AC/20 stood in the site's own weapon list, Lonely Coyote put one-shot Thunderbolts on three designs, and the armory Kinnetic Impact Weapons Industries sold the Recon Pod. The Rail Gun and the Anti-Air LRM are from the forum's book of contest designs, Technical Readout: Nuts & Bolts. Captain posted the Inner Sphere Heavy Laser and the Railgun on the forum. The wording and everything marked \"Our part\" are ours.";
 
 export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
   {
@@ -60,6 +62,18 @@ export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
     text: "The launchers of 5, 10, 15 and 20 missiles have the weight, slots, heat, range and ammunition of the LRMs of their size. They fire only at units that use VTOL or WiGE movement and at aerospace units, with -2 to hit, and never at a target on the ground.",
     ours: "The figures and the rules are the book's, in our words. The price is ours, half as much again as an LRM of the size. So is the year, 2437. They have no Alpha Strike figures: a 'Mech that carries one gets no card.",
   },
+  {
+    letter: "",
+    title: "Inner Sphere Heavy Laser",
+    text: "9 tons, 5 slots. Heat 16, damage 16, range 5/10/15. The Word of Blake's copy of the Clans' heavy large laser. Layers of shielding take away the original's penalty to hit and some of its heat, and make it much heavier. When a critical hit strikes it, it melts down: 25 points of damage to its location, and one more critical hit there, rolled at random.",
+    ours: "The figures and the rules are Captain's, in our words. The price is ours, 267,000 C-bills, and so is the year, 3068. Its Battle Value of 296 is worked out from the Binary Laser Cannon's by damage, and is that of the Clans' Improved Heavy Large Laser, which does the same damage at the same range. The app does not roll the meltdown: do that at the table.",
+  },
+  {
+    letter: "",
+    title: "Railgun",
+    text: "30 tons, 22 slots. Heat 5, damage 50, minimum range 10, range 11/22/33, 2 shots to a ton. A critical hit makes it explode for 60 points. When it fires, a 'Mech that is not superheavy rolls Piloting to stay on its feet: at +1 for an assault 'Mech and +2 for a heavy one, twice that if it moved this turn, and a medium one falls without a roll. A superheavy 'Mech rolls only if it moved, with no penalty.",
+    ours: "The figures and the rules are Captain's, in our words, after the weapon of that name in MechWarrior 4: Mercenaries. It is far stronger than anything its size, so it is in the list at Unlimited. It may be split over two places side by side, as other weapons too big for one are. The post does not speak of light 'Mechs: they fall as medium ones do. The price is ours, a million C-bills, as are the year, 3067, and the Battle Value of 1,600, worked out from the Gauss Rifle's by damage and range. The app does not roll the explosion or the fall: do that at the table.",
+  },
 ];
 
 /** The items' Battle Value and that of a ton of their ammunition, under the old system and the new alike. The rotaries' are worked back from the Battle Values printed for the designs that carry them. */
@@ -73,13 +87,40 @@ export const SOLARIS7_MECH_GEAR_BV: Readonly<Record<string, readonly [bv: number
   "anti-air-lrm-10-is": [128, 16],
   "anti-air-lrm-15-is": [193, 24],
   "anti-air-lrm-20-is": [258, 32],
+  "inner-sphere-heavy-laser-is": [296],
+  "captain-railgun-is": [1600, 200],
 };
 
 const ROTARY_CREDIT = `The Clan Rotary AC/10 and AC/20 are from the old Solaris7 site's weapon list; ${TEAM}.`;
 
 const NB_CREDIT = (item: string) => `The ${item} is from Technical Readout: Nuts & Bolts, which collects the design contests of the Solaris7 forum; ${TEAM}.`;
 
+const CAPTAIN_CREDIT = (item: string) => `The ${item} is by Captain, from the Solaris7 forum; ${TEAM}.`;
+
 export const SOLARIS7_MECH_GEAR: EquipmentGroup[] = [
+  {
+    defaults: { kind: "weapon", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", units: ["mech", "industrialmech"], yearsInferred: true, cite: IS_HEAVY_LASER_CITE, credit: CAPTAIN_CREDIT("Inner Sphere Heavy Laser") },
+    items: [
+      {
+        id: "inner-sphere-heavy-laser-is", name: "Inner Sphere Heavy Laser", aliases: ["IS Heavy Laser"], type: "DE, X", heat: 16, damage: "16", range: [0, 5, 10, 15], directFire: true, tons: 9, slots: 5, availability: [{ from: 3068 }],
+        printedNote: "No penalty to hit. A critical hit does 25 points to its location and one more critical hit there (fan-made).",
+      },
+    ],
+  },
+  {
+    defaults: { kind: "weapon", techBase: "inner-sphere", rulesLevel: "unlimited", checked: "text", units: ["mech", "industrialmech"], yearsInferred: true, cite: CAPTAIN_RAILGUN_CITE, credit: CAPTAIN_CREDIT("Railgun") },
+    // The forum called it plain Railgun: the contest book's Rail Gun has that name in the list.
+    items: [
+      {
+        id: "captain-railgun-is", name: "Captain's Railgun", aliases: [], type: "DB, X", heat: 5, damage: "50", range: [10, 11, 22, 33], directFire: true, tons: 30, slots: 22, splittable: true, availability: [{ from: 3067 }],
+        printedNote: "Explodes for 60 points on a critical hit. A 'Mech that is not superheavy rolls Piloting to stay up when it fires (fan-made).",
+      },
+    ],
+  },
+  {
+    defaults: { kind: "ammunition", techBase: "inner-sphere", rulesLevel: "unlimited", checked: "text", tons: 1, slots: 1, units: ["mech", "industrialmech"], yearsInferred: true, cite: CAPTAIN_RAILGUN_CITE, credit: CAPTAIN_CREDIT("Railgun") },
+    items: [{ id: "ammo-captain-railgun-is", name: "Captain's Railgun Ammo", shotsPerTon: 2, availability: [{ from: 3067 }], reloadCostPerTon: 20_000 }],
+  },
   {
     defaults: { kind: "weapon", techBase: "clan", type: "DB, R/C", directFire: true, bayClass: "Autocannon", rulesLevel: "fan-made", checked: "text", units: ["mech", "industrialmech"], yearsInferred: true, cite: CLAN_ROTARY_CITE, credit: ROTARY_CREDIT },
     items: [

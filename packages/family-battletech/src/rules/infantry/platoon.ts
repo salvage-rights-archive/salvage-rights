@@ -273,7 +273,10 @@ export function platoonOf(record: InfantryRecord, catalog: Catalog): Platoon {
   // A specialty's platoon ceiling holds the whole platoon to one line of that size (the most restrictive wins).
   const lineMax = Math.min(motive?.maxPlatoon ?? 30, ...specs.flatMap((s) => (s.maxPlatoon ? [s.maxPlatoon[0]] : [])));
   const lines = splitLines(troopers, lineMax);
-  const perSquadSecondary = secondary ? Math.max(0, Math.min(record.secondary.perSquad, WEAPON_RULES.maxSecondaryPerSquad, slot - medicsPerSquad - tagPerSquad)) : 0;
+  // A Very Large or Monstrous creature carries as many Support Weapons as the Creature Size Table gives it (TO:AUE p. 106), and each takes half its crew.
+  const mounted = beast && beast.size !== "Large" && secondary?.infantry?.mode === "Support" ? CREATURE_SIZES[beast.size].supportPerCreature : undefined;
+  const secondaryMost = mounted ?? WEAPON_RULES.maxSecondaryPerSquad;
+  const perSquadSecondary = secondary ? Math.max(0, Math.min(record.secondary.perSquad, secondaryMost, Math.max(slot, secondaryMost) - medicsPerSquad - tagPerSquad)) : 0;
   const secondaryTroopers = Math.min(troopers, perSquadSecondary * record.squads);
   // A medic carries no weapon and gives no damage; a TAG trooper still fires his own weapon.
   const primaryTroopers = Math.max(0, troopers - secondaryTroopers - medics);
@@ -380,7 +383,7 @@ export function platoonOf(record: InfantryRecord, catalog: Catalog): Platoon {
     lines,
     secondaryTroopers,
     primaryTroopers,
-    secondaryLimit: secondary ? Math.min(WEAPON_RULES.maxSecondaryPerSquad, Math.floor(record.perSquad / (beast && beast.size !== "Large" && secondary.infantry?.mode === "Support" ? Math.ceil(crewNumber(secondary) / 2) : crewNumber(secondary)))) : 0,
+    secondaryLimit: secondary ? Math.min(secondaryMost, Math.floor(record.perSquad / (mounted !== undefined ? Math.ceil(crewNumber(secondary) / 2) : crewNumber(secondary)))) : 0,
     primaryDamage,
     capped,
     totalDamage,

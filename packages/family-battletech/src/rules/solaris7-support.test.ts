@@ -16,9 +16,9 @@ const open = (id: string): SupportVehicleRecord => {
 
 describe("the support vehicles of the Solaris7 forum", () => {
   it("weigh what they should, and the checks find no error in them", () => {
-    for (const { row } of SOLARIS7_SUPPORT) {
+    for (const { row, breaks = [] } of SOLARIS7_SUPPORT) {
       const record = open(row[0]);
-      expect([row[0], svTally(record, catalog).total, checkSv(record, catalog).filter((f) => f.level === "error").map((f) => f.message)]).toEqual([row[0], row[3], []]);
+      expect([row[0], svTally(record, catalog).total, checkSv(record, catalog).filter((f) => f.level === "error").map((f) => f.message)]).toEqual([row[0], row[3], breaks]);
     }
   });
   it("have the chassis, the engine, the speed and the crew their threads print", () => {
@@ -30,6 +30,14 @@ describe("the support vehicles of the Solaris7 forum", () => {
     expect([structureTons(merkava), engineTons(merkava), playFlank(merkava), crewTally(merkava, catalog).crew]).toEqual([19.5, 25.5, 5, 9]);
     const octopus = open("solaris7-bay-support-octopus");
     expect([structureTons(octopus), engineTons(octopus), playFlank(octopus), crewTally(octopus, catalog).crew]).toEqual([12.5, 17, 14, 5]);
+  });
+  it("the airships weigh as their posts print them, line by line", () => {
+    const tons = (id: string) => svTally(open(id), catalog).lines.map((line) => line.tons);
+    // chassis, engine, heat sinks, armor, fire control, the rest
+    expect(tons("solaris7-bay-support-autobot-warden")).toEqual([48.5, 9.5, 24, 4.5, 15.5, 191]);
+    expect(tons("solaris7-bay-support-airship-trap")).toEqual([39, 22, 0.5, 73.5]);
+    // with its fuel and power amplifiers; 33 lasers share one targeting computer of 9 tons
+    expect(tons("solaris7-bay-support-airship-pulse")).toEqual([75, 54, 23, 66, 3, 3.5, 3.5, 72]);
   });
   it("are no other id's", () => {
     expect(solaris7SupportOf("solaris7-vehicle-1", catalog)).toBeUndefined();

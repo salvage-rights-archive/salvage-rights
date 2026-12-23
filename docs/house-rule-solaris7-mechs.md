@@ -112,3 +112,24 @@ never at a target on the ground.
 **Ours:** the prices (300,000 C-bills for the Rail Gun, and half as much again as an LRM of the size for the
 Anti-Air LRMs) and the year, 2437, when the book's story has them. The app does not play a rail gun's shot through
 several vehicles, and the Anti-Air LRMs have no Alpha Strike figures, so a 'Mech that carries one gets no card.
+
+## Captain's Inner Sphere Heavy Laser and Railgun
+
+| | Tons | Slots | Heat | Damage | Range | Shots a ton | Battle Value | Ammunition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Inner Sphere Heavy Laser | 9 | 5 | 16 | 16 | 5/10/15 | | 296 | |
+| Railgun | 30 | 22 | 5 | 50 | 11/22/33, minimum 10 | 2 | 1,600 | 200 |
+
+The laser is the Word of Blake's copy of the Clans' heavy large laser, without its penalty to hit. When a critical
+hit strikes it, it melts down: 25 points of damage to its location and one more critical hit there.
+
+The Railgun explodes for 60 points when a critical hit strikes it. When it fires, roll Piloting to stay standing:
+
+- an assault 'Mech at +1, a heavy one at +2, and twice that if it moved this turn;
+- a medium or light 'Mech falls without a roll;
+- a superheavy 'Mech rolls only if it moved, with no penalty.
+
+It is far stronger than anything its size, so it is in the equipment list at Unlimited.
+
+**Ours:** the prices (267,000 and 1,000,000 C-bills), the years (3068 and 3067), the Battle Values, and that a light
+'Mech falls as a medium one does. The app does not roll the meltdown, the explosion or the fall: do that at the table.

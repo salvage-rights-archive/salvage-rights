@@ -28,6 +28,7 @@ import InfantryDiagram from "./InfantryDiagram";
 import ListedInfantryEditor from "./ListedInfantryEditor";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { CLASSIC_HOME, editorHref, sheetHref } from "./routes";
+import { solaris7InfantryOf } from "../../rules/solaris7-infantry";
 import { downloadInfantry, openInfantryStorage } from "./storage";
 import type { InfantryStorage } from "./storage";
 import "../aero/aero.scss";
@@ -39,7 +40,7 @@ type Loaded =
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "failed" }
-  | { state: "ready"; storage: InfantryStorage; catalog: Catalog; record: InfantryRecord };
+  | { state: "ready"; storage: InfantryStorage; catalog: Catalog; record: InfantryRecord; unsaved?: boolean };
 
 export default function InfantryEditorPage() {
   const [params] = useSearchParams();
@@ -52,7 +53,11 @@ export default function InfantryEditorPage() {
         const [storage, catalog] = await Promise.all([openInfantryStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
+        if (!entry) {
+          // A platoon of the Solaris7 forum opens unsaved; Save keeps it.
+          const design = solaris7InfantryOf(id);
+          setLoaded(design === undefined ? { state: "missing" } : { state: "ready", storage, catalog, record: design, unsaved: true });
+        }
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, record: entry.record });
       } catch {
@@ -66,7 +71,7 @@ export default function InfantryEditorPage() {
   if (loaded.state === "ready") {
     // An edition whose book lists fixed platoon types has its own, smaller editor; the construction editor is for every other edition.
     if (listedUnits(rulesetOf(loaded.record.editionId))) return <ListedInfantryEditor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
-    return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+    return <Editor key={loaded.record.id} initial={loaded.record} unsaved={loaded.unsaved} catalog={loaded.catalog} storage={loaded.storage} />;
   }
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
@@ -88,10 +93,10 @@ const money = (n: number): string => n.toLocaleString("en-US", { maximumFraction
 const shortAffiliation = (label: string): string => label.split(/,| or /)[0] ?? label;
 const weaponLabel = (row: EquipmentRow): string => `${row.name}${row.techBase === "clan" ? " (Clan)" : ""}: ${row.infantry ? `${num(row.infantry.damage)} damage, range ${String(row.infantry.baseRange)}, crew ${row.infantry.crew}` : ""}`;
 
-function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalog: Catalog; storage: InfantryStorage }) {
+function Editor({ initial, unsaved, catalog, storage }: { initial: InfantryRecord; unsaved?: boolean | undefined; catalog: Catalog; storage: InfantryStorage }) {
   const room = useEraRoom();
   const headingRef = useRef<HTMLHeadingElement>(null);
-  const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
+  const { record, dirty, neverSaved, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r), unsaved === true);
   const level = record.rulesLevel ?? DEFAULT_LEVEL;
   const [alert, setAlert] = useState("");
 
@@ -180,7 +185,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
         <div role="status">{justSaved && !dirty ? "Saved." : status}</div>
         <div role="alert" className="bt-problem">{problem || alert}</div>
       </div>
-      {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+      {dirty && <p className="bt-hint">{neverSaved ? "This platoon is not saved yet. Review it, then press Save." : "You have changes that are not saved."}</p>}
       <CopyNotes headingRef={headingRef} />
       <ListedOffer save={(r: InfantryRecord) => storage.save(r)} hrefOf={editorHref} />
 

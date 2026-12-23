@@ -5,6 +5,7 @@ import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { checkInfantry } from "../../rules/infantry/checks";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
+import { solaris7InfantryOf } from "../../rules/solaris7-infantry";
 import { STORAGE_READ_FAILED } from "../storage";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import InfantrySheet, { sheetFacts } from "./InfantrySheet";
@@ -32,7 +33,10 @@ export default function InfantrySheetPage() {
         const [storage, catalog] = await Promise.all([openInfantryStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
+        if (!entry) {
+          const design = solaris7InfantryOf(id);
+          setLoaded(design === undefined ? { state: "missing" } : { state: "ready", catalog, record: design });
+        }
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", catalog, record: entry.record });
       } catch {

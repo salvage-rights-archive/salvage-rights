@@ -8,6 +8,7 @@ import { PLEIADES_AERO } from "../../data/pleiades-aero";
 import type { PleiadesAeroSpec } from "../../data/pleiades-aero";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
+import { SOLARIS7_INFANTRY } from "../../data/solaris7-infantry";
 import { SOLARIS7_SUPPORT } from "../../data/solaris7-support";
 import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import type { Solaris7OmniRow, Solaris7UnitRow } from "../../data/solaris7-units";
@@ -17,6 +18,7 @@ import { TEAM_SAMPLES } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
 import { AERO_EDITOR, AERO_SHEET, editorHref, sheetHref } from "../aero/routes";
 import { PROTO_EDITOR, PROTO_SHEET } from "../protomech/routes";
+import { INFANTRY_EDITOR, INFANTRY_SHEET } from "../infantry/routes";
 import { SV_EDITOR, SV_SHEET } from "../support-vehicle/routes";
 import { FAN_TRO_HOME, siteHref } from "./archaeology";
 import { UNNAMED_DESIGNER, armoryAuthorHref, authorHref, isLoose, plainName } from "./solaris7-authors";
@@ -164,8 +166,8 @@ const sampsonUnit = ({ chassis, type, mass, id, name, model, by, editor, sheet, 
 
 /** A player's own 'Mech, vehicle, fighter, battle armor or ProtoMech from an armory of the old Solaris7 site (rules/solaris7-units.ts, rules/solaris7-vehicles.ts, rules/solaris7-fighters.ts, rules/solaris7-suits.ts, rules/solaris7-protos.ts). */
 export const SOLARIS7_MAKER = "Solaris7 armories";
-type Solaris7Family = "mech" | "vehicle" | "support" | "aero" | "battlearmor" | "protomech";
-const SOLARIS7_PAGES = { ...PAGES, aero: { editor: AERO_EDITOR, sheet: AERO_SHEET }, protomech: { editor: PROTO_EDITOR, sheet: PROTO_SHEET }, support: { editor: SV_EDITOR, sheet: SV_SHEET } } as const;
+type Solaris7Family = "mech" | "vehicle" | "support" | "infantry" | "aero" | "battlearmor" | "protomech";
+const SOLARIS7_PAGES = { ...PAGES, aero: { editor: AERO_EDITOR, sheet: AERO_SHEET }, protomech: { editor: PROTO_EDITOR, sheet: PROTO_SHEET }, support: { editor: SV_EDITOR, sheet: SV_SHEET }, infantry: { editor: INFANTRY_EDITOR, sheet: INFANTRY_SHEET } } as const;
 const SOLARIS7_OMNI_OF = new Map<string, Solaris7OmniRow>(SOLARIS7_OMNIS.flatMap((row) => row[2].map((id) => [id, row] as const)));
 function solaris7Unit(family: Solaris7Family, type: string, [id, chassis, model, tons, by, armories, card, kind]: Solaris7UnitRow): FanUnit {
   const name = `${chassis} ${model}`.trim();
@@ -221,6 +223,7 @@ const solaris7Units = (wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => 
   ...solaris7Family("vehicle", SOLARIS7_VEHICLES, () => "Vehicle", wanted),
   ...servedUnits("cv", wanted),
   ...solaris7Family("support", SOLARIS7_SUPPORT.map((one) => one.row), () => "Support vehicle", wanted),
+  ...solaris7Family("infantry", SOLARIS7_INFANTRY.map((one) => one.row), () => "Infantry", wanted),
   ...solaris7Family("aero", SOLARIS7_FIGHTERS, (row) => row[7] ?? "Aerospace fighter", wanted),
   ...solaris7Family("battlearmor", SOLARIS7_SUITS, () => "Battle armor", wanted),
   ...solaris7Family("protomech", SOLARIS7_PROTOS, () => "ProtoMech", wanted),
