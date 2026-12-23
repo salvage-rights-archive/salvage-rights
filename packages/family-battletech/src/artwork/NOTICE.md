@@ -7,7 +7,7 @@ prompt, and its alt text says it was generated. The list is `images.ts` in this 
 checks that no file is missing from it. If you make artwork and can let us use it legally, we would be glad to show it
 and credit you: start a thread in Discussions on the GitHub repository, or open an issue there.
 
-The game pictures below were made with DeviantArt DreamUp, except Nova Combat's and MechWarrior RPG's, which say their own tools. Each entry reads: "Made by the Salvage Rights team with an
+The game pictures below were made with DeviantArt DreamUp, except those that say their own tool. Each entry reads: "Made by the Salvage Rights team with an
 AI image tool (DeviantArt DreamUp) on or before 2026-11-25, cropped and resized." The prompt is given as DeviantArt
 saved it in the picture's file name, which cuts it off after about 100 characters; "..." marks where it stops. Two
 pairs of pictures came from the same prompt, so they share one. Each icon comes from the same original as its game
@@ -117,6 +117,51 @@ picture and shares its prompt.
   service (effective 2025-10-11) say the user keeps ownership of what they generate, and ask for no attribution.
 - Prompt: "Classic 1980s sci-fi painted book cover art, retro-futuristic military logistics and salvage depot scene..."
   (cut off here; the prompt goes on)
+
+## Fan TROs tile pictures
+
+Made by the Salvage Rights team with an AI image tool (Nano Banana 3) on 2026-12-23, and resized. The prompts are
+complete.
+
+- `fan-units.jpg`: "A row of five mismatched walking war machines of different sizes parked in a salvage yard at
+  dusk, each painted by a different owner, cinematic retro sci-fi book cover art, oil painting texture, rust orange
+  and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no
+  text, no logo, no watermark"
+- `fan-gear.jpg`: "A workshop bench covered with oversized cannon barrels, missile tubes and ammunition drums,
+  tagged and laid out for inspection, cinematic retro sci-fi book cover art, oil painting texture, rust orange and
+  verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no
+  logo, no watermark"
+- `fan-rules.jpg`: "A worn open notebook with hexagon sketches, dice and a mechanical pencil on a scratched steel
+  table, small metal robot miniature beside it, unreadable scribbles, cinematic retro sci-fi book cover art, oil
+  painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre,
+  uncluttered background, no text, no logo, no watermark"
+- `fan-scenarios.jpg`: "Commanders leaning over a glowing tabletop terrain map with small machine markers in a dark
+  field tent, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette,
+  dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark"
+- `fan-fiction.jpg`: "A pilot sitting on the foot of a giant war machine at night, reading a battered paperback by
+  lantern light, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green
+  palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no
+  watermark"
+- `fan-lore.jpg`: "A dusty archive hall with faded banners, a cracked war machine helmet in a glass case and an old
+  historian with a lamp, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris
+  green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no
+  watermark"
+- `fan-art-comics.jpg`: "An artist's drawing desk with blank comic panels and ink sketches of a giant robot, brushes
+  and a warm desk lamp, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green
+  palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no
+  watermark"
+- `fan-maps.jpg`: "A large hand-drawn terrain map of hills, rivers and ruins spread on crates, compass and brass
+  dividers on top, no lettering, cinematic retro sci-fi book cover art, oil painting texture, rust orange and
+  verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no
+  logo, no watermark"
+- `fan-sites.jpg`: "An archaeologist brushing sand off a half-buried 1990s computer terminal in a desert dig, a
+  giant robot hand rising from the sand behind, cinematic retro sci-fi book cover art, oil painting texture, rust
+  orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background,
+  no text, no logo, no watermark"
+- `solaris7-bays.jpg`: "Long underground hangar with numbered-style repair bays on both sides, a different custom
+  war machine in each, arena lights at the far end, cinematic retro sci-fi book cover art, oil painting texture,
+  rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered
+  background, no text, no logo, no watermark"
 
 ## All files
 

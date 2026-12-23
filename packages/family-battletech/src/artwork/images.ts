@@ -24,6 +24,16 @@ import campaign from "./campaign-play-salvage-crew.jpg";
 import campaignIcon from "./campaign-play-icon.jpg";
 import succession from "./succession-wars-war-room.jpg";
 import successionIcon from "./succession-wars-icon.jpg";
+import fanUnits from "./fan-units.jpg";
+import fanGear from "./fan-gear.jpg";
+import fanRules from "./fan-rules.jpg";
+import fanScenarios from "./fan-scenarios.jpg";
+import fanFiction from "./fan-fiction.jpg";
+import fanLore from "./fan-lore.jpg";
+import fanArtComics from "./fan-art-comics.jpg";
+import fanMaps from "./fan-maps.jpg";
+import fanSites from "./fan-sites.jpg";
+import solaris7Bays from "./solaris7-bays.jpg";
 
 // Every picture in this folder has one entry here, and the test beside this file checks that none is missing. The
 // Images page (About) lists the entries; the alt text and the manifest's artwork are made from them. The notice that
@@ -42,6 +52,7 @@ const dreamUp = madeWith("DeviantArt DreamUp", "on or before 2026-11-25");
 const creen = madeWith("creen.ai", "2026-11-26");
 const freegen = madeWith("freegen.app", "2026-11-26");
 const nanoBanana = madeWith("Nano Banana 2", "2026-11-24");
+const nanoBanana3 = madeWith("Nano Banana 3", "2026-12-23");
 const freebuff = madeWith("Freebuff image generator", "2026-12-15");
 
 const TILE_ICON = "Beside the game's name in the BattleTech tile on the landing page.";
@@ -317,6 +328,96 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     appears: "The Aces home page, while no Aces card and no campaign is saved.",
     prompt: "Classic 1980s sci-fi painted book cover art, retro-futuristic military logistics and salvage depot scene",
     ...START_ONLY,
+  }),
+  nanoBanana3({
+    id: "fan-units",
+    title: "Fan units picture",
+    file: "fan-units.jpg",
+    src: fanUnits,
+    alt: "Five walking war machines of different sizes and colours lined up in a salvage yard at dusk, under gantry cranes.",
+    appears: NOT_SHOWN,
+    prompt: "A row of five mismatched walking war machines of different sizes parked in a salvage yard at dusk, each painted by a different owner, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
+  }),
+  nanoBanana3({
+    id: "fan-gear",
+    title: "Fan gear picture",
+    file: "fan-gear.jpg",
+    src: fanGear,
+    alt: "Big gun barrels and clusters of missile tubes, each with a paper tag, on a riveted steel workbench in a repair shed.",
+    appears: NOT_SHOWN,
+    prompt: "A workshop bench covered with oversized cannon barrels, missile tubes and ammunition drums, tagged and laid out for inspection, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
+  }),
+  nanoBanana3({
+    id: "fan-rules",
+    title: "Fan rules picture",
+    file: "fan-rules.jpg",
+    src: fanRules,
+    alt: "An open spiral notebook of hexagon sketches on a scratched steel table, with dice, a mechanical pencil and a small metal war machine.",
+    appears: NOT_SHOWN,
+    prompt: "A worn open notebook with hexagon sketches, dice and a mechanical pencil on a scratched steel table, small metal robot miniature beside it, unreadable scribbles, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
+  }),
+  nanoBanana3({
+    id: "fan-scenarios",
+    title: "Fan scenarios picture",
+    file: "fan-scenarios.jpg",
+    src: fanScenarios,
+    alt: "Officers in a field tent leaning over a round table where a glowing map of hills shows small walking war machines.",
+    appears: NOT_SHOWN,
+    prompt: "Commanders leaning over a glowing tabletop terrain map with small machine markers in a dark field tent, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
+  }),
+  nanoBanana3({
+    id: "fan-fiction",
+    title: "Fan fiction picture",
+    file: "fan-fiction.jpg",
+    src: fanFiction,
+    alt: "A pilot sitting on the foot of a giant war machine at night, reading a paperback by the light of a lantern.",
+    appears: NOT_SHOWN,
+    prompt: "A pilot sitting on the foot of a giant war machine at night, reading a battered paperback by lantern light, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
+  }),
+  nanoBanana3({
+    id: "fan-lore",
+    title: "Fan lore picture",
+    file: "fan-lore.jpg",
+    src: fanLore,
+    alt: "An old historian holding a lantern to a cracked war machine pilot's helmet in a glass case, in a vaulted library hung with banners.",
+    appears: NOT_SHOWN,
+    prompt: "A dusty archive hall with faded banners, a cracked war machine helmet in a glass case and an old historian with a lamp, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
+  }),
+  nanoBanana3({
+    id: "fan-art-comics",
+    title: "Fan art and comics picture",
+    file: "fan-art-comics.jpg",
+    src: fanArtComics,
+    alt: "A drawing desk under a lamp, with inked comic pages of a walking war machine, brushes, ink and pinned sketches.",
+    appears: NOT_SHOWN,
+    prompt: "An artist's drawing desk with blank comic panels and ink sketches of a giant robot, brushes and a warm desk lamp, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
+  }),
+  nanoBanana3({
+    id: "fan-maps",
+    title: "Fan maps picture",
+    file: "fan-maps.jpg",
+    src: fanMaps,
+    alt: "A hand-drawn map of hills, rivers and ruins spread over crates, with a compass, brass dividers and small metal markers.",
+    appears: NOT_SHOWN,
+    prompt: "A large hand-drawn terrain map of hills, rivers and ruins spread on crates, compass and brass dividers on top, no lettering, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
+  }),
+  nanoBanana3({
+    id: "fan-sites",
+    title: "Recovered sites picture",
+    file: "fan-sites.jpg",
+    src: fanSites,
+    alt: "A digger brushing sand off a half-buried old computer in a desert, with a giant robot hand rising from the sand behind.",
+    appears: NOT_SHOWN,
+    prompt: "An archaeologist brushing sand off a half-buried 1990s computer terminal in a desert dig, a giant robot hand rising from the sand behind, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
+  }),
+  nanoBanana3({
+    id: "solaris7-bays",
+    title: "Solaris7 bays picture",
+    file: "solaris7-bays.jpg",
+    src: solaris7Bays,
+    alt: "A long repair hangar with a different war machine in each bay on both sides, and floodlights at the far end.",
+    appears: NOT_SHOWN,
+    prompt: "Long underground hangar with numbered-style repair bays on both sides, a different custom war machine in each, arena lights at the far end, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
   }),
 ];
 
