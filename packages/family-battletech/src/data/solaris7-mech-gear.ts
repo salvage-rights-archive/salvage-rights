@@ -9,6 +9,7 @@ const book = (what: string): Cite => ({ book: `Solaris7: ${what}; house rule wri
 export const CLAN_ROTARY_CITE = book("Clan Rotary AC/10 and AC/20, from the site's own weapon list");
 export const ONE_SHOT_THUNDERBOLT_CITE = book("Thunderbolt (OS), as Lonely Coyote used it");
 export const RECON_POD_CITE = book("Recon Pod, by the armory Kinnetic Impact Weapons Industries");
+export const SCABBARD_CITE = book("Torso Scabbard, from the design file of the IAI-2G");
 export const RAIL_GUN_CITE = book("Rail Gun, from Technical Readout: Nuts & Bolts");
 export const ANTI_AIR_LRM_CITE = book("Anti-Air LRM, from Technical Readout: Nuts & Bolts");
 export const IS_HEAVY_LASER_CITE = book("Inner Sphere Heavy Laser, by Captain");
@@ -54,6 +55,12 @@ export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
     title: "Recon Pod",
     text: "Half a ton, 1 slot. A video camera for all weathers that sees ultraviolet and infrared, with a range of 22/44/66 hexes and its own navigation computer.",
     ours: "The weight, slot, range and description are the armory's. The rest is ours: it works as the Recon Camera of Tactical Operations does, it costs the same, it adds no Battle Value, and on an Alpha Strike card it gives the Recon ability (RCN).",
+  },
+  {
+    letter: "",
+    title: "Torso Scabbard",
+    text: "Half a ton, 1 slot. A sheath on the torso for a 'Mech's sword, so that its hand is free while there is no fight. It does nothing in play.",
+    ours: "The name, the weight and the slot are the design's. The rest is ours: the price, 1,000 C-bills, that it adds no Battle Value, and that drawing the sword takes no time.",
   },
   {
     letter: "",
@@ -135,6 +142,7 @@ export const SOLARIS7_MECH_GEAR_BV: Readonly<Record<string, readonly [bv: number
   "rotary-ac-20-clan": [878, 110],
   "thunderbolt-5-one-shot-is": [13],
   "recon-pod-is": [0],
+  "torso-scabbard-is": [0],
   "rail-gun-is": [145, 18],
   "anti-air-lrm-5-is": [64, 8],
   "anti-air-lrm-10-is": [128, 16],
@@ -209,6 +217,16 @@ export const SOLARIS7_MECH_GEAR: EquipmentGroup[] = [
         id: "recon-pod-is", name: "Recon Pod", aliases: [], type: "E", availability: [{ from: 2750 }],
         credit: `The Recon Pod is from the armory Kinnetic Impact Weapons Industries of the old Solaris7 site; ${TEAM}.`,
         printedNote: "A camera with a range of 22/44/66 hexes, in any weather and light; works as a Recon Camera (fan-made).",
+      },
+    ],
+  },
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", tons: 0.5, slots: 1, units: ["mech", "industrialmech"], yearsInferred: true, cite: SCABBARD_CITE },
+    items: [
+      {
+        id: "torso-scabbard-is", name: "Torso Scabbard", aliases: ["Orochi Teppo Torso Scabbard"], type: "E", availability: [{ from: 3062 }],
+        credit: `The Torso Scabbard is from the design file of the IAI-2G, which does not name its designer; ${TEAM}.`,
+        printedNote: "Holds a 'Mech's sword; does nothing in play (fan-made).",
       },
     ],
   },

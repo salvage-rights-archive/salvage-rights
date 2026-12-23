@@ -86,6 +86,12 @@ Half a ton, 1 slot. A camera for all weathers that sees ultraviolet and infrared
 **Ours:** it works as the Recon Camera of Tactical Operations does and costs the same, it adds no Battle Value,
 and on an Alpha Strike card it gives Recon (RCN).
 
+## Torso Scabbard, from the design file of the IAI-2G
+
+Half a ton, 1 slot. A sheath on the torso for the sword, so that the hand is free while there is no fight. It does nothing in play.
+
+**Ours:** the price, 1,000 C-bills, that it adds no Battle Value, and that drawing the sword takes no time.
+
 ## Rail Gun and Anti-Air LRM, from Technical Readout: Nuts & Bolts
 
 | | Tons | Slots | Heat | Damage | Range | Shots a ton | Battle Value | Ammunition |

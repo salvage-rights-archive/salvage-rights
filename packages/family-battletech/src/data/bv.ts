@@ -7,7 +7,7 @@
 // The equipment figures are keyed by catalog row id (rules/catalog.ts) and grouped, so a weapon and its ammunition are one
 // line. A catalog row with no line here has no printed BV: the rules module reports it as unvalued and does not guess.
 
-import { ANTI_AIR_LRM_CITE, CAPTAIN_RAILGUN_CITE, IS_HEAVY_LASER_CITE, RAIL_GUN_CITE, CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE, SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
+import { ANTI_AIR_LRM_CITE, CAPTAIN_RAILGUN_CITE, IS_HEAVY_LASER_CITE, RAIL_GUN_CITE, CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE, SCABBARD_CITE, SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
 import { NAVAL_GUN_BV, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE, SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_VALUES } from "./archaeology-sampson-figures";
@@ -899,6 +899,7 @@ export const EQUIPMENT_BV: BvGroup[] = [
   // The gear of the old Solaris7 armories' vehicles: the probe's 35 is its designer's.
   { cite: OPTICAL_PROBE_CITE, checked: "text", rows: Object.entries(SOLARIS7_GEAR_BV).map(([id, bv]) => [id, bv, undefined, { defensive: true }]) },
   { cite: RECON_POD_CITE, checked: "text", rows: [["recon-pod-is", 0, undefined, { defensive: true }]] },
+  { cite: SCABBARD_CITE, checked: "text", rows: [["torso-scabbard-is", 0, undefined, { defensive: true }]] },
   {
     cite: { book: TM, page: 317 },
     checked: "page",

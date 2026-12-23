@@ -61,7 +61,7 @@ describe("the fan-made gear", () => {
     }
   });
   it("has each item in the players' write-up", () => {
-    expect(SOLARIS7_MECH_RULES.map((rule) => rule.title)).toEqual(["As designed", "Clan Rotary AC/10", "Clan Rotary AC/20", "Thunderbolt (OS)", "Recon Pod", "Rail Gun", "Anti-Air LRM", "Inner Sphere Heavy Laser", "Railgun", "Penetrator Gauss rounds", "Hyper-velocity LRMs", "Claws and combustion engines", "Narrow Hull", "Narrow Hull, second generation", "Heavier Internal Structure", "Falcon IV", "Falcon 5"]);
+    expect(SOLARIS7_MECH_RULES.map((rule) => rule.title)).toEqual(["As designed", "Clan Rotary AC/10", "Clan Rotary AC/20", "Thunderbolt (OS)", "Recon Pod", "Torso Scabbard", "Rail Gun", "Anti-Air LRM", "Inner Sphere Heavy Laser", "Railgun", "Penetrator Gauss rounds", "Hyper-velocity LRMs", "Claws and combustion engines", "Narrow Hull", "Narrow Hull, second generation", "Heavier Internal Structure", "Falcon IV", "Falcon 5"]);
   });
   it("has Captain's two weapons, the laser worth what the Clans' own of the same damage and range is", () => {
     const row = (id: string) => catalog.rowFor(id, "total-warfare");

@@ -81,7 +81,11 @@ describe("the Solaris7 armories' 'Mechs", () => {
   });
 
   it("say when they were posted and by which rules they are built", async () => {
-    expect((await solaris7MechOf("solaris7-8096", catalog, readDigest))?.notes["overview"]).toMatch(/Posted on \d+ \w+ 20\d\d, and built here under the current rules\./);
+    expect((await solaris7MechOf("solaris7-9861", catalog, readDigest))?.notes["overview"]).toMatch(/Posted on \d+ \w+ 20\d\d, and built here under the current rules\./);
+    // Its page prints its heat sinks as "10 [20]": with ten double ones it fits the book of its own day.
+    const venom = await solaris7MechOf("solaris7-8096", catalog, readDigest);
+    expect(venom?.notes["overview"]).toMatch(/Posted on 22 March 2007, and built here under Master Rules, Revised\./);
+    expect(venom?.chassis.heatSinks).toEqual({ type: "double", count: 10 });
   });
 
   it("is nothing for another id", async () => {
