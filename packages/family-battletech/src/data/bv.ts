@@ -9,7 +9,7 @@
 
 import { ANTI_AIR_LRM_CITE, CAPTAIN_RAILGUN_CITE, IS_HEAVY_LASER_CITE, RAIL_GUN_CITE, CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE, SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
-import { OPTICAL_PROBE_CITE, SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
+import { NAVAL_GUN_BV, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE, SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_VALUES } from "./archaeology-sampson-figures";
 import type { SampsonValue } from "./archaeology-sampson-figures";
 import { PLEIADES_AC12, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM } from "./pleiades-books";
@@ -655,6 +655,7 @@ export const WEAPON_BV: BvGroup[] = [
   { cite: ONE_SHOT_THUNDERBOLT_CITE, checked: "text", rows: [["thunderbolt-5-one-shot-is", SOLARIS7_MECH_GEAR_BV["thunderbolt-5-one-shot-is"]?.[0] ?? 0, undefined, { heat: "oneShot" }]] },
   { cite: RAIL_GUN_CITE, checked: "text", rows: [["rail-gun-is", SOLARIS7_MECH_GEAR_BV["rail-gun-is"]?.[0] ?? 0, SOLARIS7_MECH_GEAR_BV["rail-gun-is"]?.[1], G]] },
   { cite: IS_HEAVY_LASER_CITE, checked: "text", rows: [["inner-sphere-heavy-laser-is", SOLARIS7_MECH_GEAR_BV["inner-sphere-heavy-laser-is"]?.[0] ?? 0, undefined, { gauss: true }]] },
+  { cite: NAVAL_GUN_CITE, checked: "text", rows: [["naval-gun-16-inch-is", NAVAL_GUN_BV[0], NAVAL_GUN_BV[1]]] },
   { cite: CAPTAIN_RAILGUN_CITE, checked: "text", rows: [["captain-railgun-is", SOLARIS7_MECH_GEAR_BV["captain-railgun-is"]?.[0] ?? 0, SOLARIS7_MECH_GEAR_BV["captain-railgun-is"]?.[1], G]] },
   { cite: ANTI_AIR_LRM_CITE, checked: "text", rows: [5, 10, 15, 20].map((n) => `anti-air-lrm-${String(n)}-is`).map((id) => [id, SOLARIS7_MECH_GEAR_BV[id]?.[0] ?? 0, SOLARIS7_MECH_GEAR_BV[id]?.[1]]) },
   // The old Solaris7 site's Custom Weaponry (data/solaris7-weapon-figures.ts): ours, by the method in docs/solaris7-weapons-figures.md.

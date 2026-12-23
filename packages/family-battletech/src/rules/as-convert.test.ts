@@ -293,6 +293,18 @@ describe("weapon damage by range (ASC pp. 99-110, errata v1.6)", () => {
     expect([swarm.value, swarm.findings.map((f) => f.code)]).toEqual([null, ["special-ammunition"]]);
   });
 
+  it("a bin that says its launcher holds that launcher's shots, and Artemis-capable rounds are the shots of the one launcher they fit", () => {
+    const lrm20 = (...bins: Mount[]) => damage(mech(60, 4, [item("lrm-20-is"), item("srm-4-is"), item("ammo-srm-4-is"), ...bins]));
+    const two = lrm20(item("ammo-lrm-20-is"), item("ammo-lrm-20-is"));
+    const named: Mount = { ...item("ammo-artemis-capable-is"), loadedAs: "ammo-lrm-20-is" };
+    expect(two.value).not.toBeNull();
+    expect(lrm20(named, { ...named, id: "again" }).value?.subtotal).toEqual(two.value?.subtotal);
+    // One ton is 6 shots, under the 10 the rule asks, as a ton of the standard rounds is.
+    expect(lrm20(named).value?.subtotal).toEqual(lrm20(item("ammo-lrm-20-is")).value?.subtotal);
+    const alone = (id: string) => damage(mech(60, 4, [item("lrm-20-is"), item(id), item(id)])).value?.subtotal;
+    expect(alone("ammo-artemis-capable-is")).toEqual(alone("ammo-lrm-20-is"));
+  });
+
   it("a weapon the book or our catalog cannot place is a finding and no value; artillery and melee items are left to their abilities", () => {
     const stuck = damage(mech(60, 4, [item("medium-laser-is"), item("centurion-weapon-system-is")]));
     expect(stuck.value).toBeNull();

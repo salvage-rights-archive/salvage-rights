@@ -81,7 +81,7 @@ describe("What the Solaris7 tiles say is built", () => {
     const line = (name: string) => authorMeta(authorByName(name)!);
     expect(line("LoneWolf")).toBe("New site: 105 works, 20 built");
     expect(line("Teufelhund")).toBe("New site: 1 work, a story");
-    expect(line("Captain")).toBe("New site: 10 works, 5 built");
+    expect(line("Captain")).toBe("New site: 10 works, 6 built");
     expect(line("magermh")).toMatch(/^New site: 2 works, (all|2) built/);
     expect(line("master arminas")).toMatch(/^Old armory: \d+ designs built$/);
     expect(line("Lycaon")).toMatch(/^New site: 4 works, 3 built · \d+ more designs built$/);

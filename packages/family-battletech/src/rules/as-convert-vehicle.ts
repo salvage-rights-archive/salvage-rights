@@ -43,11 +43,12 @@ import {
   OMNI_CITE,
   STEALTH_IDS,
 } from "../data/as-convert-specials";
-import { TARGETING_COMPUTER_IDS } from "../data/bv";
+import { LAUNCHER_MUNITIONS, TARGETING_COMPUTER_IDS } from "../data/bv";
 import { VEHICLE_ARMOR_RULES, VEHICLE_ARMOR_SPECIALS, VEHICLE_CITES, VEHICLE_MOVE_CODES, VEHICLE_TYPE } from "../data/as-convert-vehicle";
 import { convertSize, finalAbilityDamage, finalDamage, tmmOf } from "./as-convert";
 import type { Finding, MechConversion, PartialAsUnit, RangeSet, Step, WeaponDamage, WeaponLine, Working } from "./as-convert";
 import type { Catalog, EquipmentRow } from "./catalog";
+import { loadedAsOf, loadedShots } from "./megamek/munitions";
 import type { VehicleMount, VehicleRecord } from "./vehicle/vehicle";
 import { armorLocations, structurePoints } from "./vehicle/vehicle";
 import { formatDamage, formatSpecial } from "./as-unit";
@@ -303,6 +304,10 @@ export function convertVehicleWeapons(record: VehicleRecord, catalog: Catalog): 
 
   const hasTc = items.some((i) => TARGETING_COMPUTER_IDS.includes(i.row.id));
   const ammoItems = items.filter((i) => i.row.kind === "ammunition");
+  // A bin of a special munition that says which launcher it is loaded for holds that launcher's shots. Artemis-capable rounds are standard rounds (TechManual p. 303), so
+  // for them the one launcher they fit is enough.
+  const loadedFor = (a: VehicleItem): string | undefined =>
+    a.row.feeds === undefined ? undefined : (a.mount.loadedAs ?? (LAUNCHER_MUNITIONS.stems.includes(stemOf(a.row.id)) ? loadedAsOf(a.mount, a.row, record, catalog)?.id : undefined));
   const counted = new Map<string, number>();
   for (const c of weapons) counted.set(c.item.row.id, (counted.get(c.item.row.id) ?? 0) + 1);
 
@@ -313,14 +318,14 @@ export function convertVehicleWeapons(record: VehicleRecord, catalog: Catalog): 
     const id = item.row.id;
     const count = counted.get(id) ?? 1;
     const mml = MML_ID.exec(id);
-    const feeders = (ids: string[]) => ammoItems.filter((a) => ids.includes(a.row.id));
+    const feeders = (ids: string[]) => ammoItems.filter((a) => ids.includes(loadedFor(a) ?? a.row.id));
     const known = (ids: string[]) => ids.some((x) => catalog.byId(x) !== undefined);
     const ids = mml ? [`ammo-mml-${mml[1]}-lrm-${mml[2]}`, `ammo-mml-${mml[1]}-srm-${mml[2]}`] : ammoIdsFor(id);
     if (!known(ids)) {
       block({ code: "no-ammunition-row", part: item.mount.name, message: "Our catalog has no ammunition row for this weapon, so we cannot count its shots for the ammunition rule.", cite: WEAPON_RULES.ammunition.cite });
       return null;
     }
-    const sum = (list: VehicleItem[]): number | undefined => list.reduce<number | undefined>((s, a) => { const n = shotsOf(a); return s === undefined || n === undefined ? undefined : s + n; }, 0);
+    const sum = (list: VehicleItem[]): number | undefined => list.reduce<number | undefined>((s, a) => { const as = loadedFor(a); const n = as === undefined ? shotsOf(a) : loadedShots(a.row, catalog.byId(as), a.mount.amount ?? 1); return s === undefined || n === undefined ? undefined : s + n; }, 0);
     let shots: number | undefined;
     let shotsText: string;
     if (mml) {

@@ -221,6 +221,14 @@ describe("the method's rules", () => {
     expect(capable.offensive.ammunition).toBe(standard.offensive.ammunition);
   });
 
+  it("a bin that says its launcher is worth that launcher's ammunition, whatever else on the unit could fire it", () => {
+    const launchers = [m("lrm-20-is", "LT"), m("srm-4-is", "RT")];
+    const standard = battleValue(biped([...launchers, m("ammo-lrm-20-is", "LT")]), catalog);
+    const named = battleValue(biped([...launchers, m("ammo-artemis-capable-is", "LT", { loadedAs: "ammo-lrm-20-is" })]), catalog);
+    expect([named.complete, named.total]).toEqual([true, standard.total]);
+    expect(battleValue(biped([...launchers, m("ammo-artemis-capable-is", "LT")]), catalog).complete).toBe(false);
+  });
+
   it("ER and HE ATM ammunition is worth the ATM's own ammunition, and is reported when two sizes could take it", () => {
     const one = battleValue(biped([m("atm-6-clan", "RA"), m("ammo-er-atm-clan", "RT"), m("ammo-he-atm-clan", "RT")]), catalog);
     expect(one.complete).toBe(true);

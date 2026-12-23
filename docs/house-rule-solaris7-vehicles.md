@@ -64,6 +64,19 @@ TechManual charges an IndustrialMech. It adds no Battle Value. Only a vehicle wh
 fission or fuel cell) may move or fight in a vacuum. An Alpha Strike card gets Environmental Sealing (SEAL), and
 Space Operations Adaptation (SOA) with such an engine.
 
+## 16-inch/50 Mk. 7 Naval Gun, by Captain
+
+The main gun of the battleship New Jersey: 121.5 tons, 120 items, range 76 mapsheets, 2 shells to 3 tons. It does 200
+points in the target hex, 100 in the hexes beside it and 50 in the ring after those. It takes two turns to load, so it
+fires every third turn. Attacks are at -1 against other units of the Second World War and +2 against anything later.
+
+Only a naval vessel of 8,500 tons or more has room for it. It is in the equipment list at Unlimited.
+
+**Ours:** the price (5,000,000 C-bills), the year (1943) and the Battle Value (1,267, and 158 for a ton of shells): the
+Cruise Missile/120's by damage, divided by three for the slow loading. The post prints the ammunition as "2/3t", which
+we read as two shells to three tons. Artillery's rules cover what the post leaves open. The app does not count the
+turns of loading.
+
 ## Designs that were never finished
 
 Two pages have too little to rebuild the original. The Duke 01 has no armor figures, and its designer wrote that two

@@ -76,6 +76,11 @@ export function loadedAsOf(mount: { loadedAs?: string }, row: EquipmentRow, reco
   return found.size === 1 ? [...found.values()][0] : undefined;
 }
 
+/** The rounds a bin of a special munition holds: its tons of the standard ammunition it is loaded as (Total Warfare p. 140), fewer where the munition says so. */
+export function loadedShots(row: EquipmentRow, standard: EquipmentRow | undefined, tons: number): number {
+  return (standard?.shotsPerTon ?? 0) * tons * (row.shotsFactor ?? 1);
+}
+
 /** The name MegaMek writes for a bin of a special munition loaded as `standard`: the standard ammunition's name and the munition's word
  * (data/alt-names.ts `MUNITION_WORDS`), or MegaMek's own name for the munition that names the same launcher and size. Undefined when neither
  * fits. */

@@ -4,6 +4,9 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { convertClassicVehicle } from "./as-convert-all";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
+import { svBv } from "./support-vehicle/bv";
+import { checkSv } from "./support-vehicle/checks";
+import { armorLocations, newSvRecord, svSlotsOf } from "./support-vehicle/sv";
 import { vehicleBattleValue } from "./vehicle/battle-value";
 import { checkVehicle } from "./vehicle/checks";
 import { vehicleCost } from "./vehicle/cost";
@@ -51,6 +54,22 @@ describe("the fan-made gear", () => {
     expect(sealed("standard")).toEqual(expect.arrayContaining(["SEAL", "SOA"]));
     expect(sealed("ice")).toContain("SEAL");
     expect(sealed("ice")).not.toContain("SOA");
+  });
+});
+
+describe("Captain's naval gun", () => {
+  it("fits a big ship only, with two shells to three tons, and is offered at Unlimited", () => {
+    const gun = catalog.rowFor("naval-gun-16-inch-is", TW);
+    if (gun === undefined) throw new Error("no gun");
+    expect([gun.tons, svSlotsOf(gun), gun.mapsheets, gun.tonsPerShot, gun.rulesLevel]).toEqual([121.5, 120, 76, 1.5, "unlimited"]);
+    const ship = (tons: number) => {
+      const base = newSvRecord({ motive: "naval", tons, rulesLevel: "unlimited", year: 1943 });
+      const points = Object.fromEntries(armorLocations(base).map((l) => [l, 1]));
+      return { ...base, structure: { rating: "C", mods: [] }, armor: { ...base.armor, points }, mounts: [{ id: "g", equipmentId: "naval-gun-16-inch-is", name: "gun", location: "f" }, { id: "a", equipmentId: "ammo-naval-gun-16-inch-is", name: "shells", location: "body", amount: 150 }] };
+    };
+    const said = (tons: number) => checkSv(ship(tons), catalog).filter((f) => f.level === "error" && /item|slot|Naval Gun/i.test(f.message)).map((f) => f.message);
+    expect([said(57_500), said(5000).length]).toEqual([[], 1]);
+    expect(svBv(ship(57_500), catalog).unvalued).toEqual([]);
   });
 });
 

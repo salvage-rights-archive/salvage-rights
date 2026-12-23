@@ -82,7 +82,7 @@ export const SOLARIS7_BAYS: readonly Solaris7BayRow[] = [
   { author: "Thunder", digest: "bay/thunder", works: 25, built: 10, stories: 2, kinds: [["BattleMech", 10], ["Fiction", 3], ["Rules", 3]], state: "some" },
   { author: "Prince", digest: "bay/prince", works: 22, built: 18, kinds: [["BattleMech", 16], ["Equipment", 4], ["Faction", 2]], state: "some" },
   { author: "Luxan", digest: "bay/luxan", works: 13, built: 13, kinds: [["BattleMech", 7], ["Vehicle", 4], ["Battle Armor / Infantry", 1]], state: "some" },
-  { author: "Captain", digest: "bay/captain", works: 10, built: 5, stories: 1, kinds: [["BattleMech", 5], ["Rules", 3], ["Equipment", 2]], state: "some" },
+  { author: "Captain", digest: "bay/captain", works: 10, built: 6, stories: 1, kinds: [["BattleMech", 5], ["Rules", 3], ["Equipment", 2]], state: "some" },
   { author: "true grit", digest: "bay/true-grit", works: 10, built: 8, kinds: [["Contest", 10], ["BattleMech", 6], ["Aerospace / WarShip", 4]], state: "some" },
   { author: "icehellion", digest: "bay/icehellion", works: 8, built: 5, stories: 1, kinds: [["Contest", 3], ["Aerospace / WarShip", 2], ["BattleMech", 2]], state: "some" },
   { author: "Samak", digest: "bay/samak", works: 7, built: 6, kinds: [["Contest", 7], ["BattleMech", 6], ["Vehicle", 1]], state: "some" },

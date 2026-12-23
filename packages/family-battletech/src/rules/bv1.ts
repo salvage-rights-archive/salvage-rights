@@ -365,7 +365,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     const entry = bv1AmmoEntry(row.id, record.editionId);
     if (entry) ammunition += entry.ammoBv * binTons(tons);
     else if (isArtemisAmmo(stemOf(row.id).replace(/-half$/, ""), levelThree)) {
-      const figure = artemisAmmoBv(row.feeds ?? [], weapons.map((w) => w.item.row.id), "'Mech", record.editionId);
+      const figure = artemisAmmoBv(row.feeds ?? [], mount.loadedAs !== undefined ? [mount.loadedAs.replace(/^ammo-/, "")] : weapons.map((w) => w.item.row.id), "'Mech", record.editionId);
       if (typeof figure === "number") ammunition += figure * binTons(tons);
       else unvalued.push({ mountId: mount.id, name: mount.name, why: figure });
     } else unvalued.push({ mountId: mount.id, name: mount.name, why: WHY_NONE });

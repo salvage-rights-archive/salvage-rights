@@ -6,7 +6,7 @@
 import { ARTEMIS_IDS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS } from "../../data/bv";
 import { INFANTRY_WEAPON_BV } from "../../data/infantry-bv";
 import { SV_BV, svMotiveOf } from "../../data/support-vehicle";
-import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, munitionAmmoEntry, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
+import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, launcherMunitionEntry, munitionAmmoEntry, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
 import type { PilotSkills } from "../bv";
 import type { Catalog } from "../catalog";
 import { bvWithMunition, chosenMunition } from "../munitions";
@@ -76,7 +76,7 @@ export function svBv(record: SupportVehicleRecord, catalog: Catalog, pilot: Pilo
         retroStreak += defensiveMunition * (facts.tons ?? 0) * facts.qty;
         continue;
       }
-      const special = munitionAmmoEntry(row, launcherRows);
+      const special = munitionAmmoEntry(row, launcherRows) ?? launcherMunitionEntry(row, launcherRows, m.loadedAs);
       if (special !== undefined) {
         if (typeof special === "string") unvalued.push(row.name);
         else ammoBins.push({ weapon: special.id, bv: (special.ammoBv ?? 0) * (facts.tons ?? 0) * facts.qty, heavy: true });

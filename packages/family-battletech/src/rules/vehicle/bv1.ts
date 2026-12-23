@@ -199,7 +199,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
     if (DEFENSIVE_AMMO_STEMS.includes(base)) defensiveEquipment += (entry?.ammoBv ?? 0) * tons; // the anti-missile system's rounds are defensive with it (p. 154); no cap is printed (our reading of p. 152)
     else if (entry) ammunition += entry.ammoBv * tons;
     else if (isArtemisAmmo(base, levelThree)) {
-      const figure = artemisAmmoBv(row.feeds ?? [], weapons.map((w) => w.id), "vehicle", record.editionId);
+      const figure = artemisAmmoBv(row.feeds ?? [], mount.loadedAs !== undefined ? [mount.loadedAs.replace(/^ammo-/, "")] : weapons.map((w) => w.id), "vehicle", record.editionId);
       if (typeof figure === "number") ammunition += figure * tons;
       else unvalued.push(`${named(mount, row)} (${figure})`);
     } else unvalued.push(`${named(mount, row)} (${WHY_NONE})`);

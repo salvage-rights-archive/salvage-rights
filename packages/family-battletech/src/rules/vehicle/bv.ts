@@ -7,7 +7,7 @@ import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, VEHICLE_CHASSIS_BV, mo
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../../data/control-systems";
 import { apocryphalIn } from "../../data/rulesets";
-import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, launcherAmmo, munitionAmmoEntry, munitionModifier, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
+import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, launcherAmmo, launcherMunitionEntry, munitionAmmoEntry, munitionModifier, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
 import { conversionGearBvFactor, conversionGearShareOf } from "../conversion-gear";
 import type { DerivedBv } from "../bv";
 import { bvWithMunition, chosenMunition, grenadeExtraBv } from "../munitions";
@@ -103,7 +103,7 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
       }
       const apo = apocrypha.get(row.id);
       // An older book's round is valued as a ton of the standard ammunition of the launcher it fits (plan 1998, task 5).
-      const entry = ammoBvEntryOf(row.id) ?? (apo === undefined || row.feeds === undefined ? undefined : launcherAmmo(row, launcherRows.map((launcher) => ({ row: launcher }))));
+      const entry = ammoBvEntryOf(row.id) ?? launcherMunitionEntry(row, launcherRows, m.loadedAs) ?? (apo === undefined || row.feeds === undefined ? undefined : launcherAmmo(row, launcherRows.map((launcher) => ({ row: launcher }))));
       if (typeof entry === "string") {
         unvalued.push(entry);
         continue;

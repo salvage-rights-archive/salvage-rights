@@ -1,5 +1,6 @@
 // Equipment from TechManual or TO:AUE that is in none of the BV tables counts 0 for a combat vehicle too (TO:AUE p. 192: "a unit's Battle Value").
 import { beforeAll, describe, expect, it } from "vitest";
+import { convertClassicVehicle } from "../as-convert-all";
 import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
 import { TANK_BLK } from "../mordel-files.fixtures";
@@ -22,6 +23,15 @@ describe("an item the BV tables leave out, on a combat vehicle", () => {
     const bv = vehicleBv(tank, catalog);
     expect(bv.unvalued).toEqual([]);
     expect(bv.complete).toBe(true);
+  });
+
+  it("counts Artemis-capable rounds as the standard ammunition of their launcher, and the card counts their shots", () => {
+    const armed = (...bins: Partial<VehicleRecord["mounts"][number]>[]): VehicleRecord => ({
+      ...tank, mounts: [{ id: "l", equipmentId: "lrm-20-is", name: "LRM 20", location: "f" }, ...bins.map((bin, i) => ({ id: `a${String(i)}`, equipmentId: "ammo-lrm-20-is", name: "ammunition", location: "body", amount: 2, ...bin }))],
+    });
+    const artemis = armed({ equipmentId: "ammo-artemis-capable-is" });
+    expect([vehicleBv(artemis, catalog).unvalued, vehicleBv(artemis, catalog).total]).toEqual([[], vehicleBv(armed({}), catalog).total]);
+    expect(convertClassicVehicle(artemis, catalog).point).toEqual(convertClassicVehicle(armed({}), catalog).point);
   });
 
   it("still reports an item whose missing value has a reason of its own (the infantry TAG, A Time of War)", () => {

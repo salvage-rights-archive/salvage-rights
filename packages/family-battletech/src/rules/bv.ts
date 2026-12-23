@@ -202,8 +202,11 @@ export function ammoBvEntryOf(id: string): { id: string; ammoBv?: number; option
 
 /** The launcher ammunition a munition counts as: the ammunition entry of the missile launcher on the unit that the munition feeds. A reason, in
  * place of an entry, when the unit has no such launcher or has launchers whose ammunition is worth different amounts (so which one the bin
- * is for is not known). Launchers with the same ammunition BV give the same figure whichever is meant; the first one holds the bin. */
-export function launcherAmmo(row: EquipmentRow, items: { row: EquipmentRow }[]): Entry | string {
+ * is for is not known). Launchers with the same ammunition BV give the same figure whichever is meant; the first one holds the bin. A bin that
+ * says what it is loaded as (`loadedAs`, the standard ammunition row) is for that launcher. */
+export function launcherAmmo(row: EquipmentRow, items: { row: EquipmentRow }[], loadedAs?: string): Entry | string {
+  const named = loadedAs === undefined ? undefined : AMMO.get(loadedAs);
+  if (named?.ammoBv !== undefined) return named;
   const found = new Map<string, Entry>();
   for (const { row: launcher } of items) {
     // An iATM fires the ATM's ER and HE rounds (IO:AE p. 59); they count as its own ammunition (p. 190).
@@ -278,6 +281,9 @@ export function munitionAmmoEntry(row: EquipmentRow, launchers: EquipmentRow[]):
   const items = launchers.map((r) => ({ row: r }));
   return deadFireAmmo(row, items) ?? factoredAmmo(row, items);
 }
+/** The launcher ammunition a munition of LAUNCHER_MUNITIONS (Artemis-capable rounds and the like) counts as on a vehicle; undefined for any other row. */
+export const launcherMunitionEntry = (row: EquipmentRow, launchers: EquipmentRow[], loadedAs?: string): Entry | string | undefined =>
+  LAUNCHER_MUNITIONS.stems.includes(stemOf(row.id)) ? launcherAmmo(row, launchers.map((r) => ({ row: r })), loadedAs) : undefined;
 /** What a bin of the munition adds to the unit's Defensive Battle Value for each ton, where the tables print that (Retro-Streak ammunition, IO:AE p. 190), else undefined. */
 export const defensiveMunitionBv = (row: EquipmentRow): number | undefined => own(DEFENSIVE_MUNITIONS.rows, stemOf(row.id));
 /** The most Retro-Streak ammunition may add: the BV of the Streak SRM launchers on the unit that can fire it, as ammunition BV is held to its weapons (book panel, IO:AE p. 187: the
@@ -710,7 +716,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   for (const { mount, row, tons } of items) {
     if (row.kind !== "ammunition" || defensiveMunitionBv(row) !== undefined) continue;
     const apo = apocrypha.get(row.id);
-    const resolved = AMMO.get(row.id) ?? (apo !== undefined && row.feeds !== undefined ? launcherAmmo(row, items) : (LAUNCHER_MUNITIONS.stems.includes(stemOf(row.id)) || SOLARIS7_MUNITIONS.includes(stemOf(row.id)) ? launcherAmmo(row, items) : (deadFireAmmo(row, items) ?? factoredAmmo(row, items))));
+    const resolved = AMMO.get(row.id) ?? (apo !== undefined && row.feeds !== undefined ? launcherAmmo(row, items, mount.loadedAs) : (LAUNCHER_MUNITIONS.stems.includes(stemOf(row.id)) || SOLARIS7_MUNITIONS.includes(stemOf(row.id)) ? launcherAmmo(row, items, mount.loadedAs) : (deadFireAmmo(row, items) ?? factoredAmmo(row, items))));
     const entry = typeof resolved === "string" ? undefined : resolved;
     if (!entry) {
       unlisted({ mount, row }, typeof resolved === "string" ? resolved : "ammunition whose BV the books do not print");

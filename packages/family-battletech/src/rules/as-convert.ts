@@ -40,12 +40,13 @@ import {
   WEAPON_ROW_OF,
   WEAPON_RULES,
 } from "../data/as-convert";
-import { TARGETING_COMPUTER_IDS } from "../data/bv";
+import { LAUNCHER_MUNITIONS, TARGETING_COMPUTER_IDS } from "../data/bv";
 import type { AsWeaponRow, ConversionCite, DamageValue } from "../data/as-convert";
 import { quirksFromClassic } from "./as-quirks";
 import { newAsUnit } from "./as-unit";
 import type { AsCard, AsDamage, AsMove, AsUnit } from "./as-unit";
 import type { Catalog } from "./catalog";
+import { loadedAsOf, loadedShots } from "./megamek/munitions";
 import { mechTypeOf, walkMP } from "./mech";
 import type { MechRecord } from "./mech";
 import type { VehicleRecord } from "./vehicle/vehicle";
@@ -527,6 +528,10 @@ export function convertWeapons(record: MechRecord, catalog: Catalog): Step<Weapo
   const hasTc = items.some((i) => TARGETING_COMPUTER_IDS.includes(i.row.id));
   const aesArms = new Set(items.filter((i) => AES_ARM_IDS.includes(i.row.id)).map((i) => i.mount.location));
   const ammoItems = items.filter((i) => i.row.kind === "ammunition");
+  // A bin of a special munition that says which launcher it is loaded for holds that launcher's shots. Artemis-capable rounds are standard rounds (TechManual p. 303), so
+  // for them the one launcher they fit is enough.
+  const loadedFor = (a: Item): string | undefined =>
+    a.row.feeds === undefined ? undefined : (a.mount.loadedAs ?? (LAUNCHER_MUNITIONS.stems.includes(stemOf(a.row.id)) ? loadedAsOf(a.mount, a.row, record, catalog)?.id : undefined));
   const counted = new Map<string, number>();
   for (const c of weapons) counted.set(c.item.row.id, (counted.get(c.item.row.id) ?? 0) + 1);
 
@@ -538,14 +543,14 @@ export function convertWeapons(record: MechRecord, catalog: Catalog): Step<Weapo
     const id = item.row.id;
     const count = counted.get(id) ?? 1;
     const mml = MML_ID.exec(id);
-    const feeders = (ids: string[]) => ammoItems.filter((a) => ids.includes(a.row.id));
+    const feeders = (ids: string[]) => ammoItems.filter((a) => ids.includes(loadedFor(a) ?? a.row.id));
     const known = (ids: string[]) => ids.some((x) => catalog.byId(x) !== undefined);
     const ids = mml ? [`ammo-mml-${mml[1]}-lrm-${mml[2]}`, `ammo-mml-${mml[1]}-srm-${mml[2]}`] : ammoIdsFor(id);
     if (!known(ids)) {
       block({ code: "no-ammunition-row", part: item.mount.name, message: "Our catalog has no ammunition row for this weapon, so we cannot count its shots for the ammunition rule.", cite: WEAPON_RULES.ammunition.cite });
       return null;
     }
-    const sum = (list: Item[]): number | undefined => list.reduce<number | undefined>((s, a) => { const n = shotsOf(a); return s === undefined || n === undefined ? undefined : s + n; }, 0);
+    const sum = (list: Item[]): number | undefined => list.reduce<number | undefined>((s, a) => { const as = loadedFor(a); const n = as === undefined ? shotsOf(a) : loadedShots(a.row, catalog.byId(as), a.tons ?? 1); return s === undefined || n === undefined ? undefined : s + n; }, 0);
     let shots: number | undefined;
     let shotsText: string;
     if (mml) {
@@ -562,9 +567,9 @@ export function convertWeapons(record: MechRecord, catalog: Catalog): Step<Weapo
       return null;
     }
     const need = /^(Prototype )?Ultra/.test(row.name) ? WEAPON_RULES.ammunition.ultraShots : /^Rotary/.test(row.name) ? WEAPON_RULES.ammunition.rotaryShots : WEAPON_RULES.ammunition.shots;
-    // A special munition (Artemis-capable, Inferno and the rest) shares the launcher's bins; the book gives no rule for assigning its shots.
+    // A special munition (Inferno and the rest) whose bin does not say its launcher shares the launcher's bins; the book gives no rule for assigning its shots.
     const family = /^(lrm|srm|mml)-/.exec(id)?.[1];
-    const munitions = family ? ammoItems.filter((a) => a.row.feeds?.includes(family as "lrm" | "srm" | "mml")) : [];
+    const munitions = family ? ammoItems.filter((a) => a.row.feeds?.includes(family as "lrm" | "srm" | "mml") && loadedFor(a) === undefined) : [];
     // Our own LRM rounds do count as shots (data/as-convert-fan.ts), when the unit has one size of LRM launcher, so that no shot is counted twice.
     const oneSize = family === "lrm" && [...counted.keys()].filter((x) => x.startsWith("lrm-")).length === 1;
     const ours = oneSize ? munitions.filter((a) => FAN_LRM_AMMO_IDS.includes(a.row.id)) : [];

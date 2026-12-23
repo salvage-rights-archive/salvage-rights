@@ -13,7 +13,7 @@
 
 import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, RAIL_GUN_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_PRICES } from "./solaris7-weapon-figures";
-import { LUXURY_BAY_PRICE, OPTICAL_PROBE_CITE } from "./solaris7-vehicle-gear";
+import { LUXURY_BAY_PRICE, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE } from "./solaris7-vehicle-gear";
 import type { Cite, Checked } from "./chassis";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_PRICES } from "./archaeology-sampson-figures";
 import { PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM, PLEIADES_PILOT_SUIT, PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1 } from "./pleiades-books";
@@ -627,6 +627,12 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     cite: OPTICAL_PROBE_CITE,
     checked: "text",
     prices: { "advanced-optical-probe": 50_000, "luxury-passenger-bay": LUXURY_BAY_PRICE },
+  },
+  {
+    // Ours: the Cruise Missile/120's price, by damage.
+    cite: NAVAL_GUN_CITE,
+    checked: "text",
+    prices: { "naval-gun-16-inch": 5_000_000 },
   },
   {
     // The gear of the old Solaris7 armories' 'Mechs (data/solaris7-mech-gear.ts). All ours: the one-shot Thunderbolt is half its launcher's price, the pod a Recon Camera's.
