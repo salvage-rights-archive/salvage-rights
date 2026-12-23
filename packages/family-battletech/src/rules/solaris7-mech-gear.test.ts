@@ -1,13 +1,14 @@
 // The gear and the "as designed" rule that the Solaris7 players' 'Mechs need (data/solaris7-mech-gear.ts, docs/house-rule-solaris7-mechs.md), tried on the designs that need them.
 import { beforeAll, describe, expect, it } from "vitest";
 import { SOLARIS7_MECH_GEAR, SOLARIS7_MECH_RULES } from "../data/solaris7-mech-gear";
+import { SOLARIS7_FIGHTERS, SOLARIS7_SUITS, SOLARIS7_VEHICLES } from "../data/solaris7-units";
 import { battleValueOf } from "./battle-value";
 import { convertClassicMech } from "./as-convert-all";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import { runChecks } from "./checks";
 import type { MechRecord } from "./mech";
-import { solaris7Kept } from "./solaris7-notes";
+import { solaris7Credit, solaris7Kept } from "./solaris7-notes";
 import { solaris7MechOf } from "./solaris7-units";
 import { readDigest } from "./testdata/read-digest";
 
@@ -34,6 +35,15 @@ describe("the designs of the old forum", () => {
     const gunslinger = await open("solaris7-forum-gunslinger-gun-erd");
     expect(gunslinger.mounts.map((m) => m.equipmentId)).toContain("variable-range-targeting-is");
     expect((await open("solaris7-forum-dervish-dv-44e")).notes.overview).toContain("Designed by Fabrizo. From a thread of the old Solaris7 forum.");
+  });
+});
+
+describe("the units of the old forum and of its story", () => {
+  it("name their maker and where they stood, whatever kind of unit they are", () => {
+    const credit = (id: string) => solaris7Credit([...SOLARIS7_VEHICLES, ...SOLARIS7_FIGHTERS, ...SOLARIS7_SUITS].find((row) => row[0] === id) ?? (() => { throw new Error(id); })());
+    expect(credit("solaris7-suit-forum-hoplite")).toBe("Designed by Silent_Coyote. From a thread of the old Solaris7 forum.");
+    expect(credit("solaris7-bay-forum-lone-wolf")).toContain("From a thread of the old Solaris7 forum.");
+    for (const id of ["solaris7-vehicle-story-moon-wyvern-apc", "solaris7-fighter-story-spad-moon-wyvern"]) expect(credit(id)).toContain('From the story "Clan Moon Wyvern"');
   });
 });
 
