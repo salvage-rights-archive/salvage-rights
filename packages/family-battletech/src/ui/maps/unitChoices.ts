@@ -2,6 +2,7 @@
  * The units a player can put on the map board, read from the saved records: what each record gives the board. The page
  * offers these, and the board's checks (maps/board-check.ts) are tested against what this makes.
  */
+import { heavierStructureOf } from "../../data/heavier-structure";
 import { NARROW_HULLS, type NarrowHullId } from "../../data/narrow-hull";
 import { modeName, wearMode } from "../../maps/modes";
 import type { ModeSheet } from "../../maps/modes";
@@ -35,7 +36,7 @@ export interface UnitChoice extends UnitKind {
   /** The weapons its record carries, with the range bands of the equipment table. */
   weapons?: BoardWeapon[];
   /** What a 'Mech's record gives the board: Jumping MP, heat sinks, whether it may flip its arms, armor and structure by location, critical slots. */
-  mech?: Pick<BoardUnit, "jump" | "sinks" | "canFlip" | "locations" | "slots" | "powerPack" | "extTurret">;
+  mech?: Pick<BoardUnit, "jump" | "sinks" | "canFlip" | "locations" | "slots" | "powerPack" | "heavyFrame" | "extTurret">;
   /** What a vehicle's or platoon's record gives the board: armor and structure by location, motive and crew state, troopers. */
   extra?: Pick<BoardUnit, "vehicle" | "locations" | "troopers">;
   /** A unit a scenario holds off the board: it brings its pilot, damage and side with it. */
@@ -132,6 +133,7 @@ function mechFromRecord(record: MechRecord, catalog: Catalog | null): { weapons:
       ...(canFlip ? { canFlip } : {}),
       ...(Object.hasOwn(NARROW_HULLS, record.configuration) ? { hull: record.configuration as NarrowHullId } : {}),
       ...(hasPowerPacks(record) ? { powerPack: true } : {}),
+      ...(heavierStructureOf(record) > 0 ? { heavyFrame: true } : {}),
       ...(extTurret === undefined ? {} : { extTurret }),
       ...(locations === undefined ? {} : { locations }),
       ...(slots === undefined ? {} : { slots }),

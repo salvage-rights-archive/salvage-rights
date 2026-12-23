@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
     kind: "added",
+    title: "More armor on a heavier frame, and missiles for the flyers",
+    text: "Two finds from the articles of the old Solaris7 site, both Fan-made. Coalition's Heavier Internal Structure lets a 'Mech give 1 to 4% more of its tonnage to its structure and carry up to half as much armor again; it adds 1 to every Piloting Skill Roll. Choose it in the 'Mech editor. DeadFish's Falcon IV and Falcon 5 are rounds against aircraft, for Arrow IV and Thunderbolt 5 launchers. The app carries them; roll their dice at the table.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
     title: "Heavy Metal Aero files, and 19 vehicles from the designers' own files",
     text: "Your old Heavy Metal Aero designs (.hma) now open from the aerospace file import on the Classic BattleTech home page: fighters, small craft and DropShips. The Solaris7 armories gain 19 vehicles that we read from their designers' own files, among them the Bradley 2, the Kiowa scout helicopter and the engineering vehicles of Caterpillar Heavy Industries, whose page is lost. A VTOL with a mast mount may now carry a probe or a TAG above its rotor.",
   },

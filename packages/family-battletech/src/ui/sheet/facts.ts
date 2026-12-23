@@ -12,6 +12,7 @@ import { unitCost } from "../../rules/cost";
 import { changedSinceImport } from "../../rules/mordel";
 import { levelOfRecord, levelRow, ratedLevel } from "../../rules/levels";
 import { runChecks } from "../../rules/checks";
+import { heavierStructureOf } from "../../data/heavier-structure";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import type { GameId } from "../../data/rulesets";
 import { alternativeRulesUsed } from "../../data/alternative-rules";
@@ -263,6 +264,12 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
       full: `Reverse OmniMech, power pack installed: ${pack.name}, one of ${String(record.powerPacks?.length ?? 1)} (${POWER_PACK_BOOK}; ${fan}). With that play option on, add 1 to its piloting skill rolls in a turn it jumps`,
       short: `Power pack: ${pack.name} (reverse OmniMech, ${fan})`,
     });
+  }
+  // A fan-made Heavier Internal Structure: the sheet names its piloting penalty.
+  const heavier = heavierStructureOf(record);
+  if (heavier > 0) {
+    const fan = levelRow("fan-made", ruleset).label;
+    alternative.push({ full: `Heavier Internal Structure, ${String(heavier)}% of the tonnage (by Coalition, Solaris7; ${fan}): add 1 to every piloting skill roll`, short: `Heavier Internal Structure: +1 piloting (${fan})` });
   }
   const quadRules = ruleset.rules?.quad;
   const specialRules = quadRules === undefined || record.configuration !== "quad" ? undefined : {

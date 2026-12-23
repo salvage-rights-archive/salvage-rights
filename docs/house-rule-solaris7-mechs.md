@@ -183,3 +183,38 @@ groups that is 1-2, 3-4 or 5-6.
 - The years are 2612 and 3053, when the Marauder and the Bushwacker came out. The article names them as examples.
 - Each hull counts as 1 more in the Target Movement Modifier of the Battle Value.
 - The Alpha Strike card does not count the hull, and MegaMek has no such body, so there is no MegaMekLab download.
+
+## Heavier Internal Structure
+
+A house rule by Coalition. A 'Mech gives more of its tonnage to its internal structure, and can then carry more armor.
+Choose it in the 'Mech editor at Fan-made or Unlimited.
+
+| Extra structure | Armor maximum of every location but the head |
+| --- | --- |
+| 1% of the tonnage | +20% |
+| 2% | +35% |
+| 3% | +45% |
+| 4% | +50% |
+
+The armor is bought as usual. The 'Mech gains no structure points and adds 1 to all its Piloting Skill Rolls. A
+structure or armor type that takes critical slots takes 2 more. Repairs to the structure take 25% longer.
+
+**Ours:** the weight is rounded with the rest of the structure, up to half a ton, and a part point of armor is lost.
+Stealth armor and other types with a fixed place for each slot take no more slots, and patchwork armor does not either.
+Each percent adds a tenth to the structure's price. The Battle Value counts the armor and not the piloting penalty. It is
+not for OmniMechs, FrankenMechs or 'Mechs over 100 tons. The map board adds the 1 to the piloting rolls.
+
+## The Falcon missiles
+
+Two rounds against aircraft, by DeadFish.
+
+| | For | Shots a ton | C-bills a ton | To hit | To destroy the engines |
+| --- | --- | --- | --- | --- | --- |
+| Falcon IV | an Arrow IV launcher made to fire it | 5 | 45,000 | 75% + 0.2% a ton of the target | 100% - 0.5% a ton |
+| Falcon 5 | any Thunderbolt 5 launcher | 12 | 75,000 | 60% + 0.3% a ton of the target | 80% - 0.5% a ton, + 10% for each earlier miss of the engines |
+
+The rules text in the app has every modifier: ECM, stealth armor, active probes, the launcher's own aids, the kinds of
+engine, and DropShips.
+
+**Ours:** the Falcon IV's year (3067), its shots, both prices, and the Battle Values: a ton counts as a ton of the
+launcher's standard rounds. The app carries the rounds and does not roll them: do that at the table.

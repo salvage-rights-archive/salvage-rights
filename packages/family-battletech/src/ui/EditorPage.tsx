@@ -49,6 +49,7 @@ import TypeSelect from "./editor/TypeSelect";
 import ArmorPanel from "./editor/ArmorPanel";
 import AlternativeRulesPanel from "./editor/AlternativeRulesPanel";
 import TierPanel from "./editor/TierPanel";
+import HeavierStructurePanel from "./editor/HeavierStructurePanel";
 import LevelThreePanel from "./editor/LevelThreePanel";
 import CopyEdition from "./editor/CopyEdition";
 import { importNotes, notesTitleOf } from "./editor/copyNotes";
@@ -409,7 +410,7 @@ const safeLayout = (record: MechRecord, catalog: Catalog): Layout => {
 
 /** The ids a finding may name a field by: the identity and chassis fields, and the armor fields drawn. */
 function fieldTargets(armorLocations: string[]): Set<string> {
-  const paths = ["quirks", "name", "unitType", "frankenmech", "rulesLevel", "tons", "year", "era", "techBase", "configuration", ...CHASSIS_FIELDS.filter((f) => f.kind === "select").map((f) => f.path), ...armorLocations.map((l) => `armor.${l}`)];
+  const paths = ["quirks", "heavierStructure", "name", "unitType", "frankenmech", "rulesLevel", "tons", "year", "era", "techBase", "configuration", ...CHASSIS_FIELDS.filter((f) => f.kind === "select").map((f) => f.path), ...armorLocations.map((l) => `armor.${l}`)];
   return new Set(paths);
 }
 
@@ -1303,6 +1304,8 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
         <AlternativeRulesPanel record={record} onEdit={edit} readOnly={fixedHere} />
 
         {!chassis && <PowerPackPanel record={record} catalog={catalog} onEdit={edit} />}
+
+        {!chassis && <HeavierStructurePanel record={record} onEdit={edit} readOnly={fixedHere} />}
 
         <LevelThreePanel record={record} catalog={catalog} onEdit={edit} readOnly={fixedHere} />
 

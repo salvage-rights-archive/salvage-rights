@@ -84,7 +84,8 @@ const clanArmor = (type: string, record: MechRecord): boolean => {
 
 /** Why a 'Mech may not go to MegaMek at all, or undefined. MegaMek has no six-legged body, so a hexapod (data/hexapod.ts) is never exported
  * (owner, 2026-12-17): a quad file would drop its middle legs and change its structure. */
-export function mtfBlocked(record: Pick<MechRecord, "configuration" | "mounts">): string | undefined {
+export function mtfBlocked(record: Pick<MechRecord, "configuration" | "mounts" | "heavierStructure">): string | undefined {
+  if (record.heavierStructure !== undefined) return "MegaMek has no Heavier Internal Structure, so a 'Mech with it cannot be downloaded for MegaMekLab.";
   if (record.configuration === "hexapod") return "MegaMek has no six-legged body, so a hexapod cannot be downloaded for MegaMekLab.";
   if (/narrow-hull$/.test(record.configuration)) return "MegaMek has no narrow hull, so a 'Mech with one cannot be downloaded for MegaMekLab.";
   const turrets: readonly string[] = EXTENDABLE_TURRET_IDS;

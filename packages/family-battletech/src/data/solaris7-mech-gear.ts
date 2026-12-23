@@ -15,13 +15,14 @@ export const IS_HEAVY_LASER_CITE = book("Inner Sphere Heavy Laser, by Captain");
 export const CAPTAIN_RAILGUN_CITE = book("Railgun, by Captain");
 export const PENETRATOR_CITE = book("Penetrator Gauss round, by Mark Tsunami");
 export const HYPER_VELOCITY_LRM_CITE = book("Hyper-velocity LRM, by Lancehead");
+export const FALCON_CITE = book("Falcon anti-air missiles, by DeadFish");
 /** Special munitions of this file that fit launchers of several sizes: each bin counts as the standard rounds of its launcher. */
 export const SOLARIS7_ARTICLE_MUNITIONS: readonly string[] = ["ammo-hyper-velocity-lrm"];
 
 const TEAM = "the Salvage Rights Archive Team wrote out the rules and filled the gaps";
 
 export const SOLARIS7_MECH_GEAR_CREDIT =
-  "These rules let the players' 'Mechs of the old Solaris7 armories be played as they were designed. The items are the old site's and its members' ideas: the Clan Rotary AC/10 and AC/20 stood in the site's own weapon list, Lonely Coyote put one-shot Thunderbolts on three designs, and the armory Kinnetic Impact Weapons Industries sold the Recon Pod. The Rail Gun and the Anti-Air LRM are from the forum's book of contest designs, Technical Readout: Nuts & Bolts. Captain posted the Inner Sphere Heavy Laser and the Railgun on the forum. Mark Tsunami and Lancehead described the Penetrator round and the hyper-velocity LRM in articles on the site. The wording and everything marked \"Our part\" are ours.";
+  "These rules let the players' 'Mechs of the old Solaris7 armories be played as they were designed. The items are the old site's and its members' ideas: the Clan Rotary AC/10 and AC/20 stood in the site's own weapon list, Lonely Coyote put one-shot Thunderbolts on three designs, and the armory Kinnetic Impact Weapons Industries sold the Recon Pod. The Rail Gun and the Anti-Air LRM are from the forum's book of contest designs, Technical Readout: Nuts & Bolts. Captain posted the Inner Sphere Heavy Laser and the Railgun on the forum. Mark Tsunami, Lancehead and DeadFish described the Penetrator round, the hyper-velocity LRM and the Falcon missiles in articles on the site. The wording and everything marked \"Our part\" are ours.";
 
 export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
   {
@@ -108,6 +109,24 @@ export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
     text: "As the Narrow Hull, but each side torso has only 6 critical slots and the center torso has 24. Shots from the front or the rear get +2 to hit, and shots from a side get -1. The 'Mech costs 40% more.",
     ours: "The rule is Coalition's, in our words. The article leaves the critical roll in the center torso to the players: we let the first die pick the group of six slots, 1 to 4, and roll a 5 or 6 again. The year is ours: 3053, when the Bushwacker came out, which the article names as an example. The Battle Value counts the hull as 1 in the Target Movement Modifier, since what it gains from the front and the rear it partly loses from the sides.",
   },
+  {
+    letter: "",
+    title: "Heavier Internal Structure",
+    text: "Chosen in the 'Mech editor. A 'Mech gives 1, 2, 3 or 4% more of its tonnage to its internal structure, and the armor maximum of every location but the head grows by 20, 35, 45 or 50%. The armor is bought as usual. The 'Mech gains no structure points, adds 1 to all its Piloting Skill Rolls, and a structure or armor type that takes critical slots takes 2 more. Repairs to the structure take 25% longer.",
+    ours: "The rule is Coalition's, in our words. The weight is rounded with the rest of the structure, up to half a ton, and a part point of armor is lost. Stealth armor and other types with a fixed place for each slot take no more slots, and patchwork armor does not either. Each percent adds a tenth to the structure's price. The Battle Value counts the armor and not the piloting penalty. It is not for OmniMechs, FrankenMechs or 'Mechs over 100 tons.",
+  },
+  {
+    letter: "",
+    title: "Falcon IV",
+    text: "A round for an Arrow IV launcher that was made to fire it, 5 shots to a ton, against aircraft. Its range is that of the Arrow IV and a fifth more, up to 20 km high. Roll percentage dice to lock on: 75%, and 0.2% more for each ton of the target. Take 10% off for ECM and 10% for stealth armor on the target; a target with an active probe adds 10% instead, and neither counts. A DropShip is always locked on. A targeting computer and Artemis do not help. Then roll to destroy the engines: 100% less 0.5% for each ton, or 0.25% for an XL engine and 0.35% for a light one; 120% less 0.5% for a turbine. If that fails, every side but the nose takes 2 points and the aircraft loses 2 from its speed. Against a DropShip the chance is 20%, and 10% more for each earlier missile that failed; each failure takes a tenth off its speed. Fired at a 'Mech it flies unguided and does half the Arrow IV's damage.",
+    ours: "The rule is DeadFish's, in our words. The shots, the year (3067), the price (45,000 C-bills a ton) and the Battle Value, a ton of Arrow IV rounds, are ours. The Falcon rounds are rolled at the table; the app only carries them.",
+  },
+  {
+    letter: "",
+    title: "Falcon 5",
+    text: "A round for any Thunderbolt 5 launcher, 12 shots to a ton, against aircraft up to 5,000 feet high. Roll percentage dice to hit: 60%, and 0.3% more for each ton of the target. The launcher's targeting computer, Artemis IV and active probe add 10% each; ECM on the target cancels all three and takes 10% off. Stealth armor on the target takes 10% off. An active probe on the target adds 10% and cancels its own ECM and stealth armor, but the launcher's bonuses stay lost to ECM. Then roll to destroy the engines: 80% less 0.5% for each ton, and 10% more for each earlier missile that failed. For an XL engine that is 0.25% and 20%, for a light one 0.35% and 15%; a turbine starts from 100%. If it fails, every side but the nose takes 1 point and the aircraft loses 1 from its speed. It does nothing to a DropShip's engines.",
+    ours: "The rule is DeadFish's, in our words. The year 3080 is the article's. The shots are the Thunderbolt 5's, and so is the Battle Value. The price, 75,000 C-bills a ton, is ours.",
+  },
 ];
 
 /** The items' Battle Value and that of a ton of their ammunition, under the old system and the new alike. The rotaries' are worked back from the Battle Values printed for the designs that carry them. */
@@ -132,6 +151,8 @@ const NB_CREDIT = (item: string) => `The ${item} is from Technical Readout: Nuts
 const CAPTAIN_CREDIT = (item: string) => `The ${item} is by Captain, from the Solaris7 forum; ${TEAM}.`;
 
 const ARTICLE_CREDIT = (item: string, by: string) => `The ${item} is by ${by}, from an article on the old Solaris7 site; ${TEAM}.`;
+
+const FALCON_IV_NOTE = "Fires at aircraft and DropShips, from an Arrow IV launcher made for it. Roll percentage dice to lock on, then to destroy the engines; see the rules (fan-made).";
 
 export const SOLARIS7_MECH_GEAR: EquipmentGroup[] = [
   {
@@ -220,6 +241,14 @@ export const SOLARIS7_MECH_GEAR: EquipmentGroup[] = [
         id: "ammo-hyper-velocity-lrm-is", name: "Hyper-Velocity LRM Ammo", aliases: ["HVM LRM Ammo"], feeds: ["lrm"], shotsFactor: 0.5, availability: [{ from: 3067 }], reloadCostPerTon: 90_000,
         printedNote: "Damage 1 a missile, -1 to hit. An Anti-Missile System cannot stop them (fan-made).",
       },
+    ],
+  },
+  {
+    defaults: { kind: "ammunition", rulesLevel: "fan-made", checked: "text", tons: 1, slots: 1, units: ["mech", "industrialmech", "vehicle"], yearsInferred: true, cite: FALCON_CITE, credit: ARTICLE_CREDIT("Falcon missiles", "DeadFish") },
+    items: [
+      { id: "ammo-arrow-iv-falcon-is", name: "Falcon IV Ammo", aliases: ["Falcon IV Anti-Air Missile"], techBase: "inner-sphere", shotsPerTon: 5, availability: [{ from: 3067 }], reloadCostPerTon: 45_000, printedNote: FALCON_IV_NOTE },
+      { id: "ammo-arrow-iv-falcon-clan", name: "Falcon IV Ammo", aliases: ["Falcon IV Anti-Air Missile"], techBase: "clan", shotsPerTon: 5, availability: [{ from: 3067 }], reloadCostPerTon: 45_000, printedNote: FALCON_IV_NOTE },
+      { id: "ammo-thunderbolt-5-falcon-is", name: "Falcon 5 Ammo", aliases: ["Falcon 5 Anti-Air Missile"], techBase: "inner-sphere", shotsPerTon: 12, availability: [{ from: 3080 }], reloadCostPerTon: 75_000, printedNote: "Fires only at aircraft, from a Thunderbolt 5 launcher. Roll percentage dice to hit, then to destroy the engines; see the rules (fan-made)." },
     ],
   },
   {

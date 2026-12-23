@@ -31,6 +31,7 @@ import type { ArmorType, ConfigurationRow, IndustrialRules, MechType, MechTypeRo
 import { REAR_ARMOR_OWN_MAXIMUM, ruleInForce } from "../data/alternative-rules";
 import type { EditionRules } from "../data/master-rules";
 import { stemOf } from "./munitions";
+import { HEAVIER_STRUCTURE, heavierArmorMaximum, heavierStructureOf } from "../data/heavier-structure";
 import { customLevel, levelThreeFor, rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import type { OmniLinkCore } from "./omni-core";
@@ -266,6 +267,8 @@ export interface MechRecord {
   /** What our "as designed" house rule keeps of an old design that breaks its book's construction rules (docs/house-rule-solaris7-mechs.md, Fan-made): the tons it is over or under its
    * tonnage, and the names its findings start with for an item in a barred place or slots that are missing ("CASE", "Endo Steel"). Read by the checks alone, at Fan-made and above. Absent: none. */
   asDesigned?: { overTons?: number; unusedTons?: number; kept?: string[] };
+  /** The percent of its tonnage, 1 to 4, that the 'Mech gives to its structure on top of the usual share, for more armor (data/heavier-structure.ts, Fan-made). Absent: none. */
+  heavierStructure?: number;
   /** The play tier the design is built at, under an edition whose book grades its game (Battledroids: basic, advanced, expert; data/battledroids-tiers.ts). Absent: Expert, the tier of the design rules. */
   tier?: string;
   mounts: Mount[];
@@ -427,11 +430,14 @@ export const structureRowOf = (tons: number, editionId?: string): StructureRow |
 };
 /** The critical slots a structure type takes on this 'Mech: the superheavy table's where it prints one (endo steel 7, endo composite 4), else half
  * the type's own there, as every item takes (a Clan endo steel's 7 make 4), and the type's own on any other 'Mech. */
-export function structureSlotsOf(record: Pick<MechRecord, "tons" | "chassis">): number {
+export function structureSlotsOf(record: Pick<MechRecord, "tons" | "chassis" | "heavierStructure">): number {
   const type = own(STRUCTURE_TYPES.types, record.chassis.structure);
   if (!type) return 0;
-  return superheavyOf(record) ? (own(SUPERHEAVY.structure.slots, record.chassis.structure) ?? slotsFor(record, type.slots)) : type.slots;
+  return superheavyOf(record) ? (own(SUPERHEAVY.structure.slots, record.chassis.structure) ?? slotsFor(record, type.slots)) : type.slots + heavierSlots(record, type.slots);
 }
+
+/** The slots a Heavier Internal Structure adds to a structure or armor type: two where the type takes any (data/heavier-structure.ts). */
+export const heavierSlots = (record: Pick<MechRecord, "heavierStructure">, slots: number): number => (slots > 0 && heavierStructureOf(record) > 0 ? HEAVIER_STRUCTURE.extraSlots : 0);
 
 /** Whether a BattleMech runs on the TechManual's internal combustion engine, which our Custom levels allow (owner, 2026-12-23): it is built as an
  * IndustrialMech with that engine is, with no free heat sinks and with power amplifiers for its energy weapons (TechManual pp. 71 and 74). */
@@ -579,14 +585,14 @@ export function engineTons(type: string, rating: number, fractional = false, edi
 
 /** Structure weight: a tenth of the tonnage, times the type's factor, rounded up to a half ton; a tripod's is then 10 percent
  * heavier before that one rounding (IO:AE printed p.159; owner's ruling, 2026-12-22, by the printed Ares). null if unknown. */
-export function structureTons(type: string, tons: number, configuration = "biped", utilityShare: number | undefined = undefined, fractional = false, editionId?: string): number | null {
+export function structureTons(type: string, tons: number, configuration = "biped", utilityShare: number | undefined = undefined, fractional = false, editionId?: string, heavier = 0): number | null {
   const structure = own(STRUCTURE_TYPES.types, type);
   if (!structure || !structureRowOf(tons, editionId)) return null;
   // A superheavy 'Mech's structure weighs twice what the type's share of a standard one does (IO:AE printed p.155: 20, 10, 15 and 40 percent).
   // A utility 'Mech allocates a fixed share of its tonnage to internal structure, whatever the type (Maximum Tech p. 64, the share is the edition's data).
   const heavy = tons > SUPERHEAVY.standardMaxTons ? SUPERHEAVY.structure.weightMultiplier : 1;
   const share = utilityShare === undefined ? tons * STRUCTURE_WEIGHT.fractionOfTons * structure.weightFactor * heavy : tons * utilityShare;
-  const exact = share * (1 + (configurationOf(configuration)?.structureExtra ?? 0));
+  const exact = share * (1 + (configurationOf(configuration)?.structureExtra ?? 0)) + (tons * heavier) / 100; // a fan-made Heavier Internal Structure adds whole percents of the tonnage
   return fractional ? Math.round(exact * 100) / 100 : ceilHalf(exact); // fractional accounting keeps the fraction (Maximum Tech p. 57)
 }
 
@@ -715,7 +721,7 @@ export function layout(record: MechRecord, factsOf: FactsOf): Layout {
   } else if (armor) {
     // A type with a place for each slot takes as many as the configuration's places add up to (a tripod's third leg takes some).
     const spread = armorSpread(armor, record.configuration);
-    const needed = spread ? Object.values(spread).reduce((sum, n) => sum + slotsFor(record, n), 0) : slotsFor(record, armor.slots);
+    const needed = spread ? Object.values(spread).reduce((sum, n) => sum + slotsFor(record, n), 0) : slotsFor(record, armor.slots) + heavierSlots(record, armor.slots);
     partSlots.push({ part: "armor", needed, present: record.mounts.filter((m) => m.part === "armor").length });
   }
 
@@ -795,7 +801,7 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
   const { chassis } = record;
   const lines: WeightLine[] = [];
 
-  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true ? levelThreeFor(rulesetOf(record.editionId), record.rulesLevel)?.options.utility.structureShare : undefined, record.levelThree?.fractional === true, record.editionId) });
+  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true ? levelThreeFor(rulesetOf(record.editionId), record.rulesLevel)?.options.utility.structureShare : undefined, record.levelThree?.fractional === true, record.editionId, heavierStructureOf(record)) });
   const conversion = conversionTons(record);
   if (conversion !== null) lines.push({ label: "Conversion equipment", tons: conversion });
   lines.push({ label: "Engine", tons: engineTons(chassis.engine.type, engineRatingOf(record), record.levelThree?.fractional === true, record.editionId) });
@@ -899,8 +905,9 @@ export function armorCapacity(record: MechRecord): number {
  * maximum of its own (`rearArmorOwnMaximum`). */
 export function maxArmor(record: MechRecord): Partial<Record<LocationCode, number>> {
   const max: Partial<Record<LocationCode, number>> = {};
+  const heavier = heavierStructureOf(record);
   for (const [loc, points] of Object.entries(structurePoints(record)) as [LocationCode, number][]) {
-    max[loc] = loc === "HD" ? (superheavyOf(record) ? SUPERHEAVY.structure.headMaxArmor : HEAD_MAX_ARMOR.points) : points * 2;
+    max[loc] = loc === "HD" ? (superheavyOf(record) ? SUPERHEAVY.structure.headMaxArmor : HEAD_MAX_ARMOR.points) : heavierArmorMaximum(points * 2, heavier);
   }
   return max;
 }

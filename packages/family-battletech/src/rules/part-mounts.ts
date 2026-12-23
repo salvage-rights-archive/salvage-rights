@@ -1,7 +1,7 @@
 // The structure and armor slot mounts a record needs for its types: one type all over, or patchwork armor (Tactical Operations: AUE p.189),
 // each location's type taking its own slots there. Shared by the editor and the file readers.
-import { ARMOR, STRUCTURE_TYPES } from "../data/chassis";
-import { armorTypeAt, configurationOf, partMountBase, patchworkActive, patchworkSlotsFor } from "./mech";
+import { ARMOR, STRUCTURE_TYPES, type ArmorType } from "../data/chassis";
+import { armorSpread, armorTypeAt, configurationOf, heavierSlots, partMountBase, patchworkActive, patchworkSlotsFor } from "./mech";
 import type { LocationCode, MechRecord } from "./mech";
 
 const PART_TABLES = { structure: STRUCTURE_TYPES, armor: ARMOR } as const;
@@ -19,6 +19,14 @@ export function setPartType(draft: MechRecord, part: "structure" | "armor", type
     return;
   }
   bringPartMounts(draft, part, type);
+}
+
+/** Sets the percent of the tonnage a Heavier Internal Structure adds (data/heavier-structure.ts), 0 for none, and brings the structure and armor slots to what the types then need. One edit. */
+export function setHeavierStructure(draft: MechRecord, percent: number): void {
+  if (percent > 0) draft.heavierStructure = percent;
+  else delete draft.heavierStructure;
+  bringPartMounts(draft, "structure", draft.chassis.structure);
+  syncArmorMounts(draft);
 }
 
 /** Sets one location's patchwork armor type (Tactical Operations: AUE p.189); the chassis' own type, or none, takes the choice away. One edit. */
@@ -90,16 +98,18 @@ function bringPartMounts(draft: MechRecord, part: "structure" | "armor", type: s
   const table = PART_TABLES[part].types;
   const row = Object.hasOwn(table, type) ? table[type] : undefined;
   if (!row) return;
+  // An armor with a place for each slot (stealth) keeps to its places: the heavier structure adds none there.
+  const slots = row.slots + (part === "armor" && armorSpread(row as ArmorType, draft.configuration) !== undefined ? 0 : heavierSlots(draft, row.slots));
   const mine = draft.mounts.filter((m) => m.part === part);
   for (const m of mine) m.name = row.name;
-  if (mine.length > row.slots) {
+  if (mine.length > slots) {
     // The surplus comes first from the unplaced, then from the highest slot.
     const order = [...mine].sort((a, b) => Number(a.location !== null) - Number(b.location !== null) || (b.slot ?? -1) - (a.slot ?? -1));
-    const gone = new Set(order.slice(0, mine.length - row.slots).map((m) => m.id));
+    const gone = new Set(order.slice(0, mine.length - slots).map((m) => m.id));
     draft.mounts = draft.mounts.filter((m) => !gone.has(m.id));
   }
-  let have = Math.min(mine.length, row.slots);
-  for (let n = 1; have < row.slots; n++) {
+  let have = Math.min(mine.length, slots);
+  for (let n = 1; have < slots; n++) {
     const id = `${part}-${n}`;
     if (draft.mounts.some((m) => m.id === id)) continue;
     draft.mounts.push({ id, equipmentId: null, part, name: row.name, techBase: partMountBase(row, draft.techBase), location: null, slot: null });

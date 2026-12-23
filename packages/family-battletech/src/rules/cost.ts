@@ -5,6 +5,7 @@
 // (Master Rules, Revised pp. 149-151; The BattleTech Compendium pp. 128-131) the edition's list and parts gate every price, its page cites replace TechManual's,
 // and the OmniMech's quarter is its own "OmniMech conversion" line (Master Rules, Revised p. 149; The BattleTech Compendium p. 128) where the
 // current books multiply the whole sum by 1.25.
+import { heavierStructureOf } from "../data/heavier-structure";
 import { NARROW_HULL_CITE, narrowHullOf } from "../data/narrow-hull";
 import { quirksOffered, reputationFactor } from "./quirks";
 import { CONVERSION_GEAR_COST } from "../data/transformable-gear";
@@ -369,9 +370,10 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const structure = !structureListed ? undefined : heavySuper ? (heavyPrice === undefined ? undefined : { perTon: heavyPrice, cite: SUPERHEAVY_COST.cite, assumed: heavyShared !== undefined }) : own(STRUCTURE_COST.rows, chassis.structure);
   if (structure && tonsKnown) {
     const factor = special?.structureFactor ?? 1;
+    const heavier = (10 + heavierStructureOf(record)) / 10; // ours: each percent more of the tonnage is a tenth more structure to pay for
     if (structure.assumed) assume(`Internal structure "${chassis.structure}"`);
     const source = factor === 1 ? { cite: structure.cite ?? STRUCTURE_COST.cite, checked: STRUCTURE_COST.checked } : { cite: special?.cite ?? STRUCTURE_COST.cite, checked: special?.checked ?? STRUCTURE_COST.checked };
-    add(structural, `Internal structure (${chassis.structure})`, structure.perTon * tons * factor, `${money(structure.perTon)} x ${tons}${factor === 1 ? "" : ` x ${factor}`}`, source, levelThree("structure", chassis.structure));
+    add(structural, `Internal structure (${chassis.structure})`, structure.perTon * tons * factor * heavier, `${money(structure.perTon)} x ${tons}${factor === 1 ? "" : ` x ${factor}`}${heavier === 1 ? "" : ` x ${String(heavier)} (Heavier Internal Structure)`}`, source, levelThree("structure", chassis.structure));
   } else if (tonsKnown) skip(`Internal structure "${chassis.structure}"`, noPrice(configListed ? "structure" : "configuration", configListed ? chassis.structure : record.configuration, "the cost table has no such structure"));
 
   // Actuators: the arms and legs the configuration has (a quad's legs carry a full set each, as the book's quad example prices them)

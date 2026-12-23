@@ -13,6 +13,7 @@ import { copyName, fitToEdition, unclaim } from "./edition-fit";
 import { lowestLevelFor, levelAtLeast, levelRow } from "./levels";
 import { ALTERNATIVE_RULES, REAR_ARMOR_OWN_MAXIMUM, alternativeRulesOf } from "../data/alternative-rules";
 import { armorTypesUsed, configurationOf, maxArmor, maySplitRow, mechTypeOf, patchworkActive, splitOf } from "./mech";
+import { setHeavierStructure } from "./part-mounts";
 import type { MechRecord } from "./mech";
 import { mechOmni, resolveAll, resolveBase } from "./omni";
 import type { OmniChassis } from "./omni";
@@ -220,6 +221,11 @@ export function copyToEdition(record: MechRecord, targetEditionId: string, catal
   if (hasPowerPacks(record) && !powerPacksInEdition(targetEditionId)) {
     delete copy.powerPacks;
     dropped.push({ what: "Swappable power packs", why: `The copy keeps the installed pack and leaves the others off; ${targetName(targetEditionId)} does not offer this rule (${POWER_PACK_BOOK}).` });
+  }
+  // Coalition's Heavier Internal Structure goes with a copy to any Classic edition at a Custom level; elsewhere the copy leaves it off, and the armor check says what no longer fits.
+  if (record.heavierStructure !== undefined && target.game !== "classic") {
+    setHeavierStructure(copy, 0);
+    dropped.push({ what: "Heavier Internal Structure", why: `The copy leaves it off; ${targetName(targetEditionId)} does not offer this rule.` });
   }
   // A tier is the book of Battledroids and no other: a copy to an edition that grades no game leaves it behind.
   if (target.rules?.tiers === undefined) delete copy.tier;

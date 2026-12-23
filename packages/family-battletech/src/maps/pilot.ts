@@ -12,6 +12,7 @@
  * adds -2 (p. 59). A shut-down 'Mech or one with its warrior unconscious fails every roll (p. 59). A failed roll puts the
  * 'Mech on the ground, and the warrior rolls again to escape 1 point of damage (p. 69).
  */
+import { HEAVIER_STRUCTURE } from "../data/heavier-structure";
 import { rollDice, rollValue } from "@salvage-rights/shared";
 import { TW_FACING_AFTER_FALL } from "../data/tw-tables";
 import { gyroState, legState, legsOf } from "./critical";
@@ -108,6 +109,7 @@ export function damageTerms(unit: Roller): Term[] {
   if (gyro !== null && gyro.hits > 0 && !gyro.destroyed) terms.push({ label: "gyro hit", value: gyro.heavy && gyro.hits === 1 ? 1 : 3 });
   if (unit.body === "quad" && !legLost) terms.push({ label: "four legs, p. 59", value: -2 });
   if (hexapod && !legLost) terms.push({ label: "six legs (6 Legged mechs, rule H)", value: -2 });
+  if (unit.heavyFrame === true) terms.push({ label: "Heavier Internal Structure, Solaris7", value: HEAVIER_STRUCTURE.piloting });
   return terms;
 }
 

@@ -3,6 +3,7 @@
 // know (an unknown part or an unmatched mount simply asks nothing of the level).
 import { INTRODUCTORY_PARTS, ARMOR, FRANKENMECH, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINK_RULES, HEAT_SINKS, MIXED_TECHNOLOGY, PATCHWORK_ARMOR, RULES_LEVELS, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { PartFacts, RulesLevel, RulesLevelRow, Span } from "../data/chassis";
+import { HEAVIER_STRUCTURE_CITE } from "../data/heavier-structure";
 import { CLASSIC, apocryphalIn, buildsUnitType, fanMadeOpen, inGame, levelThreeRules, listed, listedLevel, listsOpen, partListed, partOffered, rowListed, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import { alternativeRulesUsed } from "../data/alternative-rules";
@@ -314,6 +315,8 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   for (const rule of magazineRulesUsed(ruleset, record)) items.push({ what: "option", name: `Optional rule: ${rule.short}`, level: magazineRuleLevel(rule, ruleset), cite: { book: magazineRuleBook(rule), page: rule.page }, where: { field: "alternativeRules" } });
   // The team's own house rule (docs/house-rule-reverse-omnimech.md): Fan-made wherever it is used.
   if ((record.powerPacks?.length ?? 0) > 0) items.push({ what: "option", name: "Reverse OmniMech power packs", level: "fan-made", cite: { book: "Reverse OmniMech, an idea by Pleiades Mechworks; house rule written by the Salvage Rights Archive Team", page: 1 }, where: { field: "powerPacks" } });
+  // Coalition's Heavier Internal Structure (data/heavier-structure.ts): Fan-made wherever it is used.
+  if (record.heavierStructure !== undefined) items.push({ what: "option", name: "Heavier Internal Structure", level: "fan-made", cite: HEAVIER_STRUCTURE_CITE, where: { field: "heavierStructure" } });
   // The Level Three construction options of Maximum Tech (pp. 62-65), each the level of the book that lists it. Its very light 'Mechs (p. 64) are the
   // 10 and 15 tons the Fourth Edition builds too, so the weight is read here before the walk's Licensed non-canon offer below.
   const options = levelThreeRules(ruleset)?.options;

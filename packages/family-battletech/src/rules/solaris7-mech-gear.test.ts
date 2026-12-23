@@ -50,18 +50,18 @@ describe("the units of the old forum and of its story", () => {
 });
 
 describe("the fan-made gear", () => {
-  it("is offered to 'Mechs only, but for the two rounds of the site's articles, in both editions the designs use, with the old site's weights and slots", () => {
+  it("is offered to 'Mechs only, but for the rounds of the site's articles, in both editions the designs use, with the old site's weights and slots", () => {
     const ids = SOLARIS7_MECH_GEAR.flatMap((group) => group.items.map((item) => item.id));
     for (const edition of [MR, TW]) {
-      const offered = (unit: "vehicle" | "mech") => new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => catalog.offered(edition, { techBase, year: 3070, unit, level: "unlimited" }).map((row) => row.id)));
+      const offered = (unit: "vehicle" | "mech") => new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => catalog.offered(edition, { techBase, year: 3080, unit, level: "unlimited" }).map((row) => row.id)));
       expect(ids.filter((id) => !offered("mech").has(id))).toEqual([]);
-      expect(ids.filter((id) => offered("vehicle").has(id))).toEqual(["ammo-gauss-rifle-penetrator-is", "ammo-hyper-velocity-lrm-is"]);
+      expect(ids.filter((id) => offered("vehicle").has(id))).toEqual(["ammo-gauss-rifle-penetrator-is", "ammo-hyper-velocity-lrm-is", "ammo-arrow-iv-falcon-is", "ammo-arrow-iv-falcon-clan", "ammo-thunderbolt-5-falcon-is"]);
       const figures = (id: string) => [catalog.rowFor(id, edition)?.tons, catalog.rowFor(id, edition)?.slots];
       expect([figures("rotary-ac-10-clan"), figures("rotary-ac-20-clan"), figures("thunderbolt-5-one-shot-is"), figures("recon-pod-is")]).toEqual([[14, 7], [16, 10], [1, 1], [0.5, 1]]);
     }
   });
   it("has each item in the players' write-up", () => {
-    expect(SOLARIS7_MECH_RULES.map((rule) => rule.title)).toEqual(["As designed", "Clan Rotary AC/10", "Clan Rotary AC/20", "Thunderbolt (OS)", "Recon Pod", "Rail Gun", "Anti-Air LRM", "Inner Sphere Heavy Laser", "Railgun", "Penetrator Gauss rounds", "Hyper-velocity LRMs", "Claws and combustion engines", "Narrow Hull", "Narrow Hull, second generation"]);
+    expect(SOLARIS7_MECH_RULES.map((rule) => rule.title)).toEqual(["As designed", "Clan Rotary AC/10", "Clan Rotary AC/20", "Thunderbolt (OS)", "Recon Pod", "Rail Gun", "Anti-Air LRM", "Inner Sphere Heavy Laser", "Railgun", "Penetrator Gauss rounds", "Hyper-velocity LRMs", "Claws and combustion engines", "Narrow Hull", "Narrow Hull, second generation", "Heavier Internal Structure", "Falcon IV", "Falcon 5"]);
   });
   it("has Captain's two weapons, the laser worth what the Clans' own of the same damage and range is", () => {
     const row = (id: string) => catalog.rowFor(id, "total-warfare");

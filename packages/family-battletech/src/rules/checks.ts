@@ -30,6 +30,7 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
+import { HEAVIER_STRUCTURE, HEAVIER_STRUCTURE_CITE, heavierStructureOf } from "../data/heavier-structure";
 import { apocryphalAt, buildsUnitType, customLends, fanMadeOpen, lendsStarLeague, levelThreeFor, levelThreeRules, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { REAR_ARMOR_OWN_MAXIMUM, alternativeRule, alternativeRulesUsed, ruleCite } from "../data/alternative-rules";
@@ -315,6 +316,12 @@ function slotsCheck({ record, layout }: CheckInput): Finding[] {
 
 function armorCheck({ record, layout, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
+  if (record.heavierStructure !== undefined) {
+    const at = { where: { field: "heavierStructure" }, cite: HEAVIER_STRUCTURE_CITE };
+    if (heavierStructureOf(record) === 0) out.push(finding("armor", "error", `A Heavier Internal Structure takes 1 to ${String(HEAVIER_STRUCTURE.most)}% more of the tonnage, in whole percents; this 'Mech has ${num(record.heavierStructure)}.`, at));
+    else if (record.frankenmech !== undefined || superheavyOf(record) !== undefined) out.push(finding("armor", "error", "A Heavier Internal Structure is for a 'Mech of 100 tons or less that is not a FrankenMech.", at));
+    else out.push(finding("armor", "note", `Heavier Internal Structure, ${num(record.heavierStructure)}% of the tonnage: add 1 to every Piloting Skill Roll.`, at));
+  }
   const max = maxArmor(record);
   const ruleset = rulesetOf(record.editionId);
   const ownRear = rearArmorOwnMaximum(record);
