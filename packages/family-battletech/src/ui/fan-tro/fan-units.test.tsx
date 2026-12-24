@@ -134,18 +134,24 @@ describe("the chassis rule", () => {
 });
 
 describe("the chassis list", () => {
-  it("opens every model of a chassis", () => {
+  it("shows every chassis, a page at a time", () => {
     render(<MemoryRouter><ChassisList groups={MAKERS} noun="chassis" /></MemoryRouter>);
     for (let more = screen.queryByRole("button", { name: /^Show more/ }); more !== null; more = screen.queryByRole("button", { name: /^Show more/ })) fireEvent.click(more);
+    const labels = new Set([...document.querySelectorAll("select")].map((one) => one.getAttribute("aria-label") ?? one.labels[0]?.textContent));
+    expect(MAKERS.filter((one) => one.models.length > 1 && !labels.has(`${one.chassis} ${choiceWord(one)}`)).map((one) => one.chassis)).toEqual([]);
+  });
+
+  it("opens every model of a chassis", () => {
+    // One chassis at a time: every choice draws the list again, and with the whole list that took 20 seconds.
     for (const group of MAKERS.filter((one) => one.models.length > 1)) {
+      const { unmount } = render(<MemoryRouter><ChassisList groups={[group]} noun="chassis" /></MemoryRouter>);
       const choice = screen.getByLabelText<HTMLSelectElement>(`${group.chassis} ${choiceWord(group)}`);
-      // Its own row, not the page: a search of the whole page for each of the models took 8 seconds and more.
-      const row = within(choice.closest("li") as HTMLElement);
       for (const one of group.models) {
         fireEvent.change(choice, { target: { value: one.id } });
-        expect(row.getByRole("link", { name: `${one.name}: Open` }).getAttribute("href")).toBe(one.editor);
-        expect(row.queryByRole("link", { name: `${one.name}: Alpha Strike card` })?.getAttribute("href")).toBe(one.card);
+        expect(screen.getByRole("link", { name: `${one.name}: Open` }).getAttribute("href")).toBe(one.editor);
+        expect(screen.queryByRole("link", { name: `${one.name}: Alpha Strike card` })?.getAttribute("href")).toBe(one.card);
       }
+      unmount();
     }
   });
 });
