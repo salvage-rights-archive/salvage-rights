@@ -54,7 +54,7 @@ describe("The sites found but not built yet", () => {
   });
 
   it("marks every site with the orange X, from the wiring code, but for those that are built, and turns it yellow or green when games are added", () => {
-    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"], ["cavalier_cavalry", "all"], ["reggnet_darkphoenix", "some"]]);
+    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"], ["cavalier_cavalry", "all"], ["aanhet", "all"], ["ajfroggie", "all"], ["reggnet_darkphoenix", "some"]]);
     const sample = NOT_BUILT[0] as ArchaeologyLead;
     expect(leadState({ ...sample, builtIn: ["Classic"] })).toBe("some");
     expect(leadState({ ...sample, builtIn: ["Classic", "Alpha Strike"] })).toBe("all");
@@ -62,7 +62,7 @@ describe("The sites found but not built yet", () => {
 
   it("states the scope in one line: sites, works and the kinds", () => {
     // The built sites and those whose files import are not among the "not built yet".
-    expect(NOT_BUILT.length).toBe(ARCHAEOLOGY_LEADS.length - 3 - ARCHAEOLOGY_LEADS.filter((lead) => lead.importable !== undefined).length);
+    expect(NOT_BUILT.length).toBe(ARCHAEOLOGY_LEADS.filter((lead) => lead.builtIn === undefined && lead.importable === undefined).length);
     const totals = leadTotals(NOT_BUILT);
     expect(totals.sites).toBe(NOT_BUILT.length);
     expect(totals.works).toBe(NOT_BUILT.reduce((sum, lead) => sum + leadWorkCount(lead), 0));

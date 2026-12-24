@@ -26,7 +26,7 @@ export interface ArchaeologyLead {
   /** The site is still online and gives its designs as files our import reads, so we keep no copy: each design's page there, which has its download. */
   readonly importable?: readonly (readonly [design: string, page: string])[];
   /** `importable` links the downloads themselves, each a .zip of several designs; how many files they hold, and how many of those have an item the app lacks. */
-  readonly packs?: { readonly files: number; readonly gaps: number };
+  readonly packs?: { readonly files: number; readonly gaps: number; /** What else a player should know of them. */ readonly note?: string };
   /** `importable` links folders of MegaMek files (.mtf, .blk); how many they hold, and how many of those have a part the app lacks. */
   readonly megamek?: { readonly files: number; readonly gaps: number; /** Those the app cannot open yet, and what they are. */ readonly shut?: readonly [files: number, what: string] };
 }
@@ -92,14 +92,18 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "geo-timesquare7105", title: "Crossfire Commando's (TimesSquare)", url: "http://geocities.com/TimesSquare/Hangar/7105/battletech.html", archive: "https://web.archive.org/web/20090805053047/http://geocities.com/TimesSquare/Hangar/7105/battletech.html", credit: "the site's author", counts: { Units: 5, Rules: 1, Scenarios: 2, RPG: 5 }, offline: true },
   { id: "kieran_sheets", title: "Custom record sheets (public Google Drive folder)", url: "https://drive.google.com/drive/folders/18chMT5KQApwqgA6UbEZ4ZfwPO2lyJK7C", credit: "the site's author", counts: { Tools: 1 } },
   { id: "geo-darkknights", title: "Dark Knights", url: "http://geocities.com/fedcom_regular/battletech.html", archive: "https://web.archive.org/web/20090902094411/http://geocities.com/fedcom_regular/battletech.html", credit: "the Dark Knights", counts: { Rules: 1, Campaigns: 1 }, offline: true },
-  { id: "aanhet", title: "Denebola's Warriors and Open-TRO", url: "http://games.aanhet.net/bt/", credit: "Denebola's Warriors and Open-TRO", counts: { Units: 13, Rules: 1, Tools: 1 } },
+  { id: "aanhet", title: "Denebola's Warriors and Open-TRO", url: "http://games.aanhet.net/bt/", credit: "Denebola's Warriors and Open-TRO", counts: { Units: 13, Rules: 2, Tools: 1 }, builtIn: ["Classic", "Alpha Strike"] },
   { id: "geo-the_devillin", title: "Designs of Old and An Alternate Future", url: "http://geocities.com/the_devillin/battletech.html", archive: "https://web.archive.org/web/20091026171851/http://geocities.com/the_devillin/battletech.html", credit: "the site's author", counts: { Units: 26, Campaigns: 1 }, offline: true },
   { id: "geo-crossmanfsc2003", title: "Esskay Industries 'Mech Warehouse", url: "http://geocities.com/crossmanfsc2003/battletech.html", archive: "https://web.archive.org/web/20090807113410/http://geocities.com/crossmanfsc2003/battletech.html", credit: "Esskay Industries", counts: { Rules: 1 }, offline: true },
   { id: "explorers_column", title: "Explorer's Column", url: "http://outbound-light.seesaa.net/", archive: "https://web.archive.org/web/2/http://outbound-light.seesaa.net/", credit: "ROM", counts: { Scenarios: 3 }, offline: true },
   { id: "archiveorg-fan", title: "Fan files on the Internet Archive", url: "https://archive.org/details/override-core-rules-reference-v-5.2", credit: "Death From Above Wargaming (Override rules); the Mech Designer's author", counts: { Rules: 1, Tools: 1 } },
   { id: "geo-fmhomebrew", title: "Field Manual: Homebrew", url: "http://geocities.com/fmhomebrew/", archive: "https://web.archive.org/web/20090727160416/http://geocities.com/fmhomebrew/", credit: "the site's author", counts: { Rules: 2 }, offline: true },
   { id: "flames_of_vengence", title: "Flames of Vengence (MechForce UK chapter, Crawley)", url: "http://www.flames-of-vengence.co.uk/", archive: "https://web.archive.org/web/2/http://www.flames-of-vengence.co.uk/", credit: "Flames of Vengence chapter", counts: { Units: 67, Rules: 3, Scenarios: 4, Factions: 2 }, offline: true },
-  { id: "ajfroggie", title: "Froggie's BattleTech Page", url: "http://www.ajfroggie.com/battletech/", credit: "Froggie", counts: { Units: 1 } },
+  { id: "ajfroggie", title: "Froggie's BattleTech Page", url: "http://www.ajfroggie.com/battletech/", credit: "Froggie, with designs and ideas of rec.games.mecha writers", counts: { Units: 35, Equipment: 7, Rules: 9 }, builtIn: ["Classic", "Alpha Strike"], packs: { files: 75, gaps: 3, note: "The designs under 40 tons were weighed to the fraction of a ton, so our half tons put most of them half a ton over. The WarShip is an .hma file: choose it in the import for fighters and ships." }, importable: [
+    ["All 68 of Froggie's own (.zip)", "http://www.ajfroggie.com/battletech/hmpro/froggies-mechs.zip"],
+    ["Thor ST TH7-O by RoosterST, its base and five layouts (files at the end of the page)", "http://www.ajfroggie.com/battletech/rgm/th7-o.htm"],
+    ["Potemkin-FC WarShip (.hma, linked on its page)", "http://www.ajfroggie.com/battletech/at2/warships/potemkin-fc.htm"],
+  ] },
   { id: "geo-hyperaviator", title: "Hyperaviator BattleTech pages", url: "http://www.hyperaviator.com/battletechpicsframe.htm", archive: "https://web.archive.org/web/20051226080350/http://www.hyperaviator.com/battletechpicsframe.htm", credit: "Topgun505", counts: { Rules: 2, Tools: 4 }, offline: true },
   { id: "anet_spheretech", title: "Inner Sphere TRO (users.anet.com/~cplkagan)", url: "http://users.anet.com/~cplkagan/equipment/spheretech/index.html", archive: "https://web.archive.org/web/2/http://users.anet.com/~cplkagan/equipment/spheretech/index.html", credit: "cplkagan", counts: { Units: 16 }, offline: true },
   { id: "snordirregulars", title: "Irregulares de Cranston Snord", url: "http://snordirregulars.blogspot.com/", archive: "https://web.archive.org/web/2/http://snordirregulars.blogspot.com/", credit: "Pompeyo", counts: { Scenarios: 12, Factions: 1 } },

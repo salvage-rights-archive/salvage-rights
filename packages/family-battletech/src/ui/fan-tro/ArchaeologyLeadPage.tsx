@@ -9,6 +9,7 @@ import { ASSAULT_GAUSS_ID, CAVALIER_ID, CLAN_2830, CLAN_2830_UNITS, HAAC_ID } fr
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, HEDGEHOG_ID } from "../../data/dragons-hobbies";
 import { DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
 import { LIVE_FICTION } from "../../data/live-fiction";
+import { LIVE_MECHS, LIVE_MECH_SITES } from "../../data/live-mechs";
 import { siteRules } from "../../data/site-rules";
 import { SITE_SCENARIOS } from "../../data/site-scenarios";
 import { FAN_UNITS_PAGE, LIVE_FICTION_PAGE, SITES_PAGE, bayHref, gearHref, leadDigest, leadKinds, leadMeta, leadState, leadWiring, ruleHref, scenarioHref } from "./archaeology";
@@ -62,10 +63,12 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
     { label: "Credited to", value: lead.credit },
     { label: "Status", value: lead.offline === true ? "No longer online" : "Still online" },
     { label: "Original address", value: lead.url },
-    { label: "In our games", value: lead.importable === undefined ? wiringWords(leadWiring(lead)) : "Not kept here: its files can be imported." },
+    { label: "In our games", value: lead.importable === undefined ? wiringWords(leadWiring(lead)) : lead.builtIn === undefined ? "Not kept here: its files can be imported." : "Some are built in, and some are files you can import." },
   ];
   const battles = SITE_SCENARIOS.filter((one) => one.site === lead.id).map(({ id, name }) => [`Scenario: ${name}`, scenarioHref(id)] as const);
-  const built = [...(IN_THE_APP[lead.id] ?? []), ...(siteRules(lead.id) === undefined ? [] : [["Its table rules", ruleHref(lead.id)] as const]), ...(battles.length > MANY ? [] : battles)];
+  const maker = LIVE_MECH_SITES.find((site) => site.id === lead.id)?.maker;
+  const mechs = LIVE_MECHS.filter((row) => row[4].id === lead.id).length;
+  const built = [...(IN_THE_APP[lead.id] ?? []), ...(maker === undefined ? [] : [[`${String(mechs)} of its 'Mechs`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(maker)}`] as const]), ...(siteRules(lead.id) === undefined ? [] : [["Its table rules", ruleHref(lead.id)] as const]), ...(battles.length > MANY ? [] : battles)];
   const { data: titles, problem, retry } = useDigest<Titles>(leadDigest(lead));
   // Fiction on a site that is still online is linked there, not kept here.
   const fiction = lead.offline === true ? undefined : LIVE_FICTION.find((site) => site.id === lead.id);
@@ -145,7 +148,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
           ) : (
             <>
               <p>
-                {`The site still gives these away as files of old 'Mech builders, so we link them and keep no copy. We tried all ${String(lead.packs.files)} files and each one opens; ${String(lead.packs.gaps)} have an item the app does not know, and the import says which.`}
+                {`The site still gives these away as files of old 'Mech builders, so we link them and keep no copy. We tried all ${String(lead.packs.files)} files and each one opens; ${String(lead.packs.gaps)} have an item the app does not know, and the import says which.${lead.packs.note === undefined ? "" : ` ${lead.packs.note}`}`}
               </p>
               <ol>
                 <li>Download a pack below. It is a .zip of one or more designs.</li>

@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Froggie's BattleTech Page: missiles, MechBall and 75 design files",
+    text: "Froggie's page has been online since the AeroTech 2 days. Its house rules are now under Fan rules: fighter missiles and chaff, refueling, armed JumpShips, capital weapons on DropShips, and MechBall, which is football with 'Mechs. We link its 74 'Mech files and one WarShip for you to import, and we built three more 'Mechs it gives as text only.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
+    title: "Open-TRO: twelve 'Mechs of Denebola's Warriors",
+    text: "The Open-TRO rebuilds Star League 'Mechs for the 3050s, most of them with plenty of anti-missile systems. Twelve are in the Fan TROs, from the 35-ton Spector to two King Crabs, ready for Classic BattleTech and Alpha Strike. Its stories are on the site, which is still online.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "COIL beams, the PPC-X and Enhanced LRTs",
     text: "Two weapons from the video games are in the builders as Fan-made gear, with tabletop figures players worked out in public threads: the COIL-S, COIL-M and COIL-L, which hit harder the faster their 'Mech runs, and the PPC-X, which fires three bolts. A COIL's Battle Value follows its 'Mech's speed. The map board fires them at the figures shown, so work out the running damage and the bolts yourself. The Enhanced LRT 5 to 20, the Enhanced LRM's underwater form, are there too, at Experimental. No book prints a Battle Value for them, so a design with one says so. Files from Jeff's BattleTech Tools bring all of them in.",
   },

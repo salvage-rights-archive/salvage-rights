@@ -530,13 +530,17 @@ test("table rules of sites still online, the C4 parts and the import pages are c
   await page.screenshot({ path: info.outputPath("oldtimer.png"), fullPage: true });
 });
 
-test("Outworlds Wastes and Operation Lancaster: site, league rules and scenarios are clean at 320 px and on a laptop", async ({ page }, info) => {
-  test.setTimeout(120_000);
+test("Outworlds Wastes, Operation Lancaster, Froggie and Open-TRO: site, league rules and scenarios are clean at 320 px and on a laptop", async ({ page }, info) => {
+  test.setTimeout(240_000);
   for (const [name, path] of [
     ["wastes", "/archaeology/site?id=outworlds_wastes"],
     ["wastes-rules", "/rules/rule?id=outworlds_wastes"],
     ["renorsal", "/scenarios/scenario?id=outworlds-renorsal"],
     ["lancaster", "/archaeology/site?id=operation_lancaster"],
+    ["froggie", "/archaeology/site?id=ajfroggie"],
+    ["froggie-rules", "/rules/rule?id=ajfroggie"],
+    ["open-tro", "/archaeology/site?id=aanhet"],
+    ["open-tro-rules", "/rules/rule?id=aanhet"],
   ] as const) {
     for (const width of [320, 1280]) {
       await page.setViewportSize({ width, height: 800 });

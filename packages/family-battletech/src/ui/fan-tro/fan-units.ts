@@ -2,6 +2,7 @@
 // (what groups it, chassis-groups.ts), its model, its maker, and where it opens.
 import { pleiadesWiring } from "../../data/fan-tro-wiring";
 import type { Wiring } from "../../data/fan-tro-wiring";
+import { LIVE_MECHS } from "../../data/live-mechs";
 import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_AERO } from "../../data/pleiades-aero";
@@ -327,7 +328,33 @@ const aberUnits = (): FanUnit[] => {
   ];
 };
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+/** The text-only 'Mechs of sites still online (rules/live-mechs.ts). */
+const liveMechUnits = (): FanUnit[] =>
+  LIVE_MECHS.map(([id, chassis, model, tons, site, page, by]) => {
+    const query = `id=${encodeURIComponent(id)}`;
+    const name = `${chassis} ${model}`;
+    return {
+      chassis,
+      type: "'Mech",
+      mass: massText(tons),
+      id,
+      name,
+      model: modelOf({ model, name }),
+      maker: site.maker,
+      about: siteHref(site.id),
+      ...(by === undefined ? {} : { by }),
+      origin: page,
+      editor: `${PAGES.mech.editor}?${query}`,
+      sheet: `${PAGES.mech.sheet}?${query}`,
+      card: cardHref(id),
+      wiring: [
+        { game: "Classic", wired: true },
+        { game: "Alpha Strike", wired: true },
+      ],
+    };
+  });
+
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...liveMechUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);

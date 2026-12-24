@@ -1,5 +1,6 @@
 // Table rules of fan sites that are still online, each a page of its own under Fan rules. The sites keep their text, so the wording here is ours, with the
 // credit first and a link to every page. You roll these at the table: neither the map board nor the Alpha Strike table uses them.
+import { FROGGIE_RULES } from "./ajfroggie";
 import { DARK_PHOENIX, DARK_PHOENIX_ID, DARK_PHOENIX_URL } from "./dark-phoenix";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, DRAGONS_HOBBIES_RULES, DRAGONS_HOBBIES_RULES_CREDIT, DRAGONS_HOBBIES_RULE_PAGES } from "./dragons-hobbies";
 import type { HexapodRule } from "./hexapod";
@@ -26,6 +27,23 @@ const SUNDERED = "https://www.sunderedepoch.org/images/pdfs/BattleTech/";
 
 export const SITE_RULES: readonly SiteRules[] = [
   OUTWORLDS_WASTES_RULES,
+  FROGGIE_RULES,
+  {
+    id: "aanhet",
+    maker: "Denebola's Warriors and Open-TRO",
+    name: "Vehicle crews that get out, and two refits",
+    line: "A house rule of Denebola's Warriors, and refits of the Dervish and the Hitman.",
+    credit: `These are from the site of Denebola's Warriors and its Open-TRO. ${online}`,
+    pages: [
+      ["Vehicle crews", "http://games.aanhet.net/bt/dw_06.html"],
+      ["Refits", "http://games.aanhet.net/bt/rebuilds.html"],
+    ],
+    rules: [
+      rule("Vehicle crews", "When a vehicle is destroyed, roll 2D6: the crew takes that many hits. They live on 5 or less, which is 10 chances in 36."),
+      rule("Dervish refit", "For the 3050 Dervish of 55 tons. Left torso: an ER large laser and an ECM suite for the LRM 10, its ammunition and CASE. Right torso: an ER large laser, a double heat sink and a medium pulse laser for the LRM 10 and three tons of ammunition. Arms: three small lasers for the Streak SRMs. Triple-strength myomer takes the place of the ferro-fibrous armor.", "The page says left torso twice. We read the second as the right."),
+      rule("Hitman refit", "For the 3055 Hitman of 30 tons. Right torso: an ECM suite for the probe. Left torso: an improved C3 computer for the ECM suite. Three medium lasers take the place of the LRM 5, its ammunition and its Artemis IV."),
+    ],
+  },
   {
     id: DRAGONS_HOBBIES_ID,
     maker: DRAGONS_HOBBIES,
