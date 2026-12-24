@@ -503,6 +503,7 @@ test("table rules of sites still online, the C4 parts and the import pages are c
     ["renegade", "/rules/rule?id=ourbattletech"],
     ["jeremylt", "/archaeology/site?id=jeremylt"],
     ["comstar", "/archaeology/site?id=comstar_home_blog"],
+    ["tro42", "/archaeology/site?id=tro42"],
     ["new earth", "/scenarios/scenario?id=new-earth"],
   ] as const) {
     for (const width of [320, 1280]) {

@@ -208,5 +208,6 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "waypointzero", title: "WaypointZero - BattleTech scenarios", url: "https://waypointzero.co.uk/", credit: "ChrisPOldAdmin", counts: { Scenarios: 2 } },
   { id: "wolfsdragoons", title: "Wolf's Dragoons", url: "https://wolfsdragoons.com/", credit: "Wolf's Dragoons (Alpha Strike 350 group)", counts: { Rules: 1 } },
   { id: "btbooks_ru", title: "Библиотека Battletech (btbooks.ru) and forum workshop", url: "http://btbooks.ru/", credit: "the forum members", counts: { Units: 36, Rules: 1 }, builtIn: ["Classic", "Alpha Strike"] },
+  { id: "tro42", title: "DropShipCommand Tech Readout", url: "http://www.tro42.com/", credit: "the designers its pages name", counts: { Units: 217 }, builtIn: ["Classic", "Alpha Strike"] },
   { id: "btkurgan", title: "Курганский BattleTech (Kurgan BattleTech)", url: "http://www.btkurgan.narod.ru/", archive: "https://web.archive.org/web/2/http://www.btkurgan.narod.ru/", credit: "the site's author", counts: { Factions: 1 }, offline: true },
 ];

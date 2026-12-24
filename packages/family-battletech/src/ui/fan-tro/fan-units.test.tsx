@@ -13,6 +13,7 @@ import ChassisList from "./ChassisList";
 import { countText, groupByChassis } from "./chassis-groups";
 import { FAN_UNITS, SOLARIS7_MAKER, armoryUnits, choiceWord, groupFanUnits, optionLabel } from "./fan-units";
 import type { FanUnit } from "./fan-units";
+import UnitPage from "./UnitPage";
 import { SAMPSON_INDEX } from "../../data/archaeology-sampson";
 import { sampsonUnitsOf } from "./sampson-records";
 
@@ -47,6 +48,7 @@ describe("the chassis rule", () => {
     const several = MAKERS.filter((group) => group.models.length > 1);
     expect(several.map((group) => [group.chassis, group.type, group.models.length])).toEqual([
       ["Avenger", "Vehicle", 5],
+      ["Black Widow", "'Mech", 2],
       ["Arrow II", "Aerospace fighter", 2],
       ["Conqueror", "DropShip", 3],
       ["Bishop", "'Mech", 2],
@@ -67,8 +69,10 @@ describe("the chassis rule", () => {
       ["Warhammer", "'Mech", 4],
       ["Werewolf (Tracker)", "'Mech", 2],
       ["Tyr", "Aerospace fighter", 4],
+      ["JagerMech", "'Mech", 8],
       ["King Crab", "'Mech", 2],
-      ["Shadow Hawk", "'Mech", 3],
+      ["Shadow Hawk", "'Mech", 8],
+      ["Crab", "'Mech", 4],
       ["JagerMech IIC", "'Mech", 2],
       ["Katyusha", "'Mech", 2],
       ["Rifleman II", "'Mech", 2],
@@ -93,6 +97,36 @@ describe("the chassis rule", () => {
       ["Kshatriya", "'Mech", 4],
       ["Ramjet", "'Mech", 4],
       ["Epicyon", "'Mech", 7],
+      ["Agamemnon", "'Mech", 6],
+      ["Awesome", "'Mech", 5],
+      ["Battle Fury", "'Mech", 7],
+      ["Catapult", "'Mech", 6],
+      ["Halberd", "'Mech", 7],
+      ["Hunchback", "'Mech", 6],
+      ["Quickdraw", "'Mech", 6],
+      ["Shirotachi", "'Mech", 6],
+      ["Shuriken", "'Mech", 5],
+      ["SideWinder", "'Mech", 6],
+      ["Skirmisher", "'Mech", 2],
+      ["Thunderbolt", "'Mech", 6],
+      ["Mongoose IIC", "'Mech", 5],
+      ["Supernova II", "'Mech", 7],
+      ["Super Phoenix Hawk", "'Mech", 4],
+      ["Antipode", "'Mech", 2],
+      ["Domino", "'Mech", 2],
+      ["Grey Wolf", "'Mech", 6],
+      ["Mist Hunter", "'Mech", 7],
+      ["Tigershark", "'Mech", 6],
+      ["Tomahawk", "'Mech", 10],
+      ["Veloceraptor", "'Mech", 3],
+      ["Garnet", "'Mech", 5],
+      ["Intruder", "'Mech", 3],
+      ["Flanker", "'Mech", 8],
+      ["Mosquito", "'Mech", 2],
+      ["Wolverine", "'Mech", 5],
+      ["IS-Loki", "'Mech", 6],
+      ["Nova Wolf", "'Mech", 7],
+      ["Serpent", "'Mech", 8],
       ["Mechanized Infantry Carrier (Hover)", "Vehicle", 2],
       ["Mechanized Infantry Carrier (Tracked)", "Vehicle", 7],
       ["Mechanized Infantry Carrier (VTOL)", "Vehicle", 2],
@@ -183,6 +217,26 @@ describe("the chassis list", () => {
     for (let more = screen.queryByRole("button", { name: /^Show more/ }); more !== null; more = screen.queryByRole("button", { name: /^Show more/ })) fireEvent.click(more);
     const labels = new Set([...document.querySelectorAll("select")].map((one) => one.getAttribute("aria-label") ?? one.labels[0]?.textContent));
     expect(MAKERS.filter((one) => one.models.length > 1 && !labels.has(`${one.chassis} ${choiceWord(one)}`)).map((one) => one.chassis)).toEqual([]);
+  });
+
+  it("names and links both sites of a design that two of them show, in the list and on its page", () => {
+    const whiplash = GROUPS.filter((group) => group.models.some((one) => one.also !== undefined));
+    expect(whiplash.map((group) => group.models.map((one) => one.id))).toEqual([["solaris7-file-whiplash3317-omni"]]);
+    const own = whiplash[0]?.models[0];
+    render(
+      <MemoryRouter>
+        <ChassisList groups={whiplash} noun="chassis" />
+      </MemoryRouter>,
+    );
+    const hrefOf = (name: string): string | null => screen.getAllByRole("link", { name })[0]?.getAttribute("href") ?? null;
+    expect([hrefOf(SOLARIS7_MAKER), hrefOf("DropShipCommand Tech Readout")]).toEqual([own?.about, "/battletech/fan-tros/archaeology/site?id=tro42"]);
+    cleanup();
+    render(
+      <MemoryRouter initialEntries={["/battletech/fan-tros/units/unit?id=solaris7-file-whiplash3317-omni"]}>
+        <UnitPage />
+      </MemoryRouter>,
+    );
+    expect([hrefOf(SOLARIS7_MAKER), hrefOf("DropShipCommand Tech Readout"), hrefOf("Its page in the DropShipCommand Tech Readout")]).toEqual([own?.about, "/battletech/fan-tros/archaeology/site?id=tro42", "http://www.tro42.com/DSCA/IS/whiplash1.html"]);
   });
 
   it("opens every model of a chassis", () => {

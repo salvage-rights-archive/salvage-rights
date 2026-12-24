@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "117 'Mechs from the DropShipCommand Tech Readout",
+    text: "tro42.com took in designs from its readers until 2004, and its pages are still there. The 117 'Mechs of it that nobody had entered anywhere else are now under Fan units: 'Mechs of the Succession Wars such as the Nyx and the Vanguard, OmniMechs made from the Awesome, the Hunchback and the Thunderbolt, Clan machines from the 20-ton Furious Penguin to the six Gauss rifles of the Gausszilla II, and three quads. Each names its designer and links its page. Where a page had a small mistake, such as a point of armor too many or a full arm, we put it right and say so in the design's notes. Four are jokes, and those are at Unlimited: ask for the Decoy only if you like to dance.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "84 inventions from old Heavy Metal files",
     text: "Heavy Metal Pro and Heavy Metal Vehicle let you add your own weapons, and a design file keeps the full figures of each. We have read them out of the files that went around, and built what we did not have: 84 items, from the LRM 60 and the Clan autocannons to a wire-guided missile, an assault bridge and a siren. They are under Fan gear and in the equipment picker at Fan-made, the wildest six at Unlimited. A design that uses one now opens with it in place. If your file has an invention we do not know, the import tells you its heat, damage and range. The files do not say who made these: if one is yours, tell us and we will credit you.",
   },

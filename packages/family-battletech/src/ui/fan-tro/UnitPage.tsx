@@ -90,10 +90,16 @@ function told(unit: FanUnit, models: readonly FanUnit[], name: string): Told {
     source: (
       <>
         <p>Dug out of a site that is gone. Its maker&apos;s page has what was saved, the original address and the archived copy.</p>
+        {unit.also !== undefined && <p>{`The same design is in the ${unit.also.maker}, which is still online.`}</p>}
         <p className="ft-links">
           <Link className="bt-button bt-button--secondary" to={unit.about}>
             {unit.by === undefined ? unit.maker : `${unit.by}: everything saved`}
           </Link>
+          {unit.also !== undefined && (
+            <a className="bt-button bt-button--secondary" href={unit.also.page} target="_blank" rel="noreferrer">
+              {`Its page in the ${unit.also.maker}`}
+            </a>
+          )}
         </p>
       </>
     ),
@@ -117,6 +123,12 @@ export default function UnitPage() {
         <>
           {"By "}
           <Link to={unit.about}>{unit.maker}</Link>
+          {unit.also !== undefined && (
+            <>
+              {" and "}
+              <Link to={unit.also.about}>{unit.also.maker}</Link>
+            </>
+          )}
           {unit.by !== undefined && `. Designer: ${unit.by}`}
         </>
       }

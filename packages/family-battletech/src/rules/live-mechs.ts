@@ -36,7 +36,7 @@ function recordOf(row: LiveMechRow, file: string, catalog: Catalog): { record: M
   // It did not come from mordel.net, so it carries no credit to it.
   delete record.source;
   unmarkOfficial(record);
-  record.rulesLevel = "fan-made";
+  record.rulesLevel = site.joke === true ? "unlimited" : "fan-made";
   if (unused !== undefined) record.asDesigned = { unusedTons: unused };
   record.notes = { ...record.notes, overview: notesOf(row) };
   return { record, fixedIds: result.fixedIds ?? [] };

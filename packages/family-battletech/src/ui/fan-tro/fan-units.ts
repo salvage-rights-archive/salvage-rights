@@ -2,11 +2,12 @@
 // (what groups it, chassis-groups.ts), its model, its maker, and where it opens.
 import { pleiadesWiring } from "../../data/fan-tro-wiring";
 import type { Wiring } from "../../data/fan-tro-wiring";
-import { BTBOOKS, BTBOOKS_WITHOUT_CARD } from "../../data/btbooks-mechs";
+import { BTBOOKS } from "../../data/btbooks-mechs";
 import { LIVE_FIGHTERS } from "../../data/live-aero";
 import { LIVE_INFANTRY } from "../../data/live-infantry";
 import { LIVE_SUITS } from "../../data/live-suits";
-import { LIVE_MECHS } from "../../data/live-mechs";
+import { LIVE_MECHS, LIVE_MECHS_WITHOUT_CARD } from "../../data/live-mechs";
+import { TRO42, TRO42_ALSO } from "../../data/tro42-mechs";
 import { LIVE_CRAFT, LIVE_SHIPS, LIVE_SHIPS_BY, LIVE_SHIPS_PAGE, LIVE_SHIPS_SITE } from "../../data/live-ships";
 import { LIVE_SUPPORT } from "../../data/live-support";
 import { LIVE_VEHICLES, LIVE_VEHICLES_PAGE, LIVE_VEHICLES_SITE, LIVE_VEHICLES_WITHOUT_CARD } from "../../data/live-vehicles";
@@ -58,6 +59,8 @@ export interface FanUnit extends ChassisKey {
   readonly by?: string;
   /** Its own page on its maker's site, where that is still online. */
   readonly origin?: string;
+  /** A second site that shows the same design: its name, its page in the app and the design's own page there. */
+  readonly also?: { readonly maker: string; readonly about: string; readonly page: string };
   readonly editor: string;
   readonly sheet?: string;
   /** Its Alpha Strike card, where the app makes a complete one. */
@@ -235,7 +238,9 @@ const SERVED_AS = { bm: ["mech", "'Mech"], im: ["mech", "'Mech"], cv: ["vehicle"
 function servedUnit({ row, ref }: Solaris7Served): FanUnit {
   const [family, word] = SERVED_AS[ref.unitType];
   const { chassis, type, mass, id, name, model, maker, about, by, wiring } = solaris7Unit(family, word, row);
-  return { chassis, type, mass, id, name, model, maker, about, ...(by === undefined ? {} : { by }), wiring, editor: mordelRefImport(ref), mordel: mordelPage(ref) };
+  const page = TRO42_ALSO[id];
+  const also = page === undefined ? {} : { also: { maker: TRO42.maker, about: siteHref(TRO42.id), page } };
+  return { chassis, type, mass, id, name, model, maker, about, ...(by === undefined ? {} : { by }), ...also, wiring, editor: mordelRefImport(ref), mordel: mordelPage(ref) };
 }
 const servedUnits = (family: Solaris7Family, wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => SOLARIS7_SERVED.filter(({ row, ref }) => SERVED_AS[ref.unitType][0] === family && wanted(row)).map(servedUnit);
 const solaris7Units = (wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => [
@@ -406,10 +411,10 @@ const liveMechUnits = (): FanUnit[] =>
       origin: page,
       editor: `${PAGES.mech.editor}?${query}`,
       sheet: `${PAGES.mech.sheet}?${query}`,
-      ...(BTBOOKS_WITHOUT_CARD.has(id) ? {} : { card: cardHref(id) }),
+      ...(LIVE_MECHS_WITHOUT_CARD.has(id) ? {} : { card: cardHref(id) }),
       wiring: [
         { game: "Classic", wired: true },
-        { game: "Alpha Strike", wired: !BTBOOKS_WITHOUT_CARD.has(id) },
+        { game: "Alpha Strike", wired: !LIVE_MECHS_WITHOUT_CARD.has(id) },
       ],
       ...(omni === undefined ? {} : { omni }),
     };

@@ -57,6 +57,12 @@ function ChassisRow({ group, words }: { group: ChassisGroup<FanUnit>; words: rea
         <p className="ft-entry__meta">
           {`${group.mass}, from `}
           <Link to={unit.about}>{unit.maker}</Link>
+          {unit.also !== undefined && (
+            <>
+              {" and "}
+              <Link to={unit.also.about}>{unit.also.maker}</Link>
+            </>
+          )}
           {unit.by !== undefined && `. Designer: ${unit.by}`}
         </p>
       </div>
