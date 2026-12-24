@@ -10,7 +10,7 @@ import { TEAM_SAMPLES } from "../../data/team-samples";
 import { FAN_UNITS_PAGE, ruleHref } from "./archaeology";
 import { UnitLinks } from "./ChassisList";
 import { UNIT_ROWS } from "./fan-lists";
-import { choiceWord, entryName, optionLabel } from "./fan-units";
+import { UNKNOWN_DESIGNER, choiceWord, designerOf, entryName, optionLabel } from "./fan-units";
 import type { FanUnit, PleiadesAnySpec } from "./fan-units";
 import ModelPicker from "./ModelPicker";
 import NotFound from "./NotFound";
@@ -113,6 +113,7 @@ export default function UnitPage() {
   const group = UNIT_ROWS.find((row) => row.group.models.some((unit) => unit.id === id))?.group;
   const unit = group?.models.find((one) => one.id === id);
   if (group === undefined || unit === undefined) return <NotFound back={BACK} what="unit" />;
+  const designer = designerOf(unit);
   const name = entryName(group);
   const { line = `${group.type}, ${group.mass}`, content, source } = told(unit, group.models, name);
   return (
@@ -121,7 +122,7 @@ export default function UnitPage() {
       title={name}
       by={
         <>
-          {"By "}
+          {designer === UNKNOWN_DESIGNER ? "Found at " : "By "}
           <Link to={unit.about}>{unit.maker}</Link>
           {unit.also !== undefined && (
             <>
@@ -129,7 +130,7 @@ export default function UnitPage() {
               <Link to={unit.also.about}>{unit.also.maker}</Link>
             </>
           )}
-          {unit.by !== undefined && `. Designer: ${unit.by}`}
+          {designer !== undefined && `. Designer: ${designer}`}
         </>
       }
       line={line}

@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { DEFAULT_AERO_EDITION } from "../data/aero";
 import { LIVE_FIGHTERS } from "../data/live-aero";
 import { LIVE_CRAFT, LIVE_SHIPS, LIVE_SHIPS_PAGE } from "../data/live-ships";
+import { TRO42_BATTLESPACE_SHIPS, TRO42_SHIPS } from "../data/tro42-aero";
 import { capitalHeat, capitalTally, craftArmor, craftHeat, craftMaxThrust, craftTally, fighterArmorPoints, fighterTally, jumpSail, kfDrive } from "./aero";
 import { aeroBattleValue } from "./aero-bv";
 import { checkAero } from "./aero-checks";
@@ -17,7 +18,7 @@ const noDigest = () => Promise.reject(new Error("a live fighter needs no digest"
 
 describe("the fighters of sites still online", () => {
   it("weigh what they should, pass the checks, have the Battle Value and the armor their pages print, and make a card", async () => {
-    expect(LIVE_FIGHTERS).toHaveLength(9);
+    expect(LIVE_FIGHTERS).toHaveLength(13);
     for (const { id, tons, bv, page, by, armor, edition } of LIVE_FIGHTERS) {
       expect(isFanAero(id), id).toBe(true);
       const record = await fanAeroOf(id, noDigest);
@@ -34,6 +35,10 @@ describe("the fighters of sites still online", () => {
   });
 });
 
+const WORKSHOP_SHIPS = LIVE_SHIPS.filter((ship) => ship.from === undefined);
+const CARD_FAULTS = ["no-table-row", "no-ammunition-row", "unknown-mount", "pv-needs-card", "damage-blocked"];
+const errorsOf = (record: Parameters<typeof checkAero>[0]): string[] => checkAero(record, catalog).filter((f) => f.level === "error").map((f) => f.message);
+
 describe("the WarShips of sites still online", () => {
   it("have the drive, the heat sinks, the weapons and the tons left that their page prints, break no rule and make a card", async () => {
     // [K-F drive integrity, sail integrity, heat sinks, weapons and ammunition, tons left for food, life boats and escape pods]
@@ -42,8 +47,8 @@ describe("the WarShips of sites still online", () => {
       "btbooks-naga-dystopia": [12, 4, 620, 44363, 1540],
       "btbooks-naga-dystopia-2": [12, 4, 2600, 68903, 1540],
     };
-    expect(LIVE_SHIPS).toHaveLength(3);
-    for (const { id, bv } of LIVE_SHIPS) {
+    expect(WORKSHOP_SHIPS).toHaveLength(3);
+    for (const { id, bv } of WORKSHOP_SHIPS) {
       expect(isFanAero(id), id).toBe(true);
       const record = await fanAeroOf(id, noDigest);
       if (record === undefined) throw new Error(id);
@@ -54,7 +59,7 @@ describe("the WarShips of sites still online", () => {
       expect(record.official, id).toBeUndefined();
       expect(record.notes.notes).toContain(LIVE_SHIPS_PAGE);
       const { findings, unit } = convertAero({ ...record, editionId: DEFAULT_AERO_EDITION }, catalog);
-      expect([id, findings.filter((f) => ["no-table-row", "no-ammunition-row", "unknown-mount", "pv-needs-card", "damage-blocked"].includes(f.code)).map((f) => f.message)]).toEqual([id, []]);
+      expect([id, findings.filter((f) => CARD_FAULTS.includes(f.code)).map((f) => f.message)]).toEqual([id, []]);
       expect(unit.card.pv, id).toBeGreaterThan(0);
     }
   });
@@ -64,7 +69,7 @@ describe("the WarShips of sites still online, copied to the current rules", () =
   it("lose the one armor point that is rounded down there, off the nose or the aft, and break no rule", async () => {
     // 264 tons at 0.4 points are 105.6 and 354 tons are 141.6: AeroTech 2 rounds up to 106 and 142, Strategic Operations: Advanced Aerospace Rules p. 140 down to 105 and 141.
     const expected: Readonly<Record<string, readonly [place: string, points: number]>> = { "btbooks-gato": ["NO", 22], "btbooks-naga-dystopia": ["AF", 27], "btbooks-naga-dystopia-2": ["AF", 27] };
-    for (const { id, armor } of LIVE_SHIPS) {
+    for (const { id, armor } of WORKSHOP_SHIPS) {
       const ship = await fanAeroOf(id, noDigest);
       const [place, points] = expected[id] ?? ["", 0];
       if (ship === undefined) throw new Error(id);
@@ -83,6 +88,60 @@ describe("the WarShips of sites still online, copied to the current rules", () =
     const designs = aeroReadyMadeList("aerotech2").map((row) => aeroReadyMadeOf(row.id, catalog));
     expect(designs.length).toBeGreaterThan(50);
     expect(designs.filter((one) => !over(one) && over(copyAeroToEdition(one, DEFAULT_AERO_EDITION, catalog).record)).map((one) => `${one.name.chassis} ${one.name.model}`)).toEqual([]);
+  });
+});
+
+describe("the ships of the DropShipCommand Tech Readout", () => {
+  it("have the drive, the sail, the heat sinks and the armor their pages print, break no rule and make a card", async () => {
+    // [K-F drive integrity, sail integrity, heat sinks, armor of all facings, tons left over]; the DropShip has neither drive nor sail.
+    const page: Readonly<Record<string, readonly (number | undefined)[]>> = {
+      "tro42-aerotech-dread1": [47, 9, 2166, 7320, 2982],
+      "tro42-aerotech-eiskatze1": [4, 3, 554, 209, 3309],
+      "tro42-aerotech-sabre": [undefined, undefined, 96, 1300, 67.75],
+      "tro42-aerotech-sklabos1": [8, 3, 326, 233, 317.6],
+      "tro42-aerotech-vincentmk43": [9, 4, 490, 354, 303],
+    };
+    expect(TRO42_SHIPS.map((ship) => ship.id)).toEqual(Object.keys(page));
+    const wrong: unknown[] = [];
+    for (const { id, bv, from, unitType } of TRO42_SHIPS) {
+      const record = await fanAeroOf(id, noDigest);
+      if (record === undefined) throw new Error(id);
+      const ship = unitType === undefined;
+      const { remaining } = ship ? capitalTally(record, catalog) : craftTally(record, catalog);
+      const armor = Object.values(record.armor.points).reduce((sum, one) => sum + one, 0);
+      const found = [kfDrive(record)?.integrity, jumpSail(record)?.integrity, (ship ? capitalHeat(record) : craftHeat(record))?.total, armor, remaining];
+      const { findings, unit } = convertAero({ ...record, editionId: DEFAULT_AERO_EDITION }, catalog);
+      const faults = [...errorsOf(record), ...findings.filter((f) => CARD_FAULTS.includes(f.code)).map((f) => f.message)];
+      const total = aeroBattleValue(record, catalog)?.total;
+      if (JSON.stringify(found) !== JSON.stringify(page[id]) || total !== bv || faults.length > 0 || !((unit.card.pv ?? 0) > 0)) wrong.push([id, found, total, faults, unit.card.pv]);
+      expect(record.official, id).toBeUndefined();
+      expect(record.notes.notes).toContain(from?.page);
+      expect(record.notes.notes).toContain(from?.by ?? "Designer unknown. Found at the site");
+    }
+    expect(wrong).toEqual([]);
+  });
+
+  it("copy to the current rules and break no rule there, but for the many doors of the Sklabos", async () => {
+    const found: Record<string, readonly string[]> = {};
+    for (const { id } of TRO42_SHIPS) {
+      const ship = await fanAeroOf(id, noDigest);
+      if (ship === undefined) throw new Error(id);
+      const errors = errorsOf(copyAeroToEdition(ship, DEFAULT_AERO_EDITION, catalog).record);
+      if (errors.length > 0) found[id] = errors;
+    }
+    expect(found).toEqual({ "tro42-aerotech-sklabos1": ["16 doors are counted against the most Total Warfare / TechManual / Strategic Operations allows, 12."] });
+  });
+
+  it("keep the Seeker Mk II as BattleSpace has it, figure for figure", async () => {
+    expect(TRO42_BATTLESPACE_SHIPS.map((one) => one.id)).toEqual(["tro42-dsca-is-seeker2"]);
+    const record = await fanAeroOf("tro42-dsca-is-seeker2", noDigest);
+    expect(isFanAero("tro42-dsca-is-seeker2")).toBe(true);
+    expect([record?.name.chassis, record?.name.model, record?.unitType, record?.shape, record?.tons, record?.bs?.maxThrust, record?.si, record?.bs?.heatSinks, record?.bs?.weapons.length]).toEqual(["Seeker", "Mk II", "dropship", "spheroid", 3980, 8, 10, 63, 9]);
+    expect(record?.official).toBeUndefined();
+    // The editor and the sheet show this note and no other.
+    expect(record?.notes["notes"]).toContain("Designed by Dave");
+    expect(record?.notes["notes"]).toContain("Its two bays carry");
+    expect(record === undefined ? ["none"] : errorsOf(record)).toEqual([]);
   });
 });
 

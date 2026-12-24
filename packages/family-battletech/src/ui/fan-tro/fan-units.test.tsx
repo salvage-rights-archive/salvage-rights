@@ -11,7 +11,7 @@ import type { Solaris7BayDigest } from "../../data/solaris7-bays";
 import AsFanMade from "../as/AsFanMade";
 import ChassisList from "./ChassisList";
 import { countText, groupByChassis } from "./chassis-groups";
-import { FAN_UNITS, SOLARIS7_MAKER, armoryUnits, choiceWord, groupFanUnits, optionLabel } from "./fan-units";
+import { FAN_UNITS, designerOf, SOLARIS7_MAKER, armoryUnits, choiceWord, groupFanUnits, optionLabel } from "./fan-units";
 import type { FanUnit } from "./fan-units";
 import UnitPage from "./UnitPage";
 import { SAMPSON_INDEX } from "../../data/archaeology-sampson";
@@ -69,6 +69,7 @@ describe("the chassis rule", () => {
       ["Warhammer", "'Mech", 4],
       ["Werewolf (Tracker)", "'Mech", 2],
       ["Tyr", "Aerospace fighter", 4],
+      ["Vincent Mk 43", "WarShip", 2],
       ["JagerMech", "'Mech", 8],
       ["King Crab", "'Mech", 2],
       ["Shadow Hawk", "'Mech", 8],
@@ -269,5 +270,17 @@ describe("the Alpha Strike home's fan-made list", () => {
     expect(within(row).getByRole("link", { name: "Quarterback QBK-3: open the card" }).getAttribute("href")).toContain("qbk-3");
     for (const name of PLEIADES_WITHOUT_CARD) expect(screen.queryByText(name, { selector: ".bt-row__text" })).toBeNull();
     expect(screen.queryByText("Hardsuit", { selector: ".bt-row__text" })).toBeNull();
+  });
+});
+
+describe("the designer of a fan unit", () => {
+  it("is unknown where its page names nobody, and is left out where its maker made it", () => {
+    const designer = (id: string) => {
+      const unit = FAN_UNITS.find((one) => one.id === id);
+      return unit === undefined ? "no unit" : designerOf(unit);
+    };
+    expect([designer("tro42-aerotech-sabre"), designer("comstar-122nd-militia"), designer("tro42-dsca-is-seeker2")]).toEqual(["unknown", "unknown", "Dave"]);
+    expect(FAN_UNITS.filter((unit) => unit.origin !== undefined && designerOf(unit) === undefined)).toEqual([]);
+    expect(FAN_UNITS.some((unit) => designerOf(unit) === undefined)).toBe(true);
   });
 });

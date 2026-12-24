@@ -35,7 +35,7 @@ import { SOLARIS7_HOME, creatorHref, fanzineHref, gearHref, leadMeta, leadState,
 import { equipmentLine } from "./ArchaeologyEntries";
 import type { ChassisGroup } from "./chassis-groups";
 import { matchesUnit } from "./ChassisList";
-import { FAN_UNITS, entryName, groupFanUnits } from "./fan-units";
+import { designerOf, FAN_UNITS, entryName, groupFanUnits } from "./fan-units";
 import type { FanUnit } from "./fan-units";
 import { GEAR_KINDS, PLEIADES_ROWS, amount, slotsText } from "./PleiadesParts";
 import { SOLARIS7_AUTHORS, authorHref, authorMeta, authorState, solaris7State } from "./solaris7-authors";
@@ -73,7 +73,7 @@ export const UNIT_ROWS: readonly UnitRow[] = groupFanUnits(FAN_UNITS)
       name: entryName(group),
       meta: [`${group.type}, ${group.mass}`, ...(models > 1 ? [`${String(models)} models`] : []), designers.length === 1 ? `${makers.join(", ")}: ${designers[0] ?? ""}` : makers.join(", ")].join(" · "),
       mark: <StateMark state={familyState(group.models.map((unit) => wiringState(unit.wiring)))} />,
-      search: group.models.map((unit) => `${unit.name} ${unit.model} ${unit.by ?? ""} ${IDEAS.get(unit.id) ?? ""}`).join(" "),
+      search: group.models.map((unit) => `${unit.name} ${unit.model} ${designerOf(unit) ?? ""} ${IDEAS.get(unit.id) ?? ""}`).join(" "),
       values: { type: [group.type], maker: makers },
     };
   });

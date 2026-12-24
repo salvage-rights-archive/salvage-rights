@@ -6,8 +6,9 @@ import { LIVE_FIGHTERS } from "../../data/live-aero";
 import { LIVE_INFANTRY } from "../../data/live-infantry";
 import { LIVE_SUITS } from "../../data/live-suits";
 import { LIVE_MECHS, LIVE_MECHS_WITHOUT_CARD } from "../../data/live-mechs";
+import { TRO42_BATTLESPACE_SHIPS } from "../../data/tro42-aero";
 import { TRO42, TRO42_ALSO } from "../../data/tro42-mechs";
-import { LIVE_CRAFT, LIVE_SHIPS, LIVE_SHIPS_BY, LIVE_SHIPS_PAGE, LIVE_SHIPS_SITE } from "../../data/live-ships";
+import { LIVE_CRAFT, LIVE_SHIPS, shipSource } from "../../data/live-ships";
 import { LIVE_SUPPORT } from "../../data/live-support";
 import { LIVE_VEHICLES, LIVE_VEHICLES_PAGE, LIVE_VEHICLES_WITHOUT_CARD, liveVehicleSite } from "../../data/live-vehicles";
 import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesDesignId } from "../../data/pleiades-designs";
@@ -126,6 +127,10 @@ function pleiadesUnit(spec: PleiadesAnySpec): FanUnit {
     ...(spec.family === "mech" && spec.omni === true ? { omni: pleiadesChassisId(spec) } : {}),
   };
 }
+
+/** Its designer as a page tells it: "unknown" where the page or file we have names nobody. Undefined where the maker is the designer. */
+export const designerOf = ({ by, origin, maker }: FanUnit): string | undefined => by ?? (origin !== undefined || maker === SOLARIS7_MAKER ? UNKNOWN_DESIGNER : undefined);
+export const UNKNOWN_DESIGNER = "unknown";
 
 /** The base of an Omni, from one of its configurations: it opens the same chassis (`c=base`) and is in the game that builds it. */
 function baseUnit(unit: FanUnit, omni: string, model: string, pages: { readonly editor: string; readonly sheet: string }): FanUnit {
@@ -447,8 +452,8 @@ const liveFighterUnits = (): FanUnit[] =>
     type: "Aerospace fighter",
     mass: massText(tons),
     id,
-    name: `${chassis} ${model}`,
-    model,
+    name: `${chassis} ${model}`.trim(),
+    model: model || chassis,
     maker: site.maker,
     about: siteHref(site.id),
     by,
@@ -462,27 +467,50 @@ const liveFighterUnits = (): FanUnit[] =>
     ],
   }));
 
-/** The WarShips of sites still online (rules/live-aero.ts). A test holds every card to be complete. */
-const liveShipUnits = (): FanUnit[] =>
-  LIVE_SHIPS.map(({ id, chassis, model, tons }) => ({
-    chassis,
-    type: "WarShip",
-    mass: massText(tons),
+/** The WarShips and DropShips of sites still online (rules/live-aero.ts). A test holds every card to be complete, but for the one from BattleSpace's weapon lines, which has none. */
+const liveShipUnits = (): FanUnit[] => [
+  ...LIVE_SHIPS.map((ship): FanUnit => {
+    const { id, chassis, model, tons, unitType } = ship;
+    const { site, page, by } = shipSource(ship);
+    return {
+      chassis,
+      type: unitType === "dropship" ? "DropShip" : "WarShip",
+      mass: massText(tons),
+      id,
+      name: `${chassis} (${model})`,
+      model,
+      maker: site.maker,
+      about: siteHref(site.id),
+      ...(by === undefined ? {} : { by }),
+      origin: page,
+      editor: editorHref(id),
+      sheet: sheetHref(id),
+      card: cardHref(id),
+      wiring: [
+        { game: "AeroTech", wired: true },
+        { game: "Alpha Strike", wired: true },
+      ],
+    };
+  }),
+  ...TRO42_BATTLESPACE_SHIPS.map(({ id, page, by, design }): FanUnit => ({
+    chassis: design.name,
+    type: "DropShip",
+    mass: massText(design.mass),
     id,
-    name: `${chassis} (${model})`,
-    model,
-    maker: LIVE_SHIPS_SITE.maker,
-    about: siteHref(LIVE_SHIPS_SITE.id),
-    by: LIVE_SHIPS_BY,
-    origin: LIVE_SHIPS_PAGE,
+    name: `${design.name} ${design.designation ?? ""}`.trim(),
+    model: design.designation ?? design.name,
+    maker: TRO42.maker,
+    about: siteHref(TRO42.id),
+    by,
+    origin: page,
     editor: editorHref(id),
     sheet: sheetHref(id),
-    card: cardHref(id),
     wiring: [
       { game: "AeroTech", wired: true },
-      { game: "Alpha Strike", wired: true },
+      { game: "Alpha Strike", wired: false },
     ],
-  }));
+  })),
+];
 
 /** The small craft of sites still online (rules/live-aero.ts). */
 const liveCraftUnits = (): FanUnit[] =>

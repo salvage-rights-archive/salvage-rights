@@ -3,6 +3,7 @@ import { DEFAULT_AERO_EDITION } from "./aero";
 import type { AeroPlace } from "./aero-ready-made";
 import { BTBOOKS } from "./btbooks-mechs";
 import type { LiveMechSite } from "./live-mechs";
+import { TRO42_FIGHTERS } from "./tro42-aero";
 
 export interface LiveFighter {
   readonly id: string;
@@ -23,7 +24,7 @@ export interface LiveFighter {
   /** `count` is the sinks added to the ten of the engine. */
   readonly heatSinks: { readonly type: string; readonly count: number };
   readonly mounts: readonly AeroPlace[];
-  /** The Battle Value its page prints. */
+  /** The Battle Value we count: what its page prints, where it prints one and the remark names no other. */
   readonly bv: number;
   /** Where we differ from its page. */
   readonly remark?: string;
@@ -82,4 +83,5 @@ export const LIVE_FIGHTERS: readonly LiveFighter[] = [
     armor: { type: "standard", tons: 21, points: points([102, 81, 72]) }, heatSinks: { type: "double", count: 16 },
     mounts: [...times(3, ["NO", "heavy-ppc-is"]), ...times(2, ["NO", SMALL]), ...THEIA_WINGS], bv: 2483, remark: THEIA,
   },
+  ...TRO42_FIGHTERS,
 ];

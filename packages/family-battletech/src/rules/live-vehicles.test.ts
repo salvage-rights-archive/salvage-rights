@@ -55,6 +55,8 @@ const BV: Readonly<Record<string, number>> = {
   "tro42-dsca-is-armadillo1": 955,
   "tro42-dsca-is-armadillo2": 909,
   "tro42-dsca-is-armadillo3": 1106,
+  "tro42-dsca-is-barracuda1": 334,
+  "tro42-dsca-is-patrol-boat1": 944,
   "tro42-dsca-is-osprey1": 713,
   "tro42-l3-geryon1": 1563,
   "tro42-l3-hadesmk1": 2630,
@@ -105,6 +107,7 @@ const FREE: Readonly<Record<string, number>> = {
   "tro42-dsca-is-armadillo1": 0.5,
   "tro42-dsca-is-armadillo2": 0.5,
   "tro42-dsca-is-armadillo3": 0.5,
+  "tro42-dsca-is-barracuda1": 0.05,
   "tro42-l3-geryon1": 5.5,
   "tro42-vehicles-anaconda1": 0.5,
   "tro42-vehicles-black-asp1": 0.5,
@@ -136,8 +139,8 @@ describe("the vehicles of sites still online", () => {
   it("have a build each and a name each", async () => {
     const { vehicles } = await readDigest<LiveVehiclesDigest>(LIVE_VEHICLES_DIGEST);
     expect(Object.keys(vehicles)).toEqual(LIVE_VEHICLES.map((row) => row[0]));
-    expect(LIVE_VEHICLES.length).toBe(79);
-    expect(new Set(LIVE_VEHICLES.map(([, chassis, model]) => `${chassis} ${model}`)).size).toBe(79);
+    expect(LIVE_VEHICLES.length).toBe(81);
+    expect(new Set(LIVE_VEHICLES.map(([, chassis, model]) => `${chassis} ${model}`)).size).toBe(81);
   });
 
   it("weigh what they should, break no rule, have a card, name their page and come to their Battle Value", async () => {

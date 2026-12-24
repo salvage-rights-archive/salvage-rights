@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { Link } from "react-router";
 import type { ChassisGroup } from "./chassis-groups";
-import { choiceWord, entryName, optionLabel } from "./fan-units";
+import { choiceWord, designerOf, entryName, optionLabel } from "./fan-units";
 import type { FanUnit } from "./fan-units";
 import ModelPicker from "./ModelPicker";
 import { WiringMark } from "./WiringMark";
@@ -12,7 +12,7 @@ import "./fan-tro.scss";
 const PAGE_SIZE = 60;
 
 export const matchesUnit = (unit: FanUnit, words: readonly string[]): boolean => {
-  const text = [unit.name, unit.chassis, unit.model, unit.type, unit.mass, unit.maker, unit.by ?? ""].join(" ").toLowerCase();
+  const text = [unit.name, unit.chassis, unit.model, unit.type, unit.mass, unit.maker, designerOf(unit) ?? ""].join(" ").toLowerCase();
   return words.every((word) => text.includes(word));
 };
 
@@ -47,6 +47,7 @@ function ChassisRow({ group, words }: { group: ChassisGroup<FanUnit>; words: rea
   const [picked, setPicked] = useState<string>();
   const asked = group.models.filter((one) => matchesUnit(one, words));
   const unit = group.models.find((one) => one.id === picked) ?? asked.find((one) => one.base !== true) ?? asked[0] ?? group.models[0];
+  const designer = designerOf(unit);
   return (
     <li className="ft-chassis">
       <div>
@@ -63,7 +64,7 @@ function ChassisRow({ group, words }: { group: ChassisGroup<FanUnit>; words: rea
               <Link to={unit.also.about}>{unit.also.maker}</Link>
             </>
           )}
-          {unit.by !== undefined && `. Designer: ${unit.by}`}
+          {designer !== undefined && `. Designer: ${designer}`}
         </p>
       </div>
       {group.models.length > 1 && (

@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Fighters, ships and two boats from the DropShipCommand Tech Readout",
+    text: "The last ships of tro42.com are in: four aerospace fighters (the Bloodhawk, the Dragonfly, the Apophis and the Preta), the Sabre and the Seeker Mk II DropShips, and four WarShips, from the Eis Katze of 120,000 tons to Clan Wolf's own Dreadnought, 2.5 million tons with 54 heavy naval Gauss cannons. The Barracuda submarine and the Patrol Boat joined the vehicles. Fighters and ships are built under AeroTech 2, the rules of their pages, but for the Seeker, which has BattleSpace's. Where a page did not fit its own book, the design's notes say what we changed. And where no page names a fan unit's designer, its entry now says that the designer is unknown and where we found it.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Three more old programs open, meX among them",
     text: "meX was a Unix program of 1995 that kept each design as a few lines of text. Its three kinds of file (.mech, .vehicle and .air) now come in through Import on the pages of their kind. We tried the reader on the 1,470 or so designs that came with the program. The files say where an item goes but not in which slot, and never whether a design is Inner Sphere or Clan, so the app picks what fits the weight and tells you. A fighter's armor was laid out by older rules, with a cockpit and a fuselage; the import notes say where those points went. The files of two smaller programs, Lance Generator (.mec) and MechSheet (.mek), open as well. The Converters page links all three.",
   },

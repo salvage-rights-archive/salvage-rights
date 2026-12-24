@@ -18,7 +18,7 @@ const remarkOf = ({ guess, unused, note }: Options): string | undefined => {
   const said = [...(note === undefined ? [] : [note]), ...(guess === true ? ["Its page names no year, so ours is a guess."] : []), ...(unused === undefined ? [] : [`Its parts leave ${tonsText(unused)} unused.`])];
   return said.length === 0 ? undefined : said.join(" ");
 };
-const row = (id: string, chassis: string, model: string, tons: number, page: string, by: string, options: Options = {}): LiveVehicleRow => [
+const row = (id: string, chassis: string, model: string, tons: number, page: string, by: string | undefined, options: Options = {}): LiveVehicleRow => [
   `tro42-${id}`, chassis, model, tons, remarkOf(options), `http://www.tro42.com/${page}`, by, options.site ?? TRO42,
 ];
 
@@ -26,6 +26,8 @@ export const TRO42_VEHICLES: readonly LiveVehicleRow[] = [
   row("dsca-is-armadillo1", "Armadillo Siege Tank", "", 100, "DSCA/IS/armadillo1.html", "Nugget", { guess: true, unused: 0.5, note: "Its page spells the name Seige." }),
   row("dsca-is-armadillo2", "Armadillo Siege Tank", "II", 100, "DSCA/IS/armadillo2.html", "Nugget", { guess: true, unused: 0.5, note: "Its page spells the name Seige." }),
   row("dsca-is-armadillo3", "Armadillo Siege Tank", "III", 100, "DSCA/IS/armadillo3.html", "Nugget", { guess: true, unused: 0.5, note: "Its page spells the name Seige." }),
+  row("dsca-is-barracuda1", "Barracuda", "SSF-5", 120, "DSCA/IS/Barracuda1.html", "Cray", { unused: 0.05, note: "Its page gives a vessel of this weight six sides; the book gives it four, so its 186 points of armor for them are spread over the four. Its page prints a Battle Value of 844. The books print none for torpedoes, so ours, 334, is without its ten launchers." }),
+  row("dsca-is-patrol-boat1", "Patrol Boat", "PTF-3", 110, "DSCA/IS/Patrol_Boat1.html", "Cray", { note: "Its page lists the machine guns of the right side twice and none in the rear; its story has a pair on each side, so one pair is in the rear here. The 5 tons of its small VTOL are in the cargo bay with its 5 tons of cargo. It prints a Battle Value of 949, and we count 944." }),
   row("dsca-is-osprey1", "Osprey BAMTS", "OP-22Y", 30, "DSCA/IS/osprey1.html", "Snake Eyes", { guess: true }),
   row("l3-geryon1", "Geryon Superheavy Tank", "", 150, "TRO/l3/Geryon1.html", "Shrike", { site: TRO42_LATER, guess: true, unused: 5.5, note: "Its page gives its control systems twice their weight; with the right one the tank is under its 150 tons." }),
   row("l3-hadesmk1", "Hades", "Mk. I", 200, "TRO/l3/hadesmk1.html", "Timberwolf", { site: TRO42_LATER, guess: true, note: "Its page has one point more of Heavy Ferro-Fibrous Armor than 27 tons give; it is off the rear." }),
@@ -69,5 +71,5 @@ export const TRO42_VEHICLES: readonly LiveVehicleRow[] = [
   row("vehicles-tiger2", "Tiger Mk. II", "TGR-9S", 75, "TRO/vehicles/tiger2.html", "Akula", { guess: true }),
 ];
 
-/** Alpha Strike's tables have no row for its one-shot SRM 2s, so this one has no complete card. */
-export const TRO42_VEHICLES_WITHOUT_CARD: readonly string[] = ["tro42-vehicles-tennyson1"];
+/** Alpha Strike's tables have no row for one-shot SRM 2s or for torpedoes, so these have no complete card. */
+export const TRO42_VEHICLES_WITHOUT_CARD: readonly string[] = ["tro42-vehicles-tennyson1", "tro42-dsca-is-barracuda1"];

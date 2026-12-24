@@ -1,15 +1,23 @@
-// The WarShips that the btbooks.ru workshop gives as text, under AeroTech 2, the rules it builds them by: with credit and a link, and none of their story kept.
+// The WarShips that the btbooks.ru workshop gives as text, under AeroTech 2, the rules it builds them by: with credit and a link, and none of their story kept. Those of tro42.com (data/tro42-aero.ts) are built the same way.
 import type { AeroPlace, AeroReadyMadeSpec } from "./aero-ready-made";
 import { BTBOOKS } from "./btbooks-mechs";
 import { FROGGIE, FROGGIE_ID } from "./froggie-gear";
+import type { LiveMechSite } from "./live-mechs";
+import { TRO42_SHIPS } from "./tro42-aero";
 
 type Figures = Required<Pick<AeroReadyMadeSpec, "chassis" | "model" | "year" | "tons" | "safe" | "si" | "fuelTons" | "armor" | "heatSinks" | "crew" | "bays" | "systems" | "quarters">>;
 export interface LiveShip extends Figures {
   readonly id: string;
   /** Its weapons and ammunition by arc; a line for two arcs gives what each of the two has. */
   readonly arms: readonly (readonly [arcs: string, ...items: readonly (readonly [id: string, count: number, tons?: number])[]])[];
-  /** The Battle Value its page prints, and the one we count. */
-  readonly printedBv: number;
+  readonly techBase?: "clan";
+  /** Where it is not a WarShip. */
+  readonly unitType?: "dropship";
+  readonly shape?: "aerodyne" | "spheroid";
+  /** Its site, page and designer, where it is not of the btbooks.ru workshop. */
+  readonly from?: { readonly site: LiveMechSite; readonly page: string; readonly by?: string };
+  /** The Battle Value its page prints, if it prints one, and the one we count. */
+  readonly printedBv?: number;
   readonly bv: number;
   readonly remark?: string;
 }
@@ -65,10 +73,14 @@ export const LIVE_SHIPS: readonly LiveShip[] = [
   },
   naga("Dystopia", { id: "btbooks-naga-dystopia", sinks: 215, cargo: 116252, missiles: ["FL FR", ["white-shark-is", 1], ["ammo-white-shark-is", 1, 400]], ppc: ["light-n-ppc-is", 2], printedBv: 30605, bv: 31352, remark: DOORS }),
   naga("Dystopia 2.0", { id: "btbooks-naga-dystopia-2", sinks: 2195, cargo: 89732, missiles: ["FL FR", ...barracudas(1)], ppc: ["heavy-n-ppc-is", 3], printedBv: 55303, bv: 56182, remark: DOORS }),
+  ...TRO42_SHIPS,
 ];
 
+/** Where a ship is from. */
+export const shipSource = ({ from }: LiveShip): NonNullable<LiveShip["from"]> => from ?? { site: LIVE_SHIPS_SITE, page: LIVE_SHIPS_PAGE, by: LIVE_SHIPS_BY };
+
 /** The small craft of sites still online, under the same rules. */
-export interface LiveCraft extends Omit<LiveShip, "systems" | "quarters"> {
+export interface LiveCraft extends Omit<LiveShip, "systems" | "quarters" | "techBase" | "unitType" | "from"> {
   readonly site: { readonly id: string; readonly maker: string };
   readonly page: string;
   readonly by: string;

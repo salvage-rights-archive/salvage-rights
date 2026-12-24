@@ -8,7 +8,7 @@ export const LIVE_VEHICLES_DIGEST = "site/live-vehicles";
 export const LIVE_VEHICLES_SITE: LiveMechSite = { id: "comstar_home_blog", maker: "ComStar blog", edition: "total-warfare" };
 export const LIVE_VEHICLES_PAGE = "https://comstar.home.blog/2022/05/30/infantry-operations/";
 
-/** Those with no complete Alpha Strike card: a trailer that cannot move by itself, and a layout with mines, and one with one-shot SRM 2s. */
+/** Those with no complete Alpha Strike card: a trailer that cannot move by itself, and a layout with mines, one with one-shot SRM 2s, and one with torpedoes. */
 export const LIVE_VEHICLES_WITHOUT_CARD: ReadonlySet<string> = new Set(["comstar-field-gun-trailer-ac10", "btbooks-lionheart-b", ...TRO42_VEHICLES_WITHOUT_CARD]);
 
 const SPW = "Schützenpanzerwagen";

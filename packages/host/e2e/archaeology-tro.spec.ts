@@ -486,6 +486,32 @@ test("the ABER TRO's tank, 'Mech and WarShip open from their site's page, each w
   }
 });
 
+test("a WarShip, two DropShips, a fighter and the submarine of tro42.com open with their sheets, and with a card where the books have one", async ({ page }, info) => {
+  test.setTimeout(120_000);
+  for (const [id, card] of [
+    ["tro42-aerotech-dread1", true],
+    ["tro42-aerotech-sabre", true],
+    ["tro42-dsca-is-seeker2", false],
+    ["tro42-aerotech-dragonfly1", true],
+    ["tro42-dsca-is-barracuda1", false],
+  ] as const) {
+    const unit = `${FAN}/units/unit?id=${id}`;
+    await page.goto(unit);
+    await expect(page.getByRole("link", { name: /: Alpha Strike card$/ })).toHaveCount(card ? 1 : 0);
+    await expect(page.getByText("Designer: unknown")).toHaveCount(id === "tro42-aerotech-sabre" ? 1 : 0);
+    await page.getByRole("link", { name: /: Record sheet$/ }).click();
+    await expect(page.getByRole("heading", { level: 1, name: /record sheet/i })).toBeVisible();
+    // A BattleSpace sheet is made of tables; the others are drawn.
+    if (id === "tro42-dsca-is-seeker2") await expect(page.getByRole("heading", { name: "Armor data" })).toBeVisible();
+    else await page.locator("svg").first().waitFor();
+    await page.screenshot({ path: info.outputPath(`${id}-sheet.png`), fullPage: true });
+    await page.goto(unit);
+    await page.getByRole("link", { name: /: Open$/ }).click();
+    await expect(page.getByText(/It is still online/).first()).toBeAttached();
+    await page.screenshot({ path: info.outputPath(`${id}-editor.png`), fullPage: true });
+  }
+});
+
 test("table rules of sites still online, the C4 parts and the import pages are clean at 320 px and on a laptop, and an older MegaMek 'Mech file imports", async ({ page }, info) => {
   test.setTimeout(120_000);
   for (const [name, path] of [
