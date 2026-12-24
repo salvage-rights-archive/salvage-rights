@@ -1,0 +1,67 @@
+// The WarShips that the btbooks.ru workshop gives as text, under AeroTech 2, the rules it builds them by: with credit and a link, and none of their story kept.
+import type { AeroPlace, AeroReadyMadeSpec } from "./aero-ready-made";
+import { BTBOOKS } from "./btbooks-mechs";
+
+type Figures = Required<Pick<AeroReadyMadeSpec, "chassis" | "model" | "year" | "tons" | "safe" | "si" | "fuelTons" | "armor" | "heatSinks" | "crew" | "bays" | "systems" | "quarters">>;
+export interface LiveShip extends Figures {
+  readonly id: string;
+  /** Its weapons and ammunition by arc; a line for two arcs gives what each of the two has. */
+  readonly arms: readonly (readonly [arcs: string, ...items: readonly (readonly [id: string, count: number, tons?: number])[]])[];
+  /** The Battle Value its page prints, and the one we count. */
+  readonly printedBv: number;
+  readonly bv: number;
+  readonly remark?: string;
+}
+export const LIVE_SHIPS_SITE = BTBOOKS;
+export const LIVE_SHIPS_PAGE = "http://forums.btbooks.ru/viewtopic.php?t=7105";
+export const LIVE_SHIPS_BY = "Маленький Скорпион (Little Scorpion)";
+export const LIVE_SHIPS_EDITION = "aerotech2";
+
+/** The arms as the record's mounts, one for each weapon and one for each bin. */
+export const shipMounts = (arms: LiveShip["arms"]): AeroPlace[] =>
+  arms.flatMap(([arcs, ...items]) => arcs.split(" ").flatMap((arc) => items.flatMap(([id, count, tons]) => Array.from({ length: count }, (): AeroPlace => (tons === undefined ? [arc, id] : [arc, id, tons])))));
+
+const GUNS = [["ac-10-is", 4], ["ammo-ac-10-is", 1, 8], ["ams-is", 4], ["ammo-ams-is", 1, 8]] as const;
+const LASERS = [["large-laser-is", 4], ["lrm-15-is", 4], ["ammo-lrm-15-is", 1, 15]] as const;
+const DEFENSE = [["ams-is", 2], ["ammo-ams-is", 1, 6]] as const;
+const screens = (shots: number) => [["screen-launcher-is", 1], ["ammo-screen-launcher-is", 1, shots * 10]] as const;
+const guns = (count: number, tons: number) => [["nac-10-is", count], ["ammo-nac-10-is", 1, tons]] as const;
+const barracudas = (count: number) => [["barracuda-is", count], ["ammo-barracuda-is", 1, count * 300]] as const;
+const NL35 = "nl-35-is";
+
+const naga = (model: string, own: Pick<LiveShip, "id" | "printedBv" | "bv" | "remark"> & { readonly sinks: number; readonly cargo: number; readonly missiles: LiveShip["arms"][number]; readonly ppc: readonly [id: string, count: number] }): LiveShip => {
+  const { id, printedBv, bv, remark, sinks, cargo, missiles, ppc } = own;
+  return {
+    id, chassis: "Naga", model, year: 3057, tons: 540000, safe: 2, si: 68, fuelTons: 10000, armor: { type: "standard", tons: 354, points: { NO: 28, FL: 32, FR: 32, AL: 32, AR: 32, AF: 28 } },
+    heatSinks: { type: "single", count: sinks }, crew: 225, systems: { "grav-deck-small": 1 }, quarters: { "first-class": 48, "second-class": 227, steerage: 56 },
+    bays: [{ kind: "fighter", capacity: 108, doors: 7 }, { kind: "small-craft", capacity: 6, doors: 1 }, { kind: "cargo", capacity: cargo, doors: 2 }],
+    arms: [
+      ["NO", ...guns(3, 9), ...LASERS, ...DEFENSE, ...screens(20)],
+      ["FL FR", ...guns(2, 8), ...LASERS],
+      missiles,
+      ["LB RB", [NL35, 3], ppc, ...guns(2, 8), ...LASERS, ...DEFENSE, ...screens(10)],
+      ["AL AR", [NL35, 3], ppc, ...LASERS],
+      ["AF", ...barracudas(1), ...LASERS, ...DEFENSE, ...screens(20)],
+    ],
+    printedBv, bv, ...(remark === undefined ? {} : { remark }),
+  };
+};
+const DOORS = "Its page gives its fighters and small craft one bay with eight doors; here the small craft have one of the eight.";
+
+export const LIVE_SHIPS: readonly LiveShip[] = [
+  {
+    id: "btbooks-gato", chassis: "Gato", model: "Corvette", year: 3062, tons: 330000, safe: 3, si: 40, fuelTons: 10000, armor: { type: "standard", tons: 264, points: { NO: 23, FL: 22, FR: 22, AL: 21, AR: 21, AF: 21 } },
+    heatSinks: { type: "single", count: 1211 }, crew: 154, systems: { "docking-hardpoint": 1, "grav-deck-small": 1 }, quarters: { "first-class": 27, "second-class": 127, steerage: 56 },
+    bays: [{ kind: "fighter", capacity: 18, doors: 6 }, { kind: "small-craft", capacity: 3, doors: 1 }, { kind: "cargo", capacity: 68716.5, doors: 2 }],
+    arms: [
+      ["NO", ["nl-55-is", 5], ["ams-is", 4], ["ammo-ams-is", 1, 8]],
+      ["FL FR", ["light-n-ppc-is", 1], ...barracudas(2), ...GUNS],
+      ["LB RB", [NL35, 4], ["large-laser-is", 4], ...GUNS],
+      ["AL AR", ...GUNS],
+      ["AF", ...barracudas(2), ["nl-45-is", 4], ...GUNS],
+    ],
+    printedBv: 38407, bv: 38407,
+  },
+  naga("Dystopia", { id: "btbooks-naga-dystopia", sinks: 215, cargo: 116252, missiles: ["FL FR", ["white-shark-is", 1], ["ammo-white-shark-is", 1, 400]], ppc: ["light-n-ppc-is", 2], printedBv: 30605, bv: 31352, remark: DOORS }),
+  naga("Dystopia 2.0", { id: "btbooks-naga-dystopia-2", sinks: 2195, cargo: 89732, missiles: ["FL FR", ...barracudas(1)], ppc: ["heavy-n-ppc-is", 3], printedBv: 55303, bv: 56182, remark: DOORS }),
+];

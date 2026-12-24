@@ -590,7 +590,8 @@ export function itemFacts(mount: SvMount, record: SupportVehicleRecord, catalog:
   else tons = catalog.factsOf(pseudoMount(mount, row), pseudoRecord(record, row, catalog))?.tons ?? null;
   const slots = svSlotsOf(row) ?? 1;
   const weapon = row.kind === "weapon" || infantry;
-  return { row, tons, slots, qty, heat: by?.heat ?? row.heat ?? 0, energy: needsEnergy(row), ammo, weapon, infantry };
+  // Chemical lasers are ballistic weapons on a unit with no heat scale: no heat sinks and no power amplifiers (TO:AUE p. 131).
+  return { row, tons, slots, qty, heat: by?.heat ?? row.heat ?? 0, energy: needsEnergy(row) && !row.id.startsWith("chemical-laser-"), ammo, weapon, infantry };
 }
 
 /** Items that need no gunner: point defense and the like (p. 133: only items that need a Gunnery roll and reach beyond 1 hex). */

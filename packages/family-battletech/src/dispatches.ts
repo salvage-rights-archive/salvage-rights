@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
+    kind: "added",
+    title: "Gun trucks, a missile barge and three WarShips from the Russian workshop",
+    text: "More of btbooks.ru is under Fan units. acefalcon asked what a hard-pressed world would build when it has trucks and no tank works: the Percheron and Zebu gun carriers, the Guerilla flak tank, the Protector air defense truck with the loader that feeds it, three laser carts nobody should trust, and the Slingshot, a river barge that fires cruise missiles. The same hand made the Lionheart, an 80-ton hovertank in eight layouts. Little Scorpion adds the Gato corvette and the carrier Dystopia, before and after her refit. All have their designers' names and a link to their threads. We also put a rule right: a chemical laser on a Support Vehicle needs no heat sinks and no power amplifiers.",
+  },
+  {
+    date: "2026-12-24",
     kind: "patched",
     title: "Built for War goes back to its book",
     text: "For a short while the designs of Built for War, the fan technical readout by Josh DeBoe, Chris Hart and Doug Buchanan, were among the Fan units. The book asks not to be passed on in any other form, and we had missed that. So its designs are gone from the app, and its page under Recovered sites links the book instead. Any you saved stay on your own device. Read it there: it is good work.",

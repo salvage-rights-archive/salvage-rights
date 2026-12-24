@@ -4,14 +4,16 @@ export const LIVE_VEHICLES_DIGEST = "site/live-vehicles";
 export const LIVE_VEHICLES_SITE = { id: "comstar_home_blog", maker: "ComStar blog" } as const;
 export const LIVE_VEHICLES_PAGE = "https://comstar.home.blog/2022/05/30/infantry-operations/";
 
-/** It cannot move by itself, so Alpha Strike has no complete card for it. */
-export const LIVE_TRAILER = "comstar-field-gun-trailer-ac10";
+/** Those with no complete Alpha Strike card: a trailer that cannot move by itself, and a layout with mines. */
+export const LIVE_VEHICLES_WITHOUT_CARD: ReadonlySet<string> = new Set(["comstar-field-gun-trailer-ac10", "btbooks-lionheart-b"]);
 
 const SPW = "Schützenpanzerwagen";
 const SPW_PAGE = "https://comstar.home.blog/2023/03/01/airbase-assault/";
 const SPW_VARIANT = "The blog describes this variant in a sentence and prints no sheet for it.";
 
 const thread = (id: number): string => `http://forums.btbooks.ru/viewtopic.php?t=${String(id)}`;
+
+const LIONHEART = "Its page names no year, so ours is a guess. Its page makes it an OmniVehicle. The book fixes one turret weight for all configurations of one, and with that five of these eight would be up to a ton too heavy; so each is built here as a vehicle of its own, with a turret of its own weight.";
 
 /** [id, chassis, model, tons, what a player should know of our build, its page where that is not LIVE_VEHICLES_PAGE, its designer: of the btbooks.ru workshop then] */
 export type LiveVehicleRow = readonly [id: string, chassis: string, model: string, tons: number, remark?: string, page?: string, by?: string];
@@ -42,4 +44,13 @@ export const LIVE_VEHICLES: readonly LiveVehicleRow[] = [
   ["btbooks-swm-01", "Swarm Master", "SWM-01", 20, "Its page names no year, so ours is a guess, and does not say where its rockets are; they are in front here. It prints a Battle Value of 522, five more than we count.", thread(7439), "Strange_novice"],
   ["btbooks-chlc", "Chemical Laser Carrier", "Large", 60, "Its page gives it no variant name. Other designs are called Chemical Laser Carrier too, so we named it for its six large lasers.", thread(8429), "Маленький Скорпион (Little Scorpion)"],
   ["btbooks-oni-girl", "Oni Girl", "", 100, "Its page names no year, so ours is the first its gear allows. It prints a Battle Value of 2,329, which counts its jump jets; no table gives them one, so we count 2,068.", thread(8357), "Strange_novice"],
+  ["btbooks-lionheart", "Lionheart", "O", 80, `${LIONHEART} The page also gives it a Light Blazer in the turret, a weapon no Classic book we have prints; it is left out, and 1.5 tons are free. The page prints a Battle Value of 1,984 with it.`, thread(8427), "acefalcon"],
+  ["btbooks-lionheart-a", "Lionheart", "OA", 80, `${LIONHEART} Its page prints a Battle Value of 1,115, which counts its jump jets; no table gives them one.`, thread(8427), "acefalcon"],
+  ["btbooks-lionheart-b", "Lionheart", "OB", 80, `${LIONHEART} No table of Alpha Strike has a row for its mines, so it has no card.`, thread(8427), "acefalcon"],
+  ["btbooks-lionheart-c", "Lionheart", "OC", 80, `${LIONHEART} Half a ton of this one is free.`, thread(8427), "acefalcon"],
+  ["btbooks-lionheart-d", "Lionheart", "OD", 80, `${LIONHEART} Its page prints a Battle Value of 1,629.`, thread(8427), "acefalcon"],
+  ["btbooks-lionheart-e", "Lionheart", "OE", 80, LIONHEART, thread(8427), "acefalcon"],
+  ["btbooks-lionheart-f", "Lionheart", "OF", 80, LIONHEART, thread(8427), "acefalcon"],
+  ["btbooks-lionheart-g", "Lionheart", "OG", 80, LIONHEART, thread(8427), "acefalcon"],
+  ["btbooks-new-tank", "New Tank", "", 5, "New Tank is all the name its page gives it. It names no year either.", thread(8353), "Fulcrum"],
 ];

@@ -3,7 +3,7 @@
 import { useEffect, useId, useMemo, useState } from "react";
 import { Link, useLocation, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
-import { solaris7SupportOf } from "../../rules/solaris7-support";
+import { fanSupportOf } from "../../rules/fan-support";
 import type { Catalog } from "../../rules/catalog";
 import type { Finding } from "../../rules/checks";
 import { conversionAlert } from "../../rules/megamek/export-notes";
@@ -58,8 +58,8 @@ function Loader({ id }: { id: string }) {
         const entry = await storage.get(id);
         if (!live) return;
         if (!entry) {
-          // A design of the Solaris7 forum opens as it is until it is saved on this device.
-          const design = solaris7SupportOf(id, catalog);
+          // A fan design opens as it is until it is saved on this device.
+          const design = fanSupportOf(id, catalog);
           setLoaded(design === undefined ? { state: "missing" } : { state: "ready", storage, catalog, record: design, unsaved: true });
         }
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });

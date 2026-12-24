@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
-import { solaris7SupportOf } from "../../rules/solaris7-support";
+import { fanSupportOf } from "../../rules/fan-support";
 import type { Catalog } from "../../rules/catalog";
 import type { SupportVehicleRecord } from "../../rules/support-vehicle/sv";
 import { checkSv } from "../../rules/support-vehicle/checks";
@@ -43,7 +43,7 @@ function SheetLoader({ id }: { id: string }) {
         const entry = await storage.get(id);
         if (!live) return;
         if (!entry) {
-          const design = solaris7SupportOf(id, catalog);
+          const design = fanSupportOf(id, catalog);
           setLoaded(design === undefined ? { state: "missing" } : { state: "ready", catalog, record: design });
         }
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
