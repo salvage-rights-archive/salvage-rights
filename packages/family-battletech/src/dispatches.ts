@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Seventeen missions from Brazil, and three sets for a tournament day",
+    text: "Two sites that are still online now have pages under Fan scenarios and Fan rules. Campanha Battletech Histórias is a mercenary campaign in Portuguese: we give its rules and seventeen of its missions in English, from Terra in 2788 to Corydon in 2806. Tales From The Periphery runs events in the UK: here are its six Crown Tourney missions for Classic BattleTech, seven Periphery Assault missions for Alpha Strike, and Chasing Shadows, three linked battles for a cache of the Word of Blake.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
+    title: "The CAZ-1L Cazador, a Rifleman that can jump",
+    text: "Battletech Into The Future gives this 50-ton 'Mech as text: House Davion's copy of the Rifleman from the Reunification War, with two large lasers, three medium lasers and four jump jets. It is in the Fan TROs, ready for Classic BattleTech and Alpha Strike. The site is still online and has its story.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Built for War: fourteen 'Mechs, two vehicles and three battle suits",
     text: "Built for War is a fan technical readout by Josh DeBoe, Chris Hart and Doug Buchanan. Its designs are in the Fan TROs, from the 35-ton Jagdhund to the 100-ton Broadside, with four OmniMechs and an OmniVTOL. Two of its battle suits, the Castellan and the Xyston, carry more than the construction rules allow, so they stay in the book. It is still online, and its site page links it.",
   },

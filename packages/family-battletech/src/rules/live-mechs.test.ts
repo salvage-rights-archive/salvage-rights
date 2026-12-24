@@ -14,7 +14,7 @@ import { readDigest } from "./testdata/read-digest";
 
 const BLOCKS = ["no-table-row", "no-ammunition-row", "unknown-mount", "jump-equipment", "pv-needs-card", "damage-blocked"];
 /** The pages that print one. The Victor's says 1,893; its row says so to the player. */
-const PRINTED: Readonly<Record<string, number>> = { "froggie-hbk-6g": 1283, "froggie-vtr-10l2": 1879, "froggie-thunderbolt-iic-3": 1920 };
+const PRINTED: Readonly<Record<string, number>> = { "froggie-hbk-6g": 1283, "froggie-vtr-10l2": 1879, "froggie-thunderbolt-iic-3": 1920, "future-caz-1l": 1215 };
 
 let catalog: Catalog;
 beforeAll(async () => {

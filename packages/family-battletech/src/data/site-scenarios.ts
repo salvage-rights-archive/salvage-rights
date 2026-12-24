@@ -1,8 +1,10 @@
 // Battles from fan sites that are still online, each a page of its own under Fan scenarios. The sites keep their text, so the wording here is ours: enough to
 // set the battle up and play it, with a link to its page, which has the story, the pictures and the rest.
 
+import { CAMPANHA_HISTORIAS_SCENARIOS } from "./campanha-historias";
 import { COMSTAR_SCENARIOS } from "./comstar-scenarios";
 import { OUTWORLDS_WASTES_SCENARIOS } from "./outworlds-wastes";
+import { TALES_PERIPHERY_SCENARIOS } from "./tales-periphery";
 
 export interface SiteScenario {
   readonly id: string;
@@ -14,6 +16,8 @@ export interface SiteScenario {
   readonly url: string;
   /** The page's language, where it is not English. */
   readonly language?: string;
+  /** Where several battles are on one of our pages: the maker's page for each. */
+  readonly pages?: readonly (readonly [name: string, url: string])[];
   readonly parts: readonly (readonly [title: string, text: string])[];
   /** What we had to choose or leave out. */
   readonly ours?: string;
@@ -310,5 +314,7 @@ export const SITE_SCENARIOS: readonly SiteScenario[] = [
     ],
   },
   ...OUTWORLDS_WASTES_SCENARIOS,
+  ...TALES_PERIPHERY_SCENARIOS,
+  ...CAMPANHA_HISTORIAS_SCENARIOS,
   ...COMSTAR_SCENARIOS,
 ];

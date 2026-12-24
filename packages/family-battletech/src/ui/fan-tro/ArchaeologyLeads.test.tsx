@@ -54,7 +54,7 @@ describe("The sites found but not built yet", () => {
   });
 
   it("marks every site with the orange X, from the wiring code, but for those that are built, and turns it yellow or green when games are added", () => {
-    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"], ["builtforwar", "all"], ["cavalier_cavalry", "all"], ["aanhet", "all"], ["ajfroggie", "all"], ["reggnet_darkphoenix", "some"]]);
+    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"], ["battletechfuture", "all"], ["builtforwar", "all"], ["cavalier_cavalry", "all"], ["aanhet", "all"], ["ajfroggie", "all"], ["reggnet_darkphoenix", "some"]]);
     const sample = NOT_BUILT[0] as ArchaeologyLead;
     expect(leadState({ ...sample, builtIn: ["Classic"] })).toBe("some");
     expect(leadState({ ...sample, builtIn: ["Classic", "Alpha Strike"] })).toBe("all");
@@ -153,6 +153,7 @@ describe("The sites found but not built yet", () => {
       expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(site.name);
       expect(screen.getByRole("link", { name: `From ${site.maker}` }).getAttribute("href")).toBe(siteHref(site.id));
       expect(screen.getAllByRole("link", { name: /: original page$/ })).toHaveLength(site.pages.length);
+      expect(screen.queryAllByRole("link", { name: "In English, by Google" }), site.id).toHaveLength(site.language === undefined ? 0 : 1);
       expect(new Set(site.rules.map((rule) => rule.title)).size, site.id).toBe(site.rules.length);
       cleanup();
     }
@@ -171,6 +172,7 @@ describe("The sites found but not built yet", () => {
       expect(screen.getByRole("link", { name: `From ${one.maker}` }).getAttribute("href")).toBe(siteHref(one.site));
       expect(screen.getByRole("link", { name: /^Original page/ }).getAttribute("href")).toBe(one.url);
       expect(screen.queryAllByRole("link", { name: "In English, by Google" })).toHaveLength(one.language === undefined || one.url.endsWith(".pdf") ? 0 : 1); // Google does not open a PDF by its address.
+      expect(screen.queryAllByRole("link", { name: /: its page$/ }).map((link) => link.getAttribute("href")), one.id).toEqual((one.pages ?? []).map(([, url]) => url));
       cleanup();
     }
     show(ScenarioPage, "/?id=nowhere");

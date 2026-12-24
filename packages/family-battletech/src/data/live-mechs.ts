@@ -6,10 +6,13 @@ export interface LiveMechSite {
   /** The site's id among the recovered sites (data/archaeology-leads.ts). */
   readonly id: string;
   readonly maker: string;
+  /** The rules its designs were made for, where they are not Master Rules, Revised. */
+  readonly edition?: string;
 }
 const OPEN_TRO: LiveMechSite = { id: "aanhet", maker: "Denebola's Warriors and Open-TRO" };
 const FROGGIE: LiveMechSite = { id: "ajfroggie", maker: "Froggie's BattleTech Page" };
-export const LIVE_MECH_SITES: readonly LiveMechSite[] = [OPEN_TRO, FROGGIE];
+const INTO_THE_FUTURE: LiveMechSite = { id: "battletechfuture", maker: "Battletech Into The Future", edition: "total-warfare" };
+export const LIVE_MECH_SITES: readonly LiveMechSite[] = [OPEN_TRO, FROGGIE, INTO_THE_FUTURE];
 
 /** [id, chassis, model, tons, site, its page, designer where the page names one, what a player should know of our build] */
 export type LiveMechRow = readonly [id: string, chassis: string, model: string, tons: number, site: LiveMechSite, page: string, by?: string, remark?: string];
@@ -29,4 +32,5 @@ export const LIVE_MECHS: readonly LiveMechRow[] = [
   ["froggie-hbk-6g", "Hunchback", "HBK-6G", 50, FROGGIE, "http://www.ajfroggie.com/battletech/rgm/hbk-6g.htm", "Simon H. Lee"],
   ["froggie-vtr-10l2", "Victor", "VTR-10L2", 80, FROGGIE, "http://www.ajfroggie.com/battletech/rgm/vtr-10l.htm", "Remora", "Its page calls it VTR-10L. An official design has that name, so ours has the next number. Its page prints a Battle Value of 1,893, and we count 1,879."],
   ["froggie-thunderbolt-iic-3", "Thunderbolt IIC", "3", 65, FROGGIE, "http://www.ajfroggie.com/battletech/rgm/tbolt-iic.htm", "Karl Thurgood", "Its page gives it no number. Official designs have the first two, so ours is the third."],
+  ["future-caz-1l", "Cazador", "CAZ-1L", 50, INTO_THE_FUTURE, "https://battletechfuture.com/battletech-homebrew-rules/caz-series-cazador-is/", "Professor Heyteen", "It is not the Clans' 35-ton Cazador. We chose the place of its heat sinks and jump jets."],
 ];

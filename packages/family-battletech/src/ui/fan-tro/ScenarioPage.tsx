@@ -15,7 +15,7 @@ export default function ScenarioPage() {
   const [params] = useSearchParams();
   const scenario = SITE_SCENARIOS.find((one) => one.id === params.get("id"));
   if (scenario === undefined) return <NotFound back={BACK} what="scenario" />;
-  const { site, maker, name, line, url, language, parts, ours } = scenario;
+  const { site, maker, name, line, url, language, pages, parts, ours } = scenario;
   const english = language === undefined ? undefined : translated(url);
   return (
     <EntryPage
@@ -36,6 +36,15 @@ export default function ScenarioPage() {
               </a>
             )}
           </p>
+          {pages !== undefined && (
+            <p className="ft-links">
+              {pages.map(([title, address]) => (
+                <a key={address} className="bt-button bt-button--secondary" href={address} target="_blank" rel="noreferrer">
+                  {`${title}: its page`}
+                </a>
+              ))}
+            </p>
+          )}
         </>
       }
     >

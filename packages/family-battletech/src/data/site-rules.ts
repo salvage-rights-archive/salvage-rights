@@ -1,10 +1,12 @@
 // Table rules of fan sites that are still online, each a page of its own under Fan rules. The sites keep their text, so the wording here is ours, with the
 // credit first and a link to every page. You roll these at the table: neither the map board nor the Alpha Strike table uses them.
+import { CAMPANHA_HISTORIAS_RULES } from "./campanha-historias";
 import { FROGGIE_RULES } from "./ajfroggie";
 import { DARK_PHOENIX, DARK_PHOENIX_ID, DARK_PHOENIX_URL } from "./dark-phoenix";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, DRAGONS_HOBBIES_RULES, DRAGONS_HOBBIES_RULES_CREDIT, DRAGONS_HOBBIES_RULE_PAGES } from "./dragons-hobbies";
 import type { HexapodRule } from "./hexapod";
 import { OUTWORLDS_WASTES_RULES } from "./outworlds-wastes";
+import { TALES_PERIPHERY_RULES } from "./tales-periphery";
 
 export interface SiteRules {
   /** The site's id among the recovered sites (data/archaeology-leads.ts), and the rule page's own. */
@@ -13,6 +15,8 @@ export interface SiteRules {
   readonly name: string;
   readonly line: string;
   readonly credit: string;
+  /** The pages' language, where it is not English. */
+  readonly language?: string;
   readonly pages: readonly (readonly [name: string, url: string])[];
   readonly rules: readonly HexapodRule[];
 }
@@ -27,6 +31,8 @@ const SUNDERED = "https://www.sunderedepoch.org/images/pdfs/BattleTech/";
 
 export const SITE_RULES: readonly SiteRules[] = [
   OUTWORLDS_WASTES_RULES,
+  TALES_PERIPHERY_RULES,
+  CAMPANHA_HISTORIAS_RULES,
   FROGGIE_RULES,
   {
     id: "aanhet",

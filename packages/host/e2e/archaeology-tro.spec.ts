@@ -530,6 +530,28 @@ test("table rules of sites still online, the C4 parts and the import pages are c
   await page.screenshot({ path: info.outputPath("oldtimer.png"), fullPage: true });
 });
 
+test("Tales From The Periphery and Campanha Histórias: site, rules and missions are clean at 320 px and on a laptop", async ({ page }, info) => {
+  test.setTimeout(240_000);
+  for (const [name, path] of [
+    ["tales", "/archaeology/site?id=talesperiphery"],
+    ["tales-rules", "/rules/rule?id=talesperiphery"],
+    ["crown", "/scenarios/scenario?id=periphery-crown-tourney"],
+    ["assault", "/scenarios/scenario?id=periphery-assault"],
+    ["historias", "/archaeology/site?id=campbthist"],
+    ["historias-rules", "/rules/rule?id=campbthist"],
+    ["davion", "/scenarios/scenario?id=historias-davion-returns"],
+  ] as const) {
+    for (const width of [320, 1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(`${FAN}${path}`);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      expect((await new AxeBuilder({ page }).analyze()).violations, name).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
+      await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
+    }
+  }
+});
+
 test("Outworlds Wastes, Operation Lancaster, Froggie and Open-TRO: site, league rules and scenarios are clean at 320 px and on a laptop", async ({ page }, info) => {
   test.setTimeout(240_000);
   for (const [name, path] of [
