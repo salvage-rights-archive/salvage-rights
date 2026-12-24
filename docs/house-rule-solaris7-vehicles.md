@@ -81,5 +81,5 @@ turns of loading.
 
 Two pages have too little to rebuild the original. The Duke 01 has no armor figures, and its designer wrote that two
 more weapons were still to be added. The MASH truck Mk-IV gives its tonnage, its wheels and its job. We made our own
-versions of both, the Duke DUK-1SR and the MASH Truck Mk-IVSR, in the Salvage Rights Archive Team's own TRO under
-"Rebuilt designs". Each says what came from the page and what is ours.
+versions of both, the Duke DUK-1SR and the MASH Truck Mk-IVSR, in the Fan TROs under Units. Each says
+whose idea it was, why we built it, what we kept and what is ours.

@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "patched",
+    title: "Rebuilt designs are units, not rules",
+    text: "The Duke, the MASH Truck and the Perigrine Falcon were also listed under Fan rules, as \"Rebuilt designs\". They have no rules of their own, so they are now under Units only. Each page says whose idea it was, why we built our own version, what we kept from the old page and what is ours, with a link to that page.",
+  },
+  {
+    date: "2026-12-23",
     kind: "added",
     title: "32 more Solaris7 'Mechs, and whole OmniMechs from .bmi and .bmc files",
     text: "Our readers for the old builders now know far more parts, so we read the 251 design files of the old Solaris7 armories again. 32 'Mechs that we had to hold back are built, among them the Blaze, the Kronos, the Havoc and the Whiplash. Two we had built wrong are put right: the Buzzsaw BSL-1A has double heat sinks, not single, and the WarHound has laser heat sinks. An OmniMech's .bmi or .bmc file now comes in with every configuration instead of the first alone. That gave the Cujo, the Prowler, the Triceratops and the Whizer 19 more configurations.",
@@ -153,7 +159,7 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
     date: "2026-12-19",
     kind: "added",
     title: "Solaris7: the 'Mechs we had left out are playable",
-    text: "We had left out the old armories' 'Mechs that did not come to their weight, did not fit, or carried items we could not identify. They are in now, with six Land-Air 'Mechs among them, all in Classic and nearly all with an Alpha Strike card. Each opens under the book it was built for. Where a design breaks a rule that cannot be put right without redesigning it, our \"as designed\" house rule lets it be played as its designer made it, and a note on the unit says what is kept. Agree on it with your opponent. We also wrote up four items no book has: the Clan Rotary AC/10 and AC/20, the one-shot Thunderbolt and the Recon Pod. The rules are on the list of armories. One design cannot be built in any edition, the Perigrine Falcon PGFL-1 by User B., so we made our own version, the PGFL-1SR. It is in the Salvage Rights Archive Team's TRO under Rebuilt designs.",
+    text: "We had left out the old armories' 'Mechs that did not come to their weight, did not fit, or carried items we could not identify. They are in now, with six Land-Air 'Mechs among them, all in Classic and nearly all with an Alpha Strike card. Each opens under the book it was built for. Where a design breaks a rule that cannot be put right without redesigning it, our \"as designed\" house rule lets it be played as its designer made it, and a note on the unit says what is kept. Agree on it with your opponent. We also wrote up four items no book has: the Clan Rotary AC/10 and AC/20, the one-shot Thunderbolt and the Recon Pod. The rules are on the list of armories. One design cannot be built in any edition, the Perigrine Falcon PGFL-1 by User B., so we made our own version, the PGFL-1SR. It is in the Fan TROs under Units.",
   },
   {
     date: "2026-12-19",
@@ -171,7 +177,7 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
     date: "2026-12-19",
     kind: "added",
     title: "Two rebuilt vehicles: the Duke and the MASH Truck",
-    text: "Two vehicle pages on the old Solaris7 site were never finished: the Duke 01 by Tigershark and the MASH truck Mk-IV by ammoman. Enough was there to go on, so we built our own versions. The Duke DUK-1SR is a 55-ton tank with an ER large laser, and the MASH Truck Mk-IVSR is a 51-ton unarmed field hospital. They are in the Salvage Rights Archive Team's TRO under Rebuilt designs, for Classic and Alpha Strike. Each entry says what came from the old page and what is ours, and links to the page. A vehicle with a MASH unit now gets the MASH ability on its converted Alpha Strike card too.",
+    text: "Two vehicle pages on the old Solaris7 site were never finished: the Duke 01 by Tigershark and the MASH truck Mk-IV by ammoman. Enough was there to go on, so we built our own versions. The Duke DUK-1SR is a 55-ton tank with an ER large laser, and the MASH Truck Mk-IVSR is a 51-ton unarmed field hospital. They are in the Fan TROs under Units, for Classic and Alpha Strike. Each entry says what came from the old page and what is ours, and links to the page. A vehicle with a MASH unit now gets the MASH ability on its converted Alpha Strike card too.",
   },
   {
     date: "2026-12-19",

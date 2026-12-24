@@ -190,7 +190,16 @@ describe("a unit's page", () => {
       shown.add(unit.id);
       expect(screen.getByText(unit.summary)).toBeTruthy();
       for (const field of unit.fields) expect(screen.getAllByText(field.value).length, `${unit.id} ${field.label}`).toBeGreaterThan(0);
-      expect(screen.getByRole("link", { name: /: fluff and rules$/ }).getAttribute("href")).toBe(ruleHref(unit.classId));
+      if (unit.classId !== undefined) expect(screen.getByRole("link", { name: /: fluff and rules$/ }).getAttribute("href")).toBe(ruleHref(unit.classId));
+      else {
+        // Built on a fan's idea: a plain unit that says whose, why and how, with the archived page.
+        const { idea } = unit;
+        if (idea === undefined) throw new Error(`${unit.id} has neither a class nor an idea`);
+        expect(screen.queryByRole("link", { name: /: fluff and rules$/ })).toBeNull();
+        expect(screen.getByRole("heading", { name: "Whose idea it was, and how we used it" })).toBeTruthy();
+        for (const text of [idea.designer, idea.why, idea.kept, idea.ours]) expect(document.body.textContent, unit.id).toContain(text);
+        expect(screen.getByRole("link", { name: `The original ${idea.original} (archived)` }).getAttribute("href")).toBe(idea.url);
+      }
       cleanup();
     }
     expect([...shown].sort()).toEqual(SALVAGE_RIGHTS_PUBLISHER.units.map((unit) => unit.id).sort());
@@ -250,6 +259,22 @@ describe("rules, creators and the search", () => {
       }
       cleanup();
     }
+  });
+
+  it("lists no rebuilt design as a rule, finds it under Units by its designer, and does not break the old link", () => {
+    expect(RULE_ROWS.some((row) => /rebuilt/i.test(`${row.id} ${row.name}`))).toBe(false);
+    const built = SALVAGE_RIGHTS_PUBLISHER.units.flatMap((unit) => unit.idea ?? []);
+    expect(built).toHaveLength(3);
+    for (const { original, designer } of built) expect(UNIT_ROWS.some((row) => row.search?.includes(`${original} by ${designer}`) === true), original).toBe(true);
+    render(
+      <MemoryRouter initialEntries={[ruleHref("rebuilt-designs")]}>
+        <Routes>
+          <Route path={FAN_UNITS_PAGE} element={<FanUnitsPage />} />
+          <Route path="*" element={<RulePage />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Fan units");
   });
 
   it("gives a maker their terms and their lists", () => {

@@ -777,7 +777,7 @@ builder, so the Redoubt is offered only there.
 | Dive boat | Moat DVB-1 | Vehicle (hydrofoil and submarine) | Current; Master Rules, Revised; Master Rules (1998); Rules of Warfare; Compendium; Manual |
 | Shuttle LAM | Redoubt RDT-1 | Aero (Small Craft) + 'Mech (superheavy) | Current only |
 | Tandem-rotor VTOL (not a transformable; see `docs/house-rule-thin-atmosphere.md`) | Barbican BRB-1 | Vehicle (super-heavy VTOL) | Current only (super-heavy vehicles and the fan-made tandem rotor are current-edition only) |
-| Rebuilt designs (not of our transformable types; our versions of unfinished or unbuildable fan designs) | Duke DUK-1SR, MASH Truck Mk-IVSR, Perigrine Falcon PGFL-1SR | Vehicle (tracked, wheeled); 'Mech (LAM) | Current only (we built them by the current rules) |
+| Units built on a fan's idea (plain units with no rules of their own; our versions of unfinished or unbuildable fan designs) | Duke DUK-1SR, MASH Truck Mk-IVSR, Perigrine Falcon PGFL-1SR | Vehicle (tracked, wheeled); 'Mech (LAM) | Current only (we built them by the current rules) |
 
 In every case the Classic builders above are used: the 'Mech and vehicle builders for the
 'Mech and vehicle modes, and the AeroTech editor with the current rules for the Redoubt's

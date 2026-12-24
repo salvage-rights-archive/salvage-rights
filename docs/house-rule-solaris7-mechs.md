@@ -56,8 +56,8 @@ Hippogriff HGF-3-IPD by Thunder and the Mindflayer MND-8A by Nightstalker666. We
 first. Those bar parts that make these designs what they are. Their Alpha Strike cards use the current conversion.
 
 The seventh, the Perigrine Falcon PGFL-1 by User B., needs 50 slots and has 39, so no edition can build it.
-We made our own version by the current rules, the Perigrine Falcon PGFL-1SR. It is in the Salvage Rights Archive
-Team's own TRO under "Rebuilt designs", which says what came from the page and what is ours.
+We made our own version by the current rules, the Perigrine Falcon PGFL-1SR. It is in the Fan TROs
+under Units, and its page says whose idea it was, why we built it, what we kept and what is ours.
 
 ## Clan Rotary AC/10 and AC/20, from the old site's weapon list
 

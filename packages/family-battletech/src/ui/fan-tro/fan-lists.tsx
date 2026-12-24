@@ -8,6 +8,7 @@ import { FANZINES } from "../../data/fanzines";
 import { familyState, itemWiring, wiringState } from "../../data/fan-tro-wiring";
 import { LIVE_FICTION } from "../../data/live-fiction";
 import { PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
+import { TEAM_SAMPLES } from "../../data/team-samples";
 import { SOLARIS7_META } from "../../data/solaris7-bays";
 import { SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
 import { SOLARIS7_WRITINGS_DIGEST } from "../../data/solaris7-writings";
@@ -40,6 +41,9 @@ export interface UnitRow extends ListRow {
   readonly group: ChassisGroup<FanUnit>;
 }
 
+/** Our own versions of a fan's design are found by the original's name and its designer too. */
+const IDEAS = new Map(TEAM_SAMPLES.map((spec) => [spec.id, spec.inspiredBy?.text]));
+
 export const UNIT_ROWS: readonly UnitRow[] = groupFanUnits(FAN_UNITS)
   .sort((a, b) => a.chassis.localeCompare(b.chassis, "en", { numeric: true }))
   .map((group) => {
@@ -52,7 +56,7 @@ export const UNIT_ROWS: readonly UnitRow[] = groupFanUnits(FAN_UNITS)
       name: entryName(group),
       meta: [`${group.type}, ${group.mass}`, ...(models > 1 ? [`${String(models)} models`] : []), designers.length === 1 ? `${makers.join(", ")}: ${designers[0] ?? ""}` : makers.join(", ")].join(" · "),
       mark: <StateMark state={familyState(group.models.map((unit) => wiringState(unit.wiring)))} />,
-      search: group.models.map((unit) => `${unit.name} ${unit.model} ${unit.by ?? ""}`).join(" "),
+      search: group.models.map((unit) => `${unit.name} ${unit.model} ${unit.by ?? ""} ${IDEAS.get(unit.id) ?? ""}`).join(" "),
       values: { type: [group.type], maker: makers },
     };
   });

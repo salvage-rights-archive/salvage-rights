@@ -59,9 +59,9 @@ function told(unit: FanUnit, models: readonly FanUnit[], name: string): Told {
                 {`${type.name}: fluff and rules`}
               </Link>
             )}
-            {own.source !== undefined && (
-              <a className="bt-button bt-button--secondary" href={own.source.url} target="_blank" rel="noreferrer">
-                {own.source.label}
+            {own.idea !== undefined && (
+              <a className="bt-button bt-button--secondary" href={own.idea.url} target="_blank" rel="noreferrer">
+                {`The original ${own.idea.original} (archived)`}
               </a>
             )}
           </p>

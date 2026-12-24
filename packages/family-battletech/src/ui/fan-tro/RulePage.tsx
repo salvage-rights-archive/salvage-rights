@@ -1,11 +1,11 @@
 // One set of fan rules. A unit class of the team's own also has its fluff and the units built under it.
 import { EntryPage } from "@salvage-rights/shared";
 import type { ComponentType } from "react";
-import { Link, useSearchParams } from "react-router";
+import { Link, Navigate, useSearchParams } from "react-router";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import type { FanTroClass } from "../../data/fan-tro";
 import { teamSamplesForUnit } from "../../data/team-samples";
-import { RULES_PAGE, SOLARIS7_HOME, creatorHref, unitHref } from "./archaeology";
+import { FAN_UNITS_PAGE, RULES_PAGE, SOLARIS7_HOME, creatorHref, unitHref } from "./archaeology";
 import ExtendableTurretRules from "./ExtendableTurretRules";
 import { HOUSE_RULES, TEAM } from "./fan-lists";
 import HexapodRules from "./HexapodRules";
@@ -56,6 +56,8 @@ function ClassPage({ type }: { type: FanTroClass }) {
 export default function RulePage() {
   const [params] = useSearchParams();
   const id = params.get("id");
+  // Rebuilt designs were listed here once. They are units: an old link goes to the team's units.
+  if (id === "rebuilt-designs") return <Navigate to={`${FAN_UNITS_PAGE}?maker=${encodeURIComponent(TEAM)}`} replace />;
   const type = SALVAGE_RIGHTS_PUBLISHER.classes.find((one) => one.id === id);
   if (type !== undefined) return <ClassPage type={type} />;
   const rule = HOUSE_RULES.find((one) => one.id === id);
