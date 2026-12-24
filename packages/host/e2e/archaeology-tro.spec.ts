@@ -581,27 +581,17 @@ test("Outworlds Wastes, Operation Lancaster, Froggie and Open-TRO: site, league 
   }
 });
 
-test("Built for War: its site, an OmniMech, an OmniVTOL and a suit open clean at 320 px and on a laptop", async ({ page }, info) => {
-  test.setTimeout(240_000);
-  for (const [name, path] of [
-    ["site", `${FAN}/archaeology/site?id=builtforwar`],
-    ["ironclad", `${DEV}/battletech/classic/sheet?id=bfw-ic-100`],
-    ["mystic", `${DEV}/battletech/classic/sheet?id=bfw-mystic&c=bfw-mystic-prime`],
-    ["dragonfly", `${DEV}/battletech/classic/vehicle-sheet?id=bfw-dragonfly&c=bfw-dragonfly-c`],
-    ["dragonfly-editor", `${DEV}/battletech/classic/vehicle-editor?id=bfw-dragonfly&c=bfw-dragonfly-c`],
-    ["hulagu-card", `${DEV}/battletech/alpha-strike/unit?id=bfw-hulagu`],
-    ["geist", `${DEV}/battletech/classic/battlearmor-editor?id=bfw-geist`],
-  ] as const) {
-    for (const width of [320, 1280]) {
-      await page.setViewportSize({ width, height: 800 });
-      await page.goto(path);
-      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-      await expect(page.getByText("Loading.")).toHaveCount(0);
-      expect((await new AxeBuilder({ page }).analyze()).violations, name).toEqual([]);
-      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
-      await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
-    }
+test("Built for War is a link to its book, and none of its designs is kept", async ({ page }) => {
+  for (const width of [320, 1280]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto(`${FAN}/archaeology/site?id=builtforwar`);
+    await expect(page.getByRole("link", { name: "The book (PDF)" })).toHaveAttribute("href", /mediafire/);
+    await expect(page.getByText("Loading.")).toHaveCount(0);
+    expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBe(0);
   }
+  await page.goto(`${FAN}/units?maker=${encodeURIComponent("Built for War")}`);
+  await expect(page.getByText("Ironclad")).toHaveCount(0);
 });
 
 test("BCG3025 and the Memorial's rules: the site, a 'Mech, a vehicle and the rules are clean at 320 px and on a laptop", async ({ page }, info) => {
@@ -649,32 +639,33 @@ test("Mechworld and the ComStar prototypes: site, rules, campaigns and sheets ar
   }
 });
 
-test("Old BattleTech's 'Mechs and the ComStar blog's vehicles: site, lists, sheets, editors and campaigns are clean at 320 px and on a laptop", async ({ page }, info) => {
-  test.setTimeout(420_000);
-  for (const [name, path] of [
-    ["oldbattletech", `${FAN}/archaeology/site?id=oldbattletech`],
-    ["oldbattletech-units", `${FAN}/units?maker=${encodeURIComponent("Old BattleTech")}`],
-    ["hades", `${DEV}/battletech/classic/sheet?id=mfuk-hades&c=mfuk-hades-d`],
-    ["hades-editor", `${DEV}/battletech/classic/editor?id=mfuk-hades&c=mfuk-hades-d`],
-    ["lung-yen", `${DEV}/battletech/classic/sheet?id=oldbt-lu-5-yn`],
-    ["comstar-units", `${FAN}/units?maker=${encodeURIComponent("ComStar blog")}`],
-    ["carrier", `${DEV}/battletech/classic/vehicle-sheet?id=comstar-mic-tracked-flamer`],
-    ["trailer-editor", `${DEV}/battletech/classic/vehicle-editor?id=comstar-field-gun-trailer-ac10`],
-    ["aldebaran", `${FAN}/scenarios/scenario?id=aldebaran`],
-    ["eruptio", `${FAN}/scenarios/scenario?id=eruptio-3`],
-    ["pride", `${FAN}/archaeology/site?id=prideanthology`],
-    ["crab", `${DEV}/battletech/classic/sheet?id=pride-crb-57`],
-    ["militia", `${DEV}/battletech/classic/infantry-sheet?id=comstar-122nd-militia`],
-    ["militia-editor", `${DEV}/battletech/classic/infantry-editor?id=comstar-122nd-militia`],
-    ["minimod", `${FAN}/scenarios/scenario?id=minimod-outreach`],
-    ["polar-fox", `${DEV}/battletech/classic/sheet?id=btbooks-plx-01`],
-    ["epicyon", `${DEV}/battletech/classic/sheet?id=btbooks-epicyon-b`],
-    ["theia", `${DEV}/battletech/aerotech/sheet?id=btbooks-the-ii-01`],
-    ["piranha-card", `${DEV}/battletech/alpha-strike/unit?id=btbooks-pnh-3r`],
-    ["void-walker", `${DEV}/battletech/classic/battlearmor-sheet?id=btbooks-vwl-01`],
-    ["schuetzenpanzer", `${DEV}/battletech/classic/vehicle-sheet?id=comstar-sd-kfz-12a`],
-    ["war-of-3039", `${FAN}/scenarios/scenario?id=war-of-3039`],
-  ] as const) {
+// One test for each page, so the workers share them.
+for (const [name, path] of [
+  ["oldbattletech", `${FAN}/archaeology/site?id=oldbattletech`],
+  ["oldbattletech-units", `${FAN}/units?maker=${encodeURIComponent("Old BattleTech")}`],
+  ["hades", `${DEV}/battletech/classic/sheet?id=mfuk-hades&c=mfuk-hades-d`],
+  ["hades-editor", `${DEV}/battletech/classic/editor?id=mfuk-hades&c=mfuk-hades-d`],
+  ["lung-yen", `${DEV}/battletech/classic/sheet?id=oldbt-lu-5-yn`],
+  ["comstar-units", `${FAN}/units?maker=${encodeURIComponent("ComStar blog")}`],
+  ["carrier", `${DEV}/battletech/classic/vehicle-sheet?id=comstar-mic-tracked-flamer`],
+  ["trailer-editor", `${DEV}/battletech/classic/vehicle-editor?id=comstar-field-gun-trailer-ac10`],
+  ["aldebaran", `${FAN}/scenarios/scenario?id=aldebaran`],
+  ["eruptio", `${FAN}/scenarios/scenario?id=eruptio-3`],
+  ["pride", `${FAN}/archaeology/site?id=prideanthology`],
+  ["crab", `${DEV}/battletech/classic/sheet?id=pride-crb-57`],
+  ["militia", `${DEV}/battletech/classic/infantry-sheet?id=comstar-122nd-militia`],
+  ["militia-editor", `${DEV}/battletech/classic/infantry-editor?id=comstar-122nd-militia`],
+  ["minimod", `${FAN}/scenarios/scenario?id=minimod-outreach`],
+  ["polar-fox", `${DEV}/battletech/classic/sheet?id=btbooks-plx-01`],
+  ["epicyon", `${DEV}/battletech/classic/sheet?id=btbooks-epicyon-b`],
+  ["theia", `${DEV}/battletech/aerotech/sheet?id=btbooks-the-ii-01`],
+  ["piranha-card", `${DEV}/battletech/alpha-strike/unit?id=btbooks-pnh-3r`],
+  ["void-walker", `${DEV}/battletech/classic/battlearmor-sheet?id=btbooks-vwl-01`],
+  ["schuetzenpanzer", `${DEV}/battletech/classic/vehicle-sheet?id=comstar-sd-kfz-12a`],
+  ["war-of-3039", `${FAN}/scenarios/scenario?id=war-of-3039`],
+] as const) {
+  test(`a page of a site still online is clean at 320 px and on a laptop: ${name}`, async ({ page }, info) => {
+    test.setTimeout(120_000);
     for (const width of [320, 1280]) {
       await page.setViewportSize({ width, height: 800 });
       await page.goto(path);
@@ -685,5 +676,5 @@ test("Old BattleTech's 'Mechs and the ComStar blog's vehicles: site, lists, shee
       expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
       await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
     }
-  }
-});
+  });
+}

@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
+    kind: "patched",
+    title: "Built for War goes back to its book",
+    text: "For a short while the designs of Built for War, the fan technical readout by Josh DeBoe, Chris Hart and Doug Buchanan, were among the Fan units. The book asks not to be passed on in any other form, and we had missed that. So its designs are gone from the app, and its page under Recovered sites links the book instead. Any you saved stay on your own device. Read it there: it is good work.",
+  },
+  {
+    date: "2026-12-24",
     kind: "added",
     title: "Sixteen battle suits and nine fighters from the Russian workshop",
     text: "Strange_novice of the btbooks.ru forum runs a make-believe arms company, and its battle armor is now under Fan units. The Esquire comes in five versions, the Dragon Flame and the Dragon Fury give up their jump jets for more legwork, the Void Walker is made for work in space, and the Shadow is a light power armor that hides well and has little else to protect it. Each has a link to its thread, where the company's sales talk is in Russian. Beside them are nine fighters of the same forum: the Piranha in four models from an Amaris timeline, a Hellcat II, a Thunderbird with four light Gauss rifles in the nose, a Sholagar with thick armor and a single blazer cannon, and the Theia II, a hundred-ton brick with 32 double heat sinks.",
@@ -142,12 +148,6 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
     kind: "added",
     title: "The CAZ-1L Cazador, a Rifleman that can jump",
     text: "Battletech Into The Future gives this 50-ton 'Mech as text: House Davion's copy of the Rifleman from the Reunification War, with two large lasers, three medium lasers and four jump jets. It is in the Fan TROs, ready for Classic BattleTech and Alpha Strike. The site is still online and has its story.",
-  },
-  {
-    date: "2026-12-24",
-    kind: "added",
-    title: "Built for War: fourteen 'Mechs, two vehicles and three battle suits",
-    text: "Built for War is a fan technical readout by Josh DeBoe, Chris Hart and Doug Buchanan. Its designs are in the Fan TROs, from the 35-ton Jagdhund to the 100-ton Broadside, with four OmniMechs and an OmniVTOL. Two of its battle suits, the Castellan and the Xyston, carry more than the construction rules allow, so they stay in the book. It is still online, and its site page links it.",
   },
   {
     date: "2026-12-24",

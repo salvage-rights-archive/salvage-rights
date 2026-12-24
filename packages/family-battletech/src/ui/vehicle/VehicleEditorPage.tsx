@@ -90,7 +90,7 @@ function Loader({ id }: { id: string }) {
             const team = teamSampleSpecOf(id);
             if (team?.family === "vehicle") setLoaded({ state: "ready", storage, catalog, doc: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, unsaved: true });
             else {
-              const omni = await fanOmniVehicleOf(id, catalog, loadDigest);
+              const omni = await fanOmniVehicleOf(id, loadDigest);
               const armory = omni === undefined ? await fanVehicleOf(id, catalog, loadDigest) : undefined;
               if (!live) return;
               if (omni !== undefined) setLoaded({ state: "ready", storage, catalog, doc: omni.chassis, unsaved: true, startAt: omni.configurationId });

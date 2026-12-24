@@ -67,7 +67,7 @@ function SheetLoader({ id }: { id: string }) {
             const team = teamSampleSpecOf(id);
             if (team?.family === "vehicle" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });
             else {
-              const omni = await fanOmniVehicleOf(id, catalog, loadDigest);
+              const omni = await fanOmniVehicleOf(id, loadDigest);
               const armory = omni === undefined ? await fanVehicleOf(id, catalog, loadDigest) : undefined;
               if (!live) return;
               if (omni !== undefined) showOmni(omni.chassis, omni.chassis.id, omni.configurationId);

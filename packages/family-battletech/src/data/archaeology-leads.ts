@@ -21,6 +21,8 @@ export interface ArchaeologyLead {
   /** The Solaris7 bay (author) this site is the other half of. */
   readonly bay?: string;
   readonly offline?: true;
+  /** The maker's book on its own host, where the terms it prints let us give no more than a link to it. */
+  readonly book?: string;
   /** The games something from this site is built into. */
   readonly builtIn?: readonly FanGame[];
   /** The site is still online and gives its designs as files our import reads, so we keep no copy: each design's page there, which has its download. */
@@ -78,7 +80,7 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "geo-bofh_tk", title: "bofh_tk BattleTech Archives", url: "http://geocities.com/bofh_tk/", archive: "https://web.archive.org/web/20090726022328/http://geocities.com/bofh_tk/", credit: "bofh_tk", counts: { Units: 22 }, offline: true },
   { id: "psbwar", title: "Borsuczy warsztat (Poland)", url: "http://psbwar.blogspot.com/", credit: "the site's author", counts: { Scenarios: 3 } },
   { id: "kerlin_chapters", title: "BT-Chapterhomepage Hamburg Husaren / Death Bringer / The Reivers", url: "https://kerlin.de/alt/homepage/", credit: "Hamburg Husaren chapter", counts: { Scenarios: 3, Factions: 6, RPG: 3 } },
-  { id: "builtforwar", title: "Built for War fan TRO", url: "http://builtforwar.blogspot.com/", credit: "Josh DeBoe, Chris Hart and Doug Buchanan", counts: { Units: 21 }, builtIn: ["Classic", "Alpha Strike"] },
+  { id: "builtforwar", title: "Built for War fan TRO", url: "http://builtforwar.blogspot.com/", credit: "Josh DeBoe, Chris Hart and Doug Buchanan", counts: { Units: 21 }, book: "http://www.mediafire.com/file/y9bqs1x3qyth5az/TRO_Preview_2.1.pdf/file" },
   { id: "campbthist", title: "Campanha Battletech Histórias", url: "https://www.campbthist.club/", credit: "Rosemberg A. F. and Fernando C. M.", counts: { Rules: 1, Campaigns: 17 } },
   { id: "cavalier_cavalry", title: "Cavalier Cavalry Productions", url: "https://battletech.cavaliercavalry.com/index.shtml", credit: "Cavalier Cavalry Productions and James Shirley", counts: { Units: 58, Equipment: 4, Rules: 1, Campaigns: 1, Maps: 4 }, builtIn: ["Classic", "Alpha Strike", "AeroTech"] },
   { id: "cbt_italia", title: "CBT Italia", url: "http://cbt-italia.50webs.com/", credit: "Democritus e Lorenz", counts: { Scenarios: 2 } },

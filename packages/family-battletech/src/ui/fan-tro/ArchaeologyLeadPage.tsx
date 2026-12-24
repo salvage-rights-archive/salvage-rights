@@ -11,7 +11,6 @@ import { ASSAULT_GAUSS_ID, CAVALIER_ID, CLAN_2830, CLAN_2830_UNITS, HAAC_ID } fr
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, HEDGEHOG_ID } from "../../data/dragons-hobbies";
 import { DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
 import { BCG3025, BCG3025_ID, BCG3025_MECHS, BCG3025_VEHICLES } from "../../data/bcg3025";
-import { BUILT_FOR_WAR, BUILT_FOR_WAR_ID } from "../../data/built-for-war";
 import { LIVE_FICTION } from "../../data/live-fiction";
 import { LIVE_MECHS, LIVE_MECH_SITES } from "../../data/live-mechs";
 import { siteRules } from "../../data/site-rules";
@@ -34,7 +33,6 @@ const IN_THE_APP: Readonly<Record<string, readonly (readonly [label: string, to:
     [`Its ${String(DRAGONS_HOBBIES_UNITS.length)} 'Mechs`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(DRAGONS_HOBBIES)}`],
     ["The Hedgehog", gearHref(`${HEDGEHOG_ID}-is`)],
   ],
-  [BUILT_FOR_WAR_ID]: [["Nineteen of its 21 designs", `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(BUILT_FOR_WAR)}`]],
   [BCG3025_ID]: [[`${String(BCG3025_MECHS.length)} 'Mechs and ${String(BCG3025_VEHICLES.length)} vehicles`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(BCG3025)}`]],
   [CAVALIER_ID]: [
     [`The ${String(CLAN_2830_UNITS.length)} vehicles of its ${CLAN_2830}`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(CLAN_2830)}`],
@@ -71,7 +69,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
     { label: "Credited to", value: lead.credit },
     { label: "Status", value: lead.offline === true ? "No longer online" : "Still online" },
     { label: "Original address", value: lead.url },
-    { label: "In our games", value: lead.importable === undefined ? wiringWords(leadWiring(lead)) : lead.builtIn === undefined ? "Not kept here: its files can be imported." : "Some are built in, and some are files you can import." },
+    { label: "In our games", value: lead.book !== undefined ? "A link only: the book may not be passed on in any other form." : lead.importable === undefined ? wiringWords(leadWiring(lead)) : lead.builtIn === undefined ? "Not kept here: its files can be imported." : "Some are built in, and some are files you can import." },
   ];
   const battles = SITE_SCENARIOS.filter((one) => one.site === lead.id).map(({ id, name }) => [`Scenario: ${name}`, scenarioHref(id)] as const);
   const maker = LIVE_MECH_SITES.find((site) => site.id === lead.id)?.maker;
@@ -99,6 +97,11 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
           <a className="bt-button bt-button--secondary" href={lead.url} target="_blank" rel="noreferrer">
             Original page
           </a>
+          {lead.book !== undefined && (
+            <a className="bt-button bt-button--secondary" href={lead.book} target="_blank" rel="noreferrer">
+              The book (PDF)
+            </a>
+          )}
           {lead.archive !== undefined && (
             <a className="bt-button bt-button--secondary" href={lead.archive} target="_blank" rel="noreferrer">
               Archive capture
