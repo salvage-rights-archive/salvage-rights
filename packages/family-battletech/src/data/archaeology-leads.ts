@@ -74,7 +74,7 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
     ["All 535 MegaMekLab files, by unit type (.rar)", "https://www.dropbox.com/s/089rujkp7fa2pn1/BattleTech%20-%20OpLancaster%20MegaMekLab%20Files.rar?dl=0"],
   ] },
   { id: "outworlds_wastes", title: "BattleTech: Outworlds Wastes", url: "https://outworlds-wastes.jeremylt.org/", credit: "Jeremy L Thompson and players of the Colorado BattleTech Discord", counts: { Rules: 2, Scenarios: 16, Campaigns: 4 } },
-  { id: "bcg3025", title: "BCG3025 (Battle Commander Guide 3025)", url: "http://www.marimo.or.jp/~fgmaster/bcg/", credit: "the BCG3025 contributors", counts: { Units: 47 } },
+  { id: "bcg3025", title: "BCG3025 (Battle Commander Guide 3025)", url: "http://www.marimo.or.jp/~fgmaster/bcg/", credit: "the BCG3025 contributors", counts: { Units: 357 }, builtIn: ["Classic", "Alpha Strike"] },
   { id: "geo-bofh_tk", title: "bofh_tk BattleTech Archives", url: "http://geocities.com/bofh_tk/", archive: "https://web.archive.org/web/20090726022328/http://geocities.com/bofh_tk/", credit: "bofh_tk", counts: { Units: 22 }, offline: true },
   { id: "psbwar", title: "Borsuczy warsztat (Poland)", url: "http://psbwar.blogspot.com/", credit: "the site's author", counts: { Scenarios: 3 } },
   { id: "kerlin_chapters", title: "BT-Chapterhomepage Hamburg Husaren / Death Bringer / The Reivers", url: "https://kerlin.de/alt/homepage/", credit: "Hamburg Husaren chapter", counts: { Scenarios: 3, Factions: 6, RPG: 3 } },

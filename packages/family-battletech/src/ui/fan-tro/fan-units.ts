@@ -11,6 +11,8 @@ import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
 import { ABER_MECHS, ABER_SHIPS, ABER_TRO, ABER_TRO_URL, ABER_VEHICLES } from "../../data/aber-tro";
 import type { AberRow } from "../../data/aber-tro";
+import { BCG3025, BCG3025_ID, BCG3025_MECHS, BCG3025_VEHICLES, bcg3025Page } from "../../data/bcg3025";
+import type { Bcg3025Row } from "../../data/bcg3025";
 import { BUILT_FOR_WAR, BUILT_FOR_WAR_BY, BUILT_FOR_WAR_ID, BUILT_FOR_WAR_PDF, BUILT_FOR_WAR_UNITS } from "../../data/built-for-war";
 import { CAVALIER_ID, CLAN_2830, CLAN_2830_AUTHOR, CLAN_2830_MODEL, CLAN_2830_UNITS, CLAN_2830_URL } from "../../data/clan-2830";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, dragonsHobbiesPage } from "../../data/dragons-hobbies";
@@ -329,6 +331,35 @@ const aberUnits = (): FanUnit[] => {
   ];
 };
 
+/** The designs of BCG3025 (rules/bcg3025.ts). A test holds every card to be complete, but for the one marked without. */
+const bcg3025Units = (): FanUnit[] => {
+  const unit =
+    (type: "'Mech" | "Vehicle", { editor, sheet }: { readonly editor: string; readonly sheet: string }) =>
+    ([id, chassis, model, tons, page, by, , options]: Bcg3025Row): FanUnit => {
+      const query = `id=${encodeURIComponent(id)}`;
+      return {
+        chassis,
+        type,
+        mass: massText(tons),
+        id,
+        name: `${chassis} ${model}`.trim(),
+        model: modelOf({ model, name: chassis }),
+        maker: BCG3025,
+        about: siteHref(BCG3025_ID),
+        by,
+        origin: bcg3025Page(page),
+        editor: `${editor}?${query}`,
+        sheet: `${sheet}?${query}`,
+        ...(options?.noCard === true ? {} : { card: cardHref(id) }),
+        wiring: [
+          { game: "Classic", wired: true },
+          { game: "Alpha Strike", wired: options?.noCard !== true },
+        ],
+      };
+    };
+  return [...BCG3025_MECHS.map(unit("'Mech", PAGES.mech)), ...BCG3025_VEHICLES.map(unit("Vehicle", PAGES.vehicle))];
+};
+
 /** The text-only 'Mechs of sites still online (rules/live-mechs.ts). */
 const liveMechUnits = (): FanUnit[] =>
   LIVE_MECHS.map(([id, chassis, model, tons, site, page, by]) => {
@@ -385,7 +416,7 @@ const builtForWarUnits = (): FanUnit[] =>
     return omni !== undefined && BUILT_FOR_WAR_UNITS.find((row) => row.omni === omni)?.id === id ? [baseUnit(unit, omni, "", pages), unit] : [unit];
   });
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...liveMechUnits(), ...builtForWarUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...liveMechUnits(), ...builtForWarUnits(), ...bcg3025Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);

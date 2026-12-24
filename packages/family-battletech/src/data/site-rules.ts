@@ -99,12 +99,15 @@ export const SITE_RULES: readonly SiteRules[] = [
   {
     id: "battletechmemorial",
     maker: "The Battletech Memorial",
-    name: "What the readouts say about a unit, as rules",
-    line: "Strengths and faults of 12 units from their descriptions, and talents for named pilots.",
+    name: "Units as the readouts tell them, hero points and quick forces",
+    line: "Strengths and faults of 12 units, talents and hero points for named pilots, GURPS characters, and a point system for forces.",
     credit: `These optional rules are from The Battletech Memorial, which suggests them for a chosen scenario or a campaign, not for every game. ${online}`,
     pages: [
       ["House rules", `${MEMORIAL}hrules.html`],
       ["'Mech Fu", `${MEMORIAL}campaigns/schticks.html`],
+      ["Characters in battle", `${MEMORIAL}campaigns/running.html`],
+      ["GURPS characters", `${MEMORIAL}campaigns/gurps/combat.html`],
+      ["Fast unit creation", `${MEMORIAL}campaigns/construction.html`],
     ],
     rules: [
       rule("Spider", "It may evade while it jumps, for 2 Jumping MP: everyone who fires at it gets +2 to hit. It has no ejection system."),
@@ -125,6 +128,13 @@ export const SITE_RULES: readonly SiteRules[] = [
         "Ten paths of talents in the manner of the Feng Shui game: for brawlers, hot runners, dodgers, chargers, marksmen, autocannon gunners, missile crews, sneaks and jumpers, and one for masters. A talent usually needs the one before it on its path. A green pilot should have 2 at most, a regular 4 and a veteran 5, and pilots without a name have none. The page prices them for GURPS: the first costs 5 points and each one after it a point more, up to 14.",
         "Only the outline is here. Each talent's own rule is on the page.",
       ),
+      rule("Personal initiative", "In a campaign each player's character rolls 2D6 for itself, and the GM rolls for the others one by one, by group or all at once. Units then move one at a time, the lowest roll first. This replaces the turns by side."),
+      rule("Command radio", "A 'Mech known for its communications gear (Ostscout, Hermes II, SLDF Crab, Black Knight, Marauder, Cyclops, Atlas or Marauder II) may use it from the start of a turn. Its own side, up to a company, gets +1 initiative, and never more than +1. Its pilot gets +1 on every Gunnery and Piloting roll that turn. A sensor hit ends it."),
+      rule("Hero points", "Characters who matter have up to 5, back in full each session. For 1 point, a hit that would kill the pilot is lost. For 2, a shot that would destroy the 'Mech is lost. For 3, roll all your shots of the turn again before their locations and choose between the two rolls, or cancel an effect that would destroy the 'Mech, such as ammunition set off by heat. For 4, cancel any one hit. A GM may give extra points for a session."),
+      rule("GURPS characters", "A skill of 5 counts as 8 in BattleTech, 9 as 7, 12 as 6, 14 as 5, 16 as 4, 19 as 3, 22 as 2, 26 as 1 and 30 as 0. A side whose leader has 5 more than the other's in leadership and tactics together gets +1 initiative. A pilot with tactics 12 or combat reflexes gets +1 of their own. Health 14 lets a pilot ignore the first hit, and health 8 or less starts them with one."),
+      rule("Physical attacks by skill", "For each 2 full levels the attacker's Piloting is better than the target's, -1 to hit; for each 3 it is worse, +1. Punches and clubs start at 4, kicks and pushes at 3.", "The page says these are older than Total Warfare and wait for an update."),
+      rule("Quick forces: the points", "Agree on a number of points. An Inner Sphere lance costs 100 for 'Mechs or 60 for vehicles, a Clan star 160 or 100. Each unit may be worth so much Battle Value: a 'Mech 800 in the Succession Wars, 1,000 in the Star League, 1,250 for later Inner Sphere gear, 1,200 for the Clans and 1,400 for later Clan gear; a vehicle 500, 750, 1,000, 1,000 and 1,250.", "The page is unfinished: it has no cost for infantry, battle armor or fighters."),
+      rule("Quick forces: the options", "Inner Sphere crews start at Gunnery 5 and Piloting 6, Clan crews at 4 and 5. A lance has 20 option points if green, 40 if regular and 50 if veteran; a star 23, 46 or 58. A level of Gunnery costs 3, one of Piloting 2, 150 more Battle Value 1, a talent 2, and leave to change an Omni's configuration between battles 2. A limit 200 lower gives 1 back. No skill goes below 2, the two may be 2 apart at most, and no unit takes more than half the points."),
     ],
   },
   {

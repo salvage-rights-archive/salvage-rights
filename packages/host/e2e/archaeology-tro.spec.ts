@@ -603,3 +603,26 @@ test("Built for War: its site, an OmniMech, an OmniVTOL and a suit open clean at
     }
   }
 });
+
+test("BCG3025 and the Memorial's rules: the site, a 'Mech, a vehicle and the rules are clean at 320 px and on a laptop", async ({ page }, info) => {
+  test.setTimeout(240_000);
+  for (const [name, path] of [
+    ["site", `${FAN}/archaeology/site?id=bcg3025`],
+    ["units", `${FAN}/units?maker=BCG3025`],
+    ["hamster", `${DEV}/battletech/classic/sheet?id=bcg3025-hamster-ham-10`],
+    ["hamster-card", `${DEV}/battletech/alpha-strike/unit?id=bcg3025-hamster-ham-10`],
+    ["dollhouse", `${DEV}/battletech/classic/vehicle-sheet?id=bcg3025-dollhouse-heavy-support-vehicle-lrm`],
+    ["cherry-blossom-editor", `${DEV}/battletech/classic/vehicle-editor?id=bcg3025-cherry-blossom-assault-tank`],
+    ["memorial-rules", `${FAN}/rules/rule?id=battletechmemorial`],
+  ] as const) {
+    for (const width of [320, 1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(path);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      await expect(page.getByText("Loading.")).toHaveCount(0);
+      expect((await new AxeBuilder({ page }).analyze()).violations, name).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
+      await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
+    }
+  }
+});

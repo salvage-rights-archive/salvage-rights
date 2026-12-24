@@ -2,6 +2,7 @@
 // designs saved on this device and our builds of fans' designs of the same chassis. Only designs of the same chassis name are read, so a save opens
 // at most the few digests that chassis is in. A digest that cannot be read is passed over: the rule then says less, never more.
 import { loadDigest } from "@salvage-rights/shared";
+import { BCG3025, BCG3025_MECHS } from "../../data/bcg3025";
 import { DRAGONS_HOBBIES } from "../../data/dragons-hobbies";
 import { DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
 import { SOLARIS7_UNITS } from "../../data/solaris7-units";
@@ -21,7 +22,7 @@ export async function listedDesigns(chassis: string, storage: FamilyStorage, cat
     const record = entry.record as MechRecord | undefined;
     if (record?.name !== undefined && sameChassis(record.name.chassis, chassis)) out.push({ id: record.id, chassis: record.name.chassis, model: record.name.model, source: SAVED_HERE, record });
   }
-  const built = [...SOLARIS7_UNITS.map((row) => ({ row, source: SOLARIS7_SOURCE })), ...DRAGONS_HOBBIES_UNITS.map((row) => ({ row, source: DRAGONS_HOBBIES }))];
+  const built = [...SOLARIS7_UNITS.map((row) => ({ row, source: SOLARIS7_SOURCE })), ...DRAGONS_HOBBIES_UNITS.map((row) => ({ row, source: DRAGONS_HOBBIES })), ...BCG3025_MECHS.map((row) => ({ row, source: BCG3025 }))];
   for (const { row, source } of built) {
     if (!sameChassis(row[1], chassis)) continue;
     const record = await fanMechOf(row[0], catalog, loadDigest).catch(() => undefined);

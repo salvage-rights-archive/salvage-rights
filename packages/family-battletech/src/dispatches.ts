@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "From Japan: 278 'Mechs and 40 vehicles of BCG3025",
+    text: "Around the year 2000, players in Japan sent their own 3025 designs to a site called Battle Commander Guide 3025. It is still online, all in Japanese. We read its sheets and built 318 of its 357 designs, from the 10-ton Hamster to a 100-ton tank with twenty LRM 5s. Each names its designer, its Japanese name and its page, and says what we had to choose. They are under Fan units, for Classic BattleTech and Alpha Strike.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
+    title: "Hero points and quick forces from The Battletech Memorial",
+    text: "Three more pages of The Battletech Memorial are under Fan rules: initiative and hero points for named pilots, GURPS characters at the table, and a point system that builds a lance or a star for a campaign. The words are ours, and the pages are linked.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "A Laser Cannon and more from Orion Aerospace",
     text: "Three items of Johannes Mohr's fan book Technical Readout 3062 Addendum are in the builders as Fan-made gear: the Laser Cannon, the Hawkeye FCS for missile launchers and the Black Knight EWS, an ECM suite that reaches 9 hexes. The book prints no Battle Values, so those are ours. Its heavy missiles and sights are under Fan rules. The book is still online, and each item links it.",
   },
