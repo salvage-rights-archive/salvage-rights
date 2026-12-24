@@ -26,7 +26,7 @@ import manifest from "../../index";
 import { CREATORS_PAGE, FAN_UNITS_PAGE, GEAR_PAGE, creatorHref, gearHref, ruleHref, siteHref, unitHref } from "./archaeology";
 import CreatorPage from "./CreatorPage";
 import FanTroHomePage from "./FanTroHomePage";
-import { CREATOR_ROWS, FICTION_ROWS, GEAR_COUNT, GEAR_ROWS, PILOT_SUIT, RULE_ROWS, SITE_ROWS, UNIT_ROWS, UNIT_TYPES, storyRows, unitRowTo, weaponRow } from "./fan-lists";
+import { CREATOR_ROWS, FICTION_ROWS, GEAR_COUNT, GEAR_ROWS, PILOT_SUIT, RULE_ROWS, SCENARIO_ROWS, SITE_ROWS, UNIT_ROWS, UNIT_TYPES, storyRows, unitRowTo, weaponRow } from "./fan-lists";
 import { FAN_UNITS, choiceWord, entryName } from "./fan-units";
 import FanUnitsPage from "./FanUnitsPage";
 import GearItemPage from "./GearItemPage";
@@ -63,7 +63,7 @@ describe("Fan TROs home", () => {
   it("has a tile for each kind of content, each to a page there is, with its count from the data", () => {
     show(FanTroHomePage);
     const tiles = within(screen.getByRole("list", { name: "Fan TROs" })).getAllByRole("link");
-    expect(tiles.map((tile) => tile.querySelector(".sr-launch__name")?.textContent)).toEqual(["Units", "Gear", "Rules", "Fiction", "Fanzines", "Recovered sites", "Solaris7", "By creator"]);
+    expect(tiles.map((tile) => tile.querySelector(".sr-launch__name")?.textContent)).toEqual(["Units", "Gear", "Rules", "Scenarios", "Fiction", "Fanzines", "Recovered sites", "Solaris7", "By creator"]);
     const routes = manifest.games.find((game) => game.id === "fan-tros")?.routes.map((route) => `/battletech/fan-tros/${route.path}`);
     for (const tile of tiles) expect(routes).toContain(tile.getAttribute("href"));
     expect(tiles[0]?.textContent).toContain(`${UNIT_ROWS.length.toLocaleString("en-US")} chassis`);
@@ -103,7 +103,7 @@ describe("everything in the data is on a list", () => {
     // A live fiction site with no page of its own is linked itself.
     for (const site of LIVE_FICTION) expect(SITE_ROWS.some((row) => row.href === site.url || row.id === site.id), site.id).toBe(true);
     for (const to of [creatorHref("pleiades"), creatorHref("team"), ...SOLARIS7_AUTHORS.map((author) => authorHref(author.name))]) expect(tos(CREATOR_ROWS)).toContain(to);
-    for (const rows of [RULE_ROWS, FICTION_ROWS, SITE_ROWS, CREATOR_ROWS]) expect(unique(rows)).toBe(true);
+    for (const rows of [RULE_ROWS, SCENARIO_ROWS, FICTION_ROWS, SITE_ROWS, CREATOR_ROWS]) expect(unique(rows)).toBe(true);
   });
 });
 

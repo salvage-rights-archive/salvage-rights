@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "added",
+    title: "Fan scenarios: ten battles to play",
+    text: "The Fan TROs have a new tile, Scenarios. It opens with seven battles by Arjade's Rangers, from a horde that doubles when it dies to a raid on a gun that reaches the whole board; UrbanMech tag-team wrestling and the BattleTech Olympics from WaypointZero; and a Spanish group's ambush of the Ghost Bears on Tukayyid. All are in our words, and each links its page, which is still online.",
+  },
+  {
+    date: "2026-12-23",
     kind: "found",
     title: "The Zhukov AU's 1,059 units and Old BattleTech's 28 packs, ready to import",
     text: "Two sites that are still online give their designs away as files, so we link them and keep no copy. The Zhukov AU, an alternate universe by Steven Cross and friends, has fleets for the Star League and the Great Houses, stealth 'Mechs and more. Old BattleTech, a German site, has 28 packs of designs by its readers and the old MechForce clubs. We tried every file, and every one opens. Their pages under Recovered sites say how to bring one in.",

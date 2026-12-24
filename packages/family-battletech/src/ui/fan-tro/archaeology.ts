@@ -16,6 +16,7 @@ export const FAN_UNITS_PAGE = "/battletech/fan-tros/units";
 export const MORDEL_UNITS_PAGE = "/battletech/fan-tros/units/mordel";
 export const GEAR_PAGE = "/battletech/fan-tros/gear";
 export const RULES_PAGE = "/battletech/fan-tros/rules";
+export const SCENARIOS_PAGE = "/battletech/fan-tros/scenarios";
 export const LIVE_FICTION_PAGE = "/battletech/fan-tros/fiction";
 export const FANZINES_PAGE = "/battletech/fan-tros/fanzines";
 export const SITES_PAGE = "/battletech/fan-tros/sites";
@@ -23,6 +24,7 @@ export const CREATORS_PAGE = "/battletech/fan-tros/creators";
 export const FAN_SEARCH_PAGE = "/battletech/fan-tros/search";
 export const unitHref = (id: string): string => `${FAN_UNITS_PAGE}/unit?id=${encodeURIComponent(id)}`;
 export const gearHref = (id: string): string => `${GEAR_PAGE}/item?id=${encodeURIComponent(id)}`;
+export const scenarioHref = (id: string): string => `${SCENARIOS_PAGE}/scenario?id=${encodeURIComponent(id)}`;
 export const ruleHref = (id: string): string => `${RULES_PAGE}/rule?id=${encodeURIComponent(id)}`;
 /** A magazine's page, or a story anthology's, which is under Fiction. */
 export const fanzineHref = ({ id, anthology }: { readonly id: string; readonly anthology?: true }): string =>

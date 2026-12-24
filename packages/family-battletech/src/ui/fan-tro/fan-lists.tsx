@@ -7,6 +7,7 @@ import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology
 import { DARK_PHOENIX, DARK_PHOENIX_GEAR, DARK_PHOENIX_ID } from "../../data/dark-phoenix";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_GEAR, DRAGONS_HOBBIES_ID } from "../../data/dragons-hobbies";
 import { SITE_RULES, siteRules } from "../../data/site-rules";
+import { SITE_SCENARIOS } from "../../data/site-scenarios";
 import { DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { FANZINES } from "../../data/fanzines";
@@ -21,7 +22,7 @@ import { SOLARIS7_WRITINGS_DIGEST } from "../../data/solaris7-writings";
 import type { Solaris7Writing } from "../../data/solaris7-writings";
 import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
-import { SOLARIS7_HOME, creatorHref, fanzineHref, gearHref, leadMeta, leadState, leadWorkCount, ruleHref, rowWiring, siteHref, siteState, unitHref } from "./archaeology";
+import { SOLARIS7_HOME, creatorHref, fanzineHref, gearHref, leadMeta, leadState, leadWorkCount, ruleHref, scenarioHref, rowWiring, siteHref, siteState, unitHref } from "./archaeology";
 import { equipmentLine } from "./ArchaeologyEntries";
 import type { ChassisGroup } from "./chassis-groups";
 import { matchesUnit } from "./ChassisList";
@@ -143,6 +144,10 @@ export const RULE_ROWS: readonly ListRow[] = [
   ...SITE_RULES.map(({ id, name, line, maker, rules }) => ({ id, name, meta: line, to: ruleHref(id), search: rules.map((one) => one.title).join(" "), values: { maker: [maker] } })),
   ...SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => ({ id: type.id, name: type.name, meta: `Unit class: ${type.short} · ${TEAM}`, to: ruleHref(type.id), search: type.summary, values: { maker: [TEAM] } })),
 ];
+
+// Scenarios: battles of sites that are still online, in our words.
+
+export const SCENARIO_ROWS: readonly ListRow[] = SITE_SCENARIOS.map(({ id, name, line, maker, parts }) => ({ id, name, meta: `${line} · ${maker}`, to: scenarioHref(id), search: parts.map(([, text]) => text).join(" "), values: { maker: [maker] } }));
 
 // Fiction: anthologies, each with a page of its own; works on sites still online, linked where they live; and the old Solaris7 site's stories that the
 // Internet Archive still has.

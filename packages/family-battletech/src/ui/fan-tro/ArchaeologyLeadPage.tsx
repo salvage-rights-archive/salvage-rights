@@ -8,7 +8,8 @@ import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, HEDGEHOG_ID } from "../../data/dra
 import { DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
 import { LIVE_FICTION } from "../../data/live-fiction";
 import { siteRules } from "../../data/site-rules";
-import { FAN_UNITS_PAGE, LIVE_FICTION_PAGE, SITES_PAGE, bayHref, gearHref, leadDigest, leadKinds, leadMeta, leadState, leadWiring, ruleHref } from "./archaeology";
+import { SITE_SCENARIOS } from "../../data/site-scenarios";
+import { FAN_UNITS_PAGE, LIVE_FICTION_PAGE, SITES_PAGE, bayHref, gearHref, leadDigest, leadKinds, leadMeta, leadState, leadWiring, ruleHref, scenarioHref } from "./archaeology";
 import { LiveWork } from "./LiveFictionPage";
 import { Fields } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
@@ -40,7 +41,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
     { label: "Original address", value: lead.url },
     { label: "In our games", value: lead.importable === undefined ? wiringWords(leadWiring(lead)) : "Not kept here: its files can be imported." },
   ];
-  const built = [...(IN_THE_APP[lead.id] ?? []), ...(siteRules(lead.id) === undefined ? [] : [["Its table rules", ruleHref(lead.id)] as const])];
+  const built = [...(IN_THE_APP[lead.id] ?? []), ...(siteRules(lead.id) === undefined ? [] : [["Its table rules", ruleHref(lead.id)] as const]), ...SITE_SCENARIOS.filter((one) => one.site === lead.id).map(({ id, name }) => [`Scenario: ${name}`, scenarioHref(id)] as const)];
   const { data: titles, problem, retry } = useDigest<Titles>(leadDigest(lead));
   // Fiction on a site that is still online is linked there, not kept here.
   const fiction = lead.offline === true ? undefined : LIVE_FICTION.find((site) => site.id === lead.id);

@@ -2,8 +2,8 @@
 import { LauncherPage } from "@salvage-rights/shared";
 import type { LauncherTile } from "@salvage-rights/shared";
 import { battletechImage } from "../../artwork/images";
-import { CREATORS_PAGE, FANZINES_PAGE, FAN_SEARCH_PAGE, FAN_UNITS_PAGE, GEAR_PAGE, LIVE_FICTION_PAGE, RULES_PAGE, SITES_PAGE, SOLARIS7_HOME } from "./archaeology";
-import { CREATOR_ROWS, FANZINE_ROWS, FICTION_ROWS, GEAR_COUNT, RULE_ROWS, SITE_ROWS, UNIT_ROWS } from "./fan-lists";
+import { CREATORS_PAGE, FANZINES_PAGE, FAN_SEARCH_PAGE, FAN_UNITS_PAGE, GEAR_PAGE, LIVE_FICTION_PAGE, RULES_PAGE, SCENARIOS_PAGE, SITES_PAGE, SOLARIS7_HOME } from "./archaeology";
+import { CREATOR_ROWS, FANZINE_ROWS, FICTION_ROWS, GEAR_COUNT, RULE_ROWS, SCENARIO_ROWS, SITE_ROWS, UNIT_ROWS } from "./fan-lists";
 import { SOLARIS7_AUTHORS } from "./solaris7-authors";
 import { MarkKey } from "./WiringMark";
 import "../classic.scss";
@@ -14,6 +14,7 @@ const TILES: readonly LauncherTile[] = [
   tile("units", FAN_UNITS_PAGE, "Units", "fan-units", UNIT_ROWS.length, "chassis"),
   tile("gear", GEAR_PAGE, "Gear", "fan-gear", GEAR_COUNT, "items"),
   tile("rules", RULES_PAGE, "Rules", "fan-rules", RULE_ROWS.length, "write-ups"),
+  tile("scenarios", SCENARIOS_PAGE, "Scenarios", "fan-scenarios", SCENARIO_ROWS.length, "battles"),
   tile("fiction", LIVE_FICTION_PAGE, "Fiction", "fan-fiction", FICTION_ROWS.length, "works and more"),
   tile("fanzines", FANZINES_PAGE, "Fanzines", "fan-art-comics", FANZINE_ROWS.length, "magazines"),
   tile("sites", SITES_PAGE, "Recovered sites", "fan-sites", SITE_ROWS.length, "sites"),
@@ -25,7 +26,7 @@ export default function FanTroHomePage() {
   return (
     <LauncherPage
       title="Fan TROs"
-      line="Units, gear, rules and stories made by the community, kept under the name of their maker. None of it is OFFICIAL."
+      line="Units, gear, rules, battles and stories made by the community, kept under the name of their maker. None of it is OFFICIAL."
       band={battletechImage("fan-tros").src}
       search={{ label: "Search all the Fan TROs", to: FAN_SEARCH_PAGE }}
       tiles={TILES}

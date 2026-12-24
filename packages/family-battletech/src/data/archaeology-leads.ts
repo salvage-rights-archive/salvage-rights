@@ -48,6 +48,7 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
     ["Paladin and Paladin Mk 2 (vehicles)", "http://www.atlas7d.freeservers.com/paladin_mk_2.htm"],
     ["Totenvogel TV-GL-1A", "http://www.atlas7d.freeservers.com/totenvogel_tv-gl-1a.htm"],
   ] },
+  { id: "arjadesrangers", title: "Arjade's Rangers", url: "https://arjadesrangers.weebly.com/", credit: "Arjade's Rangers", counts: { Scenarios: 7 } },
   { id: "battlebunker", title: "BattleBunker (Mallorca)", url: "http://battlebunkermallorca.blogspot.com/", credit: "Utsu", counts: { Campaigns: 1, RPG: 2 } },
   { id: "geo-battlecalc", title: "BattleCalc3055: A BattleTech Utility", url: "http://geocities.com/Area51/Shadowlands/8686/battlecalc/bcalc3055.htm", archive: "https://web.archive.org/web/20090829215611/http://geocities.com/Area51/Shadowlands/8686/battlecalc/bcalc3055.htm", credit: "the site's author", counts: { Tools: 1 }, offline: true },
   { id: "battleint", title: "BattleInt fan wiki - MFUK and ComNet pages", url: "https://battleint.net/", credit: "BattleInt contributors", counts: { Units: 5 } },

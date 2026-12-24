@@ -434,6 +434,9 @@ test("table rules of sites still online, the C4 parts and the import pages are c
     ["memorial-rules", "/rules/rule?id=battletechmemorial"],
     ["sundered-rules", "/rules/rule?id=sunderedepoch"],
     ["c4", "/gear/item?id=c4-slave-unit-is"],
+    ["scenarios", "/scenarios"],
+    ["scenario", "/scenarios/scenario?id=lamento-del-oso"],
+    ["arjade", "/archaeology/site?id=arjadesrangers"],
   ] as const) {
     for (const width of [320, 1280]) {
       await page.setViewportSize({ width, height: 800 });

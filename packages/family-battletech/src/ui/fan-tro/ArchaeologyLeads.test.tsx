@@ -7,13 +7,15 @@ import { ARCHAEOLOGY_LEADS, LEAD_KINDS } from "../../data/archaeology-leads";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
 import { ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import { SITE_RULES } from "../../data/site-rules";
+import { SITE_SCENARIOS } from "../../data/site-scenarios";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
-import { bayHref, leadDigest, leadMeta, leadState, leadTotals, leadWorkCount, siteHref, totalLine } from "./archaeology";
+import { bayHref, leadDigest, leadMeta, leadState, leadTotals, leadWorkCount, scenarioHref, siteHref, totalLine } from "./archaeology";
 import ArchaeologySitePage from "./ArchaeologySitePage";
 import { NOT_BUILT } from "./fan-lists";
 import { FAN_UNITS } from "./fan-units";
 import GearItemPage from "./GearItemPage";
 import RulePage from "./RulePage";
+import ScenarioPage from "./ScenarioPage";
 import SitesPage from "./SitesPage";
 
 afterEach(cleanup);
@@ -154,6 +156,25 @@ describe("The sites found but not built yet", () => {
       expect(new Set(site.rules.map((rule) => rule.title)).size, site.id).toBe(site.rules.length);
       cleanup();
     }
+  });
+
+  it("gives every scenario a page of its own, reached from its site and back", () => {
+    expect(new Set(SITE_SCENARIOS.map((one) => one.id)).size).toBe(SITE_SCENARIOS.length);
+    for (const one of SITE_SCENARIOS) {
+      const lead = ARCHAEOLOGY_LEADS.find((site) => site.id === one.site);
+      expect(lead !== undefined && lead.offline !== true, one.id).toBe(true);
+      show(ArchaeologySitePage, `/?id=${one.site}`);
+      expect(screen.getByRole("link", { name: `Scenario: ${one.name}` }).getAttribute("href")).toBe(scenarioHref(one.id));
+      cleanup();
+      show(ScenarioPage, `/?id=${one.id}`);
+      expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(one.name);
+      expect(screen.getByRole("link", { name: `From ${one.maker}` }).getAttribute("href")).toBe(siteHref(one.site));
+      expect(screen.getByRole("link", { name: /^Original page/ }).getAttribute("href")).toBe(one.url);
+      expect(screen.queryAllByRole("link", { name: "In English, by Google" })).toHaveLength(one.language === undefined ? 0 : 1);
+      cleanup();
+    }
+    show(ScenarioPage, "/?id=nowhere");
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Not found");
   });
 
   it("leads from ReggNet to the C4 parts, whose page links the site's own", () => {
