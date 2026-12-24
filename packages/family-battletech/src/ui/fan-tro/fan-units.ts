@@ -8,6 +8,8 @@ import { PLEIADES_AERO } from "../../data/pleiades-aero";
 import type { PleiadesAeroSpec } from "../../data/pleiades-aero";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
+import { ABER_MECHS, ABER_SHIPS, ABER_TRO, ABER_TRO_URL, ABER_VEHICLES } from "../../data/aber-tro";
+import type { AberRow } from "../../data/aber-tro";
 import { CAVALIER_ID, CLAN_2830, CLAN_2830_AUTHOR, CLAN_2830_MODEL, CLAN_2830_UNITS, CLAN_2830_URL } from "../../data/clan-2830";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, dragonsHobbiesPage } from "../../data/dragons-hobbies";
 import { DRAGONS_HOBBIES_OMNIS, DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
@@ -297,7 +299,35 @@ const clan2830Units = (): FanUnit[] =>
     };
   });
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+/** The designs of the ABER TRO, of the same site (rules/aber-tro.ts). */
+const aberUnits = (): FanUnit[] => {
+  const unit = ([id, chassis, model, tons]: AberRow, type: "'Mech" | "Vehicle" | "WarShip", editor: string, sheet: string): FanUnit => ({
+    chassis,
+    type,
+    mass: massText(tons),
+    id,
+    name: `${chassis} ${model}`.trim(),
+    model: modelOf({ model, name: chassis }),
+    maker: ABER_TRO,
+    about: siteHref(CAVALIER_ID),
+    origin: ABER_TRO_URL,
+    editor,
+    sheet,
+    card: cardHref(id),
+    wiring: [
+      { game: type === "WarShip" ? "AeroTech" : "Classic", wired: true },
+      { game: "Alpha Strike", wired: true },
+    ],
+  });
+  const on = ({ editor, sheet }: { readonly editor: string; readonly sheet: string }, id: string) => [`${editor}?id=${encodeURIComponent(id)}`, `${sheet}?id=${encodeURIComponent(id)}`] as const;
+  return [
+    ...ABER_VEHICLES.map((row) => unit(row, "Vehicle", ...on(PAGES.vehicle, row[0]))),
+    ...ABER_MECHS.map((row) => unit(row, "'Mech", ...on(PAGES.mech, row[0]))),
+    ...ABER_SHIPS.map((row) => unit(row, "WarShip", editorHref(row[0]), sheetHref(row[0]))),
+  ];
+};
+
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);

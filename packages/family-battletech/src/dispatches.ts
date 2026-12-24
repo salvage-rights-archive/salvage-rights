@@ -6,6 +6,12 @@ import type { Dispatch } from "@salvage-rights/shared";
  */
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
+    date: "2026-12-24",
+    kind: "added",
+    title: "The machines of Aberystwyth, from a police car to a WarShip",
+    text: "Cavalier Cavalry Productions drew up a small readout for the home world of its own mercenaries. Under Fan units you now find the Dove rescue helicopter, the Oldsmobile Cutlass that polices the highways, the Dieter attack helicopter, two patrol ships for its seas, the Last Rites, a King Crab rebuilt with Clan guns, and the Indianapolis, a WarShip that outruns DropShips.",
+  },
+  {
     date: "2026-12-23",
     kind: "patched",
     title: "Map board: heat of XXL engines and improved jump jets",

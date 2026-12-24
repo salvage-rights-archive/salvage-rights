@@ -3,6 +3,7 @@
 import { BackToList, DigestStatus, useDigest } from "@salvage-rights/shared";
 import { Link } from "react-router";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
+import { ABER_MECHS, ABER_SHIPS, ABER_TRO, ABER_VEHICLES } from "../../data/aber-tro";
 import { C4_MASTER_ID, C4_SLAVE_ID, DARK_PHOENIX_ID } from "../../data/dark-phoenix";
 import { ASSAULT_GAUSS_ID, CAVALIER_ID, CLAN_2830, CLAN_2830_UNITS, HAAC_ID } from "../../data/clan-2830";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, HEDGEHOG_ID } from "../../data/dragons-hobbies";
@@ -28,6 +29,7 @@ const IN_THE_APP: Readonly<Record<string, readonly (readonly [label: string, to:
   ],
   [CAVALIER_ID]: [
     [`The ${String(CLAN_2830_UNITS.length)} vehicles of its ${CLAN_2830}`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(CLAN_2830)}`],
+    [`The ${String(ABER_VEHICLES.length + ABER_MECHS.length + ABER_SHIPS.length)} designs of its ABER TRO`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(ABER_TRO)}`],
     ["The Assault Gauss Rifle", gearHref(ASSAULT_GAUSS_ID)],
     ["The Heavy Assault Autocannon/50", gearHref(HAAC_ID)],
   ],

@@ -21,7 +21,7 @@ import { sampsonAeroOf } from "../../rules/sampson-aero";
 import { aeroConversionDraft, convertAero } from "../../rules/as-convert-aero";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleCardOf } from "../../rules/team-samples";
-import { solaris7FighterOf, solaris7FighterRow } from "../../rules/solaris7-fighters";
+import { fanAeroOf, isFanAero } from "../../rules/fan-aero";
 import { fanMechOf, isFanMech } from "../../rules/fan-mechs";
 import { fanVehicleOf, isFanVehicle } from "../../rules/fan-vehicles";
 import { formatDamage, formatMove, formatSpecials, newAsUnit, parseDamage, parseMove, parseSpecials, unitFindings, unitTitle } from "../../rules/as-unit";
@@ -308,9 +308,9 @@ export default function AsUnitPage() {
               const conversion = spec!.family === "vehicle" ? convertClassicVehicle(record as VehicleRecord, catalog) : convertClassicMech(record as MechRecord, catalog);
               setLoaded({ state: "ready", storage, unit: conversionDraft(record, conversion, id, new Date().toISOString()), isNew: true, review: true });
             }
-          } else if (solaris7FighterRow(id) !== undefined) {
+          } else if (isFanAero(id)) {
             const catalog = await loadCatalog();
-            const built = await solaris7FighterOf(id, loadDigest);
+            const built = await fanAeroOf(id, loadDigest);
             if (!live) return;
             // The book converts a fighter of the current rules.
             const record = built === undefined ? undefined : { ...built, editionId: DEFAULT_AERO_EDITION, rulesLevel: "fan-made" as const };

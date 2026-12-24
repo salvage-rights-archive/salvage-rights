@@ -10,7 +10,7 @@ import { DEFAULT_EDITION } from "../../data/editions";
 import { teamSampleRecordOf } from "../../rules/team-samples";
 import { pleiadesAeroOf } from "../../rules/pleiades-aero";
 import { sampsonAeroOf } from "../../rules/sampson-aero";
-import { solaris7FighterOf } from "../../rules/solaris7-fighters";
+import { fanAeroOf } from "../../rules/fan-aero";
 import { solaris7OmniFighterOf } from "../../rules/solaris7-omnis";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { loadCatalog } from "../../rules/catalog";
@@ -87,9 +87,9 @@ function Loader({ id }: { id: string }) {
           } else {
             // A Sampson Mechanized Industries or Pleiades Mechworks design opens as an unsaved preview of its spec.
             const sampson = sampsonAeroOf(id, catalog) ?? pleiadesAeroOf(id, catalog);
-            // So does a fighter of the old Solaris7 armories, from its digest.
+            // So does a fighter or ship kept in the Dig Digests.
             const omni = sampson === undefined ? await solaris7OmniFighterOf(id, loadDigest) : undefined;
-            const doc = sampson ?? omni?.chassis ?? (await solaris7FighterOf(id, loadDigest));
+            const doc = sampson ?? omni?.chassis ?? (await fanAeroOf(id, loadDigest));
             if (!live) return;
             setLoaded(doc === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc, unsaved: true, startAt: omni?.configurationId });
           }

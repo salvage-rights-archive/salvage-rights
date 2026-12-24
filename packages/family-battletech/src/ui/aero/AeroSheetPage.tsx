@@ -10,7 +10,7 @@ import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleRecordOf } from "../../rules/team-samples";
 import { pleiadesAeroOf } from "../../rules/pleiades-aero";
 import { sampsonAeroOf } from "../../rules/sampson-aero";
-import { solaris7FighterOf } from "../../rules/solaris7-fighters";
+import { fanAeroOf } from "../../rules/fan-aero";
 import { solaris7OmniFighterOf } from "../../rules/solaris7-omnis";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
@@ -72,7 +72,7 @@ function SheetLoader({ id }: { id: string }) {
           else if (sampson !== undefined) setLoaded({ state: "ready", catalog, record: sampson, savedId: id, chassis: false });
           else {
             const omni = await solaris7OmniFighterOf(id, loadDigest);
-            const fighter = omni === undefined ? await solaris7FighterOf(id, loadDigest) : undefined;
+            const fighter = omni === undefined ? await fanAeroOf(id, loadDigest) : undefined;
             if (!live) return;
             if (omni !== undefined) showOmni(omni.chassis, omni.chassis.id, omni.configurationId);
             else setLoaded(fighter === undefined ? { state: "missing" } : { state: "ready", catalog, record: fighter, savedId: id, chassis: false });

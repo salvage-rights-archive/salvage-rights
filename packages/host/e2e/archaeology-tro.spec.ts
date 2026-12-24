@@ -464,6 +464,28 @@ test("Technical Readout 2830's vehicles open from their site's page with a sheet
   await page.screenshot({ path: info.outputPath("hell-fire-editor.png"), fullPage: true });
 });
 
+test("the ABER TRO's tank, 'Mech and WarShip open from their site's page, each with its sheet and card", async ({ page }, info) => {
+  test.setTimeout(120_000);
+  await page.goto(`${FAN}/archaeology/site?id=cavalier_cavalry`);
+  await page.getByRole("link", { name: "The 7 designs of its ABER TRO" }).click();
+  await expect(page.getByRole("list", { name: "Fan units" }).getByRole("link")).toHaveCount(7);
+  for (const id of ["aber-system", "aber-last-rites-lst-47rt", "aber-indianapolis"]) {
+    const unit = `${FAN}/units/unit?id=${id}`;
+    await page.goto(unit);
+    await page.getByRole("link", { name: /: Record sheet$/ }).click();
+    await expect(page.getByRole("heading", { level: 1, name: /record sheet/i })).toBeVisible();
+    await page.locator("svg").first().waitFor();
+    await page.screenshot({ path: info.outputPath(`${id}-sheet.png`), fullPage: true });
+    await page.goto(unit);
+    await page.getByRole("link", { name: /: Alpha Strike card$/ }).click();
+    await expect(page.getByText(/^PV \d/).first()).toBeVisible();
+    await page.goto(unit);
+    await page.getByRole("link", { name: /: Open$/ }).click();
+    await expect(page.getByText(/The book is still online/).first()).toBeAttached();
+    await page.screenshot({ path: info.outputPath(`${id}-editor.png`), fullPage: true });
+  }
+});
+
 test("table rules of sites still online, the C4 parts and the import pages are clean at 320 px and on a laptop, and an older MegaMek 'Mech file imports", async ({ page }, info) => {
   test.setTimeout(120_000);
   for (const [name, path] of [
