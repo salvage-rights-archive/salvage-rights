@@ -33,6 +33,21 @@ const IN_THE_APP: Readonly<Record<string, readonly (readonly [label: string, to:
 
 type Titles = Readonly<Partial<Record<LeadKind, readonly string[]>>>;
 
+/** A site with more scenarios than this keeps them folded away. */
+const MANY = 12;
+
+function Buttons({ links }: { links: readonly (readonly [label: string, to: string])[] }) {
+  return (
+    <p className="ft-links">
+      {links.map(([label, to]) => (
+        <Link key={to} className="bt-button bt-button--secondary" to={to}>
+          {label}
+        </Link>
+      ))}
+    </p>
+  );
+}
+
 export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead }) {
   const kinds = leadKinds(lead);
   const fields: Field[] = [
@@ -41,7 +56,8 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
     { label: "Original address", value: lead.url },
     { label: "In our games", value: lead.importable === undefined ? wiringWords(leadWiring(lead)) : "Not kept here: its files can be imported." },
   ];
-  const built = [...(IN_THE_APP[lead.id] ?? []), ...(siteRules(lead.id) === undefined ? [] : [["Its table rules", ruleHref(lead.id)] as const]), ...SITE_SCENARIOS.filter((one) => one.site === lead.id).map(({ id, name }) => [`Scenario: ${name}`, scenarioHref(id)] as const)];
+  const battles = SITE_SCENARIOS.filter((one) => one.site === lead.id).map(({ id, name }) => [`Scenario: ${name}`, scenarioHref(id)] as const);
+  const built = [...(IN_THE_APP[lead.id] ?? []), ...(siteRules(lead.id) === undefined ? [] : [["Its table rules", ruleHref(lead.id)] as const]), ...(battles.length > MANY ? [] : battles)];
   const { data: titles, problem, retry } = useDigest<Titles>(leadDigest(lead));
   // Fiction on a site that is still online is linked there, not kept here.
   const fiction = lead.offline === true ? undefined : LIVE_FICTION.find((site) => site.id === lead.id);
@@ -80,13 +96,13 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
       {built.length > 0 && (
         <section className="ft-panel" aria-labelledby="ft-lead-built">
           <h2 id="ft-lead-built">In the app</h2>
-          <p className="ft-links">
-            {built.map(([label, to]) => (
-              <Link key={to} className="bt-button bt-button--secondary" to={to}>
-                {label}
-              </Link>
-            ))}
-          </p>
+          <Buttons links={built} />
+          {battles.length > MANY && (
+            <details className="ft-entry">
+              <summary>{`Its ${battles.length} scenarios`}</summary>
+              <Buttons links={battles} />
+            </details>
+          )}
         </section>
       )}
       {lead.importable !== undefined && (

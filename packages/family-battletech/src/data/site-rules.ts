@@ -18,6 +18,7 @@ export interface SiteRules {
 const rule = (title: string, text: string, ours?: string): HexapodRule => ({ letter: "", title, text, ...(ours === undefined ? {} : { ours }) });
 const online = "The site is still online, so the wording here is ours and the pages are linked below. You roll these at the table: the map board does not use them.";
 
+const COMSTAR = "https://comstar.home.blog/";
 const MEMORIAL = "http://battletechmemorial.com/";
 const RENEGADE = "https://ourbattletech.com/wp-content/uploads/2011/02/";
 const SUNDERED = "https://www.sunderedepoch.org/images/pdfs/BattleTech/";
@@ -154,6 +155,39 @@ export const SITE_RULES: readonly SiteRules[] = [
       rule("Losing a location", "A torso is gone when a breach runs all the way through it, a limb when damage reaches its last row; on 12 on 2D6 the limb comes off."),
       rule("Blows and falls", "These strip rows. A kick takes 1 and 1 more for each 20 tons, a fall a fortieth of the tonnage for each level fallen and one more. A punch takes a row two boxes wide for each 30 tons."),
       rule("Vehicles", "Armor rows are a quarter of the points, over one to five rows of structure. Any damage past the last row destroys the vehicle. A rotor loses 1 point a hit, or 2 on a 5 or 6 from the heavier weapons."),
+    ],
+  },
+  {
+    id: "comstar_home_blog",
+    maker: "Stuart Marsh, the ComStar blog",
+    name: "Infantry, morale and gun buildings",
+    line: "House rules for foot soldiers, nerve, turrets on buildings and a random mercenary company.",
+    credit: `These are house rules of Stuart Marsh from the ComStar blog. ${online} Only the outline is here; the pages have every table, and two larger systems that we only link: moves on a strategic map, and Mercenary Company 3.0, a campaign.`,
+    pages: [
+      ["Infantry Operations 2.0", `${COMSTAR}2025/12/29/infantry-operations-2-0/`],
+      ["Infantry Operations, with carriers for each squad", `${COMSTAR}2022/05/30/infantry-operations/`],
+      ["Morale", `${COMSTAR}2026/10/26/morale/`],
+      ["Building Mounted Weaponry and Battle Value", `${COMSTAR}building-mounted-weaponry-and-battle-value/`],
+      ["Mercenary Force Generator", `${COMSTAR}2025/09/21/mercenary-force-generator/`],
+      ["Weather for tracks, and how to write one", `${COMSTAR}tracks/`],
+      ["Strategic Movement System", `${COMSTAR}2025/08/28/strategic-movement-system/`],
+      ["BattleTech: Mercenary Company 3.0", `${COMSTAR}battletech-mercenary-company-3-0/`],
+    ],
+    rules: [
+      rule("Infantry: squads", "A platoon may split into squads as it moves. It still acts once, but each squad goes its own way and picks its own target."),
+      rule("Infantry: attacks", "Add up the damage of the weapons used, round up, and roll to hit with gunnery. A hit rolls on the cluster table in that column. Rifles, support weapons and blades each get a roll of their own."),
+      rule("Infantry: against armor", "A weapon that does less than 1 point does nothing to a location with more than 1 point of armor."),
+      rule("Infantry: cover", "Each point of damage puts one trooper out. In the open it counts double, in rough or woods as it is, and dug in half, rounded down."),
+      rule("Infantry: carriers", "Each squad has a small vehicle that takes 5 hits; what is left over in that turn goes to the squad inside. Troopers get out at the end of its move and back in at the start of the next for 1 MP. On foot behind it, they are at +3 to be hit across three hexsides, and a shot that misses by that much hits the vehicle."),
+      rule("Infantry: suppressing fire", "A weapon that can fire bursts may watch a hex instead of attacking. It then attacks whoever enters, leaves or shoots from there."),
+      rule("Morale: the test", "At the end of a turn roll 2D6 against a number for the crew, from 0 for a legendary one to 8 for civilians, 4 for regulars. Add 2 for crippling damage, 4 for being immobilized, 2 for a dead commander and 1 for each unit of the lance destroyed; take off 4 for simply going into battle, 2 for any damage and 2 with the commander there. At 2 or less there is no roll."),
+      rule("Morale: the roll", "+1 in a 'Mech or fighter, +2 for infantry in a building or dug in, -1 for infantry in the open, -2 for a support vehicle, -2 while withdrawing and -4 when broken."),
+      rule("Morale: the result", "Made by 4 or more: rallied, +2 on later tests. Missed by 2: the unit withdraws but fights on. By 4: it is broken, runs for the nearest edge that is not the enemy's, and shoots at +3. By 6: it gives up."),
+      rule("Gun buildings: battle value, defense", "For each hex: armor times 2.5, plus CF times 0.25 for a light building, 0.5 medium, 1 heavy or 1.5 hardened, plus defensive gear. Halve the sum."),
+      rule("Gun buildings: battle value, weapons", "Add up the weapons, at half for a fixed mount, three quarters for one that covers half the circle and full for a turret. Ammunition counts for no more than its weapon. Take a fifth of the sum and add it to the defense."),
+      rule("Gun buildings: far-off power", "Guns fed by generators elsewhere are worth a quarter of that with one generator, half with two, three quarters with three, 0.9 with four and all of it with five."),
+      rule("Weather for a battle", "Roll 2D6. Light: 2 to 7 light rain, 8 or 9 with a light gale, 10 light fog or snow, 11 light hail. Heavy: heavy rain, with a moderate gale, heavy fog or moderate snow, heavy hail or sleet. A 12 rolls on the next worse table.", "The page leaves out a 7. We count it as rain."),
+      rule("A random mercenary company", "Start with 60 million C-bills in the Succession Wars and Dark Age, 90 million in other eras, and spend at most 90% on twelve 'Mechs. Roll 2D6 for each: 4 or more finds a light one, 5 a medium, 6 a heavy, 8 an assault, 3 harder for Clan or advanced technology and 2 harder from another faction's list. If you miss, roll one of that weight on a random table."),
     ],
   },
 ];

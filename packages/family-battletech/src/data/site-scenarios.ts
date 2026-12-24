@@ -1,6 +1,8 @@
 // Battles from fan sites that are still online, each a page of its own under Fan scenarios. The sites keep their text, so the wording here is ours: enough to
 // set the battle up and play it, with a link to its page, which has the story, the pictures and the rest.
 
+import { COMSTAR_SCENARIOS } from "./comstar-scenarios";
+
 export interface SiteScenario {
   readonly id: string;
   /** The site's id among the recovered sites (data/archaeology-leads.ts). */
@@ -279,4 +281,5 @@ export const SITE_SCENARIOS: readonly SiteScenario[] = [
       ["Winning", "All bridges down is a major Steiner victory, one down and one damaged a minor one, none down a minor Combine victory. If all four Atlases are lost, a second lance comes, the tokens are filled up again, and each result is a step worse for Steiner."],
     ],
   },
+  ...COMSTAR_SCENARIOS,
 ];

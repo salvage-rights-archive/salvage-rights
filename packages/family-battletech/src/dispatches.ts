@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
     kind: "added",
+    title: "The ComStar blog: 36 scenarios and a page of house rules",
+    text: "Stuart Marsh's ComStar blog is still online and full of battles. Its tracks for a Chaos Campaign are now set up in our words, from a skirmish to a city that has to hold against five waves. With them come High Noon at HighWater, three missions for new players that begin with a train robbery; HPG Havoc, where up to eight players want one professor; and the Urbie Derby. The house rules cover infantry squads, morale, the battle value of armed buildings and a random mercenary company.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
     title: "Fourteen more fan scenarios, two of them whole sets",
     text: "Instant Action by Victory Point Productions picks one of 15 missions from the aim each player chooses in secret, and Jeremy L Thompson's Mercenary's Pride tells Pride and Prejudice in 15 battles. With them come four contracts for the Mercenaries campaign, two huge Alpha Strike battles, an arena full of Atlases, an Italian supply raid, two Polish battles, and a solo game and a bridge raid from a Spanish forum.",
   },
