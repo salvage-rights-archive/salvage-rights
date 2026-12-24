@@ -11,6 +11,7 @@ import { fromMordelVehicle } from "../vehicle/mordel";
 import type { VehicleMordelImport } from "../vehicle/mordel";
 import { armorLocations, armorTonsFor, assignedArmor, isFractional, levelThreeOf, vehicleTally } from "../vehicle/vehicle";
 import { HMV_ARMORS, HMV_CLAN, HMV_CUSTOM, HMV_ENGINES, HMV_IS, HMV_MIXED, HMV_MIXED_CLAN, HMV_MOTIVES } from "./hmv-codes";
+import { fromLibrary } from "./heavy-metal-library";
 import { Bytes, tell } from "./mech";
 import type { Coded, Tech } from "./mech";
 
@@ -60,7 +61,7 @@ export interface HmvVehicle {
   special: number;
   /** The MASH unit's added theaters. */
   theaters: number;
-  customItems: { name: string; tons: number }[];
+  customItems: CustomItem[];
   fluff: string[];
 }
 
@@ -245,22 +246,24 @@ export function fromHmv(file: HmvVehicle, catalog: Catalog, editionId: string, n
   for (const w of file.weapons) {
     if (carrier && (w.code === DRONE_CONTROL || w.code === DRONE_LINK)) continue;
     const custom = w.code >= HMV_CUSTOM ? file.customItems[w.code - HMV_CUSTOM] : undefined;
-    const item: Coded | undefined = custom === undefined ? weaponOf(w.code, file.tech) : { name: custom.name, tech: base };
+    const library = custom && fromLibrary(custom, base);
+    const item: Coded | undefined = custom === undefined ? weaponOf(w.code, file.tech) : { name: library?.names[0] ?? custom.name, tech: library?.tech ?? base };
     const name = item?.name ?? `Unknown item ${String(w.code)}`;
     const tech = item?.tech ?? base;
     const place = codeOf[w.place ?? "body"];
     if (w.place === undefined) say(`The file puts ${name} in a place we do not know, so it is in the body. Check where it goes.`);
     if (!item) say(`The file holds an item we could not identify, number ${String(w.code)} in ${TOOL}. It is listed as "${name}"; choose the right item in the editor.`);
-    if (custom !== undefined) say(`${custom.name} (${tonsText(custom.tons)}) is an item the designer added to ${TOOL} by hand. Choose the item it stands for in the editor.`);
+    if (custom !== undefined && !library) say(`${custom.name} (${tonsText(custom.tons)}) is an item the designer added to ${TOOL} by hand. Choose the item it stands for in the editor.`);
     if (item && custom === undefined && !catalog.match(name, tech, editionId)) say(`The file lists ${name}, which is not one of our items. Choose the nearest item in the editor.`);
     for (let i = 0; i < w.count; i += 1) {
       add(name, tech, place);
+      for (const more of library?.names.slice(1) ?? []) add(more, tech, place);
       const [four, five] = SRM.test(name) ? [1, 4] : LRM.test(name) ? [2, 8] : [0, 0];
       if (file.artemis & four) add("Artemis IV", tech, place);
       else if (file.artemis & five) add("Artemis V", tech, place);
     }
     if (w.rounds === 0) continue;
-    const row = item && ammoOf(item, catalog, editionId);
+    const row = library ? catalog.match(library.ammo, library.tech, editionId) : item && ammoOf(item, catalog, editionId);
     const perTon = row?.shotsPerTon ?? row?.shots;
     if (!row || !perTon) say(`The file gives ${name} ${String(w.rounds)} rounds of ammunition, which we could not match to an item. Add the ammunition in the editor.`);
     else {

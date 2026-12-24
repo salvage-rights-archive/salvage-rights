@@ -5,6 +5,7 @@
 // The first Heavy Metal (1997 to 1999, "V3.92" and "V4.01") wrote the same file with a shorter header, no names in the weapon list and other numbers for ammunition; its files
 // have endings of their own (".__!", "._A!"). Read on 853 of them, each to its last byte; the weapon table its 4.01 update carries has the numbers we use.
 import { HMP_CLAN, HMP_IS, HMP_MIXED, HMP_PARTS } from "./codes";
+import { fromLibrary, plain } from "./heavy-metal-library";
 import { customItems } from "./hmv";
 import type { CustomItem } from "./hmv";
 import type { HmpPartTech } from "./codes";
@@ -40,6 +41,7 @@ const FIXED: Record<number, string> = {
 /** The slots of the armor, whatever its kind (the kind is the header's): standard-weight ferro-fibrous, reactive, reflective, light, heavy and stealth. */
 const ARMOR_SLOTS = new Set([21, 28, 29, 33, 34, 35]);
 const AMMO = 400;
+const BLUE_SHIELD = 36;
 /** The first of the items the designer added by hand, and the names of ours that some of them are. */
 const CUSTOM = 431;
 const CUSTOM_NAMES: Record<string, string> = { c3slave: "C3 Computer (Slave)", c3slaveunit: "C3 Computer (Slave)", c3master: "C3 Computer (Master)", c3mastercomputer: "C3 Computer (Master)" };
@@ -189,17 +191,25 @@ export function readHmp(data: Uint8Array): BuilderMech {
     const name = `${weapon.name} Ammo${half ? " (Half Ton)" : ""}`;
     return { kind: "item", name, tech: weapon.tech };
   };
-  const customCell = (own: CustomItem, ammunition: boolean): Cell => {
-    const name = CUSTOM_NAMES[own.name.toLowerCase().replace("³", "3").replace(/[^a-z0-9/]/g, "")] ?? own.name;
+  /** `at`: which of the item's slots it is. */
+  const customCell = (own: CustomItem, ammunition: boolean, loc: BuilderLocation, at: number): Cell => {
+    const library = fromLibrary(own, base, loc);
+    if (library) return { kind: "item", name: ammunition ? library.ammo : (library.cells[at % library.cells.length] ?? own.name), tech: library.tech };
+    const name = CUSTOM_NAMES[plain(own.name)] ?? own.name;
     if (name === own.name && !ammunition) tell(mech, `${own.name} (${own.tons === 1 ? "1 ton" : `${String(own.tons)} tons`}, ${own.slots === 1 ? "1 slot" : `${String(own.slots)} slots`}) is an item the designer added to Heavy Metal Pro by hand. Check which item of ours it stands for in the editor.`);
     return { kind: "item", name: ammunition ? `${name} Ammo` : name, tech: base };
   };
   const jumpJetName = jumpJets === 1 ? "Improved Jump Jet" : "Jump Jet";
   for (const [loc, slots] of cells) {
+    const seen = new Map<number, number>();
     mech.slots[loc] = slots.map(([code, extra]): Cell | null => {
       if (code === 0) return null;
       if (old && code === OLD_HALF_TON) return { kind: "item", name: "Machine Gun Ammo (Half Ton)", tech: base };
       if (old && code > OLD_AMMO + 50) return ammo(code, 0) ?? codedItem(mech, new Map(), code);
+      if (code === BLUE_SHIELD && loc === "HD") {
+        tell(mech, "The file puts a slot of the Blue Shield in the head. Ours takes none there, so that slot is left empty.");
+        return null;
+      }
       const part = FIXED[code];
       if (part) return fixed(part);
       if (code === 9 || code === 10 || code === 37) return { kind: "sink" };
@@ -215,9 +225,14 @@ export function readHmp(data: Uint8Array): BuilderMech {
       if (shared) return { kind: "item", name: code === 11 ? jumpJetName : shared.name, tech: partTechOf[shared.by] };
       const weapon = weaponOf(code, base, mixed);
       // The slot's second number is 1 on a weapon that faces the rear.
+      if (weapon?.doubt) tell(mech, `Check the ${weapon.name}: ${weapon.doubt}.`);
       if (weapon) return { kind: "item", name: weapon.name, tech: weapon.tech, ...(extra === 1 || rearward.has(`${loc} ${String(code)}`) ? { rear: true } : {}) };
       const own = old ? undefined : (customs[code - CUSTOM] ?? customs[code - CUSTOM - AMMO]);
-      if (own) return customCell(own, code >= CUSTOM + AMMO);
+      if (own) {
+        const at = seen.get(code) ?? 0;
+        seen.set(code, at + 1);
+        return customCell(own, code >= CUSTOM + AMMO, loc, at);
+      }
       return (code > AMMO ? ammo(code, extra & 0x7ff) : undefined) ?? codedItem(mech, new Map(), code);
     });
   }

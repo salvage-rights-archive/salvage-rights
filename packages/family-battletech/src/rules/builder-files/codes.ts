@@ -6,6 +6,7 @@ import type { Coded, Tech } from "./mech";
 export type Codes = ReadonlyMap<number, Coded>;
 
 const DEAD_FIRE = "the file has the launcher that fires only dead-fire missiles; load dead-fire ammunition";
+const NO_AMMO = "Heavy Metal Pro's takes no ammunition, ours does, so add a bin";
 const CLUSTER = "the file does not say whether it is slug or cluster ammunition";
 
 /** `table`: number to name, or name and doubt. */
@@ -17,8 +18,13 @@ export function codes(tech: Tech, table: Record<number, string | [name: string, 
 // Heavy Metal Pro (.hmp): each tech base has its own table of numbers (from 247 up they agree), a mixed-tech file shifts the other base's by a fixed step, and an ammunition bin is its weapon number plus 400.
 // ---------------------------------------------------------------------------------------------------------------------------
 
-export const HMP_IS: Codes = new Map(
-  codes("inner-sphere", {
+/** Items both tables have, though only the Inner Sphere has the item: Unbound's Blue Shield, which has a slot in every place, and the plasma rifle. */
+const HMP_BOTH = codes("inner-sphere", { 36: "Blue Shield Particle Field Damper", 296: ["Plasma Rifle", NO_AMMO] });
+export const HMP_IS: Codes = new Map([
+  ...HMP_BOTH,
+  // Five late Clan items have numbers of their own on an Inner Sphere chassis, outside the step the others keep.
+  ...codes("clan", { 88: "ER Micro Laser", 94: "Light Machine Gun", 95: "Heavy Machine Gun", 100: "Light Active Probe", 101: "Light TAG" }),
+  ...codes("inner-sphere", {
     51: "ER Large Laser",
     52: "ER PPC",
     53: "Flamer",
@@ -51,10 +57,13 @@ export const HMP_IS: Codes = new Map(
     80: "Light AC/2",
     81: "Light AC/5",
     82: "Heavy Flamer",
+    // A capacitor has one number behind an ER PPC and another behind a PPC.
+    83: "PPC Capacitor",
     84: "Ultra AC/2",
     85: "Ultra AC/5",
     86: "Ultra AC/10",
     87: "Ultra AC/20",
+    89: "PPC Capacitor",
     90: "ER Medium Laser",
     91: "ER Small Laser",
     92: "A-Pods",
@@ -127,6 +136,7 @@ export const HMP_IS: Codes = new Map(
     164: "MRM 20 (I-OS)",
     165: "MRM 30 (I-OS)",
     166: "MRM 40 (I-OS)",
+    247: "Cargo, Standard",
     // The Tactical Handbook's and Unbound's own versions of 1994 to 1996.
     256: "Silver Bullet Gauss",
     257: "Caseless AC/2",
@@ -157,6 +167,8 @@ export const HMP_IS: Codes = new Map(
     282: "Thunderbolt 10",
     283: "Thunderbolt 15",
     284: "Thunderbolt 20",
+    285: "Angel ECM",
+    286: ["Bloodhound Active Probe", "the Tactical Handbook's takes 2 slots, ours 3"],
     288: "Laser Anti-Missile System",
     289: "Rotary AC/2",
     290: "Rotary AC/5",
@@ -164,10 +176,15 @@ export const HMP_IS: Codes = new Map(
     297: "Rocket Launcher 10",
     298: "Rocket Launcher 15",
     299: "Rocket Launcher 20",
+    300: "'Mech Mortar/1",
+    301: "'Mech Mortar/2",
+    302: "'Mech Mortar/4",
+    303: "'Mech Mortar/8",
   }),
-);
-export const HMP_CLAN: Codes = new Map(
-  codes("clan", {
+]);
+export const HMP_CLAN: Codes = new Map([
+  ...HMP_BOTH,
+  ...codes("clan", {
     10: "Double Heat Sink",
     51: "ER Large Laser",
     52: "ER Medium Laser",
@@ -261,7 +278,7 @@ export const HMP_CLAN: Codes = new Map(
     294: "Rotary AC/10",
     295: "Rotary AC/20",
   }),
-);
+]);
 /** On a mixed-tech 'Mech the other tech base's items keep their numbers with this added: Inner Sphere items on a Clan one, Clan items on an Inner Sphere one. */
 export const HMP_MIXED = { innerSphere: 80, clan: 116 } as const;
 /** Which of a mixed-tech file's tech words says whose an item is: the 'Mech's base, or the file's own word for heat sinks, physical weapons, targeting computers or myomers. */

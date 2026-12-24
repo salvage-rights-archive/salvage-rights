@@ -6,6 +6,7 @@ import { BMI, HMP_PARTS } from "./codes";
 import { DBM } from "./dbm-codes";
 import { bmiFile, dbmFile, hmpFile, hstFile, mekFile, mepFile, SSW, SSW_OMNI, sswFile } from "./fixtures";
 import type { DbmOptions, HmpOptions } from "./fixtures";
+import { fromLibrary, LIBRARY } from "./heavy-metal-library";
 import { builderKind, fromBuilderFile } from "./index";
 import { mepName } from "./mep";
 
@@ -114,6 +115,46 @@ describe("The files of the old 'Mech builders", () => {
     expect(record.mounts.map((m) => m.name)).toEqual(expect.arrayContaining(["C3 Computer (Slave)", "Light ER PPC", "Thunderbolt 15"]));
     expect(notes.join(" ")).toMatch(/Light ER PPC \(5 tons, 2 slots\) is an item the designer added/);
     expect(notes.join(" ")).not.toMatch(/Slave Unit|could not identify/);
+  });
+
+  it("knows the items of the custom weapons library that went around for Heavy Metal Pro", () => {
+    const customs: [string, number, number][] = [["Ins ER Medium Laser", 1.5, 2], ["MML5 (SRM)", 3, 3], ["Heavy PPC", 6, 4], ["C\u00b3 Boosted Slave", 3, 2]];
+    const { record, notes } = opened(hmpFile({ customs, put: [["LA", 6, 431], ["LA", 7, 431], ["LA", 8, 431], ["LA", 9, 431], ["RA", 6, 432], ["RA", 7, 432], ["RA", 8, 432], ["RT", 4, 832], ["LT", 6, 434], ["LT", 7, 434]] }));
+    const names = record.mounts.map((m) => m.name);
+    expect(names.filter((n) => n === "ER Medium Laser")).toHaveLength(2);
+    expect(names.filter((n) => n === "Laser Insulator")).toHaveLength(2);
+    expect(names).toEqual(expect.arrayContaining(["MML 5", "MML 5 SRM Ammo", "C3 Boosted Slave"]));
+    expect(notes.join(" ")).not.toMatch(/designer added|could not/);
+  });
+
+  it("takes a hand-added item for the library's only at the library's weight", () => {
+    expect(fromLibrary({ name: "Heavy PPC", tons: 6, slots: 4 }, "inner-sphere")).toBeUndefined();
+    expect(fromLibrary({ name: "Heavy PPC", tons: 10, slots: 4 }, "clan")).toMatchObject({ tech: "inner-sphere", names: ["Heavy PPC"] });
+    expect(fromLibrary({ name: "Rotary AC/5", tons: 10, slots: 8 }, "inner-sphere")?.tech).toBe("clan");
+    expect(fromLibrary({ name: "Actuator E S", tons: 1.5, slots: 3 }, "inner-sphere", "LL")?.names).toEqual(["Actuator Enhancement System (Leg)"]);
+  });
+
+  it("has an item of ours, of the same weight and slots, for everything in the library", () => {
+    const wrong: string[] = [];
+    for (const tech of ["inner-sphere", "clan"] as const)
+      for (const [name, item] of LIBRARY[tech]) {
+        const own = item.tech ?? tech;
+        const rows = item.parts.map(([ours]) => catalog.match(ours === "Actuator Enhancement System" ? `${ours} (Arm)` : ours, own));
+        const tons = rows.map((r) => r?.tons);
+        if (rows.some((r) => !r)) wrong.push(`${tech} ${name}: no such item`);
+        else if (!item.anyWeight && tons.every((t) => typeof t === "number") && tons.reduce((a, b) => Number(a) + Number(b), 0) !== item.tons) wrong.push(`${tech} ${name}: ${tons.join("+")} tons, the library ${String(item.tons)}`);
+        else if (rows.every((r) => typeof r?.slots === "number") && rows.reduce((a, r) => a + Number(r?.slots), 0) !== item.slots) wrong.push(`${tech} ${name}: ${rows.map((r) => r?.slots).join("+")} slots, the library ${String(item.slots)}`);
+        if (item.ammo && !catalog.match(item.ammo, own)) wrong.push(`${tech} ${name}: no ${item.ammo}`);
+      }
+    expect(wrong).toEqual([]);
+  });
+
+  it("reads Heavy Metal Pro's capacitors, Blue Shield, plasma rifle and late Clan items", () => {
+    const { record, notes } = opened(hmpFile({ tech: 2, put: [["LA", 6, 83], ["RA", 6, 89], ["HD", 3, 36], ["CT", 10, 36], ["RT", 5, 296], ["RT", 6, 296], ["LT", 6, 100], ["LT", 7, 247]] }));
+    expect(record.mounts.map((m) => m.name)).toEqual(expect.arrayContaining(["PPC Capacitor", "Blue Shield Particle Field Damper", "Plasma Rifle", "Light Active Probe", "Cargo, Standard"]));
+    expect(record.mounts.filter((m) => m.name === "Blue Shield Particle Field Damper")).toHaveLength(1);
+    expect(notes.join(" ")).toMatch(/Check the Plasma Rifle: .*add a bin/);
+    expect(notes.join(" ")).toMatch(/Blue Shield in the head/);
   });
 
   it("does not take the first Heavy Metal's list of a folder for a 'Mech", () => {

@@ -6,8 +6,12 @@ import type { Coded, Tech } from "./mech";
 
 const codes = (tech: Tech, table: Record<number, string>): [number, Coded][] => Object.entries(table).map(([code, name]) => [Number(code), { name, tech }]);
 
+/** Where the two programs part: here 297 and 298 are a drone carrier's control and links and the rocket launchers start at 299; the others were seen on a 'Mech only. */
+const MECH_ONLY = new Set([36, 247, 286, 296, 297, 298, 299, 300, 301, 302, 303]);
+const shared = (table: Codes): [number, Coded][] => [...table].filter(([code]) => !MECH_ONLY.has(code));
+
 export const HMV_IS: Codes = new Map([
-  ...HMP_IS,
+  ...shared(HMP_IS),
   ...codes("inner-sphere", {
     51: "ER Large Laser",
     52: "ER PPC",
@@ -85,11 +89,13 @@ export const HMV_IS: Codes = new Map([
     289: "Rotary AC/2",
     290: "Rotary AC/5",
     291: "Heavy Gauss Rifle",
+    299: "Rocket Launcher 10",
+    300: "Rocket Launcher 15",
     301: "Rocket Launcher 20",
   }),
 ]);
 export const HMV_CLAN: Codes = new Map([
-  ...HMP_CLAN,
+  ...shared(HMP_CLAN),
   ...codes("clan", {
     51: "ER Large Laser",
     52: "ER Medium Laser",

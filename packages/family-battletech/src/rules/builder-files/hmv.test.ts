@@ -68,6 +68,14 @@ describe("A Heavy Metal Vehicle file", () => {
     expect(said).not.toMatch(/mordel/i);
   });
 
+  it("knows the custom library's items and the rocket launchers' own numbers", () => {
+    const { items, said } = opened({ weapons: [[1, 431, 1, 24], [1, 432, 1, 0], [1, 299, 2, 0]], custom: [["MRM 10 Apollo", 4, 3], ["Plasma Rifle ammo 10", 1, 1]] });
+    expect(items).toEqual(expect.arrayContaining(["MRM 10 f", "MRM Apollo FCS f"]));
+    expect(items.join()).toMatch(/MRM 10 Ammo.*|Plasma Rifle Ammo/);
+    expect(items.join()).toContain("Rocket Launcher 10");
+    expect(said).not.toMatch(/designer added|could not/);
+  });
+
   it("keeps fractional accounting and co-axial rotors where the edition has them, and says so where it does not", () => {
     const parts: HmvParts = { motive: 64, fractional: true, rotors: 30, armor: [2, 21, 10, 10, 8, 0], weapons: [[1, 79, 1, 50]] };
     expect(opened(parts, "master-rules-revised").record.levelThree).toMatchObject({ fractional: true, rotors: "co-axial" });

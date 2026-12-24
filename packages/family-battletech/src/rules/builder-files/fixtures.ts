@@ -415,7 +415,7 @@ export interface HmvParts {
   modification?: number;
   special?: number;
   theaters?: number;
-  custom?: [name: string, tons: number][];
+  custom?: [name: string, tons: number, slots?: number][];
 }
 
 /** A .hmv file. The Test Crawler TC-1 is a 40-ton tracked vehicle, 4/6, fusion, with 6 tons of armor, an AC/5 in its turret, an SRM 4 and a Machine Gun in front, a ton of ammunition for each, CASE and 4 tons of cargo: exactly 40 tons. */
@@ -437,7 +437,7 @@ export function hmvFile(parts: HmvParts = {}): Uint8Array<ArrayBuffer> {
   out.u8(...zeros(12)).u16(65535, parts.computer ?? 0, parts.artemis ?? 0, parts.fractional ? 2 : 1, 0, parts.rotors ?? 0).u8(...zeros(4));
   for (const text of ["A test.", "", "", "", "", "", ""]) out.text(text);
   out.u16(parts.supercharger ?? 0, 0, parts.modification ?? 0, parts.special ?? 0, 0, 0, 0, 0, parts.theaters ?? 0).u8(...zeros(10)).u16(custom.length);
-  for (const [name, tons] of custom) out.u8(...zeros(4)).text(name).text("").text("0").u8(...zeros(6)).text("0").u8(...zeros(16), ...f32(tons), ...zeros(14)).text("0").u16(0).text("3050").u8(...zeros(6));
+  for (const [name, tons, slots = 0] of custom) out.u8(...zeros(4)).text(name).text("").text("0").u8(...zeros(6)).text("0").u8(...zeros(16), ...f32(tons), slots, ...zeros(13)).text("0").u16(0).text("3050").u8(...zeros(6));
   for (let i = 0; i < 7; i += 1) out.text("(Unknown)");
   return out.data;
 }
