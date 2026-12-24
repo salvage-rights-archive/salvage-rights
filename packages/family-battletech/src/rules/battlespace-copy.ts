@@ -22,7 +22,7 @@ import {
 } from "../data/battlespace-weapons";
 import type { Lack } from "./copy-edition";
 import type { AeroMount, AeroRecord } from "./aero";
-import { fighterHeat, fuelPoints, locationsOf, maxThrust } from "./aero";
+import { craftFuelPoints, craftHeat, fighterHeat, fuelPoints, locationsOf, maxThrust } from "./aero";
 import type { Catalog } from "./catalog";
 import { bsBuiltBay } from "./battlespace-bays";
 import { bsMaxThrust } from "./battlespace-construction";
@@ -245,11 +245,11 @@ export function bsFromAero(record: AeroRecord, catalog?: Catalog): BsSection {
     const value = bsFighterArmorValue(record);
     if (value !== undefined) section.armorValue = value;
   }
-  // The miscellaneous statistics "do not change from AeroTech to BattleSpace" (p. 79) and the fuel's Thrust Points a ton stay (p. 78): a fighter's heat sinks (the sinks, not the heat a double sink takes away) and fuel points are carried.
-  if (kind === "fighter") {
-    const heat = fighterHeat(record);
-    if (heat.total > 0) section.heatSinks = heat.total;
-    const points = fuelPoints(record);
+  // The miscellaneous statistics "do not change from AeroTech to BattleSpace" (p. 79) and the fuel's Thrust Points a ton stay (p. 78): the heat sinks (the sinks, not the heat a double sink takes away) and fuel points of a fighter or small craft are carried.
+  if (kind === "fighter" || kind === "small-craft") {
+    const heat = kind === "fighter" ? fighterHeat(record) : craftHeat(record);
+    if (heat !== null && heat.total > 0) section.heatSinks = heat.total;
+    const points = kind === "fighter" ? fuelPoints(record) : craftFuelPoints(record);
     if (points !== null && points > 0) section.fuelPoints = points;
   }
   return section;
@@ -288,7 +288,7 @@ export function bsLacksIn(record: AeroRecord, catalog?: Catalog): Lack[] {
     if (kind === "fighter" || kind === "small-craft") {
       lacks.push({
         what: "The armor by location",
-        why: `BattleSpace has one Armor Value for a fighter: the points but the cockpit's, divided by 4 and by 10 (p. 79).`,
+        why: `BattleSpace has one Armor Value for a fighter or small craft: the points but the cockpit's, divided by 4 and by 10 (p. 79).`,
       });
     } else {
       lacks.push({

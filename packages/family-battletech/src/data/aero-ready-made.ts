@@ -31,7 +31,7 @@ export interface AeroReadyMadeSpec {
   pages?: string;
   chassis: string;
   model: string;
-  unitType: "aerospace-fighter" | "conventional-fighter" | "dropship" | "warship";
+  unitType: "aerospace-fighter" | "conventional-fighter" | "small-craft" | "dropship" | "warship";
   shape?: "aerodyne" | "spheroid";
   use?: "civilian" | "military";
   /** The year the book gives, where it gives one. */

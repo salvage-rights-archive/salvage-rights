@@ -2,10 +2,11 @@
 import { describe, expect, it } from "vitest";
 import { DEFAULT_AERO_EDITION } from "../data/aero";
 import { LIVE_FIGHTERS } from "../data/live-aero";
-import { LIVE_SHIPS, LIVE_SHIPS_PAGE } from "../data/live-ships";
-import { capitalHeat, capitalTally, fighterArmorPoints, fighterTally, jumpSail, kfDrive } from "./aero";
+import { LIVE_CRAFT, LIVE_SHIPS, LIVE_SHIPS_PAGE } from "../data/live-ships";
+import { capitalHeat, capitalTally, craftArmor, craftHeat, craftMaxThrust, craftTally, fighterArmorPoints, fighterTally, jumpSail, kfDrive } from "./aero";
 import { aeroBattleValue } from "./aero-bv";
 import { checkAero } from "./aero-checks";
+import { aeroCopyTargets, copyAeroToEdition } from "./aero-copy";
 import { convertAero } from "./as-convert-aero";
 import { loadCatalog } from "./catalog";
 import { fanAeroOf, isFanAero } from "./fan-aero";
@@ -55,5 +56,41 @@ describe("the WarShips of sites still online", () => {
       expect([id, findings.filter((f) => ["no-table-row", "no-ammunition-row", "unknown-mount", "pv-needs-card", "damage-blocked"].includes(f.code)).map((f) => f.message)]).toEqual([id, []]);
       expect(unit.card.pv, id).toBeGreaterThan(0);
     }
+  });
+});
+
+describe("the small craft of sites still online", () => {
+  it("have the thrust, the heat sinks, the armor and the weapons their page prints, break no rule and make a card", async () => {
+    // [Max Thrust, heat sinks, what they lose, armor points left over, weapons in tons, tons left over]
+    // Left over: the 2 tons its page gives the crew, less one for the heat sink it counts as free, and what it rounds up in engine, controls and pumps, for which AeroTech 2 prints no rounding.
+    const page: Readonly<Record<string, readonly number[]>> = { "froggie-kc-25": [5, 4, 8, 0, 2.5, 1.845] };
+    expect(LIVE_CRAFT).toHaveLength(1);
+    for (const { id, bv, page: origin, by } of LIVE_CRAFT) {
+      expect(isFanAero(id), id).toBe(true);
+      const record = await fanAeroOf(id, noDigest);
+      if (record === undefined) throw new Error(id);
+      const tally = craftTally(record, catalog);
+      const heat = craftHeat(record);
+      expect([id, craftMaxThrust(record), heat?.total, heat?.capacity, craftArmor(record)?.over, tally.lines.find((line) => line.label === "Weapons and equipment")?.tons, tally.remaining]).toEqual([id, ...(page[id] ?? [])]);
+      expect([id, aeroBattleValue(record, catalog)?.total, checkAero(record, catalog).filter((f) => f.level === "error").map((f) => f.message)]).toEqual([id, bv, []]);
+      expect(record.official, id).toBeUndefined();
+      expect(record.notes.notes).toContain(origin);
+      expect(record.notes.notes).toContain(by);
+      expect(convertAero({ ...record, editionId: DEFAULT_AERO_EDITION }, catalog).unit.card.pv, id).toBeGreaterThan(0);
+    }
+  });
+
+  it("copy to every edition with small craft, older and newer, and break no rule there", async () => {
+    const tanker = await fanAeroOf("froggie-kc-25", noDigest);
+    if (tanker === undefined) throw new Error("no KC-25");
+    const targets = aeroCopyTargets(tanker.editionId, tanker.unitType).map((one) => one.id);
+    expect(targets).toEqual(["battlespace", "aerotech2-revised", DEFAULT_AERO_EDITION]);
+    const copies = targets.map((id) => copyAeroToEdition(tanker, id, catalog).record);
+    expect(copies.map((copy) => checkAero(copy, catalog).filter((f) => f.level === "error").map((f) => f.message))).toEqual([[], [], []]);
+    expect(copies.slice(1).map((copy) => craftTally(copy, catalog).remaining)).toEqual([1.845, 0.75]);
+    // BattleSpace pp. 78-79: the Overthrust is its Maximum Thrust, 196 armor points over 4 and 10 are its Armor Value, and the sinks and the fuel stay.
+    const bs = copies[0]?.bs;
+    expect([bs?.kind, bs?.maxThrust, bs?.armorValue, bs?.heatSinks, bs?.fuelPoints]).toEqual(["small-craft", 5, 5, 4, 7120]);
+    expect(bs?.weapons.map((line) => [line.arc, line.weaponClass, line.mounts])).toEqual([["LW", "Laser", 1], ["RW", "Laser", 1], ["Aft", "Point", 1]]);
   });
 });

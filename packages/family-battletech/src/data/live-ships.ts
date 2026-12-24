@@ -1,6 +1,7 @@
 // The WarShips that the btbooks.ru workshop gives as text, under AeroTech 2, the rules it builds them by: with credit and a link, and none of their story kept.
 import type { AeroPlace, AeroReadyMadeSpec } from "./aero-ready-made";
 import { BTBOOKS } from "./btbooks-mechs";
+import { FROGGIE, FROGGIE_ID } from "./froggie-gear";
 
 type Figures = Required<Pick<AeroReadyMadeSpec, "chassis" | "model" | "year" | "tons" | "safe" | "si" | "fuelTons" | "armor" | "heatSinks" | "crew" | "bays" | "systems" | "quarters">>;
 export interface LiveShip extends Figures {
@@ -64,4 +65,22 @@ export const LIVE_SHIPS: readonly LiveShip[] = [
   },
   naga("Dystopia", { id: "btbooks-naga-dystopia", sinks: 215, cargo: 116252, missiles: ["FL FR", ["white-shark-is", 1], ["ammo-white-shark-is", 1, 400]], ppc: ["light-n-ppc-is", 2], printedBv: 30605, bv: 31352, remark: DOORS }),
   naga("Dystopia 2.0", { id: "btbooks-naga-dystopia-2", sinks: 2195, cargo: 89732, missiles: ["FL FR", ...barracudas(1)], ppc: ["heavy-n-ppc-is", 3], printedBv: 55303, bv: 56182, remark: DOORS }),
+];
+
+/** The small craft of sites still online, under the same rules. */
+export interface LiveCraft extends Omit<LiveShip, "systems" | "quarters"> {
+  readonly site: { readonly id: string; readonly maker: string };
+  readonly page: string;
+  readonly by: string;
+  readonly shape: "aerodyne" | "spheroid";
+}
+export const LIVE_CRAFT: readonly LiveCraft[] = [
+  {
+    id: "froggie-kc-25", site: { id: FROGGIE_ID, maker: FROGGIE }, page: "http://www.ajfroggie.com/battletech/at2/small-craft/kc-25.htm", by: "Froggie",
+    chassis: "KC-25", model: "Refueling Shuttle", year: 3052, tons: 150, shape: "aerodyne", safe: 3, si: 5, fuelTons: 89, armor: { type: "standard", tons: 11, points: { NO: 60, LW: 50, RW: 50, AF: 36 } },
+    heatSinks: { type: "double", count: 4 }, crew: 5, bays: [{ kind: "cargo", capacity: 5.75, doors: 1 }],
+    arms: [["LW RW", ["medium-laser-is", 1]], ["AF", ["small-laser-is", 1]]],
+    printedBv: 681, bv: 566,
+    remark: "Its refueling gear, 5 tons by a rule of the same site, is in the cargo bay here, beside 0.75 tons of cargo. Its page gives it a crew of two, where the book asks for five, and counts one of its four heat sinks as free with the engine, where the book gives a small craft of this size none: here the fourth sink has its ton. This is the model of the 3050s with double heat sinks.",
+  },
 ];

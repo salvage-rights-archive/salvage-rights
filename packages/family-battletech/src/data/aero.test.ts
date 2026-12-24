@@ -14,7 +14,7 @@ describe("the AeroTech editions", () => {
   eachRow([
     // AeroTech (1986) prints three DropShips as statistics (pp. 29-31) and no rules to build one: the row says where their armor and arcs sit, `typeReady` keeps it off the new-unit form.
     ["aerotech-1986", ["aerospace-fighter", "dropship"]],
-    ["battlespace", ["aerospace-fighter", "dropship", "jumpship", "warship", "space-station"]],
+    ["battlespace", ["aerospace-fighter", "small-craft", "dropship", "jumpship", "warship", "space-station"]],
     ["aerotech2", ["conventional-fighter", "aerospace-fighter", "small-craft", "dropship", "jumpship", "warship", "space-station"]],
     ["aerotech2-revised", ["conventional-fighter", "aerospace-fighter", "small-craft", "dropship", "jumpship", "warship", "space-station"]],
     ["tw-tm-so", ["conventional-fighter", "aerospace-fighter", "small-craft", "dropship", "jumpship", "warship", "space-station"]],

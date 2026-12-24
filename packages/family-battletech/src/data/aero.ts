@@ -267,6 +267,18 @@ export const AERO_EDITIONS: AeroEdition[] = [
         cite: cite(BS, "36-41, 69-71, 78-79"),
         checked: "page",
       },
+      // A shuttlecraft "uses the fighter rules for maneuvering, launching, and landing" (p. 35), one to a counter, and the conversion tables put it with the fighters (p. 79).
+      {
+        type: "small-craft",
+        label: "Small craft",
+        weight: band(undefined, undefined, undefined),
+        sheet: "battlespace",
+        armor: [],
+        arcs: WING_ARCS,
+        note: "the book prints no shuttlecraft and no weight range, only that they fly by the fighter rules (p. 35) and the AeroTech conversion (pp. 78-79): one Armor Value, and bays in the nose, wing and aft arcs",
+        cite: cite(BS, "35, 78-79"),
+        checked: "page",
+      },
       {
         type: "dropship",
         label: "DropShip",

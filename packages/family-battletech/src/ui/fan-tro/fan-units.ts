@@ -7,7 +7,7 @@ import { LIVE_FIGHTERS } from "../../data/live-aero";
 import { LIVE_INFANTRY } from "../../data/live-infantry";
 import { LIVE_SUITS } from "../../data/live-suits";
 import { LIVE_MECHS } from "../../data/live-mechs";
-import { LIVE_SHIPS, LIVE_SHIPS_BY, LIVE_SHIPS_PAGE, LIVE_SHIPS_SITE } from "../../data/live-ships";
+import { LIVE_CRAFT, LIVE_SHIPS, LIVE_SHIPS_BY, LIVE_SHIPS_PAGE, LIVE_SHIPS_SITE } from "../../data/live-ships";
 import { LIVE_SUPPORT } from "../../data/live-support";
 import { LIVE_VEHICLES, LIVE_VEHICLES_PAGE, LIVE_VEHICLES_SITE, LIVE_VEHICLES_WITHOUT_CARD } from "../../data/live-vehicles";
 import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesDesignId } from "../../data/pleiades-designs";
@@ -480,6 +480,28 @@ const liveShipUnits = (): FanUnit[] =>
     ],
   }));
 
+/** The small craft of sites still online (rules/live-aero.ts). */
+const liveCraftUnits = (): FanUnit[] =>
+  LIVE_CRAFT.map(({ id, chassis, model, tons, site, page, by }) => ({
+    chassis,
+    type: "Small craft",
+    mass: massText(tons),
+    id,
+    name: `${chassis} ${model}`,
+    model,
+    maker: site.maker,
+    about: siteHref(site.id),
+    by,
+    origin: page,
+    editor: editorHref(id),
+    sheet: sheetHref(id),
+    card: cardHref(id),
+    wiring: [
+      { game: "AeroTech", wired: true },
+      { game: "Alpha Strike", wired: true },
+    ],
+  }));
+
 /** The Support Vehicles of sites still online (rules/live-support.ts). */
 const liveSupportUnits = (): FanUnit[] =>
   LIVE_SUPPORT.map(({ id, chassis, model, tons, site, page, by }) => {
@@ -546,7 +568,7 @@ const liveVehicleUnits = (): FanUnit[] =>
     };
   });
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...oldSiteShips(), ...liveMechUnits(), ...liveVehicleUnits(), ...liveSupportUnits(), ...liveInfantryUnits(), ...liveSuitUnits(), ...liveFighterUnits(), ...liveShipUnits(), ...bcg3025Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...oldSiteShips(), ...liveMechUnits(), ...liveVehicleUnits(), ...liveSupportUnits(), ...liveInfantryUnits(), ...liveSuitUnits(), ...liveFighterUnits(), ...liveShipUnits(), ...liveCraftUnits(), ...bcg3025Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);

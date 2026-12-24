@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Froggie's flying tanker",
+    text: "The KC-25 Refueling Shuttle is under Fan units: 150 tons, 89 of them fuel, and three lasers to discourage visitors. Froggie wrote it for AeroTech 2, together with a rule for refueling a fighter in flight, which is under Fan rules. It has a record sheet, an Alpha Strike card and a link to its page, which is still online after more than twenty years. You can copy it to BattleSpace too: small craft were missing there, though the book has shuttlecraft fly by the fighter rules.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Gun trucks, a missile barge and three WarShips from the Russian workshop",
     text: "More of btbooks.ru is under Fan units. acefalcon asked what a hard-pressed world would build when it has trucks and no tank works: the Percheron and Zebu gun carriers, the Guerilla flak tank, the Protector air defense truck with the loader that feeds it, three laser carts nobody should trust, and the Slingshot, a river barge that fires cruise missiles. The same hand made the Lionheart, an 80-ton hovertank in eight layouts. Little Scorpion adds the Gato corvette and the carrier Dystopia, before and after her refit. All have their designers' names and a link to their threads. We also put a rule right: a chemical laser on a Support Vehicle needs no heat sinks and no power amplifiers.",
   },
