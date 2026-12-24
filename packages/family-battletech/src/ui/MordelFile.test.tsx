@@ -5,7 +5,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BLK, CRAWLER, STRIDER, TANK_BLK } from "../rules/mordel-files.fixtures";
-import { dbmFile, hmvFile, hstFile, mekFile, SAW_OMNI, sawFile, SSW_OMNI, sswFile } from "../rules/builder-files/fixtures";
+import { dbmFile, hmvFile, hstFile, mekFile, remlabFile, remlabVehicle, SAW_OMNI, sawFile, SSW_OMNI, sswFile } from "../rules/builder-files/fixtures";
 import { openVehicleStorage } from "./vehicle/storage";
 import EditorPage from "./EditorPage";
 import HomePage from "./HomePage";
@@ -162,6 +162,18 @@ describe("Importing a Mordel file on the Classic home", () => {
     const chassis = await (await openVehicleStorage()).getChassis(where.textContent.split("id=")[1] ?? "");
     expect(chassis?.configurations.map((c) => c.code)).toEqual(["Prime", "A"]);
     expect(screen.getByTestId("notes").textContent).toContain("We read this from a file of Solaris Armor Werks.");
+  });
+
+  it("saves a RemLab vehicle (.xml), and says what a RemLab fighter is", async () => {
+    const user = userEvent.setup();
+    renderClassic("?type=vehicle");
+    const input = await screen.findByLabelText(/^Import a MegaMekLab or Mordel/);
+    await user.upload(input, new File([remlabFile({ root: "fighter" })], "Fighter.xml"));
+    expect(await screen.findByText(/This is a RemLab file of a fighter, ProtoMech or building/)).toBeTruthy();
+    await user.upload(input, new File([remlabVehicle()], "Crawler.xml"));
+    expect((await screen.findByTestId("where")).textContent).toMatch(/^\/battletech\/classic\/vehicle-editor\?id=/);
+    expect((await (await openVehicleStorage()).list())[0]?.record).toMatchObject({ tons: 40, name: { chassis: "Test Crawler", model: "TC-1" } });
+    expect(screen.getByTestId("notes").textContent).toContain("We read this from a file of RemLab.");
   });
 
   it("opens an OmniVehicle's .hmv file as a chassis, and says which items are fixed is a guess", async () => {

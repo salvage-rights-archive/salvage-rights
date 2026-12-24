@@ -19,7 +19,7 @@ import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { mtfBlocked, toMtf } from "../rules/megamek/mtf-write";
 import { sheetsIn } from "../rules/builder-files/text-sheet";
-import { AERO_BUILDER_EXTENSIONS, BUILDER_EXTENSIONS, PROTO_BUILDER_EXTENSIONS, VEHICLE_BUILDER_EXTENSIONS, builderKind, fromBuilderFile, fromVehicleBuilderFile } from "../rules/builder-files";
+import { AERO_BUILDER_EXTENSIONS, BUILDER_EXTENSIONS, PROTO_BUILDER_EXTENSIONS, VEHICLE_BUILDER_EXTENSIONS, builderKind, fromBuilderFile, fromVehicleBuilderFile, isVehicleBuilder } from "../rules/builder-files";
 import type { BuilderImport } from "../rules/builder-files";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
 import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition, importEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
@@ -786,13 +786,13 @@ function ClassicHome({ type }: { type: ClassicType }) {
     else if (/\.pdf$/i.test(chosen.name)) message = wrongFileMessage("pdf", "mtf");
     else {
       try {
-        // An old builder's file is told by its first bytes; it holds a 'Mech and goes the way of a 'Mech file, a vehicle (.hmv, .saw) and goes the way of a vehicle file, or an aerospace unit (.hma) or ProtoMech (.hml), each with its own way.
+        // An old builder's file is told by its first bytes; it holds a 'Mech and goes the way of a 'Mech file, a vehicle (.hmv, .saw, a RemLab .xml) and goes the way of a vehicle file, or an aerospace unit (.hma) or ProtoMech (.hml), each with its own way.
         const bytes = new Uint8Array(await chosen.arrayBuffer());
         const builder = builderKind(bytes);
         const text = builder ? "" : await chosen.text();
-        const kind = builder === "hmv" || builder === "saw" ? "blk" : builder ? "mtf" : fileKind(text, chosen.name);
+        const kind = isVehicleBuilder(builder) ? "blk" : builder ? "mtf" : fileKind(text, chosen.name);
         // A file of another kind than this page's is not imported, silently or otherwise: the page says what it holds and offers to switch to that kind.
-        const holds = builder ? (builder === "hma" ? "aero" : builder === "hmv" || builder === "saw" ? "vehicle" : builder === "hml" ? "protomech" : builder === "hmb" ? undefined : "mech") : kind === "mtf" || kind === "blk" ? fileUnitType(text, kind) : undefined;
+        const holds = builder ? (builder === "hma" ? "aero" : isVehicleBuilder(builder) ? "vehicle" : builder === "hml" ? "protomech" : builder === "hmb" || builder === "remlab-other" ? undefined : "mech") : kind === "mtf" || kind === "blk" ? fileUnitType(text, kind) : undefined;
         const otherKind = holds !== undefined && holds !== type ? holds : undefined;
         const opened = otherKind !== undefined ? undefined : builder === "hma" ? openHmaFile(bytes, edition) : builder === "hml" ? openHmlFile(bytes, edition) : kind === "blk" && !builder ? openBlkFile(text, edition) : undefined;
         if (otherKind !== undefined) {
@@ -1517,7 +1517,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
           <p className="bt-hint">{`mordel.net serves no ${here.lower}; import a MegaMekLab file below.`}</p>
         )}
         <div className="bt-field">
-          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf), or an old builder's" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)${type === "vehicle" ? ", or an old builder's (.hmv, .saw)" : type === "aero" ? ", or a Heavy Metal Aero file (.hma)" : type === "protomech" ? ", or a Heavy Metal Lite file (.hml)" : ""}`}</label>
+          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf), or an old builder's" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)${type === "vehicle" ? ", or an old builder's (.hmv, .saw, .xml)" : type === "aero" ? ", or a Heavy Metal Aero file (.hma)" : type === "protomech" ? ", or a Heavy Metal Lite file (.hml)" : ""}`}</label>
           <input
             id="bt-mordel-file"
             type="file"
@@ -1531,7 +1531,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
           <p id="bt-mordel-file-hint" className="bt-hint">
             {type === "mech"
               ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm, with its .hst write-up if you choose both together), Solaris Skunk Werks (.ssw), the first Heavy Metal (.__!), MechWork (.mek), MechEngineer Professional (.mep), RemLab (.xml), .bmi or .bmc. A sheet typed as text works too (.txt, .mch or a saved web page). A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration its file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
-              : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the file of an old vehicle builder: Heavy Metal Vehicle (.hmv) or Solaris Armor Werks (.saw)" : type === "aero" ? ", or the .hma file of the old Heavy Metal Aero builder" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
+              : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the file of an old vehicle builder: Heavy Metal Vehicle (.hmv), Solaris Armor Werks (.saw) or RemLab (.xml)" : type === "aero" ? ", or the .hma file of the old Heavy Metal Aero builder" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
           </p>
         </div>
         {type === "mech" && (

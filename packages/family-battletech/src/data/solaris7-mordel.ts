@@ -49,6 +49,7 @@ const FOUND_THERE: readonly Solaris7Served[] = [
   { row: ["solaris7-10038", "Axman", "AXM-2N", 65, "Crumb", ["new-1930"], 1], ref: { unitType: "bm", id: 363, name: "Axman AXM-2N", designer: "Catalyst Game Labs" }, by: "layout" },
   { row: ["solaris7-10013", "BlackFoot", "GZT-BLF-91", 95, "Fang", ["new-1591"], 1], ref: { unitType: "bm", id: 2222, name: "Blackfoot GZT-BLF-91", designer: "Fang" }, by: "layout" },
   { row: ["solaris7-9731", "Fiery Rose", "GZT-FRR-3D", 25, "Fang", ["new-1591"], 1], ref: { unitType: "bm", id: 2185, name: "Fiery Rose GZT-FRR-3D", designer: "Fang" }, by: "layout" },
+  { row: ["solaris7-10025", "Reliant", "GZT-REL-2C", 75, "Fang", ["new-1591"], 1], ref: { unitType: "bm", id: 2224, name: "Reliant GZT-REL-2C", designer: "Fang", note: "On Mordel both tons of LRM ammunition are in the left torso; the old page has one in the left arm." }, by: "layout" },
   { row: ["solaris7-2416", "Night Hawk", "NTK-2Q", 35, "Dark Vampire", [], 1], ref: { unitType: "bm", id: 505, name: "Night Hawk NTK-2Q", designer: "Catalyst Game Labs" }, by: "layout" },
   { row: ["solaris7-bay-francisca", "Francisca", "FRC-5A", 35, "Snowjeepney", [], 1], ref: { unitType: "bm", id: 5308, name: "Francisca FRC-5A", designer: "Snowjeepney" }, by: "layout" },
   { row: ["solaris7-bay-marshall-msh-2l", "Marshall", "MSH-2L", 55, "Snowjeepney", [], 1], ref: { unitType: "bm", id: 6973, name: "Marshall MSH-2L", designer: "Snowjeepney" }, by: "layout" },

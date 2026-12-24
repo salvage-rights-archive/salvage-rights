@@ -218,7 +218,6 @@ export const SOLARIS7_UNITS: readonly Solaris7UnitRow[] = [
   ["solaris7-9068-alternate-configuration-c","Razvedchiki","SAW-005 Configuration C",30,"Queek One-Eye",["new-1798"],1],
   ["solaris7-9068-alternate-configuration-d","Razvedchiki","SAW-005 Configuration D",30,"Queek One-Eye",["new-1798"],1],
   ["solaris7-9068-primary-configuration","Razvedchiki","SAW-005 Prime",30,"Queek One-Eye",["new-1798"],1],
-  ["solaris7-10025","Reliant","GZT-REL-2C",75,"Fang",["new-1591"],1],
   ["solaris7-file-runner6611","Runner","RNR-1",25,"",["old-1120"],1],
   ["solaris7-bay-nb-scythe-a","Scythe","A",70,"Nuts and Bolts catalog",[],1],
   ["solaris7-bay-nb-scythe-b","Scythe","B",70,"Nuts and Bolts catalog",[],1],
@@ -275,7 +274,6 @@ export const SOLARIS7_UNITS: readonly Solaris7UnitRow[] = [
   ["solaris7-8089","Warhammer","HPT-01",80,"StarColonel",["new-1644"],1],
   ["solaris7-file-warhammer657","Warhammer","WHM-13JC Zeta",80,"",["old-1004"],1],
   ["solaris7-file-warhorse6517","Warhorse","WRH-2A",80,"",[],1],
-  ["solaris7-file-puma4062","WarHound","Prime",35,"",["old-1591"],1],
   ["solaris7-article-wasp-lam-wsp-10","Wasp LAM","WSP-10",20,"Nova Captain Daniel",[],1],
   ["solaris7-bay-wildcat-omnimech-a","Wildcat","A",60,"Snowjeepney",[],1],
   ["solaris7-bay-wildcat-omnimech-b","Wildcat","B",60,"Snowjeepney",[],1],
@@ -686,7 +684,6 @@ export const SOLARIS7_OMNIS: readonly Solaris7OmniRow[] = [
   ["solaris7-fighter-65-omni","F-15TAR",["solaris7-fighter-65-f-15tar-alpha","solaris7-fighter-65-f-15tar-beta"]],
   ["solaris7-fighter-697-omni","DFC-PP",["solaris7-fighter-697-dfc-pp-atmosphere","solaris7-fighter-697-dfc-pp-space"]],
   ["solaris7-file-neowolf-omni","NWO",["solaris7-file-neowolf-prime","solaris7-file-neowolf-a","solaris7-file-neowolf-b","solaris7-file-neowolf-c","solaris7-file-neowolf-d"]],
-  ["solaris7-file-puma4062-omni","",["solaris7-file-puma4062"]],
   ["solaris7-vehicle-2193-omni","",["solaris7-vehicle-2193-pegasus","solaris7-vehicle-2193-regulator","solaris7-vehicle-2193-saladin","solaris7-vehicle-2193-saracen","solaris7-vehicle-2193-scimitar"]],
   ["solaris7-vehicle-2236-omni","",["solaris7-vehicle-2236-prime","solaris7-vehicle-2236-a","solaris7-vehicle-2236-a2","solaris7-vehicle-2236-a3","solaris7-vehicle-2236-b","solaris7-vehicle-2236-b2","solaris7-vehicle-2236-b3","solaris7-vehicle-2236-c","solaris7-vehicle-2236-c2","solaris7-vehicle-2236-c3","solaris7-vehicle-2236-d","solaris7-vehicle-2236-d2","solaris7-vehicle-2236-d3","solaris7-vehicle-2236-prime-2"]],
 ];

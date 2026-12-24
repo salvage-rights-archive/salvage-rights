@@ -1405,6 +1405,7 @@ export const SOLARIS7_POSTED: readonly Solaris7PostedRow[] = [
   [["solaris7-eo-warhammer-iic-eo-1","Warhammer IIC","EO-1",80,"Cain",[],1],"bm",102731],
   [["solaris7-3420","Warhammer IID","WHM-9C",65,"ketsuen ryu",["new-28"],1],"bm",102691],
   [["solaris7-8674","Warhammer-HammerStroke","WHM-HS",70,"StarColonel",["new-1644"],1],"bm",103864],
+  [["solaris7-file-puma4062-omni","WarHound","",35,"",["old-1591"],1],"bm",104180,["solaris7-file-puma4062"]],
   [["solaris7-bay-warhound-omni","Warhound","Omni",40,"Snowjeepney",[],1],"bm",103116,["solaris7-bay-warhound-prime","solaris7-bay-warhound-a","solaris7-bay-warhound-b","solaris7-bay-warhound-c","solaris7-bay-warhound-d","solaris7-bay-warhound-e","solaris7-bay-warhound-f"]],
   [["solaris7-8084","Warhound","CM5-O",55,"Toodles",["new-1610"],1],"bm",103865],
   [["solaris7-6508","Warhound","WAR-8D",100,"Gauntlet",["new-1484"],1],"bm",103866],

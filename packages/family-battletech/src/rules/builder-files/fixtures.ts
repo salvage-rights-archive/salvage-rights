@@ -134,6 +134,31 @@ ${items}
 </${root}>`) as Uint8Array<ArrayBuffer>;
 }
 
+/** A made-up tank as RemLab's vehicle template writes it, with the mark it never fills in. */
+export function remlabVehicle(o: { motive?: string; tech?: string; tons?: number; engine?: string; sinks?: number; armor?: string; turretArmor?: number; front?: string; top?: string; rear?: string; cargo?: number; aim?: string; overview?: string; items?: [name: string, at: string][] } = {}): Uint8Array<ArrayBuffer> {
+  const tag = (name: string, value: string | number) => `<${name}>${String(value)}</${name}>`;
+  const gear = (name: string, value?: string) => tag(name, value === undefined ? "" : `${value} <br />\n`);
+  const items = (o.items ?? [["AC/5", "Turret"], ["Medium Laser", "Front"], ["Ammo (AC/5) 20", "Body"]]).map(([name, at], i) => `<item><id>${String(i)}</id><type>${name}</type><loc>${at}</loc><crits>1</crits></item>`).join("");
+  return new TextEncoder().encode(`<?xml version="1.0" encoding="iso-8859-1"?>
+<vehicle>
+	<generator>
+		<program>REMLAB 2.9.12 BETA</program>
+		<url>http://remlab.sourceforge.net/</url>
+		<date>Mar 3, 2010</date>
+	</generator>
+	<chassis><type>Test Crawler TC-1</type>${tag("technology", o.tech ?? "Inner Sphere")}<rules>2</rules><edition>5</edition><era>3058</era>${tag("class", o.motive ?? "Tracked")}${tag("tonnage", o.tons ?? 40)}<cost>1</cost><bv>1</bv></chassis>
+	<engine>${tag("type", o.engine ?? "Fusion")}<cruise>4</cruise><advanced>{ADVANCED_MP}</advanced></engine>
+	<heatsinks>${tag("quantity", o.sinks ?? 10)}</heatsinks>
+	<internal>${tag("targerting", o.aim ?? "Standard")}${tag("cargo", (o.cargo ?? 0).toFixed(1))}<crew>3</crew></internal>
+	<special>${gear("front", o.front)}${gear("top", o.top)}${gear("rear", o.rear)}<sides></sides></special>
+	<armor>${tag("type", o.armor ?? "Standard")}<fr>26</fr><ls>18</ls><rs>18</rs><rr>14</rr>${tag("tu", o.turretArmor ?? 20)}</armor>
+	<armament>
+${items}
+	</armament>
+	<history>${tag("overview", o.overview ?? "")}<capabilities></capabilities><deployment></deployment><varients></varients><battle></battle><warriors></warriors></history>
+</vehicle>`) as Uint8Array<ArrayBuffer>;
+}
+
 export interface HmpOptions {
   /** A file of the first Heavy Metal, which has a shorter header and other numbers for ammunition. */
   old?: boolean;

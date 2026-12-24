@@ -7,7 +7,7 @@ import { LIMBS_AND_SIDES, packer } from "./pack";
 import type { BuilderMech, Tech } from "./mech";
 import { child, childrenOf, numberOf, ours, parseXml, rowFinder, slotCounter, words } from "./skunkworks";
 
-const FILE = /^\s*(?:<\?xml[^>]*>\s*)?<(mech|vehicle|aerotech|protomech|structure)>\s*<generator>\s*<program>\s*REMLAB/i;
+const FILE = /^\s*(?:<\?xml[^>]*>\s*)?<(mech|vehicle|fighter|protomech|structure)>\s*<generator>\s*<program>\s*REMLAB/i;
 /** What a RemLab file holds, by its first words; undefined for any other file. */
 export const remlabKind = (head: string): string | undefined => FILE.exec(head)?.[1]?.toLowerCase();
 
@@ -70,7 +70,7 @@ export function remlabItem(name: string, tech: Tech): string[][] {
 const ENGINES: Record<string, string> = { "Fusion XL": "XL", "Fusion XXL": "XXL", Light: "Light", Compact: "Compact", ICE: "ICE", "Fuel Cell": "Fuel Cell", Fission: "Fission" };
 const GYROS: Record<string, string> = { Compact: "Compact", "Heavy-duty": "Heavy Duty", "Extra-Light": "XL" };
 /** Its armors, with the slots each takes: the Inner Sphere's, then the Clans'. */
-const ARMORS: Record<string, [name: string, innerSphere: number, clan: number]> = {
+export const REMLAB_ARMORS: Record<string, [name: string, innerSphere: number, clan: number]> = {
   "Ferro-Fiberous": ["Ferro-Fibrous", 14, 7],
   Hardened: ["Hardened", 0, 0],
   "Laser-Reflective": ["Reflective", 10, 5],
@@ -90,10 +90,22 @@ export function remlabName(text: string): { chassis: string; model: string } {
   return first && /\d/.test(first[1] ?? "") ? { chassis: first[2] ?? name, model: first[1] ?? "" } : { chassis: name, model: "" };
 }
 
+/** The file's own element. The page's own words for signs, which XML does not know, and its line breaks inside the write-up are put right first. */
+export const remlabXml = (text: string, tag: string): Element => parseXml(text.replace(/&sup3;/g, "3").replace(/&(?!(?:amp|lt|gt|quot|apos|#\d+);)/g, "&amp;").replace(/<br\s*\/?>/gi, " "), tag);
+
+/** The parts of the write-up that say something. */
+export function remlabWriteUp(root: Element): { overview: string; capabilities: string; deployment: string; variants: string; notables: string } {
+  const history = child(root, "history");
+  const said = (...names: string[]) =>
+    names
+      .map((name) => words(history, name).replace(/\s+/g, " "))
+      .filter((part) => part !== "" && !/^(?:none|-)$/i.test(part))
+      .join(" ");
+  return { overview: said("overview"), capabilities: said("capabilities"), deployment: said("deployment"), variants: said("varients"), notables: said("battle", "warriors") };
+}
+
 export function readRemlab(text: string, catalog: Catalog): BuilderMech {
-  // The page's own words for signs, which XML does not know, and its line breaks inside the write-up.
-  const sound = text.replace(/&sup3;/g, "3").replace(/&(?!(?:amp|lt|gt|quot|apos|#\d+);)/g, "&amp;").replace(/<br\s*\/?>/gi, " ");
-  const root = parseXml(sound, "mech");
+  const root = remlabXml(text, "mech");
   const [chassis, limbs, power, heat, inside, armor] = ["chassis", "limbs", "engine", "heatsinks", "internal", "armor"].map((name) => child(root, name));
   const tons = numberOf(words(chassis, "tonnage"));
   const walk = numberOf(words(power, "walking"));
@@ -104,18 +116,13 @@ export function readRemlab(text: string, catalog: Catalog): BuilderMech {
   const engine = ENGINES[words(power, "type")] ?? "Fusion";
   const gyro = GYROS[words(inside, "gyro")];
   const cockpit = words(inside, "cockpit");
-  const [armorName, ...armorSlots] = ARMORS[words(armor, "type")] ?? ["Standard", 0, 0];
+  const [armorName, ...armorSlots] = REMLAB_ARMORS[words(armor, "type")] ?? ["Standard", 0, 0];
   const structure = words(inside, "is") || "Standard";
   const points = (name: string) => numberOf(words(armor, name));
   const items = childrenOf(child(root, "armament"), "item").map((item) => ({ name: words(item, "type"), at: words(item, "loc") }));
   const sink = /^(?:(Double|Compact|Laser) )?Heat Sink$/;
   const sinkKind = (items.map((item) => sink.exec(item.name)?.[1]).find((found) => found) ?? words(heat, "type")) || "Single";
-  const history = child(root, "history");
-  const said = (...names: string[]) =>
-    names
-      .map((name) => words(history, name).replace(/\s+/g, " "))
-      .filter((part) => part !== "" && !/^(?:none|-)$/i.test(part))
-      .join(" ");
+  const { overview, ...fluff } = remlabWriteUp(root);
   const year = /^\s*(\d{4})\s*$/.exec(words(chassis, "era"))?.[1];
 
   const mech: BuilderMech = {
@@ -141,8 +148,8 @@ export function readRemlab(text: string, catalog: Catalog): BuilderMech {
     points: { HD: points("hd"), CT: points("ct"), LT: points("lt"), RT: points("rt"), LA: points("la"), RA: points("ra"), LL: points("ll"), RL: points("rl") },
     rear: { LT: points("ltr"), RT: points("rtr"), CT: points("ctr") },
     slots: emptySlots(),
-    overview: said("overview"),
-    fluff: { capabilities: said("capabilities"), deployment: said("deployment"), variants: said("varients"), notables: said("battle", "warriors") },
+    overview,
+    fluff,
     notes: [],
   };
   const { put, place, spread } = packer(mech, "file");
