@@ -36,7 +36,7 @@ export interface UnitChoice extends UnitKind {
   /** The weapons its record carries, with the range bands of the equipment table. */
   weapons?: BoardWeapon[];
   /** What a 'Mech's record gives the board: Jumping MP, heat sinks, whether it may flip its arms, armor and structure by location, critical slots. */
-  mech?: Pick<BoardUnit, "jump" | "sinks" | "canFlip" | "locations" | "slots" | "powerPack" | "heavyFrame" | "extTurret">;
+  mech?: Pick<BoardUnit, "jump" | "sinks" | "canFlip" | "locations" | "slots" | "powerPack" | "heavyFrame" | "hotEngine" | "improvedJets" | "extTurret">;
   /** What a vehicle's or platoon's record gives the board: armor and structure by location, motive and crew state, troopers. */
   extra?: Pick<BoardUnit, "vehicle" | "locations" | "troopers">;
   /** A unit a scenario holds off the board: it brings its pilot, damage and side with it. */
@@ -134,6 +134,8 @@ function mechFromRecord(record: MechRecord, catalog: Catalog | null): { weapons:
       ...(Object.hasOwn(NARROW_HULLS, record.configuration) ? { hull: record.configuration as NarrowHullId } : {}),
       ...(hasPowerPacks(record) ? { powerPack: true } : {}),
       ...(heavierStructureOf(record) > 0 ? { heavyFrame: true } : {}),
+      ...(/xxl/.test(record.chassis.engine.type) ? { hotEngine: true } : {}),
+      ...(record.mounts.some((mount) => /^improved-jump-jet-(is|clan)$/.test(mount.equipmentId ?? "")) ? { improvedJets: true } : {}),
       ...(extTurret === undefined ? {} : { extTurret }),
       ...(locations === undefined ? {} : { locations }),
       ...(slots === undefined ? {} : { slots }),

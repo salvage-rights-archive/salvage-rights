@@ -286,18 +286,25 @@ export function payTurn(units: readonly BoardUnit[], unit: BoardUnit): BoardUnit
   return units.map((held) => (held.column === unit.column && held.row === unit.row ? { ...held, spent: held.spent + 1 } : held));
 }
 
-/** The heat a 'Mech builds by moving this turn (Heat Point Table, p. 159): walking 1, running 2, jumping 1 a hex, at least 3. */
+/**
+ * The heat a 'Mech builds by moving this turn (Heat Point Table, p. 159): walking 1, running 2, jumping 1 a hex, at least 3.
+ * Improved jump jets halve a jump's heat, rounded up, still at least 3. An XXL engine makes 2 standing still, 4 walking, 6
+ * running and 2 a hex jumped, at least 6; it and improved jump jets cancel each other out (TO:AUE, XXL Fusion Engine).
+ */
 export function moveHeat(unit: BoardUnit): number {
   if (!mechRules(unit)) return 0;
+  const hot = unit.hotEngine === true;
+  const improved = unit.improvedJets === true;
+  const hexes = unit.hexes ?? 0;
   switch (moveMode(unit)) {
     case "walked":
-      return 1;
+      return hot ? 4 : 1;
     case "ran":
-      return 2;
+      return hot ? 6 : 2;
     case "jumped":
-      return Math.max(3, unit.hexes ?? 0);
+      return hot && !improved ? Math.max(6, 2 * hexes) : Math.max(3, improved && !hot ? Math.ceil(hexes / 2) : hexes);
     default:
-      return 0;
+      return hot ? 2 : 0;
   }
 }
 

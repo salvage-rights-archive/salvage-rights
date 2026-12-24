@@ -3,6 +3,7 @@ import { magazineListFor } from "../data/battletechnology-designs";
 import { LEGACY_EDITIONS } from "../data/editions";
 import { rulesetOf } from "../data/rulesets";
 import { loadCatalog, type Catalog } from "../rules/catalog";
+import type { MechRecord } from "../rules/mech";
 import { magazineBuilder, readyMadeBuilder, type ReadyMadeUnit } from "../rules/ready-made";
 import { SCENARIOS } from "../scenarios/library";
 import { catalogFigures, loadScenario } from "../scenarios/loader";
@@ -10,6 +11,8 @@ import { weaponTable } from "../table/weapon-table";
 import { infantryChoices, mechChoices, unitFromChoice, vehicleChoices, type UnitChoice } from "../ui/maps/unitChoices";
 import { checkUnit } from "./board-check";
 import { testMech, withHits } from "./test-mech";
+import { emptyMap } from "./format";
+import { readBoard } from "./units";
 import type { BoardUnit } from "./units";
 
 let catalog: Catalog;
@@ -56,6 +59,21 @@ describe("a unit as the page builds it", () => {
     expect(checkUnit(tank, weapons)).toBeNull();
     expect(foot.troopers).toBeDefined();
     expect(checkUnit(foot, weapons)).toBeNull();
+  });
+
+  it("carries an XXL engine and improved jump jets from the record, for their heat, and a saved board keeps them", () => {
+    const build = readyMadeBuilder("third-edition");
+    const id = (rulesetOf("third-edition").rules?.readyMade ?? [])[0]?.id ?? "";
+    const plain = build?.(id, catalog) as MechRecord;
+    const hot: MechRecord = {
+      ...plain,
+      chassis: { ...plain.chassis, engine: { ...plain.chassis.engine, type: "xxl" } },
+      mounts: [...plain.mounts, { id: "jet", equipmentId: "improved-jump-jet-is", name: "Improved Jump Jet", techBase: "inner-sphere", location: "LT", slot: 11 }],
+    };
+    expect([mech.hotEngine, mech.improvedJets]).toEqual([undefined, undefined]);
+    const unit = placed(choicesOf(id, hot)[0]);
+    expect(unit).toMatchObject({ hotEngine: true, improvedJets: true });
+    expect(readBoard(emptyMap("Test ground", 4, 4), { units: [unit] }).units[0]).toMatchObject({ hotEngine: true, improvedJets: true });
   });
 
   it("passes for every ready-made design of every edition", () => {

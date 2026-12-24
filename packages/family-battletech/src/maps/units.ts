@@ -102,6 +102,10 @@ export interface BoardUnit {
   powerPack?: boolean;
   /** True when the 'Mech has a fan-made Heavier Internal Structure (data/heavier-structure.ts): +1 to its Piloting Skill Rolls. */
   heavyFrame?: boolean;
+  /** True when the 'Mech has an XXL engine, which makes more heat (TO:AUE, XXL Fusion Engine). */
+  hotEngine?: boolean;
+  /** True when its jump jets are improved ones, which make half the heat. */
+  improvedJets?: boolean;
   /** The hexes the unit has moved this turn, for the target movement modifier (p. 107). */
   hexes?: number;
   /** The heat built up this turn by moving and firing, added to `heat` in the End Phase (pp. 158-159). */
@@ -511,6 +515,8 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (jump !== undefined && jump > 0) unit.jump = jump;
   if (value.powerPack === true && unit.role === "mech") unit.powerPack = true;
   if (value.heavyFrame === true && unit.role === "mech") unit.heavyFrame = true;
+  if (value.hotEngine === true && unit.role === "mech") unit.hotEngine = true;
+  if (value.improvedJets === true && unit.role === "mech") unit.improvedJets = true;
   const ext = value.extTurret;
   if (unit.role === "mech" && isObject(ext) && typeof ext.location === "string" && typeof ext.mount === "string" && Array.isArray(ext.weapons)) {
     unit.extTurret = { location: ext.location, mount: ext.mount, weapons: ext.weapons.filter((w): w is string => typeof w === "string") };

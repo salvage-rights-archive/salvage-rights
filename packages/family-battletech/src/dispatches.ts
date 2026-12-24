@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "patched",
+    title: "Map board: heat of XXL engines and improved jump jets",
+    text: "The map board gave every 'Mech the same heat for moving. A 'Mech with an XXL engine now builds 2 heat standing still, 4 walking, 6 running and 2 for every hex it jumps, at least 6. Improved jump jets halve the heat of a jump, still at least 3. With both, a jump makes the ordinary heat. 'Mechs already on a saved board keep the old heat: take them off and place them again.",
+  },
+  {
+    date: "2026-12-23",
     kind: "added",
     title: "The ComStar blog: 45 scenarios and a page of house rules",
     text: "Stuart Marsh's ComStar blog is still online and full of battles. Its tracks for a Chaos Campaign are now set up in our words, from a skirmish to a city that has to hold against five waves. With them come High Noon at HighWater, three missions for new players that begin with a train robbery; HPG Havoc, where up to eight players want one professor; and the Urbie Derby. There are linked campaigns too, from a hunt for a scientist on Fronc to the fall of New Earth, and cadets holding their academy on Coventry. The house rules cover infantry squads, morale, the battle value of armed buildings and a random mercenary company.",

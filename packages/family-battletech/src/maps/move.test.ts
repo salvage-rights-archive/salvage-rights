@@ -209,6 +209,18 @@ describe("moving a unit", () => {
     expect(moveHeat(unit({ role: "vehicle", spent: 3 }))).toBe(0);
   });
 
+  it("builds more heat with an XXL engine and less with improved jump jets; together the two cancel out (TO:AUE, Total Warfare)", () => {
+    const jumped = (hexes: number, patch: Partial<BoardUnit>) => moveHeat(unit({ jump: 8, spent: hexes, hexes, jumped: true, ...patch }));
+    const hot = { hotEngine: true };
+    expect([moveHeat(unit(hot)), moveHeat(unit({ ...hot, spent: 3 })), moveHeat(unit({ ...hot, spent: 7 }))]).toEqual([2, 4, 6]);
+    expect([jumped(2, hot), jumped(5, hot)]).toEqual([6, 10]);
+    const improved = { improvedJets: true };
+    expect([jumped(2, improved), jumped(7, improved), jumped(8, improved)]).toEqual([3, 4, 4]);
+    expect([jumped(2, { ...hot, ...improved }), jumped(5, { ...hot, ...improved })]).toEqual([3, 5]);
+    expect(moveHeat(unit({ ...improved, spent: 7 }))).toBe(2);
+    expect(heatAfter(unit({ ...hot, spent: 7, heat: 10, sinks: 10, shutdown: true }))).toBe(0);
+  });
+
   it("ends one side's turn: its heat less its sinks, its torso forward; the other side moves and fires afresh", () => {
     const ending = unit({ spent: 7, heat: 4, heatBuilt: 10, sinks: 10, twist: 1, armsFlipped: true, hexes: 3 });
     const starting = unit({ id: "m2", side: 1, column: 3, row: 3, spent: 4, hexes: 2, jumped: true, fired: true });
