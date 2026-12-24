@@ -114,6 +114,12 @@ describe("Heavy Metal Aero's files", () => {
     expect(opened({ omni: true, weapons: [] }).record.mounts).toEqual([]);
   });
 
+  it("knows the library's items by name and weight, and takes a weapon with a capacitor for both", () => {
+    const { record, said } = opened({ weapons: [[1, 0x213, 1], [1, 0x214, 1], [1, 0x215, 1]], custom: [["PPC + Capacitor", 8], ["Heavy PPC", 10], ["Heavy PPC", 6]] });
+    expect(record.mounts.map((m) => m.equipmentId)).toEqual(["ppc-is", "ppc-capacitor-is", "heavy-ppc-is", null]);
+    expect(said).toContain("Heavy PPC is an item its designer made up, of 6 tons");
+  });
+
   it("reports what it does not know instead of guessing", () => {
     const { record, said } = opened({ weapons: [[1, 285, 1], [2, 0x213, 1]], custom: [["Test Gadget", 2]], armor: 9, engine: 7, towing: true, bombs: 1, vstol: true });
     expect(record.mounts.map((m) => [m.name, m.equipmentId])).toEqual([["Unknown item 285", null], ["Test Gadget", null], ["Test Gadget", null]]);
@@ -149,7 +155,7 @@ describe("The other Heavy Metal files with no 'Mech in them", () => {
   it("says what each one is", () => {
     const bytes = (text: string) => Uint8Array.from(text, (c) => c.charCodeAt(0));
     expect(message(hmaFile())).toContain("It holds an aerospace unit, not a 'Mech");
-    expect(message(bytes("HMBAV1.00\x01\x00"))).toContain("Heavy Metal Battle Armor file (.hmb). We have seen only one");
+    expect(message(bytes("HMBAV1.00\x01\x00"))).toContain("Heavy Metal Battle Armor file (.hmb). It holds a battle suit");
     // A ProtoMech's file has the first words of a vehicle's, then its tons and the length of its name.
     const lite = bytes("V2.00\x01\x00\x05\x00\x0a\x00Test Proto\x04\x00TP-1");
     expect([builderKind(lite), message(lite)]).toEqual(["hml", expect.stringContaining("It holds a ProtoMech, not a 'Mech")]);

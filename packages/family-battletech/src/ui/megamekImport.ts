@@ -8,7 +8,7 @@ import { aeroOmniChassis, fromAeroBlk, isAeroBlk } from "../rules/aero-blk";
 import type { AeroImport } from "../rules/aero-blk";
 import { fighterAllowed } from "../rules/aero-omni";
 import type { AeroRecord } from "../rules/aero";
-import { fromAeroBuilderFile, fromProtoBuilderFile } from "../rules/builder-files";
+import { fromAeroBuilderFile, fromBaBuilderFile, fromBuildingBuilderFile, fromProtoBuilderFile } from "../rules/builder-files";
 import { fromBaBlk, isBaBlk } from "../rules/battlearmor/blk";
 import { loadCatalog } from "../rules/catalog";
 import type { Catalog } from "../rules/catalog";
@@ -37,7 +37,7 @@ import { openSvStorage } from "./support-vehicle/storage";
 
 export type BlkOpened = { ok: true; href: string; notes: string[]; listedOffer?: ListedMatch<unknown> } | { ok: false; message: string };
 
-type Read<R, D = string> = (data: D, catalog: Catalog, editionId: string, now: string, newId: () => string) => { ok: true; record: R; notes: string[] } | { ok: false; message: string };
+type Read<R, D = string> = (data: D, catalog: Catalog, editionId: string, now: string, newId: () => string) => { ok: true; record: R; notes: string[]; others?: R[] } | { ok: false; message: string };
 type Opener<D = string> = (data: D, edition: string) => Promise<BlkOpened>;
 
 const newId = () => crypto.randomUUID();
@@ -67,7 +67,12 @@ function plain<R extends { id: string; editionId: string; year?: number | null }
     const record = fitToEdition(result.record);
     const listedOffer = fixed ? family.listed?.(record, edition, catalog) : undefined;
     const placed = editionId === edition ? [] : [`${editionName(edition)} does not build ${family.what}${fixed ? " from a file" : ""}, so this one is imported under ${editionName(editionId)}.`];
-    const opened = await saved(async () => (await family.open()).save(record), family.href(record.id), [...placed, ...result.notes]);
+    const others = (result.others ?? []).map((other) => fitToEdition(other));
+    const save = async () => {
+      const store = await family.open();
+      for (const each of [record, ...others]) await store.save(each);
+    };
+    const opened = await saved(save, family.href(record.id), [...placed, ...result.notes]);
     return opened.ok && listedOffer ? { ...opened, listedOffer } : opened;
   };
 }
@@ -91,6 +96,12 @@ export async function openAeroBuilderFile(data: Uint8Array, edition: string): Pr
 
 /** An old builder's file of a ProtoMech (.hml, or RemLab's .xml). */
 export const openProtoBuilderFile = plain({ read: fromProtoBuilderFile, unitType: "protomech", what: "ProtoMechs", open: openProtoStorage, href: protoEditorHref });
+
+/** An old builder's file of battle armor (.hmb). Every configuration it holds is saved as a suit; the first is opened. */
+export const openBaBuilderFile = plain({ read: fromBaBuilderFile, unitType: "battlearmor", what: "battle armor", listed: matchListedSuit, open: openBaStorage, href: baEditorHref });
+
+/** RemLab's file of a building (.xml). */
+export const openBuildingBuilderFile = plain({ read: fromBuildingBuilderFile, unitType: "building", what: "gun emplacements", open: openBuildingStorage, href: buildingEditorHref });
 
 /** Saves an aerospace unit read from a file; an OmniFighter's is saved as a chassis. */
 async function keepAero(result: AeroImport, edition: string, catalog: Catalog): Promise<BlkOpened> {

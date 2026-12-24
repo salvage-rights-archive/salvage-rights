@@ -2,6 +2,7 @@
 // file then carries as items added by hand. Here is each library item with the tons and slots the library gives it and the item or items of ours it stands for. A designer's own item often has a
 // name of the library's with another weight (a Heavy PPC of 6 tons), so an item counts as the library's only where its weight and slots are the library's too.
 import { HEAVY_METAL_RECORDS } from "../../data/heavy-metal-gear-rows";
+import type { Catalog, EquipmentRow } from "../catalog";
 import type { CustomItem } from "./hmv";
 import type { BuilderLocation, Tech } from "./mech";
 
@@ -202,6 +203,42 @@ const CLAN = new Map<string, LibraryItem>([
 ]);
 /** Both halves of the library, for the check against the catalog. */
 export const LIBRARY: Record<Tech, ReadonlyMap<string, LibraryItem>> = { "inner-sphere": INNER_SPHERE, clan: CLAN };
+
+/** What the aerospace program's half of the library calls otherwise, with its tons. */
+const AERO: Record<string, [tons: number, ...names: string[]]> = Object.fromEntries(
+  (
+    [
+      ["Light SCC-DS", 200, "Light SCC"],
+      ["Medium SCC-DS", 500, "Medium SCC"],
+      ["Heavy SCC-DS", 700, "Heavy SCC"],
+      ["SCL/1-DS", 140, "SCL/1"],
+      ["SCL/2-DS", 190, "SCL/2"],
+      ["SCL/3-DS", 240, "SCL/3"],
+      ["V-S Laser Medium", 4, "Variable Speed Laser, Medium"],
+      ["ER PPC + Capacitor", 8, "ER PPC", "PPC Capacitor"],
+      ["PPC + Capacitor", 8, "PPC", "PPC Capacitor"],
+      ["H PPC + Capacitor", 11, "Heavy PPC", "PPC Capacitor"],
+      ["L PPC + Capacitor", 4, "Light PPC", "PPC Capacitor"],
+      ["SN PPC + Capacitor", 7, "Snub-Nose PPC", "PPC Capacitor"],
+    ] satisfies [string, number, ...string[]][]
+  ).map(([name, ...rest]) => [plain(name), rest]),
+);
+
+/** Our items for one a Heavy Metal Aero file has as its designer's own: the library's, or one of ours by its name. An aerospace item has no slots there, so its name and its tons must both be right. */
+export function fromAeroLibrary(own: { name: string; tons: number }, base: Tech, catalog: Catalog): EquipmentRow[] | undefined {
+  const close = (tons: unknown) => typeof tons === "number" && Math.abs(tons - own.tons) < 0.01;
+  const key = plain(own.name);
+  for (const tech of base === "clan" ? (["clan", "inner-sphere"] as const) : (["inner-sphere", "clan"] as const)) {
+    const [tons, ...names] = AERO[key] ?? [];
+    const item = LIBRARY[tech].get(key);
+    const called = close(tons) ? names : item && !item.anyWeight && close(item.tons) ? item.parts.map(([name]) => name) : undefined;
+    const rows = called?.map((name) => catalog.match(name, item?.tech ?? tech));
+    if (rows?.every((row) => row !== undefined)) return rows;
+    const row = catalog.match(own.name, tech);
+    if (row && close(row.tons)) return [row];
+  }
+  return undefined;
+}
 
 export interface LibraryMatch {
   tech: Tech;

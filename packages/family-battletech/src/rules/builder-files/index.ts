@@ -3,6 +3,8 @@
 // text of a MegaMek unit file and goes through that importer (rules/mordel-files.ts), so its equipment matching, notes and rules level are the same.
 // Heavy Metal Vehicle (.hmv), Solaris Armor Werks (.saw) and RemLab's vehicles (.xml) hold a combat vehicle, which has an entry of its own here, as have the aerospace units and ProtoMechs.
 import type { AeroImport } from "../aero-blk-read";
+import type { BaImport } from "../battlearmor/blk";
+import type { BuildingImport } from "../building/blk";
 import type { Catalog } from "../catalog";
 import { weights } from "../mech";
 import type { MechRecord } from "../mech";
@@ -13,6 +15,7 @@ import { bmiLoadouts, readBmi } from "./bmi";
 import { readDbm } from "./dbm";
 import { isOldHmp, readHmp } from "./hmp";
 import { fromHmaFile } from "./hma";
+import { fromHmbFile } from "./hmb";
 import { fromHmlFile } from "./hml";
 import { isHst } from "./hst";
 import { fromHmv, readHmv } from "./hmv";
@@ -24,21 +27,23 @@ import { fromSaw } from "./saw";
 import type { SawImport } from "./saw";
 import { readRemlab, remlabKind } from "./remlab";
 import { fromRemlabAero } from "./remlab-aero";
+import { fromRemlabBuilding } from "./remlab-building";
 import { fromRemlabProto } from "./remlab-proto";
 import { fromRemlabVehicle } from "./remlab-vehicle";
 import { readSsw, sswLoadouts } from "./ssw";
 import { readSheet, sheetLayouts, sheetText, sheetsIn } from "./text-sheet";
 
-export type BuilderKind = "hmp" | "dbm" | "hst" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-vehicle" | "remlab-aero" | "remlab-proto" | "remlab-other" | "saw" | "hmv" | "hma" | "hmb" | "hml" | "sheet";
+export type BuilderKind = "hmp" | "dbm" | "hst" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-vehicle" | "remlab-aero" | "remlab-proto" | "remlab-building" | "saw" | "hmv" | "hma" | "hmb" | "hml" | "sheet";
 /** For the file picker. */
 export const AERO_BUILDER_EXTENSIONS = [".hma", ".xml"];
 export const PROTO_BUILDER_EXTENSIONS = [".hml", ".xml"];
+export const BA_BUILDER_EXTENSIONS = [".hmb"];
 export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".hst", ".bmi", ".bmc", ".mek", ".mep", ".ssw", ".__!", ".xml", ".mch", ".htm", ".html"];
 export const VEHICLE_BUILDER_EXTENSIONS = [".hmv", ".saw", ".xml"];
 /** Whether a builder's file holds a combat vehicle, which `fromVehicleBuilderFile` reads. */
 export const isVehicleBuilder = (kind: BuilderKind | undefined): kind is "hmv" | "saw" | "remlab-vehicle" => kind === "hmv" || kind === "saw" || kind === "remlab-vehicle";
 /** What a RemLab file holds, by its first element. */
-const REMLAB_KINDS: Record<string, BuilderKind> = { mech: "remlab", vehicle: "remlab-vehicle", fighter: "remlab-aero", protomech: "remlab-proto", structure: "remlab-other" };
+const REMLAB_KINDS: Record<string, BuilderKind> = { mech: "remlab", vehicle: "remlab-vehicle", fighter: "remlab-aero", protomech: "remlab-proto", structure: "remlab-building" };
 
 /** Heavy Metal Lite's ProtoMechs start with the same words as Heavy Metal Vehicle's files, but then have the tons (a few) and the name's length where those have the kind of motion and zeros. */
 function isLite(data: Uint8Array): boolean {
@@ -165,17 +170,31 @@ export function fromProtoBuilderFile(data: Uint8Array, catalog: Catalog, edition
   }
 }
 
+/** RemLab's file of a building as a record, unsaved. */
+export function fromBuildingBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, _now: string, newId: () => string): BuildingImport {
+  try {
+    return fromRemlabBuilding(new TextDecoder("windows-1252").decode(data), catalog, editionId, newId);
+  } catch {
+    return { ok: false, message: DAMAGED };
+  }
+}
+
+/** An old builder's file of battle armor as records, unsaved: the first configuration, and the rest in `others`. */
+export function fromBaBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string): BaImport {
+  return fromHmbFile(data, catalog, editionId, now, newId);
+}
+
 /** What the player is told of the builders' files that hold no 'Mech. The vehicles, aerospace units and ProtoMechs have their own readers above, which the imports of those kinds call. */
 const NO_MECH = {
   hst: "This is The Drawing Board's write-up of a 'Mech (.hst), without the 'Mech. Choose it together with the design's own file (.dbm). Nothing was imported.",
   saw: "This is a Solaris Armor Werks file (.saw). It holds a combat vehicle, not a 'Mech. Nothing was imported.",
   hmv: "This is a Heavy Metal Vehicle file (.hmv). It holds a combat vehicle, not a 'Mech. Nothing was imported.",
   hma: "This is a Heavy Metal Aero file (.hma). It holds an aerospace unit, not a 'Mech. Nothing was imported.",
-  hmb: "This is a Heavy Metal Battle Armor file (.hmb). We have seen only one, too few to work out how the program wrote them, so we cannot read it yet. Nothing was imported.",
+  hmb: "This is a Heavy Metal Battle Armor file (.hmb). It holds a battle suit, not a 'Mech. Nothing was imported.",
   "remlab-vehicle": "This is a RemLab file (.xml) of a combat vehicle, not a 'Mech. Nothing was imported.",
   "remlab-aero": "This is a RemLab file (.xml) of a fighter or small craft, not a 'Mech. Nothing was imported.",
   "remlab-proto": "This is a RemLab file (.xml) of a ProtoMech, not a 'Mech. Nothing was imported.",
-  "remlab-other": "This is a RemLab file of a building, which we cannot read yet. Nothing was imported.",
+  "remlab-building": "This is a RemLab file (.xml) of a building, not a 'Mech. Nothing was imported.",
   hml: "This is a Heavy Metal Lite file (.hml). It holds a ProtoMech, not a 'Mech. Nothing was imported.",
 };
 

@@ -11,6 +11,7 @@ import { ammoRowOf } from "../../data/aero-weapons";
 import type { Catalog } from "../catalog";
 import { tidy } from "../walk";
 import { HMA_CUSTOM, HMA_MISSILES, hmaItem } from "./hma-codes";
+import { describeOwn, fromAeroLibrary } from "./heavy-metal-library";
 import { Bytes } from "./mech";
 import type { Tech } from "./mech";
 
@@ -93,7 +94,7 @@ export interface HmaCraft {
   customEngine?: { name: string; tons: number };
   bombs: boolean;
   /** The items the designer made up, in the order of their numbers. */
-  custom: { name: string; tons: number }[];
+  custom: { name: string; tons: number; heat: string; damage: string; long: number }[];
   overview: string;
 }
 
@@ -219,18 +220,20 @@ export function readHma(data: Uint8Array): HmaCraft {
   const custom = many(r.u16(), () => {
     r.skip(6);
     const called = r.text();
-    r.text();
-    r.text();
+    r.text(); // its ammunition
+    const heat = r.text();
     r.skip(8);
-    r.text();
-    r.skip(18);
+    const damage = r.text();
+    r.skip(14);
+    const far = r.u16();
+    r.skip(2);
     const weight = double(r);
     r.skip(28);
     r.text();
     r.skip(2);
     r.text();
     r.skip(18);
-    return { name: called, tons: weight };
+    return { name: called, tons: weight, heat, damage, long: far };
   });
   for (let i = 0; i < 9; i += 1) r.text(); // makers and the picture's path
   if (r.at !== r.length) throw new RangeError("bytes left over");
@@ -279,19 +282,24 @@ export function hmaBlk(craft: HmaCraft, catalog: Catalog, notes: string[]): stri
 
   const linesOf = (weapon: HmaWeapon, sides: number): string[] => {
     const made = weapon.code >= HMA_CUSTOM ? craft.custom[weapon.code - HMA_CUSTOM] : undefined;
-    if (made) {
-      say(`${oneLine(made.name)} is an item its designer made up, of ${plural(made.tons, "ton")}. We do not have it, so its weight is not counted.`);
-      return Array.from({ length: weapon.count }, () => `${oneLine(made.name).replaceAll(":", " ")}${pod}`);
+    const ours = made && fromAeroLibrary(made, craft.tech, catalog);
+    if (made && !ours) {
+      say(`${oneLine(made.name)} is an item its designer made up, of ${plural(made.tons, "ton")}${describeOwn({ ...made, slots: 0 })}. We do not have it, so its weight is not counted.`);
+      // One that only shares its name with an item of ours says its weight, or the name would be read as ours.
+      const plainName = oneLine(made.name).replaceAll(":", " ");
+      const called = catalog.match(plainName, craft.tech) ? `${plainName}, ${plural(made.tons, "ton")}` : plainName;
+      return Array.from({ length: weapon.count }, () => `${called}${pod}`);
     }
     const item = hmaItem(weapon.code, craft.tech, craft.mixed);
-    const row = item && (catalog.match(item.name, item.tech) ?? catalog.match(item.name, item.tech === "clan" ? "inner-sphere" : "clan"));
-    if (!item || !row) {
+    const row = ours?.[0] ?? (item && (catalog.match(item.name, item.tech) ?? catalog.match(item.name, item.tech === "clan" ? "inner-sphere" : "clan")));
+    if (!row) {
       say(`The file holds an item we could not identify, number ${String(weapon.code)} in Heavy Metal Aero. It is listed as "Unknown item ${String(weapon.code)}"; choose the right item in the editor.`);
       return Array.from({ length: weapon.count }, () => `Unknown item ${String(weapon.code)}${pod}`);
     }
     const named = (name: string, tech: string) => `${tech === "clan" ? "CL" : "IS"} ${name}`;
     if (HMA_MISSILES[weapon.code]) return [`${named(row.name, row.techBase)}:${String(weapon.count)}${pod}`];
     const lines = Array.from({ length: weapon.count }, () => `${named(row.name, row.techBase)}${pod}`);
+    for (const part of ours?.slice(1) ?? []) lines.push(...Array.from({ length: weapon.count }, () => `${named(part.name, part.techBase)}${pod}`));
     if (ARTEMIS.some(([flag, launcher]) => (craft.artemis & flag) !== 0 && launcher.test(row.name))) lines.push(...Array.from({ length: weapon.count }, () => `${named("Artemis IV", row.techBase)}${pod}`));
     // A pair of wings shares its rounds on a fighter or small craft; a larger craft counts each side's own.
     const rounds = craft.kind < FIRST_WITH_BAYS ? weapon.rounds / sides : weapon.rounds;

@@ -101,8 +101,4 @@ describe("RemLab's vehicle files", () => {
     expect(read(remlabVehicle().slice(0, 700))).toMatchObject({ ok: false, message: expect.stringContaining("damaged") as string });
     expect(read(remlabFile())).toBeUndefined();
   });
-
-  it("know RemLab's buildings as files we cannot read yet", () => {
-    expect(builderKind(remlabFile({ root: "structure" }))).toBe("remlab-other");
-  });
 });

@@ -164,12 +164,12 @@ describe("Importing a Mordel file on the Classic home", () => {
     expect(screen.getByTestId("notes").textContent).toContain("We read this from a file of Solaris Armor Werks.");
   });
 
-  it("saves a RemLab vehicle (.xml), and says what a RemLab building is", async () => {
+  it("saves a RemLab vehicle (.xml), and offers the buildings page for a RemLab building", async () => {
     const user = userEvent.setup();
     renderClassic("?type=vehicle");
     const input = await screen.findByLabelText(/^Import a MegaMekLab or Mordel/);
     await user.upload(input, new File([remlabFile({ root: "structure" })], "Bunker.xml"));
-    expect(await screen.findByText(/This is a RemLab file of a building/)).toBeTruthy();
+    expect(await screen.findByText(/This file holds a building or gun emplacement, and this page imports combat vehicles/)).toBeTruthy();
     await user.upload(input, new File([remlabVehicle()], "Crawler.xml"));
     expect((await screen.findByTestId("where")).textContent).toMatch(/^\/battletech\/classic\/vehicle-editor\?id=/);
     expect((await (await openVehicleStorage()).list())[0]?.record).toMatchObject({ tons: 40, name: { chassis: "Test Crawler", model: "TC-1" } });

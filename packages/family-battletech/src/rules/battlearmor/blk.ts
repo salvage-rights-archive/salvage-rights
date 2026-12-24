@@ -18,7 +18,8 @@ import { own } from "../walk";
 import { newBaRecord } from "./record";
 import type { BaMount, BaRecord, BaTechBase } from "./record";
 
-export type BaImport = { ok: true; record: BaRecord; notes: string[] } | { ok: false; message: string };
+/** `others`: the other configurations of an old builder's file that holds several, each a suit of its own. */
+export type BaImport = { ok: true; record: BaRecord; notes: string[]; others?: BaRecord[] } | { ok: false; message: string };
 
 const UNIT_TYPE = /^battlearmor$/i;
 

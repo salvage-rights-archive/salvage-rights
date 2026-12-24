@@ -14,7 +14,7 @@ import { toBaBlk } from "../rules/battlearmor/blk";
 import { toBuildingBlk } from "../rules/building/blk";
 import { newEmplacement } from "../rules/building/make";
 import { newBaRecord } from "../rules/battlearmor/record";
-import { hmlFile, remlabFighter, remlabProto } from "../rules/builder-files/fixtures";
+import { hmbFile, hmlFile, remlabBuilding, remlabFighter, remlabProto } from "../rules/builder-files/fixtures";
 import { hmaFile } from "../rules/builder-files/hma-fixture";
 import { loadCatalog } from "../rules/catalog";
 import { toInfantryBlk } from "../rules/infantry/blk";
@@ -162,7 +162,15 @@ describe("Importing a MegaMekLab .blk file on the Classic home", () => {
     expect(await (await openProtoStorage()).list()).toHaveLength(1);
   });
 
-  it("saves RemLab's fighter and ProtoMech files (.xml) and opens each in its own editor", async () => {
+  it("saves every configuration of a Heavy Metal Battle Armor file (.hmb) and opens the first", async () => {
+    renderClassic("battle-armor");
+    await userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel.*\(\.hmb\)$/), new File([hmbFile()], "Suit1.hmb"));
+    expect(await screen.findByRole("heading", { level: 1, name: /Test Suit Laser/ })).toBeTruthy();
+    expect(screen.getByText(/We read this from a file of Heavy Metal Battle Armor/)).toBeTruthy();
+    expect((await (await openBaStorage()).list()).map((r) => r.record?.name.model).sort()).toEqual(["Laser", "SRM"]);
+  });
+
+  it("saves RemLab's fighter, ProtoMech and building files (.xml) and opens each in its own editor", async () => {
     renderClassic("aero");
     await userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([remlabFighter()], "Fighter.xml"));
     expect(await screen.findByRole("heading", { level: 1, name: "Test Kestrel TK-1" })).toBeTruthy();
@@ -173,6 +181,11 @@ describe("Importing a MegaMekLab .blk file on the Classic home", () => {
     await userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([remlabProto()], "Proto.xml"));
     expect(await screen.findByRole("heading", { level: 1, name: /Test Proto/ })).toBeTruthy();
     expect(await (await openProtoStorage()).list()).toHaveLength(1);
+    cleanup();
+    renderClassic("building");
+    await userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([remlabBuilding()], "Building.xml"));
+    expect(await screen.findByRole("heading", { level: 1, name: /Test Redoubt/ })).toBeTruthy();
+    expect(await (await openBuildingStorage()).list()).toHaveLength(1);
   });
 
   it("offers the aerospace page for an .hma file dropped on the 'Mech page, and says a cut one is damaged", async () => {
@@ -245,7 +258,7 @@ describe("Importing a MegaMekLab .blk file on the Classic home", () => {
   it("offers one file field for the kind on show, and says that another kind is not imported", async () => {
     renderClassic("battle-armor");
     const field = await screen.findByLabelText(/^Import a MegaMekLab or Mordel/);
-    expect(field.getAttribute("accept")).toBe(".blk,.txt,text/plain");
+    expect(field.getAttribute("accept")).toBe(".blk,.txt,text/plain,.hmb");
     expect(screen.getByText(/A file of another kind is not imported/)).toBeTruthy();
   });
 

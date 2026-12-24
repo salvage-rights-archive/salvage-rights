@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Heavy Metal Battle Armor files open",
+    text: "If you built battle armor with Heavy Metal Battle Armor, your .hmb files now come in through Import on the battle armor page. A file with several configurations gives you a suit for each. We worked the format out from 58 saved files, and all 100 suits in them come to the weight the program gave them. The program lists a hundred or so infantry weapons by number only, and we can name just one of them so far: for the others the import says so, and you choose the weapon yourself. Heavy Metal Aero files gain too: weapons from the custom library that went around for that program now come in as the real thing. RemLab's buildings (.xml) open too, on the buildings page.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "117 'Mechs from the DropShipCommand Tech Readout",
     text: "tro42.com took in designs from its readers until 2004, and its pages are still there. The 117 'Mechs of it that nobody had entered anywhere else are now under Fan units: 'Mechs of the Succession Wars such as the Nyx and the Vanguard, OmniMechs made from the Awesome, the Hunchback and the Thunderbolt, Clan machines from the 20-ton Furious Penguin to the six Gauss rifles of the Gausszilla II, and three quads. Each names its designer and links its page. Where a page had a small mistake, such as a point of armor too many or a full arm, we put it right and say so in the design's notes. Four are jokes, and those are at Unlimited: ask for the Decoy only if you like to dance.",
   },

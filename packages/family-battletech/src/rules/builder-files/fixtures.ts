@@ -171,6 +171,19 @@ ${items.map(([name, at], i) => `<item><id>${String(i)}</id><type>${name}</type><
 	</armament>
 	<history><overview>Made up for a test.</overview><capabilities></capabilities><deployment></deployment><varients></varients><battle></battle><warriors></warriors></history>`;
 
+/** A made-up building as RemLab's building template writes it: its first element holds another of the same name. */
+export function remlabBuilding(o: { kind?: string; cf?: number; hexes?: number; levels?: number; basement?: string; doors?: string; sinks?: number; armor?: number; items?: [name: string, at: string][] } = {}): Uint8Array<ArrayBuffer> {
+  const tag = (name: string, value: string | number) => `<${name}>${String(value)}</${name}>`;
+  return new TextEncoder().encode(`${remlabHead("structure")}
+	<structure><type>Test Redoubt TR-1</type><technology>Inner Sphere</technology><rules>2</rules><edition>5</edition><era>3060</era>${tag("class", o.kind ?? "Fortress")}${tag("cf", o.cf ?? 90)}<cost>1</cost><bv>1</bv></structure>
+	<features>${tag("hexes", o.hexes ?? 3)}${tag("levels", o.levels ?? 2)}${tag("basement", o.basement ?? "none")}${tag("doors", o.doors ?? "none")}<turret>Present</turret></features>
+	<heatsinks>${tag("quantity", o.sinks ?? 2)}</heatsinks>
+	<internal><crew>6</crew></internal>
+	<armor><type>Standard</type>${tag("sa", o.armor ?? 48)}</armor>
+	${remlabItems(o.items ?? [["AC/5", "Turret"], ["Medium Laser", "North"], ["Medium Laser", "East"], ["Medium Laser", "West"], ["Ammo (AC/5) 20", "North"]])}
+</structure>`) as Uint8Array<ArrayBuffer>;
+}
+
 /** A made-up fighter as RemLab's fighter template writes it; the class word of a fighter is misspelled there. */
 export function remlabFighter(o: { kind?: string; tech?: string; tons?: number; engine?: string; advanced?: string; sinks?: [string, number]; armor?: string; cargo?: number; aim?: string; bomb?: string; lifeboat?: string; passengers?: number; items?: [name: string, at: string][] } = {}): Uint8Array<ArrayBuffer> {
   const tag = (name: string, value: string | number) => `<${name}>${String(value)}</${name}>`;
@@ -450,6 +463,38 @@ export function hmlFile(o: { weapons?: [code: number, shots: number][] } = {}): 
   out.u16(3, 2, 1, 1, 7, 4, weapons.filter(([code]) => code !== 0).length);
   for (const [code, shots] of weapons) out.u16(code, 0, shots);
   for (const text of ["Fast and small.", "None", "", "", "", "", "Made up for a test."]) out.text(text);
+  return out.data;
+}
+
+/** An item of a made-up Heavy Metal Battle Armor suit: its number, place, shots and way of mounting. */
+type HmbPart = [code: number, place: number, shots: number, kind: number];
+/** A made-up battle suit as Heavy Metal Battle Armor saves it: medium, 3 jump, 9 points of standard armor, a battle claw; its configurations, each with its weight and items. */
+export function hmbFile(o: { configs?: { name: string; kg: number; items: HmbPart[]; own?: { name: string; kg: number; slots: number } }[]; armor?: [type: number, points: number]; manipulators?: [number, number]; turret?: [number, number] } = {}): Uint8Array<ArrayBuffer> {
+  const configs = o.configs ?? [
+    { name: "[Base]", kg: 800, items: [[50, 1, 0, 1]] },
+    { name: "Laser", kg: 1000, items: [[56, 1, 30, 1]] },
+    { name: "SRM", kg: 900, items: [[77, 1, 4, 1]] },
+  ];
+  const zeros = (n: number) => Array.from({ length: n }, () => 0);
+  const quad = o.turret ? 1 : 0;
+  const out = new Out().chars("HMBAV1.00").text("Test Suit").u16(1032, ...zeros(5));
+  out.u16(2, quad ? 0 : 1, 0, quad, quad ? 2 : 1, quad ? 0 : 3, configs.length > 1 ? 0 : 65535, configs.length - 1, 1);
+  for (const [i, { name, kg, items, own }] of configs.entries()) {
+    if (i > 0) out.u16(1);
+    out.text(name).u16(2, 3060, ...zeros(16)).text("IB 2 0 1").u16(kg, kg, ...zeros(4), 0, 0, ...(o.manipulators ?? (quad ? [0, 0] : [4, 0])), items.length);
+    for (const [code, place, shots, kind] of items) {
+      out.u16(code, 0).text("(Unknown)").u16(place, shots, 0, kind);
+      if (kind === 4) out.u16(177);
+    }
+    out.u16(own ? 1 : 0);
+    if (own) {
+      out.text(own.name).text("S").u16(2, 0, 0, 0, 0).text("").text("").text("0/0/0/0").u16(1, 0).text(own.name).u16(1, 2, 0, 0x4000).text("2").u16(0, 1, 2, 4, 6);
+      out.u16(own.kg, own.slots, ...zeros(7)).text("3060").u16(...zeros(8)).text(" ").text(" ");
+    }
+  }
+  const [armor, points] = o.armor ?? [0, 9];
+  out.u16(armor, 0, 0, 0, 0, 0x3f00, points, ...(o.turret ?? []));
+  for (const text of ["A suit for tests.", " ", " ", " ", " ", " ", "Made up for a test."]) out.text(text);
   return out.data;
 }
 
