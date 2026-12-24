@@ -370,6 +370,24 @@ export const COMSTAR_SCENARIOS: readonly SiteScenario[] = [
     ["5. Retreat!", "Six map sheets of city, three wide and two deep, with the Overlord, damaged as it was, in a park in the middle. Both sides have 1,000 support points for repairs. A quarter of the League comes from each corner. 400 for destroying the ship, or for getting half the Capellan force away on it."],
     ["What carries over", "Fighters won in the first battle are worth 32 points of air support each in the last, caches 250 support points each, and Long Toms fight on it."],
   ]),
+  {
+    ...post("war-of-3039", "War of 3039", "Six missions for two teams: the invasion first, then the counterattack.", "2022/05/04/war-of-3039", [
+      ["Forces", "5,000 BV a player, always four 'Mechs: at most one assault, two heavy and two light ones, none newer than 3039. No vehicles, infantry or artillery. One officer is a veteran or an elite; two or three crews are regular, and one at most is green."],
+      ["Two rounds", "In the first the Federated Commonwealth attacks, in the second the Draconis Combine. Deal the missions out at random. Damage does not carry over. Add up the points of both rounds."],
+      ["All six", `${TWO_BY_TWO} The attacker walks on from the north edge in turn 1. A game ends after 10 turns. ${CRIPPLED} Nobody else may leave, unless the mission says so. Each enemy 'Mech crippled or destroyed is worth 50.`],
+      ["Assassination", "The defender walks on from the south edge. Attacker, on the enemy's command 'Mech: 50 each for internal damage in one location, in two, in two with a torso among them, and for crippling it. The defender gets 50 for each of these four that did not happen."],
+      ["Breakthrough", "The defender starts anywhere on the two southern maps. Attacker: 50 for each 'Mech that leaves by the south edge and is not crippled. Defender: 50 for each that does not."],
+      ["Destroy", "The defender places four medium buildings of level 1, CF 50, on the southern maps, 6 hexes or more from the south edge and from each other, and starts within 6 hexes of one. 50 for each that falls, or that stands. One that falls explodes: 40, 30, 20 and 10 at 0 to 3 hexes, in groups of 5."],
+      ["Hold", "The southeastern map is a walled base, and the defender starts inside it. At the end each side gets 50 for each of its 'Mechs inside the walls that is not crippled or shut down and whose pilot is awake."],
+      ["Probe", "The defender walks on from the south edge. Attacker: 100 for each 'Mech crippled or destroyed, two at most, and after the second 50 for each of your own that leaves by the north edge. Defender: 100 if no more than one of yours is crippled, and 100 more if none is."],
+      ["Raid", "The defender places four supply caches as in Destroy and starts within 6 hexes of one. Attacker: 50 for each 'Mech that holds a crate, two at most, and 50 for each that takes one off the north edge. Defender: 50 each if the enemy holds one crate at most, holds none, or takes none off the map."],
+      ["The crates", "They are lifted, handed over, grabbed and dropped like the vault in High Noon at HighWater."],
+    ], "The blog also has rules for pilot abilities, missiles that home in on a 'Mech without ECM, and eleven prototype 'Mechs of its own, from the Javelin JVN-10F-X to the Cyclops CP-10-Z-X. It gives those away as MegaMek files, which our 'Mech import reads, so we link them and keep no copy."),
+    pages: [
+      ["War of 3039", `${BLOG}2022/05/04/war-of-3039/`],
+      ["The prototypes: sheets and MegaMek files (OneDrive)", "https://1drv.ms/u/s!Asv8Dn0xvFQPird2bHCkceoy_0rYmg?e=dVGWzg"],
+    ],
+  },
   post("aldebaran", "The Invasion of Aldebaran", "A mercenary company against a Warrior House on 19 August 3028: a tower, four generators and a command post.", "the-invasion-of-aldebarran-narrative-event", [
     ["Forces", "Redfield's Renegades attack, Warrior House Ijori defends. Each player has one lance of four 'Mechs or vehicles for each mission: 4,000 BV of light and medium units, then 5,500 up to heavy, then 7,000 of medium and up. Crews in each lance: one 2/3, one 3/4, two 4/5. Introductory technology, with one unit a lance that may have Star League technology. No special ammunition."],
     ["Rules", "Each player in turn declares and rolls the attacks of one unit, but all damage counts at the end of the phase. Floating criticals. Crippled units withdraw. The most points over three missions wins."],

@@ -7,8 +7,12 @@ export const LIVE_VEHICLES_PAGE = "https://comstar.home.blog/2022/05/30/infantry
 /** It cannot move by itself, so Alpha Strike has no complete card for it. */
 export const LIVE_TRAILER = "comstar-field-gun-trailer-ac10";
 
-/** [id, chassis, model, tons, what a player should know of our build] */
-export type LiveVehicleRow = readonly [id: string, chassis: string, model: string, tons: number, remark?: string];
+const SPW = "Schützenpanzerwagen";
+const SPW_PAGE = "https://comstar.home.blog/2023/03/01/airbase-assault/";
+const SPW_VARIANT = "The blog describes this variant in a sentence and prints no sheet for it.";
+
+/** [id, chassis, model, tons, what a player should know of our build, its page where that is not LIVE_VEHICLES_PAGE] */
+export type LiveVehicleRow = readonly [id: string, chassis: string, model: string, tons: number, remark?: string, page?: string];
 export const LIVE_VEHICLES: readonly LiveVehicleRow[] = [
   ["comstar-mic-hover-mg", "Mechanized Infantry Carrier (Hover)", "Machine Gun", 5],
   ["comstar-mic-hover-spl", "Mechanized Infantry Carrier (Hover)", "Small Pulse Laser", 5],
@@ -29,4 +33,7 @@ export const LIVE_VEHICLES: readonly LiveVehicleRow[] = [
   ["comstar-mic-wheeled-sl", "Mechanized Infantry Carrier (Wheeled)", "Small Laser, Fusion", 6, "Its sheet is headed Machine Gun, but what it carries is a small laser, so we named it for that."],
   ["comstar-mic-wheeled-spl-xl", "Mechanized Infantry Carrier (Wheeled)", "Small Pulse Laser, XL", 6],
   ["comstar-field-gun-trailer-ac10", "Field Gun Trailer", "AC/10", 16, "It has no engine. Its sheet prints a Cruising MP of 1; a trailer has 0 of its own, and moves as fast as what tows it."],
+  ["comstar-sd-kfz-12a", SPW, "SD-KFZ 12A", 50, "Its printed sheet has the machine gun in front. The page puts it in the turret, and so do we.", SPW_PAGE],
+  ["comstar-sd-kfz-12c", SPW, "SD-KFZ 12C (Command)", 50, SPW_VARIANT, SPW_PAGE],
+  ["comstar-sd-kfz-12amp", SPW, "SD-KFZ 12AMP (Amphibious)", 50, SPW_VARIANT, SPW_PAGE],
 ];

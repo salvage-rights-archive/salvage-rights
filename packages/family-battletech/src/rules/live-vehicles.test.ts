@@ -33,6 +33,9 @@ const BV: Readonly<Record<string, number>> = {
   "comstar-mic-wheeled-sl": 97,
   "comstar-mic-wheeled-spl-xl": 91,
   "comstar-field-gun-trailer-ac10": 106,
+  "comstar-sd-kfz-12a": 635,
+  "comstar-sd-kfz-12c": 635,
+  "comstar-sd-kfz-12amp": 688,
 };
 
 let catalog: Catalog;
@@ -44,13 +47,13 @@ describe("the vehicles of sites still online", () => {
   it("have a build each and a name each", async () => {
     const { vehicles } = await readDigest<LiveVehiclesDigest>(LIVE_VEHICLES_DIGEST);
     expect(Object.keys(vehicles)).toEqual(LIVE_VEHICLES.map((row) => row[0]));
-    expect(LIVE_VEHICLES.length).toBe(19);
-    expect(new Set(LIVE_VEHICLES.map(([, chassis, model]) => `${chassis} ${model}`)).size).toBe(19);
+    expect(LIVE_VEHICLES.length).toBe(22);
+    expect(new Set(LIVE_VEHICLES.map(([, chassis, model]) => `${chassis} ${model}`)).size).toBe(22);
   });
 
   it("weigh what they should, break no rule, have a card, name their page and come to their Battle Value", async () => {
     const wrong: unknown[] = [];
-    for (const [id, , , tons] of LIVE_VEHICLES) {
+    for (const [id, , , tons, , page = LIVE_VEHICLES_PAGE] of LIVE_VEHICLES) {
       const record = isFanVehicle(id) ? await fanVehicleOf(id, catalog, readDigest) : undefined;
       if (record === undefined) throw new Error(id);
       const { total } = vehicleTally(record, catalog);
@@ -58,7 +61,7 @@ describe("the vehicles of sites still online", () => {
       const { findings, unit } = convertClassicVehicle(record, catalog);
       const faults = findings.filter((finding) => BLOCKS.includes(finding.code)).map((finding) => finding.message);
       const bv = vehicleBattleValue(record, catalog).total;
-      if (total !== tons || errors.length > 0 || (faults.length === 0 && (unit.card.pv ?? 0) > 0) === (id === LIVE_TRAILER) || bv !== BV[id] || !(record.notes["notes"] ?? "").includes(LIVE_VEHICLES_PAGE)) wrong.push([id, total, errors, faults, unit.card.pv, bv, BV[id]]);
+      if (total !== tons || errors.length > 0 || (faults.length === 0 && (unit.card.pv ?? 0) > 0) === (id === LIVE_TRAILER) || bv !== BV[id] || !(record.notes["notes"] ?? "").includes(page)) wrong.push([id, total, errors, faults, unit.card.pv, bv, BV[id]]);
     }
     expect(wrong).toEqual([]);
   });

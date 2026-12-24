@@ -85,6 +85,7 @@ describe("the chassis rule", () => {
       ["Mechanized Infantry Carrier (Tracked)", "Vehicle", 7],
       ["Mechanized Infantry Carrier (VTOL)", "Vehicle", 2],
       ["Mechanized Infantry Carrier (Wheeled)", "Vehicle", 6],
+      ["Schützenpanzerwagen", "Vehicle", 3],
       ["Kitefin", "'Mech", 4],
       ["Knight", "'Mech", 4],
       ["Starhawk (Built for War)", "'Mech", 4],

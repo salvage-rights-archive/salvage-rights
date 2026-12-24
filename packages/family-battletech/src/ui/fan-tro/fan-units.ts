@@ -434,7 +434,7 @@ const liveInfantryUnits = (): FanUnit[] =>
 
 /** The vehicles of sites still online (rules/live-vehicles.ts). */
 const liveVehicleUnits = (): FanUnit[] =>
-  LIVE_VEHICLES.map(([id, chassis, model, tons]) => {
+  LIVE_VEHICLES.map(([id, chassis, model, tons, , page = LIVE_VEHICLES_PAGE]) => {
     const query = `id=${encodeURIComponent(id)}`;
     const name = `${chassis} ${model}`;
     return {
@@ -446,7 +446,7 @@ const liveVehicleUnits = (): FanUnit[] =>
       model: modelOf({ model, name }),
       maker: LIVE_VEHICLES_SITE.maker,
       about: siteHref(LIVE_VEHICLES_SITE.id),
-      origin: LIVE_VEHICLES_PAGE,
+      origin: page,
       editor: `${PAGES.vehicle.editor}?${query}`,
       sheet: `${PAGES.vehicle.sheet}?${query}`,
       ...(id === LIVE_TRAILER ? {} : { card: cardHref(id) }),

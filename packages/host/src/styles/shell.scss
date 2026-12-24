@@ -28,6 +28,7 @@ a {
 h1,
 h2,
 h3 {
+  overflow-wrap: break-word; // a unit may have a very long word in its name
   font-family: var(--sr-font-stencil);
   line-height: 1.2;
 }
