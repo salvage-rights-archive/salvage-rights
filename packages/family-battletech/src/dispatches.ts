@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Aldebaran, Betelgeuse, Eruptio and Booker",
+    text: "Four campaign books from the ComStar blog are now under Fan scenarios. Raid Aldebaran on the day of the Fourth War's first wave, follow Andurien's bad luck on Betelgeuse through nine battles, or ride out with the Republic in Operation Eruptio, nine more, with four duels along the way. The fourth, Turning Point: Booker, is a campaign for a whole planet. We tell you how each one plays, and the blog has the books, free, with the stories and the lists of forces.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Nine ships for BattleSpace, from the Gauss Bear's lost site",
     text: "The Gauss Bear also drew ships, in the layout of the 1993 BattleSpace box. All nine are now under Fan units, with their stories: the Tyr OmniFighter in its four configurations, the Hector and Matador assault DropShips, the Pachyderm JumpShip, four WarShips from the Carmine Fury to the repair ship Turkina's Nest, and the Crimson Gate station. They open under the BattleSpace edition, figures as the pages print them. The import also reads 'Mech sheets that Word saved as a web page.",
   },

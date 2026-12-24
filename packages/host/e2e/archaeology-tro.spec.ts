@@ -649,7 +649,7 @@ test("Mechworld and the ComStar prototypes: site, rules, campaigns and sheets ar
   }
 });
 
-test("Old BattleTech's 'Mechs and the ComStar blog's vehicles: site, lists, sheets and editors are clean at 320 px and on a laptop", async ({ page }, info) => {
+test("Old BattleTech's 'Mechs and the ComStar blog's vehicles: site, lists, sheets, editors and campaigns are clean at 320 px and on a laptop", async ({ page }, info) => {
   test.setTimeout(240_000);
   for (const [name, path] of [
     ["oldbattletech", `${FAN}/archaeology/site?id=oldbattletech`],
@@ -660,6 +660,8 @@ test("Old BattleTech's 'Mechs and the ComStar blog's vehicles: site, lists, shee
     ["comstar-units", `${FAN}/units?maker=${encodeURIComponent("ComStar blog")}`],
     ["carrier", `${DEV}/battletech/classic/vehicle-sheet?id=comstar-mic-tracked-flamer`],
     ["trailer-editor", `${DEV}/battletech/classic/vehicle-editor?id=comstar-field-gun-trailer-ac10`],
+    ["aldebaran", `${FAN}/scenarios/scenario?id=aldebaran`],
+    ["eruptio", `${FAN}/scenarios/scenario?id=eruptio-3`],
   ] as const) {
     for (const width of [320, 1280]) {
       await page.setViewportSize({ width, height: 800 });
