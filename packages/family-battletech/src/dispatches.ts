@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "A ride for every squad, from the ComStar blog",
+    text: "The ComStar blog's infantry rules give each squad of a mechanized platoon a small carrier with a record sheet of its own. Its 18 carriers, on tracks, wheels, an air cushion, rotors or water, are now under Fan units, with the towed AC/10 that goes with them. The blog's rules for using them are linked under Fan rules.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "MechForce UK's own 'Mechs, from Old BattleTech",
     text: "MechForce UK, the British fan club, once had 'Mechs and miniatures of its own. The German site Old BattleTech still gives them, but only as printed sheets that no program can open. 54 of them are now under Fan units, 35 of those as configurations of seven OmniMechs, such as the Hades, the Wotan and the Tree Frog. With them come twelve designs of the site's readers, among them Sven Fuhrken's Steam Hammer, a Taurian OmniMech.",
   },

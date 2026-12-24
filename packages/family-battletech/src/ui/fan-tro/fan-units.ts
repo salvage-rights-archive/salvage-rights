@@ -3,6 +3,7 @@
 import { pleiadesWiring } from "../../data/fan-tro-wiring";
 import type { Wiring } from "../../data/fan-tro-wiring";
 import { LIVE_MECHS } from "../../data/live-mechs";
+import { LIVE_TRAILER, LIVE_VEHICLES, LIVE_VEHICLES_PAGE, LIVE_VEHICLES_SITE } from "../../data/live-vehicles";
 import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_AERO } from "../../data/pleiades-aero";
@@ -391,6 +392,31 @@ const liveMechUnits = (): FanUnit[] =>
     return [baseUnit(unit, omni, twin ? model : "", PAGES.mech), unit];
   });
 
+/** The vehicles of sites still online (rules/live-vehicles.ts). */
+const liveVehicleUnits = (): FanUnit[] =>
+  LIVE_VEHICLES.map(([id, chassis, model, tons]) => {
+    const query = `id=${encodeURIComponent(id)}`;
+    const name = `${chassis} ${model}`;
+    return {
+      chassis,
+      type: "Vehicle",
+      mass: massText(tons),
+      id,
+      name,
+      model: modelOf({ model, name }),
+      maker: LIVE_VEHICLES_SITE.maker,
+      about: siteHref(LIVE_VEHICLES_SITE.id),
+      origin: LIVE_VEHICLES_PAGE,
+      editor: `${PAGES.vehicle.editor}?${query}`,
+      sheet: `${PAGES.vehicle.sheet}?${query}`,
+      ...(id === LIVE_TRAILER ? {} : { card: cardHref(id) }),
+      wiring: [
+        { game: "Classic", wired: true },
+        { game: "Alpha Strike", wired: id !== LIVE_TRAILER },
+      ],
+    };
+  });
+
 /** The designs of Built for War (rules/built-for-war.ts), each Omni with its base before its configurations. A test holds every card to be complete. */
 const BUILT_FOR_WAR_PAGES = { mech: [PAGES.mech, "'Mech"], vehicle: [PAGES.vehicle, "Vehicle"], suit: [PAGES.battlearmor, "Battle armor"] } as const;
 const builtForWarUnits = (): FanUnit[] =>
@@ -421,7 +447,7 @@ const builtForWarUnits = (): FanUnit[] =>
     return omni !== undefined && BUILT_FOR_WAR_UNITS.find((row) => row.omni === omni)?.id === id ? [baseUnit(unit, omni, "", pages), unit] : [unit];
   });
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...liveMechUnits(), ...builtForWarUnits(), ...bcg3025Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...liveMechUnits(), ...liveVehicleUnits(), ...builtForWarUnits(), ...bcg3025Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);

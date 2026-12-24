@@ -1,0 +1,32 @@
+// The vehicles that the ComStar blog gives only as printed sheets. Light index only; what each is made of is in the Dig Digests (rules/live-vehicles.ts).
+// The site is still online, so each links to its page. The blog's rules for them are linked in data/site-rules.ts. Its Heavy Tracked APC (MG) is an official design: not here.
+export const LIVE_VEHICLES_DIGEST = "site/live-vehicles";
+export const LIVE_VEHICLES_SITE = { id: "comstar_home_blog", maker: "ComStar blog" } as const;
+export const LIVE_VEHICLES_PAGE = "https://comstar.home.blog/2022/05/30/infantry-operations/";
+
+/** It cannot move by itself, so Alpha Strike has no complete card for it. */
+export const LIVE_TRAILER = "comstar-field-gun-trailer-ac10";
+
+/** [id, chassis, model, tons, what a player should know of our build] */
+export type LiveVehicleRow = readonly [id: string, chassis: string, model: string, tons: number, remark?: string];
+export const LIVE_VEHICLES: readonly LiveVehicleRow[] = [
+  ["comstar-mic-hover-mg", "Mechanized Infantry Carrier (Hover)", "Machine Gun", 5],
+  ["comstar-mic-hover-spl", "Mechanized Infantry Carrier (Hover)", "Small Pulse Laser", 5],
+  ["comstar-mic-naval-mg", "Mechanized Infantry Carrier (Naval)", "Machine Gun", 6],
+  ["comstar-mic-tracked-flamer", "Mechanized Infantry Carrier (Tracked)", "Flamer", 6, "Its sheet is headed Machine Gun, but what it carries is two flamers, so we named it for that. It lists no ammunition for them, and has no weight left for any."],
+  ["comstar-mic-tracked-mg-ff", "Mechanized Infantry Carrier (Tracked)", "Machine Gun, Ferro-Fibrous", 6, "Two of the blog's sheets have one name. This is the one with 17 points of armor."],
+  ["comstar-mic-tracked-mg", "Mechanized Infantry Carrier (Tracked)", "Machine Gun", 6],
+  ["comstar-mic-tracked-srm", "Mechanized Infantry Carrier (Tracked)", "SRM 2", 6],
+  ["comstar-mic-tracked-tank", "Mechanized Infantry Carrier (Tracked)", "Tank", 6],
+  ["comstar-mic-tracked-spl", "Mechanized Infantry Carrier (Tracked)", "Small Pulse Laser, Fusion", 6],
+  ["comstar-mic-tracked-spl-xl", "Mechanized Infantry Carrier (Tracked)", "Small Pulse Laser, XL", 6],
+  ["comstar-mic-vtol-mg", "Mechanized Infantry Carrier (VTOL)", "Machine Gun", 6],
+  ["comstar-mic-vtol-spl", "Mechanized Infantry Carrier (VTOL)", "Small Pulse Laser", 6],
+  ["comstar-mic-wheeled-flamer", "Mechanized Infantry Carrier (Wheeled)", "Flamer", 6, "Its sheet lists no ammunition for its flamers, and has no weight left for any."],
+  ["comstar-mic-wheeled-mg", "Mechanized Infantry Carrier (Wheeled)", "Machine Gun", 6],
+  ["comstar-mic-wheeled-srm", "Mechanized Infantry Carrier (Wheeled)", "SRM 2", 6],
+  ["comstar-mic-wheeled-spl", "Mechanized Infantry Carrier (Wheeled)", "Small Pulse Laser, Fusion", 6, "Its sheet is headed Small Laser, but what it carries is a small pulse laser, so we named it for that."],
+  ["comstar-mic-wheeled-sl", "Mechanized Infantry Carrier (Wheeled)", "Small Laser, Fusion", 6, "Its sheet is headed Machine Gun, but what it carries is a small laser, so we named it for that."],
+  ["comstar-mic-wheeled-spl-xl", "Mechanized Infantry Carrier (Wheeled)", "Small Pulse Laser, XL", 6],
+  ["comstar-field-gun-trailer-ac10", "Field Gun Trailer", "AC/10", 16, "It has no engine. Its sheet prints a Cruising MP of 1; a trailer has 0 of its own, and moves as fast as what tows it."],
+];
