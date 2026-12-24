@@ -392,6 +392,7 @@
 "Streak SRM 6 (I-OS)": [{"name":"Streak SRM 6 (I-OS)","short":3,"medium":6,"long":9,"damage":2,"heat":4,"type":"C, M, OS"},{"name":"Streak SRM 6 (I-OS)","short":4,"medium":8,"long":12,"damage":2,"heat":4,"type":"C, M, OS"}],
 "Streak SRM 6 (OS)": [{"name":"Streak SRM 6 (OS)","short":3,"medium":6,"long":9,"damage":2,"heat":4,"type":"C, M, OS"},{"name":"Streak SRM 6 (OS)","short":4,"medium":8,"long":12,"damage":2,"heat":4,"type":"C, M, OS"}],
 "Support PPC (Battle Armor)": [{"name":"Support PPC (Battle Armor)","short":2,"medium":5,"long":7,"damage":2}],
+"Support Weapon Mount": [{"name":"Support Weapon Mount","short":1,"medium":2,"long":3,"damage":1,"heat":0,"type":"AI, DB"}],
 "Sword of the Infidel PPC": [{"name":"Sword of the Infidel PPC","minimum":3,"short":6,"medium":12,"long":18,"damage":10,"heat":10,"type":"DE"}],
 "Sword of the Saracen ER PPC": [{"name":"Sword of the Saracen ER PPC","short":7,"medium":14,"long":23,"damage":10,"heat":15,"type":"DE"}],
 "Thermal Nuclear Fusion Cannon": [{"name":"Thermal Nuclear Fusion Cannon","short":1,"medium":18,"long":35,"damage":25,"heat":20,"type":"DE"}],

@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
     kind: "added",
+    title: "From the old Solaris7 articles: a gun mount, a space Land-Air 'Mech and the Polo",
+    text: "Three finds from the articles of the old Solaris7 site. Toby's Modular Support Weapon Mount puts an infantry support weapon on a 'Mech for half a ton; choose it in the 'Mech editor at Fan-made. ketsuen ryu's Protean is a Land-Air 'Mech that can fight in space, with its own movement, hit tables and construction rules, to play at the table. Both are under Fan rules, and each says what is ours. Taipan's Puch-Lorenz \"Polo\" machine gun is new role-playing gear, offered when you turn on fan-made gear. Its article gives no damage, so settle that with your game master.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "patched",
+    title: "More items known in .bmi, .bmc, .dbm and .hmp files",
+    text: "We tried our readers on 1,586 more 'Mech files, and every one opens. The .bmi and .bmc builder's files had items we could not name, such as the Autocannon/2, the LB 20-X, the SRM 2 and the Clan LRM 10 and 15; we now know every item in our samples. The Drawing Board's Rocket Launcher 20 and Heavy Metal Pro's Mining Drill are named too. If a design came in with an \"Unknown item\", import it again.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
     title: "Ten more Solaris7 'Mechs, the Neo Wolf OmniMech and five WarShips",
     text: "All come from the old Solaris7 armories' own design files. The 'Mechs run from the 25-ton Arbecile to the 100-ton Obliterator, and two of them, the Stormfalcon and the Yellowjacket, are Land-Air 'Mechs. The Neo Wolf has its Prime, A, B, C and D layouts; its E uses a weapon of its designer's own and is left out for now. The WarShips are the Claimh Solais, the Leyte Gulf, the Constellation, the Halifax and the Bismark II, whose pages are lost. Some of the 'Mechs weigh up to half a ton too much, and their sheets say so.",
   },

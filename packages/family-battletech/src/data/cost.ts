@@ -639,7 +639,7 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     // The gear of the old Solaris7 armories' 'Mechs (data/solaris7-mech-gear.ts). All ours: the one-shot Thunderbolt is half its launcher's price, the pod a Recon Camera's.
     cite: CLAN_ROTARY_CITE,
     checked: "text",
-    prices: { "rotary-ac-10": 400_000, "rotary-ac-20": 600_000, "thunderbolt-5-one-shot": 25_000, "recon-pod": 10_000, "torso-scabbard": 1_000 },
+    prices: { "rotary-ac-10": 400_000, "rotary-ac-20": 600_000, "thunderbolt-5-one-shot": 25_000, "recon-pod": 10_000, "torso-scabbard": 1_000, "support-weapon-mount": 5_000 },
   },
   {
     // Its page's price (data/dragons-hobbies.ts).

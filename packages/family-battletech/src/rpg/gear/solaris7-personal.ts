@@ -47,3 +47,18 @@ export const SOLARIS7_PERSONAL: readonly ItemDef[] = [
   item(2607, "WF I-HUD C-Helm", { "weight-kg": 1 }, { category: "gear", note: "An infantry combat helmet with a visor that shows all sides, sees ultraviolet and infrared, X-rays up to ten meters, finds ranges and aims a linked rifle. Its laser communicator needs line of sight, and only someone with line of sight can listen in." }),
   item(2609, "WF \"Warlord\" Command Computer", {}, { category: "gear", note: "Not carried: a net of computers, satellites, trucks and DropShips that tracks and coordinates up to 30,000 troops from orbit. The page gives no figures for it.", unprinted: ["weight-kg"] }),
 ];
+
+/** From an article, not a weapon page: Puch-Lorenz GAB-C 0102/I, by Taipan (12 November 2008). */
+export const SOLARIS7_ARTICLE_GEAR: readonly ItemDef[] = [
+  {
+    id: "s7-article-800",
+    name: "Puch-Lorenz GAB-C 0102/I \"Polo\" Machine Gun",
+    list: "equipment",
+    category: "weapon",
+    stats: { "range-m": 2200, shots: 200, "weight-kg": 12.77 },
+    fan: true,
+    unprinted: ["cost", "damage", "short", "medium", "long"],
+    note: "A 10.2 mm general-purpose machine gun of 3039 with caseless rounds in a belt that burns up, so it leaves no trace of who fired. It fires 400 to 1,750 rounds a minute. The weight is with a belt of 200. The article gives its greatest range and no damage: settle on a figure with your game master, such as your edition's own support machine gun.",
+    cite: { book: "Solaris7: Puch-Lorenz GAB-C 0102/I, by Taipan", page: "article 800" },
+  },
+];

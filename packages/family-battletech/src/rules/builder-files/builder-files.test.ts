@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import { layout, weights } from "../mech";
 import { importOmniSet } from "../mordel";
+import { BMI, HMP_PARTS } from "./codes";
+import { DBM } from "./dbm-codes";
 import { bmiFile, dbmFile, hmpFile, hstFile, mekFile, mepFile, SSW, SSW_OMNI, sswFile } from "./fixtures";
 import type { DbmOptions, HmpOptions } from "./fixtures";
 import { builderKind, fromBuilderFile } from "./index";
@@ -142,6 +144,12 @@ describe("The files of the old 'Mech builders", () => {
     expect(mepName(name, omni)).toEqual({ chassis, model });
   });
 
+  it("knows the .bmi builder's lighter weapons, The Drawing Board's Rocket Launcher 20 and Heavy Metal Pro's Mining Drill", () => {
+    const names = (codes: ReadonlyMap<number, { name: string }>, ...numbers: number[]) => numbers.map((n) => codes.get(n)?.name);
+    expect(names(BMI, 200, 204, 207, 400, 406)).toEqual(["Autocannon/2", "LB 2-X AC", "LB 20-X AC", "SRM 2", "Streak SRM 2"]);
+    expect(names(BMI, 153, 252, 351, 352, 650)).toEqual(["Small Pulse Laser", "LB 10-X AC", "LRM 10", "LRM 15", "Artemis IV"]);
+    expect([...names(DBM, 502), ...names(HMP_PARTS, 305)]).toEqual(["Rocket Launcher 20", "Mining Drill"]);
+  });
   it("reads the base and every filled configuration of a .bmi file's OmniMech", () => {
     const result = opened(bmiFile(true));
     if (!result.omni) throw new Error("no configurations");

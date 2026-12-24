@@ -224,3 +224,37 @@ engine, and DropShips.
 
 **Ours:** the Falcon IV's year (3067), its shots, both prices, and the Battle Values: a ton counts as a ton of the
 launcher's standard rounds. The app carries the rounds and does not roll them: do that at the table.
+
+## The Modular Support Weapon Mount
+
+A mount by Toby that carries an infantry support weapon on a 'Mech: a quarter of a ton of aiming gear, in one slot,
+with modules that change to suit the gun. The gun must be ballistic and weigh 250 kg at most. A ton of ammunition is
+200 shots.
+
+**Ours:** the page gives no figures for play. The mount and its gun count as half a ton together, and every gun plays
+the same: no heat, damage 1, range 1/2/3, and extra damage to conventional infantry as a machine gun. The mount costs
+5,000 C-bills and a ton of ammunition 1,000. Its Battle Value is 3, and 1 for a ton of ammunition. The year is 3067.
+
+## The Protean Space Land-Air 'Mech
+
+A Land-Air 'Mech for space as well as the ground, by ketsuen ryu (24 November 2005). The rules text in the app covers its
+movement, damage and construction. The app does not build one: play it at the table. As a fighter it is hit on these
+tables; a 2 is also a critical hit.
+
+| 2D6 | Nose | Aft | Side | Above or below |
+| --- | --- | --- | --- | --- |
+| 2 | Center torso | Center torso (rear) | Near torso | Center torso |
+| 3 | Right arm | Right arm | Far torso | Right torso |
+| 4 | Right torso | Right arm | Near arm | Right arm or leg |
+| 5 | Right torso | Right torso (rear) | Center torso | Right torso |
+| 6 | Center torso | Right leg | Near torso | Right arm or leg |
+| 7 | Center torso | Center torso (rear) | Near torso | Center torso |
+| 8 | Center torso | Left leg | Near leg | Left arm or leg |
+| 9 | Left torso | Left torso (rear) | Center torso | Left torso |
+| 10 | Left torso | Left arm | Near arm | Left arm or leg |
+| 11 | Left arm | Left arm | Far torso | Left torso |
+| 12 | Head | Head | Head | Head |
+
+**Ours:** the article breaks off at a critical hit to the fuel tank, which we treat as a fighter's fuel hit. For "arm or
+leg" we take the arm from above and the leg from below. The conversion gear takes no critical slots, since the article
+names none, and there is no penalty for its weapons on the ground, since the article gives no figure for one.

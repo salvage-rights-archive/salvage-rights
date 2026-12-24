@@ -17,13 +17,14 @@ export const CAPTAIN_RAILGUN_CITE = book("Railgun, by Captain");
 export const PENETRATOR_CITE = book("Penetrator Gauss round, by Mark Tsunami");
 export const HYPER_VELOCITY_LRM_CITE = book("Hyper-velocity LRM, by Lancehead");
 export const FALCON_CITE = book("Falcon anti-air missiles, by DeadFish");
+export const SUPPORT_MOUNT_CITE = book("Modular Support Weapon Mount, by Toby");
 /** Special munitions of this file that fit launchers of several sizes: each bin counts as the standard rounds of its launcher. */
 export const SOLARIS7_ARTICLE_MUNITIONS: readonly string[] = ["ammo-hyper-velocity-lrm"];
 
 const TEAM = "the Salvage Rights Archive Team wrote out the rules and filled the gaps";
 
 export const SOLARIS7_MECH_GEAR_CREDIT =
-  "These rules let the players' 'Mechs of the old Solaris7 armories be played as they were designed. The items are the old site's and its members' ideas: the Clan Rotary AC/10 and AC/20 stood in the site's own weapon list, Lonely Coyote put one-shot Thunderbolts on three designs, and the armory Kinnetic Impact Weapons Industries sold the Recon Pod. The Rail Gun and the Anti-Air LRM are from the forum's book of contest designs, Technical Readout: Nuts & Bolts. Captain posted the Inner Sphere Heavy Laser and the Railgun on the forum. Mark Tsunami, Lancehead and DeadFish described the Penetrator round, the hyper-velocity LRM and the Falcon missiles in articles on the site. The wording and everything marked \"Our part\" are ours.";
+  "These rules let the players' 'Mechs of the old Solaris7 armories be played as they were designed. The items are the old site's and its members' ideas: the Clan Rotary AC/10 and AC/20 stood in the site's own weapon list, Lonely Coyote put one-shot Thunderbolts on three designs, and the armory Kinnetic Impact Weapons Industries sold the Recon Pod. The Rail Gun and the Anti-Air LRM are from the forum's book of contest designs, Technical Readout: Nuts & Bolts. Captain posted the Inner Sphere Heavy Laser and the Railgun on the forum. Mark Tsunami, Lancehead and DeadFish described the Penetrator round, the hyper-velocity LRM and the Falcon missiles in articles on the site, and Toby the Modular Support Weapon Mount. The Protean is ketsuen ryu's. The wording and everything marked \"Our part\" are ours.";
 
 export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
   {
@@ -134,6 +135,30 @@ export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
     text: "A round for any Thunderbolt 5 launcher, 12 shots to a ton, against aircraft up to 5,000 feet high. Roll percentage dice to hit: 60%, and 0.3% more for each ton of the target. The launcher's targeting computer, Artemis IV and active probe add 10% each; ECM on the target cancels all three and takes 10% off. Stealth armor on the target takes 10% off. An active probe on the target adds 10% and cancels its own ECM and stealth armor, but the launcher's bonuses stay lost to ECM. Then roll to destroy the engines: 80% less 0.5% for each ton, and 10% more for each earlier missile that failed. For an XL engine that is 0.25% and 20%, for a light one 0.35% and 15%; a turbine starts from 100%. If it fails, every side but the nose takes 1 point and the aircraft loses 1 from its speed. It does nothing to a DropShip's engines.",
     ours: "The rule is DeadFish's, in our words. The year 3080 is the article's. The shots are the Thunderbolt 5's, and so is the Battle Value. The price, 75,000 C-bills a ton, is ours.",
   },
+  {
+    letter: "",
+    title: "Modular Support Weapon Mount",
+    text: "A quarter of a ton of aiming gear in 1 slot, with modules that change to suit the gun. It holds one ballistic infantry support weapon of up to 250 kg: a support machine gun, a grenade launcher, a recoilless rifle, a sniper rifle. A ton of ammunition is 200 shots.",
+    ours: "The weight, the slot, the 250 kg and the 200 shots are Toby's; the page gives no figures for play. Mount and gun count as half a ton together, and whatever gun is in the mount plays the same: no heat, damage 1, range 1/2/3, and extra damage to conventional infantry as a machine gun. The price is a machine gun's, 5,000 C-bills, and the Battle Value is 3, with 1 for a ton of ammunition. The page would also allow the Magshot, but that has a row of its own at its own weight.",
+  },
+  {
+    letter: "",
+    title: "Protean Space Land-Air 'Mech: movement",
+    text: "A Land-Air 'Mech that can fight in space. It has two forms, 'Mech and fighter, and none between. Changing costs 2 movement points and happens at the end of the turn; it may be done every turn, but once a turn at most. In each form it moves by that form's rules. As a fighter its safe thrust is its Walking MP + 1 and its maximum thrust half as much again, rounded up. As a 'Mech it jumps its Walking MP without jump jets; without gravity it goes one hex forward at most and turns with the MP left. It burns fuel only in vacuum, and enters and leaves an atmosphere as a fighter does. When it changes and lands in one turn, its legs take the hexes it moved forward times one less than the levels it came down, in groups of 5 on the kick table. In any hex where it is level with the ground it rolls against a crash: 2 if it is changing to a 'Mech, 10 if not, with the usual changes for piloting, terrain and damage.",
+    ours: "The rule is ketsuen ryu's, in our words. The article counts a BattleTech turn as 15 seconds and lets only two weapons fire in a turn of change, but all of them in the minute turns of AeroTech; we keep that. The app does not build or move a Protean: this is for the table.",
+  },
+  {
+    letter: "",
+    title: "Protean Space Land-Air 'Mech: damage",
+    text: "Its parts are sealed one by one. A breach, or damage to the structure, puts nothing out of action: only a critical hit on the item itself does. It ignores the fighter's rule for a hit of a tenth of the armor, but every shot whose two dice show 12 to hit also makes a critical hit. As a 'Mech it uses the 'Mech's hit tables. As a fighter it has its own, by 2D6 from 2 to 12 (2 is also a critical hit). Nose: center torso, right arm, right torso, right torso, center torso, center torso, center torso, left torso, left torso, left arm, head. Aft: center rear, right arm, right arm, right rear, right leg, center rear, left leg, left rear, left arm, left arm, head. Side: that side's torso, the other torso, near arm, center torso, near torso, near torso, near leg, center torso, near arm, the other torso, head. Above or below: center torso, right torso, right arm or leg, right torso, right arm or leg, center torso, left arm or leg, left torso, left arm or leg, left torso, head.",
+    ours: "The rule is ketsuen ryu's, in our words. The article breaks off at a critical hit to the fuel tank: we treat it as a fighter's fuel hit in AeroTech 2. For \"arm or leg\" we take the arm from above and the leg from below. The article calls its weapons slightly less accurate on the ground and gives no figure, so we give no penalty.",
+  },
+  {
+    letter: "",
+    title: "Protean Space Land-Air 'Mech: construction",
+    text: "Build a 'Mech of 20 to 100 tons with any engine, structure and armor, then add conversion gear of a tenth of its tonnage. Fuel comes in cells of 1 ton and 1 slot, each a ton of AeroTech 2 fuel. It must carry a long-range or an anti-air targeting system, or a targeting computer. Torso weapons fire forward, arm weapons to the side and rear torso weapons to the rear, in both forms. Over 55 tons it pays in an atmosphere as a fighter: each turn both arms, both legs and both side torsos take 1 point of structure damage, with rolls for critical hits; 2 thrust go to staying up; and its safe thrust must be a tenth of its tonnage, or it cannot fly. The article's example is the VLF-1P Valkyrie II of 50 tons: XL 300 engine 9.5, cockpit and gyro 6, Endo Steel 2.5, conversion gear 5, fuel 4, Light Ferro-Fibrous armor 8.5, ER PPC with a capacitor 8, two Small X-Pulse Lasers 2, Targeting Computer 3, Guardian ECM 1.5. It walks 6, jumps 6 and flies at 7/11.",
+    ours: "The rule is ketsuen ryu's, in our words. The conversion gear takes no critical slots, since the article names none. The article gives the example's parts and not where they go; we added up the weights, and they come to 50 tons to the half ton.",
+  },
 ];
 
 /** The items' Battle Value and that of a ton of their ammunition, under the old system and the new alike. The rotaries' are worked back from the Battle Values printed for the designs that carry them. */
@@ -150,6 +175,7 @@ export const SOLARIS7_MECH_GEAR_BV: Readonly<Record<string, readonly [bv: number
   "anti-air-lrm-20-is": [258, 32],
   "inner-sphere-heavy-laser-is": [296],
   "captain-railgun-is": [1600, 200],
+  "support-weapon-mount-is": [3, 1],
 };
 
 const ROTARY_CREDIT = `The Clan Rotary AC/10 and AC/20 are from the old Solaris7 site's weapon list; ${TEAM}.`;
@@ -163,6 +189,19 @@ const ARTICLE_CREDIT = (item: string, by: string) => `The ${item} is by ${by}, f
 const FALCON_IV_NOTE = "Fires at aircraft and DropShips, from an Arrow IV launcher made for it. Roll percentage dice to lock on, then to destroy the engines; see the rules (fan-made).";
 
 export const SOLARIS7_MECH_GEAR: EquipmentGroup[] = [
+  {
+    defaults: { kind: "weapon", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", units: ["mech", "industrialmech"], yearsInferred: true, cite: SUPPORT_MOUNT_CITE, credit: ARTICLE_CREDIT("Modular Support Weapon Mount", "Toby") },
+    items: [
+      {
+        id: "support-weapon-mount-is", name: "Support Weapon Mount", aliases: ["Modular Support Weapon Mount"], type: "AI, DB", heat: 0, damage: "1", range: [0, 1, 2, 3], directFire: true, tons: 0.5, slots: 1, availability: [{ from: 3067 }],
+        printedNote: "Holds one ballistic infantry support weapon of up to 250 kg; the mount and its gun weigh half a ton together (fan-made).",
+      },
+    ],
+  },
+  {
+    defaults: { kind: "ammunition", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", tons: 1, slots: 1, units: ["mech", "industrialmech"], yearsInferred: true, cite: SUPPORT_MOUNT_CITE, credit: ARTICLE_CREDIT("Modular Support Weapon Mount", "Toby") },
+    items: [{ id: "ammo-support-weapon-mount-is", name: "Support Weapon Mount Ammo", shotsPerTon: 200, availability: [{ from: 3067 }], reloadCostPerTon: 1_000 }],
+  },
   {
     defaults: { kind: "weapon", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", units: ["mech", "industrialmech"], yearsInferred: true, cite: IS_HEAVY_LASER_CITE, credit: CAPTAIN_CREDIT("Inner Sphere Heavy Laser") },
     items: [

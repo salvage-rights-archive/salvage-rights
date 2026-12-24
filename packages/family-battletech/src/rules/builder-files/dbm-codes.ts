@@ -296,6 +296,7 @@ export const DBM: Codes = new Map([
     499: "Precision Autocannon Ammo",
     500: "Rocket Launcher 10",
     501: "Rocket Launcher 15",
+    502: "Rocket Launcher 20",
   }),
   ...codes("clan", {
     167: "LRM 10 Ammo",

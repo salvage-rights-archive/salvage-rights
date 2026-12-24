@@ -175,6 +175,7 @@ export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string 
   { id: "rail-gun-is", tech: "is", name: "Rail Gun" },
   { id: "inner-sphere-heavy-laser-is", tech: "is", name: "Inner Sphere Heavy Laser" },
   { id: "captain-railgun-is", tech: "is", name: "Railgun" },
+  { id: "support-weapon-mount-is", tech: "is", name: "Support Weapon Mount" },
   { id: `${HEDGEHOG_ID}-is`, tech: "is", name: "Hedgehog" },
   { id: `${HEDGEHOG_ID}-clan`, tech: "clan", name: "Hedgehog" },
   ...SOLARIS7_AS_ROW_OF,

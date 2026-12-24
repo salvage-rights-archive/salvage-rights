@@ -61,13 +61,18 @@ describe("the fan-made gear", () => {
     }
   });
   it("has each item in the players' write-up", () => {
-    expect(SOLARIS7_MECH_RULES.map((rule) => rule.title)).toEqual(["As designed", "Clan Rotary AC/10", "Clan Rotary AC/20", "Thunderbolt (OS)", "Recon Pod", "Torso Scabbard", "Rail Gun", "Anti-Air LRM", "Inner Sphere Heavy Laser", "Railgun", "Penetrator Gauss rounds", "Hyper-velocity LRMs", "Claws and combustion engines", "Narrow Hull", "Narrow Hull, second generation", "Heavier Internal Structure", "Falcon IV", "Falcon 5"]);
+    expect(SOLARIS7_MECH_RULES.map((rule) => rule.title)).toEqual(["As designed", "Clan Rotary AC/10", "Clan Rotary AC/20", "Thunderbolt (OS)", "Recon Pod", "Torso Scabbard", "Rail Gun", "Anti-Air LRM", "Inner Sphere Heavy Laser", "Railgun", "Penetrator Gauss rounds", "Hyper-velocity LRMs", "Claws and combustion engines", "Narrow Hull", "Narrow Hull, second generation", "Heavier Internal Structure", "Falcon IV", "Falcon 5", "Modular Support Weapon Mount", "Protean Space Land-Air 'Mech: movement", "Protean Space Land-Air 'Mech: damage", "Protean Space Land-Air 'Mech: construction"]);
   });
   it("has Captain's two weapons, the laser worth what the Clans' own of the same damage and range is", () => {
     const row = (id: string) => catalog.rowFor(id, "total-warfare");
     expect([row("inner-sphere-heavy-laser-is")?.damage, row("inner-sphere-heavy-laser-is")?.range]).toEqual([row("improved-heavy-laser-large-clan")?.damage, row("improved-heavy-laser-large-clan")?.range]);
     expect([row("captain-railgun-is")?.slots, row("captain-railgun-is")?.rulesLevel, row("ammo-captain-railgun-is")?.shotsPerTon]).toEqual([22, "unlimited", 2]);
     expect([SOLARIS7_MECH_GEAR_BV["inner-sphere-heavy-laser-is"], SOLARIS7_MECH_GEAR_BV["captain-railgun-is"]]).toEqual([[296], [1600, 200]]);
+  });
+  it("has Toby's mount for an infantry support weapon, a machine gun at half its damage", () => {
+    const row = (id: string) => catalog.rowFor(id, TW);
+    expect([row("support-weapon-mount-is")?.tons, row("support-weapon-mount-is")?.slots, row("support-weapon-mount-is")?.damage, row("ammo-support-weapon-mount-is")?.shotsPerTon]).toEqual([0.5, 1, "1", 200]);
+    expect(row("support-weapon-mount-is")?.range).toEqual(row("machine-gun-is")?.range);
   });
   it("has the Rail Gun and the Anti-Air LRMs of Nuts & Bolts, with the book's own Battle Values", () => {
     const row = (id: string) => catalog.rowFor(id, MR);
