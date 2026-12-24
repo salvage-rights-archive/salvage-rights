@@ -76,8 +76,8 @@ export const CASE_STEMS = ["case"];
  * "most heat-intensive manner possible" of p. 153: the page names Ultra and Streak alone. Patterns on the catalog id. */
 export const HEAT_MULTIPLIER = {
   page: 153,
-  ultra: { pattern: /^(?:hm-)?ultra-(ac|caseless-ac|gauss-cannon)-/, factor: 2 },
-  streak: { pattern: /^(?:hm-)?streak-(srm|mrm)-/, factor: 0.5 },
+  ultra: { pattern: /^(?:(?:hm-|ssw-)?ultra-(ac|caseless-ac|gauss-cannon)|ssw-atac)-/, factor: 2 },
+  streak: { pattern: /^(?:hm-|ssw-)?streak-(srm|mrm)-/, factor: 0.5 },
   rotary: { pattern: /^(?:hm-)?rotary-ac-/, factor: 6, page: 132 },
 };
 /** Stealth armor (p. 154): 10 more maximum potential heat in the heat efficiency step, and 0.2 more on the Speed Factor. */

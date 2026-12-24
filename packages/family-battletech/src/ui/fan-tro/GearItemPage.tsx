@@ -2,7 +2,7 @@
 import { DigestStatus, EntryPage } from "@salvage-rights/shared";
 import { Link, useSearchParams } from "react-router";
 import { C4_CITE } from "../../data/dark-phoenix";
-import { HEAVY_METAL_MAKER } from "../../data/heavy-metal-gear";
+import { HEAVY_METAL_MAKER, SSW_LIST_MAKER } from "../../data/heavy-metal-gear";
 import { PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
 import { siteRules } from "../../data/site-rules";
 import { GEAR_PAGE, SOLARIS7_HOME, creatorHref, ruleHref, siteHref } from "./archaeology";
@@ -88,6 +88,13 @@ export default function GearItemPage() {
           </p>
         }
       >
+        <EquipmentBody row={row} />
+      </EntryPage>
+    );
+  }
+  if (maker === SSW_LIST_MAKER) {
+    return (
+      <EntryPage back={BACK} title={row.name} by="From a list for Solaris Skunk Werks" line={line} source={<p>{row.credit}</p>}>
         <EquipmentBody row={row} />
       </EntryPage>
     );

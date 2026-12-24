@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Three more old programs open, meX among them",
+    text: "meX was a Unix program of 1995 that kept each design as a few lines of text. Its three kinds of file (.mech, .vehicle and .air) now come in through Import on the pages of their kind. We tried the reader on the 1,470 or so designs that came with the program. The files say where an item goes but not in which slot, and never whether a design is Inner Sphere or Clan, so the app picks what fits the weight and tells you. A fighter's armor was laid out by older rules, with a cockpit and a fuselage; the import notes say where those points went. The files of two smaller programs, Lance Generator (.mec) and MechSheet (.mek), open as well. The Converters page links all three.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
+    title: "65 fan weapons, and a page of every converter",
+    text: "Players of Solaris Skunk Werks passed around a spreadsheet of extra weapons to load into the program: chemical lasers, recoilless rifles, SRM 8s and 10s, Streak MRMs, a 28-ton railgun and more. All 65 that we did not have are now under Fan gear and in the equipment picker at Fan-made, and a .ssw file that uses them opens with them in place. The list says whose idea many of them were, and those names are on the items; it does not say who put the list together. If it was you, tell us. There is also a new page, Converters, linked at the import on the Classic home. It names every program whose files open here, with a link to each one that is still online, and the old programs we cannot read yet. If you have files from one of those, we would love to see them.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "44 vehicles from the DropShipCommand Tech Readout",
     text: "The vehicles of tro42.com follow its 'Mechs into Fan units: hovercraft such as the Black Asp and the Grainger, the Tiger and King Tiger tanks, five layouts of the Sabre, the Shilka with its four autocannons, a cargo hauler and a mobile headquarters. The largest are the Geryon of 150 tons and the two Hades of 200, which carry a Long Tom each. Each names its designer and links its page, and what we had to put right is in its notes. The page of every recovered site that is still online now counts what we built from it by kind: 'Mechs, vehicles, battle armor, ships and more.",
   },

@@ -98,7 +98,7 @@ describe("Importing a Mordel file on the Classic home", () => {
     renderClassic();
     await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([mekFile()], "Walker123.mek"));
     expect(await screen.findByRole("heading", { level: 1, name: "Test Walker TW-1" })).toBeTruthy();
-    expect(screen.getByText(/We read this from a file of MechWork/)).toBeTruthy();
+    expect(screen.getByText(/We read this from a file of MechWorks/)).toBeTruthy();
     expect(screen.queryByText(/on mordel\.net/)).toBeNull();
   });
 

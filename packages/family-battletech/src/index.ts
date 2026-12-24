@@ -10,6 +10,7 @@ import { RPG_EDITIONS } from "./rpg/convert";
 const classicRoutes: FamilyRoute[] = [
   { path: "home", label: "Classic BattleTech", section: "workshop", load: () => import("./ui/HomePage") },
   { path: "import", label: "Import from Mordel", section: "workshop", load: () => import("./ui/ImportPage") },
+  { path: "converters", label: "Converters", section: "workshop", load: () => import("./ui/ConvertersPage") },
   { path: "editor", label: "'Mech editor", section: "workshop", load: orServed(() => import("./ui/EditorPage")) },
   { path: "sheet", label: "Record sheet", section: "workshop", load: orServed(() => import("./ui/SheetPage")) },
   { path: "infantry-editor", label: "Infantry editor", section: "workshop", load: () => import("./ui/infantry/InfantryEditorPage") },

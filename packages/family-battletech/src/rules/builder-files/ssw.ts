@@ -187,6 +187,13 @@ export function readSsw(text: string, catalog: Catalog, which: number | "base" =
       if (found) counter.arm(found, techFor(s));
     }
   const { slotsOf } = counter;
+  /** An Improved Autocannon fires the plain one's ammunition in the program; here it has its own, so a design with no plain one of that size takes that. */
+  const aboard = [base, chosen].flatMap((from) => childrenOf(from, "equipment").map((e) => spelled(words(e, "name")).names[0] ?? ""));
+  const improved = (s: Spelled): string[] => {
+    const plain = /^(Autocannon\/(\d+)) Ammo$/.exec(s.names.at(-1) ?? "");
+    const gun = plain && !aboard.includes(plain[1] ?? "") ? aboard.find((n) => n.startsWith(`Improved AC/${plain[2] ?? ""} (`) || n === `Improved AC/${plain[2] ?? ""}`) : undefined;
+    return gun === undefined ? s.names : [`${gun} Ammo`];
+  };
   /** An OmniMech's file may name an item of the base again in a configuration, in the same slot: that is the one item. */
   const again = (name: string, loc: BuilderLocation, at: number, marks: { pod?: boolean }): boolean => {
     const cell = slots[loc][at];
@@ -238,7 +245,8 @@ export function readSsw(text: string, catalog: Catalog, which: number | "base" =
         }
         continue;
       }
-      const found = row(s.names, tech);
+      const found = row(improved(s), tech);
+      if (s.load && found) tell(mech, `The file's ${found.name} is a special load (${s.load}) that we do not have. It is read as the standard one.`);
       const amount = numberOf(words(equipment, "tons")) || undefined;
       const special = s.names[0]?.startsWith("Ammo ATM-") ? s.names[0] : undefined;
       const name = special ?? found?.name ?? s.names[0] ?? main;

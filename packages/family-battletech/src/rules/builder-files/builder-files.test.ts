@@ -26,9 +26,9 @@ describe("The files of the old 'Mech builders", () => {
   it.each([
     ["hmp", hmpFile(), "Heavy Metal Pro", " rear"],
     ["dbm", dbmFile(), "The Drawing Board", " rear"],
-    ["bmi", bmiFile(), "the .bmi/.bmc 'Mech builder", " rear"],
+    ["bmi", bmiFile(), "BattleMech Designer", " rear"],
     ["hmp", hmpFile({ old: true }), "Heavy Metal.", " rear"],
-    ["mek", mekFile(), "MechWork", ""],
+    ["mek", mekFile(), "MechWorks", ""],
     ["mep", mepFile(), "MechEngineer Professional", " rear"],
     ["ssw", sswFile(), "Solaris Skunk Werks", " rear"],
   ] as const)("reads a .%s file whole", (kind, data, tool, rear) => {

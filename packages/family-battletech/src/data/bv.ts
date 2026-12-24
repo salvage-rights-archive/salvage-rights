@@ -8,7 +8,7 @@
 // line. A catalog row with no line here has no printed BV: the rules module reports it as unvalued and does not guess.
 
 import { C4_CITE, C4_MASTER_ID, C4_SLAVE_ID } from "./dark-phoenix";
-import { HEAVY_METAL_CITE, SUPPORT_GUN, SUPPORT_GUN_SMALL_BIN } from "./heavy-metal-gear";
+import { HEAVY_METAL_CITE, SSW_LIST_CITE, SUPPORT_GUN, SUPPORT_GUN_SMALL_BIN, isSswItem } from "./heavy-metal-gear";
 import { HEAVY_METAL_INVENTIONS } from "./heavy-metal-gear-rows";
 import { ASSAULT_GAUSS_ID, CLAN_2830_BV, CLAN_2830_CITE, COMNET_ID } from "./clan-2830";
 import { HEDGEHOG_BV, HEDGEHOG_CITE, HEDGEHOG_ID } from "./dragons-hobbies";
@@ -700,10 +700,10 @@ export const WEAPON_BV: BvGroup[] = [
   { cite: COIL_CITE, checked: "text", rows: COIL_IDS.map((id) => [id, VIDEO_GAME_BV[id] ?? 0]) },
   { cite: PPC_X_CITE, checked: "text", rows: [["ppc-x-is", VIDEO_GAME_BV["ppc-x-is"] ?? 0]] },
   // What players added by hand to Heavy Metal Pro and Heavy Metal Vehicle (data/heavy-metal-gear.ts): the files' own figures.
-  {
-    cite: HEAVY_METAL_CITE,
-    checked: "text",
-    rows: HEAVY_METAL_INVENTIONS.map((one): BvRow => {
+  ...[HEAVY_METAL_CITE, SSW_LIST_CITE].map((cite) => ({
+    cite,
+    checked: "text" as const,
+    rows: HEAVY_METAL_INVENTIONS.filter((one) => isSswItem(one.id) === (cite === SSW_LIST_CITE)).map((one): BvRow => {
       const options: BvOptions = {
         ...(one.rate === undefined ? {} : { heat: one.rate as keyof typeof HEAT_MULTIPLIER }),
         ...(one.gauss ? G : {}),
@@ -713,7 +713,7 @@ export const WEAPON_BV: BvGroup[] = [
       };
       return [one.id, one.bv, one.ammoBv, options];
     }),
-  },
+  })),
   // The old Solaris7 site's Custom Weaponry (data/solaris7-weapon-figures.ts): ours, by the method in docs/solaris7-weapons-figures.md.
   {
     cite: SOLARIS7_WEAPONS_CITE,

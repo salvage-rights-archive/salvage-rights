@@ -1,8 +1,10 @@
 // GENERATED from the records of the design files by the Salvage Rights Archive Team's harvest chain: do not edit by hand. What each field means and where the figures are from is in
 // data/heavy-metal-gear.ts, which makes the catalog rows out of these.
 import type { HeavyMetalInvention } from "./heavy-metal-gear";
+import { SSW_INVENTIONS } from "./ssw-gear-rows";
 
 export const HEAVY_METAL_INVENTIONS: readonly HeavyMetalInvention[] = [
+  ...SSW_INVENTIONS,
   { id: "hm-357mm-howitzer-clan", name: "357mm Howitzer", tech: "clan", tons: 15, slots: 15, year: 3050, price: 450000, bv: 171, weapon: true, type: "DB", heat: 15, damage: "30", range: [0, 35, 35, 35], section: "ballistic", direct: true, average: 30.0, level: "unlimited", shots: 7, reload: 10000, ammoBv: 11, note: "+3 to hit. One range only: 35 hexes." },
   { id: "hm-clan-ac-10-clan", name: "Clan Autocannon/10", tech: "clan", tons: 9, slots: 3, year: 3025, price: 200000, bv: 124, weapon: true, type: "DB", heat: 3, damage: "10", range: [0, 6, 12, 18], section: "ballistic", direct: true, average: 10.0, shots: 10, reload: 6000, ammoBv: 15 },
   { id: "hm-clan-ac-2-clan", name: "Clan Autocannon/2", tech: "clan", tons: 4, slots: 1, year: 3050, price: 50000, bv: 67, weapon: true, type: "DB", heat: 1, damage: "2", range: [3, 9, 18, 32], section: "ballistic", direct: true, average: 2.0, shots: 24, reload: 5000, ammoBv: 7, note: "+1 to hit." },

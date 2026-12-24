@@ -1,4 +1,4 @@
-// The .bmi (Inner Sphere) and .bmc (Clan) builder's file: names and makers, a short header, then one block of equipment and slots; an OmniMech has eight, the
+// BattleMech Designer's file, .bmi (Inner Sphere) or .bmc (Clan): names and makers, a short header, then one block of equipment and slots; an OmniMech has eight, the
 // base and seven configurations. The header's flag bits: 1 double heat sinks, 2 endo steel, 4 XL engine, 8 OmniMech, 16 four legs, 32 ferro-fibrous, 128 Clan.
 import { BMI } from "./codes";
 import { Bytes, codedItem, emptySlots, fixed, tell } from "./mech";
@@ -95,7 +95,7 @@ export function readBmi(data: Uint8Array, which?: number | "base"): BuilderMech 
   if (r.at + 2 <= r.length) for (let left = r.u16(); left > 0 && r.at + 2 <= r.length; left -= 1) description.push(r.text());
 
   const mech: BuilderMech = {
-    tool: "the .bmi/.bmc 'Mech builder",
+    tool: "BattleMech Designer",
     chassis: name,
     model: chosen === base ? "" : String.fromCharCode(64 + block),
     tons,

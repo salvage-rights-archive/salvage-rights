@@ -72,7 +72,7 @@ describe("the items of the Heavy Metal designers", () => {
     const found = [...HEAVY_METAL_RECORDS.values()].map(([name, tech]) => [name, catalog.match(name, tech, "total-warfare")?.id] as const);
     expect(found.filter(([, id]) => id === undefined)).toEqual([]);
     const ids = new Set(found.map(([, id]) => id));
-    expect(HEAVY_METAL_INVENTIONS.filter((one) => !ids.has(one.id)).map((one) => one.id)).toEqual([]);
+    expect(HEAVY_METAL_INVENTIONS.filter((one) => one.list === undefined && !ids.has(one.id)).map((one) => one.id)).toEqual([]);
     expect(ids).toContain(SUPPORT_GUN_SMALL_BIN);
     expect(HEAVY_METAL_GEAR.flatMap((group) => group.items)).toHaveLength(HEAVY_METAL_INVENTIONS.length + HEAVY_METAL_INVENTIONS.filter((one) => one.shots !== undefined).length + 1);
   });

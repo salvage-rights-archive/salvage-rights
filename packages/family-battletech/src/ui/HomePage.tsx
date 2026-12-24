@@ -19,7 +19,7 @@ import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { mtfBlocked, toMtf } from "../rules/megamek/mtf-write";
 import { sheetsIn } from "../rules/builder-files/text-sheet";
-import { AERO_BUILDER_EXTENSIONS, BA_BUILDER_EXTENSIONS, BUILDER_EXTENSIONS, PROTO_BUILDER_EXTENSIONS, VEHICLE_BUILDER_EXTENSIONS, builderKind, fromBuilderFile, fromVehicleBuilderFile, isVehicleBuilder } from "../rules/builder-files";
+import { AERO_BUILDER_EXTENSIONS, BA_BUILDER_EXTENSIONS, BUILDER_EXTENSIONS, PROTO_BUILDER_EXTENSIONS, VEHICLE_BUILDER_EXTENSIONS, builderKind, fromBuilderFile, fromVehicleBuilderFile, isAeroBuilder, isVehicleBuilder } from "../rules/builder-files";
 import type { BuilderImport } from "../rules/builder-files";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
 import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition, importEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
@@ -786,10 +786,10 @@ function ClassicHome({ type }: { type: ClassicType }) {
     else if (/\.pdf$/i.test(chosen.name)) message = wrongFileMessage("pdf", "mtf");
     else {
       try {
-        // An old builder's file is told by its first bytes; it holds a 'Mech and goes the way of a 'Mech file, a vehicle (.hmv, .saw, a RemLab .xml) and goes the way of a vehicle file, or an aerospace unit (.hma, .xml), ProtoMech (.hml, .xml), battle suit (.hmb) or building (.xml), each with its own way.
+        // An old builder's file is told by its first bytes; it holds a 'Mech and goes the way of a 'Mech file, a vehicle (.hmv, .saw, .vehicle, a RemLab .xml) and goes the way of a vehicle file, or an aerospace unit (.hma, .air, .xml), ProtoMech (.hml, .xml), battle suit (.hmb) or building (.xml), each with its own way.
         const bytes = new Uint8Array(await chosen.arrayBuffer());
         const builder = builderKind(bytes);
-        const aeroBuilder = builder === "hma" || builder === "remlab-aero";
+        const aeroBuilder = isAeroBuilder(builder);
         const protoBuilder = builder === "hml" || builder === "remlab-proto";
         const text = builder ? "" : await chosen.text();
         const kind = isVehicleBuilder(builder) ? "blk" : builder ? "mtf" : fileKind(text, chosen.name);
@@ -1532,8 +1532,11 @@ function ClassicHome({ type }: { type: ClassicType }) {
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
             {type === "mech"
-              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm, with its .hst write-up if you choose both together), Solaris Skunk Werks (.ssw), the first Heavy Metal (.__!), MechWork (.mek), MechEngineer Professional (.mep), RemLab (.xml), .bmi or .bmc. A sheet typed as text works too (.txt, .mch or a saved web page). A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration its file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
-              : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the file of an old vehicle builder: Heavy Metal Vehicle (.hmv), Solaris Armor Werks (.saw) or RemLab (.xml)" : type === "aero" ? ", or the .hma file of the old Heavy Metal Aero builder" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : type === "battle-armor" ? ", or the .hmb file of the old Heavy Metal Battle Armor builder, whose configurations are saved as a suit each" : type === "building" ? ", or the .xml file of the old RemLab builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
+              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm, with its .hst write-up if you choose both together), Solaris Skunk Werks (.ssw), the first Heavy Metal (.__!), MechWorks (.mek), MechEngineer Professional (.mep), BattleMech Designer (.bmi, .bmc), meX (.mech), Lance Generator (.mec), MechSheet (.mek) or RemLab (.xml). A sheet typed as text works too (.txt, .mch or a saved web page). A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration its file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
+              : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the file of an old vehicle builder: Heavy Metal Vehicle (.hmv), Solaris Armor Werks (.saw), meX (.vehicle) or RemLab (.xml)" : type === "aero" ? ", or the file of an old fighter builder: Heavy Metal Aero (.hma), meX (.air) or RemLab (.xml)" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : type === "battle-armor" ? ", or the .hmb file of the old Heavy Metal Battle Armor builder, whose configurations are saved as a suit each" : type === "building" ? ", or the .xml file of the old RemLab builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
+          </p>
+          <p>
+            <Link to="/battletech/classic/converters">Every program whose files open here, and where to find it</Link>
           </p>
         </div>
         {type === "mech" && (

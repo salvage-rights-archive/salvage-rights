@@ -1,5 +1,6 @@
 // What the XML files of the old builders share, Solaris Skunk Werks' 'Mechs (.ssw), Solaris Armor Werks' vehicles (.saw) and RemLab's 'Mechs: the XML, and the programs' names for equipment and quirks as our tables spell them.
 import { QUIRKS } from "../../data/quirks";
+import { SSW_AMMUNITION, SSW_NAMES } from "../../data/ssw-gear-rows";
 import type { Catalog, EquipmentRow } from "../catalog";
 import type { MechRecord, Mount } from "../mech";
 import { megamekRow } from "../megamek/names";
@@ -72,6 +73,8 @@ export interface Spelled {
   turret: boolean;
   insulated: boolean;
   ammo: boolean;
+  /** A special load of the weapons list's, of which we have the standard one alone. */
+  load?: string;
 }
 
 /** "(R) (IS) @ MML-7 (LRM)" as our tables spell it. */
@@ -84,6 +87,11 @@ export function spelled(raw: string): Spelled {
   };
   const rear = has("R");
   const turret = has("T");
+  // A weapon of the list that players loaded into the program (data/ssw-gear-rows.ts), or its ammunition.
+  const listed = SSW_NAMES.get(name);
+  if (listed) return { names: [listed[0]], tech: listed[1], rear, turret, insulated: false, ammo: false };
+  const fed = SSW_AMMUNITION.get(name);
+  if (fed) return { names: [...fed[0]], ...(has("IS") ? { tech: "inner-sphere" as const } : has("CL") ? { tech: "clan" as const } : {}), rear, turret, insulated: false, ammo: true, ...(fed[1] ? { load: fed[1] } : {}) };
   const tech: Tech | undefined = has("IS") ? "inner-sphere" : has("CL") ? "clan" : undefined;
   const ammo = name.startsWith("@");
   const insulated = / \(Insulated\)$/.test(name);

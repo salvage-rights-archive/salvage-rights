@@ -1,4 +1,4 @@
-// MechWork's file (.mek), Keyser Software, 1994: everything at a fixed place. A slot holds the number of an item in the list that follows the slots, and the list
+// MechWorks's file (.mek), Keyser Software, 1994: everything at a fixed place. A slot holds the number of an item in the list that follows the slots, and the list
 // gives each item's kind and its location, inverted when it faces the rear. An OmniMech's file has five more blocks of slots and items after the base's: the
 // primary configuration and the alternates A to D.
 import { MEK } from "./codes";
@@ -98,7 +98,7 @@ export function readMek(data: Uint8Array, block?: number): BuilderMech {
   const quad = base[6]?.code === HIP;
 
   const mech: BuilderMech = {
-    tool: "MechWork",
+    tool: "MechWorks",
     chassis,
     model: block === undefined ? (omni ? "" : model) : block === 0 ? "Prime" : String.fromCharCode(64 + block),
     tons,

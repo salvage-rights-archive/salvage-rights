@@ -1,7 +1,7 @@
-// Reading the files of the old 'Mech builders, the ones the old Solaris7 armories offer for download: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), a builder
-// that wrote .bmi and .bmc, MechWork (.mek), MechEngineer Professional (.mep), Solaris Skunk Werks (.ssw) and RemLab (.xml). The kind is told by the file's first bytes, not by its name. A file becomes the
+// Reading the files of the old 'Mech builders, the ones the old Solaris7 armories offer for download: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), BattleMech
+// Designer (.bmi, .bmc), MechWorks (.mek), MechEngineer Professional (.mep), Solaris Skunk Werks (.ssw), RemLab (.xml), meX (.mech), Lance Generator (.mec) and MechSheet (.mek). The kind is told by the file's first bytes, not by its name. A file becomes the
 // text of a MegaMek unit file and goes through that importer (rules/mordel-files.ts), so its equipment matching, notes and rules level are the same.
-// Heavy Metal Vehicle (.hmv), Solaris Armor Werks (.saw) and RemLab's vehicles (.xml) hold a combat vehicle, which has an entry of its own here, as have the aerospace units and ProtoMechs.
+// Heavy Metal Vehicle (.hmv), Solaris Armor Werks (.saw), RemLab's vehicles (.xml) and meX's (.vehicle) hold a combat vehicle, which has an entry of its own here, as have the aerospace units and ProtoMechs.
 import type { AeroImport } from "../aero-blk-read";
 import type { BaImport } from "../battlearmor/blk";
 import type { BuildingImport } from "../building/blk";
@@ -23,6 +23,8 @@ import { builderMtf } from "./mech";
 import type { BuilderMech } from "./mech";
 import { isMek, mekLoadouts, readMek } from "./mek";
 import { isMep, readMep } from "./mep";
+import { mexKind, mexLoadouts, mexTechs, readMex } from "./mex";
+import { fromMexAero, fromMexVehicle, mexSideNote, nearest } from "./mex-craft";
 import { fromSaw } from "./saw";
 import type { SawImport } from "./saw";
 import { readRemlab, remlabKind } from "./remlab";
@@ -30,20 +32,27 @@ import { fromRemlabAero } from "./remlab-aero";
 import { fromRemlabBuilding } from "./remlab-building";
 import { fromRemlabProto } from "./remlab-proto";
 import { fromRemlabVehicle } from "./remlab-vehicle";
+import { isLance, isMechSheet, readLance, readMechSheet } from "./slot-text";
 import { readSsw, sswLoadouts } from "./ssw";
 import { readSheet, sheetLayouts, sheetText, sheetsIn } from "./text-sheet";
 
-export type BuilderKind = "hmp" | "dbm" | "hst" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-vehicle" | "remlab-aero" | "remlab-proto" | "remlab-building" | "saw" | "hmv" | "hma" | "hmb" | "hml" | "sheet";
+export type BuilderKind = "hmp" | "dbm" | "hst" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-vehicle" | "remlab-aero" | "remlab-proto" | "remlab-building" | "mex" | "mex-vehicle" | "mex-aero" | "lance" | "mechsheet" | "saw" | "hmv" | "hma" | "hmb" | "hml" | "sheet";
 /** For the file picker. */
-export const AERO_BUILDER_EXTENSIONS = [".hma", ".xml"];
+export const AERO_BUILDER_EXTENSIONS = [".hma", ".xml", ".air"];
 export const PROTO_BUILDER_EXTENSIONS = [".hml", ".xml"];
 export const BA_BUILDER_EXTENSIONS = [".hmb"];
-export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".hst", ".bmi", ".bmc", ".mek", ".mep", ".ssw", ".__!", ".xml", ".mch", ".htm", ".html"];
-export const VEHICLE_BUILDER_EXTENSIONS = [".hmv", ".saw", ".xml"];
+export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".hst", ".bmi", ".bmc", ".mek", ".mec", ".mep", ".ssw", ".__!", ".xml", ".mech", ".mch", ".htm", ".html"];
+export const VEHICLE_BUILDER_EXTENSIONS = [".hmv", ".saw", ".xml", ".vehicle"];
 /** Whether a builder's file holds a combat vehicle, which `fromVehicleBuilderFile` reads. */
-export const isVehicleBuilder = (kind: BuilderKind | undefined): kind is "hmv" | "saw" | "remlab-vehicle" => kind === "hmv" || kind === "saw" || kind === "remlab-vehicle";
+export const isVehicleBuilder = (kind: BuilderKind | undefined): kind is "hmv" | "saw" | "remlab-vehicle" | "mex-vehicle" => kind === "hmv" || kind === "saw" || kind === "remlab-vehicle" || kind === "mex-vehicle";
+/** Whether it holds an aerospace unit, which `fromAeroBuilderFile` reads. */
+export const isAeroBuilder = (kind: BuilderKind | undefined): kind is "hma" | "remlab-aero" | "mex-aero" => kind === "hma" || kind === "remlab-aero" || kind === "mex-aero";
 /** What a RemLab file holds, by its first element. */
 const REMLAB_KINDS: Record<string, BuilderKind> = { mech: "remlab", vehicle: "remlab-vehicle", fighter: "remlab-aero", protomech: "remlab-proto", structure: "remlab-building" };
+
+/** What a meX file holds. */
+const MEX_KINDS = { mech: "mex", vehicle: "mex-vehicle", aero: "mex-aero" } as const;
+const latin = (data: Uint8Array): string => new TextDecoder("windows-1252").decode(data);
 
 /** Heavy Metal Lite's ProtoMechs start with the same words as Heavy Metal Vehicle's files, but then have the tons (a few) and the name's length where those have the kind of motion and zeros. */
 function isLite(data: Uint8Array): boolean {
@@ -68,6 +77,11 @@ export function builderKind(data: Uint8Array): BuilderKind | undefined {
   if (/<combatvehicle\s/i.test(head)) return "saw";
   const remlab = remlabKind(head);
   if (remlab) return REMLAB_KINDS[remlab];
+  if (isLance(head)) return "lance";
+  if (isMechSheet(head)) return "mechsheet";
+  // meX writes its lines in any order, so the whole text tells.
+  const mex = /^[a-z][a-z_-]*=/m.test(head) ? mexKind(latin(data)) : undefined;
+  if (mex) return MEX_KINDS[mex];
   // A sheet typed as text has no first bytes of its own; it is told by its statistics, which no unit file has.
   return sheetsIn(sheetText(data)) > 0 ? "sheet" : undefined;
 }
@@ -94,6 +108,12 @@ export function readBuilder(kind: Exclude<BuilderKind, keyof typeof NO_MECH>, da
       return readSsw(new TextDecoder("utf-8").decode(data), catalog);
     case "remlab":
       return readRemlab(new TextDecoder("windows-1252").decode(data), catalog);
+    case "lance":
+      return readLance(latin(data));
+    case "mechsheet":
+      return readMechSheet(latin(data));
+    case "mex":
+      return readMex(latin(data), catalog, mexTechs(latin(data))[0] ?? "inner-sphere");
     case "sheet":
       return readSheet(sheetText(data), catalog);
   }
@@ -138,6 +158,10 @@ export function fromVehicleBuilderFile(data: Uint8Array, catalog: Catalog, editi
       if (!made.ok || !(made.record.tons > 0) || made.record.cruise > 40) return { ok: false, message: DAMAGED };
       return { ...made, notes: ["We read this from a file of RemLab. The file does not name its designer.", ...made.notes] };
     }
+    if (kind === "mex-vehicle") {
+      const made = fromMexVehicle(latin(data), catalog, editionId, now, newId);
+      return made.ok && made.record.tons > 0 && made.record.tons <= 1000 && made.record.cruise <= 40 ? made : { ok: false, message: DAMAGED };
+    }
     const file = readHmv(data);
     if (!(file.tons > 0) || file.tons > 1000 || file.cruise > 40) return { ok: false, message: DAMAGED };
     const result = fromHmv(file, catalog, editionId, now, newId);
@@ -150,9 +174,10 @@ export function fromVehicleBuilderFile(data: Uint8Array, catalog: Catalog, editi
 
 /** A builder's file of an aerospace unit as a record, unsaved, under the rules that program built by. */
 export function fromAeroBuilderFile(data: Uint8Array, catalog: Catalog, now: string, newId: () => string): AeroImport {
-  if (builderKind(data) !== "remlab-aero") return fromHmaFile(data, catalog, now, newId);
+  const kind = builderKind(data);
+  if (kind !== "remlab-aero" && kind !== "mex-aero") return fromHmaFile(data, catalog, now, newId);
   try {
-    const made = fromRemlabAero(new TextDecoder("windows-1252").decode(data), catalog, now, newId);
+    const made = (kind === "mex-aero" ? fromMexAero : fromRemlabAero)(latin(data), catalog, now, newId);
     return made.ok && made.record.tons > 0 && made.record.thrust.safe <= 40 ? made : { ok: false, message: DAMAGED };
   } catch {
     return { ok: false, message: DAMAGED };
@@ -195,6 +220,8 @@ const NO_MECH = {
   "remlab-aero": "This is a RemLab file (.xml) of a fighter or small craft, not a 'Mech. Nothing was imported.",
   "remlab-proto": "This is a RemLab file (.xml) of a ProtoMech, not a 'Mech. Nothing was imported.",
   "remlab-building": "This is a RemLab file (.xml) of a building, not a 'Mech. Nothing was imported.",
+  "mex-vehicle": "This is a meX file (.vehicle). It holds a combat vehicle, not a 'Mech. Nothing was imported.",
+  "mex-aero": "This is a meX file (.air). It holds a fighter, not a 'Mech. Nothing was imported.",
   hml: "This is a Heavy Metal Lite file (.hml). It holds a ProtoMech, not a 'Mech. Nothing was imported.",
 };
 
@@ -221,6 +248,19 @@ export function omniOf(design: (which: number | "base") => BuilderMech, count: n
   return { ...first.result, notes: [first.result.notes[0] ?? "", ...notes], omni: { base: base.result.record, variants: made.slice(0, -1).map((m) => m.result.record) } };
 }
 
+/** A meX 'Mech. The file does not say whose technology it uses, so it is read as each side's and the one that comes nearest its weight stands. */
+function fromMex(text: string, catalog: Catalog, editionId: string, now: string, newId: () => string): BuilderImport {
+  const count = mexLoadouts(text).length;
+  const best = nearest(
+    text,
+    (tech) => recordOf(readMex(text, catalog, tech, count > 0 ? 0 : undefined), catalog, editionId, now, newId),
+    (result) => (result.ok ? (weights(result.record, catalog.factsOf).total ?? undefined) : undefined),
+  );
+  const made: BuilderImport = count > 0 ? omniOf((which) => readMex(text, catalog, best.tech, which), count, catalog, editionId, now, newId) : best.made;
+  if (made.ok && !best.told) made.notes.splice(1, 0, mexSideNote(best.tech));
+  return made;
+}
+
 /** An old builder's file as a record, unsaved, with notes for the player; undefined when the file is not one. `writeUp`: a Drawing Board design's history file. */
 export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string, writeUp?: Uint8Array): BuilderImport | undefined {
   const kind = builderKind(data);
@@ -228,6 +268,7 @@ export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: s
   if (holdsNoMech(kind)) return { ok: false, message: NO_MECH[kind] };
   let mech: BuilderMech;
   try {
+    if (kind === "mex") return fromMex(latin(data), catalog, editionId, now, newId);
     if (kind === "ssw") {
       const text = new TextDecoder("utf-8").decode(data);
       const count = sswLoadouts(text).length;

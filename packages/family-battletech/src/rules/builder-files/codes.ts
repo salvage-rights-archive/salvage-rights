@@ -460,7 +460,7 @@ export const BMI: Codes = new Map([
 ]);
 
 // ---------------------------------------------------------------------------------------------------------------------------
-// MechWork (.mek). Every number was proven slot by slot on 600 canon designs saved both by it and by MechEngineer Professional, whose files give names, or stands in
+// MechWorks (.mek). Every number was proven slot by slot on 600 canon designs saved both by it and by MechEngineer Professional, whose files give names, or stands in
 // the program's own list of items with its name, tons and slots.
 // ---------------------------------------------------------------------------------------------------------------------------
 

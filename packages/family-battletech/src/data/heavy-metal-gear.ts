@@ -7,6 +7,9 @@
 //   Alpha Strike: the method of docs/solaris7-weapons-figures.md, from the file's damage and ranges.
 //   Prices: the file's; where it gives none (some ammunition, the I.H.U.), neither do we.
 //   Names: where one of ours has the name, a figure that tells the two apart is added.
+//
+// The rows whose ids start with "ssw-" (data/ssw-gear-rows.ts) are from another place: "Custom Equipment", a spreadsheet of weapons for Solaris Skunk Werks. It does not say who put it together, but it names a book for
+// each weapon and often whose idea it was. All their figures, years and Battle Values are the list's, but a plain autocannon's ammunition, which is the TechManual's (docs/skunk-werks-weapons-list.md).
 import type { AsWeaponRow } from "./as-convert";
 import type { Cite } from "./chassis";
 import type { EquipmentGroup, EquipmentRow } from "../rules/catalog";
@@ -47,12 +50,20 @@ export interface HeavyMetalInvention {
   readonly reload?: number;
   readonly ammoBv?: number;
   readonly note?: string;
+  /** The Skunk Werks list: the book it names, and whose idea it says the weapon was. */
+  readonly list?: string;
+  readonly by?: string;
 }
 
 export const HEAVY_METAL_MAKER = "Heavy Metal designers";
 export const HEAVY_METAL_CITE: Cite = { book: "Heavy Metal Pro and Heavy Metal Vehicle design files, items added by hand", page: 1 };
 const CREDIT =
   "A player added this item by hand to Heavy Metal Pro or Heavy Metal Vehicle, and the design files that went around carry its figures. They do not say who made it. The words are the Salvage Rights Archive Team's.";
+export const SSW_LIST_MAKER = "Skunk Werks weapons list";
+export const SSW_LIST_CITE: Cite = { book: "Custom Equipment, a weapons list for Solaris Skunk Werks", page: 1 };
+export const isSswItem = (id: string): boolean => /^(?:ammo-)?ssw-/.test(id);
+const sswCredit = (one: HeavyMetalInvention): string =>
+  `From Custom Equipment, a spreadsheet of weapons that players loaded into Solaris Skunk Werks. It does not say who put it together. ${one.by === undefined ? "" : `It names ${one.by} for this one. `}It gives "${one.list ?? ""}" as the source. The words are the Salvage Rights Archive Team's.`;
 /** The half load of the infantry 'Mech's machine gun: a sixth of a ton. */
 export const SUPPORT_GUN = "hm-support-machine-gun-is";
 export const SUPPORT_GUN_SMALL_BIN = "ammo-hm-support-machine-gun-34-is";
@@ -60,7 +71,7 @@ export const SUPPORT_GUN_SMALL_BIN = "ammo-hm-support-machine-gun-34-is";
 type Item = EquipmentGroup["items"][number];
 const UNITS: Record<string, NonNullable<EquipmentRow["units"]>> = { mech: ["mech", "industrialmech"], vehicle: ["vehicle"], both: ["mech", "industrialmech", "vehicle"] };
 const levelOf = (one: HeavyMetalInvention): Pick<Item, "rulesLevel"> => (one.level === "unlimited" ? { rulesLevel: "unlimited" } : {});
-const shared = (one: HeavyMetalInvention) => ({ techBase: one.tech, availability: [{ from: one.year }], units: UNITS[one.units ?? "both"], ...levelOf(one) });
+const shared = (one: HeavyMetalInvention) => ({ techBase: one.tech, availability: [{ from: one.year }], units: UNITS[one.units ?? "both"], ...levelOf(one), ...(isSswItem(one.id) ? { cite: SSW_LIST_CITE, credit: sswCredit(one) } : {}) });
 
 const itemOf = (one: HeavyMetalInvention): Item => {
   const [min = 0, short = 0, medium = 0, long = 0] = one.range ?? [];
@@ -99,7 +110,9 @@ export const HEAVY_METAL_GEAR: EquipmentGroup[] = [
 ];
 
 /** Prices by row stem (the id without -is or -clan). */
-export const HEAVY_METAL_PRICES: Readonly<Record<string, number>> = Object.fromEntries(HEAVY_METAL_INVENTIONS.map((one) => [one.id.replace(/-(is|clan)$/, ""), one.price]));
+const pricesOf = (ssw: boolean): Readonly<Record<string, number>> => Object.fromEntries(HEAVY_METAL_INVENTIONS.filter((one) => isSswItem(one.id) === ssw).map((one) => [one.id.replace(/-(is|clan)$/, ""), one.price]));
+export const HEAVY_METAL_PRICES = pricesOf(false);
+export const SSW_LIST_PRICES = pricesOf(true);
 
 const AS_TECH = { "inner-sphere": "is", clan: "clan" } as const;
 const RATE_HEAT: Record<string, number> = { ultra: 2, rotary: 6 };
@@ -121,7 +134,7 @@ export const HEAVY_METAL_AS_ROWS: readonly AsWeaponRow[] = HEAVY_METAL_INVENTION
       extreme: long >= 24 ? full : null,
       tc: one.direct === true,
       notes: [],
-      cite: { book: HEAVY_METAL_CITE.book, page: 1, checked: "text" },
+      cite: { book: (isSswItem(one.id) ? SSW_LIST_CITE : HEAVY_METAL_CITE).book, page: 1, checked: "text" },
       checked: "text",
     },
   ];

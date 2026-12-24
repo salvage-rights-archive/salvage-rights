@@ -12,7 +12,7 @@
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
 import { C4_CITE, C4_PRICES } from "./dark-phoenix";
-import { HEAVY_METAL_CITE, HEAVY_METAL_PRICES } from "./heavy-metal-gear";
+import { HEAVY_METAL_CITE, HEAVY_METAL_PRICES, SSW_LIST_CITE, SSW_LIST_PRICES } from "./heavy-metal-gear";
 import { CLAN_2830_CITE, CLAN_2830_PRICES } from "./clan-2830";
 import { HEDGEHOG_CITE, HEDGEHOG_ID, HEDGEHOG_PRICE } from "./dragons-hobbies";
 import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, RAIL_GUN_CITE } from "./solaris7-mech-gear";
@@ -695,6 +695,8 @@ export const EQUIPMENT_COST: PriceGroup[] = [
   { cite: GAUSS_BEAR_CITE, checked: "text", prices: GAUSS_BEAR_PRICES },
   // What players added by hand to the Heavy Metal programs: the files' own prices (data/heavy-metal-gear.ts).
   { cite: HEAVY_METAL_CITE, checked: "text", prices: HEAVY_METAL_PRICES },
+  // The Skunk Werks weapons list (data/ssw-gear-rows.ts).
+  { cite: SSW_LIST_CITE, checked: "text", prices: SSW_LIST_PRICES },
   // The video games' weapons: ours (data/video-game-weapons.ts).
   { cite: COIL_CITE, checked: "text", prices: COIL_PRICES },
   { cite: PPC_X_CITE, checked: "text", prices: PPC_X_PRICES },
