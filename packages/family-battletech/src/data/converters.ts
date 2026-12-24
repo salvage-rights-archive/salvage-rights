@@ -13,6 +13,8 @@ export interface Converter {
   readonly files: string;
   /** The kinds of unit it brings in: each links the page with its import field. */
   readonly kinds: readonly ConverterKind[];
+  /** The page it goes in at where that is none of the kinds'. */
+  readonly place?: { readonly text: string; readonly path: string };
   readonly note?: string;
   /** Where the program is; none when it is nowhere online that we found. */
   readonly links: readonly ConverterLink[];
@@ -26,6 +28,7 @@ const SKUNK_WERKS: ConverterLink = { text: "GitHub", url: "https://github.com/So
 /** Programs and sites of today. */
 export const LIVE_CONVERTERS: readonly Converter[] = [
   { program: "MegaMekLab", files: ".mtf, .blk", kinds: ["mech", "vehicle", "support-vehicle", "aero", "protomech", "battle-armor", "infantry", "building"], links: [{ text: "GitHub", url: "https://github.com/MegaMek/megameklab" }, { text: "megamek.org", url: "https://megamek.org/" }] },
+  { program: "MegaMek and MekHQ unit lists", files: ".mul", kinds: [], place: { text: "Alpha Strike forces", path: "/battletech/alpha-strike/home" }, note: "A list names units and pilots, not designs, so it becomes a force from the cards on your roster.", links: [{ text: "GitHub", url: "https://github.com/MegaMek/megamek" }] },
   { program: "Mordel.net", files: "Its own downloads (.mtf, .blk), or a search with your key", kinds: ["mech", "vehicle", "protomech"], links: [{ text: "mordel.net", url: "https://www.mordel.net/" }] },
   { program: "Solaris Skunk Werks", files: ".ssw", kinds: ["mech"], note: "The fan weapons of the Custom Equipment list are read too.", links: [SKUNK_WERKS] },
   { program: "Solaris Armor Werks", files: ".saw", kinds: ["vehicle"], note: "The vehicle program of Solaris Skunk Werks.", links: [SKUNK_WERKS] },
@@ -48,6 +51,8 @@ export const OLD_CONVERTERS: readonly Converter[] = [
   { program: "MechEngineer Professional", files: ".mep", kinds: ["mech"], links: [sarna("mech/windows/mechengpro.zip"), sarna("mech/windows/mechengpro1.3b.zip", "Its last update (1.3b)")] },
   { program: "meX", files: ".mech, .vehicle, .air", kinds: ["mech", "vehicle", "aero"], note: "A Unix program of 1995. Its files do not say whether a design is Inner Sphere or Clan; the app goes by the weight.", links: [sarna("mech/unix/mex-951009.tar.gz")] },
   { program: "Lance Generator", files: ".mec", kinds: ["mech"], note: "It makes up lances and stars; its 'Mechs are a file each.", links: [sarna("force/windows/lance10.zip")] },
+  { program: "Btech", files: ".mec", kinds: ["mech"], note: "A Windows program of 1994. A file is a library, and every design in it comes in. Files of version 2.0 have to go through its own BTMECONV first.", links: [sarna("mech/windows/btech40a.zip", "Sarna.net's file page (4.0a)"), { text: "Version 2.2 at the Internet Archive", url: "https://archive.org/details/btech22" }] },
+  { program: "MechFactory", files: ".20 to .100", kinds: ["mech"], note: "Its files end in the design's tons, as in Atlas AS7-D.100. Keep the file's name: the design's name is nowhere else.", links: [sarna("mech/windows/mechfactory.zip")] },
   { program: "MechSheet", files: ".mek", kinds: ["mech"], note: "A record sheet printer. Its files do not name the engine's or armor's kind.", links: [sarna("mech/windows/mksht093.zip")] },
   { program: "Sheets typed as text", files: ".mch, .htm, .html, .txt, or pasted", kinds: ["mech"], note: "The layout of the technical readouts, as people posted designs on forums and web pages.", links: [] },
 ];
@@ -59,9 +64,6 @@ export interface UnreadProgram {
 }
 /** Programs that write files the app cannot read yet. */
 export const UNREAD_PROGRAMS: readonly UnreadProgram[] = [
-  { program: "Btech", makes: "'Mechs", link: sarna("mech/windows/btech40a.zip") },
-  { program: "BattleTech Mech Designer 2.2", makes: "'Mechs", link: { text: "The Internet Archive", url: "https://archive.org/details/btech22" } },
-  { program: "MechFactory", makes: "'Mechs", link: sarna("mech/windows/mechfactory.zip") },
   { program: "MechCAD", makes: "'Mechs", link: sarna("mech/windows/mechcad1.zip") },
   { program: "Omni Conf", makes: "OmniMech configurations", link: sarna("mech/dos/omni_conf.1.5.zip") },
   { program: "Mech Designer 3.3.3", makes: "'Mechs", link: sarna("mech/dos/mech_designer_333.zip") },

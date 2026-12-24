@@ -65,6 +65,23 @@ describe("Alpha Strike force pages", () => {
     });
   });
 
+  it("makes a force of a MegaMek list (.mul) from the cards on the roster, and names the units without one", async () => {
+    const user = userEvent.setup();
+    const storage = await openAsStorage();
+    await storage.save(unit("a", "Archer", 35));
+    renderAt("/battletech/alpha-strike/home");
+    const { chassis, model } = unit("a", "Archer", 35).name;
+    const pilot = '<pilot name="Test Pilot" gunnery="3" piloting="4"/>';
+    const list = (entities: string) => new File([`<unit version="0.50">${entities}</unit>`], "Raiders.mul");
+    const input = await screen.findByLabelText("Import a force file");
+    await waitFor(() => { expect((input as HTMLInputElement).disabled).toBe(false); });
+    await user.upload(input, list(`<entity chassis="Stranger" model="ST-1">${pilot}</entity>`));
+    expect((await screen.findByText(/none has a card on your roster: Stranger ST-1/)).getAttribute("role")).toBe("alert");
+    await user.upload(input, list(`<entity chassis="${chassis}" model="${model}">${pilot}</entity><entity chassis="Stranger" model="ST-1"/>`));
+    expect(await screen.findByText(/Left out, as your roster has no card for them: Stranger ST-1\./)).toBeTruthy();
+    expect((await storage.listForces()).map((f) => f.force)).toMatchObject([{ name: "Raiders", members: [{ unitId: "a", skill: 3, pilot: "Test Pilot" }] }]);
+  });
+
   it("copies a force from the home page and asks before replacing a unit in an imported force file that differs from yours", async () => {
     const user = userEvent.setup();
     const storage = await openAsStorage();

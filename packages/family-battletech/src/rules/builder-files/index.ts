@@ -1,5 +1,5 @@
 // Reading the files of the old 'Mech builders, the ones the old Solaris7 armories offer for download: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), BattleMech
-// Designer (.bmi, .bmc), MechWorks (.mek), MechEngineer Professional (.mep), Solaris Skunk Werks (.ssw), RemLab (.xml), meX (.mech), Lance Generator (.mec) and MechSheet (.mek). The kind is told by the file's first bytes, not by its name. A file becomes the
+// Designer (.bmi, .bmc), MechWorks (.mek), MechEngineer Professional (.mep), Solaris Skunk Werks (.ssw), RemLab (.xml), meX (.mech), Lance Generator (.mec), MechSheet (.mek), Btech (.mec) and MechFactory (its files end in the design's tons). The kind is told by the file's first bytes, not by its name. A file becomes the
 // text of a MegaMek unit file and goes through that importer (rules/mordel-files.ts), so its equipment matching, notes and rules level are the same.
 // Heavy Metal Vehicle (.hmv), Solaris Armor Werks (.saw), RemLab's vehicles (.xml) and meX's (.vehicle) hold a combat vehicle, which has an entry of its own here, as have the aerospace units and ProtoMechs.
 import type { AeroImport } from "../aero-blk-read";
@@ -12,6 +12,7 @@ import { fromMtf } from "../mordel-files";
 import type { MtfImport } from "../mordel-files";
 import type { ProtoImport } from "../protomech/blk";
 import { bmiLoadouts, readBmi } from "./bmi";
+import { btechCount, isBtech, readBtech } from "./btech";
 import { readDbm } from "./dbm";
 import { isOldHmp, readHmp } from "./hmp";
 import { fromHmaFile } from "./hma";
@@ -22,6 +23,7 @@ import { fromHmv, readHmv } from "./hmv";
 import { builderMtf } from "./mech";
 import type { BuilderMech } from "./mech";
 import { isMek, mekLoadouts, readMek } from "./mek";
+import { isMechFactory, readMechFactory } from "./mechfactory";
 import { isMep, readMep } from "./mep";
 import { mexKind, mexLoadouts, mexTechs, readMex } from "./mex";
 import { fromMexAero, fromMexVehicle, mexSideNote, nearest } from "./mex-craft";
@@ -36,13 +38,15 @@ import { isLance, isMechSheet, readLance, readMechSheet } from "./slot-text";
 import { readSsw, sswLoadouts } from "./ssw";
 import { readSheet, sheetLayouts, sheetText, sheetsIn } from "./text-sheet";
 
-export type BuilderKind = "hmp" | "dbm" | "hst" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-vehicle" | "remlab-aero" | "remlab-proto" | "remlab-building" | "mex" | "mex-vehicle" | "mex-aero" | "lance" | "mechsheet" | "saw" | "hmv" | "hma" | "hmb" | "hml" | "sheet";
+export type BuilderKind = "hmp" | "dbm" | "hst" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-vehicle" | "remlab-aero" | "remlab-proto" | "remlab-building" | "mex" | "mex-vehicle" | "mex-aero" | "lance" | "mechsheet" | "btech" | "mechfactory" | "saw" | "hmv" | "hma" | "hmb" | "hml" | "sheet";
 /** For the file picker. */
 export const AERO_BUILDER_EXTENSIONS = [".hma", ".xml", ".air"];
 export const PROTO_BUILDER_EXTENSIONS = [".hml", ".xml"];
 export const BA_BUILDER_EXTENSIONS = [".hmb"];
 export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".hst", ".bmi", ".bmc", ".mek", ".mec", ".mep", ".ssw", ".__!", ".xml", ".mech", ".mch", ".htm", ".html"];
 export const VEHICLE_BUILDER_EXTENSIONS = [".hmv", ".saw", ".xml", ".vehicle"];
+/** MechFactory's files end in the design's tons. */
+export const TONS_EXTENSIONS = Array.from({ length: 17 }, (_, i) => `.${String(20 + 5 * i)}`);
 /** Whether a builder's file holds a combat vehicle, which `fromVehicleBuilderFile` reads. */
 export const isVehicleBuilder = (kind: BuilderKind | undefined): kind is "hmv" | "saw" | "remlab-vehicle" | "mex-vehicle" => kind === "hmv" || kind === "saw" || kind === "remlab-vehicle" || kind === "mex-vehicle";
 /** Whether it holds an aerospace unit, which `fromAeroBuilderFile` reads. */
@@ -71,6 +75,8 @@ export function builderKind(data: Uint8Array): BuilderKind | undefined {
   if (/^V(?:1\.00|0\.\d\d)/.test(head)) return "hma";
   if (head.startsWith("HMBA")) return "hmb";
   if (isMek(data)) return "mek";
+  if (isBtech(data)) return "btech";
+  if (isMechFactory(data)) return "mechfactory";
   if (isMep(head)) return "mep";
   if (data[0] === 7 && data[1] === 9) return "bmi";
   if (/<mech\s[^>]*\bomnimech=/i.test(head)) return "ssw";
@@ -92,7 +98,7 @@ const UNKNOWN_NOTE = /^(?:Unknown item \d+(?:, )?)+ (?:is|are) not in our equipm
 const MORDEL_NOTE = /^We read this from a (?:file downloaded from mordel\.net|unit file)/;
 
 /** The design a file holds, before it becomes a record. Throws on a damaged file. */
-export function readBuilder(kind: Exclude<BuilderKind, keyof typeof NO_MECH>, data: Uint8Array, catalog: Catalog, writeUp?: Uint8Array): BuilderMech {
+export function readBuilder(kind: Exclude<BuilderKind, keyof typeof NO_MECH>, data: Uint8Array, catalog: Catalog, writeUp?: Uint8Array, fileName?: string): BuilderMech {
   switch (kind) {
     case "hmp":
       return readHmp(data);
@@ -110,6 +116,10 @@ export function readBuilder(kind: Exclude<BuilderKind, keyof typeof NO_MECH>, da
       return readRemlab(new TextDecoder("windows-1252").decode(data), catalog);
     case "lance":
       return readLance(latin(data));
+    case "btech":
+      return readBtech(data, catalog);
+    case "mechfactory":
+      return readMechFactory(data, fileName);
     case "mechsheet":
       return readMechSheet(latin(data));
     case "mex":
@@ -227,8 +237,9 @@ const NO_MECH = {
 
 const holdsNoMech = (kind: BuilderKind): kind is keyof typeof NO_MECH => Object.hasOwn(NO_MECH, kind);
 
-/** `omni`: the base and every configuration of an OmniMech's file that holds them all, for `importOmniSet` (rules/mordel.ts); `record` is then the first configuration. */
-export type BuilderImport = Exclude<MtfImport, { ok: true }> | (Extract<MtfImport, { ok: true }> & { omni?: { base: MechRecord; variants: MechRecord[] } });
+/** `omni`: the base and every configuration of an OmniMech's file that holds them all, for `importOmniSet` (rules/mordel.ts); `record` is then the first configuration.
+ * `library`: every design of a file that holds several, with `record` the first of them; `notes` then says which designs a note is about. */
+export type BuilderImport = Exclude<MtfImport, { ok: true }> | (Extract<MtfImport, { ok: true }> & { omni?: { base: MechRecord; variants: MechRecord[] }; library?: MechRecord[] });
 
 /** An OmniMech's file that holds them all: its base and each of its configurations as a record of its own. */
 export function omniOf(design: (which: number | "base") => BuilderMech, count: number, catalog: Catalog, editionId: string, now: string, newId: () => string): BuilderImport {
@@ -248,6 +259,21 @@ export function omniOf(design: (which: number | "base") => BuilderMech, count: n
   return { ...first.result, notes: [first.result.notes[0] ?? "", ...notes], omni: { base: base.result.record, variants: made.slice(0, -1).map((m) => m.result.record) } };
 }
 
+/** Every design of Btech's library. */
+function fromBtech(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string): BuilderImport {
+  const made = Array.from({ length: btechCount(data) }, (_, which) => recordOf(readBtech(data, catalog, which), catalog, editionId, now, newId));
+  const read = made.flatMap((one) => (one.ok ? [one] : []));
+  const first = read[0];
+  if (!first) return made[0] ?? { ok: false, message: DAMAGED };
+  if (made.length === 1) return first;
+  // A note goes once, with the designs it is about when it is not about them all.
+  const said = new Map<string, string[]>();
+  for (const { record, notes } of read) for (const note of new Set(notes.slice(1))) said.set(note, [...(said.get(note) ?? []), [record.name.chassis, record.name.model].filter(Boolean).join(" ")]);
+  const notes = [...said].map(([note, of]) => (of.length === read.length ? note : `${of.length > 6 ? `${of.slice(0, 5).join(", ")} and ${String(of.length - 5)} more` : of.join(", ")}: ${note}`));
+  const lost = made.length - read.length;
+  return { ...first, notes: ["We read these from a file of Btech, which does not name their designers.", ...(lost > 0 ? [`${String(lost)} of the file's ${String(made.length)} designs could not be read.`] : []), ...notes], library: read.map((one) => one.record) };
+}
+
 /** A meX 'Mech. The file does not say whose technology it uses, so it is read as each side's and the one that comes nearest its weight stands. */
 function fromMex(text: string, catalog: Catalog, editionId: string, now: string, newId: () => string): BuilderImport {
   const count = mexLoadouts(text).length;
@@ -261,13 +287,15 @@ function fromMex(text: string, catalog: Catalog, editionId: string, now: string,
   return made;
 }
 
-/** An old builder's file as a record, unsaved, with notes for the player; undefined when the file is not one. `writeUp`: a Drawing Board design's history file. */
-export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string, writeUp?: Uint8Array): BuilderImport | undefined {
+/** An old builder's file as a record, unsaved, with notes for the player; undefined when the file is not one. `writeUp`: a Drawing Board design's history file.
+ * `fileName`: where the design's name is in it alone (MechFactory). */
+export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: string, now: string, newId: () => string, writeUp?: Uint8Array, fileName?: string): BuilderImport | undefined {
   const kind = builderKind(data);
   if (!kind) return undefined;
   if (holdsNoMech(kind)) return { ok: false, message: NO_MECH[kind] };
   let mech: BuilderMech;
   try {
+    if (kind === "btech") return fromBtech(data, catalog, editionId, now, newId);
     if (kind === "mex") return fromMex(latin(data), catalog, editionId, now, newId);
     if (kind === "ssw") {
       const text = new TextDecoder("utf-8").decode(data);
@@ -287,7 +315,7 @@ export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: s
       const count = sheetLayouts(text).length;
       if (count > 0) return omniOf((which) => readSheet(text, catalog, which), count, catalog, editionId, now, newId);
     }
-    mech = readBuilder(kind, data, catalog, writeUp);
+    mech = readBuilder(kind, data, catalog, writeUp, fileName);
   } catch {
     return { ok: false, message: DAMAGED };
   }

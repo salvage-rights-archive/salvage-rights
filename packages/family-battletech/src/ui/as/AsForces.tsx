@@ -3,6 +3,7 @@ import type { ChangeEvent } from "react";
 import { Link, useNavigate } from "react-router";
 import { duplicateForce, forceTotals, newAsForce } from "../../rules/as-force";
 import type { AsForce } from "../../rules/as-force";
+import { forceFromMul, readMul } from "../../rules/as-mul-force";
 import { unitTitle } from "../../rules/as-unit";
 import type { AsUnit } from "../../rules/as-unit";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadJson } from "../storage";
@@ -136,8 +137,32 @@ export default function AsForces() {
     setPending(undefined);
     if (chosen.size > MAX_IMPORT_BYTES) return fail("That file is too large to be a force file.");
     let parsed: unknown;
+    let text: string;
     try {
-      parsed = JSON.parse(await chosen.text());
+      text = await chosen.text();
+    } catch {
+      return fail("We could not read that file.");
+    }
+    const list = readMul(text);
+    if (list) {
+      // Read anew: the page's own copy may not be in yet.
+      let cards: AsUnit[];
+      try {
+        cards = (await storage.list()).flatMap((e) => (e.unit ? [e.unit] : []));
+      } catch {
+        return fail(STORAGE_READ_FAILED);
+      }
+      const { force, missing } = forceFromMul(list, cards, crypto.randomUUID(), chosen.name.replace(/\.[^.]*$/, "").trim() || "New force");
+      const lost = [...new Set(missing)].join(", ");
+      if (force.members.length === 0) return fail(`This MegaMek list names units, but none has a card on your roster: ${lost}. Add their cards, then import the file again.`);
+      return attempt(async (s) => {
+        await s.saveForce(force);
+        const skills = "Each pilot's Skill is the average of Gunnery and Piloting, rounded down.";
+        return `Force imported from a MegaMek list. ${skills}${missing.length > 0 ? ` Left out, as your roster has no card for them: ${lost}.` : ""}`;
+      });
+    }
+    try {
+      parsed = JSON.parse(text);
     } catch {
       return fail("That file is not a force file.");
     }
@@ -280,7 +305,8 @@ export default function AsForces() {
       </p>
       <div className="bt-field">
         <label htmlFor="as-force-file">Import a force file</label>
-        <input id="as-force-file" type="file" accept="application/json,.json" disabled={!storage} onChange={(event) => void upload(event)} />
+        <input id="as-force-file" type="file" accept="application/json,.json,.mul" aria-describedby="as-force-file-hint" disabled={!storage} onChange={(event) => void upload(event)} />
+        <p id="as-force-file-hint" className="bt-hint">One of our force files, or a list of units saved by MegaMek or MekHQ (.mul). A .mul file only names its units, so it takes their cards from your roster.</p>
       </div>
     </section>
   );

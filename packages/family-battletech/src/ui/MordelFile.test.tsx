@@ -5,7 +5,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BLK, CRAWLER, STRIDER, TANK_BLK } from "../rules/mordel-files.fixtures";
-import { dbmFile, hmvFile, hstFile, mekFile, remlabFile, remlabVehicle, SAW_OMNI, sawFile, SSW_OMNI, sswFile } from "../rules/builder-files/fixtures";
+import { btechDesign, dbmFile, hmvFile, hstFile, mekFile, remlabFile, remlabVehicle, SAW_OMNI, sawFile, SSW_OMNI, sswFile } from "../rules/builder-files/fixtures";
 import { openVehicleStorage } from "./vehicle/storage";
 import EditorPage from "./EditorPage";
 import HomePage from "./HomePage";
@@ -141,6 +141,14 @@ describe("Importing a Mordel file on the Classic home", () => {
       expect(saved.map((s) => s.chassis?.configurations.map((v) => v.code))).toEqual([["TW-1 Prime", "TW-1 A"]]);
     });
     expect(screen.queryByText(/Mordel leaves out/)).toBeNull();
+  });
+
+  it("saves every design of a Btech library (.mec) and says how many", async () => {
+    renderClassic();
+    const library = Uint8Array.from([...btechDesign(), ...btechDesign({ name: "Second Walker SW-2" })]);
+    await userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([library], "MINE.MEC"));
+    expect(await screen.findByText(/^2 designs imported\. We read these from a file of Btech/)).toBeTruthy();
+    expect((await (await openFamilyStorage()).list()).map((entry) => ("name" in entry ? entry.name : ""))).toHaveLength(2);
   });
 
   it("saves an old vehicle builder's file (.hmv) and opens it in the vehicle editor", async () => {

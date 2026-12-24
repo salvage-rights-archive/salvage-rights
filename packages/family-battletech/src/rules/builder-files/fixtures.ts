@@ -575,3 +575,44 @@ export function omniLabSave(o: { items?: [id: string, loc: string, slot: number,
     ...o.more,
   };
 }
+
+/** What a made-up design of Btech's says; the rest is as in `btechDesign`. */
+export interface BtechDesign {
+  name?: string;
+  tons?: number;
+  tech?: number;
+  walk?: number;
+  sinks?: number;
+  /** The two bytes of marks. */
+  marks?: [number, number];
+  /** Head, side torso, leg, arm, side rear, center, center rear. */
+  armor?: number[];
+  items?: [code: number, place: number][];
+}
+/** One design of a Btech library, of 50 tons that weighs what it should: standard parts, 9.5 tons of armor. */
+export const btechDesign = (o: BtechDesign = {}): number[] => {
+  const bytes = Array<number>(293).fill(0x55);
+  const name = [...new TextEncoder().encode(o.name ?? "Test Walker TW-1"), 0];
+  bytes.splice(0, 1, 3);
+  bytes.splice(1, name.length, ...name);
+  bytes.splice(0x41, 13, o.tons ?? 50, o.tech ?? 0, o.walk ?? 4, o.sinks ?? 15, ...(o.marks ?? [0x1c, 0x0e]), ...(o.armor ?? [9, 17, 22, 15, 6, 17, 6]));
+  const items = [...(o.items ?? [[14, 5], [121, 5], [4, 1], [4, 2]]).flatMap(([code, place]) => [code % 256, code >> 8, place % 256, place >> 8]), 0xff, 0xff];
+  bytes.splice(0x4e, items.length, ...items);
+  return bytes;
+};
+
+/** A MechFactory file of a 50-ton 'Mech: `slots` puts [side, class, number, item, mark] in a location's free slots, in the file's order of locations. */
+export function mechFactoryFile(o: { tech?: number; marks?: Record<number, number>; slots?: Record<number, number[][]> } = {}): Uint8Array {
+  const numbers = Array<number>(47).fill(1);
+  Object.assign(numbers, { 0: 0, 1: o.tech ?? 1, 2: o.tech ?? 1, 19: 4, 20: 0, 21: 0, 22: 10 }, o.marks);
+  numbers.splice(23, 11, 9, 17, 6, 17, 6, 17, 6, 15, 15, 22, 22);
+  numbers[46] = 1;
+  const own = [[-3, -2, -1, 0, -2, -3], [], [-4, -4, -4, -5, -5, -5, -5, -4, -4, -4], [], [-6, -7, -8, -9], [-6, -7, -8, -9], [-10, -11, -12, -13], [-10, -11, -12, -13]];
+  const tables = own.flatMap((parts, i) => {
+    const cells = [...parts.map((part) => [0, 0, part, 0, 0]), ...(o.slots?.[i] ?? [])];
+    const size = [0, 6, 7].includes(i) ? 6 : 12;
+    return [size, 0, 0, 0, 0, ...Array.from({ length: 12 }, (_, n) => cells[n] ?? [0, 0, n < size ? 0 : -14, 0, 0]).flat()];
+  });
+  const words = [50, 0, 0, 0, 0, 0, ...numbers, 1, 1, 4, ...Array<number>(40).fill(0), ...tables, 0, 0x4040, 0, 0, 0, 0];
+  return new Uint8Array(Int16Array.from(words).buffer);
+}

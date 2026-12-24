@@ -43,7 +43,12 @@ function Table({ id, title, intro, rows }: { id: string; title: string; intro: s
                   {row.files}
                   {row.note !== undefined && <p className="bt-hint">{row.note}</p>}
                 </td>
-                <td>{listed(row.kinds.map((kind) => ({ key: kind, node: <Link to={homeHref(kind)}>{classicTypeRow(kind).label}</Link> })))}</td>
+                <td>
+                  {listed([
+                    ...row.kinds.map((kind) => ({ key: kind as string, node: <Link to={homeHref(kind)}>{classicTypeRow(kind).label}</Link> })),
+                    ...(row.place ? [{ key: row.place.path, node: <Link to={row.place.path}>{row.place.text}</Link> }] : []),
+                  ])}
+                </td>
                 <td>{row.links.length === 0 ? "No page of it that we found" : listed(row.links.map((link) => ({ key: link.url, node: <Out link={link} program={row.program} /> })))}</td>
               </tr>
             ))}

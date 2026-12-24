@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Btech, MechFactory and MegaMek unit lists open",
+    text: "Btech was a Windows 'Mech designer of 1994 that kept a whole library of designs in one .mec file. Import such a file on the 'Mech page and every design in it is saved to your list. We tried it on the 219 designs that came with the program: all open, and 209 of them are within half a ton of their weight. The files say where an item goes but not in which slot, so the slots are our choice. MechFactory's files, which end in the design's tons, open with every slot as it was; keep the file's name as it is, for the design's name is nowhere else. Alpha Strike players can now import a .mul, the list of units that MegaMek and MekHQ save: it becomes a force from the cards on your roster, with each pilot's name and Skill, and we name the units you have no card for.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Fighters, ships and two boats from the DropShipCommand Tech Readout",
     text: "The last ships of tro42.com are in: four aerospace fighters (the Bloodhawk, the Dragonfly, the Apophis and the Preta), the Sabre and the Seeker Mk II DropShips, and four WarShips, from the Eis Katze of 120,000 tons to Clan Wolf's own Dreadnought, 2.5 million tons with 54 heavy naval Gauss cannons. The Barracuda submarine and the Patrol Boat joined the vehicles. Fighters and ships are built under AeroTech 2, the rules of their pages, but for the Seeker, which has BattleSpace's. Where a page did not fit its own book, the design's notes say what we changed. And where no page names a fan unit's designer, its entry now says that the designer is unknown and where we found it.",
   },
