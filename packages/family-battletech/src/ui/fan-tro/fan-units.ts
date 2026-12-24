@@ -11,6 +11,7 @@ import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
 import { ABER_MECHS, ABER_SHIPS, ABER_TRO, ABER_TRO_URL, ABER_VEHICLES } from "../../data/aber-tro";
 import type { AberRow } from "../../data/aber-tro";
+import { BUILT_FOR_WAR, BUILT_FOR_WAR_BY, BUILT_FOR_WAR_ID, BUILT_FOR_WAR_PDF, BUILT_FOR_WAR_UNITS } from "../../data/built-for-war";
 import { CAVALIER_ID, CLAN_2830, CLAN_2830_AUTHOR, CLAN_2830_MODEL, CLAN_2830_UNITS, CLAN_2830_URL } from "../../data/clan-2830";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, dragonsHobbiesPage } from "../../data/dragons-hobbies";
 import { DRAGONS_HOBBIES_OMNIS, DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
@@ -354,7 +355,37 @@ const liveMechUnits = (): FanUnit[] =>
     };
   });
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...liveMechUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+/** The designs of Built for War (rules/built-for-war.ts), each Omni with its base before its configurations. A test holds every card to be complete. */
+const BUILT_FOR_WAR_PAGES = { mech: [PAGES.mech, "'Mech"], vehicle: [PAGES.vehicle, "Vehicle"], suit: [PAGES.battlearmor, "Battle armor"] } as const;
+const builtForWarUnits = (): FanUnit[] =>
+  BUILT_FOR_WAR_UNITS.flatMap(({ id, kind, chassis, model, mass, omni, noCard }) => {
+    const [pages, type] = BUILT_FOR_WAR_PAGES[kind];
+    const query = omni === undefined ? `id=${encodeURIComponent(id)}` : `id=${encodeURIComponent(omni)}&c=${encodeURIComponent(id)}`;
+    const name = `${chassis} ${model}`.trim();
+    const unit: FanUnit = {
+      chassis,
+      type,
+      mass: typeof mass === "number" ? massText(mass) : mass,
+      id,
+      name,
+      model: modelOf({ model, name }),
+      maker: BUILT_FOR_WAR,
+      about: siteHref(BUILT_FOR_WAR_ID),
+      by: BUILT_FOR_WAR_BY,
+      origin: BUILT_FOR_WAR_PDF,
+      editor: `${pages.editor}?${query}`,
+      sheet: `${pages.sheet}?${query}`,
+      ...(noCard === true ? {} : { card: cardHref(id) }),
+      wiring: [
+        { game: "Classic", wired: true },
+        { game: "Alpha Strike", wired: noCard !== true },
+      ],
+      ...(omni === undefined ? {} : { omni }),
+    };
+    return omni !== undefined && BUILT_FOR_WAR_UNITS.find((row) => row.omni === omni)?.id === id ? [baseUnit(unit, omni, "", pages), unit] : [unit];
+  });
+
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...liveMechUnits(), ...builtForWarUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);

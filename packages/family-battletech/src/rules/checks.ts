@@ -143,8 +143,8 @@ function podTons(record: MechRecord, catalog: Catalog): { pods: number; space: n
 const AS_DESIGNED = " It is kept as its designer made it, under our \"as designed\" house rule: agree on it with your opponent.";
 /** What the "as designed" house rule keeps of this design (docs/house-rule-solaris7-mechs.md); it is Fan-made, so nothing below that level. */
 const designedOf = (record: MechRecord) => (levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "fan-made") ? record.asDesigned : undefined);
-const KEPT_CHECKS: readonly string[] = ["slots", "placement", "split", "configuration", "availability", "heat-sinks"];
-/** The errors of place, slots, body and availability that the rule keeps, as notes: those whose message starts with one of the kept names. */
+const KEPT_CHECKS: readonly string[] = ["slots", "placement", "split", "configuration", "availability", "heat-sinks", "parts", "omni-pod-forbidden"];
+/** The errors of place, slots, body, parts and availability that the rule keeps, as notes: those whose message starts with one of the kept names. */
 function keepDesigned(record: MechRecord, findings: Finding[]): Finding[] {
   const kept = designedOf(record)?.kept ?? [];
   if (kept.length === 0) return findings;

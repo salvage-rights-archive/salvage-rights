@@ -77,7 +77,7 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "geo-bofh_tk", title: "bofh_tk BattleTech Archives", url: "http://geocities.com/bofh_tk/", archive: "https://web.archive.org/web/20090726022328/http://geocities.com/bofh_tk/", credit: "bofh_tk", counts: { Units: 22 }, offline: true },
   { id: "psbwar", title: "Borsuczy warsztat (Poland)", url: "http://psbwar.blogspot.com/", credit: "the site's author", counts: { Scenarios: 3 } },
   { id: "kerlin_chapters", title: "BT-Chapterhomepage Hamburg Husaren / Death Bringer / The Reivers", url: "https://kerlin.de/alt/homepage/", credit: "Hamburg Husaren chapter", counts: { Scenarios: 3, Factions: 6, RPG: 3 } },
-  { id: "builtforwar", title: "Built for War fan TRO", url: "http://builtforwar.blogspot.com/", credit: "Built for War contributors", counts: { Units: 10 } },
+  { id: "builtforwar", title: "Built for War fan TRO", url: "http://builtforwar.blogspot.com/", credit: "Josh DeBoe, Chris Hart and Doug Buchanan", counts: { Units: 21 }, builtIn: ["Classic", "Alpha Strike"] },
   { id: "campbthist", title: "Campanha Battletech Histórias", url: "https://www.campbthist.club/", credit: "the site's author", counts: { Rules: 1, Campaigns: 18 } },
   { id: "cavalier_cavalry", title: "Cavalier Cavalry Productions", url: "https://battletech.cavaliercavalry.com/index.shtml", credit: "Cavalier Cavalry Productions and James Shirley", counts: { Units: 58, Equipment: 4, Rules: 1, Campaigns: 1, Maps: 4 }, builtIn: ["Classic", "Alpha Strike", "AeroTech"] },
   { id: "cbt_italia", title: "CBT Italia", url: "http://cbt-italia.50webs.com/", credit: "Democritus e Lorenz", counts: { Scenarios: 2 } },

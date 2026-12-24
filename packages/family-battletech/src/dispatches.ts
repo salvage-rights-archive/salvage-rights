@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Built for War: fourteen 'Mechs, two vehicles and three battle suits",
+    text: "Built for War is a fan technical readout by Josh DeBoe, Chris Hart and Doug Buchanan. Its designs are in the Fan TROs, from the 35-ton Jagdhund to the 100-ton Broadside, with four OmniMechs and an OmniVTOL. Two of its battle suits, the Castellan and the Xyston, carry more than the construction rules allow, so they stay in the book. It is still online, and its site page links it.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Compact LRMs, a spear and more from Froggie's BattleTech Page",
     text: "Five pieces of equipment from Froggie's page are in the builders as Fan-made gear: the Continuous Beam PPC, the Dead Eye Large Laser, Compact LRMs 5 to 20 with their own ammunition, the Athena Fire Control System and a spear. Battle Value and price are the ones the page prints. Each item's note carries its special rules to play at the table, and its entry links the page it came from.",
   },

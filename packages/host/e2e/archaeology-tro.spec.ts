@@ -552,3 +552,26 @@ test("Outworlds Wastes, Operation Lancaster, Froggie and Open-TRO: site, league 
     }
   }
 });
+
+test("Built for War: its site, an OmniMech, an OmniVTOL and a suit open clean at 320 px and on a laptop", async ({ page }, info) => {
+  test.setTimeout(240_000);
+  for (const [name, path] of [
+    ["site", `${FAN}/archaeology/site?id=builtforwar`],
+    ["ironclad", `${DEV}/battletech/classic/sheet?id=bfw-ic-100`],
+    ["mystic", `${DEV}/battletech/classic/sheet?id=bfw-mystic&c=bfw-mystic-prime`],
+    ["dragonfly", `${DEV}/battletech/classic/vehicle-sheet?id=bfw-dragonfly&c=bfw-dragonfly-c`],
+    ["dragonfly-editor", `${DEV}/battletech/classic/vehicle-editor?id=bfw-dragonfly&c=bfw-dragonfly-c`],
+    ["hulagu-card", `${DEV}/battletech/alpha-strike/unit?id=bfw-hulagu`],
+    ["geist", `${DEV}/battletech/classic/battlearmor-editor?id=bfw-geist`],
+  ] as const) {
+    for (const width of [320, 1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(path);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      await expect(page.getByText("Loading.")).toHaveCount(0);
+      expect((await new AxeBuilder({ page }).analyze()).violations, name).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
+      await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
+    }
+  }
+});

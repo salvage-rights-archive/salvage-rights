@@ -39,7 +39,9 @@ A player's old design may be played as its designer made it where it breaks one 
 - it weighs more or less than its tonnage;
 - an item sits in a place its book bars;
 - there are too few slots for its structure, armor or heat sinks;
-- its body, or an item it carries, is not in the book it was built by.
+- its body, or an item it carries, is not in the book it was built by;
+- it has an engine or part the book keeps for IndustrialMechs;
+- a pod holds an item that only the base of an OmniMech may carry.
 
 The check says what is wrong, as a note and not an error. Nothing else about the design changes: its armor, speed
 and Battle Value are those of its sheet. What is kept is written down for each design, so anything you change

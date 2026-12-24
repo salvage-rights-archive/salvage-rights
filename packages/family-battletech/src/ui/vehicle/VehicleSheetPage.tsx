@@ -8,8 +8,7 @@ import { BASE, omniLinkOf, primaryOf } from "../../rules/omni-core";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { homebrewSpecOf } from "../../data/homebrew-designs";
 import { homebrewDesignOf } from "../../rules/homebrew-designs";
-import { solaris7OmniVehicleOf } from "../../rules/solaris7-omnis";
-import { fanVehicleOf } from "../../rules/fan-vehicles";
+import { fanOmniVehicleOf, fanVehicleOf } from "../../rules/fan-vehicles";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleRecordOf } from "../../rules/team-samples";
 import { vehicleOmni } from "../../rules/vehicle/omni";
@@ -68,7 +67,7 @@ function SheetLoader({ id }: { id: string }) {
             const team = teamSampleSpecOf(id);
             if (team?.family === "vehicle" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });
             else {
-              const omni = await solaris7OmniVehicleOf(id, loadDigest);
+              const omni = await fanOmniVehicleOf(id, catalog, loadDigest);
               const armory = omni === undefined ? await fanVehicleOf(id, catalog, loadDigest) : undefined;
               if (!live) return;
               if (omni !== undefined) showOmni(omni.chassis, omni.chassis.id, omni.configurationId);

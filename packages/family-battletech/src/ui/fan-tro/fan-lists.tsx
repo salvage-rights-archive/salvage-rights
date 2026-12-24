@@ -17,6 +17,7 @@ import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { FANZINES } from "../../data/fanzines";
 import type { Fanzine, FanzineIssue } from "../../data/fanzines";
 import { familyState, itemWiring, wiringState } from "../../data/fan-tro-wiring";
+import { BUILT_FOR_WAR, BUILT_FOR_WAR_BY, BUILT_FOR_WAR_ID } from "../../data/built-for-war";
 import { LIVE_FICTION } from "../../data/live-fiction";
 import { LIVE_MECH_SITES } from "../../data/live-mechs";
 import { PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
@@ -263,6 +264,7 @@ export const CREATOR_ROWS: readonly ListRow[] = [
   { id: `site ${CAVALIER_ID}`, name: CLAN_2830_AUTHOR, meta: `${CLAN_2830}: ${chassisOf(CLAN_2830)}`, to: siteHref(CAVALIER_ID), search: CLAN_2830, values: { from: ["Recovered sites"] } },
   { id: `site ${CAVALIER_ID} aber-tro`, name: ABER_TRO, meta: `ABER TRO: ${chassisOf(ABER_TRO)}`, to: siteHref(CAVALIER_ID), search: "ABER TRO", values: { from: ["Recovered sites"] } },
   ...LIVE_MECH_SITES.map(({ id, maker }): ListRow => ({ id: `site ${id}`, name: maker, meta: chassisOf(maker), to: siteHref(id), values: { from: ["Recovered sites"] } })),
+  { id: `site ${BUILT_FOR_WAR_ID}`, name: BUILT_FOR_WAR, meta: `${chassisOf(BUILT_FOR_WAR)} by ${BUILT_FOR_WAR_BY}`, to: siteHref(BUILT_FOR_WAR_ID), values: { from: ["Recovered sites"] } },
   { id: `site ${DRAGONS_HOBBIES_ID}`, name: DRAGONS_HOBBIES, meta: `${chassisOf(DRAGONS_HOBBIES)} by ${count(new Set(DRAGONS_HOBBIES_UNITS.map((row) => row[4])).size, "designer", "designers")}`, to: siteHref(DRAGONS_HOBBIES_ID), search: [...new Set(DRAGONS_HOBBIES_UNITS.map((row) => row[4]))].join(" "), values: { from: ["Recovered sites"] } },
   ...SOLARIS7_AUTHORS.map((author) => ({
     id: `solaris7 ${author.name}`,

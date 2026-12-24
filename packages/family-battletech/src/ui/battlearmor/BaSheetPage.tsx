@@ -9,7 +9,7 @@ import type { Catalog } from "../../rules/catalog";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { pleiadesSuitSpecOf } from "../../data/pleiades-suits";
 import { pleiadesSuitOf } from "../../rules/pleiades-suits";
-import { solaris7SuitOf } from "../../rules/solaris7-suits";
+import { fanSuitOf } from "../../rules/fan-suits";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import ListedBaSheet, { listedBaFacts } from "./ListedBaSheet";
 import { STORAGE_READ_FAILED } from "../storage";
@@ -48,7 +48,7 @@ function SheetLoader({ id }: { id: string }) {
         const entry = await storage.get(id);
         if (!live) return;
         if (!entry) {
-          const record = pleiadesSuitSpecOf(id) === undefined ? await solaris7SuitOf(id, loadDigest) : pleiadesSuitOf(id, DEFAULT_EDITION, catalog);
+          const record = pleiadesSuitSpecOf(id) === undefined ? await fanSuitOf(id, loadDigest) : pleiadesSuitOf(id, DEFAULT_EDITION, catalog);
           if (live) setLoaded(record === undefined ? { state: "missing" } : { state: "ready", catalog, record });
         } else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", catalog, record: entry.record });

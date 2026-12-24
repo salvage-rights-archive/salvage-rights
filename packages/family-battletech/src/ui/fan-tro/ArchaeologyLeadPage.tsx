@@ -8,6 +8,7 @@ import { C4_MASTER_ID, C4_SLAVE_ID, DARK_PHOENIX_ID } from "../../data/dark-phoe
 import { ASSAULT_GAUSS_ID, CAVALIER_ID, CLAN_2830, CLAN_2830_UNITS, HAAC_ID } from "../../data/clan-2830";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, HEDGEHOG_ID } from "../../data/dragons-hobbies";
 import { DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
+import { BUILT_FOR_WAR, BUILT_FOR_WAR_ID } from "../../data/built-for-war";
 import { LIVE_FICTION } from "../../data/live-fiction";
 import { LIVE_MECHS, LIVE_MECH_SITES } from "../../data/live-mechs";
 import { siteRules } from "../../data/site-rules";
@@ -28,6 +29,7 @@ const IN_THE_APP: Readonly<Record<string, readonly (readonly [label: string, to:
     [`Its ${String(DRAGONS_HOBBIES_UNITS.length)} 'Mechs`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(DRAGONS_HOBBIES)}`],
     ["The Hedgehog", gearHref(`${HEDGEHOG_ID}-is`)],
   ],
+  [BUILT_FOR_WAR_ID]: [["Nineteen of its 21 designs", `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(BUILT_FOR_WAR)}`]],
   [CAVALIER_ID]: [
     [`The ${String(CLAN_2830_UNITS.length)} vehicles of its ${CLAN_2830}`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(CLAN_2830)}`],
     [`The ${String(ABER_VEHICLES.length + ABER_MECHS.length + ABER_SHIPS.length)} designs of its ABER TRO`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(ABER_TRO)}`],

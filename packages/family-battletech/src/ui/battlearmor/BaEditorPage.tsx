@@ -19,7 +19,7 @@ import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { pleiadesSuitSpecOf } from "../../data/pleiades-suits";
 import { pleiadesSuitOf } from "../../rules/pleiades-suits";
-import { solaris7SuitOf } from "../../rules/solaris7-suits";
+import { fanSuitOf } from "../../rules/fan-suits";
 import { STORAGE_READ_FAILED, downloadText } from "../storage";
 import "../aero/aero.scss";
 import "./ba.scss";
@@ -62,7 +62,7 @@ function Loader({ id }: { id: string }) {
         if (!live) return;
         // A Pleiades suit, or one of the old Solaris7 armories, opens as a preview when it is not saved on this device yet.
         if (!entry) {
-          const record = pleiadesSuitSpecOf(id) === undefined ? await solaris7SuitOf(id, loadDigest) : pleiadesSuitOf(id, DEFAULT_EDITION, catalog);
+          const record = pleiadesSuitSpecOf(id) === undefined ? await fanSuitOf(id, loadDigest) : pleiadesSuitOf(id, DEFAULT_EDITION, catalog);
           if (live) setLoaded(record === undefined ? { state: "missing" } : { state: "ready", storage, catalog, record, unsaved: true });
         } else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, record: entry.record });
