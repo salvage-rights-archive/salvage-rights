@@ -669,6 +669,9 @@ test("Old BattleTech's 'Mechs and the ComStar blog's vehicles: site, lists, shee
     ["minimod", `${FAN}/scenarios/scenario?id=minimod-outreach`],
     ["polar-fox", `${DEV}/battletech/classic/sheet?id=btbooks-plx-01`],
     ["epicyon", `${DEV}/battletech/classic/sheet?id=btbooks-epicyon-b`],
+    ["theia", `${DEV}/battletech/aerotech/sheet?id=btbooks-the-ii-01`],
+    ["piranha-card", `${DEV}/battletech/alpha-strike/unit?id=btbooks-pnh-3r`],
+    ["void-walker", `${DEV}/battletech/classic/battlearmor-sheet?id=btbooks-vwl-01`],
     ["schuetzenpanzer", `${DEV}/battletech/classic/vehicle-sheet?id=comstar-sd-kfz-12a`],
     ["war-of-3039", `${FAN}/scenarios/scenario?id=war-of-3039`],
   ] as const) {

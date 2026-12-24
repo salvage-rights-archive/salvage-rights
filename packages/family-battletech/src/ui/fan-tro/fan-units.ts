@@ -3,7 +3,9 @@
 import { pleiadesWiring } from "../../data/fan-tro-wiring";
 import type { Wiring } from "../../data/fan-tro-wiring";
 import { BTBOOKS, BTBOOKS_WITHOUT_CARD } from "../../data/btbooks-mechs";
+import { LIVE_FIGHTERS } from "../../data/live-aero";
 import { LIVE_INFANTRY } from "../../data/live-infantry";
+import { LIVE_SUITS } from "../../data/live-suits";
 import { LIVE_MECHS } from "../../data/live-mechs";
 import { LIVE_TRAILER, LIVE_VEHICLES, LIVE_VEHICLES_PAGE, LIVE_VEHICLES_SITE } from "../../data/live-vehicles";
 import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesDesignId } from "../../data/pleiades-designs";
@@ -433,6 +435,46 @@ const liveInfantryUnits = (): FanUnit[] =>
     wiring: [{ game: "Classic", wired: true }],
   }));
 
+/** The fighters of sites still online (rules/live-aero.ts). A test holds every card to be complete. */
+const liveFighterUnits = (): FanUnit[] =>
+  LIVE_FIGHTERS.map(({ id, chassis, model, tons, site, page, by }) => ({
+    chassis,
+    type: "Aerospace fighter",
+    mass: massText(tons),
+    id,
+    name: `${chassis} ${model}`,
+    model,
+    maker: site.maker,
+    about: siteHref(site.id),
+    by,
+    origin: page,
+    editor: editorHref(id),
+    sheet: sheetHref(id),
+    card: cardHref(id),
+    wiring: [
+      { game: "AeroTech", wired: true },
+      { game: "Alpha Strike", wired: true },
+    ],
+  }));
+
+/** The battle armor of sites still online (rules/live-suits.ts). */
+const liveSuitUnits = (): FanUnit[] =>
+  LIVE_SUITS.map(({ id, chassis, model, weightClass, site, page, by }) => ({
+    chassis,
+    type: "Battle armor",
+    mass: weightClass === "pal" ? "PA(L)" : "Medium",
+    id,
+    name: `${chassis} ${model}`,
+    model,
+    maker: site.maker,
+    about: siteHref(site.id),
+    by,
+    origin: page,
+    editor: `${PAGES.battlearmor.editor}?id=${encodeURIComponent(id)}`,
+    sheet: `${PAGES.battlearmor.sheet}?id=${encodeURIComponent(id)}`,
+    wiring: [{ game: "Classic", wired: true }],
+  }));
+
 /** The vehicles of sites still online (rules/live-vehicles.ts). */
 const liveVehicleUnits = (): FanUnit[] =>
   LIVE_VEHICLES.map(([id, chassis, model, tons, , page = LIVE_VEHICLES_PAGE, by]) => {
@@ -490,7 +532,7 @@ const builtForWarUnits = (): FanUnit[] =>
     return omni !== undefined && BUILT_FOR_WAR_UNITS.find((row) => row.omni === omni)?.id === id ? [baseUnit(unit, omni, "", pages), unit] : [unit];
   });
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...oldSiteShips(), ...liveMechUnits(), ...liveVehicleUnits(), ...liveInfantryUnits(), ...builtForWarUnits(), ...bcg3025Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...oldSiteShips(), ...liveMechUnits(), ...liveVehicleUnits(), ...liveInfantryUnits(), ...liveSuitUnits(), ...liveFighterUnits(), ...builtForWarUnits(), ...bcg3025Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);
