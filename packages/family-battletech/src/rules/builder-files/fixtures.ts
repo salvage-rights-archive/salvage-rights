@@ -432,3 +432,38 @@ export function jbtSave(o: { tech?: "is" | "clan"; parts?: JbtPart[] } = {}): Re
     equipment: parts.map((part, i) => ({ uuid: `u${String(i)}`, tag: part.tag, weight: part.weight ?? 1, rear: part.rear ?? false })),
   };
 }
+
+/** A design as OmniMech Lab saves it: by default the 20-ton test 'Mech, its equipment by the program's ids. */
+export function omniLabSave(o: { items?: [id: string, loc: string, slot: number, pod?: boolean][]; more?: Record<string, unknown> } = {}): Record<string, unknown> {
+  const items = o.items ?? [
+    ["is-medium-laser", "LA", 4],
+    ["is-medium-laser", "RA", 4],
+    ["is-lrm-5", "LT", 0],
+    ["ammo-lrm-5", "LT", 1],
+    ...[0, 1, 2, 3, 4, 5].map((slot): [string, string, number] => ["is-heat-sink", "RT", slot]),
+  ];
+  return {
+    id: "mech-1",
+    name: "Test Walker",
+    chassis: "Test Walker",
+    variant: "TW-1",
+    unitType: "BATTLEMECH",
+    motiveType: "BIPED",
+    techBase: "INNER_SPHERE",
+    year: 3025,
+    tonnage: 20,
+    internalStructureType: "STANDARD",
+    engineType: "FUSION",
+    engineRating: 100,
+    gyroType: "STANDARD",
+    cockpitType: "STANDARD",
+    heatSinkType: "SINGLE",
+    heatSinkCount: 10,
+    jumpJetsCount: 0,
+    armorType: "STANDARD",
+    armorPoints: { HD: { front: 9 }, CT: { front: 8, rear: 3 }, LT: { front: 7, rear: 2 }, RT: { front: 7, rear: 2 }, LA: { front: 5 }, RA: { front: 5 }, LL: { front: 8 }, RL: { front: 8 }, CTR: { front: 10 } },
+    criticalLocations: {},
+    inventory: items.map(([equipmentId, location, slotIndex, isOmniPod], i) => ({ instanceId: `inv-${String(i)}`, equipmentId, location, slotIndex, ...(isOmniPod ? { isOmniPod } : {}) })),
+    ...o.more,
+  };
+}

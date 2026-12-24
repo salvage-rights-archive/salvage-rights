@@ -663,17 +663,17 @@ function ClassicHome({ type }: { type: ClassicType }) {
         message = wrong;
         setOfferGothic(true);
       }
-      // Jeff's BattleTech Tools writes a list of designs, without a kind of its own.
-      const jbt = !message && kindOf === undefined && typeof parsed === "object" ? await import("../rules/builder-files/jbt-file") : undefined;
-      const others = jbt?.jbtMechs(parsed);
+      // Jeff's BattleTech Tools and OmniMech Lab write designs without a kind of their own.
+      const readers = !message && kindOf === undefined && typeof parsed === "object" ? await import("../rules/builder-files/jbt-file") : undefined;
+      const others = readers?.jsonDesigns(parsed);
       if (!message && kindOf !== "library" && !others && chosen.size > MAX_IMPORT_BYTES) message = "That file is too large to be a 'Mech file.";
-      if (!message && jbt && others) {
+      if (!message && others) {
         const said: string[] = [];
         let count = 0;
         const done = await attempt(STORAGE_WRITE_FAILED, async () => {
           const catalog = await loadCatalog();
-          for (const save of others) {
-            const design = jbt.fromJbt(save, catalog, edition, new Date().toISOString(), () => crypto.randomUUID());
+          for (const read of others.read) {
+            const design = read(catalog, edition, new Date().toISOString(), () => crypto.randomUUID());
             const notes = [...design.notes];
             if ("failed" in design) notes.push(`Not imported. ${design.failed}`);
             else {
@@ -691,7 +691,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
             if (notes.length > 0) said.push(`${design.name}: ${notes.join(" ")}`);
           }
         });
-        if (done && (await reload(storage))) say(withLacks(`${plural(count, "design")} imported from Jeff's BattleTech Tools. Its files give no year, so set each design's year in the editor.`, said));
+        if (done && (await reload(storage))) say(withLacks(`${plural(count, "design")} ${others.said}`, said));
       } else if (!message && kindOf === "library") {
         const library = fromLibraryFile(parsed);
         if (!library.ok) message = library.message;
@@ -1534,7 +1534,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
               }}
             />
             <p id="bt-file-hint" className="bt-hint">
-              One 'Mech or OmniMech, the file Export all makes, or a file of 'Mechs from Jeff's BattleTech Tools (.json). Designs whose id you already have are added as new ones.
+              One 'Mech or OmniMech, the file Export all makes, or a file of 'Mechs from Jeff's BattleTech Tools or OmniMech Lab (.json). Designs whose id you already have are added as new ones.
             </p>
           </div>
         )}

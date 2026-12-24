@@ -12,6 +12,7 @@ import { HOUSE_RULES, TEAM } from "./fan-lists";
 import HexapodRules from "./HexapodRules";
 import NotFound from "./NotFound";
 import SiteRulesText from "./SiteRulesText";
+import { ArmouryRpgRules, StablesRpgRules } from "./Solaris7CampaignRules";
 import Solaris7MechRules from "./Solaris7MechRules";
 import Solaris7VehicleRules from "./Solaris7VehicleRules";
 import "../classic.scss";
@@ -23,6 +24,8 @@ const WRITE_UPS: Readonly<Record<(typeof HOUSE_RULES)[number]["id"], ComponentTy
   "extendable-turret": ExtendableTurretRules,
   "solaris7-mechs": Solaris7MechRules,
   "solaris7-vehicles": Solaris7VehicleRules,
+  "armoury-rpg": ArmouryRpgRules,
+  "stables-rpg": StablesRpgRules,
 };
 
 function ClassPage({ type }: { type: FanTroClass }) {

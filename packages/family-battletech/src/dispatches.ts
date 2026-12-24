@@ -8,6 +8,24 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
     kind: "added",
+    title: "Two campaign games from the old Solaris7 site",
+    text: "Ghast's Armoury RPG and Dark Vampire's Solaris VII Stables RPG are under Fan rules, with their tables, to play with your group. Each page says what the author wrote and what is ours.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "news",
+    title: "Seven Lionel Industries designs are on Mordel",
+    text: "The Coffin, the Hunter HTR-3F and HTR-4B, the Lynx, the Ranger, the Riveter and the Yellowjacket YLJ-3 are public on Mordel now, with credit to where we found them. The armory keeps its rows and links to them there.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
+    title: "'Mechs from OmniMech Lab",
+    text: "The Classic home's Import a file now takes the .json files of OmniMech Lab, one design or the list its database exports, and saves each 'Mech to your library. The program does not place every part, so each design says what is left to add. We had no saved file to test with, only the program itself; tell us if yours comes in wrong.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
     title: "Fan scenarios: ten battles to play",
     text: "The Fan TROs have a new tile, Scenarios. It opens with seven battles by Arjade's Rangers, from a horde that doubles when it dies to a raid on a gun that reaches the whole board; UrbanMech tag-team wrestling and the BattleTech Olympics from WaypointZero; and a Spanish group's ambush of the Ghost Bears on Tukayyid. All are in our words, and each links its page, which is still online.",
   },
