@@ -243,6 +243,18 @@ export const SITE_SCENARIOS: readonly SiteScenario[] = [
     ],
   },
   {
+    id: "minimod-outreach", site: "cbt_italia", maker: "Lorenz, CBT Italia", name: "MiniMod: Outreach", line: "Four forces in Harlech, each with orders the others do not know.", url: "http://cbt-italia.50webs.com/Report.html", language: "Italian",
+    ours: "The page is a report of an event for four players in April 2006. It does not print the points in full, so agree on them first. It goes best with a referee who hands out the orders.",
+    parts: [
+      ["Board", "The outskirts of Harlech on Outreach, mostly city. The game lasts 9 turns."],
+      ["Orders", "Each player knows only their own. Let each read one of the next four parts and no more."],
+      ["Wolf's Dragoons", "Enter in turn 1 from one long edge. Destroy every other 'Mech and trust nobody. Killing Waco helps but is not enough. Archer with Clan technology (Wolf, 1/2), Orion ON2-M (2/3), Imp IMP-3E, Shogun, Thunderbolt TDR-10SE, Wolfhound WLF-3S and Jackal JA-KL-55 (all 3/4)."],
+      ["Waco Rangers", "Enter from the opposite long edge. Killing Wolf is worth most, other Dragoons come next, and anyone else almost nothing. BattleMaster BLR-3M (Waco, 2/3), Striker STR-2C, Warhammer WHM-7M and Marauder MAD-5D (all 3/4)."],
+      ["51st Dark Panzer Jaegers", "Enter from the same edge as the Rangers. First kill an executive of Blackwell Industries and destroy a building, then any 'Mech that is not yours or Waco's. Cerberus, Tempest TMP-3M and Initiate INI-02 (all 3/4), Grim Reaper (4/5)."],
+      ["Skull Crushers", "Enter from a short edge. Bring an APC with the executive to the far short edge, and save your 'Mechs the same way. Fire only if you are fired on. Victor VTR-10D (2/3), Catapult CPT-1C, Bushwacker BSW-1X and Phoenix Hawk PXH-3M (all 3/4)."],
+    ],
+  },
+  {
     id: "new-dallas", site: "psbwar", maker: "Borsuczy warsztat", name: "Scrap Raiders: New Dallas", line: "Hold off the Word of Blake while technicians look for a bunker.", url: "http://psbwar.blogspot.com/2015/01/xxiv-pg-scrap-raiders-new-dallas-cz1.html", language: "Polish",
     ours: "The page is a report of the battle as played, with photos. We took the set-up from it; pick other units as you like.",
     parts: [

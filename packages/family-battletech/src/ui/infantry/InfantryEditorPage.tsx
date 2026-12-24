@@ -28,7 +28,7 @@ import InfantryDiagram from "./InfantryDiagram";
 import ListedInfantryEditor from "./ListedInfantryEditor";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { CLASSIC_HOME, editorHref, sheetHref } from "./routes";
-import { solaris7InfantryOf } from "../../rules/solaris7-infantry";
+import { fanInfantryOf } from "../../rules/live-infantry";
 import { downloadInfantry, openInfantryStorage } from "./storage";
 import type { InfantryStorage } from "./storage";
 import "../aero/aero.scss";
@@ -54,8 +54,8 @@ export default function InfantryEditorPage() {
         const entry = await storage.get(id);
         if (!live) return;
         if (!entry) {
-          // A platoon of the Solaris7 forum opens unsaved; Save keeps it.
-          const design = solaris7InfantryOf(id);
+          // A fan-made platoon of the app opens unsaved; Save keeps it.
+          const design = fanInfantryOf(id);
           setLoaded(design === undefined ? { state: "missing" } : { state: "ready", storage, catalog, record: design, unsaved: true });
         }
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });

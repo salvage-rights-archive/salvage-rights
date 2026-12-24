@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "A Crab from Canopus, the 122nd Militia, and secrets on Outreach",
+    text: "Three more finds from sites that are still online. The BattleTech Pride Anthology's Crab CRB-57 Canopus Special, with twin plasma cannons and a Void Signature System, and the ComStar blog's 122nd Militia, a tracked platoon in ballistic plate, are now under Fan units. Under Fan scenarios, CBT Italia's MiniMod sends four forces into Harlech, each with orders the others do not know.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Clan Wolf goes to space: three ships of the Vanguard Naval Group",
     text: "Marauder's BattleTech Site, gone from the web since the early 2000s, gave his Clan Wolf unit a fleet of its own. Three of its ships are now under Fan units for BattleSpace, with the figures from his page: the heavy cruiser Arctic Wolf, the Victory class Nova carrier, and the Achillies-C class assault DropShip.",
   },

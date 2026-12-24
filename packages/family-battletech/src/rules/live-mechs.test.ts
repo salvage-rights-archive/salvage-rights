@@ -14,7 +14,7 @@ import { readDigest } from "./testdata/read-digest";
 
 const BLOCKS = ["no-table-row", "no-ammunition-row", "unknown-mount", "jump-equipment", "pv-needs-card", "damage-blocked"];
 /** The pages that print one. The Victor's says 1,893; its row says so to the player. */
-const PRINTED: Readonly<Record<string, number>> = { "froggie-hbk-6g": 1283, "froggie-vtr-10l2": 1879, "froggie-thunderbolt-iic-3": 1920, "future-caz-1l": 1215, "comstar-rnk-1d": 2423, "comstar-tnt-1a": 1656,
+const PRINTED: Readonly<Record<string, number>> = { "froggie-hbk-6g": 1283, "froggie-vtr-10l2": 1879, "froggie-thunderbolt-iic-3": 1920, "future-caz-1l": 1215, "comstar-rnk-1d": 2423, "comstar-tnt-1a": 1656, "pride-crb-57": 1739,
   "mfuk-axm-2na": 1156, "mfuk-cn9-ylw4": 1327, "mfuk-dreadnought-mk-i": 1204, "mfuk-highlander-iic-uk": 2797, "mfuk-hydra": 1855, "mfuk-jagermech-iic": 2732, "mfuk-jagermech-iic-v2": 2822, "mfuk-mackie-m5k-10e": 1864,
   "mfuk-templar-crg-1g": 1030, "mfuk-warhammer-6-wdr": 2330, "mfuk-iron-bear-prime": 1781, "mfuk-iron-bear-a": 1585, "mfuk-iron-bear-b": 1947, "mfuk-iron-bear-c": 2255, "mfuk-iron-bear-d": 1655, "mfuk-iron-bear-e": 1857,
   "mfuk-lykophos-prime": 2647, "mfuk-lykophos-a": 2729, "mfuk-lykophos-b": 2961, "mfuk-lykophos-c": 3133, "mfuk-tree-frog-prime": 1533, "mfuk-tree-frog-a": 1502, "mfuk-tree-frog-b": 1326, "mfuk-tree-frog-c": 1585,

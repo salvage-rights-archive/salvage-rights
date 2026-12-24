@@ -6,7 +6,7 @@ import type { Catalog } from "../../rules/catalog";
 import { infantryBv, infantryCost, platoonOf } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
-import { INK } from "../sheet/text";
+import { INK, squeeze } from "../sheet/text";
 import FigureDiagram from "../doll/figure-diagram";
 import InfantryDoll, { fitInfantryDoll, infantryLayout } from "../doll/infantry-doll";
 import { bvWord } from "../../data/editions";
@@ -134,7 +134,7 @@ export default function InfantrySheet({ record, catalog }: { record: InfantryRec
           ))}
         </g>
       )}
-      <text x={40} y={H - 30} fontSize={18} fill={INK}>{TRADEMARK_LINE}</text>
+      <text x={40} y={H - 30} fontSize={18} fill={INK} {...squeeze(TRADEMARK_LINE, 18, 1620)}>{TRADEMARK_LINE}</text>
     </svg>
   );
 }

@@ -15,7 +15,8 @@ const OPEN_TRO: LiveMechSite = { id: "aanhet", maker: "Denebola's Warriors and O
 const FROGGIE: LiveMechSite = { id: "ajfroggie", maker: "Froggie's BattleTech Page" };
 const INTO_THE_FUTURE: LiveMechSite = { id: "battletechfuture", maker: "Battletech Into The Future", edition: "total-warfare" };
 const COMSTAR_BLOG: LiveMechSite = { id: "comstar_home_blog", maker: "ComStar blog", edition: "total-warfare" };
-export const LIVE_MECH_SITES: readonly LiveMechSite[] = [OPEN_TRO, FROGGIE, INTO_THE_FUTURE, COMSTAR_BLOG, OLD_BATTLETECH];
+const PRIDE: LiveMechSite = { id: "prideanthology", maker: "BattleTech Pride Anthology", edition: "total-warfare" };
+export const LIVE_MECH_SITES: readonly LiveMechSite[] = [OPEN_TRO, FROGGIE, INTO_THE_FUTURE, COMSTAR_BLOG, PRIDE, OLD_BATTLETECH];
 
 /** [id, chassis, model, tons, site, its page, designer where the page names one, what a player should know of our build, tons its page leaves unused, the OmniMech it is a configuration of] */
 export type LiveMechRow = readonly [id: string, chassis: string, model: string, tons: number, site: LiveMechSite, page: string, by?: string, remark?: string, unused?: number, omni?: string];
@@ -38,5 +39,6 @@ export const LIVE_MECHS: readonly LiveMechRow[] = [
   ["future-caz-1l", "Cazador", "CAZ-1L", 50, INTO_THE_FUTURE, "https://battletechfuture.com/battletech-homebrew-rules/caz-series-cazador-is/", "Professor Heyteen", "It is not the Clans' 35-ton Cazador. We chose the place of its heat sinks and jump jets."],
   ["comstar-rnk-1d", "Ragnarok", "RNK-1D", 50, COMSTAR_BLOG, "https://comstar.home.blog/2023/12/16/bad-moon-mercenaries-it-all-costs-c-bills/", undefined, "A prototype for the blog's Bad Moon campaign. Its sheet leaves 2 tons unused.", 2],
   ["comstar-tnt-1a", "Tantrum", "TNT-1A", 50, COMSTAR_BLOG, "https://comstar.home.blog/2023/12/16/bad-moon-mercenaries-it-all-costs-c-bills/", undefined, "A prototype for the blog's Bad Moon campaign. Its sheet leaves half a ton unused.", 0.5],
+  ["pride-crb-57", "Crab", "CRB-57 Canopus Special", 50, PRIDE, "https://prideanthology.itch.io/2025", undefined, "The anthology gives it as a free record sheet. The sheet names no year, so ours is a guess."],
   ...OLD_BATTLETECH_MECHS,
 ];

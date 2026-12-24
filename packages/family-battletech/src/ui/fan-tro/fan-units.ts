@@ -2,6 +2,7 @@
 // (what groups it, chassis-groups.ts), its model, its maker, and where it opens.
 import { pleiadesWiring } from "../../data/fan-tro-wiring";
 import type { Wiring } from "../../data/fan-tro-wiring";
+import { LIVE_INFANTRY } from "../../data/live-infantry";
 import { LIVE_MECHS } from "../../data/live-mechs";
 import { LIVE_TRAILER, LIVE_VEHICLES, LIVE_VEHICLES_PAGE, LIVE_VEHICLES_SITE } from "../../data/live-vehicles";
 import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesDesignId } from "../../data/pleiades-designs";
@@ -414,6 +415,23 @@ const liveMechUnits = (): FanUnit[] =>
     return [baseUnit(unit, omni, twin ? model : "", PAGES.mech), unit];
   });
 
+/** The infantry of sites still online (rules/live-infantry.ts). */
+const liveInfantryUnits = (): FanUnit[] =>
+  LIVE_INFANTRY.map(({ id, name: chassis, model, tons, site, page }) => ({
+    chassis,
+    type: "Infantry",
+    mass: massText(tons),
+    id,
+    name: `${chassis} ${model}`,
+    model,
+    maker: site.maker,
+    about: siteHref(site.id),
+    origin: page,
+    editor: `${INFANTRY_EDITOR}?id=${encodeURIComponent(id)}`,
+    sheet: `${INFANTRY_SHEET}?id=${encodeURIComponent(id)}`,
+    wiring: [{ game: "Classic", wired: true }],
+  }));
+
 /** The vehicles of sites still online (rules/live-vehicles.ts). */
 const liveVehicleUnits = (): FanUnit[] =>
   LIVE_VEHICLES.map(([id, chassis, model, tons]) => {
@@ -469,7 +487,7 @@ const builtForWarUnits = (): FanUnit[] =>
     return omni !== undefined && BUILT_FOR_WAR_UNITS.find((row) => row.omni === omni)?.id === id ? [baseUnit(unit, omni, "", pages), unit] : [unit];
   });
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...oldSiteShips(), ...liveMechUnits(), ...liveVehicleUnits(), ...builtForWarUnits(), ...bcg3025Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...oldSiteShips(), ...liveMechUnits(), ...liveVehicleUnits(), ...liveInfantryUnits(), ...builtForWarUnits(), ...bcg3025Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);
