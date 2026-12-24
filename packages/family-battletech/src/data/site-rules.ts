@@ -3,6 +3,7 @@
 import { DARK_PHOENIX, DARK_PHOENIX_ID, DARK_PHOENIX_URL } from "./dark-phoenix";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, DRAGONS_HOBBIES_RULES, DRAGONS_HOBBIES_RULES_CREDIT, DRAGONS_HOBBIES_RULE_PAGES } from "./dragons-hobbies";
 import type { HexapodRule } from "./hexapod";
+import { OUTWORLDS_WASTES_RULES } from "./outworlds-wastes";
 
 export interface SiteRules {
   /** The site's id among the recovered sites (data/archaeology-leads.ts), and the rule page's own. */
@@ -24,6 +25,7 @@ const RENEGADE = "https://ourbattletech.com/wp-content/uploads/2011/02/";
 const SUNDERED = "https://www.sunderedepoch.org/images/pdfs/BattleTech/";
 
 export const SITE_RULES: readonly SiteRules[] = [
+  OUTWORLDS_WASTES_RULES,
   {
     id: DRAGONS_HOBBIES_ID,
     maker: DRAGONS_HOBBIES,

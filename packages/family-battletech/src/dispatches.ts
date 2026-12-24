@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Outworlds Wastes: a league with a story",
+    text: "BattleTech: Outworlds Wastes, edited by Jeremy L Thompson, is a league where you pay for every repair and pilot in C-bills. Its rules are now a page under Fan rules. Under Fan scenarios are eight quick battles, three campaigns of five or six linked ones, from a buried Castle Brian to a tyrant with a very long name, a guide to its twelve packs for a game master, and four battles for Pride Month. The site is still online, so the words are ours and the links are its own.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
+    title: "Operation Lancaster: 535 unit files you can import",
+    text: "Devin Ramsey's fan sourcebook comes with a MegaMekLab file for every design in it, from battle armor to WarShips. We link the download and keep no copy. To open them all, the import now also reads the ProtoMechs, inferno, flak and Thunder rounds and squad attacks of older MegaMek files.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "The machines of Aberystwyth, from a police car to a WarShip",
     text: "Cavalier Cavalry Productions drew up a small readout for the home world of its own mercenaries. Under Fan units you now find the Dove rescue helicopter, the Oldsmobile Cutlass that polices the highways, the Dieter attack helicopter, two patrol ships for its seas, the Last Rites, a King Crab rebuilt with Clan guns, and the Indianapolis, a WarShip that outruns DropShips.",
   },

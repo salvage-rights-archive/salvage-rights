@@ -106,6 +106,8 @@ export const ENGINES: [code: number, id: string, clan?: string][] = [
 /** Transport bays counted in cubicles: MegaMek's keyword and our bay kind. */
 export const UNIT_BAYS: [keyword: string, kind: string][] = [
   ["mekbay", "mech"],
+  // Older files spell it so; the first one is what we write.
+  ["mechbay", "mech"],
   ["asfbay", "fighter"],
   ["smallcraftbay", "small-craft"],
   ["protomekbay", "protomech"],

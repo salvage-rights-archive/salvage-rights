@@ -41,6 +41,7 @@ describe("ProtoMech .blk files", () => {
   it("knows its own files (and 4 more checks, each labelled in the body)", () => {
     // knows its own files
     expect(isProtoBlk(RUNNER)).toBe(true);
+    expect(read(RUNNER.replace("ProtoMek", "ProtoMech")).record.name).toEqual({ chassis: "Testling", model: "2" });
     expect(isProtoBlk(file({ UnitType: ["BattleArmor"] }))).toBe(false);
     // reads the chassis, movement, armor and items
     {

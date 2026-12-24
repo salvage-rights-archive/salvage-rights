@@ -2,6 +2,7 @@
 // set the battle up and play it, with a link to its page, which has the story, the pictures and the rest.
 
 import { COMSTAR_SCENARIOS } from "./comstar-scenarios";
+import { OUTWORLDS_WASTES_SCENARIOS } from "./outworlds-wastes";
 
 export interface SiteScenario {
   readonly id: string;
@@ -308,5 +309,6 @@ export const SITE_SCENARIOS: readonly SiteScenario[] = [
       ["18. Last Stand at the SLDF Facility", "The defeat. You hold the floor of a canyon; the enemy has your weight and 80 tons more, is two skills better, and comes from every edge. Each 'Mech it loses is replaced twice, by one within 5 tons and one skill worse. Take as many with you as you can."],
     ],
   },
+  ...OUTWORLDS_WASTES_SCENARIOS,
   ...COMSTAR_SCENARIOS,
 ];

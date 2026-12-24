@@ -193,6 +193,21 @@ export const ALT_NAMES: Record<AltSource, AltName[]> = {
     { name: "ArrowIVFuel-AirAmmo", id: "ammo-fuel-air-arrow-iv" },
     { name: "ArrowIVInferno-IVAmmo", id: "ammo-inferno-iv" },
     { name: "ArrowIVThunder (FASCAM)Ammo", id: "ammo-thunder-fascam-artillery" },
+    // Older MegaMek files name the launcher or autocannon a special round is for; we have one row for every size.
+    ...[2, 4, 6].flatMap((tubes): AltName[] => [
+      { name: `Ammo SRM-${String(tubes)} Inferno`, id: "ammo-inferno", kind: "name" },
+      { name: `Ammo SRM-${String(tubes)} (Clan) Inferno`, id: "ammo-inferno-clan", bothSides: true, kind: "name" },
+    ]),
+    ...[5, 10, 15, 20].flatMap((tubes): AltName[] => [
+      { name: `Ammo LRM-${String(tubes)} Thunder`, id: "ammo-thunder", kind: "name" },
+      { name: `Ammo LRM-${String(tubes)} (Clan) Thunder`, id: "ammo-thunder-clan", bothSides: true, kind: "name" },
+    ]),
+    ...[2, 5, 10, 20].flatMap((size): AltName[] => [
+      { name: `Flak Ammo AC/${String(size)}`, id: "ammo-flak-ac", kind: "name" },
+      { name: `Flechette Ammo AC/${String(size)}`, id: "ammo-flechette", kind: "name" },
+    ]),
+    { name: "BAMagshotGR", id: "ba-magshot-gauss-rifle", kind: "name" },
+    { name: "Fluid Suction System[Standard]", id: "fluid-suction-system", kind: "name" },
     // The 'Mech mortars' shaped-charge round is TO:AUE's armor-piercing (shaped-charge) munition, one row for every mortar size.
     { name: "Ammo SC Mortar-1", id: "ammo-mortar-armor-piercing-shaped-charge" },
     { name: "Ammo SC Mortar-2", id: "ammo-mortar-armor-piercing-shaped-charge" },

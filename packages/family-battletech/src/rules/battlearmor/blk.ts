@@ -7,6 +7,7 @@
 import { armorTypeOf, manipulatorOf } from "../../data/battlearmor";
 import type { BaLocation } from "../../data/battlearmor";
 import type { RulesLevel } from "../../data/chassis";
+import { altRow } from "../alt-names";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { weaponName, weaponRow } from "../infantry/blk";
 import { decimal, readBlocks } from "../megamek/blocks";
@@ -212,7 +213,11 @@ function rowNamed(name: string, techBase: BaTechBase, catalog: Catalog): Equipme
   }
   // A row MegaMek has no name for is written as ours after "IS " or "CL ".
   const ours = /^(IS|CL) (.+ \(Battle Armor\))$/.exec(name);
-  return ours ? catalog.match(ours[2] ?? "", ours[1] === "CL" ? "clan" : "inner-sphere") : undefined;
+  if (ours) return catalog.match(ours[2] ?? "", ours[1] === "CL" ? "clan" : "inner-sphere");
+  // A name only older files use (data/alt-names.ts), where it is a battle armor item.
+  const side = /^(IS|CL)(?=BA)/.exec(name)?.[1];
+  const older = altRow("megamek", name.slice(side?.length ?? 0), side === "IS" ? "inner-sphere" : side === "CL" ? "clan" : techBase, catalog);
+  return older?.id.startsWith("ba-") ? older : undefined;
 }
 
 const stemOf = (id: string) => id.replace(/-(is|clan)$/, "");
@@ -257,6 +262,9 @@ function lineOf(text: string): Line {
 }
 
 /** Turns the text of a .blk battle armor file into a record, unsaved, with notes for the player. */
+/** The attacks every squad may make, which older MegaMek files list among its equipment. The rules give them by the suit, so they are no items. */
+const SQUAD_ATTACKS = new Set(["swarmmek", "swarmweaponmek", "stopswarm", "legattack"]);
+
 export function fromBaBlk(text: string, catalog: Catalog, editionId: string, now: string, newId: () => string): BaImport {
   try {
     void now;
@@ -351,7 +359,7 @@ function convert(text: string, catalog: Catalog, editionId: string, newId: () =>
       const line = lineOf(text);
       const entry: { name: string; mount?: BaMount } = { name: line.name.toLowerCase() };
       here.push(entry);
-      if (line.name === "") continue;
+      if (line.name === "" || SQUAD_ATTACKS.has(entry.name)) continue;
       if (armorWords !== undefined && trooper === undefined && line.name.replace(/^(IS|Clan) /i, "").toLowerCase() === armorWords.toLowerCase()) {
         const place = line.location || "body";
         slots[place] = (slots[place] ?? 0) + 1;

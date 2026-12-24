@@ -13,6 +13,11 @@ describe("altRow", () => {
     expect(altRow("megamek", "ArrowIVFuel-AirAmmo", "inner-sphere", catalog)?.id).toBe("ammo-fuel-air-arrow-iv-is");
     expect(altRow("megamek", "ArrowIVInferno-IVAmmo", "clan", catalog)?.id).toBe("ammo-inferno-iv-clan");
     expect(altRow("megamek", "ArrowIVThunder (FASCAM)Ammo", "inner-sphere", catalog)?.id).toBe("ammo-thunder-fascam-artillery-is");
+    expect(altRow("megamek", "Ammo SRM-6 Inferno", "inner-sphere", catalog)?.id).toBe("ammo-inferno-is");
+    expect(altRow("megamek", "Ammo SRM-4 (Clan) Inferno", "inner-sphere", catalog)?.id).toBe("ammo-inferno-clan");
+    expect(altRow("megamek", "Ammo LRM-10 Thunder", "inner-sphere", catalog)?.id).toBe("ammo-thunder-is");
+    expect(altRow("megamek", "Flak Ammo AC/5", "inner-sphere", catalog)?.id).toBe("ammo-flak-ac-is");
+    expect(altRow("megamek", "Flechette Ammo AC/5", "inner-sphere", catalog)?.id).toBe("ammo-flechette-is");
     expect(altRow("megamek", "No Such Item", "inner-sphere", catalog)).toBeUndefined();
   });
 

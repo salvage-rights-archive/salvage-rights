@@ -529,3 +529,22 @@ test("table rules of sites still online, the C4 parts and the import pages are c
   await expect(page.getByText(/Oldtimer/).first()).toBeVisible();
   await page.screenshot({ path: info.outputPath("oldtimer.png"), fullPage: true });
 });
+
+test("Outworlds Wastes and Operation Lancaster: site, league rules and scenarios are clean at 320 px and on a laptop", async ({ page }, info) => {
+  test.setTimeout(120_000);
+  for (const [name, path] of [
+    ["wastes", "/archaeology/site?id=outworlds_wastes"],
+    ["wastes-rules", "/rules/rule?id=outworlds_wastes"],
+    ["renorsal", "/scenarios/scenario?id=outworlds-renorsal"],
+    ["lancaster", "/archaeology/site?id=operation_lancaster"],
+  ] as const) {
+    for (const width of [320, 1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(`${FAN}${path}`);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      expect((await new AxeBuilder({ page }).analyze()).violations, name).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
+      await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
+    }
+  }
+});

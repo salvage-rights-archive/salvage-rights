@@ -18,7 +18,8 @@ import type { ProtoMount, ProtoRecord } from "./record";
 
 export type ProtoImport = { ok: true; record: ProtoRecord; notes: string[] } | { ok: false; message: string };
 
-const UNIT_TYPE = /^protomek$/i;
+/** Older MegaMek files say ProtoMech. */
+const UNIT_TYPE = /^protome(?:k|ch)$/i;
 
 /** True for a .blk file that holds a ProtoMech. */
 export const isProtoBlk = (text: string): boolean => UNIT_TYPE.test(readBlocks(text).get("unittype")?.[0] ?? "");

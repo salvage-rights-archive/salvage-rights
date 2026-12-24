@@ -104,6 +104,12 @@ describe("aerospace .blk files", () => {
     expect(bare(read(old).record)).toEqual(bare(read(FIGHTER).record));
   });
 
+  it("takes no item from the armor's own slot lines", () => {
+    const { record, notes } = read(FIGHTER.replace("<Nose Equipment>", "<Nose Equipment>\nClan Ferro-Aluminum\nIS Heavy Ferro-Aluminum"));
+    expect(record.mounts).toHaveLength(read(FIGHTER).record.mounts.length);
+    expect(notes.join(" ")).not.toContain("Ferro-Aluminum");
+  });
+
   it("writes a fighter that reads back the same", () => {
     const { text, fileName, warnings } = roundTrip(FIGHTER);
     expect(fileName).toBe("Testhawk TH-1.blk");
@@ -216,6 +222,13 @@ describe("aerospace .blk files", () => {
     expect(vessel(first, catalog)?.tally.unknown).toEqual([]);
   });
 
+  it("reads the word an older MegaMek wrote for a 'Mech bay", () => {
+    const ship = (word: string) => file([["UnitType", "Dropship"], ["Name", "Egg"], ["year", 3057], ["type", "IS Level 2"], ["motion_type", "Spheroid"], ["transporters", `${word}:4.0:1:1`], ["SafeThrust", 3], ["heatsinks", 50], ["armor", 100, 90, 90, 80], ["tonnage", "3000.0"]]);
+    const bays = read(ship("mechbay")).record.bays;
+    expect(bays).toHaveLength(1);
+    expect(bays).toEqual(read(ship("mekbay")).record.bays);
+  });
+
   it("keeps an aerodyne DropShip's rear wing mounts as aft fire", () => {
     const { first } = roundTrip(
       file([
@@ -243,6 +256,10 @@ describe("aerospace .blk files", () => {
     expect(first.armor.points).toEqual({ NO: 90, FL: 80, FR: 81, AF: 70, AL: 60, AR: 61 });
     expect(first.systems).toEqual({ "docking-hardpoint": 2, "repair-pressurized": 1, "lithium-fusion-battery": 1, "grav-deck-small": 1, "grav-deck-medium": 1 });
     expect(find(first, "ar-10-launcher-is")[0]?.arc).toBe("LB");
+    // An older MegaMek lists the battery among the equipment.
+    const older = read(text.replace(/<lithium-fusion>[^<]*<\/lithium-fusion>/, "").replace("ISMobileHPG", "ISMobileHPG\nLithumFusion")).record;
+    expect(older.systems).toEqual(first.systems);
+    expect(older.mounts).toHaveLength(first.mounts.length);
     const shells = first.mounts.find((m) => m.name === "Ammo NAC/35");
     expect(shells).toBeUndefined();
     expect(find(first, "ammo-nac-35-is")[0]).toMatchObject({ arc: "NO", bay: "bay-1" });

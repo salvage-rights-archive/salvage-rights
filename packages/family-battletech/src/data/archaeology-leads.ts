@@ -69,8 +69,10 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "prideanthology", title: "BattleTech Pride Anthology", url: "https://prideanthology.itch.io/", credit: "Battletech Pride Anthology", counts: { Units: 1 } },
   { id: "geo-simpod", title: "BattleTech SimPod: Ronin Wars", url: "http://geocities.com/cornath.geo/holo/btsp.html", archive: "https://web.archive.org/web/20090831043317/http://geocities.com/cornath.geo/holo/btsp.html", credit: "the site's author", counts: { Scenarios: 1 }, offline: true },
   { id: "battletech_force_builder", title: "BattleTech Spreadsheet Force Builder (TaupeLeader)", url: "https://docs.google.com/spreadsheets/d/11A5dAp2ClIOsHd6oIrqYBD64dUTNFeMSkEFRAYSHVnU/edit?usp=sharing", credit: "TaupeLeader", counts: { Tools: 1 } },
-  { id: "operation_lancaster", title: "BattleTech: Operation Lancaster", url: "https://battletechfanon.fandom.com/wiki/Operation_Lancaster", credit: "the fan sourcebook's contributors", counts: { Units: 1, Campaigns: 1 } },
-  { id: "outworlds_wastes", title: "BattleTech: Outworlds Wastes", url: "https://outworlds-wastes.jeremylt.org/", credit: "the site's author", counts: { Campaigns: 1 } },
+  { id: "operation_lancaster", title: "BattleTech: Operation Lancaster", url: "https://battletechfanon.fandom.com/wiki/Operation_Lancaster", credit: "Devin Ramsey and contributors", counts: { Units: 130, Campaigns: 1 }, megamek: { files: 535, gaps: 6 }, importable: [
+    ["All 535 MegaMekLab files, by unit type (.rar)", "https://www.dropbox.com/s/089rujkp7fa2pn1/BattleTech%20-%20OpLancaster%20MegaMekLab%20Files.rar?dl=0"],
+  ] },
+  { id: "outworlds_wastes", title: "BattleTech: Outworlds Wastes", url: "https://outworlds-wastes.jeremylt.org/", credit: "Jeremy L Thompson and players of the Colorado BattleTech Discord", counts: { Rules: 2, Scenarios: 16, Campaigns: 4 } },
   { id: "bcg3025", title: "BCG3025 (Battle Commander Guide 3025)", url: "http://www.marimo.or.jp/~fgmaster/bcg/", credit: "the BCG3025 contributors", counts: { Units: 47 } },
   { id: "geo-bofh_tk", title: "bofh_tk BattleTech Archives", url: "http://geocities.com/bofh_tk/", archive: "https://web.archive.org/web/20090726022328/http://geocities.com/bofh_tk/", credit: "bofh_tk", counts: { Units: 22 }, offline: true },
   { id: "psbwar", title: "Borsuczy warsztat (Poland)", url: "http://psbwar.blogspot.com/", credit: "the site's author", counts: { Scenarios: 3 } },

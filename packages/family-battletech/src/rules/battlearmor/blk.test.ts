@@ -154,6 +154,14 @@ describe("battle armor .blk files", () => {
     expect(roundTrip(record)).toEqual(bare(record));
   });
 
+  it("takes no item from the attacks an older MegaMek lists among the equipment", () => {
+    const { record, notes } = read(file({ "Squad Equipment": ["SwarmMek", "SwarmWeaponMek", "StopSwarm", "LegAttack", "ISBAMagshotGR:RA"] }));
+    expect(record.mounts.map((m) => m.equipmentId)).toEqual(["ba-magshot-gauss-rifle-is"]);
+    expect(notes.join(" ")).not.toContain("Not in our equipment table");
+    // The name says whose it is, whatever suit carries it.
+    expect(read(file({ type: ["Clan Level 3"], armor_tech: [2], "Point Equipment": ["ISBAMagshotGR:Body"] })).record.mounts.map((m) => m.equipmentId)).toEqual(["ba-magshot-gauss-rifle-is"]);
+  });
+
   it("keeps ammunition with no launcher, one trooper's items and unknown codes", () => {
     const { record, notes } = read(file({ armor_type: [99], weightclass: [9], "Squad Equipment": ["MadeUp Ammo:Body:Shots3#"], "Trooper 2 Equipment": ["ISBASmallLaser:RA"] }));
     expect(record.weightClass).toBe("weight class code 9");

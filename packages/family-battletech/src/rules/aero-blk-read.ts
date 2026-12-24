@@ -210,13 +210,19 @@ function readEquipment(blocks: Map<string, string[]>, record: AeroRecord, megame
         continue;
       }
       // The armor's own slot lines are said by the armor type; Naval C3 is a ship system.
-      if (isFighter(record.unitType) && /^(IS|CL|Clan)\s*(Vehicular Stealth|Reflective|Ferro-Lamellor|Reactive)$/i.test(name)) {
+      if (isFighter(record.unitType) && /^(IS|CL|Clan)\s*(Vehicular Stealth|Reflective|Ferro-Lamellor|Reactive|(?:Light |Heavy )?Ferro-Aluminum)$/i.test(name)) {
         (megamek.armorLines ??= []).push({ arc: block.arc, line });
         here.push(undefined);
         continue;
       }
       if (name === "ISNC3") {
         record.systems = { ...record.systems, "naval-c3": (record.systems?.["naval-c3"] ?? 0) + 1 };
+        here.push(undefined);
+        continue;
+      }
+      // An older MegaMek lists the battery among a ship's equipment, spelled so.
+      if (large && name === "LithumFusion") {
+        record.systems = { ...record.systems, "lithium-fusion-battery": 1 };
         here.push(undefined);
         continue;
       }
