@@ -18,6 +18,7 @@ import { CLAN_2830_GEAR } from "../data/clan-2830";
 import { DRAGONS_HOBBIES_GEAR } from "../data/dragons-hobbies";
 import { SOLARIS7_MECH_GEAR } from "../data/solaris7-mech-gear";
 import { VIDEO_GAME_GEAR } from "../data/video-game-weapons";
+import { FROGGIE_GEAR } from "../data/froggie-gear";
 import { SOLARIS7_VEHICLE_GEAR } from "../data/solaris7-vehicle-gear";
 import { ARCHAEOLOGY_EQUIPMENT } from "../data/archaeology-tro";
 import { SHEET_ALIASES, sheetNameVariants } from "../data/equipment/names";
@@ -475,7 +476,7 @@ export function loadCatalog(): Promise<Catalog> {
       import("../data/equipment/battletechnology"),
       import("../data/solaris7-weapons"),
     ]);
-    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS, ...battletechnology.BATTLETECHNOLOGY_ROWS, ...battletechnology.BATTLETECHNOLOGY_NEW_ROWS, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT, ...EXTENDABLE_TURRET_EQUIPMENT, ...SOLARIS7_VEHICLE_GEAR, ...SOLARIS7_MECH_GEAR, ...DRAGONS_HOBBIES_GEAR, ...CLAN_2830_GEAR, ...DARK_PHOENIX_GEAR, ...VIDEO_GAME_GEAR, ...solaris7Weapons.SOLARIS7_WEAPONS, ...ARCHAEOLOGY_EQUIPMENT]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
+    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS, ...battletechnology.BATTLETECHNOLOGY_ROWS, ...battletechnology.BATTLETECHNOLOGY_NEW_ROWS, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT, ...EXTENDABLE_TURRET_EQUIPMENT, ...SOLARIS7_VEHICLE_GEAR, ...SOLARIS7_MECH_GEAR, ...DRAGONS_HOBBIES_GEAR, ...CLAN_2830_GEAR, ...DARK_PHOENIX_GEAR, ...VIDEO_GAME_GEAR, ...FROGGIE_GEAR, ...solaris7Weapons.SOLARIS7_WEAPONS, ...ARCHAEOLOGY_EQUIPMENT]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
   })().catch((error: unknown) => {
     loading = undefined; // let a later call try again
     throw error;
@@ -627,10 +628,10 @@ export function launcherFamily(id: string): { feed: Feed; stem: string; size: st
   // The standard machine gun has no size, and its rounds are sold as a bin of so many shots (the armor-piercing round of Solaris7 is for it alone).
   const gun = /^machine-gun-(is|clan)$/.exec(id);
   if (gun) return { feed: "mg", stem: "machine-gun", size: "", side: gun[1] ?? "" };
-  const match = /^(lrm|srm|mml|atm|ac|improved-atm|extended-lrm)-(\d+)-(is|clan)$/.exec(id);
+  const match = /^(lrm|srm|mml|atm|ac|improved-atm|extended-lrm|compact-lrm)-(\d+)-(is|clan)$/.exec(id);
   if (!match) return undefined;
   const stem = match[1] ?? "";
-  return { feed: (stem === "improved-atm" ? "atm" : stem === "extended-lrm" ? "elrm" : stem) as Feed, stem, size: match[2] ?? "", side: match[3] ?? "" };
+  return { feed: (stem === "improved-atm" ? "atm" : stem === "extended-lrm" ? "elrm" : stem === "compact-lrm" ? "lrm" : stem) as Feed, stem, size: match[2] ?? "", side: match[3] ?? "" };
 }
 
 /** The standard ammunition of each launcher on the unit that a special munition of these families fits: the launcher's name and its

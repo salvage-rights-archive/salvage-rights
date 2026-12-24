@@ -13,6 +13,7 @@ import { HEDGEHOG_BV, HEDGEHOG_CITE, HEDGEHOG_ID } from "./dragons-hobbies";
 import { ANTI_AIR_LRM_CITE, CAPTAIN_RAILGUN_CITE, IS_HEAVY_LASER_CITE, RAIL_GUN_CITE, CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE, SCABBARD_CITE, SOLARIS7_MECH_GEAR_BV, SUPPORT_MOUNT_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
 import { COIL_CITE, COIL_IDS, PPC_X_CITE, VIDEO_GAME_BV } from "./video-game-weapons";
+import { ATHENA_CITE, ATHENA_FACTOR, ATHENA_IDS, CB_PPC_CITE, COMPACT_LRM_CITE, COMPACT_LRM_SIZES, DEAD_EYE_CITE, FROGGIE_BV, SPEAR_FACTOR } from "./froggie-gear";
 import { NAVAL_GUN_BV, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE, SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_VALUES } from "./archaeology-sampson-figures";
 import type { SampsonValue } from "./archaeology-sampson-figures";
@@ -297,7 +298,7 @@ export const CASE_ROWS: Record<string, number> = { "case-is": 0, "case-clan": 0,
 /** The targeting computers, and the multiplier a prototype Artemis puts on its launcher in place of 1.2. */
 export const TARGETING_COMPUTER_IDS = ["targeting-computer-is", "targeting-computer-clan"];
 // Artemis V (+30 percent) and Apollo (+15 percent, MRM launchers): TO:AUE pp. 195, 197.
-export const ARTEMIS_IDS: Record<string, number> = { "artemis-iv-is": 1.2, "artemis-iv-clan": 1.2, "prototype-artemis-iv-is": 1.1, "artemis-v-clan": 1.3, "mrm-apollo-fcs-is": 1.15 };
+export const ARTEMIS_IDS: Record<string, number> = { "artemis-iv-is": 1.2, "artemis-iv-clan": 1.2, "prototype-artemis-iv-is": 1.1, "artemis-v-clan": 1.3, "mrm-apollo-fcs-is": 1.15, /* fan-made: the page's 20 percent (data/froggie-gear.ts) */ ...Object.fromEntries(ATHENA_IDS.map((id) => [id, ATHENA_FACTOR])) };
 /** PPC capacitors (TO:AUE pp. 194, 222): the BV of the PPC and its capacitor together replaces the PPC's, and the capacitor adds
  * 5 to its heat. The pair rows carry the double dagger (treat as a Gauss weapon for the Defensive Battle Rating), so every slot
  * of the pair costs 1 point where it is exposed. */
@@ -554,6 +555,8 @@ export const PHYSICAL_BV: Sourced & { rows: Record<string, { factor: number; dam
   rows: {
     "hatchet-is": { factor: 1.5, damage: "hatchet" },
     "sword-is": { factor: 1.725, damage: "sword" },
+    // Fan-made (data/froggie-gear.ts): 1 for every 10 tons, as the retractable blade, times the page's 1.8.
+    "spear-is": { factor: SPEAR_FACTOR, damage: "blade" },
     "retractable-blade-is": { factor: 1.725, damage: "blade" },
     "retractable-blade-clan": { factor: 1.725, damage: "blade" },
     // The chain whip's damage (3) is not changed by TSM or the wielder's weight (TO:AUE p. 101); BV factor TO:AUE p. 195.
@@ -673,6 +676,11 @@ export const WEAPON_BV: BvGroup[] = [
   // James Shirley's weapons (data/clan-2830.ts). The COMNET adds none of its own.
   { cite: CLAN_2830_CITE, checked: "text", rows: [...Object.entries(CLAN_2830_BV).map(([id, [bv, ammoBv]]): BvRow => (id === ASSAULT_GAUSS_ID ? [id, bv, ammoBv, G] : [id, bv, ammoBv])), [COMNET_ID, 0, undefined, { none: true }]] },
   { cite: HEDGEHOG_CITE, checked: "text", rows: ["is", "clan"].map((tech) => [`${HEDGEHOG_ID}-${tech}`, HEDGEHOG_BV[0], HEDGEHOG_BV[1]]) },
+  // Froggie's BattleTech Page (data/froggie-gear.ts): the Battle Values its pages print. The Athena adds none of its own; it raises its launcher's.
+  { cite: CB_PPC_CITE, checked: "text", rows: [["continuous-beam-ppc-is", ...(FROGGIE_BV["continuous-beam-ppc-is"] ?? [0])]] },
+  { cite: DEAD_EYE_CITE, checked: "text", rows: ["dead-eye-large-laser-is", "dead-eye-large-laser-clan"].map((id): BvRow => [id, ...(FROGGIE_BV[id] ?? [0])]) },
+  { cite: COMPACT_LRM_CITE, checked: "text", rows: COMPACT_LRM_SIZES.map((n) => `compact-lrm-${String(n)}-is`).map((id): BvRow => [id, ...(FROGGIE_BV[id] ?? [0])]) },
+  { cite: ATHENA_CITE, checked: "text", rows: ATHENA_IDS.map((id): BvRow => [id, 0, undefined, { none: true }]) },
   // The video games' weapons (data/video-game-weapons.ts). A COIL's figure is multiplied by its 'Mech's speed (rules/bv.ts).
   { cite: COIL_CITE, checked: "text", rows: COIL_IDS.map((id) => [id, VIDEO_GAME_BV[id] ?? 0]) },
   { cite: PPC_X_CITE, checked: "text", rows: [["ppc-x-is", VIDEO_GAME_BV["ppc-x-is"] ?? 0]] },

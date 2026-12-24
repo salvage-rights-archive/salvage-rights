@@ -25,6 +25,7 @@ import { ASSAULT_GAUSS_ID, CLAN_2830_CITE, GAA_22_ID, HAAC_ID } from "./clan-283
 import { HEDGEHOG_CITE, HEDGEHOG_ID } from "./dragons-hobbies";
 import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, IS_HEAVY_LASER_CITE, ONE_SHOT_THUNDERBOLT_CITE, RAIL_GUN_CITE, RECON_POD_CITE } from "./solaris7-mech-gear";
 import { COIL_CITE, PPC_X_CITE } from "./video-game-weapons";
+import { CB_PPC_CITE, COMPACT_LRM_CITE, COMPACT_LRM_SIZES, DEAD_EYE_CITE } from "./froggie-gear";
 import { SOLARIS7_AS_ROWS, SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK } from "./solaris7-weapon-figures";
 
 const SAMPSON = { book: SAMPSON_FIGURES_BOOK, page: 1, checked: "text" as const };
@@ -83,6 +84,11 @@ export const FAN_AS_WEAPON_TABLE: AsWeaponRow[] = [
   fan("ballistic", "Railgun", 5, [0.833, 5, 5, 5], true, [], false, post(CAPTAIN_RAILGUN_CITE.book)),
   // The Rail Gun of Nuts & Bolts: 14 damage at 5/8/12.
   fan("ballistic", "Rail Gun", 1, [1.4, 1.4, null, null], true, [], false, post(RAIL_GUN_CITE.book)),
+  // Froggie's BattleTech Page: the CB-PPC and the Dead Eye by their standard mode, a Compact LRM at the 0.6 of an LRM, all with a minimum of 3 but the lasers.
+  fan("energy", "Continuous Beam PPC", 15, [0.75, 1, 1, null], true, [], false, post(CB_PPC_CITE.book)),
+  fan("energy", "Dead Eye Large Laser", 8, [0.8, 0.8, null, null], true, [], false, post(DEAD_EYE_CITE.book)),
+  { ...fan("energy", "Dead Eye Large Laser", 8, [0.8, 0.8, 0.8, null], true, [], false, post(DEAD_EYE_CITE.book)), tech: "clan" },
+  ...COMPACT_LRM_SIZES.map((n): AsWeaponRow => fan("missile", `Compact LRM ${String(n)}`, 2 + (2 * n) / 5, [(n * 9) / 200, (n * 6) / 100, (n * 6) / 100, null], false, [], false, post(COMPACT_LRM_CITE.book))),
   // The video games' weapons: a COIL at its standing damage, the PPC-X's 15 at the 0.63 of a cluster weapon.
   fan("energy", "COIL-S", 2, [0.3, null, null, null], true, [], false, post(COIL_CITE.book)),
   fan("energy", "COIL-M", 4, [0.5, 0.5, null, null], true, [], false, post(COIL_CITE.book)),
@@ -191,6 +197,10 @@ export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string 
   { id: GAA_22_ID, tech: "is", name: "Autocannon/2" },
   { id: `${HEDGEHOG_ID}-is`, tech: "is", name: "Hedgehog" },
   { id: `${HEDGEHOG_ID}-clan`, tech: "clan", name: "Hedgehog" },
+  { id: "continuous-beam-ppc-is", tech: "is", name: "Continuous Beam PPC" },
+  { id: "dead-eye-large-laser-is", tech: "is", name: "Dead Eye Large Laser" },
+  { id: "dead-eye-large-laser-clan", tech: "clan", name: "Dead Eye Large Laser" },
+  ...COMPACT_LRM_SIZES.map((n) => ({ id: `compact-lrm-${String(n)}-is`, tech: "is" as const, name: `Compact LRM ${String(n)}` })),
   { id: "coil-s-is", tech: "is", name: "COIL-S" },
   { id: "coil-m-is", tech: "is", name: "COIL-M" },
   { id: "coil-l-is", tech: "is", name: "COIL-L" },

@@ -14,6 +14,7 @@ import { HEDGEHOG_BV, HEDGEHOG_ID } from "./dragons-hobbies";
 import { SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
 import { VIDEO_GAME_BV } from "./video-game-weapons";
+import { ATHENA_IDS, FROGGIE_BV, SPEAR_FACTOR } from "./froggie-gear";
 import { SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { bookPage, rulesetOf } from "./rulesets";
 import { SAMPSON_VALUES } from "./archaeology-sampson-figures";
@@ -115,7 +116,8 @@ export const C3 = {
   artillery: ["arrow-iv", "long-tom-artillery", "sniper-artillery", "thumper-artillery"],
 };
 /** Artemis IV: the BV of the launcher it is on goes up by this share, its ammunition does not (note B, pp. 157-158). It serves a standard LRM or SRM launcher, a single-shot one included (p. 131). */
-export const ARTEMIS = { page: 157, factor: 1.2, ids: ["artemis-iv-is", "artemis-iv-clan"], launchers: /^(lrm|srm)-\d+(-os)?-(is|clan)$/ };
+// The Athena (fan-made, data/froggie-gear.ts) follows the Artemis IV rules at the same 20 percent, and the Compact LRM of the same site takes either.
+export const ARTEMIS = { page: 157, factor: 1.2, ids: ["artemis-iv-is", "artemis-iv-clan", ...ATHENA_IDS] as string[], launchers: /^((compact-)?lrm|srm)-\d+(-os)?-(is|clan)$/ };
 /** Arrow IV with homing missiles and a TAG (or, for the Inner Sphere, a C3 master) in play together: 200 points on the final BV (note A, pp. 157-158). */
 export const TAG_ARROW = {
   page: 157,
@@ -159,6 +161,8 @@ export const PHYSICAL = {
   rows: {
     hatchet: { factor: 1.5, tonsPerPoint: 5, bonus: 0, damagePage: 40 },
     sword: { factor: 1.725, tonsPerPoint: 10, bonus: 1, damagePage: 147 },
+    // Fan-made (data/froggie-gear.ts).
+    spear: { factor: SPEAR_FACTOR, tonsPerPoint: 10, bonus: 0, damagePage: 0 },
     // The claw, which only our Custom levels lend to this book: 1 for every 7 tons, times the factor Tactical Operations: AUE gives it (pp. 100 and 195).
     claws: { factor: 1.275, tonsPerPoint: 7, bonus: 0, damagePage: 0 },
   } as Record<string, { factor: number; tonsPerPoint: number; bonus: number; damagePage: number }>,
@@ -413,12 +417,14 @@ const SOLARIS7_BV1 = new Map<string, Bv1Entry>([
   ...Object.entries(CLAN_2830_BV1).map(([id, [bv, ammoBv]]): [string, Bv1Entry] => [id, { bv, ammoBv, pages: [] }]),
   [COMNET_ID, { bv: 0, pages: [] }],
   ...["is", "clan"].map((tech): [string, Bv1Entry] => [`${HEDGEHOG_ID}-${tech}`, { bv: HEDGEHOG_BV[0], ammoBv: HEDGEHOG_BV[1], pages: [] }]),
-  // The video games' weapons: the same figure under both systems.
+  // Froggie's BattleTech Page and the video games' weapons: the same figure under both systems.
+  ...Object.entries(FROGGIE_BV).map(([id, [bv, ammoBv]]): [string, Bv1Entry] => [id, { bv, ...(ammoBv === undefined ? {} : { ammoBv }), pages: [] }]),
   ...Object.entries(VIDEO_GAME_BV).map(([id, bv]): [string, Bv1Entry] => [id, { bv, pages: [] }]),
   // The old site's Custom Weaponry: the same Battle Value under the old system; a ton of ammunition is the weapon's / 8.9 (docs/solaris7-weapons-figures.md).
   ...Object.entries(SOLARIS7_WEAPON_VALUES).map(([id, v]): [string, Bv1Entry] => [id, { bv: v.bv, ammoBv: v.ammoBv1, pages: [] }]),
 ]);
 const SOLARIS7_BV1_AMMO = new Map<string, Bv1AmmoEntry>([
+  ...Object.entries(FROGGIE_BV).flatMap(([id, [, ammoBv]]): [string, Bv1AmmoEntry][] => (ammoBv === undefined ? [] : [[`ammo-${id}`, { ammoBv, pages: [] }]])),
   ...Object.entries(CLAN_2830_BV1).map(([id, [, ammoBv]]): [string, Bv1AmmoEntry] => [`ammo-${id}`, { ammoBv, pages: [] }]),
   ...["is", "clan"].map((tech): [string, Bv1AmmoEntry] => [`ammo-${HEDGEHOG_ID}-${tech}`, { ammoBv: HEDGEHOG_BV[1], pages: [] }]),
   ...Object.entries(SOLARIS7_MECH_GEAR_BV).flatMap(([id, [, ammoBv]]): [string, Bv1AmmoEntry][] => (ammoBv === undefined ? [] : [[`ammo-${id}`, { ammoBv, pages: [] }]])),

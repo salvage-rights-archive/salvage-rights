@@ -17,6 +17,7 @@ import { HEDGEHOG_CITE, HEDGEHOG_ID, HEDGEHOG_PRICE } from "./dragons-hobbies";
 import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, RAIL_GUN_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_PRICES } from "./solaris7-weapon-figures";
 import { COIL_CITE, COIL_PRICES, PPC_X_CITE, PPC_X_PRICES } from "./video-game-weapons";
+import { ATHENA_CITE, CB_PPC_CITE, COMPACT_LRM_CITE, DEAD_EYE_CITE, SPEAR_CITE } from "./froggie-gear";
 import { LUXURY_BAY_PRICE, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE } from "./solaris7-vehicle-gear";
 import type { Cite, Checked } from "./chassis";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_PRICES } from "./archaeology-sampson-figures";
@@ -676,6 +677,12 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     checked: "text",
     prices: { "inner-sphere-heavy-laser": 267_000, "captain-railgun": 1_000_000 },
   },
+  // Froggie's BattleTech Page (data/froggie-gear.ts): the pages' own prices.
+  { cite: CB_PPC_CITE, checked: "text", prices: { "continuous-beam-ppc": 300_000 } },
+  { cite: DEAD_EYE_CITE, checked: "text", prices: { "dead-eye-large-laser": 200_000 } },
+  { cite: COMPACT_LRM_CITE, checked: "text", prices: { "compact-lrm-5": 50_000, "compact-lrm-10": 125_000, "compact-lrm-15": 225_000, "compact-lrm-20": 350_000 } },
+  { cite: ATHENA_CITE, checked: "text", prices: { "athena-fcs": 100_000 } },
+  { cite: SPEAR_CITE, checked: "text", prices: { spear: { perTon: 5_000 } } },
   // The video games' weapons: ours (data/video-game-weapons.ts).
   { cite: COIL_CITE, checked: "text", prices: COIL_PRICES },
   { cite: PPC_X_CITE, checked: "text", prices: PPC_X_PRICES },

@@ -113,14 +113,14 @@ const finding = (check: string, level: Finding["level"], message: string, extra:
 // What an item that `needs` something must be paired with, the book's page for it, and the size class a pairing is made
 // within. A `needs` with no entry here (liquid cargo space) has nothing in the record to check against and is left alone.
 const HOSTS: Record<string, { host: RegExp; what: string; page: number; book?: string }> = {
-  launcher: { host: /^(lrm|srm|mml)-\d+-(is|clan)$/, what: "standard LRM, SRM or MML launcher", page: PAGE.artemis },
+  launcher: { host: /^((compact-)?lrm|srm|mml)-\d+-(is|clan)$/, what: "standard LRM, SRM or MML launcher", page: PAGE.artemis },
   "machine-gun": { host: /^(?:(light|heavy)-)?machine-gun-(is|clan)$/, what: "machine gun", page: PAGE.machineGunArray },
   // A PPC Capacitor is restricted to its PPC's location (TO:AUE printed pp.126 and 149; the BV addendum, p.194, lists the five PPCs it pairs with).
   ppc: { host: /^(heavy-|light-|snub-nose-|er-)?ppc-is$/, what: "PPC", page: 149, book: "Tactical Operations: Advanced Units and Equipment" },
 };
 const hostCite = (rule: { page: number; book?: string }) => (rule.book === undefined ? tm(rule.page) : { book: rule.book, page: rule.page });
 /** The Core Rulebook lets an Extended LRM carry Artemis IV (printed pp. 186 and 197), so under it the launcher an Artemis pairs with takes the Extended LRM too. */
-const ELRM_ARTEMIS_HOST = { host: /^((lrm|srm|mml)|extended-lrm)-\d+-(is|clan)$/, what: "LRM, SRM, MML or Extended LRM launcher", page: 197, book: "BattleTech Core Rulebook" };
+const ELRM_ARTEMIS_HOST = { host: /^(((compact-)?lrm|srm|mml)|extended-lrm)-\d+-(is|clan)$/, what: "LRM, SRM, MML or Extended LRM launcher", page: 197, book: "BattleTech Core Rulebook" };
 export const hostRule = (row: EquipmentRow | undefined, editionId?: string) => {
   if (row?.needs === undefined || !own(HOSTS, row.needs)) return undefined;
   return row.needs === "launcher" && editionId !== undefined && ARTEMIS_ON_ELRM.includes(editionId) ? ELRM_ARTEMIS_HOST : HOSTS[row.needs];
@@ -1188,8 +1188,8 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
   return out;
 }
 
-const LAUNCHER = /^(lrm|srm|mml)-\d+-(is|clan)$/;
-const LAUNCHER_WITH_ELRM = /^((lrm|srm|mml)|extended-lrm)-\d+-(is|clan)$/;
+const LAUNCHER = /^(?:compact-)?(lrm|srm|mml)-\d+-(is|clan)$/; // the Compact LRM is fan-made (data/froggie-gear.ts)
+const LAUNCHER_WITH_ELRM = /^((?:compact-)?(lrm|srm|mml)|extended-lrm)-\d+-(is|clan)$/;
 const MASC_IDS = ["masc-is", "masc-clan"];
 const ARTEMIS_IV = /^(prototype-)?artemis-iv-/;
 const GUARDIAN = /guardian-ecm|angel-ecm|watchdog-cews/; // the Angel ECM (TO:AUE p.91) and the Watchdog CEWS (p.90) work in a stealth armor unit's Guardian's place

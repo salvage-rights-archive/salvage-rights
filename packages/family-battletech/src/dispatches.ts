@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Compact LRMs, a spear and more from Froggie's BattleTech Page",
+    text: "Five pieces of equipment from Froggie's page are in the builders as Fan-made gear: the Continuous Beam PPC, the Dead Eye Large Laser, Compact LRMs 5 to 20 with their own ammunition, the Athena Fire Control System and a spear. Battle Value and price are the ones the page prints. Each item's note carries its special rules to play at the table, and its entry links the page it came from.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Froggie's BattleTech Page: missiles, MechBall and 75 design files",
     text: "Froggie's page has been online since the AeroTech 2 days. Its house rules are now under Fan rules: fighter missiles and chaff, refueling, armed JumpShips, capital weapons on DropShips, and MechBall, which is football with 'Mechs. We link its 74 'Mech files and one WarShip for you to import, and we built three more 'Mechs it gives as text only.",
   },

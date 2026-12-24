@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { SOLARIS7_ARTICLE_MUNITIONS } from "../data/solaris7-mech-gear";
 import { SOLARIS7_MUNITIONS } from "../data/solaris7-weapon-figures";
-import { BATTLE_ARMOR_BV, CASE_ROWS, DEAD_FIRE_AMMO_BV, DEFENSIVE_MUNITIONS, EQUIPMENT_BV, FACTORED_MUNITIONS, FLUID_MUNITIONS, LAM_BV, LAUNCHER_MUNITIONS, SPECIAL_MUNITIONS, UNFIXED, UNLISTED_IS_ZERO, WEAPON_BV } from "../data/bv";
+import { BATTLE_ARMOR_BV, CASE_ROWS, DEAD_FIRE_AMMO_BV, DEFENSIVE_MUNITIONS, EQUIPMENT_BV, FACTORED_MUNITIONS, FLUID_MUNITIONS, LAM_BV, LAUNCHER_MUNITIONS, SPECIAL_MUNITIONS, UNFIXED, UNLISTED_IS_ZERO, WEAPON_BV, PHYSICAL_BV } from "../data/bv";
 import { AMMUNITION } from "../data/equipment/ammunition";
 import { GOTHIC_EQUIPMENT } from "../data/equipment/gothic";
 import { OTHER } from "../data/equipment/other";
@@ -13,6 +13,7 @@ import { DARK_PHOENIX_GEAR } from "../data/dark-phoenix";
 import { CLAN_2830_GEAR } from "../data/clan-2830";
 import { DRAGONS_HOBBIES_GEAR } from "../data/dragons-hobbies";
 import { VIDEO_GAME_GEAR } from "../data/video-game-weapons";
+import { FROGGIE_GEAR } from "../data/froggie-gear";
 import { SOLARIS7_MECH_GEAR } from "../data/solaris7-mech-gear";
 import { SOLARIS7_VEHICLE_GEAR } from "../data/solaris7-vehicle-gear";
 import { SOLARIS7_WEAPONS } from "../data/solaris7-weapons";
@@ -25,7 +26,7 @@ import { bipedRecord, mount } from "./fixtures";
 import type { LocationCode, MechRecord, Mount } from "./mech";
 import { stemOf } from "./walk";
 
-const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER, ...GOTHIC_EQUIPMENT, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT, ...EXTENDABLE_TURRET_EQUIPMENT, ...SOLARIS7_VEHICLE_GEAR, ...SOLARIS7_MECH_GEAR, ...DRAGONS_HOBBIES_GEAR, ...VIDEO_GAME_GEAR, ...CLAN_2830_GEAR, ...DARK_PHOENIX_GEAR, ...SOLARIS7_WEAPONS, ...ARCHAEOLOGY_EQUIPMENT]));
+const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER, ...GOTHIC_EQUIPMENT, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT, ...EXTENDABLE_TURRET_EQUIPMENT, ...SOLARIS7_VEHICLE_GEAR, ...SOLARIS7_MECH_GEAR, ...DRAGONS_HOBBIES_GEAR, ...VIDEO_GAME_GEAR, ...FROGGIE_GEAR, ...CLAN_2830_GEAR, ...DARK_PHOENIX_GEAR, ...SOLARIS7_WEAPONS, ...ARCHAEOLOGY_EQUIPMENT]));
 
 let n = 0;
 /** A mount of a catalog row; the placement does not matter to Battle Value, only the location does. */
@@ -404,13 +405,14 @@ describe("Tactical Operations equipment", () => {
     const known = new Set<string>();
     for (const g of [...WEAPON_BV, ...EQUIPMENT_BV, ...BATTLE_ARMOR_BV]) for (const [id, , a, o] of g.rows) { known.add(id); if (a !== undefined) for (const x of o?.ammo ?? [`ammo-${id}`]) known.add(x); }
     const zero = (r: EquipmentRow) => r.kind !== "ammunition" && UNLISTED_IS_ZERO.books.includes(r.cite.book);
+    const physical = (r: EquipmentRow) => r.id in PHYSICAL_BV.rows;
     // Alternative munitions added from TO:AUE p. 229 (mortar, remote sensor dispenser and Copperhead rounds): their Battle Value is the Battle Value work's to settle.
     const newMunitions = (r: EquipmentRow) => /^ammo-(mortar|copperhead|remote-sensor-dispenser)-/.test(r.id);
     // The mine and grenade choices are never mounted (their BV is the dispenser's or launcher's); Retro-Streak, the improved ATM and the fuel-air shells are valued by rule (data/bv.ts).
     const byRule = (r: EquipmentRow) => r.choiceFor !== undefined || stemOf(r.id) in FACTORED_MUNITIONS.rows || FLUID_MUNITIONS.stems.includes(stemOf(r.id)) || stemOf(r.id) in DEFENSIVE_MUNITIONS.rows;
     // Rows only Master Rules, Revised prints (onlyEditions, no current book): their Battle Value is the edition's BV1 work, which the edition waits for.
     const oldEditionOnly = (r: EquipmentRow) => r.onlyEditions !== undefined;
-    const leftOpen = (r: EquipmentRow) => byRule(r) || oldEditionOnly(r) || r.id in UNFIXED || SPECIAL_MUNITIONS.stems.includes(stemOf(r.id)) || LAUNCHER_MUNITIONS.stems.includes(stemOf(r.id)) || SOLARIS7_MUNITIONS.includes(stemOf(r.id)) || SOLARIS7_ARTICLE_MUNITIONS.includes(stemOf(r.id)) || stemOf(r.id) in DEAD_FIRE_AMMO_BV.family || newMunitions(r);
+    const leftOpen = (r: EquipmentRow) => byRule(r) || physical(r) || oldEditionOnly(r) || r.id in UNFIXED || SPECIAL_MUNITIONS.stems.includes(stemOf(r.id)) || LAUNCHER_MUNITIONS.stems.includes(stemOf(r.id)) || SOLARIS7_MUNITIONS.includes(stemOf(r.id)) || SOLARIS7_ARTICLE_MUNITIONS.includes(stemOf(r.id)) || stemOf(r.id) in DEAD_FIRE_AMMO_BV.family || newMunitions(r);
     // Abomination-only rows (Gothic) have no Battle Value: Abominations carry none.
     const abominationOnly = (r: EquipmentRow) => r.units?.length === 1 && r.units[0] === "abomination";
     const open = catalog.all().filter((r) => !abominationOnly(r) && !known.has(r.id) && !zero(r) && !leftOpen(r) && !["heat-sink", "jump-jet"].includes(r.kind) && !LAM_BV.fuelSlotIds.includes(r.id) && !(r.id in CASE_ROWS));

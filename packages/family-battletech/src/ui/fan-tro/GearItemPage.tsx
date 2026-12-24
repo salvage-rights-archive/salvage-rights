@@ -62,12 +62,12 @@ export default function GearItemPage() {
   if (id === PILOT_SUIT) return <PilotSuitPage />;
   const gear = GEAR.find((one) => one.row.id === id);
   if (gear === undefined) return <NotFound back={BACK} what="item" />;
-  const { row, maker, site, thread } = gear;
+  const { row, maker, site, page: own } = gear;
   const line = GEAR_ROWS.find((one) => one.id === row.id)?.meta ?? "";
   // Its site is still online: the item links its own page there.
   const rules = siteRules(site);
   const page = rules?.pages[row.cite.book === C4_CITE.book ? 1 : 0]?.[1];
-  if (thread !== undefined) {
+  if (own !== undefined) {
     return (
       <EntryPage
         back={BACK}
@@ -76,8 +76,13 @@ export default function GearItemPage() {
         line={line}
         source={
           <p className="ft-links">
-            <a className="bt-button bt-button--secondary" href={thread} target="_blank" rel="noreferrer">
-              The thread its figures are from
+            {site !== undefined && (
+              <Link className="bt-button bt-button--secondary" to={siteHref(site)}>
+                {"The site's page"}
+              </Link>
+            )}
+            <a className="bt-button bt-button--secondary" href={own} target="_blank" rel="noreferrer">
+              Where its figures are from
             </a>
           </p>
         }

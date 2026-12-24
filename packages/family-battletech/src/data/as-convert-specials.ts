@@ -83,7 +83,7 @@ export const ALSO_EARNS: { from: string[]; adds: string[]; cite: AscCite }[] = [
 /** Melee items: any one earns MEL (p. 127). Shields are on the list. */
 export const MELEE_IDS = [
   ...both(["backhoe", "chainsaw", "combine", "dual-saw", "heavy-duty-pile-driver", "mining-drill", "rock-cutter", "spot-welder", "wrecking-ball", "retractable-blade", "claws", "talons", "mace", "lance"]),
-  "hatchet-is", "sword-is", "chain-whip-is", "flail-is", "spikes-is", "shield-small-is", "shield-medium-is", "shield-large-is", "vibroblade-small-is", "vibroblade-medium-is", "vibroblade-large-is",
+  "hatchet-is", "spear-is", "sword-is", "chain-whip-is", "flail-is", "spikes-is", "shield-small-is", "shield-medium-is", "shield-large-is", "vibroblade-small-is", "vibroblade-medium-is", "vibroblade-large-is",
 ];
 export const MELEE_CITE = sp(127);
 

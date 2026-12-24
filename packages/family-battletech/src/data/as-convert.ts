@@ -716,7 +716,7 @@ export const WEAPONS_NOT_ADDED: { ids: string[]; why: "artillery" | "melee" | "a
   {
     ids: [
       ...["backhoe", "chainsaw", "combine", "dual-saw", "heavy-duty-pile-driver", "mining-drill", "rock-cutter", "spot-welder", "wrecking-ball"].flatMap((s) => [`${s}-is`, `${s}-clan`]),
-      "hatchet-is", "sword-is", "chain-whip-is", "flail-is", "spikes-is", "retractable-blade-is", "retractable-blade-clan",
+      "hatchet-is", "spear-is", "sword-is", "chain-whip-is", "flail-is", "spikes-is", "retractable-blade-is", "retractable-blade-clan",
       "shield-small-is", "shield-medium-is", "shield-large-is", "vibroblade-small-is", "vibroblade-medium-is", "vibroblade-large-is",
     ],
     why: "melee",
