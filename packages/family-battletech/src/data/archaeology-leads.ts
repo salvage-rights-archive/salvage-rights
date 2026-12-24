@@ -32,6 +32,7 @@ export interface ArchaeologyLead {
 }
 
 export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
+  { id: "battletechsg", title: "A Singaporean Battletech Blog", url: "https://battletechsg.wordpress.com/", credit: "the players of A Singaporean Battletech Blog", counts: { Rules: 2, Campaigns: 37 } },
   { id: "antian", title: "Antian / 図書館同盟 (Library Alliance)", url: "http://www.antian.sakura.ne.jp/trpg/trpg_battle.htm", credit: "Antian", counts: { Rules: 1, RPG: 13 } },
   { id: "wolvesau", title: "Armageddon Unlimited (wolvesau.net)", url: "http://www.wolvesau.net/", credit: "the site's author", counts: { Rules: 1, Factions: 8 }, offline: true },
   { id: "atlas7d", title: "Atlas7D", url: "http://www.atlas7d.freeservers.com/about.html", credit: "Atlas7D", counts: { Units: 20 }, importable: [

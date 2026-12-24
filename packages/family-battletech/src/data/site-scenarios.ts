@@ -4,6 +4,7 @@
 import { CAMPANHA_HISTORIAS_SCENARIOS } from "./campanha-historias";
 import { COMSTAR_SCENARIOS } from "./comstar-scenarios";
 import { OUTWORLDS_WASTES_SCENARIOS } from "./outworlds-wastes";
+import { SINGAPORE_BLOG_SCENARIOS } from "./singapore-blog";
 import { TALES_PERIPHERY_SCENARIOS } from "./tales-periphery";
 
 export interface SiteScenario {
@@ -316,5 +317,6 @@ export const SITE_SCENARIOS: readonly SiteScenario[] = [
   ...OUTWORLDS_WASTES_SCENARIOS,
   ...TALES_PERIPHERY_SCENARIOS,
   ...CAMPANHA_HISTORIAS_SCENARIOS,
+  ...SINGAPORE_BLOG_SCENARIOS,
   ...COMSTAR_SCENARIOS,
 ];

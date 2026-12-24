@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "A mercenary campaign from Singapore, with 48 pilot traits",
+    text: "A Singaporean Battletech Blog ran a mercenary campaign near Tukayyid in the year 3049. Under Fan rules you now find how it hires pilots, pays for repairs, takes prisoners and hands out good and bad traits. Under Fan scenarios are seventeen of its contracts, ready to set up, and links to the twenty older ones. The site is still online and has the stories.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Paste a 'Mech sheet from a web page or a text file",
     text: "The importer now reads 'Mech sheets that were typed out as text, in the layout of the technical readouts or as Heavy Metal Pro printed them. Paste one into the new box on the Classic home page, or pick a .txt, .mch or saved web page. The 'Mech opens in the editor, with notes on anything we had to guess, so check it against the sheet before you save.",
   },
