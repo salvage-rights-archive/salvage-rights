@@ -218,6 +218,7 @@
 "Large Laser": [{"name":"Large Laser","short":5,"medium":10,"long":15,"damage":8,"heat":8,"type":"DE"}],
 "Large Pulse Laser": [{"name":"Large Pulse Laser","short":3,"medium":7,"long":10,"damage":9,"heat":10,"type":"P"},{"name":"Large Pulse Laser","short":6,"medium":14,"long":20,"damage":10,"heat":10,"type":"P"}],
 "Large Re-Engineered Laser": [{"name":"Large Re-Engineered Laser","short":5,"medium":10,"long":15,"damage":9,"heat":9,"type":"P"}],
+"Laser Cannon": [{"name":"Laser Cannon","minimum":5,"short":8,"medium":17,"long":25,"damage":15,"heat":16,"type":"DE"}],
 "Light AC/2": [{"name":"Light AC/2","short":6,"medium":12,"long":18,"damage":2,"heat":1,"type":"DB, S"}],
 "Light AC/5": [{"name":"Light AC/5","short":5,"medium":10,"long":15,"damage":5,"heat":1,"type":"DB, S"}],
 "Light AntiMech Rifle": [{"name":"Light AntiMech Rifle","short":2,"medium":4,"long":5,"damage":2,"heat":0,"type":"DB"}],

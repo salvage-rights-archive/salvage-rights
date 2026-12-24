@@ -14,6 +14,7 @@ import { HEDGEHOG_BV, HEDGEHOG_ID } from "./dragons-hobbies";
 import { SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
 import { VIDEO_GAME_BV } from "./video-game-weapons";
+import { HAWKEYE_FACTOR, HAWKEYE_ID, ORION_BV } from "./orion-gear";
 import { ATHENA_IDS, FROGGIE_BV, SPEAR_FACTOR } from "./froggie-gear";
 import { SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { bookPage, rulesetOf } from "./rulesets";
@@ -117,7 +118,9 @@ export const C3 = {
 };
 /** Artemis IV: the BV of the launcher it is on goes up by this share, its ammunition does not (note B, pp. 157-158). It serves a standard LRM or SRM launcher, a single-shot one included (p. 131). */
 // The Athena (fan-made, data/froggie-gear.ts) follows the Artemis IV rules at the same 20 percent, and the Compact LRM of the same site takes either.
-export const ARTEMIS = { page: 157, factor: 1.2, ids: ["artemis-iv-is", "artemis-iv-clan", ...ATHENA_IDS] as string[], launchers: /^((compact-)?lrm|srm)-\d+(-os)?-(is|clan)$/ };
+export const ARTEMIS = { page: 157, factor: 1.2, ids: ["artemis-iv-is", "artemis-iv-clan", ...ATHENA_IDS, HAWKEYE_ID] as string[], launchers: /^((compact-)?lrm|srm)-\d+(-os)?-(is|clan)$/ };
+/** What a fire control system of `ARTEMIS.ids` multiplies its launcher by: the fan-made Hawkeye (data/orion-gear.ts) as much as an Artemis V. */
+export const artemisFactorOf = (id: string): number => (id === HAWKEYE_ID ? HAWKEYE_FACTOR : ARTEMIS.factor);
 /** Arrow IV with homing missiles and a TAG (or, for the Inner Sphere, a C3 master) in play together: 200 points on the final BV (note A, pp. 157-158). */
 export const TAG_ARROW = {
   page: 157,
@@ -151,7 +154,7 @@ export function bv1Book(editionId: string | undefined): Bv1Book {
 /** Items the tables give no BV of their own, though the defensive rules use them (note C, p. 157-158). */
 export const NO_BV_OF_THEIR_OWN = { page: 157, stems: ["case", "masc", "tsm"] };
 /** Equipment the book counts as defensive (p. 152): anti-missile systems with their ammunition, anti-personnel pods and ECM suites. Everything else is offensive. */
-export const DEFENSIVE_STEMS = ["ams", "a-pods", "guardian-ecm-suite", "ecm-suite", "laser-anti-missile-system", "angel-ecm"]; // the last two are Maximum Tech's (p. 90)
+export const DEFENSIVE_STEMS = ["ams", "a-pods", "guardian-ecm-suite", "ecm-suite", "laser-anti-missile-system", "angel-ecm", "black-knight-ews"]; // the laser anti-missile system and the Angel are Maximum Tech's (p. 90), the Black Knight is fan-made (data/orion-gear.ts)
 /** The anti-missile system's ammunition, which is defensive with it. */
 export const DEFENSIVE_AMMO_STEMS = ["ammo-ams"];
 /** The physical weapons (the Other Equipment tables, pp. 157-158): damage times a factor. A hatchet does a club's damage, 1 for every 5 tons (p. 40); a sword's is 1 for every 10 tons,
@@ -182,7 +185,7 @@ export const VEHICLE_TYPE_MODIFIER = {
 /** A vehicle's Defensive Battle Rating adds its armor factor once and half its internal structure points, the turret's and rotor's included (p. 154), and nothing for tonnage. */
 export const VEHICLE_DEFENSIVE = { page: 154, armorFactor: 1, structureFactor: 0.5 };
 /** Equipment a vehicle's Defensive Battle Rating counts (p. 154): anti-missile systems with their ammunition and ECM suites; the anti-personnel pod is not named for a vehicle, so it is offensive equipment. */
-export const VEHICLE_DEFENSIVE_STEMS = ["ams", "guardian-ecm-suite", "ecm-suite"];
+export const VEHICLE_DEFENSIVE_STEMS = ["ams", "guardian-ecm-suite", "ecm-suite", "black-knight-ews"];
 /** A VTOL's Target Movement Modifier is the one for jumping (p. 59, and p. 154's "bonuses for VTOL movement capability"): 1 more than the hexes alone give. */
 export const VEHICLE_VTOL = { page: 59 };
 /** Items with no BV of their own on a vehicle: cargo space changes neither the damage it deals nor its survival, and the book counts only what does (p. 152). */
@@ -419,6 +422,7 @@ const SOLARIS7_BV1 = new Map<string, Bv1Entry>([
   ...["is", "clan"].map((tech): [string, Bv1Entry] => [`${HEDGEHOG_ID}-${tech}`, { bv: HEDGEHOG_BV[0], ammoBv: HEDGEHOG_BV[1], pages: [] }]),
   // Froggie's BattleTech Page and the video games' weapons: the same figure under both systems.
   ...Object.entries(FROGGIE_BV).map(([id, [bv, ammoBv]]): [string, Bv1Entry] => [id, { bv, ...(ammoBv === undefined ? {} : { ammoBv }), pages: [] }]),
+  ...Object.entries(ORION_BV).map(([id, bv]): [string, Bv1Entry] => [id, { bv, pages: [] }]),
   ...Object.entries(VIDEO_GAME_BV).map(([id, bv]): [string, Bv1Entry] => [id, { bv, pages: [] }]),
   // The old site's Custom Weaponry: the same Battle Value under the old system; a ton of ammunition is the weapon's / 8.9 (docs/solaris7-weapons-figures.md).
   ...Object.entries(SOLARIS7_WEAPON_VALUES).map(([id, v]): [string, Bv1Entry] => [id, { bv: v.bv, ammoBv: v.ammoBv1, pages: [] }]),

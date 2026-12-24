@@ -61,12 +61,13 @@ describe("a Fan-made row", () => {
     const { DRAGONS_HOBBIES_GEAR } = await import("../data/dragons-hobbies");
     const { VIDEO_GAME_GEAR } = await import("../data/video-game-weapons");
     const { FROGGIE_GEAR } = await import("../data/froggie-gear");
+    const { ORION_GEAR } = await import("../data/orion-gear");
     const { CLAN_2830_GEAR } = await import("../data/clan-2830");
     const { DARK_PHOENIX_GEAR } = await import("../data/dark-phoenix");
     const { SOLARIS7_WEAPONS } = await import("../data/solaris7-weapons");
     const fanMade = (groups: EquipmentGroup[]) =>
       groups.flatMap((group) => group.items.filter((item) => (item.rulesLevel ?? group.defaults.rulesLevel) === "fan-made").map((item) => item.id));
-    const expected = [...fanMade(PLEIADES_EQUIPMENT), ...fanMade(TRANSFORMABLE_EQUIPMENT), ...fanMade(ARCHAEOLOGY_EQUIPMENT), ...fanMade(EXTENDABLE_TURRET_EQUIPMENT), ...fanMade(SOLARIS7_VEHICLE_GEAR), ...fanMade(SOLARIS7_MECH_GEAR), ...fanMade(DRAGONS_HOBBIES_GEAR), ...fanMade(VIDEO_GAME_GEAR), ...fanMade(FROGGIE_GEAR), ...fanMade(CLAN_2830_GEAR), ...fanMade(DARK_PHOENIX_GEAR), ...fanMade(SOLARIS7_WEAPONS)].sort();
+    const expected = [...fanMade(PLEIADES_EQUIPMENT), ...fanMade(TRANSFORMABLE_EQUIPMENT), ...fanMade(ARCHAEOLOGY_EQUIPMENT), ...fanMade(EXTENDABLE_TURRET_EQUIPMENT), ...fanMade(SOLARIS7_VEHICLE_GEAR), ...fanMade(SOLARIS7_MECH_GEAR), ...fanMade(DRAGONS_HOBBIES_GEAR), ...fanMade(VIDEO_GAME_GEAR), ...fanMade(FROGGIE_GEAR), ...fanMade(ORION_GEAR), ...fanMade(CLAN_2830_GEAR), ...fanMade(DARK_PHOENIX_GEAR), ...fanMade(SOLARIS7_WEAPONS)].sort();
     expect((await loadCatalog()).all().filter((r) => r.rulesLevel === "fan-made").map((r) => r.id).sort()).toEqual(expected);
   });
   it("is not refused by the availability check at Fan-made and is refused below it, and the level it asks is Fan-made, not Unlimited", () => {

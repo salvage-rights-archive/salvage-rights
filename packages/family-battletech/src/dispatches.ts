@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "A Laser Cannon and more from Orion Aerospace",
+    text: "Three items of Johannes Mohr's fan book Technical Readout 3062 Addendum are in the builders as Fan-made gear: the Laser Cannon, the Hawkeye FCS for missile launchers and the Black Knight EWS, an ECM suite that reaches 9 hexes. The book prints no Battle Values, so those are ours. Its heavy missiles and sights are under Fan rules. The book is still online, and each item links it.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "A mercenary campaign from Singapore, with 48 pilot traits",
     text: "A Singaporean Battletech Blog ran a mercenary campaign near Tukayyid in the year 3049. Under Fan rules you now find how it hires pilots, pays for repairs, takes prisoners and hands out good and bad traits. Under Fan scenarios are seventeen of its contracts, ready to set up, and links to the twenty older ones. The site is still online and has the stories.",
   },

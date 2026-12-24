@@ -18,6 +18,7 @@ import {
   VEHICLE_NO_BV,
   VEHICLE_TYPE_MODIFIER,
   VEHICLE_VTOL,
+  artemisFactorOf,
   bv1AmmoEntry,
   bv1Book,
   bv1Entry,
@@ -212,7 +213,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
     if (host === undefined) unvalued.push(`${named(mount, facts.row)} (not on a launcher it can serve, so its bonus is not counted)`);
     else {
       served.add(host);
-      host.bv = host.table * (BV1_LEVEL_THREE.artemisV.ids.includes(facts.row.id) ? BV1_LEVEL_THREE.artemisV.factor : ARTEMIS.factor); // the Artemis V is 30 percent (Maximum Tech p. 90), the Artemis IV 20
+      host.bv = host.table * (BV1_LEVEL_THREE.artemisV.ids.includes(facts.row.id) ? BV1_LEVEL_THREE.artemisV.factor : artemisFactorOf(facts.row.id)); // the Artemis V is 30 percent (Maximum Tech p. 90), the Artemis IV 20
     }
   }
 

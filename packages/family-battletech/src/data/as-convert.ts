@@ -747,6 +747,7 @@ export const FIRE_CONTROL: Record<string, { index: number; fits: "lrm-srm-mml" |
   "artemis-iv-clan": { index: 1, fits: "lrm-srm-mml" },
   "prototype-artemis-iv-is": { index: 1, fits: "lrm-srm-mml" },
   "artemis-v-clan": { index: 2, fits: "lrm-srm-mml" },
+  "hawkeye-fcs-is": { index: 2, fits: "lrm-srm-mml" }, // fan-made (data/orion-gear.ts): +3 on the cluster table, as the Artemis V
   "mrm-apollo-fcs-is": { index: 1, fits: "mrm" },
 };
 

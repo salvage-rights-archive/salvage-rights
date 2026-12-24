@@ -5,6 +5,7 @@ import { FROGGIE_RULES } from "./ajfroggie";
 import { DARK_PHOENIX, DARK_PHOENIX_ID, DARK_PHOENIX_URL } from "./dark-phoenix";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, DRAGONS_HOBBIES_RULES, DRAGONS_HOBBIES_RULES_CREDIT, DRAGONS_HOBBIES_RULE_PAGES } from "./dragons-hobbies";
 import type { HexapodRule } from "./hexapod";
+import { ORION_RULES } from "./orion-gear";
 import { OUTWORLDS_WASTES_RULES } from "./outworlds-wastes";
 import { SINGAPORE_BLOG_RULES } from "./singapore-blog";
 import { TALES_PERIPHERY_RULES } from "./tales-periphery";
@@ -35,6 +36,7 @@ export const SITE_RULES: readonly SiteRules[] = [
   TALES_PERIPHERY_RULES,
   CAMPANHA_HISTORIAS_RULES,
   SINGAPORE_BLOG_RULES,
+  ORION_RULES,
   FROGGIE_RULES,
   {
     id: "aanhet",

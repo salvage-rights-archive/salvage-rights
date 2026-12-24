@@ -530,7 +530,7 @@ test("table rules of sites still online, the C4 parts and the import pages are c
   await page.screenshot({ path: info.outputPath("oldtimer.png"), fullPage: true });
 });
 
-test("Tales From The Periphery, Campanha Histórias and the Singaporean blog: site, rules and missions are clean at 320 px and on a laptop", async ({ page }, info) => {
+test("Tales From The Periphery, Campanha Histórias, the Singaporean blog and Orion Aerospace: site, rules and missions are clean at 320 px and on a laptop", async ({ page }, info) => {
   test.setTimeout(240_000);
   for (const [name, path] of [
     ["tales", "/archaeology/site?id=talesperiphery"],
@@ -544,6 +544,8 @@ test("Tales From The Periphery, Campanha Histórias and the Singaporean blog: si
     ["singapore-rules", "/rules/rule?id=battletechsg"],
     ["singapore-raids", "/scenarios/scenario?id=singapore-raids"],
     ["singapore-early", "/scenarios/scenario?id=singapore-early"],
+    ["orion-rules", "/rules/rule?id=fanonwiki"],
+    ["laser-cannon", "/gear/item?id=laser-cannon-is"],
   ] as const) {
     for (const width of [320, 1280]) {
       await page.setViewportSize({ width, height: 800 });

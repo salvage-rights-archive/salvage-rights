@@ -38,7 +38,7 @@ export const EQUIPMENT_SPECIALS: EquipmentSpecial[] = [
   { code: "DCC", because: "a drone command console", ids: ["remote-drone-command-console-is"], count: "always", cite: sp(123) },
   { code: "DJ", because: "a RISC viral decoy jammer", ids: ["risc-viral-jammer-decoy-is"], cite: sp(130) },
   { code: "DRO", because: "a drone operating system", ids: both(["drone-operating-system"]), cite: sp(123) },
-  { code: "ECM", because: "an ECM suite, electronic warfare equipment, or a Nova or Watchdog system", ids: ["guardian-ecm-suite-is", "prototype-guardian-ecm-suite-is", "ecm-suite-clan", "electronic-warfare-equipment-is", "nova-cews-clan", "watchdog-cews-clan"], cite: sp(123) },
+  { code: "ECM", because: "an ECM suite, electronic warfare equipment, or a Nova or Watchdog system", ids: ["guardian-ecm-suite-is", "prototype-guardian-ecm-suite-is", "ecm-suite-clan", "electronic-warfare-equipment-is", "black-knight-ews-is", "nova-cews-clan", "watchdog-cews-clan"], cite: sp(123) },
   { code: "AECM", because: "an Angel ECM suite", ids: both(["angel-ecm"]), cite: sp(117) },
   { code: "ECS", because: "a RISC emergency coolant system", ids: ["risc-emergency-coolant-system-is"], cite: sp(130) },
   { code: "ENG", because: "an engineering tool (bulldozer, backhoe, pile-driver, mining drill, rock cutter, wrecking ball)", ids: both(["bulldozer", "backhoe", "heavy-duty-pile-driver", "mining-drill", "rock-cutter", "wrecking-ball"]), cite: sp(123) },

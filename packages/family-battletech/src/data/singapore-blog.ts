@@ -62,7 +62,7 @@ const scenario = (id: string, name: string, line: string, pages: NonNullable<Sit
 });
 const at = (name: string, path: string): readonly [string, string] => [name, `${SITE}${path}/`];
 
-const COMMON = "Maps are two by two. You are the mercenaries. Forced withdrawal counts for both sides unless a contract says otherwise.";
+const COMMON = "You are the mercenaries. Unless a contract says otherwise, play on four maps, two by two, and both sides follow forced withdrawal.";
 const TWO_LOST = "The enemy leaves when two of its 'Mechs are lost or withdrawing.";
 const COUNTERS = "Unknown contacts: each unit starts as a counter with a facing, and moves like the unit it stands for. Turn it over when an enemy has it in sight to the front, or is within 3 hexes, at the end of a Movement Phase. Nobody may shoot at a counter.";
 const NOTE = "The stories, the pay for smaller goals and the campaign's other terms are on each contract's page. You choose the 'Mechs: a lance a side is what most contracts expect.";

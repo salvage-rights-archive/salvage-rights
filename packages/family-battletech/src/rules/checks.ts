@@ -1192,7 +1192,7 @@ const LAUNCHER = /^(?:compact-)?(lrm|srm|mml)-\d+-(is|clan)$/; // the Compact LR
 const LAUNCHER_WITH_ELRM = /^((?:compact-)?(lrm|srm|mml)|extended-lrm)-\d+-(is|clan)$/;
 const MASC_IDS = ["masc-is", "masc-clan"];
 const ARTEMIS_IV = /^(prototype-)?artemis-iv-/;
-const GUARDIAN = /guardian-ecm|angel-ecm|watchdog-cews/; // the Angel ECM (TO:AUE p.91) and the Watchdog CEWS (p.90) work in a stealth armor unit's Guardian's place
+const GUARDIAN = /guardian-ecm|angel-ecm|watchdog-cews|black-knight-ews/; // the Angel ECM (TO:AUE p.91) and the Watchdog CEWS (p.90) work in a stealth armor unit's Guardian's place
 const STEALTH_ECM_PAGE = 213;
 // A Gauss rifle, autocannon (any kind) or PPC: the weapons that keep the lower arm and hand off the arm they sit in on an OmniMech (TechManual p.57).
 const ARM_HEAVY = /(^|-)(gauss|ppc)(-|$)|(^|-)ac-\d|-x-ac-/;

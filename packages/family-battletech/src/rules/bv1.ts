@@ -17,6 +17,7 @@ import {
   DEFENSIVE_AMMO_STEMS,
   DEFENSIVE_MOVEMENT_FACTOR,
   DEFENSIVE_STEMS,
+  artemisFactorOf,
   ENHANCED_MOVEMENT,
   GAUSS,
   HEAT_MULTIPLIER,
@@ -240,7 +241,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
       weapons.find((w) => !served.has(w) && ARTEMIS.launchers.test(w.item.row.id) && (w.item.mount.location === mount.location || (mount.location === "HD" && w.item.mount.location === "CT")));
     if (host && ARTEMIS.launchers.test(host.item.row.id) && !served.has(host)) {
       served.add(host);
-      const artemisFactor = L3.artemisV.ids.includes(row.id) ? L3.artemisV.factor : ARTEMIS.factor; // the Artemis V is 30 percent (Maximum Tech p. 90), the Artemis IV 20
+      const artemisFactor = L3.artemisV.ids.includes(row.id) ? L3.artemisV.factor : artemisFactorOf(row.id); // the Artemis V is 30 percent (Maximum Tech p. 90), the Artemis IV 20
       host.bv = host.table * artemisFactor;
       host.notes.push(`${row.name}: x${String(artemisFactor)}`);
     } else unvalued.push({ mountId: mount.id, name: mount.name, why: "not linked to a launcher it can serve, so its bonus is not counted" });

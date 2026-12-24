@@ -54,7 +54,7 @@ describe("The sites found but not built yet", () => {
   });
 
   it("marks every site with the orange X, from the wiring code, but for those that are built, and turns it yellow or green when games are added", () => {
-    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"], ["battletechfuture", "all"], ["builtforwar", "all"], ["cavalier_cavalry", "all"], ["aanhet", "all"], ["ajfroggie", "all"], ["reggnet_darkphoenix", "some"]]);
+    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"], ["fanonwiki", "some"], ["battletechfuture", "all"], ["builtforwar", "all"], ["cavalier_cavalry", "all"], ["aanhet", "all"], ["ajfroggie", "all"], ["reggnet_darkphoenix", "some"]]);
     const sample = NOT_BUILT[0] as ArchaeologyLead;
     expect(leadState({ ...sample, builtIn: ["Classic"] })).toBe("some");
     expect(leadState({ ...sample, builtIn: ["Classic", "Alpha Strike"] })).toBe("all");
@@ -76,8 +76,8 @@ describe("The sites found but not built yet", () => {
     expect(screen.getByRole("status").textContent).toMatch(new RegExp(`^${String(NOT_BUILT.length)} sites\\.`));
     const rows = within(screen.getByRole("list", { name: "Recovered sites" })).getAllByRole("link");
     for (const row of rows) expect(within(row).getByRole("img", { name: /^Not in any game yet/ })).toBeTruthy();
-    fireEvent.change(screen.getByLabelText("Search by site or maker"), { target: { value: "fanon" } });
-    expect(screen.getByRole("link", { name: /^BattleTech Fanon Wiki/ }).getAttribute("href")).toBe(siteHref("fanonwiki"));
+    fireEvent.change(screen.getByLabelText("Search by site or maker"), { target: { value: "puntonadir" } });
+    expect(screen.getByRole("link", { name: /^Puntonadir/ }).getAttribute("href")).toBe(siteHref("puntonadir"));
     fireEvent.change(screen.getByLabelText("Search by site or maker"), { target: { value: "" } });
     fireEvent.change(screen.getByLabelText("Sites with"), { target: { value: "Maps" } });
     const withMaps = NOT_BUILT.filter((lead) => lead.counts.Maps !== undefined);
