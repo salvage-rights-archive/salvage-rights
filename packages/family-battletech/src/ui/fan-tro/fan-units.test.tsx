@@ -66,6 +66,7 @@ describe("the chassis rule", () => {
       ["Tower", "'Mech", 4],
       ["Warhammer", "'Mech", 4],
       ["Werewolf (Tracker)", "'Mech", 2],
+      ["Tyr", "Aerospace fighter", 4],
       ["King Crab", "'Mech", 2],
       ["Shadow Hawk", "'Mech", 3],
       ["JagerMech IIC", "'Mech", 2],

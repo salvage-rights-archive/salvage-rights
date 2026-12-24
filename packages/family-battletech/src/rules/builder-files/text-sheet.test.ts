@@ -198,6 +198,14 @@ Zorch Beam LA 2 3.00
     expect(sheetLines("Engine:\n|\n195\n|\n8.0\nMedium Laser\n|\nRA\n|\n1\n|\n1.0")).toEqual(["Engine: 195 8.0", "Medium Laser RA 1 1.0"]);
   });
 
+  it("reads a page of Word, whose source breaks its lines inside a row", () => {
+    // Each line of the sheet as a paragraph, with every space after a word turned into a break of the source.
+    const page = `<html><body>${BOOK.split("\n").map((line) => `<p class="MsoPlainText"><span>${line.trim().replace(/ +/g, "\n")}</span></p>`).join("\n")}</body></html>`;
+    const { record, mounts, tons } = opened(page);
+    const plain = opened(BOOK);
+    expect([record.name, tons, mounts]).toEqual([plain.record.name, plain.tons, plain.mounts]);
+  });
+
   it("reads a page of BattleMech Designer: an empty overview, a name of one word, and its ES and FF marks", () => {
     const page = (type: string) => `<HTML><BODY><DL><DT><STRONG>Overview:</STRONG></DT>
 <DIR><PRE>

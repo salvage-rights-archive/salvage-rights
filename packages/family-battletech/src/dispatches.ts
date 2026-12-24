@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Nine ships for BattleSpace, from the Gauss Bear's lost site",
+    text: "The Gauss Bear also drew ships, in the layout of the 1993 BattleSpace box. All nine are now under Fan units, with their stories: the Tyr OmniFighter in its four configurations, the Hector and Matador assault DropShips, the Pachyderm JumpShip, four WarShips from the Carmine Fury to the repair ship Turkina's Nest, and the Crimson Gate station. They open under the BattleSpace edition, figures as the pages print them. The import also reads 'Mech sheets that Word saved as a web page.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "A ride for every squad, from the ComStar blog",
     text: "The ComStar blog's infantry rules give each squad of a mechanized platoon a small carrier with a record sheet of its own. Its 18 carriers, on tracks, wheels, an air cushion, rotors or water, are now under Fan units, with the towed AC/10 that goes with them. The blog's rules for using them are linked under Fan rules.",
   },

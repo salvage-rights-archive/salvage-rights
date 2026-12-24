@@ -44,9 +44,17 @@ export function sheetText(data: Uint8Array): string {
   }
 }
 
+const PAGE = /<(?:html|body|table|pre|br|p)\b/i;
 /** A page or a text as its lines, with a table's cells joined into rows. */
 export function sheetLines(text: string): string[] {
-  const plain = /<(?:html|body|table|pre|br|p)\b/i.test(text)
+  const lines = linesOf(text);
+  // Word broke the lines of its web pages anywhere, also inside a row. A browser takes such a break for a space; so do we where the page gives no sheet as it stands.
+  if (!PAGE.test(text) || /<pre\b/i.test(text) || starts(lines).length > 0) return lines;
+  const joined = linesOf(text.replace(/\s*[\r\n]+\s*/g, " ").replace(/<(?=(?:p|div|table|h\d|ul|ol|li|hr)\b)/gi, "<br><"));
+  return starts(joined).length > 0 ? joined : lines;
+}
+function linesOf(text: string): string[] {
+  const plain = PAGE.test(text)
     ? text
         .replace(/<(script|style|head)\b[\s\S]*?<\/\1>/gi, " ")
         .replace(/<\/t[dh]>/gi, " ")
