@@ -43,6 +43,7 @@ test("the Fan TROs open tile by tile, and an entry goes back to the list as it w
   await page.goto(`${FAN}/home`);
   await expect(page.getByRole("link", { name: /^Solaris7/ })).toHaveCount(0);
   // Eight tiles in two even rows of four.
+  await expect(page.getByRole("list", { name: "Fan TROs" }).getByRole("listitem")).toHaveCount(8);
   const tops = await page.getByRole("list", { name: "Fan TROs" }).getByRole("listitem").evaluateAll((items) => items.map((item) => Math.round(item.getBoundingClientRect().top)));
   expect([...new Set(tops)].map((top) => tops.filter((one) => one === top).length)).toEqual([4, 4]);
   await page.getByRole("link", { name: /^Recovered sites/ }).click();
