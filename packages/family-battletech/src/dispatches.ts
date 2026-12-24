@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "added",
+    title: "Fan fiction in other languages: a Translate button",
+    text: "Some of the fan fiction we link to is in German, Italian, Japanese, Russian or Spanish. The list now says which language a work is in, and Translate opens the same page in English through Google Translate. It gets the sense, not the style. PDFs cannot be opened this way, and one Russian site refuses it, so those have no button.",
+  },
+  {
+    date: "2026-12-23",
     kind: "patched",
     title: "Rebuilt designs are units, not rules",
     text: "The Duke, the MASH Truck and the Perigrine Falcon were also listed under Fan rules, as \"Rebuilt designs\". They have no rules of their own, so they are now under Units only. Each page says whose idea it was, why we built our own version, what we kept from the old page and what is ours, with a link to that page.",

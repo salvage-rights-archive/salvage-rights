@@ -24,6 +24,7 @@ import type { FanUnit } from "./fan-units";
 import { GEAR_KINDS, PLEIADES_ROWS, amount, slotsText } from "./PleiadesParts";
 import { SOLARIS7_AUTHORS, authorHref, authorMeta, authorState, solaris7State } from "./solaris7-authors";
 import { WEAPON_GROUPS } from "./Solaris7Weapons";
+import { translated } from "./translate";
 import type { Solaris7WeaponPage } from "./Solaris7Weapons";
 import { StateMark, WiringMark } from "./WiringMark";
 
@@ -135,7 +136,17 @@ export const RULE_ROWS: readonly ListRow[] = [
 // Fiction: works on sites still online, linked where they live, and the old Solaris7 site's stories that the Internet Archive still has.
 
 export const FICTION_ROWS: readonly ListRow[] = LIVE_FICTION.flatMap((site) =>
-  site.works.map(([title, credit, kind, url]) => ({ id: `${site.id} ${url}`, name: title, meta: [kind, credit, site.title].filter((part) => part !== "").join(" · "), href: url, values: { site: [site.title] } })),
+  site.works.map(([title, credit, kind, url]) => {
+    const english = site.language === undefined ? undefined : translated(url);
+    return {
+      id: `${site.id} ${url}`,
+      name: title,
+      meta: [kind, ...(site.language === undefined ? [] : [`in ${site.language}`]), credit, site.title].filter((part) => part !== "").join(" · "),
+      href: url,
+      ...(english === undefined ? {} : { also: { label: "Translate", about: `${title}, in English by Google`, href: english } }),
+      values: { site: [site.title] },
+    };
+  }),
 );
 const STORY_KINDS: Readonly<Record<string, string>> = { Novella: "Novella", "Short Stories": "Short story", "Story vault": "Story" };
 export const SOLARIS7_STORIES = "Solaris7 (saved copies)";

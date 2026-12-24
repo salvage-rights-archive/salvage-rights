@@ -83,7 +83,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
           </p>
           <ul className="ft-live-works" aria-labelledby="ft-lead-fiction">
             {fiction.works.map((work) => (
-              <LiveWork key={work[3]} work={work} />
+              <LiveWork key={work[3]} work={work} language={fiction.language} />
             ))}
           </ul>
         </section>

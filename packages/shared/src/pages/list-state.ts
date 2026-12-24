@@ -15,6 +15,8 @@ export interface ListRow {
   readonly to?: string;
   /** Its page on the web, where the app only links to it. */
   readonly href?: string;
+  /** A second link of the row, such as the same page translated. Its label is short; what it is for is said to screen readers. */
+  readonly also?: { readonly label: string; readonly about: string; readonly href: string };
   readonly mark?: ReactNode;
   /** More words to find it by, in any case. The name and the second line are always searched. */
   readonly search?: string;

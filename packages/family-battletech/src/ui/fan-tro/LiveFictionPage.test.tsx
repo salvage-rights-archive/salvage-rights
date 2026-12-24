@@ -43,6 +43,22 @@ describe("Fan fiction on live sites", () => {
     for (const link of within(screen.getByRole("list", { name: "Fan fiction" })).getAllByRole("link")) expect(link.getAttribute("href")).toMatch(/web\.archive\.org/);
   });
 
+  it("offers Google Translate beside a page that is not in English, and not beside an English work or a PDF", () => {
+    show(<LiveFictionPage />);
+    const find = (words: string) => {
+      fireEvent.change(screen.getByLabelText("Search by title, author, kind or site"), { target: { value: words } });
+      return within(screen.getByRole("list", { name: "Fan fiction" })).getAllByRole("link");
+    };
+    const [page, english] = find("ecos del pasado");
+    expect(page?.textContent).toContain("in Spanish");
+    expect(english?.textContent).toBe("Translate");
+    expect(english?.getAttribute("href")).toBe(`https://translate.google.com/translate?sl=auto&tl=en&u=${encodeURIComponent(page?.getAttribute("href") ?? "")}`);
+    const pdf = find("vita da mercenari");
+    expect(pdf).toHaveLength(1);
+    expect(pdf[0]?.textContent).toContain("in Italian");
+    expect(find("pride 2024")).toHaveLength(1);
+  });
+
   it("lists a live site's fiction on its lead page as links, with a way to every site's", async () => {
     show(<ArchaeologySitePage />, "/?id=prideanthology");
     const heading = await screen.findByRole("heading", { name: /^Read it on the site \(\d+\)$/ });

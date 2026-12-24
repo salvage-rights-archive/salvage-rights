@@ -154,6 +154,11 @@ export function ListPage({ back, title, line, about, searchLabel, noun, rows, fi
           {shown.map((row) => (
             <li key={row.id}>
               <Row row={row} to={toOf?.(row, words) ?? row.to} from={{ from: `${pathname}${search}`, label: title }} />
+              {row.also !== undefined && (
+                <a className="sr-row__also" href={row.also.href} target="_blank" rel="noreferrer" aria-label={`${row.also.label}: ${row.also.about}`}>
+                  {row.also.label}
+                </a>
+              )}
             </li>
           ))}
         </ul>

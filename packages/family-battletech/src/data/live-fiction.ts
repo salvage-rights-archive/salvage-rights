@@ -9,6 +9,8 @@ export interface LiveFictionSite {
   readonly id: string;
   readonly title: string;
   readonly url: string;
+  /** The language of its works, where that is not English. */
+  readonly language?: string;
   readonly works: readonly LiveFictionWork[];
 }
 
@@ -17,7 +19,7 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
     ["A Singaporean Battletech Blog | An Anthology of Mechwarrior Tales from Singapore", "battletechsg (A Singaporean Battletech Blog, Singapore)", "Fan blog home page", "https://battletechsg.wordpress.com/"],
     ["Library of Fan Fiction | A Singaporean Battletech Blog", "battletechsg (A Singaporean Battletech Blog, Singapore)", "Fan fiction library", "https://battletechsg.wordpress.com/gallery/fan-fiction/"],
   ] },
-  { id: "antian", title: "Antian / 図書館同盟 (Library Alliance)", url: "http://www.antian.sakura.ne.jp/trpg/trpg_battle.htm", works: [
+  { id: "antian", title: "Antian / 図書館同盟 (Library Alliance)", url: "http://www.antian.sakura.ne.jp/trpg/trpg_battle.htm", language: "Japanese", works: [
     ["Uragirimono (Antian BattleTech TRPG fan fiction)", "安田ひろし (Antian)", "Fan TRPG fiction", "http://www.antian.sakura.ne.jp/trpg/mech/uragirimono.txt"],
     ["裏切り者（バトルテック／メックウォリアー小説） (The Traitor)", "安田ひろし", "Fan novel", "http://www.antian.sakura.ne.jp/trpg/mech/uragirimono.html"],
     ["銀狼の笑み (Smile of the Silver Wolf)", "安田ひろし", "Fan story", "http://www.antian.sakura.ne.jp/trpg/replay_mech01/mech_story01.htm"],
@@ -33,7 +35,7 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
     ["Northwind Highlanders: History, Lance and Paint | BattleTech HQ", "David (BattleTech HQ / BattleTech Down Under, Australia)", "Fan article", "https://battletechhq.com/articles/northwind-highlanders/"],
     ["Wolf's Dragoons: History, Lance and Paint Scheme | BattleTech HQ", "David (BattleTech HQ / BattleTech Down Under, Australia)", "Fan article", "https://battletechhq.com/articles/wolfs-dragoons/"],
   ] },
-  { id: "olenegorsk", title: "BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК", url: "https://olenegorsk.murman.ru/bt/btech.html", works: [
+  { id: "olenegorsk", title: "BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК", url: "https://olenegorsk.murman.ru/bt/btech.html", language: "Russian", works: [
     ["BATTLETECH MECHWARRIOR :: История :: ОЛЕНЕГОРСК", "Зубо Дмитрий (Anubis)", "Fan history translation", "https://olenegorsk.murman.ru/bt/btech_hist.html"],
   ] },
   { id: "prideanthology", title: "BattleTech Pride Anthology", url: "https://prideanthology.itch.io/", works: [
@@ -42,7 +44,7 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
     ["BattleTech Pride Anthology 2025", "Battletech Pride Anthology contributors", "Fan anthology / fanzine", "https://prideanthology.itch.io/2025"],
     ["BattleTech Pride Anthology 2026", "Battletech Pride Anthology contributors", "Fan anthology / fanzine", "https://prideanthology.itch.io/2026"],
   ] },
-  { id: "kerlin_chapters", title: "BT-Chapterhomepage Hamburg Husaren / Death Bringer / The Reivers", url: "https://kerlin.de/alt/homepage/", works: [
+  { id: "kerlin_chapters", title: "BT-Chapterhomepage Hamburg Husaren / Death Bringer / The Reivers", url: "https://kerlin.de/alt/homepage/", language: "German", works: [
     ["Death Bringer - Geschichten (stories)", "Death Bringer chapter members", "Fan story index", "https://kerlin.de/alt/homepage/3058stor.html"],
     ["Death Bringer - History", "Death Bringer chapter (kerlin.de)", "Fan chapter history", "https://kerlin.de/alt/homepage/3058his.html"],
     ["Hamburg Husaren - Geschichten (stories)", "Hamburg Husaren chapter members (Coki, Lars Hedke, Dustin Bracker, Norbert \"MadMan\" Schmetz, Roger und Robert Witte, and others)", "Fan story index", "https://kerlin.de/alt/homepage/3028stor.html"],
@@ -77,13 +79,13 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
     ["Mercenary Review Archive 24: A Comic Page 70 Years In The Making", "Cavalier Cavalry Productions", "Fan comic page", "https://battletech.cavaliercavalry.com/mrarchive024.shtml"],
     ["Mercenary Review Archive 25: Century City", "Cavalier Cavalry Productions", "Fan comic page", "https://battletech.cavaliercavalry.com/mrarchive025.shtml"],
   ] },
-  { id: "cbt_italia", title: "CBT Italia", url: "http://cbt-italia.50webs.com/", works: [
+  { id: "cbt_italia", title: "CBT Italia", url: "http://cbt-italia.50webs.com/", language: "Italian", works: [
     ["Blade Runners 1: 1. Vita da mercenari", "Lorenzo (PDF metadata); hosted by Classic BattleTech Italia (Lorenzo Nannetti)", "Fan story", "http://cbt-italia.50webs.com/Blade%20Runners%201.pdf"],
   ] },
-  { id: "falconhussars", title: "Clan Jade Falcon / 1st Falcon Hussars (falconhussars.narod.ru)", url: "https://falconhussars.narod.ru/", works: [
+  { id: "falconhussars", title: "Clan Jade Falcon / 1st Falcon Hussars (falconhussars.narod.ru)", url: "https://falconhussars.narod.ru/", language: "Russian", works: [
     ["Clan Jade Falcon - History of the Falcon", "MechWarrior Vlad (1st Falcon Hussars)", "Fan Clan history", "https://falconhussars.narod.ru/Welcome/Jade_Falcon/History/History.htm"],
   ] },
-  { id: "cofradiadragon", title: "Cofradía del Dragón (Madrid, Spain)", url: "https://cofradiadragon.com/", works: [
+  { id: "cofradiadragon", title: "Cofradía del Dragón (Madrid, Spain)", url: "https://cofradiadragon.com/", language: "Spanish", works: [
     ["7º Torneo de Battletech – Cofradía del Dragón", "Cofradía del Dragón (Madrid, Spain)", "Fan club tournament or magazine post", "https://cofradiadragon.com/?p=7"],
     ["Battletech: Manual Liga Solaris VII – Cofradía del Dragón", "Cofradía del Dragón (Madrid, Spain)", "Fan club tournament or magazine post", "https://cofradiadragon.com/?p=18"],
     ["Battletech: Revista Solaris CPP – Cofradía del Dragón", "Cofradía del Dragón (Madrid, Spain)", "Fan club tournament or magazine post", "https://cofradiadragon.com/?p=12"],
@@ -105,7 +107,7 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
     ["Urbanmech, Big Kev's Brigade - Greggles", "Greggles (Big Kev's Brigade)", "Fan comic and miniature art page", "https://www.greggles.art/big-kevs-brigade/urbanmech"],
     ["Wolf's Dragoons Alpha Regiment (Battletech) - Greggles", "Greggles (Big Kev's Brigade)", "Fan comic and miniature art page", "https://www.greggles.art/wolfdragoons"],
   ] },
-  { id: "snordirregulars", title: "Irregulares de Cranston Snord", url: "http://snordirregulars.blogspot.com/", works: [
+  { id: "snordirregulars", title: "Irregulares de Cranston Snord", url: "http://snordirregulars.blogspot.com/", language: "Spanish", works: [
     ["ESTALLA LA GUERRA EN EL CONCORDATO", "Pompeyo", "Fan campaign fiction / news", "https://snordirregulars.blogspot.com/2009/06/estalla-la-guerra-en-el-concordato.html"],
     ["INCIDENTE ZEUS EN SUMMER", "Pompeyo", "Fan campaign fiction / news", "https://snordirregulars.blogspot.com/2009/03/incidente-zeus-en-summer.html"],
   ] },
@@ -121,10 +123,10 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
     ["Mech Warrior Log - Brody.J - The path of true luck never runs smooth", "Mech Warrior Log (Tales from the Periphery)", "Fan fiction blog post", "http://mech-log.blogspot.com/2014/10/mech-warrior-log-brodyj-path-of-true.html"],
     ["Tales from the Periphery - Mech Warrior Log", "Mech Warrior Log (Tales from the Periphery)", "Fan fiction blog post", "http://mech-log.blogspot.com/"],
   ] },
-  { id: "mechstrategen", title: "MechStrategen - Voices of the Inner Sphere", url: "https://mechstrategen.de/en/new-pdf-release-voices-of-the-inner-sphere-70-stories-from-the-world-of-battletech-free-download", works: [
+  { id: "mechstrategen", title: "MechStrategen - Voices of the Inner Sphere", url: "https://mechstrategen.de/en/new-pdf-release-voices-of-the-inner-sphere-70-stories-from-the-world-of-battletech-free-download", language: "German", works: [
     ["Stimmen der Inneren Sphäre: Der Kampf um die Macht (Voices of the Inner Sphere)", "Sören Spieckermann (MechStrategen)", "Fan short story anthology", "https://mechstrategen.de/wp-content/uploads/2026/09/stimmen-der-inneren-sphare-7e858a86_c.pdf"],
   ] },
-  { id: "oldbattletech", title: "Old BattleTech (oldbattletech.de)", url: "https://oldbattletech.de/artikel.php?id=146", works: [
+  { id: "oldbattletech", title: "Old BattleTech (oldbattletech.de)", url: "https://oldbattletech.de/artikel.php?id=146", language: "German", works: [
     ["RS1 Stories", "MechForce Germany", "Fan record sheet / club design archive", "https://oldbattletech.de/img/downloads/mechs/storiesrsband1.zip"],
   ] },
   { id: "ourbattletech", title: "Our BattleTech (OBT)", url: "https://www.ourbattletech.com/", works: [
@@ -141,12 +143,12 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
     ["PIRATE POINT: Issue #3", "Star League Discord / Pirate Point", "Fan fanzine page", "https://piratepoint.itch.io/pirate-point-issue-3"],
     ["PIRATE POINT: Issue 1", "Star League Discord / Pirate Point", "Fan fanzine page", "https://piratepoint.itch.io/issue-1"],
   ] },
-  { id: "puntonadir", title: "Puntonadir Spanish BattleTech forum", url: "https://puntonadir.foroactivo.com/", works: [
+  { id: "puntonadir", title: "Puntonadir Spanish BattleTech forum", url: "https://puntonadir.foroactivo.com/", language: "Spanish", works: [
     ["Certamen de relatos cortos de Battletech", "puntonadir", "Fan fiction", "https://puntonadir.foroactivo.com/t722-certamen-de-relatos-cortos-de-battletech"],
     ["Fan fiction - SOMBRAS DE INTRIGA.", "puntonadir", "Fan fiction", "https://puntonadir.foroactivo.com/t2903-fan-fiction-sombras-de-intriga"],
     ["Recopilatorio de FanMechs Hispanos - Puntonadir", "puntonadir", "Fan fiction", "https://puntonadir.foroactivo.com/t3037-recopilatorio-de-fanmechs-hispanos"],
   ] },
-  { id: "rasalhague_libre", title: "Rasalhague Libre!", url: "http://meditacionesdeuncaballoloco.blogspot.com/", works: [
+  { id: "rasalhague_libre", title: "Rasalhague Libre!", url: "http://meditacionesdeuncaballoloco.blogspot.com/", language: "Spanish", works: [
     ["¿Dónde demonios estoy?", "Crazy Horse", "Fan campaign fiction", "https://meditacionesdeuncaballoloco.blogspot.com/2010/09/donde-demonios-estoy.html"],
     ["Ecos del Pasado", "Crazy Horse", "Fan campaign fiction", "https://meditacionesdeuncaballoloco.blogspot.com/2010/09/ecos-del-pasado.html"],
     ["El Dragón muerde el polvo", "Crazy Horse", "Fan campaign fiction", "https://meditacionesdeuncaballoloco.blogspot.com/2010/09/el-dragon-muerde-el-polvo.html"],
@@ -164,11 +166,11 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
   { id: "reggnet_darkphoenix", title: "ReggNet Dark Phoenix Headquarters", url: "https://www.geocities.ws/CollegePark/4288/battletech/battletech.htm", works: [
     ["Dark Phoenix History", "The Neon Samurai (ReggNet)", "Fan faction history", "https://www.geocities.ws/CollegePark/4288/battletech/history.htm"],
   ] },
-  { id: "mechwarrior_ru", title: "Russian Death Legion HQ (mechwarrior.ru)", url: "http://mechwarrior.ru/", works: [
+  { id: "mechwarrior_ru", title: "Russian Death Legion HQ (mechwarrior.ru)", url: "http://mechwarrior.ru/", language: "Russian", works: [
     ["Russian Death Legion HQ - Legion History", "Uncle Dan (Russian Death Legion)", "Fan faction history", "http://mechwarrior.ru/article.php4?action=view&dir=10511952601553350784&post=1051200846114103492"],
     ["Russian Death Legion HQ - Miscellany", "Uncle Dan (Russian Death Legion)", "Fan humor and stories index", "http://mechwarrior.ru/index.php4?dir=1051206351710987029"],
   ] },
-  { id: "samlib_ru", title: "Samizdat (samlib.ru) Russian BattleTech fan fiction", url: "https://samlib.ru/s/sejtimbetow_samat_ajdosowich/mohnatyetopori.shtml", works: [
+  { id: "samlib_ru", title: "Samizdat (samlib.ru) Russian BattleTech fan fiction", url: "https://samlib.ru/s/sejtimbetow_samat_ajdosowich/mohnatyetopori.shtml", language: "Russian", works: [
     ["Мохнатые Топоры (повесть по миру BattleTech)", "samlib_ru", "Fan fiction", "https://samlib.ru/s/sejtimbetow_samat_ajdosowich/mohnatyetopori.shtml"],
   ] },
   { id: "secretsofbattletech", title: "Secrets of BattleTech newsletter (Substack)", url: "https://secretsofbattletech.substack.com/archive", works: [
@@ -210,7 +212,7 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
   { id: "tarafuse", title: "Tim's BattleTech Page", url: "https://www.oocities.org/tarafuse/battletech.html", works: [
     ["Untitled Story #1", "Tim Rafuse", "Fan story", "https://www.oocities.org/tarafuse/Story1.html"],
   ] },
-  { id: "zabutontei", title: "Zabutontei Honpo (座布団亭本舗)", url: "http://www7b.biglobe.ne.jp/~zabutonteihonpo/index.html", works: [
+  { id: "zabutontei", title: "Zabutontei Honpo (座布団亭本舗)", url: "http://www7b.biglobe.ne.jp/~zabutonteihonpo/index.html", language: "Japanese", works: [
     ["ネプチューン・アドベンチャー (Neptune Adventure)", "座布団亭本舗 (Zabutontei Honpo)", "Fan story", "http://www7b.biglobe.ne.jp/~zabutonteihonpo/syoko/ex_12.html"],
     ["書庫 - クルツシリーズ (Kurtz series index)", "座布団亭本舗 (Zabutontei Honpo)", "Fan story index", "http://www7b.biglobe.ne.jp/~zabutonteihonpo/syoko.html"],
   ] },

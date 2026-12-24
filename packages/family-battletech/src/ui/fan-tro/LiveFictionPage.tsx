@@ -4,17 +4,24 @@ import { DigestStatus, ListPage, filterOptions } from "@salvage-rights/shared";
 import type { LiveFictionWork } from "../../data/live-fiction";
 import { FAN_TRO_HOME } from "./archaeology";
 import { FICTION_ROWS, storyRows, useWritings } from "./fan-lists";
+import { translated } from "./translate";
 import "../classic.scss";
 import "./fan-tro.scss";
 
 /** One work, linked on its site. */
-export function LiveWork({ work: [title, credit, kind, url] }: { work: LiveFictionWork }) {
+export function LiveWork({ work: [title, credit, kind, url], language }: { work: LiveFictionWork; language: string | undefined }) {
+  const english = language === undefined ? undefined : translated(url);
   return (
     <li>
       <a href={url} target="_blank" rel="noreferrer">
         {title}
       </a>
-      <span className="ft-entry__meta">{[kind, credit].filter((part) => part !== "").join(" · ")}</span>
+      <span className="ft-entry__meta">{[kind, language === undefined ? "" : `in ${language}`, credit].filter((part) => part !== "").join(" · ")}</span>
+      {english !== undefined && (
+        <a href={english} target="_blank" rel="noreferrer" aria-label={`Read in English (Google Translate): ${title}`}>
+          Read in English (Google Translate)
+        </a>
+      )}
     </li>
   );
 }
@@ -34,7 +41,8 @@ export default function LiveFictionPage() {
       status={data === undefined ? <DigestStatus what="the old Solaris7 site's stories" problem={problem} retry={retry} /> : undefined}
       about={
         <p>
-          A work on a site that is still online is read there: we keep none of its text in the app. Solaris7 is gone, so its stories open at the Internet
+          A work on a site that is still online is read there: we keep none of its text in the app. Where it is not in English,
+          Translate opens the same page through Google Translate, which gets the sense but not the style; it cannot open PDFs this way, and a few sites refuse it. Solaris7 is gone, so its stories open at the Internet
           Archive; some have adult language. Those of which only the title was saved are listed on the Solaris7 page.
         </p>
       }
