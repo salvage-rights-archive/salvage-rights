@@ -9,7 +9,7 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
     date: "2026-12-24",
     kind: "added",
     title: "A Crab from Canopus, the 122nd Militia, and secrets on Outreach",
-    text: "Three more finds from sites that are still online. The BattleTech Pride Anthology's Crab CRB-57 Canopus Special, with twin plasma cannons and a Void Signature System, and the ComStar blog's 122nd Militia, a tracked platoon in ballistic plate, are now under Fan units. Under Fan scenarios, CBT Italia's MiniMod sends four forces into Harlech, each with orders the others do not know.",
+    text: "Three more finds from sites that are still online. The BattleTech Pride Anthology's Crab CRB-57 Canopus Special, with twin plasma cannons and a Void Signature System, and the ComStar blog's 122nd Militia, a tracked platoon in ballistic plate, are now under Fan units. Under Fan scenarios, CBT Italia's MiniMod sends four forces into Harlech, each with orders the others do not know. Under Fan fiction are links to the six books of the Kapteyn Universe, where the Fourth Succession War went another way.",
   },
   {
     date: "2026-12-24",

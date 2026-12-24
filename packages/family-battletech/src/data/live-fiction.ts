@@ -130,7 +130,13 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
     ["RS1 Stories", "MechForce Germany", "Fan record sheet / club design archive", "https://oldbattletech.de/img/downloads/mechs/storiesrsband1.zip"],
   ] },
   { id: "ourbattletech", title: "Our BattleTech (OBT)", url: "https://www.ourbattletech.com/", works: [
+    ["CISA Year in Review 3023 Revised", "Kapteyn Universe fan project (OurBattleTech)", "Fan fiction sourcebook", "https://web.archive.org/web/20221202194935/https://ourbattletech.com/kapteyn/downloads/CISA_YIR_3023_Revised.pdf"],
+    ["CISA Year in Review 3024", "Kapteyn Universe fan project (OurBattleTech)", "Fan fiction sourcebook", "https://web.archive.org/web/20221202204651/https://ourbattletech.com/kapteyn/downloads/CISA_YIR_3024.pdf"],
     ["Dark Falcons", "Rayo Azul", "Fan fiction novel", "https://ourbattletech.com/obt-downloads/The%20Awakening%20-%20Book%20I%20Of%20The%20Dark%20Falcons.pdf"],
+    ["Field Manual: Clans (Kapteyn Universe)", "Matthew Alexander and the Kapteyn Universe team", "Fan fiction sourcebook", "https://ourbattletech.com/wp-content/uploads/2013/08/Kapteyn-Universe-Field-Manual-Clans.pdf"],
+    ["Field Report: AFFS (Kapteyn Universe)", "Matthew Alexander and the Kapteyn Universe team", "Fan fiction sourcebook", "https://ourbattletech.com/wp-content/uploads/2018/04/FR_AFFS.pdf"],
+    ["The Other Option Book 1", "Kapteyn Universe fan project (OurBattleTech)", "Fan fiction novel", "https://web.archive.org/web/20221202143250/https://ourbattletech.com/kapteyn/downloads/The_Other_Option_KFS_Book_1.pdf"],
+    ["The Other Option Book 2", "Kapteyn Universe fan project (OurBattleTech)", "Fan fiction novel", "https://web.archive.org/web/20221203071703/https://ourbattletech.com/kapteyn/downloads/The_Other_Option_KFS_Book_2.pdf"],
   ] },
   { id: "outreach_fanzine", title: "Outreach Anthology (Star League Discord)", url: "https://outreach-fanzine.itch.io/", works: [
     ["Outreach Anthology Issue #1", "Star League Discord Outreach team", "Fan anthology page", "https://outreach-fanzine.itch.io/outreach-anthology-issue-1"],

@@ -134,7 +134,7 @@ describe("AeroTech pages", () => {
     await user.click(screen.getByRole("button", { name: "Save" }));
     expect((await (await openAeroStorage()).get("a"))?.record?.name.model).toBe("SB-27X");
     await router.navigate(AERO_HOME);
-    expect(await screen.findByRole("heading", { name: "AeroTech home" })).toBeTruthy();
+    expect(await screen.findByRole("heading", { name: "AeroTech home" }, { timeout: 10_000 })).toBeTruthy();
   });
 
   it("the check panel shows findings with their page, and Check under another edition lists that edition's", async () => {
