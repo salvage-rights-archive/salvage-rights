@@ -219,7 +219,7 @@ export function dbmFile(options: DbmOptions = {}): Uint8Array<ArrayBuffer> {
   return out.data;
 }
 
-/** A .bmi file. `pods`: an OmniMech whose four lasers, launcher and ammunition are the first of its seven configurations, with one heat sink more. */
+/** A .bmi file. `pods`: an OmniMech whose four lasers, launcher and ammunition are the first of its seven configurations, and the lasers alone the third; the others are empty. */
 export function bmiFile(pods = false): Uint8Array<ArrayBuffer> {
   const FIXED: Partial<Record<Word, number>> = { life: 5, sensors: 4, cockpit: 1, shoulder: 8, upper: 9, lower: 10, hand: 11, hip: 12, thigh: 13, shin: 14, foot: 15, engine: 6, gyro: 7 };
   const ITEMS: Partial<Record<Word, [code: number, tons: number]>> = { sink: [700, 0], laser: [101, 1], lrm: [300, 2], ammo: [900, 1] };
@@ -251,7 +251,7 @@ export function bmiFile(pods = false): Uint8Array<ArrayBuffer> {
   else {
     block((word) => !pod(word), (word) => !pod(word));
     block(pod, () => true);
-    for (let i = 0; i < 6; i += 1) block(() => false, (word) => !pod(word));
+    for (let i = 1; i < 7; i += 1) block((word) => i === 2 && word === "laser", (word) => !pod(word) || (i === 2 && word === "laser"));
   }
   out.u16(1).text("A test of the old yards.");
   return out.data;

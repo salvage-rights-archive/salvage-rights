@@ -68,10 +68,10 @@ describe("the Solaris7 armories' 'Mechs", () => {
 
   it("come to the Battle Value their pages print, under the book each was built for", async () => {
     const printed: readonly (readonly [string, number])[] = [
-      // Master Rules, Revised, 2003 to 2008.
-      ["solaris7-448", 3131], ["solaris7-4461", 1412], ["solaris7-8674", 1059], ["solaris7-8997", 1749],
-      // The current rules, 2007 to 2014.
-      ["solaris7-8618", 1030], ["solaris7-18920", 1482],
+      // Master Rules, Revised, 2004 and 2007.
+      ["solaris7-1776", 2137], ["solaris7-8997", 1749],
+      // The current rules, 2010.
+      ["solaris7-14504", 3012], ["solaris7-14751", 2086],
     ];
     const ours = await Promise.all(printed.map(async ([id]) => {
       const record = await solaris7MechOf(id, catalog, readDigest);

@@ -119,12 +119,14 @@ describe("The files of the old 'Mech builders", () => {
     expect(mepName(name, omni)).toEqual({ chassis, model });
   });
 
-  it("reads an OmniMech's first configuration as pods and names the ones it leaves out", () => {
-    const { record, fixedIds, notes } = opened(bmiFile(true));
-    const pods = record.mounts.filter((m) => !(fixedIds ?? []).includes(m.id)).map((m) => m.name);
-    expect(pods.sort()).toEqual(["LRM 5", "LRM 5 Ammo", "Medium Laser", "Medium Laser", "Medium Laser", "Medium Laser"]);
-    expect(record.chassis.heatSinks.count).toBe(10);
-    expect(notes.some((n) => n.includes("configurations"))).toBe(false);
+  it("reads the base and every filled configuration of a .bmi file's OmniMech", () => {
+    const result = opened(bmiFile(true));
+    if (!result.omni) throw new Error("no configurations");
+    const { chassis } = importOmniSet(result.omni.base, result.omni.variants, () => `id-${String(++id)}`);
+    const lasers = Array<string>(4).fill("Medium Laser");
+    expect(chassis.configurations.map((c) => [c.code, c.mounts.map((m) => m.name).sort()])).toEqual([["A", ["LRM 5", "LRM 5 Ammo", ...lasers]], ["C", lasers]]);
+    expect(chassis.base.mounts.filter((m) => m.name !== "Heat Sink")).toEqual([]);
+    expect(result.record.chassis.heatSinks.count).toBe(10);
   });
 
   it("reads the base and every configuration of an .ssw file's OmniMech", () => {

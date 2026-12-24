@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
     kind: "added",
+    title: "32 more Solaris7 'Mechs, and whole OmniMechs from .bmi and .bmc files",
+    text: "Our readers for the old builders now know far more parts, so we read the 251 design files of the old Solaris7 armories again. 32 'Mechs that we had to hold back are built, among them the Blaze, the Kronos, the Havoc and the Whiplash. Two we had built wrong are put right: the Buzzsaw BSL-1A has double heat sinks, not single, and the WarHound has laser heat sinks. An OmniMech's .bmi or .bmc file now comes in with every configuration instead of the first alone. That gave the Cujo, the Prowler, the Triceratops and the Whizer 19 more configurations.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
     title: "The Drawing Board's write-ups come in with their designs",
     text: "The Drawing Board kept a 'Mech's story in a file of its own (.hst) beside the design (.dbm). Choose the two together in the 'Mech file import on the Classic BattleTech home page, and the 'Mech opens with its overview, capabilities, deployment, battle history and variants, and with the makers of its chassis, engine, armor and weapons. If you choose only the design, we tell you the name of its write-up. All 121 write-ups we have open.",
   },

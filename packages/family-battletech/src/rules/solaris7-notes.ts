@@ -92,7 +92,7 @@ export function solaris7Kept({ over = 0, kept = [] }: Solaris7Designed): string 
 export function solaris7Notes([marks, unused, doubts, url, capture]: readonly [marks: string, unused: number, doubts: readonly string[], url: string, capture: string, ...rest: readonly unknown[]], remarks: readonly Remark[], designed: Solaris7Designed = {}): string {
   return [
     ...remarks.filter(([mark]) => marks.includes(mark)).map(([, text]) => text),
-    ...(unused > 0 ? [`The design leaves ${String(unused)} ${unused === 1 ? "ton" : "tons"} unused, as its page prints it.`] : []),
+    ...(unused > 0 ? [`The design leaves ${String(unused)} ${unused === 1 ? "ton" : "tons"} unused, as its ${marks.includes("f") ? "file has" : "page prints"} it.`] : []),
     ...[solaris7Kept(designed)].filter((text) => text !== ""),
     ...doubts,
     // A page nobody archived has its own address alone.

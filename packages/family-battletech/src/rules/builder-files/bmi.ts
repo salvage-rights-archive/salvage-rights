@@ -59,7 +59,8 @@ function readBlock(r: Bytes): Block | undefined {
   return { cased, records, slots: Array.from({ length: 78 }, () => ({ code: r.u16(), record: r.u16() })) };
 }
 
-export function readBmi(data: Uint8Array): BuilderMech {
+/** The file's header and its blocks, with the reader left at the text after them; `filled` are an OmniMech's configurations that hold anything, by their blocks. */
+function opened(data: Uint8Array) {
   const r = new Bytes(data);
   r.skip(2);
   const [name = ""] = Array.from({ length: 7 }, () => r.text());
@@ -74,9 +75,19 @@ export function readBmi(data: Uint8Array): BuilderMech {
   const [base] = blocks;
   if (!base) throw new RangeError("no slots");
   const omni = (flags & 8) !== 0;
+  const filled = omni ? blocks.flatMap((block, i) => (i > 0 && block.records.length > 0 ? [i] : [])) : [];
+  return { r, name, flags, heatSinks, tons, walk, jump, head, center, centerRear, side, sideRear, arm, leg, blocks, base, omni, filled };
+}
+
+/** The configurations of an OmniMech's file that hold anything, by their blocks; none for any other file. */
+export const bmiLoadouts = (data: Uint8Array): number[] => opened(data).filled;
+
+/** `which`: an OmniMech's configuration, by its block, or its base alone; the first configuration without it. */
+export function readBmi(data: Uint8Array, which?: number | "base"): BuilderMech {
+  const { r, name, flags, heatSinks, tons, walk, jump, head, center, centerRear, side, sideRear, arm, leg, blocks, base, omni, filled } = opened(data);
   // An OmniMech's later blocks hold the base's slots too, marked as no record of their own.
-  const filled = omni ? blocks.map((block, i) => ({ block, i })).filter(({ block, i }) => i > 0 && block.records.length > 0) : [];
-  const chosen = filled[0]?.block ?? base;
+  const block = which === "base" ? 0 : (which ?? filled[0] ?? 0);
+  const chosen = blocks[block] ?? base;
   const clan = (flags & 128) !== 0;
   const unitTech: Tech = clan ? "clan" : "inner-sphere";
 
@@ -86,7 +97,7 @@ export function readBmi(data: Uint8Array): BuilderMech {
   const mech: BuilderMech = {
     tool: "the .bmi/.bmc 'Mech builder",
     chassis: name,
-    model: "",
+    model: chosen === base ? "" : String.fromCharCode(64 + block),
     tons,
     walk,
     jump,
@@ -109,12 +120,6 @@ export function readBmi(data: Uint8Array): BuilderMech {
     const podTons = (codes: number[]) => chosen.records.filter((x) => codes.includes(x.code)).reduce((sum, x) => sum + x.tons, 0);
     mech.heatSinks += Math.round(podTons([700, 701, 750, 751]));
     mech.jump = Math.max(jump, chosen.slots.filter((x) => x.code === 702 || x.code === 752).length);
-  }
-  const letter = (block: number) => String.fromCharCode(64 + block);
-  if (filled[0]) {
-    mech.model = letter(filled[0].i);
-    const rest = filled.slice(1).map(({ i }) => letter(i));
-    if (rest.length > 0) tell(mech, `The file holds ${String(filled.length)} configurations. We read the first, ${mech.model}; ${rest.join(", ")} ${rest.length === 1 ? "is" : "are"} not read.`);
   }
 
   const cellOf = ({ code, record }: { code: number; record: number }): Cell | null => {

@@ -7,7 +7,7 @@ import { weights } from "../mech";
 import type { MechRecord } from "../mech";
 import { fromMtf } from "../mordel-files";
 import type { MtfImport } from "../mordel-files";
-import { readBmi } from "./bmi";
+import { bmiLoadouts, readBmi } from "./bmi";
 import { readDbm } from "./dbm";
 import { isOldHmp, readHmp } from "./hmp";
 import { isHst } from "./hst";
@@ -170,6 +170,10 @@ export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: s
     if (kind === "mek") {
       const blocks = mekLoadouts(data);
       if (blocks.length > 0) return omniOf((which) => readMek(data, which === "base" ? undefined : blocks[which]), blocks.length, catalog, editionId, now, newId);
+    }
+    if (kind === "bmi") {
+      const blocks = bmiLoadouts(data);
+      if (blocks.length > 0) return omniOf((which) => readBmi(data, which === "base" ? which : blocks[which]), blocks.length, catalog, editionId, now, newId);
     }
     mech = readBuilder(kind, data, catalog, writeUp);
   } catch {

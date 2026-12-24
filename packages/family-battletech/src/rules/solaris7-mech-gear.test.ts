@@ -34,8 +34,8 @@ describe("the designs of the old forum", () => {
     // The variable-range system is a row of Master Rules, Revised alone.
     const gunslinger = await open("solaris7-forum-gunslinger-gun-erd");
     expect(gunslinger.mounts.map((m) => m.equipmentId)).toContain("variable-range-targeting-is");
-    expect((await open("solaris7-forum-mighty-titan")).notes.overview).toContain("Designed by Lonely Coyote. From a thread of the old Solaris7 forum.");
-    expect((await open("solaris7-article-kriss")).notes.overview).toContain("Designed by Lonely Coyote. From an article on the old Solaris7 site.");
+    expect(gunslinger.notes.overview).toContain("Designed by Rogue Mc Loud. From a thread of the old Solaris7 forum.");
+    expect(besshi.notes.overview).toContain("Designed by Ice Hellion. From an article on the old Solaris7 site.");
   });
 });
 
