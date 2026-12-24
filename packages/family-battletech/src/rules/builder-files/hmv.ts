@@ -17,6 +17,12 @@ import type { Coded, Tech } from "./mech";
 export type HmvPlace = "turret" | "front" | "left" | "right" | "rear" | "body" | "turret2" | "rearLeft" | "rearRight";
 const PLACES: HmvPlace[] = ["turret", "front", "left", "right", "rear", "body", "turret2", "rearLeft", "rearRight"];
 
+export interface CustomItem {
+  name: string;
+  tons: number;
+  /** In a 'Mech. */
+  slots: number;
+}
 export interface HmvVehicle {
   chassis: string;
   model: string;
@@ -70,9 +76,9 @@ function f32(r: Bytes): number {
   return value;
 }
 
-/** The designer's own items, by name and weight. Each is a kind, the name, its ammunition's name and heat, three numbers, its damage, eight numbers, a weight, 14 bytes, a code, a number, a year and 6 bytes. */
-function customItems(r: Bytes): HmvVehicle["customItems"] {
-  const items: HmvVehicle["customItems"] = [];
+/** The designer's own items, by name and weight. Each is a kind, the name, its ammunition's name and heat, three numbers, its damage, eight numbers, a weight, its slots, 12 bytes, a code, a number, a year and 6 bytes. Heavy Metal Pro's 'Mech files end with the same list. */
+export function customItems(r: Bytes): CustomItem[] {
+  const items: CustomItem[] = [];
   for (let left = r.u16(); left > 0; left -= 1) {
     r.skip(4);
     const name = r.text().trim();
@@ -81,8 +87,8 @@ function customItems(r: Bytes): HmvVehicle["customItems"] {
     r.skip(6);
     r.text();
     r.skip(16);
-    items.push({ name, tons: hundredths(f32(r)) });
-    r.skip(14);
+    items.push({ name, tons: hundredths(f32(r)), slots: r.u16() });
+    r.skip(12);
     r.text();
     r.skip(2);
     r.text();

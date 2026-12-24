@@ -76,6 +76,21 @@ describe("The files of the old 'Mech builders", () => {
     expect([sinks(0x827), sinks(0x10827)]).toEqual(["single", "double"]);
   });
 
+  it("knows every item of the .mek builder's own list, and says what is not quite ours", () => {
+    const laserAs = (code: number) => {
+      const { record, notes } = opened(mekFile(code));
+      return { mount: record.mounts.find((m) => !["Heat Sink", "LRM 5", "LRM 5 Ammo"].includes(m.name)), notes: notes.join(" ") };
+    };
+    expect(laserAs(148).mount?.name).toBe("Streak SRM 4");
+    expect(laserAs(89).mount?.name).toBe("Bloodhound Active Probe");
+    expect(laserAs(48).mount).toMatchObject({ name: "Cargo, Standard", amount: 0.5 });
+    expect(laserAs(64)).toMatchObject({ mount: { name: "Ultra AC/20 Ammo" }, notes: expect.stringMatching(/half a ton of it, ours is a whole ton/) as string });
+    expect(laserAs(158).notes).toMatch(/gives it 1\.5 tons, ours 2/);
+    // The walker's own LRM 5 is Inner Sphere, so its ammunition stays so.
+    expect(opened(mekFile(277)).record.mounts.find((m) => m.name === "LRM 5 Ammo")?.techBase).not.toBe("clan");
+    expect(opened(mekFile(81)).record.chassis.armorType).toBe("reactive");
+  });
+
   it("reads the base and every filled configuration of a .mek file's OmniMech", () => {
     const result = opened(mekFile(260, { omni: true }));
     if (!result.omni) throw new Error("no configurations");
@@ -89,6 +104,14 @@ describe("The files of the old 'Mech builders", () => {
     const { record } = opened(hmpFile({ old: true, body: 10, name: ["Fire Walker P", " "], put: [["LT", 6, 351]] }));
     expect(record.name).toMatchObject({ chassis: "Fire Walker", model: "Prime" });
     expect(record.mounts.map((m) => m.name)).toContain("Machine Gun Ammo (Half Ton)");
+  });
+
+  it("reads the items a Heavy Metal Pro designer added by hand, and the Tactical Handbook's", () => {
+    const customs: [string, number, number][] = [["C\u00b3 Slave Unit", 1, 1], ["Light ER PPC", 5, 2]];
+    const { record, notes } = opened(hmpFile({ customs, put: [["HD", 3, 431], ["LA", 6, 432], ["LA", 7, 432], ["RA", 6, 283], ["RA", 7, 283], ["RA", 8, 283]] }));
+    expect(record.mounts.map((m) => m.name)).toEqual(expect.arrayContaining(["C3 Computer (Slave)", "Light ER PPC", "Thunderbolt 15"]));
+    expect(notes.join(" ")).toMatch(/Light ER PPC \(5 tons, 2 slots\) is an item the designer added/);
+    expect(notes.join(" ")).not.toMatch(/Slave Unit|could not identify/);
   });
 
   it("does not take the first Heavy Metal's list of a folder for a 'Mech", () => {
@@ -268,6 +291,9 @@ describe("The Drawing Board's numbers", () => {
 
   it("reads the kinds of engine, armor, structure, heat sink and gyro", () => {
     expect(dbm({ header: { 7: 1, 10: 1, 11: 1, 12: 1 } }).record.chassis).toMatchObject({ engine: { type: "xl" }, armorType: "ferro-fibrous", structure: "endo-steel", heatSinks: { type: "double" } });
+    const lam = dbm({ header: { 6: 2 } });
+    expect(lam.record.configuration).toBe("lam");
+    expect(lam.notes.join(" ")).toMatch(/landing gear and avionics/);
     expect(dbm({ header: { 7: 13, 10: 2, 11: 2, 13: 3 } }).record.chassis).toMatchObject({ engine: { type: "light" }, armorType: "light-ferro-fibrous", structure: "composite", gyro: "xl" });
     expect(dbm({ header: { 10: 6, 11: 3, 13: 2 } }).record.chassis).toMatchObject({ armorType: "hardened", structure: "reinforced", gyro: "heavy-duty" });
     const { notes } = dbm({ header: { 7: 77, 10: 77, 11: 77, 12: 77, 13: 77 } });

@@ -959,6 +959,8 @@ export const SOLARIS7_POSTED: readonly Solaris7PostedRow[] = [
   [["solaris7-1307-erll-tsm","Phoenix Hawk","PXH-1SW ERLL-TSM",45,"Orochi Cavalcanti",["new-222"],1],"bm",103504],
   [["solaris7-1307-erppc","Phoenix Hawk","PXH-1SW ERPPC",45,"Orochi Cavalcanti",["new-222"],1],"bm",103505],
   [["solaris7-1307-erppc-tsm","Phoenix Hawk","PXH-1SW ERPPC-TSM",45,"Orochi Cavalcanti",["new-222"],1],"bm",103506],
+  [["solaris7-12178","Phoenix Hawk IIC","",40,"Ice Hellion",[],1],"bm",103913],
+  [["solaris7-11927","Phoenix Hawk IIC","",45,"Luxan",[],1],"bm",103914],
   [["solaris7-18934","Phoenix Hawk IIC","(Seahawk)",80,"Snowjeepney",[],1],"bm",103508],
   [["solaris7-11993","Phoenix Hawk IIC Skyhigh","",45,"Skyhigh",["new-1"],1],"bm",103509],
   [["solaris7-5984","Phoenix Hawk X","PHX-1X",45,"Ironraven",["new-1388"],1],"bm",103510],

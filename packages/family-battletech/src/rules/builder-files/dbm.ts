@@ -120,6 +120,8 @@ export function readDbm(data: Uint8Array, writeUp?: Uint8Array): BuilderMech {
     jump: at(3),
     tech,
     quad: (byPlace.get("LA")?.length ?? 12) === 6,
+    // A Land-Air 'Mech's file keeps back the weight of its conversion equipment, a tenth of its tonnage.
+    ...(body === 2 ? { body: "LAM" as const, lam: "Standard" as const } : {}),
     omni: body === 3,
     engine: "Fusion",
     structure: STRUCTURES[structure]?.[0] ?? "Standard",
@@ -155,7 +157,7 @@ export function readDbm(data: Uint8Array, writeUp?: Uint8Array): BuilderMech {
   const aim = TARGETING[targeting];
   if (aim) tell(mech, `The file gives the 'Mech the ${aim} Targeting System, which takes no slot. Add it in the editor.`);
   if (cockpit === 4) tell(mech, "The file has an Enhanced Imaging cockpit. It is read as a standard cockpit; add the enhanced imaging in the editor.");
-  if (body === 2) tell(mech, "The file seems to hold a Land-Air 'Mech: it keeps back the weight of conversion equipment. It is read as a plain two-legged 'Mech, so choose the Land-Air body in the editor.");
+  if (mech.lam) tell(mech, "The file does not name the slots of a Land-Air 'Mech's landing gear and avionics, which today's rules ask for.");
   if (byPlace.get("LA")?.length === 10) tell(mech, "The file gives each arm and side torso ten slots, not twelve. The last two are left empty.");
 
   /** `nth`: which slot of its item this is, from 0. */

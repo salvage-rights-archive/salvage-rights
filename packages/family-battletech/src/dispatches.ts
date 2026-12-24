@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
     kind: "added",
+    title: "Ten more Solaris7 'Mechs, the Neo Wolf OmniMech and five WarShips",
+    text: "All come from the old Solaris7 armories' own design files. The 'Mechs run from the 25-ton Arbecile to the 100-ton Obliterator, and two of them, the Stormfalcon and the Yellowjacket, are Land-Air 'Mechs. The Neo Wolf has its Prime, A, B, C and D layouts; its E uses a weapon of its designer's own and is left out for now. The WarShips are the Claimh Solais, the Leyte Gulf, the Constellation, the Halifax and the Bismark II, whose pages are lost. Some of the 'Mechs weigh up to half a ton too much, and their sheets say so.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "patched",
+    title: "MechWork and Heavy Metal Pro files: more parts read by name",
+    text: "We now know every one of the 281 items in MechWork's own list (.mek). One was wrong before: a Bloodhound Active Probe came in as a Large Pulse Laser, so import such a design again. From Heavy Metal Pro (.hmp) we now read the Tactical Handbook's weapons, shoulder turrets, claws, maces and more, and also the items a designer added by hand, with their name, weight and slots, so you can pick the matching item in the editor. And a Land-Air 'Mech from The Drawing Board (.dbm) now opens as one.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
     title: "61 'Mechs from Dragon's Hobbies",
     text: "The BattleTech pages of the Dragon's Hobbies web site have 61 'Mechs by ten players, from the 10-ton Whisper to the 100-ton Stone Rhino. All are now under Fan units with a record sheet and an Alpha Strike card, and each names its designer and links its page, which is still online. 57 come to the very Battle Value their pages print; the other four are within 24 points. New with them is Dave Wright's Hedgehog, a pod that races over the ground to its target. Its rules, and the site's hit charts and physical attacks, are under Fan rules.",
   },

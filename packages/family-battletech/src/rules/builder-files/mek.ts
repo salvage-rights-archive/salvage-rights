@@ -41,9 +41,15 @@ const JET = 14;
 const NO_SLOT = 75;
 const SLOTS_AT = 0x4a;
 const FLAGS_AT = 0x20e;
-/** The jump jets, MASC and the ammunition have one number for both tech bases; from 253 up all are the Clans'. */
-const shared = (code: number): boolean => (code >= JET && code <= 46) || code === 83;
+/** The jump jets, MASC and the ammunition and cargo have one number for both tech bases; from 253 up all are the Clans'. */
+const shared = (code: number): boolean => (code >= JET && code <= 74) || code === 83;
+/** Cargo of a quarter ton, a half, three quarters and one ton. */
+const CARGO = 47;
 const CLAN = 253;
+/** The armors of 1994 with a number of their own, by the names they have since. */
+const SPECIAL_ARMOR: Record<number, string> = { 81: "Reactive", 82: "Laser-Reflective" };
+/** What takes more slots there than it does here: how many there, how many here. The slots past ours are left empty. */
+const SLIMMER: Record<number, [there: number, here: number]> = { 81: [16, 14], 82: [17, 10], 88: [2, 1], 115: [11, 10], 120: [4, 2], 127: [3, 1] };
 const ONLY_INNER_SPHERE = (code: number): boolean => code >= 77 && code < CLAN && !shared(code);
 
 interface Slot {
@@ -104,7 +110,7 @@ export function readMek(data: Uint8Array, block?: number): BuilderMech {
     omni,
     engine: (flags & 0x40) !== 0 ? "XL" : "Fusion",
     structure: (flags & 0x08) !== 0 ? "Endo Steel" : "Standard",
-    armor: (flags & 0x10) !== 0 ? "Ferro-Fibrous" : "Standard",
+    armor: SPECIAL_ARMOR[[...used].find((code) => code in SPECIAL_ARMOR) ?? 0] ?? ((flags & 0x10) !== 0 ? "Ferro-Fibrous" : "Standard"),
     ...(used.has(84) ? { myomer: "Triple-Strength" } : {}),
     heatSinks: heatSinks + (block === undefined ? 0 : r.peek(blockAt(block) + 2)),
     sinkKind: (flags & 0x10000) !== 0 ? "Double" : "Single",
@@ -113,7 +119,20 @@ export function readMek(data: Uint8Array, block?: number): BuilderMech {
     slots: emptySlots(),
     notes: [],
   };
+  // On a mixed-tech 'Mech, ammunition is the Clans' when only a Clan weapon there fires it.
+  const weapons = [...used].flatMap((code) => MEK.get(code) ?? []);
+  const feedsClan = (ammo: string): boolean => {
+    const guns = weapons.filter((w) => `${w.name} Ammo` === ammo);
+    return guns.length > 0 && guns.every((w) => w.tech === "clan");
+  };
+  const seen = new Map<number, number>();
   const cellOf = ({ code, rear }: Slot, pod: boolean): Cell | null => {
+    const slim = SLIMMER[code];
+    if (slim) {
+      const nth = seen.get(code) ?? 0;
+      seen.set(code, nth + 1);
+      if (nth % slim[0] >= slim[1]) return null;
+    }
     const part = FIXED[code];
     if (code === 0 || code === NO_SLOT) return null;
     if (part) return fixed(part);
@@ -122,9 +141,10 @@ export function readMek(data: Uint8Array, block?: number): BuilderMech {
     if (code === 76 || code === 77) return { kind: "sink", ...(mixed ? { tech: "inner-sphere" as const } : {}), ...(pod ? { pod } : {}) };
     if (code === 258) return { kind: "sink", tech: "clan", ...(pod ? { pod } : {}) };
     if (code === 79 || code === 254) return { kind: "structure" };
-    if (code === 80 || code === 255) return { kind: "armor" };
-    const item = codedItem(mech, MEK, code, { ...(rear ? { rear } : {}), ...(pod ? { pod } : {}) });
-    return clan && !mixed && shared(code) && item.kind === "item" ? { ...item, tech: "clan" } : item;
+    if (code === 80 || code === 255 || code in SPECIAL_ARMOR) return { kind: "armor" };
+    const own = codedItem(mech, MEK, code, { ...(rear ? { rear } : {}), ...(pod ? { pod } : {}) });
+    const item = own.kind === "item" && code >= CARGO && code < CARGO + 4 ? { ...own, size: (code - CARGO + 1) / 4 } : own;
+    return item.kind === "item" && shared(code) && (mixed ? feedsClan(item.name) : clan) ? { ...item, tech: "clan" } : item;
   };
   let at = 0;
   for (const [loc, size] of LOCATIONS) {

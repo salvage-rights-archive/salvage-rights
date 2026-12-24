@@ -5,6 +5,8 @@
 // The first Heavy Metal (1997 to 1999, "V3.92" and "V4.01") wrote the same file with a shorter header, no names in the weapon list and other numbers for ammunition; its files
 // have endings of their own (".__!", "._A!"). Read on 853 of them, each to its last byte; the weapon table its 4.01 update carries has the numbers we use.
 import { HMP_CLAN, HMP_IS, HMP_MIXED, HMP_PARTS } from "./codes";
+import { customItems } from "./hmv";
+import type { CustomItem } from "./hmv";
 import type { HmpPartTech } from "./codes";
 import { Bytes, codedItem, emptySlots, fixed, tell } from "./mech";
 import type { BuilderLocation, BuilderMech, Cell, Coded, Tech } from "./mech";
@@ -38,6 +40,9 @@ const FIXED: Record<number, string> = {
 /** The slots of the armor, whatever its kind (the kind is the header's): standard-weight ferro-fibrous, reactive, reflective, light, heavy and stealth. */
 const ARMOR_SLOTS = new Set([21, 28, 29, 33, 34, 35]);
 const AMMO = 400;
+/** The first of the items the designer added by hand, and the names of ours that some of them are. */
+const CUSTOM = 431;
+const CUSTOM_NAMES: Record<string, string> = { c3slave: "C3 Computer (Slave)", c3slaveunit: "C3 Computer (Slave)", c3master: "C3 Computer (Master)", c3mastercomputer: "C3 Computer (Master)" };
 /** In the first Heavy Metal an ammunition's number is its weapon's plus this, and no weapon's is as high as the first of them. */
 const OLD_AMMO = 150;
 /** There a half ton of machine gun ammunition has a number of its own, the same for both tech bases. */
@@ -51,6 +56,17 @@ const NO_AMMO_STEP = new Set([496, 497, 498, 499, 626, 627, 628, 629, 630, 631])
 function weaponOf(code: number, base: Tech, mixed: boolean): Coded | undefined {
   const [own, other, shift] = base === "clan" ? [HMP_CLAN, HMP_IS, HMP_MIXED.innerSphere] : [HMP_IS, HMP_CLAN, HMP_MIXED.clan];
   return own.get(code) ?? (mixed ? (code >= 247 ? other.get(code) : other.get(code - shift)) : undefined);
+}
+
+/** A file that ends before the list, or has something else there, has none. */
+function designersItems(r: Bytes): CustomItem[] {
+  try {
+    r.skip(20);
+    r.text();
+    return customItems(r);
+  } catch {
+    return [];
+  }
 }
 
 export function readHmp(data: Uint8Array): BuilderMech {
@@ -108,8 +124,10 @@ export function readHmp(data: Uint8Array): BuilderMech {
   r.skip(4);
   for (let i = 0; i < 8; i += 1) r.text();
   r.skip(8);
-  const gyro = rulesLevel > 2 && r.at + 4 <= r.length ? r.u16() : undefined;
-  const cockpit = rulesLevel > 2 && r.at + 2 <= r.length ? r.u16() : undefined;
+  const advanced = !old && r.at + 4 <= r.length ? [r.u16(), r.u16()] : [];
+  const [gyro, cockpit] = rulesLevel > 2 ? advanced : [];
+  // Then 20 unknown bytes, the targeting system by name, and the items the designer added by hand.
+  const customs = old ? [] : designersItems(r);
 
   const omni = body === 10 || body === 11;
   // The old program has an OmniMech's configuration at the end of its name: "Vulture A", "Fire Falcon P".
@@ -171,6 +189,11 @@ export function readHmp(data: Uint8Array): BuilderMech {
     const name = `${weapon.name} Ammo${half ? " (Half Ton)" : ""}`;
     return { kind: "item", name, tech: weapon.tech };
   };
+  const customCell = (own: CustomItem, ammunition: boolean): Cell => {
+    const name = CUSTOM_NAMES[own.name.toLowerCase().replace("³", "3").replace(/[^a-z0-9/]/g, "")] ?? own.name;
+    if (name === own.name && !ammunition) tell(mech, `${own.name} (${own.tons === 1 ? "1 ton" : `${String(own.tons)} tons`}, ${own.slots === 1 ? "1 slot" : `${String(own.slots)} slots`}) is an item the designer added to Heavy Metal Pro by hand. Check which item of ours it stands for in the editor.`);
+    return { kind: "item", name: ammunition ? `${name} Ammo` : name, tech: base };
+  };
   const jumpJetName = jumpJets === 1 ? "Improved Jump Jet" : "Jump Jet";
   for (const [loc, slots] of cells) {
     mech.slots[loc] = slots.map(([code, extra]): Cell | null => {
@@ -193,6 +216,8 @@ export function readHmp(data: Uint8Array): BuilderMech {
       const weapon = weaponOf(code, base, mixed);
       // The slot's second number is 1 on a weapon that faces the rear.
       if (weapon) return { kind: "item", name: weapon.name, tech: weapon.tech, ...(extra === 1 || rearward.has(`${loc} ${String(code)}`) ? { rear: true } : {}) };
+      const own = old ? undefined : (customs[code - CUSTOM] ?? customs[code - CUSTOM - AMMO]);
+      if (own) return customCell(own, code >= CUSTOM + AMMO);
       return (code > AMMO ? ammo(code, extra & 0x7ff) : undefined) ?? codedItem(mech, new Map(), code);
     });
   }

@@ -153,6 +153,8 @@ export interface HmpOptions {
   cockpit?: number;
   put?: [loc: BuilderLocation, at: number, code: number, extra?: number][];
   weapons?: [quantity: number, code: number, place: number][];
+  /** Items the designer added by hand; their numbers start at 431. */
+  customs?: [name: string, tons: number, slots: number][];
 }
 
 export function hmpFile(o: HmpOptions = {}): Uint8Array<ArrayBuffer> {
@@ -178,7 +180,14 @@ export function hmpFile(o: HmpOptions = {}): Uint8Array<ArrayBuffer> {
   out.u8(0, 0, 0, 0);
   for (let i = 0; i < 8; i += 1) out.text("");
   out.u8(0, 0, 0, 0, 0, 0, 0, 0);
-  if (rulesLevel > 2) out.u16(o.gyro ?? 0, o.cockpit ?? 0).u8(...Array.from({ length: 18 }, () => 0));
+  if (rulesLevel > 2 || o.customs) out.u16(o.gyro ?? 0, o.cockpit ?? 0).u8(...Array.from({ length: 18 }, () => 0));
+  if (o.customs) {
+    out.u8(0, 0).text("[ none ]").u16(o.customs.length);
+    for (const [name, tons, slots] of o.customs) {
+      const weight = new Uint8Array(new Float32Array([tons]).buffer);
+      out.u16(6, 0).text(name).text(" ").text("0").u16(0, 0, 0).text("0").u16(0, 0, 0, 0, 0, 0, 0, 0).u8(...weight).u16(slots, 0, 0, 0, 0, 0, 0).text("000").u16(2).text("3050").u16(0, 0, 0);
+    }
+  }
   return out.data;
 }
 
