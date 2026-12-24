@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import type { ReactElement } from "react";
-import { MemoryRouter } from "react-router";
+import { MemoryRouter, useLocation } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { FANZINES } from "../../data/fanzines";
 import FanzinePage from "./FanzinePage";
@@ -10,14 +10,34 @@ const show = (page: ReactElement, at = "/") => render(<MemoryRouter initialEntri
 
 afterEach(cleanup);
 
+/** Those listed under Fanzines: the anthologies are under Fiction. */
+const MAGAZINES = FANZINES.filter((zine) => zine.anthology !== true);
+const Where = () => {
+  const { pathname, search } = useLocation();
+  return <output data-testid="where">{pathname + search}</output>;
+};
+
 describe("fanzines", () => {
   it("lists every magazine, and finds one by an author in its contents", () => {
     show(<FanzinesPage />);
     const list = screen.getByRole("list", { name: "Fanzines" });
-    expect(within(list).getAllByRole("link")).toHaveLength(Math.min(FANZINES.length, 12));
-    expect(screen.getByRole("status").textContent).toContain(`${String(FANZINES.length)} magazines`);
-    fireEvent.change(screen.getByRole("searchbox"), { target: { value: "koponen" } });
-    expect(within(list).getAllByRole("link").map((link) => link.getAttribute("href"))).toEqual(["/battletech/fan-tros/fanzines/fanzine?id=pride-anthology"]);
+    expect(within(list).getAllByRole("link")).toHaveLength(Math.min(MAGAZINES.length, 12));
+    expect(screen.getByRole("status").textContent).toContain(`${String(MAGAZINES.length)} magazines`);
+    fireEvent.change(screen.getByRole("searchbox"), { target: { value: "lutra" } });
+    expect(within(list).getAllByRole("link").map((link) => link.getAttribute("href"))).toEqual(["/battletech/fan-tros/fanzines/fanzine?id=heat-sink"]);
+  });
+
+  it("keeps the story anthologies under Fiction, and sends an old link there", () => {
+    expect(FANZINES.filter((zine) => zine.anthology === true).map((zine) => zine.id)).toEqual(["pride-anthology", "outreach"]);
+    show(
+      <>
+        <FanzinePage />
+        <Where />
+      </>,
+      "/battletech/fan-tros/fanzines/fanzine?id=outreach",
+    );
+    expect(screen.getByTestId("where").textContent).toBe("/battletech/fan-tros/fiction/anthology?id=outreach");
+    expect(screen.getByRole("link", { name: /Fan fiction/ }).getAttribute("href")).toBe("/battletech/fan-tros/fiction");
   });
 
   it("links every Pride Anthology, and its makers' home, where they are read", () => {

@@ -1,4 +1,4 @@
-// Fan fiction, fanzines, comics and lore: works on sites that are still online, each linked where it lives (we keep none of their text: owner ruling
+// Fan fiction, anthologies, comics and lore: works on sites that are still online, each linked where it lives (we keep none of their text: owner ruling
 // 2026-12-20, a live site should get the readers), and the stories of the old Solaris7 site that the Internet Archive still has.
 import { DigestStatus, ListPage, filterOptions } from "@salvage-rights/shared";
 import type { LiveFictionWork } from "../../data/live-fiction";
@@ -33,7 +33,7 @@ export default function LiveFictionPage() {
     <ListPage
       back={{ to: FAN_TRO_HOME, label: "Fan TROs" }}
       title="Fan fiction"
-      line="Stories, fanzines, comics and lore by BattleTech fans. Each opens where it is kept, in a new tab. None is OFFICIAL."
+      line="Stories, anthologies, comics and lore by BattleTech fans. A work opens where it is kept, in a new tab; an anthology shows its contents first. None is OFFICIAL."
       searchLabel="Search by title, author, kind or site"
       noun={["work", "works"]}
       rows={rows}

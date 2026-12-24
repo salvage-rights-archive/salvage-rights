@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "patched",
+    title: "The Pride and Outreach anthologies are now under Fiction",
+    text: "Both are books of stories, so Fiction is where to look for them. Each keeps its own page with its contents and links, and old links still work. Outreach now has its full contents: 17 stories, an article, art and five 'Mechs. Under Fanzines, The Legionnaire now has all eight of its issues.",
+  },
+  {
+    date: "2026-12-23",
     kind: "added",
     title: "Fanzines: every fan magazine we hold, and where to read it",
     text: "The Fanzines page had six magazines; now it lists all we hold, from MekTek and Future Wars to Magistracy Monthly and The Heat Sink. Among them are the club papers of MechForce UK and MechForce Germany, and magazines in German and Spanish. Each issue is linked where it is kept: with its makers where they still have it, or at an archive, most often Sarna.net. A few we could not find online, and the page says so. If you know where one is, or made one, tell us.",

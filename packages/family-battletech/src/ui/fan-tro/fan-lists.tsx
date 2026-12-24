@@ -5,7 +5,7 @@ import { ARCHAEOLOGY_LEADS } from "../../data/archaeology-leads";
 import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { FANZINES } from "../../data/fanzines";
-import type { FanzineIssue } from "../../data/fanzines";
+import type { Fanzine, FanzineIssue } from "../../data/fanzines";
 import { familyState, itemWiring, wiringState } from "../../data/fan-tro-wiring";
 import { LIVE_FICTION } from "../../data/live-fiction";
 import { PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
@@ -134,9 +134,22 @@ export const RULE_ROWS: readonly ListRow[] = [
   ...SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => ({ id: type.id, name: type.name, meta: `Unit class: ${type.short} · ${TEAM}`, to: ruleHref(type.id), search: type.summary, values: { maker: [TEAM] } })),
 ];
 
-// Fiction: works on sites still online, linked where they live, and the old Solaris7 site's stories that the Internet Archive still has.
+// Fiction: anthologies, each with a page of its own; works on sites still online, linked where they live; and the old Solaris7 site's stories that the
+// Internet Archive still has.
 
-export const FICTION_ROWS: readonly ListRow[] = LIVE_FICTION.flatMap((site) =>
+const zineSearch = ({ about, issues }: Fanzine): string => [about, ...issues.flatMap((issue) => [issue.name, ...(issue.contents ?? []).flatMap(([name, author]) => [name, author])])].join(" ");
+const ANTHOLOGIES = FANZINES.filter((zine) => zine.anthology === true);
+/** A site whose works are an anthology's issues: those are on the anthology's page. */
+const isAnthologySite = (url: string): boolean => ANTHOLOGIES.some((zine) => zine.home?.url === url);
+const ANTHOLOGY_ROWS: readonly ListRow[] = ANTHOLOGIES.map((zine) => ({
+  id: `anthology ${zine.id}`,
+  name: zine.title,
+  meta: `Anthology · ${count(zine.issues.length, "book", "books")} · ${zine.by}`,
+  to: fanzineHref(zine),
+  search: zineSearch(zine),
+  values: { site: [zine.title] },
+}));
+const LIVE_ROWS: readonly ListRow[] = LIVE_FICTION.filter((site) => !isAnthologySite(site.url)).flatMap((site) =>
   site.works.map(([title, credit, kind, url]) => {
     const english = site.language === undefined ? undefined : translated(url);
     return {
@@ -149,6 +162,7 @@ export const FICTION_ROWS: readonly ListRow[] = LIVE_FICTION.flatMap((site) =>
     };
   }),
 );
+export const FICTION_ROWS: readonly ListRow[] = [...ANTHOLOGY_ROWS, ...LIVE_ROWS];
 const STORY_KINDS: Readonly<Record<string, string>> = { Novella: "Novella", "Short Stories": "Short story", "Story vault": "Story" };
 export const SOLARIS7_STORIES = "Solaris7 (saved copies)";
 export const storyRows = (works: readonly Solaris7Writing[]): ListRow[] =>
@@ -168,14 +182,17 @@ const onlineState = (issues: readonly FanzineIssue[]): string => {
   const linked = issues.filter((issue) => issue.url !== undefined).length;
   return linked === issues.length ? ALL_ONLINE : linked > 0 ? SOME_ONLINE : NOT_ONLINE;
 };
-export const FANZINE_ROWS: readonly ListRow[] = FANZINES.map(({ id, title, by, about, language, run, issues }) => ({
-  id,
-  name: title,
-  meta: [run ?? count(issues.length, "issue", "issues"), ...(language === "English" ? [] : [`in ${language}`]), ...(onlineState(issues) === ALL_ONLINE ? [] : [onlineState(issues)]), by].join(" · "),
-  to: fanzineHref(id),
-  values: { language: [language], online: [onlineState(issues)] },
-  search: [about, ...issues.flatMap((issue) => [issue.name, ...(issue.contents ?? []).flatMap(([name, author]) => [name, author])])].join(" "),
-}));
+export const FANZINE_ROWS: readonly ListRow[] = FANZINES.filter((zine) => zine.anthology !== true).map((zine) => {
+  const { id, title, by, language, run, issues } = zine;
+  return {
+    id,
+    name: title,
+    meta: [run ?? count(issues.length, "issue", "issues"), ...(language === "English" ? [] : [`in ${language}`]), ...(onlineState(issues) === ALL_ONLINE ? [] : [onlineState(issues)]), by].join(" · "),
+    to: fanzineHref(zine),
+    values: { language: [language], online: [onlineState(issues)] },
+    search: zineSearch(zine),
+  };
+});
 
 // Recovered sites: those with a page of their own, those found and saved, and the live fiction sites that are neither.
 

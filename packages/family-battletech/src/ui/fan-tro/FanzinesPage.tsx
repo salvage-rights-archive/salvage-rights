@@ -10,7 +10,7 @@ export default function FanzinesPage() {
     <ListPage
       back={{ to: FAN_TRO_HOME, label: "Fan TROs" }}
       title="Fanzines"
-      line="Magazines, anthologies and club papers made by BattleTech fans. None is an OFFICIAL source."
+      line="Magazines and club papers made by BattleTech fans. None is an OFFICIAL source."
       searchLabel="Search by magazine, article or author"
       noun={["magazine", "magazines"]}
       rows={FANZINE_ROWS}
@@ -21,7 +21,7 @@ export default function FanzinesPage() {
       about={
         <p>
           These are all the fan magazines we know of and hold. One that is online is read there: at its makers' page where there is one, else at an archive such as Sarna.net. Where we found no copy online we say so. We do not hand out
-          ours. Magazines that companies sold are not here.
+          ours. Magazines that companies sold are not here. Books of stories are under Fiction.
         </p>
       }
     />

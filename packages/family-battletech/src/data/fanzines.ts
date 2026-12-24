@@ -3,7 +3,7 @@
 // hand out our copy. A contents list is ours: titles and credits as the magazine's public page gives them. Links tested 2026-12-23.
 // Not here: magazines that companies sold, and MechForce North America's (FASA's own club).
 
-export type FanzineItemKind = "Story" | "Art" | "Foreword" | "Afterword" | "Record sheet";
+export type FanzineItemKind = "Story" | "Article" | "Art" | "Foreword" | "Afterword" | "Record sheet";
 export type FanzineItem = readonly [title: string, by: string, kind: FanzineItemKind];
 
 export interface FanzineIssue {
@@ -23,6 +23,8 @@ export interface Fanzine {
   /** Its makers' page, or the archive that keeps it. */
   readonly home?: { readonly label: string; readonly url: string; /** The page is in the magazine's language, not English. */ readonly foreign?: true };
   readonly language: string;
+  /** A book of stories: it is listed under Fiction, not under Fanzines (owner ruling 2026-12-23). */
+  readonly anthology?: true;
   /** How much there is of it, where its issues are not each listed here. */
   readonly run?: string;
   readonly issues: readonly FanzineIssue[];
@@ -54,6 +56,7 @@ export const FANZINES: readonly Fanzine[] = [
     about: "A yearly anthology of LGBTQ stories set in the BattleTech universe, released each Pride Month since 2023. Free from its makers.",
     home: { label: "The Pride Anthology on itch.io", url: "https://prideanthology.itch.io/" },
     language: "English",
+    anthology: true,
     issues: [
       {
         name: "Pride Anthology 2023",
@@ -91,6 +94,7 @@ export const FANZINES: readonly Fanzine[] = [
           ["Catnopus", "Tera", "Art"],
           ["Bondsman Bullying", "Jordan Versus", "Art"],
           ["Be Gay, and Get Rekt", "Samantha Richardson", "Art"],
+          ["Longbow LGB-7Q C-kit", "", "Record sheet"],
         ],
       },
       {
@@ -163,16 +167,57 @@ export const FANZINES: readonly Fanzine[] = [
     about: "An anthology of fan stories, in-universe articles, art and 'Mech designs. Its first issue has 17 short stories. Free from its makers.",
     home: { label: "Outreach on itch.io", url: "https://outreach-fanzine.itch.io/" },
     language: "English",
-    issues: [{ name: "Issue 1", date: "June 2026", url: "https://outreach-fanzine.itch.io/outreach-anthology-issue-1" }],
+    anthology: true,
+    issues: [
+      {
+        name: "Issue 1",
+        date: "June 2026",
+        url: "https://outreach-fanzine.itch.io/outreach-anthology-issue-1",
+        contents: [
+          ["Editors' introduction", "Jaime Kaiju Marriage", "Foreword"],
+          ...stories(
+            ["Wedding Party", "Zander Roane"],
+            ["Objects in Space", "Albert Ross"],
+            ["Bitter Brew", "Matthew Wilkins"],
+            ["Getting the Band Back Together", "Matt “FastJack” Drozdowski"],
+            ["All the Sphere's a Stage", "Aceishigh"],
+            ["The 'Mech of Thesia", "Enyo Black"],
+            ["A Western Education", "darkexcalibur42"],
+            ["Field Refit", "MightyBolamite"],
+            ["Tastes of the Dark", "Charles “Cruball” Stipes II"],
+            ["Feels Like Home", "Jaime Kaiju Marriage"],
+            ["Brothers", "Yullie"],
+            ["Trial of Position", "Meical Kingfisher"],
+            ["On Wings of Pestilence", "Ken Dolera"],
+            ["Rabbit Hearted", "Siobhan Doyle"],
+            ["Mere Dog", "Katie “Blimp” Kruso"],
+            ["Bison One", "Brynn Derwen"],
+            ["Caveat Domini, part 1 of 2", "Zahra Huselid"],
+          ),
+          ["Disarmament or Drawdown? An Examination of Arms Politics in the Republican Era", "Kat LeFevre", "Article"],
+          ["Magellan B", "Strife3025", "Art"],
+          ["Gothic Black Marauder", "Ahsoheh", "Art"],
+          ["Barramundi BMN-D1", "", "Record sheet"],
+          ["Phoenix Hawk IIC “Kiryu” PXH-IIC-MG1", "", "Record sheet"],
+          ["Arctotherium DemolitionMech ATM-K-02", "", "Record sheet"],
+          ["King Crab “Kaiju” KGC-000b-BBK", "", "Record sheet"],
+          ["Thunder Hawk TDK-7B", "", "Record sheet"],
+        ],
+      },
+    ],
   },
   {
     id: "legionnaire",
     title: "The Legionnaire",
     by: "The Black Pants Legion editors and contributors",
-    about: "The fan magazine of the Black Pants Legion, read on its own site.",
+    about: "The Black Pants Legion's magazine: games of every kind, films, food and stories. BattleTech is in issues 2 (a MegaMek tournament), 6 (rewriting a BattleTech romance), 7 (a big diorama) and 8 (a 357-unit MegaMek battle).",
     home: { label: "The Legionnaire's site", url: "https://theblackpantslegion.com/the-legionnaire/" },
     language: "English",
-    issues: [{ name: "Issue 1", url: "https://theblackpantslegion.com/category/issue-1/" }],
+    issues: ["January 2025", "May 2025", "August 2025", "November 2025", "March 2026", "May 2026", "August 2026", "December 2026"].map((date, i) => ({
+      name: `Issue ${String(i + 1)}`,
+      date,
+      url: `https://theblackpantslegion.com/category/issue-${String(i + 1)}/`,
+    })),
   },
   {
     id: "magistracy-monthly",

@@ -9,7 +9,9 @@ import LiveFictionPage from "./LiveFictionPage";
 afterEach(cleanup);
 
 const show = (page: React.JSX.Element, at = "/") => render(<MemoryRouter initialEntries={[at]}>{page}</MemoryRouter>);
-const total = LIVE_FICTION.reduce((n, site) => n + site.works.length, 0);
+/** The anthologies have one row each, in place of a row for each issue. */
+const ANTHOLOGY_SITES = ["prideanthology", "outreach_fanzine"];
+const total = ANTHOLOGY_SITES.length + LIVE_FICTION.filter((site) => !ANTHOLOGY_SITES.includes(site.id)).reduce((n, site) => n + site.works.length, 0);
 
 describe("Fan fiction on live sites", () => {
   it("holds titles, credits and live addresses only: every address is the web, no work is listed twice on a site, and no e-mail address", () => {
@@ -31,7 +33,7 @@ describe("Fan fiction on live sites", () => {
   it("links each work on its own site, in a new tab, narrows the list by a search, and adds Solaris7's saved stories", async () => {
     show(<LiveFictionPage />);
     expect(screen.getByText(new RegExp(`^${String(total)} works\\.`))).toBeTruthy();
-    fireEvent.change(screen.getByLabelText("Search by title, author, kind or site"), { target: { value: "pride 2024" } });
+    fireEvent.change(screen.getByLabelText("Search by title, author, kind or site"), { target: { value: "dark falcons" } });
     const links = within(screen.getByRole("list", { name: "Fan fiction" })).getAllByRole("link");
     expect(links).toHaveLength(1);
     expect(links[0]?.getAttribute("target")).toBe("_blank");
@@ -56,7 +58,16 @@ describe("Fan fiction on live sites", () => {
     const pdf = find("vita da mercenari");
     expect(pdf).toHaveLength(1);
     expect(pdf[0]?.textContent).toContain("in Italian");
-    expect(find("pride 2024")).toHaveLength(1);
+    expect(find("dark falcons")).toHaveLength(1);
+  });
+
+  it("lists an anthology once, with a page of its own, and finds it by a story's author", () => {
+    show(<LiveFictionPage />);
+    for (const [words, id] of [["koponen", "pride-anthology"], ["zander roane", "outreach"]] as const) {
+      fireEvent.change(screen.getByLabelText("Search by title, author, kind or site"), { target: { value: words } });
+      const links = within(screen.getByRole("list", { name: "Fan fiction" })).getAllByRole("link");
+      expect(links.map((link) => link.getAttribute("href"))).toEqual([`/battletech/fan-tros/fiction/anthology?id=${id}`]);
+    }
   });
 
   it("lists a live site's fiction on its lead page as links, with a way to every site's", async () => {

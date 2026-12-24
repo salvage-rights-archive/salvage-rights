@@ -1,10 +1,10 @@
-// One magazine: its issues, each with a link to where it is read, or a word that we found none online. Issues whose contents we list come first, newest on
+// One magazine or story anthology: its issues, each with a link to where it is read, or a word that we found none online. Issues whose contents we list come first, newest on
 // top; the rest are one short list, oldest first, so that a magazine of forty issues still fits on the page.
 import { EntryPage } from "@salvage-rights/shared";
-import { useSearchParams } from "react-router";
+import { Navigate, useLocation, useSearchParams } from "react-router";
 import { FANZINES } from "../../data/fanzines";
 import type { FanzineIssue } from "../../data/fanzines";
-import { FANZINES_PAGE } from "./archaeology";
+import { FANZINES_PAGE, LIVE_FICTION_PAGE, fanzineHref } from "./archaeology";
 import NotFound from "./NotFound";
 import { translated } from "./translate";
 import "../classic.scss";
@@ -13,7 +13,8 @@ import "./fan-tro.scss";
 /** A run longer than this gets small boxes, so that it fits on a phone. */
 const LONG_RUN = 20;
 
-const BACK = { to: FANZINES_PAGE, label: "Fanzines" };
+const TO_FANZINES = { to: FANZINES_PAGE, label: "Fanzines" };
+const TO_FICTION = { to: LIVE_FICTION_PAGE, label: "Fan fiction" };
 
 function IssueWithContents({ issue: { name, date, url, contents = [] } }: { issue: FanzineIssue }) {
   return (
@@ -76,8 +77,11 @@ function IssueList({ issues }: { issues: readonly FanzineIssue[] }) {
 
 export default function FanzinePage() {
   const [params] = useSearchParams();
+  const { pathname } = useLocation();
   const zine = FANZINES.find((one) => one.id === params.get("id"));
-  if (zine === undefined) return <NotFound back={BACK} what="fanzine" />;
+  if (zine === undefined) return <NotFound back={pathname.startsWith(LIVE_FICTION_PAGE) ? TO_FICTION : TO_FANZINES} what="fanzine" />;
+  // The anthologies were under Fanzines at first: an old link goes on to the new page.
+  if (zine.anthology === true && pathname.startsWith(FANZINES_PAGE)) return <Navigate to={fanzineHref(zine)} replace />;
   const { title, by, about, language, home, issues } = zine;
   const listed = issues.filter((issue) => issue.contents !== undefined);
   const plain = issues.filter((issue) => issue.contents === undefined);
@@ -87,7 +91,7 @@ export default function FanzinePage() {
   const pages = language === "English" ? [] : issues.flatMap(({ name, url }) => (url?.endsWith(".html") === true ? [{ name, url: translated(url) }] : []));
   return (
     <EntryPage
-      back={BACK}
+      back={zine.anthology === true ? TO_FICTION : TO_FANZINES}
       title={title}
       by={`By ${by}`}
       line={about}

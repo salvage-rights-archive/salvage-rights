@@ -8,6 +8,7 @@ import { battletechImage } from "../../artwork/images";
 import { ARCHAEOLOGY_LEADS } from "../../data/archaeology-leads";
 import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
+import { FANZINES } from "../../data/fanzines";
 import { LIVE_FICTION } from "../../data/live-fiction";
 import { PLEIADES_AERO } from "../../data/pleiades-aero";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
@@ -88,7 +89,10 @@ describe("everything in the data is on a list", () => {
 
   it("rules, fiction, sites and creators", async () => {
     for (const type of SALVAGE_RIGHTS_PUBLISHER.classes) expect(tos(RULE_ROWS)).toContain(ruleHref(type.id));
-    expect(FICTION_ROWS.map((row) => row.href)).toEqual(LIVE_FICTION.flatMap((site) => site.works.map((work) => work[3])));
+    // Every live work has its row, or is a book on its anthology's page.
+    const books = FANZINES.filter((zine) => zine.anthology === true).flatMap((zine) => zine.issues.map((issue) => issue.url));
+    expect(new Set([...FICTION_ROWS.flatMap((row) => row.href ?? []), ...books])).toEqual(new Set(LIVE_FICTION.flatMap((site) => site.works.map((work) => work[3]))));
+    expect(FICTION_ROWS.flatMap((row) => row.to ?? [])).toEqual(["/battletech/fan-tros/fiction/anthology?id=pride-anthology", "/battletech/fan-tros/fiction/anthology?id=outreach"]);
     const writings = await loadDigest<readonly Solaris7Writing[]>(SOLARIS7_WRITINGS_DIGEST);
     const stories = writings.filter((work) => work.read !== undefined && ["Novella", "Short Stories", "Story vault"].includes(work.kind ?? ""));
     expect(stories.length).toBeGreaterThan(50);

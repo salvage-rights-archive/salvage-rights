@@ -24,7 +24,9 @@ export const FAN_SEARCH_PAGE = "/battletech/fan-tros/search";
 export const unitHref = (id: string): string => `${FAN_UNITS_PAGE}/unit?id=${encodeURIComponent(id)}`;
 export const gearHref = (id: string): string => `${GEAR_PAGE}/item?id=${encodeURIComponent(id)}`;
 export const ruleHref = (id: string): string => `${RULES_PAGE}/rule?id=${encodeURIComponent(id)}`;
-export const fanzineHref = (id: string): string => `${FANZINES_PAGE}/fanzine?id=${encodeURIComponent(id)}`;
+/** A magazine's page, or a story anthology's, which is under Fiction. */
+export const fanzineHref = ({ id, anthology }: { readonly id: string; readonly anthology?: true }): string =>
+  `${anthology === true ? `${LIVE_FICTION_PAGE}/anthology` : `${FANZINES_PAGE}/fanzine`}?id=${encodeURIComponent(id)}`;
 export const creatorHref = (id: "pleiades" | "team"): string => `${CREATORS_PAGE}/creator?id=${id}`;
 export const SOLARIS7_HOME = "/battletech/fan-tros/archaeology/solaris7";
 export const siteHref = (id: string): string => `/battletech/fan-tros/archaeology/site?id=${encodeURIComponent(id)}`;

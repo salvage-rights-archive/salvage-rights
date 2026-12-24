@@ -65,7 +65,8 @@ const PAGES = {
   entries: {
     creator: "/creators/creator?id=pleiades",
     team: "/creators/creator?id=team",
-    fanzine: "/fanzines/fanzine?id=pride-anthology",
+    fanzine: "/fanzines/fanzine?id=legionnaire",
+    anthology: "/fiction/anthology?id=pride-anthology",
     unit: "/units/unit?id=pleiades-sparrow-spa-1g",
     leadWithFiction: "/archaeology/site?id=prideanthology",
     site: "/archaeology/site?id=sampson",
