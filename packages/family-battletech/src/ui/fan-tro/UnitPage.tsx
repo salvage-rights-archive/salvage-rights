@@ -69,6 +69,23 @@ function told(unit: FanUnit, models: readonly FanUnit[], name: string): Told {
       ),
     };
   }
+  if (unit.origin !== undefined) {
+    return {
+      source: (
+        <>
+          <p>Its page is still online, with its story and pictures: read those there. We built the &apos;Mech from the figures the page prints.</p>
+          <p className="ft-links">
+            <a className="bt-button bt-button--secondary" href={unit.origin} target="_blank" rel="noreferrer">
+              Original page
+            </a>
+            <Link className="bt-button bt-button--secondary" to={unit.about}>
+              {`${unit.maker}: all its work`}
+            </Link>
+          </p>
+        </>
+      ),
+    };
+  }
   return {
     source: (
       <>

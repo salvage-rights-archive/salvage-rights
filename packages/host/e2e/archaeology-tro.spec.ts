@@ -24,7 +24,7 @@ test("the Fan TROs open tile by tile, and an entry goes back to the list as it w
   await page.getByRole("link", { name: "Recovered sites", exact: true }).first().click();
 
   // The sites found but not built yet have the orange mark, and a found site opens on its own page.
-  await page.getByLabel("In the app").selectOption({ index: 2 });
+  await page.getByLabel("In the app").selectOption({ index: 3 });
   await page.getByLabel("Search by site or maker").fill("cartography");
   const rows = page.getByRole("list", { name: "Recovered sites" });
   await expect(rows.getByRole("link")).toHaveCount(1);
@@ -386,4 +386,40 @@ test("the Sparrow prints with either power pack and trades them in the editor", 
   await page.setViewportSize({ width: 320, height: 700 });
   const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
   expect(widths.scroll).toBe(widths.client);
+});
+
+test("the Dragon's Hobbies designs open from their site's page, and Atlas7D says how to import; the pages are clean at 320 px and on a laptop", async ({ page }, info) => {
+  test.setTimeout(120_000);
+  for (const [name, path] of [
+    ["dragons", "/archaeology/site?id=dragonshobbies"],
+    ["atlas7d", "/archaeology/site?id=atlas7d"],
+    ["rules", "/rules/rule?id=dragonshobbies"],
+    ["hedgehog", "/gear/item?id=hedgehog-remote-detonation-system-is"],
+    ["tower", "/units/unit?id=dragonshobbies-tower-a"],
+  ] as const) {
+    for (const width of [320, 1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(`${FAN}${path}`);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      expect((await new AxeBuilder({ page }).analyze()).violations, name).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
+      await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
+    }
+  }
+  await page.goto(`${FAN}/archaeology/site?id=dragonshobbies`);
+  await page.getByRole("link", { name: "Its 61 'Mechs" }).click();
+  await page.getByRole("searchbox").fill("gentle ben");
+  await page.getByRole("list", { name: "Fan units" }).getByRole("link", { name: /^Gentle Ben/ }).click();
+  await page.getByRole("link", { name: "Gentle Ben 101A: Record sheet" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: /record sheet/i })).toBeVisible();
+  await page.locator("svg").first().waitFor();
+  await page.screenshot({ path: info.outputPath("gentle-ben-sheet.png"), fullPage: true });
+  // A configuration of an OmniMech opens on its chassis, with the other one to choose.
+  await page.goto(`${FAN}/units/unit?id=dragonshobbies-bastage-alpha`);
+  await page.getByRole("link", { name: "Bastage Alpha: Open" }).click();
+  await expect(page.getByText(/Alpha/).first()).toBeVisible();
+  await page.screenshot({ path: info.outputPath("bastage-editor.png"), fullPage: true });
+  await page.goto(`${FAN}/units/unit?id=dragonshobbies-bastage-alpha`);
+  await page.getByRole("link", { name: "Bastage Alpha: Alpha Strike card" }).click();
+  await expect(page.getByText(/Bastage/).first()).toBeVisible();
 });

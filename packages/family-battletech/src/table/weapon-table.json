@@ -128,6 +128,7 @@
 "Heavy Rifle": [{"name":"Heavy Rifle","minimum":2,"short":6,"medium":12,"long":18,"damage":9,"heat":4,"type":"DB*"}],
 "Heavy Small Laser": [{"name":"Heavy Small Laser","short":1,"medium":2,"long":3,"damage":6,"heat":3,"type":"DE"}],
 "Heavy Small Laser (Battle Armor)": [{"name":"Heavy Small Laser (Battle Armor)","short":1,"medium":2,"long":3,"damage":6}],
+"Hedgehog Remote Detonation System": [{"name":"Hedgehog Remote Detonation System","short":2,"medium":4,"long":6,"damage":10,"heat":0,"type":"DB, X"}],
 "Hellfire Photon Torpedo": [{"name":"Hellfire Photon Torpedo","minimum":6,"short":10,"medium":20,"long":30,"damage":50,"heat":11,"type":"DE"}],
 "High-Focus Large Laser": [{"name":"High-Focus Large Laser","short":6,"medium":12,"long":18,"damage":10,"heat":12,"type":"DE"}],
 "High-Focus Medium Laser": [{"name":"High-Focus Medium Laser","short":3,"medium":7,"long":10,"damage":7,"heat":5,"type":"DE"}],

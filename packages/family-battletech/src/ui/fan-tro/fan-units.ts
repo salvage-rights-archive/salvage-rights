@@ -8,6 +8,9 @@ import { PLEIADES_AERO } from "../../data/pleiades-aero";
 import type { PleiadesAeroSpec } from "../../data/pleiades-aero";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
+import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, dragonsHobbiesPage } from "../../data/dragons-hobbies";
+import { DRAGONS_HOBBIES_OMNIS, DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
+import type { DragonsHobbiesRow } from "../../data/dragons-hobbies-units";
 import { SOLARIS7_INFANTRY } from "../../data/solaris7-infantry";
 import { SOLARIS7_SUPPORT } from "../../data/solaris7-support";
 import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
@@ -38,6 +41,8 @@ export interface FanUnit extends ChassisKey {
   readonly about: string;
   /** Its designer, where the maker's site carried someone else's work. */
   readonly by?: string;
+  /** Its own page on its maker's site, where that is still online. */
+  readonly origin?: string;
   readonly editor: string;
   readonly sheet?: string;
   /** Its Alpha Strike card, where the app makes a complete one. */
@@ -107,9 +112,9 @@ function pleiadesUnit(spec: PleiadesAnySpec): FanUnit {
 
 /** The base of an Omni, from one of its configurations: it opens the same chassis (`c=base`) and is in the game that builds it. */
 function baseUnit(unit: FanUnit, omni: string, model: string, pages: { readonly editor: string; readonly sheet: string }): FanUnit {
-  const { chassis, type, mass, maker, about, by } = unit;
+  const { chassis, type, mass, maker, about, by, origin } = unit;
   const label = `${model} Base`.trim();
-  return { chassis, type, mass, maker, about, ...(by === undefined ? {} : { by }), id: `${omni}:base`, name: `${chassis} ${label}`, model: label, ...baseLinks(pages, omni), wiring: unit.wiring.filter((one) => one.game !== "Alpha Strike"), omni, base: true };
+  return { chassis, type, mass, maker, about, ...(by === undefined ? {} : { by }), ...(origin === undefined ? {} : { origin }), id: `${omni}:base`, name: `${chassis} ${label}`, model: label, ...baseLinks(pages, omni), wiring: unit.wiring.filter((one) => one.game !== "Alpha Strike"), omni, base: true };
 }
 /** Pleiades's designs, each OmniMech with its base before its configurations. */
 const pleiadesUnits = (): FanUnit[] => {
@@ -235,7 +240,38 @@ export const armoryUnits = (key: string): FanUnit[] => solaris7Units((row) => ro
 /** An author's built designs whose saved page names no armory we have. */
 export const looseUnits = (author: string): FanUnit[] => solaris7Units((row) => isLoose(row) && plainName(row[4]) === (author === UNNAMED_DESIGNER ? "" : plainName(author)));
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+/** The 'Mechs of the Dragon's Hobbies site (rules/dragons-hobbies.ts), each OmniMech with its base before its layouts. A test holds every one to a complete card. */
+const dragonsHobbiesUnits = (): FanUnit[] =>
+  DRAGONS_HOBBIES_UNITS.flatMap(([id, chassis, model, tons, by, page]: DragonsHobbiesRow) => {
+    const name = `${chassis} ${model}`.trim();
+    const omni = DRAGONS_HOBBIES_OMNIS.find(([, layouts]) => layouts.includes(id));
+    const query = omni === undefined ? `id=${encodeURIComponent(id)}` : `id=${encodeURIComponent(omni[0])}&c=${encodeURIComponent(id)}`;
+    const unit: FanUnit = {
+      chassis,
+      type: "'Mech",
+      mass: massText(tons),
+      id,
+      name,
+      model: modelOf({ model, name }),
+      maker: DRAGONS_HOBBIES,
+      about: siteHref(DRAGONS_HOBBIES_ID),
+      by,
+      origin: dragonsHobbiesPage(page),
+      editor: `${PAGES.mech.editor}?${query}`,
+      sheet: `${PAGES.mech.sheet}?${query}`,
+      card: cardHref(id),
+      wiring: [
+        { game: "Classic", wired: true },
+        { game: "Alpha Strike", wired: true },
+      ],
+      ...(omni === undefined ? {} : { omni: omni[0] }),
+    };
+    // Two of one chassis with a base each (the Tower): the base goes by its layout.
+    const twin = omni !== undefined && DRAGONS_HOBBIES_UNITS.filter((row) => row[1] === chassis).length > omni[1].length;
+    return omni?.[1][0] === id ? [baseUnit(unit, omni[0], twin ? model : "", PAGES.mech), unit] : [unit];
+  });
+
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);

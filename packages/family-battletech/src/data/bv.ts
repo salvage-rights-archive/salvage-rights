@@ -7,6 +7,7 @@
 // The equipment figures are keyed by catalog row id (rules/catalog.ts) and grouped, so a weapon and its ammunition are one
 // line. A catalog row with no line here has no printed BV: the rules module reports it as unvalued and does not guess.
 
+import { HEDGEHOG_BV, HEDGEHOG_CITE, HEDGEHOG_ID } from "./dragons-hobbies";
 import { ANTI_AIR_LRM_CITE, CAPTAIN_RAILGUN_CITE, IS_HEAVY_LASER_CITE, RAIL_GUN_CITE, CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE, SCABBARD_CITE, SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
 import { NAVAL_GUN_BV, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE, SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
@@ -663,6 +664,7 @@ export const WEAPON_BV: BvGroup[] = [
   { cite: NAVAL_GUN_CITE, checked: "text", rows: [["naval-gun-16-inch-is", NAVAL_GUN_BV[0], NAVAL_GUN_BV[1]]] },
   { cite: CAPTAIN_RAILGUN_CITE, checked: "text", rows: [["captain-railgun-is", SOLARIS7_MECH_GEAR_BV["captain-railgun-is"]?.[0] ?? 0, SOLARIS7_MECH_GEAR_BV["captain-railgun-is"]?.[1], G]] },
   { cite: ANTI_AIR_LRM_CITE, checked: "text", rows: [5, 10, 15, 20].map((n) => `anti-air-lrm-${String(n)}-is`).map((id) => [id, SOLARIS7_MECH_GEAR_BV[id]?.[0] ?? 0, SOLARIS7_MECH_GEAR_BV[id]?.[1]]) },
+  { cite: HEDGEHOG_CITE, checked: "text", rows: ["is", "clan"].map((tech) => [`${HEDGEHOG_ID}-${tech}`, HEDGEHOG_BV[0], HEDGEHOG_BV[1]]) },
   // The old Solaris7 site's Custom Weaponry (data/solaris7-weapon-figures.ts): ours, by the method in docs/solaris7-weapons-figures.md.
   {
     cite: SOLARIS7_WEAPONS_CITE,

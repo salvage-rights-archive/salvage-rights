@@ -10,8 +10,7 @@ import { pleiadesOmniOf } from "../rules/pleiades-designs";
 import { homebrewDesignOf } from "../rules/homebrew-designs";
 import { teamSampleRecordOf } from "../rules/team-samples";
 import { teamSampleSpecOf } from "../data/team-samples";
-import { solaris7OmniMechOf } from "../rules/solaris7-omnis";
-import { solaris7MechOf } from "../rules/solaris7-units";
+import { fanMechOf, fanOmniMechOf } from "../rules/fan-mechs";
 import { asksLevels, baseOf, gameBase, gameOfPath, listsOpen, namesEras, RULESETS, rulesetOf } from "../data/rulesets";
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, CSSProperties, ReactNode } from "react";
@@ -484,8 +483,8 @@ function EditorLoader() {
               const record = teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as MechRecord;
               setLoaded({ state: "ready", storage, catalog, doc: withLevel(record, catalog), unsaved: true });
             } else {
-              const omniMech = await solaris7OmniMechOf(id, loadDigest);
-              const armory = omniMech === undefined ? await solaris7MechOf(id, catalog, loadDigest) : undefined;
+              const omniMech = await fanOmniMechOf(id, catalog, loadDigest);
+              const armory = omniMech === undefined ? await fanMechOf(id, catalog, loadDigest) : undefined;
               if (!live) return;
               if (omniMech !== undefined) setLoaded({ state: "ready", storage, catalog, doc: omniMech.chassis, unsaved: true, startAt: omniMech.configurationId });
               else setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc: withLevel(armory, catalog), unsaved: true });

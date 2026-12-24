@@ -58,6 +58,14 @@ describe("the chassis rule", () => {
       ["Quarterback", "'Mech", 4],
       ["Dart", "Vehicle", 2],
       ["Hardsuit", "Battle armor", 2],
+      ["Bastage", "'Mech", 3],
+      ["Beowulf IIC", "'Mech", 2],
+      ["Joker", "'Mech", 2],
+      ["Knight", "'Mech", 2],
+      ["Squee", "'Mech", 5],
+      ["Tower", "'Mech", 4],
+      ["Warhammer", "'Mech", 2],
+      ["Werewolf (Tracker)", "'Mech", 2],
       ["Ravelin", "Transforming unit", 2],
       ["Redoubt", "Transforming unit", 2],
       ["Palisade", "Transforming unit", 2],
@@ -119,14 +127,13 @@ describe("the chassis rule", () => {
 });
 
 describe("the chassis list", () => {
-  it("opens every model of a chassis", async () => {
-    const user = userEvent.setup();
+  it("opens every model of a chassis", () => {
     render(<MemoryRouter><ChassisList groups={MAKERS} noun="chassis" /></MemoryRouter>);
-    for (const more of screen.queryAllByRole("button", { name: /^Show more/ })) fireEvent.click(more);
+    for (let more = screen.queryByRole("button", { name: /^Show more/ }); more !== null; more = screen.queryByRole("button", { name: /^Show more/ })) fireEvent.click(more);
     for (const group of MAKERS.filter((one) => one.models.length > 1)) {
       const choice = screen.getByRole("combobox", { name: `${group.chassis} ${choiceWord(group)}` });
       for (const one of group.models) {
-        await user.selectOptions(choice, one.id);
+        fireEvent.change(choice, { target: { value: one.id } });
         expect(screen.getByRole("link", { name: `${one.name}: Open` }).getAttribute("href")).toBe(one.editor);
         expect(screen.queryByRole("link", { name: `${one.name}: Alpha Strike card` })?.getAttribute("href")).toBe(one.card);
       }

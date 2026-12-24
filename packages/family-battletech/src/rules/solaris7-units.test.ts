@@ -11,7 +11,8 @@ import { runChecks } from "./checks";
 import type { Catalog } from "./catalog";
 import { solaris7OmniRow } from "./solaris7-omnis";
 import { loadSheets } from "./solaris7-sheets";
-import { solaris7MechOf, unitFileText } from "./solaris7-units";
+import { solaris7MechOf } from "./solaris7-units";
+import { unitFileText } from "./unit-file";
 import { layout, weights } from "./mech";
 import { readDigest } from "./testdata/read-digest";
 
@@ -36,7 +37,7 @@ describe("the Solaris7 armories' 'Mechs", () => {
   });
 
   it("unpack to the lines of a unit file", () => {
-    expect(unitFileText(["x", "Atlas", "A", 100, "", [], 1], "Head:\n-*2\nSensors")).toBe("chassis:Atlas\nmodel:A\n\nHead:\n-Empty-\n-Empty-\nSensors\n");
+    expect(unitFileText("Atlas", "A", "Head:\n-*2\nSensors")).toBe("chassis:Atlas\nmodel:A\n\nHead:\n-Empty-\n-Empty-\nSensors\n");
   });
 
   it("build at their tonnage, over it only where the house rule keeps that, with a complete card exactly where the list says", async () => {

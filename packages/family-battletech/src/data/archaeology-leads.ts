@@ -1,5 +1,5 @@
-// Fan sites we found and archived that hold fan-made game content, listed for the Archaeology-TRO as leads: nothing here is built into our games yet, so
-// every lead carries the orange X (ui/fan-tro/archaeology.ts reads it from the wiring code; add "built" games to a lead when something is wired).
+// Fan sites we found and archived that hold fan-made game content, listed for the Archaeology-TRO as leads: almost nothing here is built into our games yet, so
+// a lead without `builtIn` carries the orange X (ui/fan-tro/archaeology.ts reads it from the wiring code; add "built" games to a lead when something is wired).
 // One row per site: where it was, who the site credits, and how many works it holds by kind. The counts are the length of the title lists in
 // archaeology-lead-titles.ts, which only a site's own page loads. Sampson, Pryde Rock and Solaris7 are not here: they have pages of their own.
 import type { FanGame } from "./fan-tro-wiring";
@@ -21,17 +21,34 @@ export interface ArchaeologyLead {
   /** The Solaris7 bay (author) this site is the other half of. */
   readonly bay?: string;
   readonly offline?: true;
-  /** The games something from this site is built into. None yet. */
+  /** The games something from this site is built into. */
   readonly builtIn?: readonly FanGame[];
+  /** The site is still online and gives its designs as files our import reads, so we keep no copy: each design's page there, which has its download. */
+  readonly importable?: readonly (readonly [design: string, page: string])[];
 }
 
 export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "antian", title: "Antian / 図書館同盟 (Library Alliance)", url: "http://www.antian.sakura.ne.jp/trpg/trpg_battle.htm", credit: "Antian", counts: { Rules: 1, RPG: 13 } },
   { id: "wolvesau", title: "Armageddon Unlimited (wolvesau.net)", url: "http://www.wolvesau.net/", credit: "the site's author", counts: { Rules: 1, Factions: 8 }, offline: true },
+  { id: "atlas7d", title: "Atlas7D", url: "http://www.atlas7d.freeservers.com/about.html", credit: "Atlas7D", counts: { Units: 20 }, importable: [
+    ["Atlas AS7-DH \"Dirty Harry\"", "http://www.atlas7d.freeservers.com/atlas_dirty_harry_as7-dh.htm"],
+    ["Cadet", "http://www.atlas7d.freeservers.com/cadet.htm"],
+    ["Caesar CES-4D", "http://www.atlas7d.freeservers.com/caesar_ces-4d.htm"],
+    ["Crab CRB-29K and CRB-30K", "http://www.atlas7d.freeservers.com/crab_crb-29k.htm"],
+    ["Destructor DCR-7D, DCR-8D, DCR-9D and DCR-10D", "http://www.atlas7d.freeservers.com/destructor_dcr-7d.htm"],
+    ["Epee EPR-22D and EPR-23D", "http://www.atlas7d.freeservers.com/epee_epr-22d.htm"],
+    ["Hunchback HBK-6S", "http://www.atlas7d.freeservers.com/hunckback_hbk-6s.htm"],
+    ["Hunchback HBK-7M", "http://www.atlas7d.freeservers.com/hunchback_hbk-7m.htm"],
+    ["Landsheckt LND-1R", "http://www.atlas7d.freeservers.com/landsheckt_lnd-1r.htm"],
+    ["Marrion MAR-1D, MAR-2D and MAR-3D", "http://www.atlas7d.freeservers.com/marrion_mar-1d.htm"],
+    ["Paladin and Paladin Mk 2 (vehicles)", "http://www.atlas7d.freeservers.com/paladin_mk_2.htm"],
+    ["Totenvogel TV-GL-1A", "http://www.atlas7d.freeservers.com/totenvogel_tv-gl-1a.htm"],
+  ] },
   { id: "battlebunker", title: "BattleBunker (Mallorca)", url: "http://battlebunkermallorca.blogspot.com/", credit: "Utsu", counts: { Campaigns: 1, RPG: 2 } },
   { id: "geo-battlecalc", title: "BattleCalc3055: A BattleTech Utility", url: "http://geocities.com/Area51/Shadowlands/8686/battlecalc/bcalc3055.htm", archive: "https://web.archive.org/web/20090829215611/http://geocities.com/Area51/Shadowlands/8686/battlecalc/bcalc3055.htm", credit: "the site's author", counts: { Tools: 1 }, offline: true },
   { id: "battleint", title: "BattleInt fan wiki - MFUK and ComNet pages", url: "https://battleint.net/", credit: "BattleInt contributors", counts: { Units: 5 } },
   { id: "bmdframe", title: "BattleMech Designer 9.7", url: "http://www.goldstate.net/~eramey/BMDFrame.HTM", archive: "https://web.archive.org/web/2/http://www.goldstate.net/~eramey/BMDFrame.HTM", credit: "the site's author", counts: { Tools: 1 }, offline: true },
+  { id: "dragonshobbies", title: "Dragon's Hobbies: BattleTechnical", url: "http://www.dragonshobbies.com/battletechnical/", credit: "Nathaniel Dragon, Dave Wright and friends", counts: { Units: 61, Equipment: 1, Rules: 2, Campaigns: 1 }, builtIn: ["Classic", "Alpha Strike"] },
   { id: "geo-saratin", title: "Battletech (German Ghost Bear and Steiner chapter site)", url: "http://geocities.com/saratin.rm/battletech.htm", archive: "https://web.archive.org/web/20090902023259/http://geocities.com/saratin.rm/battletech.htm", credit: "the site's authors", counts: { Factions: 1, RPG: 1, Tools: 1 }, offline: true },
   { id: "btbr_club", title: "Battletech Brasil (btbr.club)", url: "https://btbr.club/", archive: "https://web.archive.org/web/2/https://btbr.club/", credit: "the site's author", counts: { Rules: 6, Scenarios: 12, Campaigns: 6, Tools: 4 }, offline: true },
   { id: "battletech_info", title: "BattleTech Deutschland", url: "http://www.battletech.info/", archive: "https://web.archive.org/web/2/http://www.battletech.info/", credit: "DBTM", counts: { Rules: 1 }, offline: true },

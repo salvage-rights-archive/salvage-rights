@@ -2,7 +2,10 @@
 import { useDigest } from "@salvage-rights/shared";
 import type { ListRow } from "@salvage-rights/shared";
 import { ARCHAEOLOGY_LEADS } from "../../data/archaeology-leads";
+import type { ArchaeologyLead } from "../../data/archaeology-leads";
 import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
+import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_GEAR, DRAGONS_HOBBIES_ID } from "../../data/dragons-hobbies";
+import { DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { FANZINES } from "../../data/fanzines";
 import type { Fanzine, FanzineIssue } from "../../data/fanzines";
@@ -90,14 +93,17 @@ export const GEAR: readonly Gear[] = [
       return row === undefined ? [] : [{ row, maker: site.title, site: site.id }];
     }),
   ),
+  ...expand(DRAGONS_HOBBIES_GEAR).map((row) => ({ row, maker: DRAGONS_HOBBIES, site: DRAGONS_HOBBIES_ID })),
 ];
+/** Told apart where both tech bases have an item of one name. */
+const techOf = (row: EquipmentRow): string => (GEAR.some((one) => one.row !== row && one.row.name === row.name && one.row.techBase !== row.techBase) ? `, ${row.techBase === "clan" ? "Clan" : "Inner Sphere"}` : "");
 export const GEAR_ROWS: readonly ListRow[] = [
   ...GEAR.map(({ row, maker, site }) => ({
     id: row.id,
     name: row.name,
-    meta: `${site === undefined ? `${GEAR_KINDS[row.kind]}, ${amount(row.tons)}, ${slotsText(row.slots)}` : equipmentLine(row)} · ${maker}`,
+    meta: `${site === undefined ? `${GEAR_KINDS[row.kind]}, ${amount(row.tons)}, ${slotsText(row.slots)}` : equipmentLine(row)}${techOf(row)} · ${maker}`,
     to: gearHref(row.id),
-    mark: <WiringMark wiring={site === undefined ? itemWiring(row.id, row.units) : rowWiring(row.id)} />,
+    mark: <WiringMark wiring={site === undefined || site === DRAGONS_HOBBIES_ID ? itemWiring(row.id, row.units) : rowWiring(row.id)} />,
     values: { maker: [maker], state: [row.rulesLevel === "unlimited" ? "Built at Unlimited" : BUILT] },
   })),
   { id: PILOT_SUIT, name: "Pilot Suit Interface", meta: `Cockpit · ${PLEIADES}`, to: gearHref(PILOT_SUIT), search: PLEIADES_PILOT_SUIT, values: { maker: [PLEIADES], state: [BUILT] } },
@@ -121,16 +127,17 @@ export const weaponRow = (page: Solaris7WeaponPage): ListRow => {
 };
 export const useWeaponPages = (wanted = true) => useDigest<readonly Solaris7WeaponPage[]>(wanted ? SOLARIS7_WEAPONS_DIGEST : undefined);
 
-// Rules: the team's write-ups of players' ideas, and the rules of the team's own unit classes.
+// Rules: the team's write-ups of players' ideas and of other sites' table rules, and the rules of the team's own unit classes.
 
-export const HOUSE_RULES = [
+export const HOUSE_RULES: readonly { readonly id: "hexapod" | "extendable-turret" | "solaris7-mechs" | "solaris7-vehicles" | "dragonshobbies"; readonly name: string; readonly line: string; readonly maker?: string }[] = [
   { id: "hexapod", name: "The hexapod", line: "Six-legged 'Mechs, from an idea by Thunder of Solaris7." },
   { id: "extendable-turret", name: "The extendable turret", line: "A turret that rises above its 'Mech, from an idea by Thunder of Solaris7." },
   { id: "solaris7-mechs", name: "Rules for the players' 'Mechs", line: "What some 'Mechs of the old Solaris7 armories need." },
   { id: "solaris7-vehicles", name: "Rules for the players' vehicles", line: "What some vehicles of the old Solaris7 armories need." },
-] as const;
+  { id: "dragonshobbies", name: "The Hedgehog, hit charts and physical attacks", line: "Table rules of the Dragon's Hobbies site, by Dave Wright and Nathaniel Dragon.", maker: DRAGONS_HOBBIES },
+];
 export const RULE_ROWS: readonly ListRow[] = [
-  ...HOUSE_RULES.map(({ id, name, line }) => ({ id, name, meta: line, to: ruleHref(id), values: { maker: [SOLARIS7] } })),
+  ...HOUSE_RULES.map(({ id, name, line, maker = SOLARIS7 }) => ({ id, name, meta: line, to: ruleHref(id), values: { maker: [maker] } })),
   ...SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => ({ id: type.id, name: type.name, meta: `Unit class: ${type.short} · ${TEAM}`, to: ruleHref(type.id), search: type.summary, values: { maker: [TEAM] } })),
 ];
 
@@ -198,7 +205,11 @@ export const FANZINE_ROWS: readonly ListRow[] = FANZINES.filter((zine) => zine.a
 
 export const IN_APP = "In the app";
 export const FOUND = "Found, not built yet";
+export const IMPORTABLE = "Its files import";
 export const LINKED = "Linked only";
+const leadStanding = (lead: ArchaeologyLead): string => (lead.builtIn !== undefined ? IN_APP : lead.importable !== undefined ? IMPORTABLE : FOUND);
+/** The leads with nothing to play yet. */
+export const NOT_BUILT = ARCHAEOLOGY_LEADS.filter((lead) => leadStanding(lead) === FOUND);
 const LEAD_IDS = new Set(ARCHAEOLOGY_LEADS.map((lead) => lead.id));
 export const SITE_ROWS: readonly ListRow[] = [
   { id: "solaris7", name: SOLARIS7_META.title, meta: `Dead site · ${count(SOLARIS7_AUTHORS.length, "author", "authors")}`, to: SOLARIS7_HOME, mark: <StateMark state={solaris7State()} />, values: { state: [IN_APP], kind: ["Units", "Equipment", "Rules", "Factions"] } },
@@ -212,7 +223,7 @@ export const SITE_ROWS: readonly ListRow[] = [
   })),
   ...[...ARCHAEOLOGY_LEADS]
     .sort((a, b) => leadWorkCount(b) - leadWorkCount(a) || a.title.localeCompare(b.title))
-    .map((lead) => ({ id: lead.id, name: lead.title, meta: leadMeta(lead), to: siteHref(lead.id), mark: <StateMark state={leadState(lead)} />, search: lead.credit, values: { state: [FOUND], kind: Object.keys(lead.counts) } })),
+    .map((lead) => ({ id: lead.id, name: lead.title, meta: leadMeta(lead), to: siteHref(lead.id), mark: <StateMark state={leadState(lead)} {...(lead.importable === undefined ? {} : { detail: "Its files can be imported" })} />, search: lead.credit, values: { state: [leadStanding(lead)], kind: Object.keys(lead.counts) } })),
   ...LIVE_FICTION.filter((site) => !LEAD_IDS.has(site.id)).map((site) => ({
     id: `live ${site.id}`,
     name: site.title,
@@ -229,6 +240,7 @@ export const CREATOR_ROWS: readonly ListRow[] = [
   { id: "pleiades", name: PLEIADES, meta: `${chassisOf(PLEIADES)}, ${count(PLEIADES_ROWS.length, "item", "items")} of equipment`, to: creatorHref("pleiades"), values: { from: ["Reddit posts"] } },
   { id: "team", name: TEAM, meta: `${count(SALVAGE_RIGHTS_PUBLISHER.classes.length, "unit class", "unit classes")}, ${count(SALVAGE_RIGHTS_PUBLISHER.units.length, "unit", "units")}`, to: creatorHref("team"), values: { from: ["Our own team"] } },
   ...ARCHAEOLOGY_SITES.map((site) => ({ id: `site ${site.id}`, name: site.title, meta: `Posted by ${site.postedBy}`, to: siteHref(site.id), values: { from: ["Recovered sites"] } })),
+  { id: `site ${DRAGONS_HOBBIES_ID}`, name: DRAGONS_HOBBIES, meta: `${chassisOf(DRAGONS_HOBBIES)} by ${count(new Set(DRAGONS_HOBBIES_UNITS.map((row) => row[4])).size, "designer", "designers")}`, to: siteHref(DRAGONS_HOBBIES_ID), search: [...new Set(DRAGONS_HOBBIES_UNITS.map((row) => row[4]))].join(" "), values: { from: ["Recovered sites"] } },
   ...SOLARIS7_AUTHORS.map((author) => ({
     id: `solaris7 ${author.name}`,
     name: author.name,

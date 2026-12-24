@@ -10,21 +10,12 @@ import { MECH_REMARKS, solaris7Credit, solaris7Edition, solaris7Notes } from "./
 import { solaris7OmniMechOf } from "./solaris7-omnis";
 import { loadSheets } from "./solaris7-sheets";
 import type { DigestReader } from "./solaris7-sheets";
+import { unitFileText } from "./unit-file";
 import { SOLARIS7_UNITS } from "../data/solaris7-units";
 import type { Solaris7UnitRow } from "../data/solaris7-units";
 
 const BY_ID = new Map(SOLARIS7_UNITS.map((row) => [row[0], row]));
 export const solaris7UnitOf = (id: string): Solaris7UnitRow | undefined => BY_ID.get(id);
-
-/** The unit file as MegaMek writes it: "Line*3" is three equal lines, "-" an empty slot. */
-export function unitFileText([, chassis, model]: Solaris7UnitRow, file: string): string {
-  const lines = file.split("\n").flatMap((line) => {
-    const run = /^(.+)\*(\d+)$/.exec(line);
-    const one = run?.[1] ?? line;
-    return Array.from({ length: run ? Number(run[2]) : 1 }, () => (one === "-" ? "-Empty-" : one));
-  });
-  return `chassis:${chassis}\nmodel:${model}\n\n${lines.join("\n")}\n`;
-}
 
 /** One of these designs as an unsaved record of the edition it was built for (a layout of an OmniMech on its base); undefined for any other id. */
 export async function solaris7MechOf(id: string, catalog: Catalog, read: DigestReader): Promise<MechRecord | undefined> {
@@ -35,7 +26,7 @@ export async function solaris7MechOf(id: string, catalog: Catalog, read: DigestR
   const file = (await loadSheets(row, read)).mechs[id];
   if (file === undefined) return undefined;
   const [, , , , , text, posted, edition, fractional, designed] = file;
-  const result = fromMtf(unitFileText(row, text), catalog, edition, new Date().toISOString(), () => id);
+  const result = fromMtf(unitFileText(row[1], row[2], text), catalog, edition, new Date().toISOString(), () => id);
   if (!result.ok) throw new Error(`${id}: ${result.message}`);
   const { record } = result;
   // It did not come from mordel.net, so it carries no credit to it.

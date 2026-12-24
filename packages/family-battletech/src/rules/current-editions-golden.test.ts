@@ -2,6 +2,7 @@
 // (plan 9): the rows each offers by level and tech base, the level items of a 'Mech mounting each row, and its lowest level and availability. The
 // edition ladder, the lists by level and Maximum Tech's rows must change none of them.
 import { createHash } from "node:crypto";
+import { DRAGONS_HOBBIES_GEAR } from "../data/dragons-hobbies";
 import { SOLARIS7_WEAPONS } from "../data/solaris7-weapons";
 import { beforeAll, describe, expect, it } from "vitest";
 import { equipmentAvailable } from "./availability";
@@ -30,6 +31,8 @@ const ADDED_SINCE = new Set([
   "inner-sphere-heavy-laser-is", "captain-railgun-is", "ammo-captain-railgun-is", "naval-gun-16-inch-is", "ammo-naval-gun-16-inch-is",
   "ammo-gauss-rifle-penetrator-is", "ammo-hyper-velocity-lrm-is", "ammo-arrow-iv-falcon-is", "ammo-arrow-iv-falcon-clan", "ammo-thunderbolt-5-falcon-is",
   "rail-gun-is", "ammo-rail-gun-is", "anti-air-lrm-5-is", "ammo-anti-air-lrm-5-is", "anti-air-lrm-10-is", "ammo-anti-air-lrm-10-is", "anti-air-lrm-15-is", "ammo-anti-air-lrm-15-is", "anti-air-lrm-20-is", "ammo-anti-air-lrm-20-is",
+  // The Hedgehog of Dragon's Hobbies (data/dragons-hobbies.ts), held by rules/dragons-hobbies.test.ts.
+  ...DRAGONS_HOBBIES_GEAR.flatMap((group) => group.items.map((item) => item.id)),
   // The old Solaris7 site's Custom Weaponry (data/solaris7-weapons.ts), held by rules/solaris7-weapons.test.ts and rules/fan-made-rows.test.ts.
   ...SOLARIS7_WEAPONS.flatMap((group) => group.items.map((item) => item.id)),
   // Battle armor: one-shot launchers, anti-personnel mount, mission equipment, advanced PDS (rules/battlearmor/equipment.test.ts).

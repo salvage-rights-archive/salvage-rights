@@ -10,7 +10,7 @@ export default function RulesPage() {
     <ListPage
       back={{ to: FAN_TRO_HOME, label: "Fan TROs" }}
       title="Fan rules"
-      line="House rules the app can play, each with who thought of it. None of them is OFFICIAL."
+      line="House rules the app can play, and some to roll at the table, each with who thought of it. None of them is OFFICIAL."
       searchLabel="Search by name or maker"
       noun={["rule", "rules"]}
       rows={RULE_ROWS}

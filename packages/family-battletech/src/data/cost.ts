@@ -11,6 +11,7 @@
 // book prints one cost for a part both tech bases share. Where the book does not say the Clan version costs the same, the
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
+import { HEDGEHOG_CITE, HEDGEHOG_ID, HEDGEHOG_PRICE } from "./dragons-hobbies";
 import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, RAIL_GUN_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_PRICES } from "./solaris7-weapon-figures";
 import { LUXURY_BAY_PRICE, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE } from "./solaris7-vehicle-gear";
@@ -639,6 +640,12 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     cite: CLAN_ROTARY_CITE,
     checked: "text",
     prices: { "rotary-ac-10": 400_000, "rotary-ac-20": 600_000, "thunderbolt-5-one-shot": 25_000, "recon-pod": 10_000, "torso-scabbard": 1_000 },
+  },
+  {
+    // Its page's price (data/dragons-hobbies.ts).
+    cite: HEDGEHOG_CITE,
+    checked: "text",
+    prices: { [HEDGEHOG_ID]: HEDGEHOG_PRICE },
   },
   {
     // The Rail Gun and the Anti-Air LRMs of the same file. Ours: a Gauss Rifle's price, and half as much again as an LRM's.

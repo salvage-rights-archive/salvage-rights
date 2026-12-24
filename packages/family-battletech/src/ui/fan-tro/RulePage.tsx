@@ -5,7 +5,9 @@ import { Link, Navigate, useSearchParams } from "react-router";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import type { FanTroClass } from "../../data/fan-tro";
 import { teamSamplesForUnit } from "../../data/team-samples";
-import { FAN_UNITS_PAGE, RULES_PAGE, SOLARIS7_HOME, creatorHref, unitHref } from "./archaeology";
+import { FAN_UNITS_PAGE, RULES_PAGE, SOLARIS7_HOME, creatorHref, siteHref, unitHref } from "./archaeology";
+import { DRAGONS_HOBBIES_ID } from "../../data/dragons-hobbies";
+import DragonsHobbiesRules from "./DragonsHobbiesRules";
 import ExtendableTurretRules from "./ExtendableTurretRules";
 import { HOUSE_RULES, TEAM } from "./fan-lists";
 import HexapodRules from "./HexapodRules";
@@ -21,6 +23,7 @@ const WRITE_UPS: Readonly<Record<(typeof HOUSE_RULES)[number]["id"], ComponentTy
   "extendable-turret": ExtendableTurretRules,
   "solaris7-mechs": Solaris7MechRules,
   "solaris7-vehicles": Solaris7VehicleRules,
+  dragonshobbies: DragonsHobbiesRules,
 };
 
 function ClassPage({ type }: { type: FanTroClass }) {
@@ -64,7 +67,7 @@ export default function RulePage() {
   if (rule === undefined) return <NotFound back={BACK} what="rule" />;
   const WriteUp = WRITE_UPS[rule.id];
   return (
-    <EntryPage back={BACK} title={rule.name} by={<Link to={SOLARIS7_HOME}>From the players of Solaris7</Link>} line={rule.line}>
+    <EntryPage back={BACK} title={rule.name} by={rule.maker === undefined ? <Link to={SOLARIS7_HOME}>From the players of Solaris7</Link> : <Link to={siteHref(DRAGONS_HOBBIES_ID)}>{`From ${rule.maker}`}</Link>} line={rule.line}>
       <WriteUp top />
     </EntryPage>
   );

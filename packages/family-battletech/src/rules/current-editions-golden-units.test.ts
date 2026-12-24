@@ -4,6 +4,7 @@
 // offered things say and what the sample units come to. The samples come from fixtures other tests use, and the test reads no edition id outside its own table of editions.
 // Set GOLDEN_DUMP to a file path to write every line the checksums are taken over, to diff two trees.
 import { createHash } from "node:crypto";
+import { DRAGONS_HOBBIES_GEAR } from "../data/dragons-hobbies";
 import { SOLARIS7_WEAPONS } from "../data/solaris7-weapons";
 import { writeFileSync } from "node:fs";
 import { beforeAll, describe, expect, it } from "vitest";
@@ -77,6 +78,8 @@ const ADDED_SINCE = new Set([
   "inner-sphere-heavy-laser-is", "captain-railgun-is", "ammo-captain-railgun-is", "naval-gun-16-inch-is", "ammo-naval-gun-16-inch-is",
   "ammo-gauss-rifle-penetrator-is", "ammo-hyper-velocity-lrm-is", "ammo-arrow-iv-falcon-is", "ammo-arrow-iv-falcon-clan", "ammo-thunderbolt-5-falcon-is",
   "rail-gun-is", "ammo-rail-gun-is", "anti-air-lrm-5-is", "ammo-anti-air-lrm-5-is", "anti-air-lrm-10-is", "ammo-anti-air-lrm-10-is", "anti-air-lrm-15-is", "ammo-anti-air-lrm-15-is", "anti-air-lrm-20-is", "ammo-anti-air-lrm-20-is",
+  // The Hedgehog of Dragon's Hobbies (data/dragons-hobbies.ts), held by rules/dragons-hobbies.test.ts.
+  ...DRAGONS_HOBBIES_GEAR.flatMap((group) => group.items.map((item) => item.id)),
   // The old Solaris7 site's Custom Weaponry (data/solaris7-weapons.ts), held by rules/solaris7-weapons.test.ts and rules/fan-made-rows.test.ts.
   ...SOLARIS7_WEAPONS.flatMap((group) => group.items.map((item) => item.id)),
   // Battle armor: one-shot launchers, anti-personnel mount, mission equipment, advanced PDS (rules/battlearmor/equipment.test.ts).

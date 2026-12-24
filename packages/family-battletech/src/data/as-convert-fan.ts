@@ -21,6 +21,7 @@ import {
   PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM,
   PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1,
 } from "./pleiades-books";
+import { HEDGEHOG_CITE, HEDGEHOG_ID } from "./dragons-hobbies";
 import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, IS_HEAVY_LASER_CITE, ONE_SHOT_THUNDERBOLT_CITE, RAIL_GUN_CITE, RECON_POD_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_AS_ROWS, SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK } from "./solaris7-weapon-figures";
 
@@ -69,6 +70,9 @@ export const FAN_AS_WEAPON_TABLE: AsWeaponRow[] = [
   { ...fan("ballistic", "Rotary Autocannon/10", 18, [4, 4, 4, null], true, [], false, post(CLAN_ROTARY_CITE.book)), tech: "clan" },
   { ...fan("ballistic", "Rotary Autocannon/20", 42, [8, 8, null, null], true, [], false, post(CLAN_ROTARY_CITE.book)), tech: "clan" },
   fan("missile", "Disposable Thunderbolt", 0, [0.029, 0.05, 0.05, null], false, ["Indirect Fire"], true, post(ONE_SHOT_THUNDERBOLT_CITE.book)),
+  // The Hedgehog of Dragon's Hobbies: 10 damage at 2/4/6, no heat, both tech bases alike.
+  fan("ballistic", "Hedgehog", 0, [1, 1, null, null], false, [], false, post(HEDGEHOG_CITE.book)),
+  { ...fan("ballistic", "Hedgehog", 0, [1, 1, null, null], false, [], false, post(HEDGEHOG_CITE.book)), tech: "clan" },
   // Captain's two weapons: 16 damage at 5/10/15, and 50 at 11/22/33 with a minimum of 10.
   fan("energy", "Inner Sphere Heavy Laser", 16, [1.6, 1.6, null, null], true, [], false, post(IS_HEAVY_LASER_CITE.book)),
   fan("ballistic", "Railgun", 5, [0.833, 5, 5, 5], true, [], false, post(CAPTAIN_RAILGUN_CITE.book)),
@@ -171,6 +175,8 @@ export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string 
   { id: "rail-gun-is", tech: "is", name: "Rail Gun" },
   { id: "inner-sphere-heavy-laser-is", tech: "is", name: "Inner Sphere Heavy Laser" },
   { id: "captain-railgun-is", tech: "is", name: "Railgun" },
+  { id: `${HEDGEHOG_ID}-is`, tech: "is", name: "Hedgehog" },
+  { id: `${HEDGEHOG_ID}-clan`, tech: "clan", name: "Hedgehog" },
   ...SOLARIS7_AS_ROW_OF,
 ];
 

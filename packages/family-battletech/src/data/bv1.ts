@@ -8,6 +8,7 @@
 //
 // An older edition declared against this one reads its own book's figures (plan 1998, task 10): `bv1Book` gives its title, its pages through the lineage's page map, and the TAG ids its note A
 // prints, and `bv1Entry`/`bv1AmmoEntry` print no figure for an item that edition's book dropped, however high the level that offers it again.
+import { HEDGEHOG_BV, HEDGEHOG_ID } from "./dragons-hobbies";
 import { SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
 import { SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
@@ -400,14 +401,16 @@ function printedIn(id: string, editionId: string | undefined): boolean {
 export function bv1Entry(id: string, editionId?: string): Bv1Entry | undefined {
   return (printedIn(id, editionId) ? (BY_KEY.get(id) ?? BY_KEY.get(stemOf(id))) : undefined) ?? SAMPSON_BV1.get(id) ?? SOLARIS7_BV1.get(id);
 }
-/** The gear of the old Solaris7 armories' vehicles and 'Mechs: fan-made, so it cites no page. */
+/** The gear of the old Solaris7 armories' vehicles and 'Mechs, and the Hedgehog of Dragon's Hobbies: fan-made, so it cites no page. */
 const SOLARIS7_BV1 = new Map<string, Bv1Entry>([
   ...Object.entries(SOLARIS7_GEAR_BV).map(([id, bv]): [string, Bv1Entry] => [id, { bv, pages: [] }]),
   ...Object.entries(SOLARIS7_MECH_GEAR_BV).map(([id, [bv, ammoBv]]): [string, Bv1Entry] => [id, { bv, ammoBv, pages: [] }]),
+  ...["is", "clan"].map((tech): [string, Bv1Entry] => [`${HEDGEHOG_ID}-${tech}`, { bv: HEDGEHOG_BV[0], ammoBv: HEDGEHOG_BV[1], pages: [] }]),
   // The old site's Custom Weaponry: the same Battle Value under the old system; a ton of ammunition is the weapon's / 8.9 (docs/solaris7-weapons-figures.md).
   ...Object.entries(SOLARIS7_WEAPON_VALUES).map(([id, v]): [string, Bv1Entry] => [id, { bv: v.bv, ammoBv: v.ammoBv1, pages: [] }]),
 ]);
 const SOLARIS7_BV1_AMMO = new Map<string, Bv1AmmoEntry>([
+  ...["is", "clan"].map((tech): [string, Bv1AmmoEntry] => [`ammo-${HEDGEHOG_ID}-${tech}`, { ammoBv: HEDGEHOG_BV[1], pages: [] }]),
   ...Object.entries(SOLARIS7_MECH_GEAR_BV).flatMap(([id, [, ammoBv]]): [string, Bv1AmmoEntry][] => (ammoBv === undefined ? [] : [[`ammo-${id}`, { ammoBv, pages: [] }]])),
   ...Object.entries(SOLARIS7_WEAPON_VALUES).flatMap(([id, v]): [string, Bv1AmmoEntry][] => (v.ammoBv1 === undefined ? [] : [[`ammo-${id}`, { ammoBv: v.ammoBv1, pages: [] }]])),
 ]);

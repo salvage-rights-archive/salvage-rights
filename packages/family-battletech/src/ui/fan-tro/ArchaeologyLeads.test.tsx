@@ -9,6 +9,8 @@ import { ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { bayHref, leadDigest, leadMeta, leadState, leadTotals, leadWorkCount, siteHref, totalLine } from "./archaeology";
 import ArchaeologySitePage from "./ArchaeologySitePage";
+import { NOT_BUILT } from "./fan-lists";
+import { FAN_UNITS } from "./fan-units";
 import SitesPage from "./SitesPage";
 
 afterEach(cleanup);
@@ -46,17 +48,19 @@ describe("The sites found but not built yet", () => {
     }
   });
 
-  it("marks every site with the orange X, from the wiring code, and turns it yellow or green when games are added", () => {
-    for (const lead of ARCHAEOLOGY_LEADS) expect(leadState(lead), lead.id).toBe("none");
-    const sample = ARCHAEOLOGY_LEADS[0] as ArchaeologyLead;
+  it("marks every site with the orange X, from the wiring code, but for the one that is built, and turns it yellow or green when games are added", () => {
+    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"]]);
+    const sample = NOT_BUILT[0] as ArchaeologyLead;
     expect(leadState({ ...sample, builtIn: ["Classic"] })).toBe("some");
     expect(leadState({ ...sample, builtIn: ["Classic", "Alpha Strike"] })).toBe("all");
   });
 
   it("states the scope in one line: sites, works and the kinds", () => {
-    const totals = leadTotals(ARCHAEOLOGY_LEADS);
-    expect(totals.sites).toBe(ARCHAEOLOGY_LEADS.length);
-    expect(totals.works).toBe(ARCHAEOLOGY_LEADS.reduce((sum, lead) => sum + leadWorkCount(lead), 0));
+    // The built site and the one whose files import are not among the "not built yet".
+    expect(NOT_BUILT.length).toBe(ARCHAEOLOGY_LEADS.length - 2);
+    const totals = leadTotals(NOT_BUILT);
+    expect(totals.sites).toBe(NOT_BUILT.length);
+    expect(totals.works).toBe(NOT_BUILT.reduce((sum, lead) => sum + leadWorkCount(lead), 0));
     expect(totals.kinds.reduce((sum, [, count]) => sum + count, 0)).toBe(totals.works);
     show(SitesPage);
     expect(screen.getByText(`Not built yet: ${totalLine(totals)}`)).toBeTruthy();
@@ -64,14 +68,14 @@ describe("The sites found but not built yet", () => {
 
   it("lists the sites with their marks, and filters them by name, maker, state and kind", () => {
     show(SitesPage, "/?state=Found%2C+not+built+yet");
-    expect(screen.getByRole("status").textContent).toMatch(new RegExp(`^${String(ARCHAEOLOGY_LEADS.length)} sites\\.`));
+    expect(screen.getByRole("status").textContent).toMatch(new RegExp(`^${String(NOT_BUILT.length)} sites\\.`));
     const rows = within(screen.getByRole("list", { name: "Recovered sites" })).getAllByRole("link");
     for (const row of rows) expect(within(row).getByRole("img", { name: /^Not in any game yet/ })).toBeTruthy();
     fireEvent.change(screen.getByLabelText("Search by site or maker"), { target: { value: "fanon" } });
     expect(screen.getByRole("link", { name: /^BattleTech Fanon Wiki/ }).getAttribute("href")).toBe(siteHref("fanonwiki"));
     fireEvent.change(screen.getByLabelText("Search by site or maker"), { target: { value: "" } });
     fireEvent.change(screen.getByLabelText("Sites with"), { target: { value: "Maps" } });
-    const withMaps = ARCHAEOLOGY_LEADS.filter((lead) => lead.counts.Maps !== undefined);
+    const withMaps = NOT_BUILT.filter((lead) => lead.counts.Maps !== undefined);
     expect(withMaps.length).toBeGreaterThan(3);
     expect(screen.getByRole("status").textContent).toMatch(new RegExp(`^${String(withMaps.length)} sites\\.`));
   });
@@ -94,6 +98,25 @@ describe("The sites found but not built yet", () => {
   it("links the GeoCities half of Lionel Industries to its Solaris7 bay", () => {
     show(ArchaeologySitePage, "/?id=geo-lonewolf");
     expect(screen.getByRole("link", { name: "Its Solaris7 bay" }).getAttribute("href")).toBe(bayHref("LoneWolf"));
+  });
+
+  it("leads from the Dragon's Hobbies site to its 'Mechs, its item and its rules in the app", () => {
+    show(ArchaeologySitePage, "/?id=dragonshobbies");
+    const own = FAN_UNITS.filter((unit) => unit.maker === "Dragon's Hobbies");
+    expect(own.filter((unit) => unit.base !== true)).toHaveLength(61);
+    expect(screen.getByRole("link", { name: "Its 61 'Mechs" }).getAttribute("href")).toBe("/battletech/fan-tros/units?maker=Dragon's%20Hobbies");
+    expect(screen.getByRole("link", { name: "The Hedgehog" }).getAttribute("href")).toContain("hedgehog-remote-detonation-system-is");
+    expect(screen.getByRole("link", { name: "Its table rules" }).getAttribute("href")).toContain("rule?id=dragonshobbies");
+  });
+
+  it("links the pages that give Atlas7D's files, and says how to import them", () => {
+    show(ArchaeologySitePage, "/?id=atlas7d");
+    const part = screen.getByRole("region", { name: "Bring its designs into the app" });
+    const pages = within(part).getAllByRole("link").filter((link) => link.getAttribute("href")?.startsWith("http://www.atlas7d.freeservers.com/") === true);
+    expect(pages).toHaveLength(12);
+    // The site refuses a .zip asked for from elsewhere, so its page is linked.
+    for (const link of pages) expect(link.getAttribute("href")).toMatch(/\.htm$/);
+    expect(within(part).getByRole("link", { name: "vehicles" }).getAttribute("href")).toBe("/battletech/classic/home?type=vehicle");
   });
 
   it("says so when a site has no such lead", () => {

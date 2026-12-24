@@ -7,6 +7,18 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "added",
+    title: "61 'Mechs from Dragon's Hobbies",
+    text: "The BattleTech pages of the Dragon's Hobbies web site have 61 'Mechs by ten players, from the 10-ton Whisper to the 100-ton Stone Rhino. All are now under Fan units with a record sheet and an Alpha Strike card, and each names its designer and links its page, which is still online. 57 come to the very Battle Value their pages print; the other four are within 24 points. New with them is Dave Wright's Hedgehog, a pod that races over the ground to its target. Its rules, and the site's hit charts and physical attacks, are under Fan rules.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "found",
+    title: "Atlas7D's 20 designs, ready to import",
+    text: "Atlas7D is a page of 18 'Mechs and two vehicles, last changed in 2003 and still online with its Heavy Metal files. We keep no copy. Under Recovered sites, its entry links each design's page and says how to bring the file in: download it, unpack it, and choose it in the import on the Classic BattleTech home page. We tried all 20, and every one opens.",
+  },
+  {
+    date: "2026-12-23",
     kind: "news",
     title: "1,441 Solaris7 designs are now on Mordel",
     text: "We have finished putting the 'Mechs of the old Solaris7 armories on mordel.net: 545 more since our last count, all public, each naming its designer where we know them and linking the page or file it came from. We read every one back and compared it with our build. Import from Mordel opens a design here with your own Mordel key, and Mordel page shows its sheet and card there. The designs Mordel cannot hold as they were drawn stay in the app as before.",
