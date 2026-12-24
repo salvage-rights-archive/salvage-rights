@@ -39,8 +39,12 @@ test("the Fan TROs open tile by tile, and an entry goes back to the list as it w
   await page.getByRole("link", { name: "Recovered sites", exact: true }).first().click();
   await expect(page.getByLabel("Search by site or maker")).toHaveValue("cartography");
 
+  // Solaris7 is one of the recovered sites, with no tile of its own.
   await page.goto(`${FAN}/home`);
-  await page.getByRole("link", { name: /^Solaris7/ }).click();
+  await expect(page.getByRole("link", { name: /^Solaris7/ })).toHaveCount(0);
+  await page.getByRole("link", { name: /^Recovered sites/ }).click();
+  await page.getByRole("list", { name: "Recovered sites" }).getByRole("link", { name: /^Solaris7/ }).click();
+  await expect(page.getByRole("link", { name: "Recovered sites", exact: true }).first()).toBeVisible();
   await page.getByRole("link", { name: /^Thunder/ }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Thunder" })).toBeVisible();
   await page.getByRole("link", { name: "Solaris7 authors" }).click();

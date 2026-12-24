@@ -1,10 +1,10 @@
-// Solaris7 as a family of its own: what the site was, and one tile for each author, whether their works are in a bay of the new site, an armory of the
+// Solaris7, one of the recovered sites: what the site was, and one tile for each author, whether their works are in a bay of the new site, an armory of the
 // old one, or both. Each tile opens that author's page.
 import { Link } from "react-router";
 import { useState } from "react";
 import { DigestStatus, useDigest } from "@salvage-rights/shared";
 import { NUTS_AND_BOLTS, SOLARIS7_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
-import { FAN_TRO_HOME, SOLARIS7_WORKS_BUILT, SOLARIS7_WORKS_TO_BUILD, SOLARIS7_WORK_COUNT, bayHref, bayMeta } from "./archaeology";
+import { SITES_PAGE, SOLARIS7_WORKS_BUILT, SOLARIS7_WORKS_TO_BUILD, SOLARIS7_WORK_COUNT, bayHref, bayMeta } from "./archaeology";
 import { SOLARIS7_WEAPON_IN_GAMES, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
 import { SOLARIS7_COMMANDS_DIGEST, SOLARIS7_COMMAND_COUNT } from "../../data/solaris7-commands";
 import type { Solaris7Command } from "../../data/solaris7-commands";
@@ -64,8 +64,8 @@ export default function Solaris7Page() {
   const totals = armoryTotals();
   return (
     <div className="sr-page ft-page">
-      <Link className="bt-back" to={FAN_TRO_HOME}>
-        <span aria-hidden="true">&larr; </span>Fan TROs
+      <Link className="bt-back" to={SITES_PAGE}>
+        <span aria-hidden="true">&larr; </span>Recovered sites
       </Link>
       <div className="ft-banner">
         <SiteEmblem id="solaris7" state={solaris7State()} />
