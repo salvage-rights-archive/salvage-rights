@@ -206,6 +206,46 @@ Zorch Beam LA 2 3.00
     expect([record.name, tons, mounts]).toEqual([plain.record.name, plain.tons, plain.mounts]);
   });
 
+  const DESIGNER = (tech: string, rows: string) => `Type: AOS-1 Tester
+Technology Base: ${tech}
+Tonnage: 55
+Equipment Mass
+Internal Structure: ES 3.0
+Engine: 275 XL 8.0
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks: 10 [20] 0.0
+Gyro: 3.0
+Cockpit: 3.0
+Armor Factor: 173 FF 9.0
+Internal Armor
+Head: 3 9
+Center Torso: 18 24
+Center Torso (Rear): 8
+R/L Torso: 13 18
+R/L Torso (Rear): 6
+R/L Arm: 9 18
+R/L Leg: 13 24
+Weapons and Ammo Location Critical Heat Mass
+${rows}`;
+
+  it("takes BattleMech Designer's star for an item of the other tech base", () => {
+    const { record, mounts } = opened(DESIGNER("Clan Custom", "MRM-20 * LT 3 6 7.0\n@MRM-20 (24) * LT 2 0 2.0\nER Large Laser LA 1 12 4.0"));
+    expect(record.techBase).toBe("mixed");
+    expect(record.chassis.structure).toMatch(/clan/i);
+    expect(JSON.stringify(mounts)).toContain("MRM 20 Ammo");
+    expect(opened(DESIGNER("Clan Custom", "ER Large Laser LA 1 12 4.0")).record.techBase).toBe("clan");
+  });
+
+  it("knows a four-legged 'Mech by the codes of its legs", () => {
+    const { record } = opened(DESIGNER("Clan Custom", "3 MASC LT 3 0 3.0\nER Large Laser LT 1 12 4.0\nJump Jet(s) RRL 1 0 0.5\nJump Jet(s) LRL 1 0 0.5\nJump Jet(s) LFL 1 0 0.5\nJump Jet(s) RFL 1 0 0.5"));
+    expect(record.configuration).toMatch(/quad/i);
+    expect(record.mounts.filter((mount) => mount.name === "Jump Jet")).toHaveLength(4);
+    // The number before MASC is its size.
+    expect(record.mounts.filter((mount) => mount.name === "MASC")).toHaveLength(1);
+  });
+
   it("reads a page of BattleMech Designer: an empty overview, a name of one word, and its ES and FF marks", () => {
     const page = (type: string) => `<HTML><BODY><DL><DT><STRONG>Overview:</STRONG></DT>
 <DIR><PRE>

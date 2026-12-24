@@ -5,6 +5,7 @@ import { Link } from "react-router";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
 import { ABER_MECHS, ABER_SHIPS, ABER_TRO, ABER_VEHICLES } from "../../data/aber-tro";
 import { GAUSS_BEAR, GAUSS_BEAR_ID } from "../../data/old-site-gear";
+import { MARAUDER, MARAUDER_ID } from "../../data/old-site-ships";
 import { C4_MASTER_ID, C4_SLAVE_ID, DARK_PHOENIX_ID } from "../../data/dark-phoenix";
 import { ASSAULT_GAUSS_ID, CAVALIER_ID, CLAN_2830, CLAN_2830_UNITS, HAAC_ID } from "../../data/clan-2830";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, HEDGEHOG_ID } from "../../data/dragons-hobbies";
@@ -28,6 +29,7 @@ import "./fan-tro.scss";
 /** Where the work of a site that is built in is. */
 const IN_THE_APP: Readonly<Record<string, readonly (readonly [label: string, to: string])[]>> = {
   [GAUSS_BEAR_ID]: [["Its nine BattleSpace vessels", `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(GAUSS_BEAR)}`]],
+  [MARAUDER_ID]: [["The three vessels of the Vanguard Naval Group", `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(MARAUDER)}`]],
   [DRAGONS_HOBBIES_ID]: [
     [`Its ${String(DRAGONS_HOBBIES_UNITS.length)} 'Mechs`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(DRAGONS_HOBBIES)}`],
     ["The Hedgehog", gearHref(`${HEDGEHOG_ID}-is`)],

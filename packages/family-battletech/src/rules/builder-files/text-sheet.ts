@@ -227,6 +227,8 @@ export function loadOf(raw: string): { feeds: string; shots?: number; half?: tru
 }
 
 /** The rows that are jump jets or heat sinks, a pod's too. */
+/** BattleMech Designer's star behind a name: an item of the other tech base. */
+const STAR = / \*$/;
 const JETS = /jump jets?\b|^(?:\[Pod\] ?)?JJs?$/i;
 const SINKS = /heat ?sinks?\b|^(?:\[Pod\] ?)?DHS\b/i;
 const plain = (text: string): string => text.toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -249,6 +251,8 @@ interface Row {
   count: number;
   crits: number;
   mass: number;
+  /** Placed in a leg of a four-legged design by its own code. */
+  legs?: boolean;
 }
 interface Table {
   rows: Row[];
@@ -314,10 +318,12 @@ function tableOf(block: string[]): Table {
     if (row) {
       const tail = (row[6] ?? "").trim().split(" ").map(amount);
       const locs = [row[3] ?? "", ...(row[5] ?? "").split(/[/,&+ ]+/).filter(Boolean)].map((loc) => PLACES[loc] ?? QUAD_LEGS[loc] ?? loc);
+      // "3 MASC" of three slots is one system: a 'Mech has one, and the number is its size.
+      const one = /^(?:MASC|Supercharger|Targeting Computer)\b/i.test(row[2] ?? "");
       const rear = Boolean(row[4]) || /\((?:R|Rear)\)/i.test(row[2] ?? "");
       // Counted from the last column, as an item without heat or shots often leaves those out.
       const crits = tail.length === 1 ? 1 : (tail[Math.max(0, tail.length - (critAt >= 0 && weighed ? columns.length - critAt : 2))] ?? 1);
-      last = { name: (row[2] ?? "").replace(/ ?\((?:R|Rear)\)/i, "").replace(/:$/, "").trim(), at: `${locs.length === 2 ? [...locs].sort((a, b) => Number(/A$|CT/.test(a)) - Number(/A$|CT/.test(b))).join("") : (locs[0] ?? "")}${rear ? "R" : ""}`, count: Number(row[1] ?? 1), crits, mass: tail.at(-1) ?? 0 };
+      last = { name: (row[2] ?? "").replace(/ ?\((?:R|Rear)\)/i, "").replace(/:$/, "").trim(), at: `${locs.length === 2 ? [...locs].sort((a, b) => Number(/A$|CT/.test(a)) - Number(/A$|CT/.test(b))).join("") : (locs[0] ?? "")}${rear ? "R" : ""}`, count: one ? 1 : Number(row[1] ?? 1), crits, mass: tail.at(-1) ?? 0, ...((row[3] ?? "") in QUAD_LEGS ? { legs: true } : {}) };
       table.rows.push(last);
     } else if (!/^\W*$|^\(/.test(line) && !heading.test(line)) table.odd.push(raw);
   }
@@ -506,11 +512,14 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
     .replace(/ +\d{2,3} ?tons?$/i, "")
     .trim();
   const techLine = near(/^Tech(?:nology)?(?: Base)?\s*:?[\s-]*(.+)$/i)?.[1] ?? "";
-  const tech: BuilderMech["tech"] = /mixed/i.test(techLine) ? "mixed" : /clan/i.test(techLine) || (techLine === "" && /^Clan /.test(named)) ? "clan" : "inner-sphere";
-  const unitTech: Tech = tech === "clan" ? "clan" : "inner-sphere";
+  const table = tableOf(block);
+  const starred = !/mixed/i.test(techLine) && table.rows.some((one) => STAR.test(one.name));
+  const mainTech: BuilderMech["tech"] = /mixed/i.test(techLine) ? "mixed" : /clan/i.test(techLine) || (techLine === "" && /^Clan /.test(named)) ? "clan" : "inner-sphere";
+  const tech: BuilderMech["tech"] = starred ? "mixed" : mainTech;
+  const unitTech: Tech = mainTech === "clan" ? "clan" : "inner-sphere";
   const year = /\b([23]\d{3})\b/.exec(techLine)?.[1];
   const config = `${near(/^Config(?:uration)?\s*:?\s*(.+)$/i)?.[1] ?? ""} ${techLine}`;
-  const quad = /\bquad/i.test(config) || block.some((line) => /front legs?\b/i.test(line));
+  const quad = /\bquad/i.test(config) || block.some((line) => /front legs?\b/i.test(line)) || table.rows.some((one) => one.legs);
 
   const engineLine = stat(/^Engine\s*:?/i);
   const engineNumbers = [...engineLine.matchAll(/(?<![\d.])\d{2,3}(?![\d.])/g)].map((m) => Number(m[0]));
@@ -523,7 +532,6 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
   const cockpitLine = stat(/^Cockpit\b/i);
   const armorLine = block.find((line) => ARMOR.test(line)) ?? "";
   const armor = ARMORS.find(([pattern]) => pattern.test(armorLine) || stats.some((line) => /^Armou?r Type/i.test(line) && pattern.test(line)));
-  const table = tableOf(block);
   // A layout's own heat sinks and jump jets come on top of the base's.
   const podsOf = (pattern: RegExp): number => (layout ? table.rows.filter((one) => /^\[Pod\]/i.test(one.name) && pattern.test(one.name)).reduce((sum, one) => sum + one.count, 0) : 0);
   const heatSinks = ownSinks + podsOf(SINKS);
@@ -554,7 +562,7 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
     ...(/small/i.test(cockpitLine) ? { cockpit: "Small" } : /torso/i.test(cockpitLine) ? { cockpit: "Torso-Mounted" } : /command console/i.test(cockpitLine) ? { cockpit: "Command Console" } : {}),
     heatSinks,
     sinkKind,
-    ...(tech === "mixed" ? { partTech: partTechs({ structure: structureLine, engine: engineLine, sinks: sinkLine, armor: armorLine }) } : {}),
+    ...(starred ? { partTech: { structure: unitTech, engine: unitTech, sinks: unitTech, armor: unitTech } } : tech === "mixed" ? { partTech: partTechs({ structure: structureLine, engine: engineLine, sinks: sinkLine, armor: armorLine }) } : {}),
     points: armorTable.points,
     rear: armorTable.rear,
     slots: { HD: [], CT: [], LT: [], RT: [], LA: [], RA: [], LL: [], RL: [] },
@@ -569,7 +577,8 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
   const bare = (name: string): string => name.replace(/^\[Pod\] ?/i, "").replace(/ ?\((?:C|CL|Clan|IS|Inner Sphere)\)| IS(?= Ammo$|$)/, "").trim();
   const podded = layouts !== undefined || table.rows.some((one) => /^\[Pod\]/i.test(one.name));
   const isPart = (name: string): boolean => /^(?:\[pod\] )?(?:(?:double |dbl\.? |laser |compact |single )?heat ?sinks?\b|(?:ammo \()?DHS\b|JJs?$|(?:improved |standard )?jump jets?\b|endo|ferro|engine|gyro|cockpit|actuators?|life support|sensors|total)/i.test(name);
-  const items = table.rows.filter((one) => !isPart(one.name)).map((one) => ({ ...one, load: loadOf(one.name), tech: techOf(one.name), item: undefined as EquipmentRow | undefined }));
+  const otherTech: Tech = unitTech === "clan" ? "inner-sphere" : "clan";
+  const items = table.rows.filter((one) => !isPart(one.name)).map((one) => ({ ...one, name: one.name.replace(STAR, ""), load: loadOf(one.name.replace(STAR, "")), tech: starred && STAR.test(one.name) ? otherTech : techOf(one.name), item: undefined as EquipmentRow | undefined }));
   for (const one of [...items]) {
     if (one.load) continue;
     const guided = / ?(?:w\/|with|\+|&) ?Artemis(?: IV)?(?: FCS)?$/i;
@@ -727,6 +736,7 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
     else lay(`${ferro[1]} armor`, { kind: "armor" }, of === 1 ? ferro[3] : ferro[2], [...table.armor, ...rowsOf(/^ferro/i)]);
   }
 
+  if (starred) tell(mech, "The sheet marks some items with a star. We read those as gear of the other tech base.");
   tell(mech, "The sheet gives each item its location but not its slot, so the slots are our choice; move them as you like in the editor.");
   if (all.length > 1) tell(mech, `The text holds ${String(all.length)} designs. This is the first; to read another, save it as a file of its own.`);
   if (armorTable.found < 5) tell(mech, "We could not read the whole armor table. Check every armor value against the sheet.");

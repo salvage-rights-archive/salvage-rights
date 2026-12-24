@@ -1,6 +1,6 @@
-// The Gauss Bear's vessels open as BattleSpace records with the pages' own figures, and none claims to be OFFICIAL.
+// The vessels of the Gauss Bear's and Marauder's sites open as BattleSpace records with the pages' own figures, and none claims to be OFFICIAL.
 import { describe, expect, it } from "vitest";
-import { GAUSS_BEAR_SHIPS } from "../data/old-site-ships";
+import { GAUSS_BEAR_SHIPS, MARAUDER_SHIPS } from "../data/old-site-ships";
 import { checkAero } from "./aero-checks";
 import { bsArcTotals, bsTotalHeat } from "./battlespace-section";
 import { loadCatalog } from "./catalog";
@@ -33,9 +33,23 @@ describe("the Gauss Bear's BattleSpace vessels", () => {
     expect(pachyderm?.notes.slips).toContain("57");
   });
 
+  it("open for Marauder's Vanguard Naval Group too", async () => {
+    let lines = 0;
+    for (const [id, name, designation, , tons] of MARAUDER_SHIPS) {
+      const record = await fanAeroOf(id, readDigest);
+      expect([id, record?.name.chassis, record?.name.model, record?.tons, record?.editionId, record?.official]).toEqual([id, name, designation, tons, "battlespace", undefined]);
+      expect(record?.notes.credit).toContain("Marauder");
+      lines += record?.bs?.weapons.length ?? 0;
+    }
+    expect(lines).toBe(92);
+    const wolf = await fanAeroOf("marauder-arctic-wolf", readDigest);
+    expect([wolf?.thrust.safe, wolf?.si, wolf?.fuelTons, wolf?.crew, wolf?.bs?.armor]).toEqual([2, 85, 1600, 210, { Fore: 108, "Fore-Side": 121, "Aft-Side": 121, Aft: 101 }]);
+    expect(bsArcTotals(wolf?.bs?.weapons ?? [])[0]).toMatchObject({ arc: "Nose", heat: 259, s: 32 });
+  });
+
   it("break no rule every BattleSpace craft must keep", async () => {
     const catalog = await loadCatalog();
-    for (const [id] of GAUSS_BEAR_SHIPS) {
+    for (const [id] of [...GAUSS_BEAR_SHIPS, ...MARAUDER_SHIPS]) {
       const record = await fanAeroOf(id, readDigest);
       expect([id, record === undefined ? ["none"] : checkAero(record, catalog).filter((one) => one.level === "error").map((one) => one.message)]).toEqual([id, []]);
     }

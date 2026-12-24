@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Clan Wolf goes to space: three ships of the Vanguard Naval Group",
+    text: "Marauder's BattleTech Site, gone from the web since the early 2000s, gave his Clan Wolf unit a fleet of its own. Three of its ships are now under Fan units for BattleSpace, with the figures from his page: the heavy cruiser Arctic Wolf, the Victory class Nova carrier, and the Achillies-C class assault DropShip.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "patched",
+    title: "Old 'Mech sheets: mixed technology, four legs, and MASC",
+    text: "Some old sheets mark gear of the other tech base with a star; the import now reads it as such. It also knows a four-legged 'Mech by the names of its legs, and takes \"3 MASC\" for one MASC of three slots, not for three of them.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Aldebaran, Betelgeuse, Eruptio and Booker",
     text: "Four campaign books from the ComStar blog are now under Fan scenarios. Raid Aldebaran on the day of the Fourth War's first wave, follow Andurien's bad luck on Betelgeuse through nine battles, or ride out with the Republic in Operation Eruptio, nine more, with four duels along the way. The fourth, Turning Point: Booker, is a campaign for a whole planet. We tell you how each one plays, and the blog has the books, free, with the stories and the lists of forces.",
   },

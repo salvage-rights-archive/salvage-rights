@@ -20,7 +20,7 @@ import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, dragonsHobbiesPage } from "../../d
 import { DRAGONS_HOBBIES_OMNIS, DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
 import type { DragonsHobbiesRow } from "../../data/dragons-hobbies-units";
 import { GAUSS_BEAR, GAUSS_BEAR_ID } from "../../data/old-site-gear";
-import { GAUSS_BEAR_SHIPS, gaussBearShipPage } from "../../data/old-site-ships";
+import { GAUSS_BEAR_SHIPS, MARAUDER, MARAUDER_ID, MARAUDER_SHIPS, MARAUDER_SHIPS_PAGE, gaussBearShipPage } from "../../data/old-site-ships";
 import { SOLARIS7_INFANTRY } from "../../data/solaris7-infantry";
 import { SOLARIS7_SUPPORT } from "../../data/solaris7-support";
 import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
@@ -334,18 +334,18 @@ const aberUnits = (): FanUnit[] => {
   ];
 };
 
-/** The Gauss Bear's fighters and ships (rules/old-site-ships.ts): BattleSpace's weapon classes, which the Alpha Strike conversion cannot read. */
-const gaussBearShips = (): FanUnit[] =>
-  GAUSS_BEAR_SHIPS.map(([id, name, designation, type, tons, page]) => ({
+/** The fighters and ships of old sites (rules/old-site-ships.ts): BattleSpace's weapon classes, which the Alpha Strike conversion cannot read. */
+const oldSiteShips = (): FanUnit[] =>
+  [...GAUSS_BEAR_SHIPS.map((row) => ({ row, maker: GAUSS_BEAR, site: GAUSS_BEAR_ID, origin: gaussBearShipPage(row[5]) })), ...MARAUDER_SHIPS.map((row) => ({ row, maker: MARAUDER, site: MARAUDER_ID, origin: MARAUDER_SHIPS_PAGE }))].map(({ row: [id, name, designation, type, tons], maker, site, origin }) => ({
     chassis: name,
     type,
     mass: massText(tons),
     id,
     name: type === "Aerospace fighter" ? `${name} ${designation}` : `${name} (${designation})`,
     model: designation,
-    maker: GAUSS_BEAR,
-    about: siteHref(GAUSS_BEAR_ID),
-    origin: gaussBearShipPage(page),
+    maker,
+    about: siteHref(site),
+    origin,
     editor: editorHref(id),
     sheet: sheetHref(id),
     wiring: [
@@ -469,7 +469,7 @@ const builtForWarUnits = (): FanUnit[] =>
     return omni !== undefined && BUILT_FOR_WAR_UNITS.find((row) => row.omni === omni)?.id === id ? [baseUnit(unit, omni, "", pages), unit] : [unit];
   });
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...gaussBearShips(), ...liveMechUnits(), ...liveVehicleUnits(), ...builtForWarUnits(), ...bcg3025Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...aberUnits(), ...oldSiteShips(), ...liveMechUnits(), ...liveVehicleUnits(), ...builtForWarUnits(), ...bcg3025Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);
