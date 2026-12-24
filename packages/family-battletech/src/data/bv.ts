@@ -8,6 +8,8 @@
 // line. A catalog row with no line here has no printed BV: the rules module reports it as unvalued and does not guess.
 
 import { C4_CITE, C4_MASTER_ID, C4_SLAVE_ID } from "./dark-phoenix";
+import { HEAVY_METAL_CITE, SUPPORT_GUN, SUPPORT_GUN_SMALL_BIN } from "./heavy-metal-gear";
+import { HEAVY_METAL_INVENTIONS } from "./heavy-metal-gear-rows";
 import { ASSAULT_GAUSS_ID, CLAN_2830_BV, CLAN_2830_CITE, COMNET_ID } from "./clan-2830";
 import { HEDGEHOG_BV, HEDGEHOG_CITE, HEDGEHOG_ID } from "./dragons-hobbies";
 import { ANTI_AIR_LRM_CITE, CAPTAIN_RAILGUN_CITE, IS_HEAVY_LASER_CITE, RAIL_GUN_CITE, CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE, SCABBARD_CITE, SOLARIS7_MECH_GEAR_BV, SUPPORT_MOUNT_CITE } from "./solaris7-mech-gear";
@@ -697,6 +699,21 @@ export const WEAPON_BV: BvGroup[] = [
   // The video games' weapons (data/video-game-weapons.ts). A COIL's figure is multiplied by its 'Mech's speed (rules/bv.ts).
   { cite: COIL_CITE, checked: "text", rows: COIL_IDS.map((id) => [id, VIDEO_GAME_BV[id] ?? 0]) },
   { cite: PPC_X_CITE, checked: "text", rows: [["ppc-x-is", VIDEO_GAME_BV["ppc-x-is"] ?? 0]] },
+  // What players added by hand to Heavy Metal Pro and Heavy Metal Vehicle (data/heavy-metal-gear.ts): the files' own figures.
+  {
+    cite: HEAVY_METAL_CITE,
+    checked: "text",
+    rows: HEAVY_METAL_INVENTIONS.map((one): BvRow => {
+      const options: BvOptions = {
+        ...(one.rate === undefined ? {} : { heat: one.rate as keyof typeof HEAT_MULTIPLIER }),
+        ...(one.gauss ? G : {}),
+        ...(one.defensive ? { defensive: true } : {}),
+        ...(one.bv === 0 ? { none: true } : {}),
+        ...(one.id === SUPPORT_GUN ? { ammo: [`ammo-${SUPPORT_GUN}`, SUPPORT_GUN_SMALL_BIN] } : {}),
+      };
+      return [one.id, one.bv, one.ammoBv, options];
+    }),
+  },
   // The old Solaris7 site's Custom Weaponry (data/solaris7-weapon-figures.ts): ours, by the method in docs/solaris7-weapons-figures.md.
   {
     cite: SOLARIS7_WEAPONS_CITE,

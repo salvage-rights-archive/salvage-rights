@@ -469,7 +469,7 @@ let loading: Promise<Catalog> | undefined;
 /** The real table, loaded on first use so it is not part of a page's first load; expanded once and cached. */
 export function loadCatalog(): Promise<Catalog> {
   loading ??= (async () => {
-    const [weapons, ammunition, other, gothic, maximumTech, battletechnology, solaris7Weapons] = await Promise.all([
+    const [weapons, ammunition, other, gothic, maximumTech, battletechnology, solaris7Weapons, heavyMetal] = await Promise.all([
       import("../data/equipment/weapons"),
       import("../data/equipment/ammunition"),
       import("../data/equipment/other"),
@@ -477,8 +477,9 @@ export function loadCatalog(): Promise<Catalog> {
       import("../data/equipment/maximum-tech"),
       import("../data/equipment/battletechnology"),
       import("../data/solaris7-weapons"),
+      import("../data/heavy-metal-gear"),
     ]);
-    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS, ...battletechnology.BATTLETECHNOLOGY_ROWS, ...battletechnology.BATTLETECHNOLOGY_NEW_ROWS, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT, ...EXTENDABLE_TURRET_EQUIPMENT, ...SOLARIS7_VEHICLE_GEAR, ...SOLARIS7_MECH_GEAR, ...DRAGONS_HOBBIES_GEAR, ...CLAN_2830_GEAR, ...DARK_PHOENIX_GEAR, ...VIDEO_GAME_GEAR, ...FROGGIE_GEAR, ...DAMAGE_INC_GEAR, ...GAUSS_BEAR_GEAR, ...ORION_GEAR, ...solaris7Weapons.SOLARIS7_WEAPONS, ...ARCHAEOLOGY_EQUIPMENT]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
+    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS, ...battletechnology.BATTLETECHNOLOGY_ROWS, ...battletechnology.BATTLETECHNOLOGY_NEW_ROWS, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT, ...EXTENDABLE_TURRET_EQUIPMENT, ...SOLARIS7_VEHICLE_GEAR, ...SOLARIS7_MECH_GEAR, ...DRAGONS_HOBBIES_GEAR, ...CLAN_2830_GEAR, ...DARK_PHOENIX_GEAR, ...VIDEO_GAME_GEAR, ...FROGGIE_GEAR, ...DAMAGE_INC_GEAR, ...GAUSS_BEAR_GEAR, ...ORION_GEAR, ...solaris7Weapons.SOLARIS7_WEAPONS, ...heavyMetal.HEAVY_METAL_GEAR, ...ARCHAEOLOGY_EQUIPMENT]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
   })().catch((error: unknown) => {
     loading = undefined; // let a later call try again
     throw error;

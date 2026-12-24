@@ -12,6 +12,7 @@ import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_GEAR, DRAGONS_HOBBIES_ID } from "../..
 import { VIDEO_GAMES, VIDEO_GAME_GEAR, videoGameThread } from "../../data/video-game-weapons";
 import { ORION, ORION_ADDENDUM, ORION_GEAR, ORION_SITE_ID } from "../../data/orion-gear";
 import { FROGGIE, FROGGIE_GEAR, FROGGIE_ID, froggiePage } from "../../data/froggie-gear";
+import { HEAVY_METAL_GEAR, HEAVY_METAL_MAKER } from "../../data/heavy-metal-gear";
 import { DAMAGE_INC, DAMAGE_INC_GEAR, DAMAGE_INC_ID, DAMAGE_INC_PAGE, GAUSS_BEAR, GAUSS_BEAR_GEAR, GAUSS_BEAR_ID, GAUSS_BEAR_PAGE } from "../../data/old-site-gear";
 import { SITE_RULES, siteRules } from "../../data/site-rules";
 import { SITE_SCENARIOS } from "../../data/site-scenarios";
@@ -114,6 +115,7 @@ export const GEAR: readonly Gear[] = [
   ...expand(DAMAGE_INC_GEAR).map((row) => ({ row, maker: DAMAGE_INC, site: DAMAGE_INC_ID, page: DAMAGE_INC_PAGE })),
   ...expand(GAUSS_BEAR_GEAR).map((row) => ({ row, maker: GAUSS_BEAR, site: GAUSS_BEAR_ID, page: GAUSS_BEAR_PAGE })),
   ...expand(ORION_GEAR).map((row) => ({ row, maker: ORION, site: ORION_SITE_ID, page: ORION_ADDENDUM })),
+  ...expand(HEAVY_METAL_GEAR).map((row) => ({ row, maker: HEAVY_METAL_MAKER })),
 ];
 /** Told apart where both tech bases have an item of one name. */
 const techOf = (row: EquipmentRow): string => (GEAR.some((one) => one.row !== row && one.row.name === row.name && one.row.techBase !== row.techBase) ? `, ${row.techBase === "clan" ? "Clan" : "Inner Sphere"}` : "");

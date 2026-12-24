@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "84 inventions from old Heavy Metal files",
+    text: "Heavy Metal Pro and Heavy Metal Vehicle let you add your own weapons, and a design file keeps the full figures of each. We have read them out of the files that went around, and built what we did not have: 84 items, from the LRM 60 and the Clan autocannons to a wire-guided missile, an assault bridge and a siren. They are under Fan gear and in the equipment picker at Fan-made, the wildest six at Unlimited. A design that uses one now opens with it in place. If your file has an invention we do not know, the import tells you its heat, damage and range. The files do not say who made these: if one is yours, tell us and we will credit you.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Froggie's flying tanker",
     text: "The KC-25 Refueling Shuttle is under Fan units: 150 tons, 89 of them fuel, and three lasers to discourage visitors. Froggie wrote it for AeroTech 2, together with a rule for refueling a fighter in flight, which is under Fan rules. It has a record sheet, an Alpha Strike card and a link to its page, which is still online after more than twenty years. You can copy it to BattleSpace too: small craft were missing there, though the book has shuttlecraft fly by the fighter rules. And a WarShip copied from AeroTech 2 to the current rules no longer arrives with one armor point too many: the old book rounds the points to the nearest, the new one down.",
   },

@@ -1,6 +1,7 @@
 // The custom weapons library that went around for Heavy Metal Pro ("Heavy Metal Custom Weapons", revision 2): items the program did not have, which a player loaded into it, and which a saved
 // file then carries as items added by hand. Here is each library item with the tons and slots the library gives it and the item or items of ours it stands for. A designer's own item often has a
 // name of the library's with another weight (a Heavy PPC of 6 tons), so an item counts as the library's only where its weight and slots are the library's too.
+import { HEAVY_METAL_RECORDS } from "../../data/heavy-metal-gear-rows";
 import type { CustomItem } from "./hmv";
 import type { BuilderLocation, Tech } from "./mech";
 
@@ -211,8 +212,16 @@ export interface LibraryMatch {
   ammo: string;
 }
 
-/** What a hand-added item of a file is, if it is the library's: the chassis' own tech base first, then the other. `loc` settles an item that goes by the limb it is in. */
+/** What the file says of an item we do not have, for the note on it: its heat, damage and range, where it has them. */
+export function describeOwn(own: CustomItem): string {
+  const some = (text: string) => text !== "" && text !== "0" && text !== "-";
+  return [some(own.heat) ? `, heat ${own.heat}` : "", some(own.damage) ? `, damage ${own.damage}` : "", own.long > 0 ? `, range ${String(own.long)}` : ""].join("");
+}
+
+/** What a hand-added item of a file is, if it is one of the inventions we have (data/heavy-metal-gear.ts) or the library's: the chassis' own tech base first, then the other. `loc` settles an item that goes by the limb it is in. */
 export function fromLibrary(own: CustomItem, base: Tech, loc?: BuilderLocation): LibraryMatch | undefined {
+  const invented = HEAVY_METAL_RECORDS.get([plain(own.name), String(own.tons), String(own.slots), own.heat, own.damage, String(own.long)].join("|"));
+  if (invented) return { tech: invented[1], cells: Array.from({ length: Math.max(1, own.slots) }, () => invented[0]), names: [invented[0]], ammo: `${invented[0]} Ammo` };
   for (const tech of base === "clan" ? (["clan", "inner-sphere"] as const) : (["inner-sphere", "clan"] as const)) {
     const item = LIBRARY[tech].get(plain(own.name));
     if (!item || item.slots !== own.slots || (!item.anyWeight && Math.abs(item.tons - own.tons) > 0.01)) continue;

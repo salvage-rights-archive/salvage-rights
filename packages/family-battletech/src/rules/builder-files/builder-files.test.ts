@@ -128,10 +128,10 @@ describe("The files of the old 'Mech builders", () => {
   });
 
   it("takes a hand-added item for the library's only at the library's weight", () => {
-    expect(fromLibrary({ name: "Heavy PPC", tons: 6, slots: 4 }, "inner-sphere")).toBeUndefined();
-    expect(fromLibrary({ name: "Heavy PPC", tons: 10, slots: 4 }, "clan")).toMatchObject({ tech: "inner-sphere", names: ["Heavy PPC"] });
-    expect(fromLibrary({ name: "Rotary AC/5", tons: 10, slots: 8 }, "inner-sphere")?.tech).toBe("clan");
-    expect(fromLibrary({ name: "Actuator E S", tons: 1.5, slots: 3 }, "inner-sphere", "LL")?.names).toEqual(["Actuator Enhancement System (Leg)"]);
+    expect(fromLibrary({ name: "Heavy PPC", tons: 6, slots: 4, heat: "15", damage: "15", long: 18 }, "inner-sphere")).toBeUndefined();
+    expect(fromLibrary({ name: "Heavy PPC", tons: 10, slots: 4, heat: "15", damage: "15", long: 18 }, "clan")).toMatchObject({ tech: "inner-sphere", names: ["Heavy PPC"] });
+    expect(fromLibrary({ name: "Rotary AC/5", tons: 10, slots: 8, heat: "1", damage: "15", long: 21 }, "inner-sphere")?.tech).toBe("clan");
+    expect(fromLibrary({ name: "Actuator E S", tons: 1.5, slots: 3, heat: "0", damage: "0", long: 0 }, "inner-sphere", "LL")?.names).toEqual(["Actuator Enhancement System (Leg)"]);
   });
 
   it("has an item of ours, of the same weight and slots, for everything in the library", () => {

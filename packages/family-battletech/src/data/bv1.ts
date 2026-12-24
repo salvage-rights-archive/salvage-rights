@@ -10,6 +10,8 @@
 // prints, and `bv1Entry`/`bv1AmmoEntry` print no figure for an item that edition's book dropped, however high the level that offers it again.
 import { C4_MASTER_ID, C4_SLAVE_ID } from "./dark-phoenix";
 import { CLAN_2830_BV1, COMNET_ID } from "./clan-2830";
+import { SUPPORT_GUN, SUPPORT_GUN_SMALL_BIN } from "./heavy-metal-gear";
+import { HEAVY_METAL_INVENTIONS } from "./heavy-metal-gear-rows";
 import { HEDGEHOG_BV, HEDGEHOG_ID } from "./dragons-hobbies";
 import { SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
@@ -62,9 +64,11 @@ export const TARGET_MOVEMENT = {
 /** The heat movement makes (pp. 20-21): walking 1, running 2, jumping 1 a hex and at least 3. */
 export const MOVEMENT_HEAT = { page: 21, walking: 1, running: 2, jumpPerHex: 1, jumpMinimum: 3 };
 
+/** The Gauss rifles of data/heavy-metal-gear.ts, by stem. */
+const HEAVY_METAL_GAUSS = HEAVY_METAL_INVENTIONS.filter((one) => one.gauss).map((one) => one.id.replace(/-(is|clan)$/, ""));
 /** Ammunition that is not explosive for the Defensive Battle Rating: Gauss rifle ammunition does not explode (p. 137), the rifle itself counts as a ton instead (p. 153). */
-export const INERT_AMMO = { page: 137, stems: ["ammo-gauss-rifle", "ammo-heavy-gauss-rifle", "ammo-light-gauss-rifle", "ammo-gauss-rifle-penetrator", "ammo-ultra-gauss-cannon"] };
-export const GAUSS = { page: 153, stems: ["gauss-rifle", "heavy-gauss-rifle", "light-gauss-rifle", "ultra-gauss-cannon"] };
+export const INERT_AMMO = { page: 137, stems: ["ammo-gauss-rifle", "ammo-heavy-gauss-rifle", "ammo-light-gauss-rifle", "ammo-gauss-rifle-penetrator", "ammo-ultra-gauss-cannon", ...HEAVY_METAL_GAUSS.map((stem) => `ammo-${stem}`)] };
+export const GAUSS = { page: 153, stems: ["gauss-rifle", "heavy-gauss-rifle", "light-gauss-rifle", "ultra-gauss-cannon", ...HEAVY_METAL_GAUSS] };
 /** CASE: the rows that protect a location's explosive ammunition (p. 153). */
 export const CASE_STEMS = ["case"];
 
@@ -72,9 +76,9 @@ export const CASE_STEMS = ["case"];
  * "most heat-intensive manner possible" of p. 153: the page names Ultra and Streak alone. Patterns on the catalog id. */
 export const HEAT_MULTIPLIER = {
   page: 153,
-  ultra: { pattern: /^ultra-(ac|caseless-ac|gauss-cannon)-/, factor: 2 },
-  streak: { pattern: /^streak-(srm|mrm)-/, factor: 0.5 },
-  rotary: { pattern: /^rotary-ac-/, factor: 6, page: 132 },
+  ultra: { pattern: /^(?:hm-)?ultra-(ac|caseless-ac|gauss-cannon)-/, factor: 2 },
+  streak: { pattern: /^(?:hm-)?streak-(srm|mrm)-/, factor: 0.5 },
+  rotary: { pattern: /^(?:hm-)?rotary-ac-/, factor: 6, page: 132 },
 };
 /** Stealth armor (p. 154): 10 more maximum potential heat in the heat efficiency step, and 0.2 more on the Speed Factor. */
 export const STEALTH = { page: 154, heat: 10, speedFactor: 0.2 };
@@ -428,10 +432,13 @@ const SOLARIS7_BV1 = new Map<string, Bv1Entry>([
   ...Object.entries(FROGGIE_BV).map(([id, [bv, ammoBv]]): [string, Bv1Entry] => [id, { bv, ...(ammoBv === undefined ? {} : { ammoBv }), pages: [] }]),
   ...Object.entries(ORION_BV).map(([id, bv]): [string, Bv1Entry] => [id, { bv, pages: [] }]),
   ...Object.entries(VIDEO_GAME_BV).map(([id, bv]): [string, Bv1Entry] => [id, { bv, pages: [] }]),
+  // What players added by hand to the Heavy Metal programs: the files' own figures, which are of the old system.
+  ...HEAVY_METAL_INVENTIONS.map((one): [string, Bv1Entry] => [one.id, { bv: one.bv, ...(one.ammoBv === undefined ? {} : { ammoBv: one.ammoBv }), pages: [] }]),
   // The old site's Custom Weaponry: the same Battle Value under the old system; a ton of ammunition is the weapon's / 8.9 (docs/solaris7-weapons-figures.md).
   ...Object.entries(SOLARIS7_WEAPON_VALUES).map(([id, v]): [string, Bv1Entry] => [id, { bv: v.bv, ammoBv: v.ammoBv1, pages: [] }]),
 ]);
 const SOLARIS7_BV1_AMMO = new Map<string, Bv1AmmoEntry>([
+  ...HEAVY_METAL_INVENTIONS.flatMap((one): [string, Bv1AmmoEntry][] => (one.ammoBv === undefined ? [] : [`ammo-${one.id}`, ...(one.id === SUPPORT_GUN ? [SUPPORT_GUN_SMALL_BIN] : [])].map((id) => [id, { ammoBv: one.ammoBv ?? 0, pages: [] }]))),
   ...Object.entries(DAMAGE_INC_BV).flatMap(([id, { ammoBv1 }]): [string, Bv1AmmoEntry][] => (ammoBv1 === undefined ? [] : [[`ammo-${id}`, { ammoBv: ammoBv1, pages: [] }]])),
   ...Object.entries(FROGGIE_BV).flatMap(([id, [, ammoBv]]): [string, Bv1AmmoEntry][] => (ammoBv === undefined ? [] : [[`ammo-${id}`, { ammoBv, pages: [] }]])),
   ...Object.entries(CLAN_2830_BV1).map(([id, [, ammoBv]]): [string, Bv1AmmoEntry] => [`ammo-${id}`, { ammoBv, pages: [] }]),

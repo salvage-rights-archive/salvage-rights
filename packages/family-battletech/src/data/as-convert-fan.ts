@@ -28,6 +28,7 @@ import { COIL_CITE, PPC_X_CITE } from "./video-game-weapons";
 import { LASER_CANNON_CITE } from "./orion-gear";
 import { DAMAGE_INC_CITE, GAUSS_BEAR_CITE } from "./old-site-gear";
 import { CB_PPC_CITE, COMPACT_LRM_CITE, COMPACT_LRM_SIZES, DEAD_EYE_CITE } from "./froggie-gear";
+import { HEAVY_METAL_AS_ROWS, HEAVY_METAL_AS_ROW_OF, HEAVY_METAL_CITE } from "./heavy-metal-gear";
 import { SOLARIS7_AS_ROWS, SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK } from "./solaris7-weapon-figures";
 
 const SAMPSON = { book: SAMPSON_FIGURES_BOOK, page: 1, checked: "text" as const };
@@ -110,6 +111,8 @@ export const FAN_AS_WEAPON_TABLE: AsWeaponRow[] = [
   fan("energy", "COIL-M", 4, [0.5, 0.5, null, null], true, [], false, post(COIL_CITE.book)),
   fan("energy", "COIL-L", 9, [0.7, 0.7, null, null], true, [], false, post(COIL_CITE.book)),
   fan("energy", "PPC-X", 10, [0.945, 0.945, null, null], false, [], false, post(PPC_X_CITE.book)),
+  // What players added by hand to the Heavy Metal programs (data/heavy-metal-gear.ts).
+  ...HEAVY_METAL_AS_ROWS,
   // The old site's Custom Weaponry: built the same way, scaled from the canon weapon each is most like (docs/solaris7-weapons-figures.md).
   ...SOLARIS7_AS_ROWS.map((r): AsWeaponRow => ({ ...fan(r.section, r.name, r.heat, [r.short, r.medium, r.long, r.extreme], r.tc, [...r.notes], false, post(SOLARIS7_WEAPONS_BOOK)), tech: r.tech })),
 ];
@@ -141,6 +144,12 @@ export const FAN_EQUIPMENT_SPECIALS: FanEquipmentSpecial[] = [
   { codes: ["RCN"], ids: ["advanced-optical-probe-is"], because: "an Advanced Optical Probe", cite: { book: OPTICAL_PROBE_CITE.book, page: 1, checked: "text" } },
   { codes: ["RCN"], ids: ["recon-pod-is"], because: "a Recon Pod", cite: post(RECON_POD_CITE.book) },
   { codes: ["SEAL"], ids: ["vehicle-environmental-sealing-is"], because: "environmental sealing", cite: { book: VEHICLE_SEALING_CITE.book, page: 1, checked: "text" } },
+  // The Heavy Metal designers' electronics (data/heavy-metal-gear.ts), as the book has the official item each works as.
+  { codes: ["BH", "RCN"], ids: ["hm-bloodhound-probe-8-hex-clan", "hm-bloodhound-probe-9-hex-clan"], because: "a Bloodhound Probe", cite: post(HEAVY_METAL_CITE.book) },
+  { codes: ["PRB", "RCN"], ids: ["hm-hawkeye-active-probe-clan"], because: "a Hawkeye Active Probe", cite: post(HEAVY_METAL_CITE.book) },
+  { codes: ["ECM"], ids: ["hm-light-ecm-suite-is"], because: "a Light ECM Suite that works as a Guardian", cite: post(HEAVY_METAL_CITE.book) },
+  { codes: ["PRB", "ECM", "RCN"], ids: ["hm-wolf-watchdog-ecm-clan"], because: "a Wolf Watchdog ECM (ECM suite and probe)", cite: post(HEAVY_METAL_CITE.book) },
+  { codes: ["INARC"], ids: ["hm-inarc-launcher-clan"], because: "an improved Narc launcher", cite: post(HEAVY_METAL_CITE.book) },
   // Pleiades Mechworks. The personal ECM suite works in its own hex only: the book's Light ECM, "ECM with a 2-inch bubble".
   { codes: ["LECM"], ids: ["personal-ecm-suite-is"], because: "a \"Personal\" ECM Suite (ECM in its own hex only)", cite: post(PLEIADES_PERSONAL_ECM) },
   { codes: ["AAF"], ids: ["advanced-ammunition-feed-is"], because: "an Advanced Ammunition Feed", cite: post(PLEIADES_AMMO_FEED) },
@@ -229,6 +238,7 @@ export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string 
   { id: "coil-m-is", tech: "is", name: "COIL-M" },
   { id: "coil-l-is", tech: "is", name: "COIL-L" },
   { id: "ppc-x-is", tech: "is", name: "PPC-X" },
+  ...HEAVY_METAL_AS_ROW_OF,
   ...SOLARIS7_AS_ROW_OF,
 ];
 

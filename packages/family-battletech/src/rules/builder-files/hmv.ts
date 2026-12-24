@@ -11,7 +11,7 @@ import { fromMordelVehicle } from "../vehicle/mordel";
 import type { VehicleMordelImport } from "../vehicle/mordel";
 import { armorLocations, armorTonsFor, assignedArmor, isFractional, levelThreeOf, vehicleTally } from "../vehicle/vehicle";
 import { HMV_ARMORS, HMV_CLAN, HMV_CUSTOM, HMV_ENGINES, HMV_IS, HMV_MIXED, HMV_MIXED_CLAN, HMV_MOTIVES } from "./hmv-codes";
-import { fromLibrary } from "./heavy-metal-library";
+import { describeOwn, fromLibrary } from "./heavy-metal-library";
 import { Bytes, tell } from "./mech";
 import type { Coded, Tech } from "./mech";
 
@@ -23,6 +23,10 @@ export interface CustomItem {
   tons: number;
   /** In a 'Mech. */
   slots: number;
+  /** Heat and damage as the program's text has them, and the long range. */
+  heat: string;
+  damage: string;
+  long: number;
 }
 export interface HmvVehicle {
   chassis: string;
@@ -84,11 +88,12 @@ export function customItems(r: Bytes): CustomItem[] {
     r.skip(4);
     const name = r.text().trim();
     r.text();
-    r.text();
+    const heat = r.text().trim();
     r.skip(6);
-    r.text();
-    r.skip(16);
-    items.push({ name, tons: hundredths(f32(r)), slots: r.u16() });
+    const damage = r.text().trim();
+    r.skip(14);
+    const long = r.u16();
+    items.push({ name, tons: hundredths(f32(r)), slots: r.u16(), heat, damage, long });
     r.skip(12);
     r.text();
     r.skip(2);
@@ -253,7 +258,7 @@ export function fromHmv(file: HmvVehicle, catalog: Catalog, editionId: string, n
     const place = codeOf[w.place ?? "body"];
     if (w.place === undefined) say(`The file puts ${name} in a place we do not know, so it is in the body. Check where it goes.`);
     if (!item) say(`The file holds an item we could not identify, number ${String(w.code)} in ${TOOL}. It is listed as "${name}"; choose the right item in the editor.`);
-    if (custom !== undefined && !library) say(`${custom.name} (${tonsText(custom.tons)}) is an item the designer added to ${TOOL} by hand. Choose the item it stands for in the editor.`);
+    if (custom !== undefined && !library) say(`${custom.name} (${tonsText(custom.tons)}${describeOwn(custom)}) is an item the designer added to ${TOOL} by hand. Choose the item it stands for in the editor.`);
     if (item && custom === undefined && !catalog.match(name, tech, editionId)) say(`The file lists ${name}, which is not one of our items. Choose the nearest item in the editor.`);
     for (let i = 0; i < w.count; i += 1) {
       add(name, tech, place);

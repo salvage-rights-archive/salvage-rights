@@ -2,6 +2,7 @@
 import { DigestStatus, EntryPage } from "@salvage-rights/shared";
 import { Link, useSearchParams } from "react-router";
 import { C4_CITE } from "../../data/dark-phoenix";
+import { HEAVY_METAL_MAKER } from "../../data/heavy-metal-gear";
 import { PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
 import { siteRules } from "../../data/site-rules";
 import { GEAR_PAGE, SOLARIS7_HOME, creatorHref, ruleHref, siteHref } from "./archaeology";
@@ -87,6 +88,13 @@ export default function GearItemPage() {
           </p>
         }
       >
+        <EquipmentBody row={row} />
+      </EntryPage>
+    );
+  }
+  if (maker === HEAVY_METAL_MAKER) {
+    return (
+      <EntryPage back={BACK} title={row.name} by="From players' design files" line={line} source={<p>Its figures are from design files of Heavy Metal Pro and Heavy Metal Vehicle, two unit builders of the 1990s and 2000s. The files do not name who made it.</p>}>
         <EquipmentBody row={row} />
       </EntryPage>
     );

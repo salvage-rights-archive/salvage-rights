@@ -10,6 +10,7 @@ import { DRAGONS_HOBBIES_GEAR } from "../data/dragons-hobbies";
 import { VIDEO_GAME_GEAR } from "../data/video-game-weapons";
 import { ORION_GEAR } from "../data/orion-gear";
 import { FROGGIE_GEAR } from "../data/froggie-gear";
+import { HEAVY_METAL_GEAR } from "../data/heavy-metal-gear";
 import { DAMAGE_INC_GEAR, GAUSS_BEAR_GEAR } from "../data/old-site-gear";
 import { SOLARIS7_WEAPONS } from "../data/solaris7-weapons";
 import { writeFileSync } from "node:fs";
@@ -90,7 +91,7 @@ const ADDED_SINCE = new Set([
   ...DRAGONS_HOBBIES_GEAR.flatMap((group) => group.items.map((item) => item.id)),
   ...VIDEO_GAME_GEAR.flatMap((group) => group.items.map((item) => item.id)),
   ...ORION_GEAR.flatMap((group) => group.items.map((item) => item.id)),
-  ...[...FROGGIE_GEAR, ...DAMAGE_INC_GEAR, ...GAUSS_BEAR_GEAR].flatMap((group) => group.items.map((item) => item.id)),
+  ...[...FROGGIE_GEAR, ...DAMAGE_INC_GEAR, ...GAUSS_BEAR_GEAR, ...HEAVY_METAL_GEAR].flatMap((group) => group.items.map((item) => item.id)),
   // The Enhanced LRT (TO:AUE), held by rules/video-game-weapons.test.ts.
   ...[5, 10, 15, 20].flatMap((n) => [`enhanced-lrt-${String(n)}-is`, `ammo-enhanced-lrt-${String(n)}-is`]),
   // The old Solaris7 site's Custom Weaponry (data/solaris7-weapons.ts), held by rules/solaris7-weapons.test.ts and rules/fan-made-rows.test.ts.

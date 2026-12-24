@@ -5,7 +5,7 @@
 // The first Heavy Metal (1997 to 1999, "V3.92" and "V4.01") wrote the same file with a shorter header, no names in the weapon list and other numbers for ammunition; its files
 // have endings of their own (".__!", "._A!"). Read on 853 of them, each to its last byte; the weapon table its 4.01 update carries has the numbers we use.
 import { HMP_CLAN, HMP_IS, HMP_MIXED, HMP_PARTS } from "./codes";
-import { fromLibrary, plain } from "./heavy-metal-library";
+import { describeOwn, fromLibrary, plain } from "./heavy-metal-library";
 import { customItems } from "./hmv";
 import type { CustomItem } from "./hmv";
 import type { HmpPartTech } from "./codes";
@@ -196,7 +196,7 @@ export function readHmp(data: Uint8Array): BuilderMech {
     const library = fromLibrary(own, base, loc);
     if (library) return { kind: "item", name: ammunition ? library.ammo : (library.cells[at % library.cells.length] ?? own.name), tech: library.tech };
     const name = CUSTOM_NAMES[plain(own.name)] ?? own.name;
-    if (name === own.name && !ammunition) tell(mech, `${own.name} (${own.tons === 1 ? "1 ton" : `${String(own.tons)} tons`}, ${own.slots === 1 ? "1 slot" : `${String(own.slots)} slots`}) is an item the designer added to Heavy Metal Pro by hand. Check which item of ours it stands for in the editor.`);
+    if (name === own.name && !ammunition) tell(mech, `${own.name} (${own.tons === 1 ? "1 ton" : `${String(own.tons)} tons`}, ${own.slots === 1 ? "1 slot" : `${String(own.slots)} slots`}${describeOwn(own)}) is an item the designer added to Heavy Metal Pro by hand. Check which item of ours it stands for in the editor.`);
     return { kind: "item", name: ammunition ? `${name} Ammo` : name, tech: base };
   };
   const jumpJetName = jumpJets === 1 ? "Improved Jump Jet" : "Jump Jet";
