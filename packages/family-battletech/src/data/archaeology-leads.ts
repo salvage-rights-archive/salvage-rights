@@ -112,6 +112,7 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "anet_spheretech", title: "Inner Sphere TRO (users.anet.com/~cplkagan)", url: "http://users.anet.com/~cplkagan/equipment/spheretech/index.html", archive: "https://web.archive.org/web/2/http://users.anet.com/~cplkagan/equipment/spheretech/index.html", credit: "cplkagan", counts: { Units: 16 }, offline: true },
   { id: "snordirregulars", title: "Irregulares de Cranston Snord", url: "http://snordirregulars.blogspot.com/", archive: "https://web.archive.org/web/2/http://snordirregulars.blogspot.com/", credit: "Pompeyo", counts: { Scenarios: 12, Factions: 1 } },
   { id: "irregulars_jp", title: "Irregulars (Japanese BattleTech site)", url: "http://www003.upp.so-net.ne.jp/Irregulars/", archive: "https://web.archive.org/web/2/http://www003.upp.so-net.ne.jp/Irregulars/", credit: "Irregulars", counts: { Units: 13, Equipment: 2, RPG: 1 }, offline: true },
+  { id: "hexening", title: "BATTLETECH: The Hexening, a sector atlas for 3025", url: "https://drive.google.com/file/d/1z-Q-OP-yb-kxpa9-3vQCUPF8ze_vak5j/view", credit: "Mal-3", counts: { Maps: 1 } },
   { id: "iscs", title: "ISCS Map Archive", url: "https://iscs.teamspam.net/", credit: "Inner Sphere Cartography Society archive", counts: { Maps: 23 } },
   { id: "jaredblando", title: "Jared Blando - BattleTech", url: "https://jaredblando.com/battletech", credit: "the site's author", counts: { Rules: 1 } },
   { id: "geo-jrients", title: "Jeff's BattleTech Page", url: "http://geocities.com/jrients/battletech.html", archive: "https://web.archive.org/web/20090809102049/http://geocities.com/jrients/battletech.html", credit: "Jeff", counts: { Scenarios: 1 }, offline: true },
@@ -204,6 +205,6 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "victorypoint", title: "Victory Point Productions", url: "https://victorypointproductions.neocities.org/", credit: "Victory Point Productions", counts: { Rules: 2, Scenarios: 8, Campaigns: 1 } },
   { id: "waypointzero", title: "WaypointZero - BattleTech scenarios", url: "https://waypointzero.co.uk/", credit: "ChrisPOldAdmin", counts: { Scenarios: 2 } },
   { id: "wolfsdragoons", title: "Wolf's Dragoons", url: "https://wolfsdragoons.com/", credit: "Wolf's Dragoons (Alpha Strike 350 group)", counts: { Rules: 1 } },
-  { id: "btbooks_ru", title: "Библиотека Battletech (btbooks.ru) and forum workshop", url: "http://btbooks.ru/", credit: "the forum members", counts: { Units: 36, Rules: 1 } },
+  { id: "btbooks_ru", title: "Библиотека Battletech (btbooks.ru) and forum workshop", url: "http://btbooks.ru/", credit: "the forum members", counts: { Units: 36, Rules: 1 }, builtIn: ["Classic", "Alpha Strike"] },
   { id: "btkurgan", title: "Курганский BattleTech (Kurgan BattleTech)", url: "http://www.btkurgan.narod.ru/", archive: "https://web.archive.org/web/2/http://www.btkurgan.narod.ru/", credit: "the site's author", counts: { Factions: 1 }, offline: true },
 ];

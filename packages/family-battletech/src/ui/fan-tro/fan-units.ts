@@ -2,6 +2,7 @@
 // (what groups it, chassis-groups.ts), its model, its maker, and where it opens.
 import { pleiadesWiring } from "../../data/fan-tro-wiring";
 import type { Wiring } from "../../data/fan-tro-wiring";
+import { BTBOOKS, BTBOOKS_WITHOUT_CARD } from "../../data/btbooks-mechs";
 import { LIVE_INFANTRY } from "../../data/live-infantry";
 import { LIVE_MECHS } from "../../data/live-mechs";
 import { LIVE_TRAILER, LIVE_VEHICLES, LIVE_VEHICLES_PAGE, LIVE_VEHICLES_SITE } from "../../data/live-vehicles";
@@ -402,10 +403,10 @@ const liveMechUnits = (): FanUnit[] =>
       origin: page,
       editor: `${PAGES.mech.editor}?${query}`,
       sheet: `${PAGES.mech.sheet}?${query}`,
-      card: cardHref(id),
+      ...(BTBOOKS_WITHOUT_CARD.has(id) ? {} : { card: cardHref(id) }),
       wiring: [
         { game: "Classic", wired: true },
-        { game: "Alpha Strike", wired: true },
+        { game: "Alpha Strike", wired: !BTBOOKS_WITHOUT_CARD.has(id) },
       ],
       ...(omni === undefined ? {} : { omni }),
     };
@@ -434,9 +435,10 @@ const liveInfantryUnits = (): FanUnit[] =>
 
 /** The vehicles of sites still online (rules/live-vehicles.ts). */
 const liveVehicleUnits = (): FanUnit[] =>
-  LIVE_VEHICLES.map(([id, chassis, model, tons, , page = LIVE_VEHICLES_PAGE]) => {
+  LIVE_VEHICLES.map(([id, chassis, model, tons, , page = LIVE_VEHICLES_PAGE, by]) => {
     const query = `id=${encodeURIComponent(id)}`;
-    const name = `${chassis} ${model}`;
+    const name = `${chassis} ${model}`.trim();
+    const site = by === undefined ? LIVE_VEHICLES_SITE : BTBOOKS;
     return {
       chassis,
       type: "Vehicle",
@@ -444,8 +446,9 @@ const liveVehicleUnits = (): FanUnit[] =>
       id,
       name,
       model: modelOf({ model, name }),
-      maker: LIVE_VEHICLES_SITE.maker,
-      about: siteHref(LIVE_VEHICLES_SITE.id),
+      maker: site.maker,
+      about: siteHref(site.id),
+      ...(by === undefined ? {} : { by }),
       origin: page,
       editor: `${PAGES.vehicle.editor}?${query}`,
       sheet: `${PAGES.vehicle.sheet}?${query}`,

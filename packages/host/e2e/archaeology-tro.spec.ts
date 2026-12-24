@@ -667,6 +667,8 @@ test("Old BattleTech's 'Mechs and the ComStar blog's vehicles: site, lists, shee
     ["militia", `${DEV}/battletech/classic/infantry-sheet?id=comstar-122nd-militia`],
     ["militia-editor", `${DEV}/battletech/classic/infantry-editor?id=comstar-122nd-militia`],
     ["minimod", `${FAN}/scenarios/scenario?id=minimod-outreach`],
+    ["polar-fox", `${DEV}/battletech/classic/sheet?id=btbooks-plx-01`],
+    ["epicyon", `${DEV}/battletech/classic/sheet?id=btbooks-epicyon-b`],
     ["schuetzenpanzer", `${DEV}/battletech/classic/vehicle-sheet?id=comstar-sd-kfz-12a`],
     ["war-of-3039", `${FAN}/scenarios/scenario?id=war-of-3039`],
   ] as const) {

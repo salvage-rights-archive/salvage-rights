@@ -14,6 +14,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "A Russian workshop opens its hangar: 51 'Mechs from btbooks.ru",
+    text: "The forum of the Russian BattleTech library has a hangar for its members' own designs, and it is still busy: some are from this month. 51 of its 'Mechs and four vehicles are now under Fan units, with their designers' names and links to their threads. Among them are the Leshy, the Kshatriya from sunny Regulus, the Ramjet with its big gun in the middle, a quad called the Polar Fox with seven pulse lasers in a turret, and the Clan OmniMech Epicyon. Under Recovered sites is also a link to The Hexening, a sector atlas of the Inner Sphere in 3025.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "A Crab from Canopus, the 122nd Militia, and secrets on Outreach",
     text: "More finds from sites that are still online. The BattleTech Pride Anthology's Crab CRB-57 Canopus Special, with twin plasma cannons and a Void Signature System, and the ComStar blog's 122nd Militia, a tracked platoon in ballistic plate, are now under Fan units, with the blog's SD-KFZ 12 Schützenpanzerwagen, a 50-ton troop carrier in three versions. Under Fan scenarios, CBT Italia's MiniMod sends four forces into Harlech, each with orders the others do not know, and the ComStar blog's War of 3039 has six missions for two teams. Under Fan fiction are links to the six books of the Kapteyn Universe, where the Fourth Succession War went another way.",
   },

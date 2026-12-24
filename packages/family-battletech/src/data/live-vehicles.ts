@@ -1,4 +1,4 @@
-// The vehicles that the ComStar blog gives only as printed sheets. Light index only; what each is made of is in the Dig Digests (rules/live-vehicles.ts).
+// The vehicles that the ComStar blog gives only as printed sheets, and those of the btbooks.ru workshop (data/btbooks-mechs.ts), which gives them as text. Light index only; what each is made of is in the Dig Digests (rules/live-vehicles.ts).
 // The site is still online, so each links to its page. The blog's rules for them are linked in data/site-rules.ts. Its Heavy Tracked APC (MG) is an official design: not here.
 export const LIVE_VEHICLES_DIGEST = "site/live-vehicles";
 export const LIVE_VEHICLES_SITE = { id: "comstar_home_blog", maker: "ComStar blog" } as const;
@@ -11,8 +11,10 @@ const SPW = "Schützenpanzerwagen";
 const SPW_PAGE = "https://comstar.home.blog/2023/03/01/airbase-assault/";
 const SPW_VARIANT = "The blog describes this variant in a sentence and prints no sheet for it.";
 
-/** [id, chassis, model, tons, what a player should know of our build, its page where that is not LIVE_VEHICLES_PAGE] */
-export type LiveVehicleRow = readonly [id: string, chassis: string, model: string, tons: number, remark?: string, page?: string];
+const thread = (id: number): string => `http://forums.btbooks.ru/viewtopic.php?t=${String(id)}`;
+
+/** [id, chassis, model, tons, what a player should know of our build, its page where that is not LIVE_VEHICLES_PAGE, its designer: of the btbooks.ru workshop then] */
+export type LiveVehicleRow = readonly [id: string, chassis: string, model: string, tons: number, remark?: string, page?: string, by?: string];
 export const LIVE_VEHICLES: readonly LiveVehicleRow[] = [
   ["comstar-mic-hover-mg", "Mechanized Infantry Carrier (Hover)", "Machine Gun", 5],
   ["comstar-mic-hover-spl", "Mechanized Infantry Carrier (Hover)", "Small Pulse Laser", 5],
@@ -36,4 +38,8 @@ export const LIVE_VEHICLES: readonly LiveVehicleRow[] = [
   ["comstar-sd-kfz-12a", SPW, "SD-KFZ 12A", 50, "Its printed sheet has the machine gun in front. The page puts it in the turret, and so do we.", SPW_PAGE],
   ["comstar-sd-kfz-12c", SPW, "SD-KFZ 12C (Command)", 50, SPW_VARIANT, SPW_PAGE],
   ["comstar-sd-kfz-12amp", SPW, "SD-KFZ 12AMP (Amphibious)", 50, SPW_VARIANT, SPW_PAGE],
+  ["btbooks-owt-01", "One Way Ticket", "OWT-01", 20, "Its page names no year, so ours is a guess, and does not say where its rockets are; they are in front here.", thread(7439), "Strange_novice"],
+  ["btbooks-swm-01", "Swarm Master", "SWM-01", 20, "Its page names no year, so ours is a guess, and does not say where its rockets are; they are in front here. It prints a Battle Value of 522, five more than we count.", thread(7439), "Strange_novice"],
+  ["btbooks-chlc", "Chemical Laser Carrier", "Large", 60, "Its page gives it no variant name. Other designs are called Chemical Laser Carrier too, so we named it for its six large lasers.", thread(8429), "Маленький Скорпион (Little Scorpion)"],
+  ["btbooks-oni-girl", "Oni Girl", "", 100, "Its page names no year, so ours is the first its gear allows. It prints a Battle Value of 2,329, which counts its jump jets; no table gives them one, so we count 2,068.", thread(8357), "Strange_novice"],
 ];

@@ -1,5 +1,6 @@
 // Every text-only 'Mech of a site still online is built here as the app builds it, and held to its tonnage and to the Battle Value its page prints.
 import { beforeAll, describe, expect, it } from "vitest";
+import { BTBOOKS_WITHOUT_CARD } from "../data/btbooks-mechs";
 import { LIVE_MECHS, LIVE_MECHS_DIGEST } from "../data/live-mechs";
 import { ARCHAEOLOGY_LEADS } from "../data/archaeology-leads";
 import { convertClassicMech } from "./as-convert-all";
@@ -22,6 +23,14 @@ const PRINTED: Readonly<Record<string, number>> = { "froggie-hbk-6g": 1283, "fro
   "mfuk-wotan-a": 2603, "mfuk-wotan-b": 1996, "mfuk-wotan-c": 2706, "oldbt-shd-2l": 936, "oldbt-mad-cat-ghost": 2351,
   // MechForce UK prints the C3 computer apart: 1,526 and 259, 2,012 and 293, 1,744 and 274, 1,661 and 339.
   "mfuk-full-metal-jacket-mk-iii": 1785, "mfuk-ironclad-mk-ii": 2305, "mfuk-katyusha-1b": 2018, "mfuk-rifleman-ii-a": 2000,
+  // The workshop of btbooks.ru prints 1,606 and 1,272 for the Epicyon A and D; their rows say so.
+  "btbooks-hor-2r": 1140, "btbooks-hor-2a2": 1195, "btbooks-zeu-6a2": 1289, "btbooks-zeu-6r": 1319, "btbooks-zeu-7s2": 1378, "btbooks-zeu-7y2": 1564, "btbooks-zeu-8s2": 1648,
+  "btbooks-taskmaster-tsemp": 2016, "btbooks-tsm-5x": 1483, "btbooks-tsk-a1": 1619, "btbooks-tsk-a2": 1254, "btbooks-tsk-a1s": 1810, "btbooks-arc-2rg": 1432, "btbooks-lhy-1x": 1210,
+  "btbooks-lhy-2x": 1473, "btbooks-hls-01": 1405, "btbooks-hls-02": 1332, "btbooks-hls-01a": 1401, "btbooks-hls-02j": 1518, "btbooks-lgb-01t": 2183, "btbooks-lgb-02t": 2349, "btbooks-scr-01": 2688,
+  "btbooks-scr-02": 2800, "btbooks-scr-03": 2205, "btbooks-scr-04": 2251, "btbooks-scr2-01": 2539, "btbooks-scr2-02a": 2399, "btbooks-scr2-02e": 2467, "btbooks-scr2-04r": 2552,
+  "btbooks-swd-01m": 986, "btbooks-bbb-01": 1062, "btbooks-bbb-02": 867, "btbooks-bbb-03": 1253, "btbooks-bbb-x": 1012, "btbooks-plx-01": 2713, "btbooks-ifq-01": 2382, "btbooks-ksh-t01": 1698, "btbooks-ksh-t02": 1979, "btbooks-ksh-t03": 1783, "btbooks-ksh-t04": 1589, "btbooks-slm-01": 2435,
+  "btbooks-rmj-1t": 1155, "btbooks-rmj-2t": 1449, "btbooks-rmj-3t": 1154, "btbooks-rmj-4t": 1262, "btbooks-epicyon-prime": 1678, "btbooks-epicyon-a": 1604, "btbooks-epicyon-b": 1510,
+  "btbooks-epicyon-c": 1278, "btbooks-epicyon-d": 1270,
 };
 
 let catalog: Catalog;
@@ -45,8 +54,8 @@ describe("the text-only 'Mechs of sites still online", () => {
       const conversion = convertClassicMech(record, catalog);
       expect([id, weights(record, catalog.factsOf).total]).toEqual([id, tons - unused]);
       expect([id, runChecks(record, catalog).filter((finding) => finding.level === "error").map((finding) => finding.message)]).toEqual([id, []]);
-      expect([id, conversion.findings.filter((finding) => BLOCKS.includes(finding.code)).map((finding) => finding.message)]).toEqual([id, []]);
-      expect(conversion.unit.card.pv ?? 0).toBeGreaterThan(0);
+      expect([id, conversion.findings.some((finding) => BLOCKS.includes(finding.code))]).toEqual([id, BTBOOKS_WITHOUT_CARD.has(id)]);
+      expect([id, (conversion.unit.card.pv ?? 0) > 0]).toEqual([id, !BTBOOKS_WITHOUT_CARD.has(id)]);
       if (PRINTED[id] !== undefined) expect([id, battleValueOf(record, catalog).total]).toEqual([id, PRINTED[id]]);
       expect(record.notes["overview"]).toContain(page);
     }
@@ -65,6 +74,7 @@ describe("the text-only 'Mechs of sites still online", () => {
       ["mfuk-timber-wolf", 2],
       ["oldbt-steam-hammer", 5],
       ["oldbt-mad-cat", 3],
+      ["btbooks-epicyon", 6],
     ]);
     for (const [omni, ids] of omnis) {
       const whole = await fanOmniMechOf(omni, catalog, readDigest);

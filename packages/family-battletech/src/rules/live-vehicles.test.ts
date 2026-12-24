@@ -36,6 +36,11 @@ const BV: Readonly<Record<string, number>> = {
   "comstar-sd-kfz-12a": 635,
   "comstar-sd-kfz-12c": 635,
   "comstar-sd-kfz-12amp": 688,
+  // The page of the Swarm Master says 522. The Oni Girl's says 2,329, with the jump in its speed factor.
+  "btbooks-owt-01": 508,
+  "btbooks-swm-01": 517,
+  "btbooks-chlc": 840,
+  "btbooks-oni-girl": 2068,
 };
 
 let catalog: Catalog;
@@ -47,8 +52,8 @@ describe("the vehicles of sites still online", () => {
   it("have a build each and a name each", async () => {
     const { vehicles } = await readDigest<LiveVehiclesDigest>(LIVE_VEHICLES_DIGEST);
     expect(Object.keys(vehicles)).toEqual(LIVE_VEHICLES.map((row) => row[0]));
-    expect(LIVE_VEHICLES.length).toBe(22);
-    expect(new Set(LIVE_VEHICLES.map(([, chassis, model]) => `${chassis} ${model}`)).size).toBe(22);
+    expect(LIVE_VEHICLES.length).toBe(26);
+    expect(new Set(LIVE_VEHICLES.map(([, chassis, model]) => `${chassis} ${model}`)).size).toBe(26);
   });
 
   it("weigh what they should, break no rule, have a card, name their page and come to their Battle Value", async () => {
