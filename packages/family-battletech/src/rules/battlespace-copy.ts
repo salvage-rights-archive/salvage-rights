@@ -45,6 +45,10 @@ export function bsArcIn(
   if (kind === "fighter" || kind === "small-craft") {
     if (arc === "LW" || arc === "LS") return mount.aft === true ? "Aft" : "LW";
     if (arc === "RW" || arc === "RS") return mount.aft === true ? "Aft" : "RW";
+    // A spheroid small craft's front sides are its wings and its aft sides its aft, as the table has a fighter's aft wings.
+    if (arc === "FL") return "LW";
+    if (arc === "FR") return "RW";
+    if (arc === "AL" || arc === "AR") return "Aft";
   } else if (kind === "dropship") {
     if (arc === "LW" || arc === "LS" || arc === "FL")
       return mount.aft === true ? "AL" : "FL";
@@ -73,8 +77,11 @@ export function atArcOut(
     case "Aft":
       return has("AF") ? { arc: "AF" } : undefined;
     case "LW":
-    case "RW":
-      return has(bsArc) ? { arc: bsArc } : undefined;
+    case "RW": {
+      // A spheroid has front sides where a winged craft has wings.
+      const arc = first(bsArc, bsArc === "LW" ? "FL" : "FR");
+      return arc === undefined ? undefined : { arc };
+    }
     case "FL":
     case "FR": {
       if (has(bsArc)) return { arc: bsArc };

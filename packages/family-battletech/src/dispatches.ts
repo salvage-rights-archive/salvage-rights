@@ -9,7 +9,7 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
     date: "2026-12-24",
     kind: "added",
     title: "Froggie's flying tanker",
-    text: "The KC-25 Refueling Shuttle is under Fan units: 150 tons, 89 of them fuel, and three lasers to discourage visitors. Froggie wrote it for AeroTech 2, together with a rule for refueling a fighter in flight, which is under Fan rules. It has a record sheet, an Alpha Strike card and a link to its page, which is still online after more than twenty years. You can copy it to BattleSpace too: small craft were missing there, though the book has shuttlecraft fly by the fighter rules.",
+    text: "The KC-25 Refueling Shuttle is under Fan units: 150 tons, 89 of them fuel, and three lasers to discourage visitors. Froggie wrote it for AeroTech 2, together with a rule for refueling a fighter in flight, which is under Fan rules. It has a record sheet, an Alpha Strike card and a link to its page, which is still online after more than twenty years. You can copy it to BattleSpace too: small craft were missing there, though the book has shuttlecraft fly by the fighter rules. And a WarShip copied from AeroTech 2 to the current rules no longer arrives with one armor point too many: the old book rounds the points to the nearest, the new one down.",
   },
   {
     date: "2026-12-24",

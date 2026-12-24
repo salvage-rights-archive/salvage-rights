@@ -7,6 +7,7 @@ import { capitalHeat, capitalTally, craftArmor, craftHeat, craftMaxThrust, craft
 import { aeroBattleValue } from "./aero-bv";
 import { checkAero } from "./aero-checks";
 import { aeroCopyTargets, copyAeroToEdition } from "./aero-copy";
+import { aeroReadyMadeList, aeroReadyMadeOf } from "./aero-ready-made";
 import { convertAero } from "./as-convert-aero";
 import { loadCatalog } from "./catalog";
 import { fanAeroOf, isFanAero } from "./fan-aero";
@@ -56,6 +57,32 @@ describe("the WarShips of sites still online", () => {
       expect([id, findings.filter((f) => ["no-table-row", "no-ammunition-row", "unknown-mount", "pv-needs-card", "damage-blocked"].includes(f.code)).map((f) => f.message)]).toEqual([id, []]);
       expect(unit.card.pv, id).toBeGreaterThan(0);
     }
+  });
+});
+
+describe("the WarShips of sites still online, copied to the current rules", () => {
+  it("lose the one armor point that is rounded down there, off the nose or the aft, and break no rule", async () => {
+    // 264 tons at 0.4 points are 105.6 and 354 tons are 141.6: AeroTech 2 rounds up to 106 and 142, Strategic Operations: Advanced Aerospace Rules p. 140 down to 105 and 141.
+    const expected: Readonly<Record<string, readonly [place: string, points: number]>> = { "btbooks-gato": ["NO", 22], "btbooks-naga-dystopia": ["AF", 27], "btbooks-naga-dystopia-2": ["AF", 27] };
+    for (const { id, armor } of LIVE_SHIPS) {
+      const ship = await fanAeroOf(id, noDigest);
+      const [place, points] = expected[id] ?? ["", 0];
+      if (ship === undefined) throw new Error(id);
+      const { record, lacks } = copyAeroToEdition(ship, DEFAULT_AERO_EDITION, catalog);
+      expect([id, record.armor.points]).toEqual([id, { ...armor.points, [place]: points }]);
+      expect([id, record.armor.tons, record.rulesLevel, lacks.filter((one) => one.what === "One armor point").length]).toEqual([id, armor.tons, "advanced", 1]);
+      expect([id, checkAero(record, catalog).filter((f) => f.level !== "note").map((f) => f.message)]).toEqual([id, []]);
+      // The unit itself and a copy to a book that rounds the same way keep every point.
+      expect(ship.armor.points).toEqual(armor.points);
+      expect(copyAeroToEdition(ship, "aerotech2-revised", catalog).record.armor.points).toEqual(armor.points);
+    }
+  });
+
+  it("leave no AeroTech 2 design of the books one point over by rounding alone", () => {
+    const over = (record: Parameters<typeof checkAero>[0]) => checkAero(record, catalog).some((f) => f.level === "error" && / 1 too many\.$/.test(f.message));
+    const designs = aeroReadyMadeList("aerotech2").map((row) => aeroReadyMadeOf(row.id, catalog));
+    expect(designs.length).toBeGreaterThan(50);
+    expect(designs.filter((one) => !over(one) && over(copyAeroToEdition(one, DEFAULT_AERO_EDITION, catalog).record)).map((one) => `${one.name.chassis} ${one.name.model}`)).toEqual([]);
   });
 });
 

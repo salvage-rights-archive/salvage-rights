@@ -154,6 +154,19 @@ describe("copy into and out of BattleSpace", () => {
     expect(aeroCopyTargets("battlespace", "dropship").map((t) => t.id)).toEqual(expect.arrayContaining(["aerotech2", "aerotech2-revised", "tw-tm-so"]));
   });
 
+  it("gives a spheroid small craft a fighter's arcs, and brings its weapons back to its front sides and its aft", async () => {
+    const catalog = await loadCatalog();
+    const laser = (id: string, arc: string) => ({ id, equipmentId: "medium-laser-is", name: "Medium Laser", arc });
+    const source = {
+      ...newAeroRecord({ id: "ball", chassis: "Testball", unitType: "small-craft", shape: "spheroid", tons: 200, safeThrust: 4 }, "aerotech2"),
+      mounts: [laser("a", "NO"), laser("b", "FL"), laser("c", "FR"), laser("d", "AL"), laser("e", "AR")],
+    };
+    const { record } = copyAeroToEdition(source, "battlespace", catalog);
+    expect(record.bs?.weapons.map((line) => [line.arc, line.mounts]).sort()).toEqual([["Aft", 2], ["LW", 1], ["Nose", 1], ["RW", 1]]);
+    const back = copyAeroToEdition(record, "tw-tm-so", catalog).record;
+    expect(back.mounts.map((mount) => mount.arc).sort()).toEqual(["AF", "AF", "FL", "FR", "NO"]);
+  });
+
   it("names every weapon class, armor value and ship figure a copy out of BattleSpace leaves behind, and drops the section and the OFFICIAL mark", async () => {
     const catalog = await loadCatalog();
     const fury = bsRecordOf(design("Fury"));

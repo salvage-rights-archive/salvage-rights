@@ -3,7 +3,7 @@
 // check says so); what cannot stay (the Omni structure, the year or level a book does not use) is said here. A copy is never a new design: the OFFICIAL mark does not follow it.
 import { AERO_EDITIONS, DEFAULT_AERO_EDITION, aeroTechBases, FIGHTER_FIGURES, SMALL_AEROSPACE_COCKPIT, aeroEditionName, aeroTypesFor, fighterArmorTypes, figureOf, kindFigureOf } from "../data/aero";
 import { AERO_WEAPON_EDITIONS, aeroWeaponOffered } from "../data/aero-weapons";
-import { fighterHeat, fighterKind, locationsOf } from "./aero";
+import { aeroLocationName, capitalArmor, capitalKind, craftArmor, fighterArmor, fighterHeat, fighterKind, locationsOf } from "./aero";
 import type { AeroMount, AeroRecord } from "./aero";
 import { fighterAllowed } from "./aero-omni";
 import { bsFromAero, bsLacksIn, bsLacksOut, bsOutOf } from "./battlespace-copy";
@@ -88,6 +88,23 @@ export function sidesUnder(record: AeroRecord, target: string): Pick<AeroRecord,
   return { armor: { ...record.armor, points: Object.fromEntries(Object.entries(record.armor.points).map(([place, n]) => [armorPlace(place), n])) }, mounts: record.mounts.map(moved) };
 }
 
+/** The armor points set beyond what the unit's edition gives; null where the edition gives no figure. */
+const armorOver = (record: AeroRecord): number | null =>
+  (fighterKind(record) !== undefined ? fighterArmor(record) : capitalKind(record) !== undefined ? capitalArmor(record) : craftArmor(record))?.over ?? null;
+
+/** The AeroTech 2 books round a weight of armor to the nearest point (Revised p. 63), the current rules down (TechManual p. 191, Strategic Operations: Advanced Aerospace Rules p. 140), so the same
+ * tons can give a copy one point less. It comes off the nose or the aft, whichever has more (the aft if equal), so a pair of sides stays a pair. A unit that had too many points before is left as it is. */
+function fitArmorRounding(record: AeroRecord, copy: AeroRecord): Lack | undefined {
+  const before = armorOver(record);
+  if (before === null || before > 0 || armorOver(copy) !== 1) return undefined;
+  const points = copy.armor.points;
+  const place = (points["NO"] ?? 0) > (points["AF"] ?? 0) ? "NO" : "AF";
+  const held = points[place] ?? 0;
+  if (held < 1) return undefined;
+  points[place] = held - 1;
+  return { what: "One armor point", why: `${aeroEditionName(copy.editionId)} rounds the points of ${String(copy.armor.tons)} tons of armor to one less; the copy has it off the ${aeroLocationName(place)}.` };
+}
+
 /** The copy of a saved unit under another edition (the plain unit, or the configuration an editor shows): a new id and name, the OFFICIAL mark and the Omni link off, the rules level where the target has one. */
 export function copyAeroToEdition(record: AeroRecord, target: string, catalog: Catalog): AeroCopy {
   const lacks = aeroLacks(record, target, catalog);
@@ -106,9 +123,11 @@ export function copyAeroToEdition(record: AeroRecord, target: string, catalog: C
     delete copy.bs;
     copy.armor = { type: "standard", tons: 0, points: {} };
   } else if (record.bs === undefined) Object.assign(copy, sidesUnder(copy, target));
+  const rounded = copy.bs === undefined && record.bs === undefined ? fitArmorRounding(record, copy) : undefined;
+  if (rounded !== undefined) lacks.push(rounded);
   unclaim(copy);
   // Rules levels belong to the current edition only (AeroRecord.rulesLevel): the other editions have none.
-  if (target === DEFAULT_AERO_EDITION) copy.rulesLevel = copy.rulesLevel ?? "standard";
+  if (target === DEFAULT_AERO_EDITION) copy.rulesLevel = copy.rulesLevel ?? aeroTypesFor(target).find((row) => row.type === copy.unitType)?.level ?? "standard";
   else delete copy.rulesLevel;
   return { record: copy, lacks };
 }
