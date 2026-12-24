@@ -12,10 +12,11 @@ export interface LiveMechSite {
 const OPEN_TRO: LiveMechSite = { id: "aanhet", maker: "Denebola's Warriors and Open-TRO" };
 const FROGGIE: LiveMechSite = { id: "ajfroggie", maker: "Froggie's BattleTech Page" };
 const INTO_THE_FUTURE: LiveMechSite = { id: "battletechfuture", maker: "Battletech Into The Future", edition: "total-warfare" };
-export const LIVE_MECH_SITES: readonly LiveMechSite[] = [OPEN_TRO, FROGGIE, INTO_THE_FUTURE];
+const COMSTAR_BLOG: LiveMechSite = { id: "comstar_home_blog", maker: "ComStar blog", edition: "total-warfare" };
+export const LIVE_MECH_SITES: readonly LiveMechSite[] = [OPEN_TRO, FROGGIE, INTO_THE_FUTURE, COMSTAR_BLOG];
 
-/** [id, chassis, model, tons, site, its page, designer where the page names one, what a player should know of our build] */
-export type LiveMechRow = readonly [id: string, chassis: string, model: string, tons: number, site: LiveMechSite, page: string, by?: string, remark?: string];
+/** [id, chassis, model, tons, site, its page, designer where the page names one, what a player should know of our build, tons its page leaves unused] */
+export type LiveMechRow = readonly [id: string, chassis: string, model: string, tons: number, site: LiveMechSite, page: string, by?: string, remark?: string, unused?: number];
 export const LIVE_MECHS: readonly LiveMechRow[] = [
   ["opentro-bl-9-knt2", "Black Knight", "BL-9-KNT2", 75, OPEN_TRO, "http://games.aanhet.net/bt/mc_bknight.html", undefined, "Its page calls it BL-9-KNT. An official design has that name, so ours has the next number. We gave it the triple-strength myomer of its text and the endo steel of its heading."],
   ["opentro-cda-3t", "Cicada", "CDA-3T", 40, OPEN_TRO, "http://games.aanhet.net/bt/mc_cicade.html"],
@@ -33,4 +34,6 @@ export const LIVE_MECHS: readonly LiveMechRow[] = [
   ["froggie-vtr-10l2", "Victor", "VTR-10L2", 80, FROGGIE, "http://www.ajfroggie.com/battletech/rgm/vtr-10l.htm", "Remora", "Its page calls it VTR-10L. An official design has that name, so ours has the next number. Its page prints a Battle Value of 1,893, and we count 1,879."],
   ["froggie-thunderbolt-iic-3", "Thunderbolt IIC", "3", 65, FROGGIE, "http://www.ajfroggie.com/battletech/rgm/tbolt-iic.htm", "Karl Thurgood", "Its page gives it no number. Official designs have the first two, so ours is the third."],
   ["future-caz-1l", "Cazador", "CAZ-1L", 50, INTO_THE_FUTURE, "https://battletechfuture.com/battletech-homebrew-rules/caz-series-cazador-is/", "Professor Heyteen", "It is not the Clans' 35-ton Cazador. We chose the place of its heat sinks and jump jets."],
+  ["comstar-rnk-1d", "Ragnarok", "RNK-1D", 50, COMSTAR_BLOG, "https://comstar.home.blog/2023/12/16/bad-moon-mercenaries-it-all-costs-c-bills/", undefined, "A prototype for the blog's Bad Moon campaign. Its sheet leaves 2 tons unused.", 2],
+  ["comstar-tnt-1a", "Tantrum", "TNT-1A", 50, COMSTAR_BLOG, "https://comstar.home.blog/2023/12/16/bad-moon-mercenaries-it-all-costs-c-bills/", undefined, "A prototype for the blog's Bad Moon campaign. Its sheet leaves half a ton unused.", 0.5],
 ];

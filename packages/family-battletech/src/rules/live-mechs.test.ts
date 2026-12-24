@@ -14,7 +14,7 @@ import { readDigest } from "./testdata/read-digest";
 
 const BLOCKS = ["no-table-row", "no-ammunition-row", "unknown-mount", "jump-equipment", "pv-needs-card", "damage-blocked"];
 /** The pages that print one. The Victor's says 1,893; its row says so to the player. */
-const PRINTED: Readonly<Record<string, number>> = { "froggie-hbk-6g": 1283, "froggie-vtr-10l2": 1879, "froggie-thunderbolt-iic-3": 1920, "future-caz-1l": 1215 };
+const PRINTED: Readonly<Record<string, number>> = { "froggie-hbk-6g": 1283, "froggie-vtr-10l2": 1879, "froggie-thunderbolt-iic-3": 1920, "future-caz-1l": 1215, "comstar-rnk-1d": 2423, "comstar-tnt-1a": 1656 };
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -30,12 +30,12 @@ describe("the text-only 'Mechs of sites still online", () => {
   });
 
   it("gives 'Mechs that weigh what they should, break no rule, have a complete card and name their page", async () => {
-    for (const [id, , , tons, , page] of LIVE_MECHS) {
+    for (const [id, , , tons, , page, , , unused = 0] of LIVE_MECHS) {
       expect(isFanMech(id)).toBe(true);
       const record = await fanMechOf(id, catalog, readDigest);
       if (record === undefined) throw new Error(id);
       const conversion = convertClassicMech(record, catalog);
-      expect([id, weights(record, catalog.factsOf).total]).toEqual([id, tons]);
+      expect([id, weights(record, catalog.factsOf).total]).toEqual([id, tons - unused]);
       expect([id, runChecks(record, catalog).filter((finding) => finding.level === "error").map((finding) => finding.message)]).toEqual([id, []]);
       expect([id, conversion.findings.filter((finding) => BLOCKS.includes(finding.code)).map((finding) => finding.message)]).toEqual([id, []]);
       expect(conversion.unit.card.pv ?? 0).toBeGreaterThan(0);

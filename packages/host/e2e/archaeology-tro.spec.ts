@@ -626,3 +626,25 @@ test("BCG3025 and the Memorial's rules: the site, a 'Mech, a vehicle and the rul
     }
   }
 });
+
+test("Mechworld and the ComStar prototypes: site, rules, campaigns and sheets are clean at 320 px and on a laptop", async ({ page }, info) => {
+  test.setTimeout(240_000);
+  for (const [name, path] of [
+    ["mechworld", `${FAN}/archaeology/site?id=mechworld`],
+    ["mechworld-rules", `${FAN}/rules/rule?id=mechworld`],
+    ["hesperus", `${FAN}/scenarios/scenario?id=mechworld-hesperus`],
+    ["bithinia", `${FAN}/scenarios/scenario?id=mechworld-bithinia`],
+    ["ragnarok", `${DEV}/battletech/classic/sheet?id=comstar-rnk-1d`],
+    ["tantrum", `${DEV}/battletech/classic/sheet?id=comstar-tnt-1a`],
+  ] as const) {
+    for (const width of [320, 1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(path);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      await expect(page.getByText("Loading.")).toHaveCount(0);
+      expect((await new AxeBuilder({ page }).analyze()).violations, name).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
+      await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
+    }
+  }
+});

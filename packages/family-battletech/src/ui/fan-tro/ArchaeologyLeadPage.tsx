@@ -152,7 +152,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
           ) : (
             <>
               <p>
-                {`The site still gives these away as files of old 'Mech builders, so we link them and keep no copy. We tried all ${String(lead.packs.files)} files and each one opens; ${String(lead.packs.gaps)} have an item the app does not know, and the import says which.${lead.packs.note === undefined ? "" : ` ${lead.packs.note}`}`}
+                {`The site still gives these away as files of old 'Mech builders, so we link them and keep no copy. We tried all ${String(lead.packs.files)} files and each one opens${lead.packs.gaps === 0 ? ", with nothing missing" : `; ${String(lead.packs.gaps)} have an item the app does not know, and the import says which`}.${lead.packs.note === undefined ? "" : ` ${lead.packs.note}`}`}
               </p>
               <ol>
                 <li>Download a pack below. It is a .zip of one or more designs.</li>

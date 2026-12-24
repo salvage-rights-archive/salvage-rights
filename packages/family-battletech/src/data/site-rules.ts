@@ -8,6 +8,7 @@ import type { HexapodRule } from "./hexapod";
 import { DAMAGE_INC_RULES, GAUSS_BEAR_RULES } from "./old-site-gear";
 import { ORION_RULES } from "./orion-gear";
 import { OUTWORLDS_WASTES_RULES } from "./outworlds-wastes";
+import { MECHWORLD_RULES } from "./mechworld";
 import { SINGAPORE_BLOG_RULES } from "./singapore-blog";
 import { TALES_PERIPHERY_RULES } from "./tales-periphery";
 
@@ -37,6 +38,7 @@ export const SITE_RULES: readonly SiteRules[] = [
   TALES_PERIPHERY_RULES,
   CAMPANHA_HISTORIAS_RULES,
   SINGAPORE_BLOG_RULES,
+  MECHWORLD_RULES,
   ORION_RULES,
   FROGGIE_RULES,
   DAMAGE_INC_RULES,

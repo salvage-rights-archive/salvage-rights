@@ -35,6 +35,8 @@ export async function liveMechOf(id: string, catalog: Catalog, read: DigestReade
   delete record.source;
   unmarkOfficial(record);
   record.rulesLevel = "fan-made";
+  const unused = row[8];
+  if (unused !== undefined) record.asDesigned = { unusedTons: unused };
   record.notes = { ...record.notes, overview: notesOf(row) };
   return record;
 }

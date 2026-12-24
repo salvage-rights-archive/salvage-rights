@@ -7,6 +7,24 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
+    kind: "patched",
+    title: "Record sheets count the Supercharger",
+    text: "A 'Mech's sheet put MASC's top speed in brackets after its Running MP, but left a Supercharger out. It now shows what the Supercharger gives, alone or together with MASC. The Battle Value was right all along.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
+    title: "Ragnarok and Tantrum, two prototypes of the ComStar blog",
+    text: "The ComStar blog's Bad Moon campaign has two 50-ton prototypes, printed only as record sheets. Both are now under Fan units: the Ragnarok RNK-1D, with a hatchet and six pulse lasers in one arm, and the four-legged Tantrum TNT-1A, which charges with spikes at 18 hexes a turn.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
+    title: "Work for your support vehicles, from the German league Mechworld",
+    text: "Mechworld was a German online league in 2005 and 2006, and its site is still up. Under Fan rules you now find what its MASH trucks, coolant trucks, bridgelayers, recovery vehicles and combat engineers do in a battle, and who gets the salvage. Two of its campaigns are under Fan scenarios: ComStar's raid on Hesperus II and the last train from Bithinia. Its page here links its three 'Mechs and its bridgelayer, which the import can read. The rules and scenarios are in our words, and the league's pages are linked.",
+  },
+  {
+    date: "2026-12-24",
     kind: "added",
     title: "The Last Jaguars, and what a Taurian lance drives",
     text: "Two more finds from the Gauss Bear's lost site. In The Last Jaguars, five Smoke Jaguar cadets in Star League 'Mechs fight an Ice Hellion Star for the right to be warriors. The site's table rules now also roll up random 'Mechs for the Taurian Concordat, before and after 3060. The 'Mech sheet reader also learned the marks of BattleMech Designer's web pages, so more old sheets open with the right armor, structure and name. An OmniMech's page now opens with its base and every layout.",
