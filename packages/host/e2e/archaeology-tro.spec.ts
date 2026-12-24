@@ -42,6 +42,9 @@ test("the Fan TROs open tile by tile, and an entry goes back to the list as it w
   // Solaris7 is one of the recovered sites, with no tile of its own.
   await page.goto(`${FAN}/home`);
   await expect(page.getByRole("link", { name: /^Solaris7/ })).toHaveCount(0);
+  // Eight tiles in two even rows of four.
+  const tops = await page.getByRole("list", { name: "Fan TROs" }).getByRole("listitem").evaluateAll((items) => items.map((item) => Math.round(item.getBoundingClientRect().top)));
+  expect([...new Set(tops)].map((top) => tops.filter((one) => one === top).length)).toEqual([4, 4]);
   await page.getByRole("link", { name: /^Recovered sites/ }).click();
   await page.getByRole("list", { name: "Recovered sites" }).getByRole("link", { name: /^Solaris7/ }).click();
   await expect(page.getByRole("link", { name: "Recovered sites", exact: true }).first()).toBeVisible();

@@ -270,7 +270,7 @@ a.sr-row:hover {
 
 @media (min-width: 48rem) {
   .sr-launch {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: var(--sr-space-3);
 
     &__picture {
@@ -293,10 +293,6 @@ a.sr-row:hover {
 }
 
 @media (min-width: 64rem) {
-  .sr-launch {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-  }
-
   .sr-launcher__band {
     display: block;
     width: 100%;
