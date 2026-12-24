@@ -14,6 +14,7 @@ import { ANTI_AIR_LRM_CITE, CAPTAIN_RAILGUN_CITE, IS_HEAVY_LASER_CITE, RAIL_GUN_
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
 import { COIL_CITE, COIL_IDS, PPC_X_CITE, VIDEO_GAME_BV } from "./video-game-weapons";
 import { BLACK_KNIGHT_CITE, HAWKEYE_CITE, HAWKEYE_FACTOR, HAWKEYE_ID, LASER_CANNON_CITE, ORION_BV } from "./orion-gear";
+import { ADVANCED_AMS_IDS, DAMAGE_INC_BV, DAMAGE_INC_CITE, GAUSS_BEAR_BV, GAUSS_BEAR_CITE, GAUSS_BEAR_NO_BV } from "./old-site-gear";
 import { ATHENA_CITE, ATHENA_FACTOR, ATHENA_IDS, CB_PPC_CITE, COMPACT_LRM_CITE, COMPACT_LRM_SIZES, DEAD_EYE_CITE, FROGGIE_BV, SPEAR_FACTOR } from "./froggie-gear";
 import { NAVAL_GUN_BV, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE, SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_VALUES } from "./archaeology-sampson-figures";
@@ -686,6 +687,13 @@ export const WEAPON_BV: BvGroup[] = [
   { cite: LASER_CANNON_CITE, checked: "text", rows: [["laser-cannon-is", ORION_BV["laser-cannon-is"] ?? 0]] },
   { cite: BLACK_KNIGHT_CITE, checked: "text", rows: [["black-knight-ews-is", ORION_BV["black-knight-ews-is"] ?? 0, undefined, { defensive: true }]] },
   { cite: HAWKEYE_CITE, checked: "text", rows: [[HAWKEYE_ID, 0, undefined, { none: true }]] },
+  // Damage Inc. and the Gauss Bear (data/old-site-gear.ts): ours, by the method in docs/solaris7-weapons-figures.md.
+  {
+    cite: DAMAGE_INC_CITE,
+    checked: "text",
+    rows: Object.entries(DAMAGE_INC_BV).filter(([id]) => !(ADVANCED_AMS_IDS as readonly string[]).includes(id)).map(([id, v]): BvRow => [id, v.bv, v.ammoBv, { ...(id.startsWith("ultra-") ? { heat: "ultra" } : id.startsWith("streak-") ? { heat: "streak" } : {}), ...(id.includes("gauss") ? G : {}) }]),
+  },
+  { cite: GAUSS_BEAR_CITE, checked: "text", rows: Object.entries(GAUSS_BEAR_BV).filter(([id]) => id !== "improved-a-pods-clan").map(([id, v]): BvRow => [id, v.bv]) },
   // The video games' weapons (data/video-game-weapons.ts). A COIL's figure is multiplied by its 'Mech's speed (rules/bv.ts).
   { cite: COIL_CITE, checked: "text", rows: COIL_IDS.map((id) => [id, VIDEO_GAME_BV[id] ?? 0]) },
   { cite: PPC_X_CITE, checked: "text", rows: [["ppc-x-is", VIDEO_GAME_BV["ppc-x-is"] ?? 0]] },
@@ -915,6 +923,9 @@ export const WEAPON_BV: BvGroup[] = [
 ];
 /** "Other Equipment" and the physical and industrial items: BV added in full, never sorted by heat. */
 export const EQUIPMENT_BV: BvGroup[] = [
+  // Damage Inc. and the Gauss Bear (data/old-site-gear.ts): the anti-missile systems and the pod are defensive, as the official ones are.
+  { cite: DAMAGE_INC_CITE, checked: "text", rows: ADVANCED_AMS_IDS.map((id): BvRow => [id, DAMAGE_INC_BV[id]?.bv ?? 0, DAMAGE_INC_BV[id]?.ammoBv, { defensive: true, ...(id === "advanced-ams-is" ? { defensiveAmmo: true } : {}) }]) },
+  { cite: GAUSS_BEAR_CITE, checked: "text", rows: [["improved-a-pods-clan", GAUSS_BEAR_BV["improved-a-pods-clan"]?.bv ?? 0, undefined, { defensive: true }], ...GAUSS_BEAR_NO_BV.map((id): BvRow => [id, 0, undefined, { none: true }])] },
   { ...SAMPSON_BV_CITE, rows: SAMPSON_BV_ROWS.filter(([id]) => !SAMPSON_WEAPON_IDS.has(id)) },
   { cite: { book: PLEIADES_PERSONAL_ECM, page: 1 }, checked: "text", rows: [["personal-ecm-suite-is", 20, undefined, { defensive: true }], ["blue-saviour-dispersion-field-is", 0, undefined, { none: true }]] },
   { cite: { book: PLEIADES_AMMO_FEED, page: 1 }, checked: "text", rows: [["advanced-ammunition-feed-is", 10]] },

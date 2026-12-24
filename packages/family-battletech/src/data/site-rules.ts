@@ -5,6 +5,7 @@ import { FROGGIE_RULES } from "./ajfroggie";
 import { DARK_PHOENIX, DARK_PHOENIX_ID, DARK_PHOENIX_URL } from "./dark-phoenix";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, DRAGONS_HOBBIES_RULES, DRAGONS_HOBBIES_RULES_CREDIT, DRAGONS_HOBBIES_RULE_PAGES } from "./dragons-hobbies";
 import type { HexapodRule } from "./hexapod";
+import { DAMAGE_INC_RULES, GAUSS_BEAR_RULES } from "./old-site-gear";
 import { ORION_RULES } from "./orion-gear";
 import { OUTWORLDS_WASTES_RULES } from "./outworlds-wastes";
 import { SINGAPORE_BLOG_RULES } from "./singapore-blog";
@@ -38,6 +39,8 @@ export const SITE_RULES: readonly SiteRules[] = [
   SINGAPORE_BLOG_RULES,
   ORION_RULES,
   FROGGIE_RULES,
+  DAMAGE_INC_RULES,
+  GAUSS_BEAR_RULES,
   {
     id: "aanhet",
     maker: "Denebola's Warriors and Open-TRO",

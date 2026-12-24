@@ -20,7 +20,7 @@ import { fromSaw } from "./saw";
 import type { SawImport } from "./saw";
 import { readRemlab, remlabKind } from "./remlab";
 import { readSsw, sswLoadouts } from "./ssw";
-import { readSheet, sheetText, sheetsIn } from "./text-sheet";
+import { readSheet, sheetLayouts, sheetText, sheetsIn } from "./text-sheet";
 
 export type BuilderKind = "hmp" | "dbm" | "hst" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-other" | "saw" | "hmv" | "hma" | "hmb" | "hml" | "sheet";
 /** For the file picker. */
@@ -178,6 +178,11 @@ export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: s
     if (kind === "bmi") {
       const blocks = bmiLoadouts(data);
       if (blocks.length > 0) return omniOf((which) => readBmi(data, which === "base" ? which : blocks[which]), blocks.length, catalog, editionId, now, newId);
+    }
+    if (kind === "sheet") {
+      const text = sheetText(data);
+      const count = sheetLayouts(text).length;
+      if (count > 0) return omniOf((which) => readSheet(text, catalog, which), count, catalog, editionId, now, newId);
     }
     mech = readBuilder(kind, data, catalog, writeUp);
   } catch {

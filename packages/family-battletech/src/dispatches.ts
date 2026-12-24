@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "The Last Jaguars, and what a Taurian lance drives",
+    text: "Two more finds from the Gauss Bear's lost site. In The Last Jaguars, five Smoke Jaguar cadets in Star League 'Mechs fight an Ice Hellion Star for the right to be warriors. The site's table rules now also roll up random 'Mechs for the Taurian Concordat, before and after 3060. The 'Mech sheet reader also learned the marks of BattleMech Designer's web pages, so more old sheets open with the right armor, structure and name. An OmniMech's page now opens with its base and every layout.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
+    title: "Streak MRMs, pulse PPCs and more from two lost sites",
+    text: "Twenty pieces of equipment from two fan sites that are gone from the web are in the builders as Fan-made gear. Damage Inc. gives an Ultra Gauss Cannon, Ultra Caseless autocannons, Streak MRMs, pulse PPCs and two anti-missile systems that also fire at 'Mechs. The Gauss Bear gives the Clans a continuous wave laser, a small PPC, an anti-personnel maser and four more. The pages print no Battle Value or price, so those are ours. Both sites have a page of table rules too, from vibro-hatchets to self-sealing armor.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "From Japan: 278 'Mechs and 40 vehicles of BCG3025",
     text: "Around the year 2000, players in Japan sent their own 3025 designs to a site called Battle Commander Guide 3025. It is still online, all in Japanese. We read its sheets and built 318 of its 357 designs, from the 10-ton Hamster to a 100-ton tank with twenty LRM 5s. Each names its designer, its Japanese name and its page, and says what we had to choose. They are under Fan units, for Classic BattleTech and Alpha Strike.",
   },

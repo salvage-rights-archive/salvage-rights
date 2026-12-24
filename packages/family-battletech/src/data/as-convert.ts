@@ -724,7 +724,7 @@ export const WEAPONS_NOT_ADDED: { ids: string[]; why: "artillery" | "melee" | "a
     cite: WEAPON_PAGES.mel,
   },
   {
-    ids: ["ams-is", "ams-clan", "laser-anti-missile-system-is", "laser-anti-missile-system-clan", "narc-missile-beacon-is", "narc-missile-beacon-clan", "prototype-narc-missile-beacon-is", "improved-narc-launcher-is", "tsemp-cannon-is", "tsemp-one-shot-is", "risc-repeating-tsemp-cannon-is", "screen-launcher-is"],
+    ids: ["ams-is", "ams-clan", "advanced-ams-is", "advanced-laser-ams-is", "laser-anti-missile-system-is", "laser-anti-missile-system-clan", "narc-missile-beacon-is", "narc-missile-beacon-clan", "prototype-narc-missile-beacon-is", "improved-narc-launcher-is", "tsemp-cannon-is", "tsemp-one-shot-is", "risc-repeating-tsemp-cannon-is", "screen-launcher-is"],
     why: "ability",
     ability: "its own special unit ability",
     cite: WEAPON_PAGES.other,
@@ -732,7 +732,7 @@ export const WEAPONS_NOT_ADDED: { ids: string[]; why: "artillery" | "melee" | "a
 ];
 
 /** Weapons the tables do not list and no other page gives damage for: the book's rule is that they have no effect (p. 101). */
-export const WEAPONS_IGNORED = ["a-pods-is", "a-pods-clan", "b-pods-is", "b-pods-clan", "m-pod-is"];
+export const WEAPONS_IGNORED = ["a-pods-is", "a-pods-clan", "improved-a-pods-clan", "anti-personnel-maser-clan", "b-pods-is", "b-pods-clan", "m-pod-is"];
 
 /** Items that sit beside a weapon and change which row of the table it uses: the PPC capacitor and the RISC laser pulse module. The row is
  * the host's own name followed by this text, in the host's own table. */

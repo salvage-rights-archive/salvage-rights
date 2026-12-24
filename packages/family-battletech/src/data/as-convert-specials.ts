@@ -23,7 +23,7 @@ const both = (stems: string[]) => stems.flatMap((s) => [`${s}-is`, `${s}-clan`])
 
 /** Specials earned by carrying an item. A special named twice by two items (PRB and RCN from a probe) is written once. */
 export const EQUIPMENT_SPECIALS: EquipmentSpecial[] = [
-  { code: "AMS", because: "anti-missile system or laser anti-missile system", ids: both(["ams", "laser-anti-missile-system"]), cite: sp(117) },
+  { code: "AMS", because: "anti-missile system or laser anti-missile system", ids: [...both(["ams", "laser-anti-missile-system"]), "advanced-ams-is", "advanced-laser-ams-is"], cite: sp(117) },
   { code: "BRID", because: "a bridgelayer", ids: both(["bridgelayer-light", "bridgelayer-medium", "bridgelayer-heavy"]), cite: sp(121) },
   { code: "BT", because: "a booby trap", ids: ["booby-trap-is"], cite: sp(121) },
   { code: "C3BSM", because: "C3 boosted master", ids: ["c3-boosted-master-is"], count: "numberFromTwo", cite: sp(121) },

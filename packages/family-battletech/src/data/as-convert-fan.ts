@@ -26,6 +26,7 @@ import { HEDGEHOG_CITE, HEDGEHOG_ID } from "./dragons-hobbies";
 import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, IS_HEAVY_LASER_CITE, ONE_SHOT_THUNDERBOLT_CITE, RAIL_GUN_CITE, RECON_POD_CITE } from "./solaris7-mech-gear";
 import { COIL_CITE, PPC_X_CITE } from "./video-game-weapons";
 import { LASER_CANNON_CITE } from "./orion-gear";
+import { DAMAGE_INC_CITE, GAUSS_BEAR_CITE } from "./old-site-gear";
 import { CB_PPC_CITE, COMPACT_LRM_CITE, COMPACT_LRM_SIZES, DEAD_EYE_CITE } from "./froggie-gear";
 import { SOLARIS7_AS_ROWS, SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK } from "./solaris7-weapon-figures";
 
@@ -85,6 +86,18 @@ export const FAN_AS_WEAPON_TABLE: AsWeaponRow[] = [
   fan("ballistic", "Railgun", 5, [0.833, 5, 5, 5], true, [], false, post(CAPTAIN_RAILGUN_CITE.book)),
   // The Rail Gun of Nuts & Bolts: 14 damage at 5/8/12.
   fan("ballistic", "Rail Gun", 1, [1.4, 1.4, null, null], true, [], false, post(RAIL_GUN_CITE.book)),
+  // Damage Inc.: an Ultra at 1.5 times its damage and twice its heat, a Streak at all of its missiles, a pulse weapon at 1.1.
+  fan("ballistic", "Ultra Gauss Cannon", 2, [1.875, 2.25, 2.25, null], true, [], false, post(DAMAGE_INC_CITE.book)),
+  fan("ballistic", "Ultra Caseless AC/2", 2, [0.225, 0.3, 0.3, 0.3], true, [], false, post(DAMAGE_INC_CITE.book)),
+  fan("ballistic", "Ultra Caseless AC/5", 2, [0.5625, 0.75, 0.75, null], true, [], false, post(DAMAGE_INC_CITE.book)),
+  fan("ballistic", "Ultra Caseless AC/10", 6, [1.5, 1.5, null, null], true, [], false, post(DAMAGE_INC_CITE.book)),
+  fan("ballistic", "Ultra Caseless AC/20", 14, [3, 3, null, null], true, [], false, post(DAMAGE_INC_CITE.book)),
+  ...([[10, 4], [20, 6], [30, 10], [40, 12]] as const).map(([n, heat]): AsWeaponRow => fan("missile", `Streak MRM ${String(n)}`, heat, [n / 10, n / 10, null, null], false, [], false, post(DAMAGE_INC_CITE.book))),
+  fan("energy", "Pulse PPC", 8, [0.99, 1.32, null, null], true, [], false, post(DAMAGE_INC_CITE.book)),
+  fan("energy", "ER Pulse PPC", 13, [1.32, 1.32, 1.32, null], true, [], false, post(DAMAGE_INC_CITE.book)),
+  // The Gauss Bear: the CWLL at the 6.3 points its cluster roll averages, and the 1.1 of a pulse laser.
+  { ...fan("energy", "Continuous Wave Large Laser", 12, [0.693, 0.693, 0.693, null], false, [], false, post(GAUSS_BEAR_CITE.book)), tech: "clan" },
+  { ...fan("energy", "Light PPC (Star Adder)", 10, [1, 1, 1, null], true, [], false, post(GAUSS_BEAR_CITE.book)), tech: "clan" },
   // Froggie's BattleTech Page: the CB-PPC and the Dead Eye by their standard mode, a Compact LRM at the 0.6 of an LRM, all with a minimum of 3 but the lasers.
   fan("energy", "Continuous Beam PPC", 15, [0.75, 1, 1, null], true, [], false, post(CB_PPC_CITE.book)),
   fan("energy", "Dead Eye Large Laser", 8, [0.8, 0.8, null, null], true, [], false, post(DEAD_EYE_CITE.book)),
@@ -200,6 +213,13 @@ export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string 
   { id: GAA_22_ID, tech: "is", name: "Autocannon/2" },
   { id: `${HEDGEHOG_ID}-is`, tech: "is", name: "Hedgehog" },
   { id: `${HEDGEHOG_ID}-clan`, tech: "clan", name: "Hedgehog" },
+  { id: "ultra-gauss-cannon-is", tech: "is", name: "Ultra Gauss Cannon" },
+  ...[2, 5, 10, 20].map((n) => ({ id: `ultra-caseless-ac-${String(n)}-is`, tech: "is" as const, name: `Ultra Caseless AC/${String(n)}` })),
+  ...[10, 20, 30, 40].map((n) => ({ id: `streak-mrm-${String(n)}-is`, tech: "is" as const, name: `Streak MRM ${String(n)}` })),
+  { id: "pulse-ppc-is", tech: "is", name: "Pulse PPC" },
+  { id: "er-pulse-ppc-is", tech: "is", name: "ER Pulse PPC" },
+  { id: "continuous-wave-large-laser-clan", tech: "clan", name: "Continuous Wave Large Laser" },
+  { id: "star-adder-light-ppc-clan", tech: "clan", name: "Light PPC (Star Adder)" },
   { id: "continuous-beam-ppc-is", tech: "is", name: "Continuous Beam PPC" },
   { id: "dead-eye-large-laser-is", tech: "is", name: "Dead Eye Large Laser" },
   { id: "dead-eye-large-laser-clan", tech: "clan", name: "Dead Eye Large Laser" },

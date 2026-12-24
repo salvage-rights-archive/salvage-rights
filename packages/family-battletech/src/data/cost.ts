@@ -18,6 +18,7 @@ import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, RAIL_GUN_CITE } from "./solaris
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_PRICES } from "./solaris7-weapon-figures";
 import { COIL_CITE, COIL_PRICES, PPC_X_CITE, PPC_X_PRICES } from "./video-game-weapons";
 import { BLACK_KNIGHT_CITE, HAWKEYE_CITE, LASER_CANNON_CITE } from "./orion-gear";
+import { DAMAGE_INC_CITE, DAMAGE_INC_PRICES, GAUSS_BEAR_CITE, GAUSS_BEAR_PRICES } from "./old-site-gear";
 import { ATHENA_CITE, CB_PPC_CITE, COMPACT_LRM_CITE, DEAD_EYE_CITE, SPEAR_CITE } from "./froggie-gear";
 import { LUXURY_BAY_PRICE, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE } from "./solaris7-vehicle-gear";
 import type { Cite, Checked } from "./chassis";
@@ -688,6 +689,9 @@ export const EQUIPMENT_COST: PriceGroup[] = [
   { cite: LASER_CANNON_CITE, checked: "text", prices: { "laser-cannon": 375_000 } },
   { cite: HAWKEYE_CITE, checked: "text", prices: { "hawkeye-fcs": 150_000 } },
   { cite: BLACK_KNIGHT_CITE, checked: "text", prices: { "black-knight-ews": 225_000 } },
+  // Damage Inc. and the Gauss Bear: ours (data/old-site-gear.ts).
+  { cite: DAMAGE_INC_CITE, checked: "text", prices: DAMAGE_INC_PRICES },
+  { cite: GAUSS_BEAR_CITE, checked: "text", prices: GAUSS_BEAR_PRICES },
   // The video games' weapons: ours (data/video-game-weapons.ts).
   { cite: COIL_CITE, checked: "text", prices: COIL_PRICES },
   { cite: PPC_X_CITE, checked: "text", prices: PPC_X_PRICES },

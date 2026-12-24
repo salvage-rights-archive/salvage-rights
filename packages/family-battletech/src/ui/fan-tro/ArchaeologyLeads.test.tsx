@@ -54,7 +54,7 @@ describe("The sites found but not built yet", () => {
   });
 
   it("marks every site with the orange X, from the wiring code, but for those that are built, and turns it yellow or green when games are added", () => {
-    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"], ["fanonwiki", "some"], ["battletechfuture", "all"], ["bcg3025", "all"], ["builtforwar", "all"], ["cavalier_cavalry", "all"], ["aanhet", "all"], ["ajfroggie", "all"], ["reggnet_darkphoenix", "some"]]);
+    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"], ["fanonwiki", "some"], ["battletechfuture", "all"], ["bcg3025", "all"], ["builtforwar", "all"], ["cavalier_cavalry", "all"], ["aanhet", "all"], ["damageinc", "some"], ["gaussbear", "some"], ["ajfroggie", "all"], ["reggnet_darkphoenix", "some"]]);
     const sample = NOT_BUILT[0] as ArchaeologyLead;
     expect(leadState({ ...sample, builtIn: ["Classic"] })).toBe("some");
     expect(leadState({ ...sample, builtIn: ["Classic", "Alpha Strike"] })).toBe("all");
@@ -145,7 +145,8 @@ describe("The sites found but not built yet", () => {
   it("gives every site's table rules a page of their own, reached from the site and back", () => {
     for (const site of SITE_RULES) {
       const lead = ARCHAEOLOGY_LEADS.find((one) => one.id === site.id);
-      expect(lead?.offline, site.id).toBeUndefined();
+      // A site that is gone links the saved copies of its pages.
+      if (lead?.offline === true) for (const [, url] of site.pages) expect(url).toMatch(/^https:\/\/web\.archive\.org\//);
       show(ArchaeologySitePage, `/?id=${site.id}`);
       expect(screen.getByRole("link", { name: "Its table rules" }).getAttribute("href"), site.id).toContain(`rule?id=${site.id}`);
       cleanup();
@@ -163,14 +164,15 @@ describe("The sites found but not built yet", () => {
     expect(new Set(SITE_SCENARIOS.map((one) => one.id)).size).toBe(SITE_SCENARIOS.length);
     for (const one of SITE_SCENARIOS) {
       const lead = ARCHAEOLOGY_LEADS.find((site) => site.id === one.site);
-      expect(lead !== undefined && lead.offline !== true, one.id).toBe(true);
+      expect(lead, one.id).toBeDefined();
+      if (lead?.offline === true) expect(one.url, one.id).toMatch(/^https:\/\/web\.archive\.org\//); // gone: the saved copy
       show(ArchaeologySitePage, `/?id=${one.site}`);
       expect(screen.getByRole("link", { name: `Scenario: ${one.name}` }).getAttribute("href")).toBe(scenarioHref(one.id));
       cleanup();
       show(ScenarioPage, `/?id=${one.id}`);
       expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(one.name);
       expect(screen.getByRole("link", { name: `From ${one.maker}` }).getAttribute("href")).toBe(siteHref(one.site));
-      expect(screen.getByRole("link", { name: /^Original page/ }).getAttribute("href")).toBe(one.url);
+      expect(screen.getByRole("link", { name: /^(?:Original page|Saved copy of the page)/ }).getAttribute("href")).toBe(one.url);
       expect(screen.queryAllByRole("link", { name: "In English, by Google" })).toHaveLength(one.language === undefined || one.url.endsWith(".pdf") ? 0 : 1); // Google does not open a PDF by its address.
       expect(screen.queryAllByRole("link", { name: /: its page$/ }).map((link) => link.getAttribute("href")), one.id).toEqual((one.pages ?? []).map(([, url]) => url));
       cleanup();

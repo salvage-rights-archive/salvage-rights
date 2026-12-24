@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import { weights } from "../mech";
 import { builderKind, fromBuilderFile } from "./index";
-import { loadOf, sheetLines, sheetName, sheetNames, sheetsIn } from "./text-sheet";
+import { loadOf, sheetLayouts, sheetLines, sheetName, sheetNames, sheetsIn } from "./text-sheet";
 
 const catalog = await loadCatalog();
 let id = 0;
@@ -193,5 +193,98 @@ Zorch Beam LA 2 3.00
     expect(sheetNames("Med. Lasers")).toContain("Medium Laser");
     expect(sheetNames("LB 10-X Autocannon")).toContain("LB 10-X AC");
     expect(sheetLines("Engine:\n|\n195\n|\n8.0\nMedium Laser\n|\nRA\n|\n1\n|\n1.0")).toEqual(["Engine: 195 8.0", "Medium Laser RA 1 1.0"]);
+  });
+
+  it("reads a page of BattleMech Designer: an empty overview, a name of one word, and its ES and FF marks", () => {
+    const page = (type: string) => `<HTML><BODY><DL><DT><STRONG>Overview:</STRONG></DT>
+<DIR><PRE>
+</PRE></DIR>
+<DT><STRONG>Type:</STRONG> ${type}</DT>
+<DT><STRONG>Technology Base:</STRONG> Clan Custom</DT>
+<DT><STRONG>Tonnage:</STRONG> 30</DT></DL>
+<TABLE><TR><TD>Equipment</TD><TD>Mass</TD></TR>
+<TR><TD>Internal Structure:</TD><TD>ES</TD><TD>1.5</TD></TR>
+<TR><TD>Engine:</TD><TD>300 XL</TD><TD>9.5</TD></TR>
+<TR><TD>Walking MP:</TD><TD>10</TD></TR><TR><TD>Running MP:</TD><TD>15</TD></TR><TR><TD>Jumping MP:</TD><TD>0</TD></TR>
+<TR><TD>Heat Sinks:</TD><TD>10 [20]</TD><TD>0.0</TD></TR>
+<TR><TD>Gyro:</TD><TD>3.0</TD></TR><TR><TD>Cockpit:</TD><TD>3.0</TD></TR>
+<TR><TD>Armor Factor:</TD><TD>96 FF</TD><TD>5.0</TD></TR>
+<TR><TD>Head:</TD><TD>3</TD><TD>9</TD></TR>
+<TR><TD>Center Torso:</TD><TD>10</TD><TD>14</TD></TR><TR><TD>Center Torso (Rear):</TD><TD>5</TD></TR>
+<TR><TD>R/L Torso:</TD><TD>7</TD><TD>9</TD></TR><TR><TD>R/L Torso (Rear):</TD><TD>3</TD></TR>
+<TR><TD>R/L Arm:</TD><TD>5</TD><TD>9</TD></TR><TR><TD>R/L Leg:</TD><TD>7</TD><TD>13</TD></TR>
+<TR><TD>Weapons and Ammo</TD><TD>Location</TD><TD>Critical</TD><TD>Heat</TD><TD>Mass</TD></TR>
+<TR><TD>ER Medium Laser</TD><TD>CT</TD><TD>1</TD><TD>5</TD><TD>1.0</TD></TR>
+</TABLE></BODY></HTML>`;
+    const { record, tons } = opened(page("Tester10b"));
+    expect([record.name, record.techBase, record.chassis.structure, record.chassis.armorType, tons]).toEqual([{ chassis: "Tester10b", model: "" }, "clan", "endo-steel-clan", "ferro-fibrous-clan", 23]);
+    expect(opened(page("")).record.techBase).toBe("clan");
+    expect(sheetName("K90-Mad Tester")).toEqual({ chassis: "K90-Mad Tester", model: "" });
+  });
+
+  it("reads an OmniMech's page with a table for the base and one for each layout", () => {
+    const page = `Overview:
+Type: Tester
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 40
+Equipment Mass
+Internal Structure: ES 2.0
+Engine: 280 XL 8.0
+Walking MP: 7
+Running MP: 11
+Jumping MP: 7
+Heat Sinks: 10 [20] 0.0
+Gyro: 3.0
+Cockpit: 3.0
+Armor Factor: 104 6.5
+Head: 3 8
+Center Torso: 12 10
+Center Torso (Rear): 6
+R/L Torso: 10 10
+R/L Torso (Rear): 6
+R/L Arm: 6 10
+R/L Leg: 10 14
+Fixed Configuration
+BV : 1 Cost : 2
+Weapons and Ammo Location Critical Heat Mass
+Jump Jet(s) CT 1 0 0.5
+Jump Jet(s) LL 1 0 0.5
+Jump Jet(s) LL 1 0 0.5
+Jump Jet(s) RL 1 0 0.5
+Jump Jet(s) RL 1 0 0.5
+Jump Jet(s) LT 1 0 0.5
+Jump Jet(s) RT 1 0 0.5
+Primary Configuration
+BV : 1 Cost : 2
+Weapons and Ammo Location Critical Heat Mass
+Large Pulse Laser LA 2 10 7.0
+Large Pulse Laser RA 2 10 7.0
+Alternate Configuration A
+BV : 1 Cost : 2
+Weapons and Ammo Location Critical Heat Mass
+LRM-5 RT 1 2 2.0
+@Semi-Guided LRM-5 (24) LT 1 0 1.0
+Dbl Heat Sink(s) LA 3 0 1.0
+Dbl Heat Sink(s) RA 3 0 1.0
+Dbl Heat Sink(s) LT 3 0 1.0
+Dbl Heat Sink(s) RT 3 0 1.0
+Medium Laser RT 1 3 1.0
+Medium Laser LT 1 3 1.0
+Medium Laser RA 1 3 1.0
+Medium Laser LA 1 3 1.0
+Medium Laser RA 1 3 1.0
+Medium Laser LA 1 3 1.0
+Jump Jet(s) LT 1 0 0.5`;
+    expect(sheetLayouts(page)).toEqual(["Prime", "A"]);
+    const result = fromBuilderFile(new TextEncoder().encode(page), catalog, "total-warfare", "2026-01-01T00:00:00.000Z", () => "x");
+    if (!result?.ok || !result.omni) throw new Error("no OmniMech");
+    const { base, variants } = result.omni;
+    const loads = (record: typeof base) => record.mounts.map((mount) => mount.name).filter((name) => !/Endo|Sink|Jump/.test(name)).sort();
+    expect([base, ...variants].map((record) => [record.name.model, weights(record, catalog.factsOf).total])).toEqual([["", 26], ["Prime", 40], ["A", 39.5]]);
+    expect(loads(base)).toEqual([]);
+    expect(loads(variants[1] ?? base)).toEqual([...Array<string>(6).fill("Medium Laser"), "LRM 5", "Semi-Guided LRM Ammo"].sort());
+    expect(result.notes.join(" ")).toContain("The design fits only without hand");
+    // A sheet of one design has no layouts.
+    expect(sheetLayouts(page.slice(0, page.indexOf("Primary")))).toEqual([]);
   });
 });

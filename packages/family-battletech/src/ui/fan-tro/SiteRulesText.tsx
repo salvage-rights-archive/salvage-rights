@@ -1,4 +1,4 @@
-// The table rules of a site that is still online, in our words (data/site-rules.ts), with the credit first and a link to each page.
+// The table rules of a fan site, in our words (data/site-rules.ts), with the credit first and a link to each page.
 import type { SiteRules } from "../../data/site-rules";
 import { RuleList } from "./HexapodRules";
 import { translated } from "./translate";

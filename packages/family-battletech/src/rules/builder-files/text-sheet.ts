@@ -31,6 +31,8 @@ const ARMOR = /^(?:Total )?Armou?r(?: Factor|:.*\d+ pts)/i;
 const WEAPONS = /^Weapons?(?:\s*(?:and|&|\/|,)\s*)(?:Ammo(?:unition|s)?|Ammunition|Equipment)/i;
 const END = /^(?:\*{3} ?END|TOTALS?\b|Combat Value|CV\b|BattleForce|Specials|Alternate |Configuration:|Created|Sent by|Crits (?:&|and)|Calculated|User Reviews|Overview|Capabilities|Deployment|Battle History|Variants?\b|Notable|Notes?\b|Battle Value|BV\d?\b|B\.V\.|Cost\b|Source|Designer|Heat:|Type(?:\/Model)?\s*:|Description)/i;
 const LABEL = /^[A-Z][\w .&/',-]{1,40}:$/;
+/** A line with a label of its own, "Type: Kat": it does not finish the empty label above it. */
+const LABELLED = /^[A-Z][\w .&/',-]{1,40}:(?: |$)/;
 
 /** A sheet's bytes as text: today's pages are UTF-8, the old files Windows'. */
 export function sheetText(data: Uint8Array): string {
@@ -64,7 +66,7 @@ export function sheetLines(text: string): string[] {
     const last = out.at(-1);
     if (line === "") continue;
     const open = last !== undefined && /\([^)]*Loc[^)]*$/i.test(last);
-    if (last !== undefined && !RULE.test(line) && !RULE.test(last) && (open || BARE.test(line) || (LABEL.test(last) && !LABEL.test(line)))) out[out.length - 1] = `${last} ${line}`;
+    if (last !== undefined && !RULE.test(line) && !RULE.test(last) && (open || BARE.test(line) || (LABEL.test(last) && !LABELLED.test(line)))) out[out.length - 1] = `${last} ${line}`;
     else out.push(line);
   }
   return out;
@@ -79,6 +81,44 @@ function starts(lines: string[]): number[] {
     const block = next < 0 ? near : near.slice(0, next);
     return block.some((one) => ARMOR.test(one)) && block.some((one) => WEAPONS.test(one)) && block.some((one) => /^Walking/i.test(one)) ? [i] : [];
   });
+}
+const LAYOUT = /^(Fixed|Base|Primary|Prime|Alternate) Config(?:uration)?\b[ :]*(\w{0,12})$/i;
+interface Layouts {
+  /** The lines before the first weapons table. */
+  head: string[];
+  /** The rows every layout has, and each layout's own. */
+  fixed: string[];
+  of: { name: string; rows: string[] }[];
+}
+/** An OmniMech's sheet with a weapons table for the base and one for each layout, as The Drawing Board and BattleMech Designer wrote their pages. Undefined for any other. */
+function layoutsOf(lines: string[], start: number): Layouts | undefined {
+  const next = starts(lines)[1];
+  const body = lines.slice(start, next);
+  const titles = body.flatMap((line, i) => {
+    const m = LAYOUT.exec(line);
+    // Each title has a weapons table of its own under it; the readouts' one table with titles between its rows is another matter.
+    return m && body.slice(i + 1, i + 4).some((one) => WEAPONS.test(one)) ? [{ i, fixed: /^(?:fixed|base)/i.test(m[1] ?? ""), name: /^prim/i.test(m[1] ?? "") ? "Prime" : (m[2] ?? "") }] : [];
+  });
+  if (!titles.some((title) => !title.fixed)) return undefined;
+  const table = body.findIndex((line) => WEAPONS.test(line));
+  const tables = titles.map((title, n) => {
+    const from = title.i + 1 + body.slice(title.i + 1).findIndex((line) => WEAPONS.test(line));
+    const rows = body.slice(from + 1, titles[n + 1]?.i);
+    const end = rows.findIndex((line) => END.test(line));
+    return { ...title, rows: end < 0 ? rows : rows.slice(0, end) };
+  });
+  const first = titles[0]?.i ?? 0;
+  return {
+    head: [...lines.slice(0, start), ...body.slice(0, Math.min(first, table)), body[table] ?? ""],
+    fixed: [...(table < first ? body.slice(table + 1, first) : []), ...tables.filter((one) => one.fixed).flatMap((one) => one.rows)],
+    of: tables.filter((one) => !one.fixed).map(({ name, rows }) => ({ name, rows })),
+  };
+}
+/** The layouts of an OmniMech's sheet that has a table for each; none for any other sheet. */
+export function sheetLayouts(text: string): string[] {
+  const lines = sheetLines(text);
+  const start = starts(lines)[0];
+  return start === undefined ? [] : (layoutsOf(lines, start)?.of.map((one) => one.name) ?? []);
 }
 /** How many 'Mech sheets a text holds. */
 export const sheetsIn = (text: string): number => starts(sheetLines(text)).length;
@@ -160,7 +200,7 @@ export const sheetNames = (raw: string): string[] => {
 
 /** What a sheet says an ammunition row feeds, "Ammo (LRM-15) 16" or "@SRM-6 (30)": the name and the shots. Undefined for any other row. */
 export function loadOf(raw: string): { feeds: string; shots?: number; half?: true; kind?: string } | undefined {
-  const name = raw.replace(/ ?\((?:C|CL|Clan|IS|Inner Sphere)\)/, "").trim();
+  const name = raw.replace(/^\[Pod\] ?/i, "").replace(/ ?\((?:C|CL|Clan|IS|Inner Sphere)\)/, "").trim();
   if (/^Anti-?Missile (?:Rounds|Ammo)$/i.test(name)) return { feeds: "Anti-Missile System" };
   if (!/^@|\bammo\b|\bammunition\b|\brounds\b/i.test(name)) return undefined;
   const half = /\b1\/2[ -]ton\b/i.test(name);
@@ -177,6 +217,9 @@ export function loadOf(raw: string): { feeds: string; shots?: number; half?: tru
   return feeds === "" ? undefined : { feeds, ...(sized ? { shots: Number(sized[1]) } : {}), ...(half ? { half } : {}), ...(kind ? { kind } : {}) };
 }
 
+/** The rows that are jump jets or heat sinks, a pod's too. */
+const JETS = /jump jets?\b|^(?:\[Pod\] ?)?JJs?$/i;
+const SINKS = /heat ?sinks?\b|^(?:\[Pod\] ?)?DHS\b/i;
 const plain = (text: string): string => text.toLowerCase().replace(/[^a-z0-9]/g, "");
 const amount = (text: string | undefined): number => {
   const n = Number((text ?? "").replace(/,(?=\d{1,2}$)/, ".").replace(/,/g, ""));
@@ -273,9 +316,9 @@ function tableOf(block: string[]): Table {
 }
 
 const ARMORS: [RegExp, string, innerSphere: number, clan: number][] = [
-  [/light ferro/i, "Light Ferro-Fibrous", 7, 7],
-  [/heavy ferro/i, "Heavy Ferro-Fibrous", 21, 21],
-  [/ferro/i, "Ferro-Fibrous", 14, 7],
+  [/light ferro|\bLFF\b/i, "Light Ferro-Fibrous", 7, 7],
+  [/heavy ferro|\bHFF\b/i, "Heavy Ferro-Fibrous", 21, 21],
+  [/ferro|\bFF\b/i, "Ferro-Fibrous", 14, 7],
   [/hardened/i, "Hardened", 0, 0],
   [/laser[- ]?reflect|reflective/i, "Reflective", 10, 5],
   [/reactive/i, "Reactive", 14, 7],
@@ -361,7 +404,8 @@ function writeUp(lines: string[]): Pick<BuilderMech, "overview" | "fluff"> {
   return { ...(overview ? { overview } : {}), fluff };
 }
 
-const CODE = String.raw`(?=\S*[A-Z])(?=\S*\d)[A-Z0-9]{1,6}-\S+`;
+// Not "K90-Mad Kow": a word after the hyphen is part of a name.
+const CODE = String.raw`(?=\S*[A-Z])(?=\S*\d)[A-Z0-9]{1,6}-(?![A-Z][a-z]{2})\S+`;
 /** "Atlas AS7-D", "AS7-D Atlas" or "Archer - 2KM" as chassis and model. */
 export function sheetName(text: string): { chassis: string; model: string } {
   const name = text.replace(/\s+/g, " ").replace(/^["']|["']$/g, "").trim();
@@ -384,9 +428,30 @@ function partTechs(lines: Record<"structure" | "engine" | "sinks" | "armor", str
   return Object.fromEntries(Object.entries(lines).flatMap(([part, line]): [string, Tech][] => (/\((?:C|CL|Clan)\)/.test(line) ? [[part, "clan"]] : /\((?:IS|Inner Sphere)\)/.test(line) ? [[part, "inner-sphere"]] : [])));
 }
 
-export function readSheet(text: string, catalog: Catalog): BuilderMech {
-  const lines = sheetLines(text);
-  const all = starts(lines);
+/** `which`: a layout of an OmniMech's sheet that has a table for each (`sheetLayouts`), or its base alone. */
+export function readSheet(text: string, catalog: Catalog, which?: number | "base"): BuilderMech {
+  const made = packedSheet(text, catalog, which, []);
+  const short = (mech: BuilderMech): boolean => mech.notes.some((note) => /found no free slots|has no free slot for/.test(note));
+  if (!short(made)) return made;
+  // A sheet without a line for the actuators may have left some out: a design that fits only so did.
+  for (const without of [["hand"], ["hand", "lower arm"]] as const) {
+    const bare = packedSheet(text, catalog, which, without);
+    if (short(bare)) continue;
+    tell(bare, `The design fits only without ${without.join(" and ")} actuators, which the sheet does not mention, so its arms have none.`);
+    return bare;
+  }
+  return made;
+}
+
+/** `without`: the actuators to leave out of both arms where the sheet does not list them. */
+function packedSheet(text: string, catalog: Catalog, which: number | "base" | undefined, without: readonly ("hand" | "lower arm")[]): BuilderMech {
+  const whole = sheetLines(text);
+  const first = starts(whole)[0];
+  const layouts = which === undefined || first === undefined ? undefined : layoutsOf(whole, first);
+  const layout = typeof which === "number" ? layouts?.of[which] : undefined;
+  // One layout's table: the base's rows, and its own marked as pods.
+  const lines = layouts ? [...layouts.head, ...layouts.fixed, ...(layout?.rows ?? []).map((line) => `[Pod] ${line}`)] : whole;
+  const all = starts(whole);
   const start = all[0];
   if (start === undefined) throw new RangeError("no sheet");
   const from = lines.slice(start);
@@ -427,16 +492,19 @@ export function readSheet(text: string, catalog: Catalog): BuilderMech {
   const engineNumbers = [...engineLine.matchAll(/(?<![\d.])\d{2,3}(?![\d.])/g)].map((m) => Number(m[0]));
   const engine = /XXL/i.test(engineLine) ? "XXL" : /\bXL|\dXL|extra-?light/i.test(engineLine) ? "XL" : /\blight\b/i.test(engineLine) ? "Light" : /\bcompact\b/i.test(engineLine) ? "Compact" : /\bICE?\b|combustion/i.test(engineLine) ? "ICE" : "Fusion";
   const sinkLine = stat(/^(?:Total )?Heat ?Sinks?\s*:?/i);
-  const heatSinks = amount(/\d+/.exec(sinkLine)?.[0]);
+  const ownSinks = amount(/\d+/.exec(sinkLine)?.[0]);
   const capacity = amount(/\d+ ?[([](\d+)[)\]]/.exec(sinkLine)?.[1]) || amount(/\d+/.exec(stat(/^Heat (?:Points|Capacity)\s*:?/i))?.[0]);
-  const sinkKind = /laser/i.test(sinkLine) ? "Laser" : /compact/i.test(sinkLine) ? "Compact" : /double|DHS/i.test(sinkLine) || capacity === heatSinks * 2 ? "Double" : "Single";
+  const sinkKind = /laser/i.test(sinkLine) ? "Laser" : /compact/i.test(sinkLine) ? "Compact" : /double|DHS/i.test(sinkLine) || capacity === ownSinks * 2 ? "Double" : "Single";
   const gyroLine = stats.find((line) => /^(?:[\w-]+ ){0,2}Gyro\b/i.test(line)) ?? "";
   const cockpitLine = stat(/^Cockpit\b/i);
   const armorLine = block.find((line) => ARMOR.test(line)) ?? "";
   const armor = ARMORS.find(([pattern]) => pattern.test(armorLine) || stats.some((line) => /^Armou?r Type/i.test(line) && pattern.test(line)));
   const table = tableOf(block);
+  // A layout's own heat sinks and jump jets come on top of the base's.
+  const podsOf = (pattern: RegExp): number => (layout ? table.rows.filter((one) => /^\[Pod\]/i.test(one.name) && pattern.test(one.name)).reduce((sum, one) => sum + one.count, 0) : 0);
+  const heatSinks = ownSinks + podsOf(SINKS);
   const structureLine = stat(STATS);
-  const endo = /endo/i.test(structureLine) || table.structure.length > 0 || table.rows.some((row) => /^endo/i.test(row.name));
+  const endo = /endo|\bES\b/i.test(structureLine) || table.structure.length > 0 || table.rows.some((row) => /^endo/i.test(row.name));
   const ferro = armor ?? (table.rows.some((row) => /^ferro/i.test(row.name)) ? ARMORS.find(([, name]) => name === "Ferro-Fibrous") : table.armorName ? ARMORS.find(([pattern]) => pattern.test(table.armorName ?? "")) : undefined);
   const tsm = table.rows.some((row) => sheetNames(row.name).includes("Triple-Strength Myomer")) || /triple[- ]strength|\bTSM\b/i.test(stats.join(" "));
 
@@ -444,14 +512,15 @@ export function readSheet(text: string, catalog: Catalog): BuilderMech {
     tool: "a text sheet",
     opening: "We read this from a sheet typed as text. It is not saved until you save it. Check it against the sheet, and credit its designer if the page names one.",
     ...sheetName(named.replace(/^Clan (?=\S)/, "")),
+    ...(layouts ? { model: [sheetName(named).model, layout?.name ?? ""].join(" ").trim() } : {}),
     tons,
     walk,
-    jump: amount(/\d+/.exec(stat(/^Jump(?:ing)?(?: MP)?(?:'?s)?\s*:?/i))?.[0]),
+    jump: amount(/\d+/.exec(stat(/^Jump(?:ing)?(?: MP)?(?:'?s)?\s*:?/i))?.[0]) + podsOf(JETS),
     ...(year ? { year: Number(year) } : {}),
     tech,
     quad,
     ...(/\bLAM\b|land-?air/i.test(`${config} ${named}`) || block.some((line) => /^LAM Conversion/i.test(line)) ? { body: "LAM" as const, lam: "Standard" as const } : {}),
-    omni: /omni/i.test(config) || table.rows.some((one) => /^\[Pod\]/i.test(one.name)),
+    omni: layouts !== undefined || /omni/i.test(config) || table.rows.some((one) => /^\[Pod\]/i.test(one.name)),
     engine,
     ...(engineNumbers.includes(tons * walk) || engineNumbers[0] === undefined ? {} : { rating: engineNumbers[0] }),
     ...(/compact/i.test(gyroLine) ? { gyro: "Compact" } : /\bXL\b|extra-?light/i.test(gyroLine) ? { gyro: "XL" } : /heavy/i.test(gyroLine) ? { gyro: "Heavy Duty" } : {}),
@@ -473,8 +542,8 @@ export function readSheet(text: string, catalog: Catalog): BuilderMech {
   // Every row as our item: the weapons first, since a load is named by what it feeds and a targeting computer's size follows them.
   const row = rowFinder(catalog, mech.year ?? 0);
   const techOf = (name: string): Tech => (/^(?:CL|Clan) |\((?:C|CL|Clan)\)/.test(name) ? "clan" : /^(?:IS|Inner Sphere) |\((?:IS|Inner Sphere)\)| IS(?: Ammo)?$/.test(name) ? "inner-sphere" : unitTech);
-  const bare = (name: string): string => name.replace(/ ?\((?:C|CL|Clan|IS|Inner Sphere)\)| IS(?= Ammo$|$)/, "").trim();
-  const podded = table.rows.some((one) => /^\[Pod\]/i.test(one.name));
+  const bare = (name: string): string => name.replace(/^\[Pod\] ?/i, "").replace(/ ?\((?:C|CL|Clan|IS|Inner Sphere)\)| IS(?= Ammo$|$)/, "").trim();
+  const podded = layouts !== undefined || table.rows.some((one) => /^\[Pod\]/i.test(one.name));
   const isPart = (name: string): boolean => /^(?:\[pod\] )?(?:(?:double |dbl\.? |laser |compact |single )?heat ?sinks?\b|(?:ammo \()?DHS\b|JJs?$|(?:improved |standard )?jump jets?\b|endo|ferro|engine|gyro|cockpit|actuators?|life support|sensors|total)/i.test(name);
   const items = table.rows.filter((one) => !isPart(one.name)).map((one) => ({ ...one, load: loadOf(one.name), tech: techOf(one.name), item: undefined as EquipmentRow | undefined }));
   for (const one of [...items]) {
@@ -501,6 +570,10 @@ export function readSheet(text: string, catalog: Catalog): BuilderMech {
       itsTech,
     );
     if (special) return special;
+    // "Semi-Guided LRM-5": the special loads have one row for every size of launcher.
+    const sized = /^((?:Semi-Guided|Swarm|Thunder|Incendiary|Fragmentation|Inferno|Harpoon|Narc|Artemis)\S*) ([LS]RM)[- ]?\d+$/i.exec(feeds);
+    const kindly = sized ? row([`${sized[1] ?? ""} ${sized[2] ?? ""} Ammo`], itsTech) : undefined;
+    if (kindly) return kindly;
     if (load.kind) tell(mech, `Load the ${feeds} with ${load.kind} ammunition in the editor; it is read as standard.`);
     const direct = row(sheetNames(feeds).flatMap((name) => [`${name} Ammo`]), itsTech);
     const fits = (gun: EquipmentRow) => [gun.name, ...(gun.aliases ?? [])].some((name) => plain(name).includes(plain(swap(feeds))) || plain(name).includes(plain(feeds)) || plain(name).startsWith(plain(sheetNames(feeds)[0] ?? "")));
@@ -520,8 +593,8 @@ export function readSheet(text: string, catalog: Catalog): BuilderMech {
     for (const [loc, side] of [["LA", "L"], ["RA", "R"]] as const) {
       const listed = new RegExp(String.raw`\b${side}: ?([A-Za-z+]+)`).exec(actuators.replace(/^Actuators:?/i, ""))?.[1]?.toUpperCase();
       const needed = items.reduce((sum, one) => (one.at.startsWith(loc) ? sum + (one.load ? Math.max(1, one.crits) : one.count * sizeOf(one, one.tech)) : sum), 0);
-      const lower = listed ? /\+LA/.test(listed) : needed <= 9;
-      const hand = listed ? /\+H/.test(listed) : needed <= 8;
+      const lower = listed ? /\+LA/.test(listed) : needed <= 9 && !without.includes("lower arm");
+      const hand = listed ? /\+H/.test(listed) : needed <= 8 && !without.includes("hand");
       for (const part of ["Shoulder", "Upper Arm Actuator", ...(lower ? ["Lower Arm Actuator"] : []), ...(hand ? ["Hand Actuator"] : [])]) put(loc, fixed(part));
     }
   }
@@ -564,9 +637,10 @@ export function readSheet(text: string, catalog: Catalog): BuilderMech {
   // Jump jets and heat sinks: where the sheet has them, else where they usually go.
   const partRows = (pattern: RegExp) => table.rows.filter((one) => pattern.test(one.name));
   let jets = 0;
+  const podAt = (one: { name: string }): boolean => /^\[Pod\]/i.test(one.name);
   const jet: Cell = { kind: "item", name: /improved/i.test(table.rows.find((one) => /jump jet/i.test(one.name))?.name ?? "") ? "Improved Jump Jet" : "Jump Jet", tech: unitTech };
-  for (const [loc, n] of [...table.jets, ...partRows(/jump jets?\b|^JJs?$/i).flatMap((one) => (PLACES[one.at] ? [[PLACES[one.at], Math.max(one.count, one.crits)] as [BuilderLocation, number]] : []))])
-    for (let i = 0; i < n; i += 1) if (put(loc, jet)) jets += 1;
+  for (const [loc, n, pod] of [...table.jets.map(([at, count]) => [at, count, false] as const), ...partRows(JETS).flatMap((one) => (PLACES[one.at] ? [[PLACES[one.at], Math.max(one.count, one.crits), podAt(one)] as [BuilderLocation, number, boolean]] : []))])
+    for (let i = 0; i < n; i += 1) if (put(loc, pod ? { ...jet, pod } : jet)) jets += 1;
   if (jets < mech.jump) {
     const left = mech.jump - jets;
     const order: BuilderLocation[] = [...(left % 2 === 1 ? (["CT"] as const) : []), "LL", "RL", "LT", "RT", "LT", "RT", "LT", "RT", "LL", "RL", "CT"];
@@ -577,8 +651,8 @@ export function readSheet(text: string, catalog: Catalog): BuilderMech {
   const sinkSlots = sinkKind === "Double" ? (unitTech === "clan" ? 2 : 3) : sinkKind === "Laser" ? 2 : 1;
   const sink: Cell = { kind: "sink", tech: unitTech };
   let sinks = 0;
-  const sinkRows = partRows(/heat ?sinks?\b|^DHS\b/i).flatMap((one) => (PLACES[one.at] && !loadOf(one.name) ? [[PLACES[one.at], Math.max(one.count, Math.floor(one.crits / sinkSlots))] as [BuilderLocation, number]] : []));
-  for (const [loc, n] of [...table.sinks, ...sinkRows]) for (let i = 0; i < n; i += 1) if (put(loc, sink, sinkSlots)) sinks += 1;
+  const sinkRows = partRows(SINKS).flatMap((one) => (PLACES[one.at] && !loadOf(one.name) ? [[PLACES[one.at], Math.max(one.count, Math.floor(one.crits / sinkSlots)), podAt(one)] as [BuilderLocation, number, boolean]] : []));
+  for (const [loc, n, pod] of [...table.sinks.map(([at, count]) => [at, count, false] as const), ...sinkRows]) for (let i = 0; i < n; i += 1) if (put(loc, pod ? { ...sink, pod } : sink, sinkSlots)) sinks += 1;
   const outside = heatSinks - Math.min(heatSinks, Math.floor((mech.rating ?? tons * walk) / 25)) - sinks;
   if (outside > 0) {
     let more = outside;

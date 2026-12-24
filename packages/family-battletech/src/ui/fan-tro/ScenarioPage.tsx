@@ -1,6 +1,7 @@
-// One battle from a fan site that is still online, in our words (data/site-scenarios.ts), with the link to its page.
+// One battle from a fan site, in our words (data/site-scenarios.ts), with the link to its page.
 import { EntryPage } from "@salvage-rights/shared";
 import { Link, useSearchParams } from "react-router";
+import { ARCHAEOLOGY_LEADS } from "../../data/archaeology-leads";
 import { SITE_SCENARIOS } from "../../data/site-scenarios";
 import { SCENARIOS_PAGE, siteHref } from "./archaeology";
 import { RuleList } from "./HexapodRules";
@@ -16,6 +17,7 @@ export default function ScenarioPage() {
   const scenario = SITE_SCENARIOS.find((one) => one.id === params.get("id"));
   if (scenario === undefined) return <NotFound back={BACK} what="scenario" />;
   const { site, maker, name, line, url, language, pages, parts, ours } = scenario;
+  const gone = ARCHAEOLOGY_LEADS.find((lead) => lead.id === site)?.offline === true;
   const english = language === undefined ? undefined : translated(url);
   return (
     <EntryPage
@@ -25,10 +27,10 @@ export default function ScenarioPage() {
       line={line}
       source={
         <>
-          <p>The site is still online, so the wording here is ours. Its page has the story and any pictures.</p>
+          <p>{gone ? "The site is no longer online. The wording here is ours, and the link opens a saved copy of its page." : "The site is still online, so the wording here is ours. Its page has the story and any pictures."}</p>
           <p className="ft-links">
             <a className="bt-button bt-button--secondary" href={url} target="_blank" rel="noreferrer">
-              {language === undefined ? "Original page" : `Original page, in ${language}`}
+              {gone ? "Saved copy of the page" : language === undefined ? "Original page" : `Original page, in ${language}`}
             </a>
             {english !== undefined && (
               <a className="bt-button bt-button--secondary" href={english} target="_blank" rel="noreferrer">

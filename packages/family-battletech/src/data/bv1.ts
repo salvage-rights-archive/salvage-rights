@@ -15,6 +15,7 @@ import { SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
 import { VIDEO_GAME_BV } from "./video-game-weapons";
 import { HAWKEYE_FACTOR, HAWKEYE_ID, ORION_BV } from "./orion-gear";
+import { DAMAGE_INC_BV, GAUSS_BEAR_BV, GAUSS_BEAR_NO_BV } from "./old-site-gear";
 import { ATHENA_IDS, FROGGIE_BV, SPEAR_FACTOR } from "./froggie-gear";
 import { SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { bookPage, rulesetOf } from "./rulesets";
@@ -62,8 +63,8 @@ export const TARGET_MOVEMENT = {
 export const MOVEMENT_HEAT = { page: 21, walking: 1, running: 2, jumpPerHex: 1, jumpMinimum: 3 };
 
 /** Ammunition that is not explosive for the Defensive Battle Rating: Gauss rifle ammunition does not explode (p. 137), the rifle itself counts as a ton instead (p. 153). */
-export const INERT_AMMO = { page: 137, stems: ["ammo-gauss-rifle", "ammo-heavy-gauss-rifle", "ammo-light-gauss-rifle", "ammo-gauss-rifle-penetrator"] };
-export const GAUSS = { page: 153, stems: ["gauss-rifle", "heavy-gauss-rifle", "light-gauss-rifle"] };
+export const INERT_AMMO = { page: 137, stems: ["ammo-gauss-rifle", "ammo-heavy-gauss-rifle", "ammo-light-gauss-rifle", "ammo-gauss-rifle-penetrator", "ammo-ultra-gauss-cannon"] };
+export const GAUSS = { page: 153, stems: ["gauss-rifle", "heavy-gauss-rifle", "light-gauss-rifle", "ultra-gauss-cannon"] };
 /** CASE: the rows that protect a location's explosive ammunition (p. 153). */
 export const CASE_STEMS = ["case"];
 
@@ -71,8 +72,8 @@ export const CASE_STEMS = ["case"];
  * "most heat-intensive manner possible" of p. 153: the page names Ultra and Streak alone. Patterns on the catalog id. */
 export const HEAT_MULTIPLIER = {
   page: 153,
-  ultra: { pattern: /^ultra-ac-/, factor: 2 },
-  streak: { pattern: /^streak-srm-/, factor: 0.5 },
+  ultra: { pattern: /^ultra-(ac|caseless-ac|gauss-cannon)-/, factor: 2 },
+  streak: { pattern: /^streak-(srm|mrm)-/, factor: 0.5 },
   rotary: { pattern: /^rotary-ac-/, factor: 6, page: 132 },
 };
 /** Stealth armor (p. 154): 10 more maximum potential heat in the heat efficiency step, and 0.2 more on the Speed Factor. */
@@ -154,7 +155,7 @@ export function bv1Book(editionId: string | undefined): Bv1Book {
 /** Items the tables give no BV of their own, though the defensive rules use them (note C, p. 157-158). */
 export const NO_BV_OF_THEIR_OWN = { page: 157, stems: ["case", "masc", "tsm"] };
 /** Equipment the book counts as defensive (p. 152): anti-missile systems with their ammunition, anti-personnel pods and ECM suites. Everything else is offensive. */
-export const DEFENSIVE_STEMS = ["ams", "a-pods", "guardian-ecm-suite", "ecm-suite", "laser-anti-missile-system", "angel-ecm", "black-knight-ews"]; // the laser anti-missile system and the Angel are Maximum Tech's (p. 90), the Black Knight is fan-made (data/orion-gear.ts)
+export const DEFENSIVE_STEMS = ["ams", "a-pods", /* fan-made (data/old-site-gear.ts) */ "advanced-ams", "advanced-laser-ams", "improved-a-pods", "guardian-ecm-suite", "ecm-suite", "laser-anti-missile-system", "angel-ecm", "black-knight-ews"]; // the laser anti-missile system and the Angel are Maximum Tech's (p. 90), the Black Knight is fan-made (data/orion-gear.ts)
 /** The anti-missile system's ammunition, which is defensive with it. */
 export const DEFENSIVE_AMMO_STEMS = ["ammo-ams"];
 /** The physical weapons (the Other Equipment tables, pp. 157-158): damage times a factor. A hatchet does a club's damage, 1 for every 5 tons (p. 40); a sword's is 1 for every 10 tons,
@@ -420,6 +421,9 @@ const SOLARIS7_BV1 = new Map<string, Bv1Entry>([
   ...Object.entries(CLAN_2830_BV1).map(([id, [bv, ammoBv]]): [string, Bv1Entry] => [id, { bv, ammoBv, pages: [] }]),
   [COMNET_ID, { bv: 0, pages: [] }],
   ...["is", "clan"].map((tech): [string, Bv1Entry] => [`${HEDGEHOG_ID}-${tech}`, { bv: HEDGEHOG_BV[0], ammoBv: HEDGEHOG_BV[1], pages: [] }]),
+  // Damage Inc. and the Gauss Bear: the same figure under both systems, but for a ton of ammunition.
+  ...Object.entries({ ...DAMAGE_INC_BV, ...GAUSS_BEAR_BV }).map(([id, v]): [string, Bv1Entry] => [id, { bv: v.bv, ...(v.ammoBv1 === undefined ? {} : { ammoBv: v.ammoBv1 }), pages: [] }]),
+  ...GAUSS_BEAR_NO_BV.map((id): [string, Bv1Entry] => [id, { bv: 0, pages: [] }]),
   // Froggie's BattleTech Page and the video games' weapons: the same figure under both systems.
   ...Object.entries(FROGGIE_BV).map(([id, [bv, ammoBv]]): [string, Bv1Entry] => [id, { bv, ...(ammoBv === undefined ? {} : { ammoBv }), pages: [] }]),
   ...Object.entries(ORION_BV).map(([id, bv]): [string, Bv1Entry] => [id, { bv, pages: [] }]),
@@ -428,6 +432,7 @@ const SOLARIS7_BV1 = new Map<string, Bv1Entry>([
   ...Object.entries(SOLARIS7_WEAPON_VALUES).map(([id, v]): [string, Bv1Entry] => [id, { bv: v.bv, ammoBv: v.ammoBv1, pages: [] }]),
 ]);
 const SOLARIS7_BV1_AMMO = new Map<string, Bv1AmmoEntry>([
+  ...Object.entries(DAMAGE_INC_BV).flatMap(([id, { ammoBv1 }]): [string, Bv1AmmoEntry][] => (ammoBv1 === undefined ? [] : [[`ammo-${id}`, { ammoBv: ammoBv1, pages: [] }]])),
   ...Object.entries(FROGGIE_BV).flatMap(([id, [, ammoBv]]): [string, Bv1AmmoEntry][] => (ammoBv === undefined ? [] : [[`ammo-${id}`, { ammoBv, pages: [] }]])),
   ...Object.entries(CLAN_2830_BV1).map(([id, [, ammoBv]]): [string, Bv1AmmoEntry] => [`ammo-${id}`, { ammoBv, pages: [] }]),
   ...["is", "clan"].map((tech): [string, Bv1AmmoEntry] => [`ammo-${HEDGEHOG_ID}-${tech}`, { ammoBv: HEDGEHOG_BV[1], pages: [] }]),
