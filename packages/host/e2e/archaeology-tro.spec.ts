@@ -648,3 +648,25 @@ test("Mechworld and the ComStar prototypes: site, rules, campaigns and sheets ar
     }
   }
 });
+
+test("Old BattleTech's 'Mechs: site, list, an OmniMech's sheet, editor and card are clean at 320 px and on a laptop", async ({ page }, info) => {
+  test.setTimeout(240_000);
+  for (const [name, path] of [
+    ["oldbattletech", `${FAN}/archaeology/site?id=oldbattletech`],
+    ["oldbattletech-units", `${FAN}/units?maker=${encodeURIComponent("Old BattleTech")}`],
+    ["hades", `${DEV}/battletech/classic/sheet?id=mfuk-hades&c=mfuk-hades-d`],
+    ["hades-editor", `${DEV}/battletech/classic/editor?id=mfuk-hades&c=mfuk-hades-d`],
+    ["lung-yen", `${DEV}/battletech/classic/sheet?id=oldbt-lu-5-yn`],
+  ] as const) {
+    for (const width of [320, 1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(path);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      await expect(page.getByText("Loading.")).toHaveCount(0);
+      if (name.startsWith("hades")) await expect(page.getByText("Ultra AC/20").first()).toBeAttached();
+      expect((await new AxeBuilder({ page }).analyze()).violations, name).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
+      await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
+    }
+  }
+});

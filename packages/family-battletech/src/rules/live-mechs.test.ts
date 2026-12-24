@@ -7,14 +7,22 @@ import { battleValueOf } from "./battle-value";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import { runChecks } from "./checks";
-import { fanMechOf, isFanMech } from "./fan-mechs";
+import { fanMechOf, fanOmniMechOf, isFanMech } from "./fan-mechs";
 import type { LiveMechsDigest } from "./live-mechs";
 import { weights } from "./mech";
 import { readDigest } from "./testdata/read-digest";
 
 const BLOCKS = ["no-table-row", "no-ammunition-row", "unknown-mount", "jump-equipment", "pv-needs-card", "damage-blocked"];
 /** The pages that print one. The Victor's says 1,893; its row says so to the player. */
-const PRINTED: Readonly<Record<string, number>> = { "froggie-hbk-6g": 1283, "froggie-vtr-10l2": 1879, "froggie-thunderbolt-iic-3": 1920, "future-caz-1l": 1215, "comstar-rnk-1d": 2423, "comstar-tnt-1a": 1656 };
+const PRINTED: Readonly<Record<string, number>> = { "froggie-hbk-6g": 1283, "froggie-vtr-10l2": 1879, "froggie-thunderbolt-iic-3": 1920, "future-caz-1l": 1215, "comstar-rnk-1d": 2423, "comstar-tnt-1a": 1656,
+  "mfuk-axm-2na": 1156, "mfuk-cn9-ylw4": 1327, "mfuk-dreadnought-mk-i": 1204, "mfuk-highlander-iic-uk": 2797, "mfuk-hydra": 1855, "mfuk-jagermech-iic": 2732, "mfuk-jagermech-iic-v2": 2822, "mfuk-mackie-m5k-10e": 1864,
+  "mfuk-templar-crg-1g": 1030, "mfuk-warhammer-6-wdr": 2330, "mfuk-iron-bear-prime": 1781, "mfuk-iron-bear-a": 1585, "mfuk-iron-bear-b": 1947, "mfuk-iron-bear-c": 2255, "mfuk-iron-bear-d": 1655, "mfuk-iron-bear-e": 1857,
+  "mfuk-lykophos-prime": 2647, "mfuk-lykophos-a": 2729, "mfuk-lykophos-b": 2961, "mfuk-lykophos-c": 3133, "mfuk-tree-frog-prime": 1533, "mfuk-tree-frog-a": 1502, "mfuk-tree-frog-b": 1326, "mfuk-tree-frog-c": 1585,
+  "mfuk-tree-frog-d": 1935, "mfuk-wind-coyote-prime": 1593, "mfuk-wind-coyote-a": 1391, "mfuk-wind-coyote-b": 1593, "mfuk-wind-coyote-c": 1434, "mfuk-wind-coyote-d": 1369, "mfuk-wind-coyote-e": 1616, "mfuk-wotan-prime": 2582,
+  "mfuk-wotan-a": 2603, "mfuk-wotan-b": 1996, "mfuk-wotan-c": 2706, "oldbt-shd-2l": 936, "oldbt-mad-cat-ghost": 2351,
+  // MechForce UK prints the C3 computer apart: 1,526 and 259, 2,012 and 293, 1,744 and 274, 1,661 and 339.
+  "mfuk-full-metal-jacket-mk-iii": 1785, "mfuk-ironclad-mk-ii": 2305, "mfuk-katyusha-1b": 2018, "mfuk-rifleman-ii-a": 2000,
+};
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -41,6 +49,29 @@ describe("the text-only 'Mechs of sites still online", () => {
       expect(conversion.unit.card.pv ?? 0).toBeGreaterThan(0);
       if (PRINTED[id] !== undefined) expect([id, battleValueOf(record, catalog).total]).toEqual([id, PRINTED[id]]);
       expect(record.notes["overview"]).toContain(page);
+    }
+  });
+
+  it("gives each OmniMech as one unit, by its own id and by the id of any of its configurations", async () => {
+    const omnis = new Map<string, string[]>();
+    for (const [id, , , , , , , , , omni] of LIVE_MECHS) if (omni !== undefined) omnis.set(omni, [...(omnis.get(omni) ?? []), id]);
+    expect([...omnis].map(([omni, ids]) => [omni, ids.length])).toEqual([
+      ["mfuk-hades", 7],
+      ["mfuk-iron-bear", 6],
+      ["mfuk-lykophos", 4],
+      ["mfuk-tree-frog", 5],
+      ["mfuk-wind-coyote", 6],
+      ["mfuk-wotan", 5],
+      ["mfuk-timber-wolf", 2],
+      ["oldbt-steam-hammer", 5],
+      ["oldbt-mad-cat", 3],
+    ]);
+    for (const [omni, ids] of omnis) {
+      const whole = await fanOmniMechOf(omni, catalog, readDigest);
+      expect([omni, whole?.configurationId, whole?.chassis.configurations.map((one) => one.id)]).toEqual([omni, undefined, ids]);
+      expect((await fanOmniMechOf(ids[1] ?? "", catalog, readDigest))?.configurationId).toBe(ids[1]);
+      const mounts = (whole?.chassis.configurations ?? []).flatMap((one) => one.mounts.map((mount) => mount.id));
+      expect([omni, new Set(mounts).size]).toEqual([omni, mounts.length]);
     }
   });
 });

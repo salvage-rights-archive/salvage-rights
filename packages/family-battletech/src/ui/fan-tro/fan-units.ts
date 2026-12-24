@@ -362,10 +362,10 @@ const bcg3025Units = (): FanUnit[] => {
 
 /** The text-only 'Mechs of sites still online (rules/live-mechs.ts). */
 const liveMechUnits = (): FanUnit[] =>
-  LIVE_MECHS.map(([id, chassis, model, tons, site, page, by]) => {
-    const query = `id=${encodeURIComponent(id)}`;
-    const name = `${chassis} ${model}`;
-    return {
+  LIVE_MECHS.flatMap(([id, chassis, model, tons, site, page, by, , , omni]) => {
+    const query = omni === undefined ? `id=${encodeURIComponent(id)}` : `id=${encodeURIComponent(omni)}&c=${encodeURIComponent(id)}`;
+    const name = `${chassis} ${model}`.trim();
+    const unit: FanUnit = {
       chassis,
       type: "'Mech",
       mass: massText(tons),
@@ -383,7 +383,12 @@ const liveMechUnits = (): FanUnit[] =>
         { game: "Classic", wired: true },
         { game: "Alpha Strike", wired: true },
       ],
+      ...(omni === undefined ? {} : { omni }),
     };
+    if (omni === undefined || LIVE_MECHS.find((row) => row[9] === omni)?.[0] !== id) return [unit];
+    // Two OmniMechs of one name: the base says whose configurations it carries.
+    const twin = LIVE_MECHS.some((row) => row[1] === chassis && row[9] !== omni);
+    return [baseUnit(unit, omni, twin ? model : "", PAGES.mech), unit];
   });
 
 /** The designs of Built for War (rules/built-for-war.ts), each Omni with its base before its configurations. A test holds every card to be complete. */

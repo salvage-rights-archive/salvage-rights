@@ -1,5 +1,7 @@
 // 'Mechs that sites still online give as text only, with no file our import could read: built here with credit and a link, and none of their story kept. Light index
 // only; the unit files are in the Dig Digests (rules/live-mechs.ts). A new site is a line of LIVE_MECH_SITES and its rows.
+import { OLD_BATTLETECH, OLD_BATTLETECH_MECHS } from "./old-battletech-mechs";
+
 export const LIVE_MECHS_DIGEST = "site/live-mechs";
 
 export interface LiveMechSite {
@@ -13,10 +15,10 @@ const OPEN_TRO: LiveMechSite = { id: "aanhet", maker: "Denebola's Warriors and O
 const FROGGIE: LiveMechSite = { id: "ajfroggie", maker: "Froggie's BattleTech Page" };
 const INTO_THE_FUTURE: LiveMechSite = { id: "battletechfuture", maker: "Battletech Into The Future", edition: "total-warfare" };
 const COMSTAR_BLOG: LiveMechSite = { id: "comstar_home_blog", maker: "ComStar blog", edition: "total-warfare" };
-export const LIVE_MECH_SITES: readonly LiveMechSite[] = [OPEN_TRO, FROGGIE, INTO_THE_FUTURE, COMSTAR_BLOG];
+export const LIVE_MECH_SITES: readonly LiveMechSite[] = [OPEN_TRO, FROGGIE, INTO_THE_FUTURE, COMSTAR_BLOG, OLD_BATTLETECH];
 
-/** [id, chassis, model, tons, site, its page, designer where the page names one, what a player should know of our build, tons its page leaves unused] */
-export type LiveMechRow = readonly [id: string, chassis: string, model: string, tons: number, site: LiveMechSite, page: string, by?: string, remark?: string, unused?: number];
+/** [id, chassis, model, tons, site, its page, designer where the page names one, what a player should know of our build, tons its page leaves unused, the OmniMech it is a configuration of] */
+export type LiveMechRow = readonly [id: string, chassis: string, model: string, tons: number, site: LiveMechSite, page: string, by?: string, remark?: string, unused?: number, omni?: string];
 export const LIVE_MECHS: readonly LiveMechRow[] = [
   ["opentro-bl-9-knt2", "Black Knight", "BL-9-KNT2", 75, OPEN_TRO, "http://games.aanhet.net/bt/mc_bknight.html", undefined, "Its page calls it BL-9-KNT. An official design has that name, so ours has the next number. We gave it the triple-strength myomer of its text and the endo steel of its heading."],
   ["opentro-cda-3t", "Cicada", "CDA-3T", 40, OPEN_TRO, "http://games.aanhet.net/bt/mc_cicade.html"],
@@ -36,4 +38,5 @@ export const LIVE_MECHS: readonly LiveMechRow[] = [
   ["future-caz-1l", "Cazador", "CAZ-1L", 50, INTO_THE_FUTURE, "https://battletechfuture.com/battletech-homebrew-rules/caz-series-cazador-is/", "Professor Heyteen", "It is not the Clans' 35-ton Cazador. We chose the place of its heat sinks and jump jets."],
   ["comstar-rnk-1d", "Ragnarok", "RNK-1D", 50, COMSTAR_BLOG, "https://comstar.home.blog/2023/12/16/bad-moon-mercenaries-it-all-costs-c-bills/", undefined, "A prototype for the blog's Bad Moon campaign. Its sheet leaves 2 tons unused.", 2],
   ["comstar-tnt-1a", "Tantrum", "TNT-1A", 50, COMSTAR_BLOG, "https://comstar.home.blog/2023/12/16/bad-moon-mercenaries-it-all-costs-c-bills/", undefined, "A prototype for the blog's Bad Moon campaign. Its sheet leaves half a ton unused.", 0.5],
+  ...OLD_BATTLETECH_MECHS,
 ];

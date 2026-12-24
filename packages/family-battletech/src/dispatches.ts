@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
+    kind: "added",
+    title: "MechForce UK's own 'Mechs, from Old BattleTech",
+    text: "MechForce UK, the British fan club, once had 'Mechs and miniatures of its own. The German site Old BattleTech still gives them, but only as printed sheets that no program can open. 54 of them are now under Fan units, 35 of those as configurations of seven OmniMechs, such as the Hades, the Wotan and the Tree Frog. With them come twelve designs of the site's readers, among them Sven Fuhrken's Steam Hammer, a Taurian OmniMech.",
+  },
+  {
+    date: "2026-12-24",
     kind: "patched",
     title: "OmniMech sheets open with every slot in order",
     text: "When you opened an OmniMech's web page or text sheet, a layout could put a pod in a slot the base already used for a jump jet or its endo steel. The base now goes in first, and the pods go around it. LRM and SRM ammunition of a special kind, such as Semi-Guided, now keeps its launcher size when a sheet is read. And Gauss or autocannon ammunition in an OmniMech's arm is no longer reported as if it were the gun, which costs the arm its hand and lower arm.",
