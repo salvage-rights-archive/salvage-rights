@@ -624,3 +624,35 @@
     display: block;
   }
 }
+
+// A magazine's issues: short links side by side, as many to a row as fit.
+.ft-issues {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: var(--sr-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  a,
+  &__none {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    min-height: 44px;
+    padding: var(--sr-space-1) var(--sr-space-2);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+    overflow-wrap: anywhere;
+  }
+
+  &__none {
+    border-style: dashed;
+  }
+
+  &--long {
+    grid-template-columns: repeat(auto-fill, minmax(4.75rem, 1fr));
+    gap: var(--sr-space-1);
+  }
+}

@@ -5,6 +5,7 @@ import { ARCHAEOLOGY_LEADS } from "../../data/archaeology-leads";
 import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { FANZINES } from "../../data/fanzines";
+import type { FanzineIssue } from "../../data/fanzines";
 import { familyState, itemWiring, wiringState } from "../../data/fan-tro-wiring";
 import { LIVE_FICTION } from "../../data/live-fiction";
 import { PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
@@ -160,11 +161,19 @@ export const useWritings = () => useDigest<readonly Solaris7Writing[]>(SOLARIS7_
 
 // Fanzines: one row for each magazine; its articles and their authors are searched too.
 
-export const FANZINE_ROWS: readonly ListRow[] = FANZINES.map(({ id, title, by, about, issues }) => ({
+export const ALL_ONLINE = "Online";
+export const SOME_ONLINE = "Partly online";
+export const NOT_ONLINE = "Not found online";
+const onlineState = (issues: readonly FanzineIssue[]): string => {
+  const linked = issues.filter((issue) => issue.url !== undefined).length;
+  return linked === issues.length ? ALL_ONLINE : linked > 0 ? SOME_ONLINE : NOT_ONLINE;
+};
+export const FANZINE_ROWS: readonly ListRow[] = FANZINES.map(({ id, title, by, about, language, run, issues }) => ({
   id,
   name: title,
-  meta: `${count(issues.length, "issue", "issues")} · ${by}`,
+  meta: [run ?? count(issues.length, "issue", "issues"), ...(language === "English" ? [] : [`in ${language}`]), ...(onlineState(issues) === ALL_ONLINE ? [] : [onlineState(issues)]), by].join(" · "),
   to: fanzineHref(id),
+  values: { language: [language], online: [onlineState(issues)] },
   search: [about, ...issues.flatMap((issue) => [issue.name, ...(issue.contents ?? []).flatMap(([name, author]) => [name, author])])].join(" "),
 }));
 

@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
     kind: "added",
+    title: "Fanzines: every fan magazine we hold, and where to read it",
+    text: "The Fanzines page had six magazines; now it lists all we hold, from MekTek and Future Wars to Magistracy Monthly and The Heat Sink. Among them are the club papers of MechForce UK and MechForce Germany, and magazines in German and Spanish. Each issue is linked where it is kept: with its makers where they still have it, or at an archive, most often Sarna.net. A few we could not find online, and the page says so. If you know where one is, or made one, tell us.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
     title: "Fan fiction in other languages: a Translate button",
     text: "Some of the fan fiction we link to is in German, Italian, Japanese, Russian or Spanish. The list now says which language a work is in, and Translate opens the same page in English through Google Translate. It gets the sense, not the style. PDFs cannot be opened this way, and one Russian site refuses it, so those have no button.",
   },
