@@ -259,6 +259,10 @@ describe("Printed sheet conventions", () => {
     const withMasc = editRecord(await recordOf(mordelBiped()), (d) => plus(d, "m", "masc-is", "LT", 6));
     const masc = sheetFacts(withMasc, catalog);
     expect([masc.walk, masc.walkBest, masc.run, masc.runBest]).toEqual(["4", undefined, "6", "8"]);
+    // A Supercharger alone gives what MASC does, and the two together 2.5 times the Walking MP.
+    const supercharged = editRecord(await recordOf(mordelBiped()), (d) => plus(d, "s", "supercharger-is", "LT", 7));
+    expect(sheetFacts(supercharged, catalog).runBest).toBe("8");
+    expect(sheetFacts(editRecord(withMasc, (d) => plus(d, "s", "supercharger-is", "LT", 7)), catalog).runBest).toBe("10");
     const tsm = sheetFacts(editRecord(await recordOf(mordelBiped()), (d) => void (d.chassis.myomer = "tsm")), catalog);
     expect([tsm.walk, tsm.walkBest, tsm.run, tsm.runBest]).toEqual(["4", "5", "6", "8"]);
     expect((await drawn(withMasc)).lines).toContain("Running: 6 [8]");

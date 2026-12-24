@@ -23,7 +23,7 @@ import { jumpPackMP } from "../../rules/bv1";
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
 import { configurationLevel } from "../../rules/omni";
-import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, tidy, tsmOf } from "../../rules/walk";
+import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, stemOf, tidy, tsmOf } from "../../rules/walk";
 import type { Layout, LocationCode, MechRecord } from "../../rules/mech";
 import { lamModes, lamMovementLines } from "../../rules/lam-modes";
 import { quirkedHeat } from "../../rules/quirks";
@@ -71,7 +71,7 @@ export interface SheetFacts {
   walk: string;
   run: string;
   jump: string;
-  /** The most the myomer can give, printed in brackets after the figure (`Running: 6 [8]`); absent when there is no MASC or TSM. */
+  /** The most the myomer or a supercharger can give, printed in brackets after the figure (`Running: 6 [8]`); absent when there is none. */
   walkBest: string | undefined;
   runBest: string | undefined;
   /** What armor or a shield takes off the movement above, in a few words; absent when nothing does. */
@@ -173,12 +173,14 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const penalty = movementPenalty(record, catalog);
   const moved = walk === null ? null : penalisedMovement(walk, penalty);
   const taken = (mp: number, by: number) => String(Math.max(0, mp - by));
-  // The sheet brackets what MASC (double the Walking MP) and TSM (+1 Walking MP once the heat scale has taken its 1, as the Battle Value counts it) can give.
+  // The sheet brackets what MASC or a Supercharger (double the Walking MP; both, 2.5 times, rounded up: TO:AUE p. 157) and TSM (+1 Walking MP once the heat
+  // scale has taken its 1) can give, as the Battle Value counts them.
   const { items } = equipmentItems(record, catalog);
   const tsm = tsmOf(record, items) !== undefined;
   const masc = mascOf(record, items).mounts.length > 0;
+  const supercharger = items.some((item) => stemOf(item.row.id) === "supercharger");
   const walkMost = moved === null ? 0 : tsm ? moved.walk + BV_METHOD.tsmWalkBonus : moved.walk;
-  const runMost = moved === null ? 0 : Math.max(0, (masc ? moved.walk * 2 : Math.ceil(walkMost * 1.5)) - penalty.run);
+  const runMost = moved === null ? 0 : Math.max(0, (masc && supercharger ? Math.ceil(walkMost * 2.5) : supercharger ? walkMost * 2 : masc ? moved.walk * 2 : Math.ceil(walkMost * 1.5)) - penalty.run);
   const sinks = record.chassis.heatSinks;
   const more = sinks.extra ?? [];
   const capacity = heatSinkCapacity(record);
