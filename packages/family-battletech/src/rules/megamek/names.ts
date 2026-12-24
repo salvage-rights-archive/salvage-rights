@@ -23,11 +23,31 @@ export function spellings(raw: string): { names: string[]; tech?: "inner-sphere"
 
 /** A special munition's bin as the table names it: one row a munition for every launcher it feeds ("Ammo LRM-20 Artemis-capable" is
  * Artemis-Capable Missile Ammo, "Ammo ATM-6 ER" is ER ATM Ammo); the launchers on the unit give it its shots. */
+const SPECIAL_MISSILES: [RegExp, string][] = [
+  [/semi-?guided/i, "Semi-Guided LRM Ammo"],
+  [/swarm-?i\b/i, "Swarm-I LRM Ammo"],
+  [/swarm/i, "Swarm LRM Ammo"],
+  [/thunder-active/i, "Thunder-Active LRM Ammo"],
+  [/thunder-augmented/i, "Thunder-Augmented LRM Ammo"],
+  [/thunder-inferno/i, "Thunder-Inferno LRM Ammo"],
+  [/thunder-vibrabomb/i, "Thunder-Vibrabomb LRM Ammo"],
+  [/thunder(?!bolt)/i, "Thunder LRM Ammo"],
+  [/incendiary/i, "Incendiary LRM Ammo"],
+  [/inferno/i, "Inferno SRM Ammo"],
+  [/harpoon/i, "Harpoon SRM Ammo"],
+  [/tear gas/i, "Tear Gas SRM Ammo"],
+  [/fragmentation/i, "Fragmentation Missile Ammo"],
+];
 function munitionSpellings(rest: string): string[] {
   if (!/\bammo\b/i.test(rest)) return [];
   if (/artemis\s*v-?capable/i.test(rest)) return ["Artemis V-Capable Missile Ammo"];
   if (/artemis-?capable/i.test(rest)) return ["Artemis-Capable Missile Ammo"];
   if (/narc-?capable/i.test(rest)) return ["Narc-Capable Missile Ammo"];
+  // "Semi-Guided LRM 5 Ammo": the old builders and players name the launcher's size too.
+  if (/\b[LS]RM[- ]?\d+\b/.test(rest) && !/streak|improved|enhanced/i.test(rest)) {
+    const special = SPECIAL_MISSILES.find(([word]) => word.test(rest));
+    if (special) return [special[1]];
+  }
   const atm = /\bi?ATM-?\d+\s+(ER|HE)\b/i.exec(rest);
   return atm ? [`${(atm[1] ?? "").toUpperCase()} ATM Ammo`] : [];
 }

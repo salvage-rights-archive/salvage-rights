@@ -3,9 +3,10 @@
 // as its text; one that gives every table cell a line of its own is joined back into rows first.
 import { INTERNAL_STRUCTURE } from "../../data/chassis";
 import type { Catalog, EquipmentRow } from "../catalog";
+import { ARM_HEAVY } from "../checks";
 import { fixed, tell } from "./mech";
 import type { BuilderLocation, BuilderMech, Cell, Tech } from "./mech";
-import { LIMBS_AND_SIDES, PLACES, packer } from "./pack";
+import { LIMBS_AND_SIDES, LIMBS_FIRST, PLACES, packer } from "./pack";
 import { ours, rowFinder, slotCounter } from "./skunkworks";
 
 const QUAD_LEGS: Record<string, BuilderLocation> = { FLL: "LA", LFL: "LA", FRL: "RA", RFL: "RA", RLL: "LL", LRL: "LL", RRL: "RL" };
@@ -430,12 +431,20 @@ function partTechs(lines: Record<"structure" | "engine" | "sinks" | "armor", str
 
 /** `which`: a layout of an OmniMech's sheet that has a table for each (`sheetLayouts`), or its base alone. */
 export function readSheet(text: string, catalog: Catalog, which?: number | "base"): BuilderMech {
-  const made = packedSheet(text, catalog, which, []);
-  const short = (mech: BuilderMech): boolean => mech.notes.some((note) => /found no free slots|has no free slot for/.test(note));
+  const short = (mech: BuilderMech): boolean => mech.notes.some((note) => /found no free slots|has no free slot for|does not fit where/.test(note));
+  const count = which === undefined ? 0 : sheetLayouts(text).length;
+  // An OmniMech's endo steel and ferro-fibrous armor belong to its base: they go where every layout leaves room.
+  const shared = (without: Packing["without"]): Packing["shared"] => {
+    if (count === 0) return undefined;
+    const every = (["base", ...Array(count).keys()] as const).map((one) => packedSheet(text, catalog, one, { without, measure: true }).slots);
+    return Object.fromEntries(LIMBS_FIRST.map((loc) => [loc, Math.min(...every.map((slots) => slots[loc].filter((cell) => cell === null).length))])) as Packing["shared"];
+  };
+  const pack = (without: Packing["without"]): BuilderMech => packedSheet(text, catalog, which, { without, shared: shared(without) });
+  const made = pack([]);
   if (!short(made)) return made;
   // A sheet without a line for the actuators may have left some out: a design that fits only so did.
   for (const without of [["hand"], ["hand", "lower arm"]] as const) {
-    const bare = packedSheet(text, catalog, which, without);
+    const bare = pack(without);
     if (short(bare)) continue;
     tell(bare, `The design fits only without ${without.join(" and ")} actuators, which the sheet does not mention, so its arms have none.`);
     return bare;
@@ -443,8 +452,15 @@ export function readSheet(text: string, catalog: Catalog, which?: number | "base
   return made;
 }
 
-/** `without`: the actuators to leave out of both arms where the sheet does not list them. */
-function packedSheet(text: string, catalog: Catalog, which: number | "base" | undefined, without: readonly ("hand" | "lower arm")[]): BuilderMech {
+interface Packing {
+  /** The actuators to leave out of both arms where the sheet does not list them. */
+  without: readonly ("hand" | "lower arm")[];
+  /** The free slots at the end of each location that every layout has. */
+  shared?: Record<BuilderLocation, number> | undefined;
+  /** Only the items, to see what stays free. */
+  measure?: true;
+}
+function packedSheet(text: string, catalog: Catalog, which: number | "base" | undefined, { without, shared, measure }: Packing): BuilderMech {
   const whole = sheetLines(text);
   const first = starts(whole)[0];
   const layouts = which === undefined || first === undefined ? undefined : layoutsOf(whole, first);
@@ -593,8 +609,10 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
     for (const [loc, side] of [["LA", "L"], ["RA", "R"]] as const) {
       const listed = new RegExp(String.raw`\b${side}: ?([A-Za-z+]+)`).exec(actuators.replace(/^Actuators:?/i, ""))?.[1]?.toUpperCase();
       const needed = items.reduce((sum, one) => (one.at.startsWith(loc) ? sum + (one.load ? Math.max(1, one.crits) : one.count * sizeOf(one, one.tech)) : sum), 0);
-      const lower = listed ? /\+LA/.test(listed) : needed <= 9 && !without.includes("lower arm");
-      const hand = listed ? /\+H/.test(listed) : needed <= 8 && !without.includes("hand");
+      // On an OmniMech these weapons take the lower arm and the hand off (TechManual p.57).
+      const heavy = mech.omni && items.some((one) => one.at.startsWith(loc) && !one.load && one.item !== undefined && ARM_HEAVY.test(one.item.id));
+      const lower = heavy ? false : listed ? /\+LA/.test(listed) : needed <= 9 && !without.includes("lower arm");
+      const hand = heavy ? false : listed ? /\+H/.test(listed) : needed <= 8 && !without.includes("hand");
       for (const part of ["Shoulder", "Upper Arm Actuator", ...(lower ? ["Lower Arm Actuator"] : []), ...(hand ? ["Hand Actuator"] : [])]) put(loc, fixed(part));
     }
   }
@@ -608,13 +626,17 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
     return loc.endsWith("A") ? `${next}${loc}` : `${loc}${next}`;
   };
   const unknown = new Set<string>();
-  for (const one of items) {
+  // A layout's own items go in after everything of the base, so that the base has the same slots in each.
+  const isPod = (one: { name: string }): boolean => layout !== undefined && /^\[Pod\]/i.test(one.name);
+  const placeItem = (one: (typeof items)[number]): void => {
     const itsTech = one.item?.techBase === "clan" || one.item?.techBase === "inner-sphere" ? one.item.techBase : one.tech;
-    const name = one.item?.name ?? (one.load ? `${one.load.feeds} Ammo` : bare(one.name));
+    // A special load has one row for every size of launcher; its name here says which size it is for.
+    const launcher = one.load && one.item?.feeds && one.item.shotsPerTon === undefined ? /\b([LS]RM)[- ]?(\d+)$/.exec(one.load.feeds) : null;
+    const name = one.item && launcher ? one.item.name.replace(/(?:[LS]RM|Missile) Ammo$/, `${launcher[1] ?? ""} ${launcher[2] ?? ""} Ammo`) : (one.item?.name ?? (one.load ? `${one.load.feeds} Ammo` : bare(one.name)));
     if (name === "Triple-Strength Myomer") {
       const loc = PLACES[one.at];
       if (loc) for (let i = 0; i < Math.max(1, one.crits); i += 1) put(loc, { kind: "item", name, tech: itsTech });
-      continue;
+      return;
     }
     if (!one.item) unknown.add(name);
     const cell: Cell = { kind: "item", name, tech: itsTech, ...((podded ? /^\[Pod\]/i.test(one.name) : mech.omni && !/^(?:MASC|Supercharger)$/.test(name)) ? { pod: true } : {}) };
@@ -622,7 +644,8 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
     // A row of ammunition is as many bins as it has tons; half a ton is one bin.
     const times = one.load ? Math.max(1, Math.round(one.crits > 0 ? one.crits : one.mass)) : one.count;
     for (let i = 0; i < times; i += 1) place(name, splitOf(one.at, length, name), cell, length);
-  }
+  };
+  for (const one of items) if (!isPod(one)) placeItem(one);
   // What the statistics name with slots and weight but no place.
   for (const line of [...stats, ...block.slice(weapons + 1)]) {
     const part = /^(MASC|Supercharger|Targeting Computer)\b[^\d]*(\d+) +[\d.,]+$/i.exec(line);
@@ -637,12 +660,15 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
   // Jump jets and heat sinks: where the sheet has them, else where they usually go.
   const partRows = (pattern: RegExp) => table.rows.filter((one) => pattern.test(one.name));
   let jets = 0;
-  const podAt = (one: { name: string }): boolean => /^\[Pod\]/i.test(one.name);
   const jet: Cell = { kind: "item", name: /improved/i.test(table.rows.find((one) => /jump jet/i.test(one.name))?.name ?? "") ? "Improved Jump Jet" : "Jump Jet", tech: unitTech };
-  for (const [loc, n, pod] of [...table.jets.map(([at, count]) => [at, count, false] as const), ...partRows(JETS).flatMap((one) => (PLACES[one.at] ? [[PLACES[one.at], Math.max(one.count, one.crits), podAt(one)] as [BuilderLocation, number, boolean]] : []))])
-    for (let i = 0; i < n; i += 1) if (put(loc, pod ? { ...jet, pod } : jet)) jets += 1;
-  if (jets < mech.jump) {
-    const left = mech.jump - jets;
+  const jetRows = partRows(JETS).flatMap((one) => {
+    const loc = PLACES[one.at];
+    return loc ? [{ loc, n: Math.max(one.count, one.crits), pod: isPod(one) }] : [];
+  });
+  for (const { loc, n } of [...table.jets.map(([at, amount]) => ({ loc: at, n: amount })), ...jetRows.filter((one) => !one.pod)]) for (let i = 0; i < n; i += 1) if (put(loc, jet)) jets += 1;
+  const fixedJump = mech.jump - podsOf(JETS);
+  if (jets < fixedJump) {
+    const left = fixedJump - jets;
     const order: BuilderLocation[] = [...(left % 2 === 1 ? (["CT"] as const) : []), "LL", "RL", "LT", "RT", "LT", "RT", "LT", "RT", "LL", "RL", "CT"];
     let more = left;
     for (const loc of order) if (more > 0 && put(loc, jet)) more -= 1;
@@ -651,21 +677,35 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
   const sinkSlots = sinkKind === "Double" ? (unitTech === "clan" ? 2 : 3) : sinkKind === "Laser" ? 2 : 1;
   const sink: Cell = { kind: "sink", tech: unitTech };
   let sinks = 0;
-  const sinkRows = partRows(SINKS).flatMap((one) => (PLACES[one.at] && !loadOf(one.name) ? [[PLACES[one.at], Math.max(one.count, Math.floor(one.crits / sinkSlots)), podAt(one)] as [BuilderLocation, number, boolean]] : []));
-  for (const [loc, n, pod] of [...table.sinks.map(([at, count]) => [at, count, false] as const), ...sinkRows]) for (let i = 0; i < n; i += 1) if (put(loc, pod ? { ...sink, pod } : sink, sinkSlots)) sinks += 1;
-  const outside = heatSinks - Math.min(heatSinks, Math.floor((mech.rating ?? tons * walk) / 25)) - sinks;
+  const sinkRows = partRows(SINKS).flatMap((one) => {
+    const loc = PLACES[one.at];
+    return loc && !loadOf(one.name) ? [{ loc, n: Math.max(one.count, Math.floor(one.crits / sinkSlots)), pod: isPod(one) }] : [];
+  });
+  for (const { loc, n } of [...table.sinks.map(([at, amount]) => ({ loc: at, n: amount })), ...sinkRows.filter((one) => !one.pod)]) for (let i = 0; i < n; i += 1) if (put(loc, sink, sinkSlots)) sinks += 1;
+  const outside = ownSinks - Math.min(ownSinks, Math.floor((mech.rating ?? tons * walk) / 25)) - sinks;
   if (outside > 0) {
     let more = outside;
     for (const loc of ["LT", "RT", "LA", "RA", "LL", "RL", "CT", "HD"] as const) while (more > 0 && put(loc, sink, sinkSlots)) more -= 1;
     if (more < outside) tell(mech, `The sheet does not say where ${String(outside)} of the heat sinks ${outside === 1 ? "is" : "are"}, so we chose. Move them as you like in the editor.`);
     if (more > 0) tell(mech, `${String(more)} of the heat sinks found no free slots. Make room in the editor.`);
   }
+  for (const one of items) if (isPod(one)) placeItem(one);
+  for (const { loc, n } of jetRows.filter((one) => one.pod)) for (let i = 0; i < n; i += 1) if (!put(loc, { ...jet, pod: true })) tell(mech, "The design has no free slot for a pod's jump jet. Make room in the editor.");
+  for (const { loc, n } of sinkRows.filter((one) => one.pod)) for (let i = 0; i < n; i += 1) if (!put(loc, { ...sink, pod: true }, sinkSlots)) tell(mech, "The design has no free slot for a pod's heat sink. Make room in the editor.");
+  if (measure) return mech;
 
   // What a sheet names without a place, or with a count of slots for each location.
   const of = unitTech === "clan" ? 1 : 0;
   const lay = (what: string, cell: Cell, total: number, listed: [BuilderLocation, number][]) => {
     let left = total;
-    for (const [loc, n] of listed) for (let i = 0; i < n && left > 0; i += 1) if (put(loc, cell)) left -= 1;
+    // From the end of each location, where no layout has anything.
+    if (shared) for (const loc of LIMBS_FIRST) while (left > 0 && shared[loc] > 0) {
+      shared[loc] -= 1;
+      left -= 1;
+      mech.slots[loc][mech.slots[loc].lastIndexOf(null)] = cell;
+    }
+    else for (const [loc, n] of listed) for (let i = 0; i < n && left > 0; i += 1) if (put(loc, cell)) left -= 1;
+    if (left > 0 && shared) tell(mech, `The design has no free slot for ${String(left)} of the ${String(total)} slots of its ${what} that every layout leaves open. Make room in the editor.`);
     if (left > 0) spread(what, cell, left);
   };
   const rowsOf = (pattern: RegExp) => partRows(pattern).flatMap((one) => (PLACES[one.at] ? [[PLACES[one.at], one.crits] as [BuilderLocation, number]] : []));

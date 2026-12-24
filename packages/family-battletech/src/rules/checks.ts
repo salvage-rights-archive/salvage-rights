@@ -1195,7 +1195,7 @@ const ARTEMIS_IV = /^(prototype-)?artemis-iv-/;
 const GUARDIAN = /guardian-ecm|angel-ecm|watchdog-cews|black-knight-ews/; // the Angel ECM (TO:AUE p.91) and the Watchdog CEWS (p.90) work in a stealth armor unit's Guardian's place
 const STEALTH_ECM_PAGE = 213;
 // A Gauss rifle, autocannon (any kind) or PPC: the weapons that keep the lower arm and hand off the arm they sit in on an OmniMech (TechManual p.57).
-const ARM_HEAVY = /(^|-)(gauss|ppc)(-|$)|(^|-)ac-\d|-x-ac-/;
+export const ARM_HEAVY = /(^|-)(gauss|ppc)(-|$)|(^|-)ac-\d|-x-ac-/;
 
 /**
  * The rules only an OmniMech's configuration has (TechManual pp.19-20, 44-58): a body an Omni may have, no pod item the books bar from pods
@@ -1214,7 +1214,7 @@ function omniCheck({ record, catalog }: CheckInput): Finding[] {
     if (m.pod && !podMountable(row)) {
       out.push(finding("omni-pod-forbidden", "error", `${m.name} cannot be pod-mounted; an OmniMech can only carry it as fixed equipment in the base.`, { where: { mountId: m.id }, cite: row.podCite ?? row.cite }));
     }
-    if ((m.location === "LA" || m.location === "RA") && ARM_HEAVY.test(row.id) && !row.id.startsWith("protomech")) {
+    if ((m.location === "LA" || m.location === "RA") && ARM_HEAVY.test(row.id) && !/^(?:protomech|ammo-)/.test(row.id)) {
       const has = { ...ARM_FULL, ...armsOf(record)?.[m.location] };
       if (has.lowerArm || has.hand) {
         out.push(finding("omni-arm-actuators", "error", `The ${locationName(m.location)} carries ${m.name}; on an OmniMech the lower arm and hand actuators must be removed from that arm first.`, { where: { mountId: m.id, location: m.location }, cite: tm(PAGE.techBase) }));

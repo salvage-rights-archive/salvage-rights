@@ -4,7 +4,7 @@ import { emptySlots, fixed, tell } from "./mech";
 import type { BuilderLocation, BuilderMech, Cell } from "./mech";
 
 export const PLACES: Record<string, BuilderLocation> = { H: "HD", HD: "HD", CT: "CT", LT: "LT", RT: "RT", LA: "LA", RA: "RA", LL: "LL", RL: "RL" };
-const LIMBS_FIRST: BuilderLocation[] = ["LL", "RL", "LA", "RA", "LT", "RT", "CT", "HD"];
+export const LIMBS_FIRST: BuilderLocation[] = ["LL", "RL", "LA", "RA", "LT", "RT", "CT", "HD"];
 export const LIMBS_AND_SIDES: BuilderLocation[] = ["LL", "RL", "LA", "RA", "LT", "RT"];
 
 export interface Packer {

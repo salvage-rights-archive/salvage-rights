@@ -1,7 +1,10 @@
 // 'Mech sheets typed as text. The designs here are made up for the test, in the layouts the old programs and pages used.
 import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
+import { runChecks } from "../checks";
 import { weights } from "../mech";
+import { importOmniSet } from "../mordel";
+import { resolveConfiguration } from "../omni";
 import { builderKind, fromBuilderFile } from "./index";
 import { loadOf, sheetLayouts, sheetLines, sheetName, sheetNames, sheetsIn } from "./text-sheet";
 
@@ -283,7 +286,15 @@ Jump Jet(s) LT 1 0 0.5`;
     expect([base, ...variants].map((record) => [record.name.model, weights(record, catalog.factsOf).total])).toEqual([["", 26], ["Prime", 40], ["A", 39.5]]);
     expect(loads(base)).toEqual([]);
     expect(loads(variants[1] ?? base)).toEqual([...Array<string>(6).fill("Medium Laser"), "LRM 5", "Semi-Guided LRM Ammo"].sort());
+    expect(variants[1]?.mounts.find((mount) => mount.name === "Semi-Guided LRM Ammo")?.loadedAs).toBe("ammo-lrm-5-is");
     expect(result.notes.join(" ")).toContain("The design fits only without hand");
+    // The base sits in the same slots in every layout, and nothing shares one.
+    const { chassis } = importOmniSet(base, variants, () => `pod-${String(++id)}`);
+    for (const configuration of chassis.configurations) {
+      const record = resolveConfiguration(chassis, configuration.id);
+      if (!record) throw new Error("no layout");
+      expect(runChecks(record, catalog).filter((finding) => finding.level === "error" && /slot/.test(finding.message)).map((finding) => finding.message)).toEqual([]);
+    }
     // A sheet of one design has no layouts.
     expect(sheetLayouts(page.slice(0, page.indexOf("Primary")))).toEqual([]);
   });
