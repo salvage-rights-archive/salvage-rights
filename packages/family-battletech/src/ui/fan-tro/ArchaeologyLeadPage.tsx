@@ -95,10 +95,10 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
           {lead.megamek !== undefined ? (
             <>
               <p>
-                {`The maker still gives these away as MegaMek files, so we link them and keep no copy. We tried all ${lead.megamek.files.toLocaleString("en-US")} files and each one opens; ${String(lead.megamek.gaps)} have a part the app does not know, and the import says which.`}
+                {`The maker still gives these away as MegaMek files, so we link them and keep no copy. We tried all ${lead.megamek.files.toLocaleString("en-US")} files and ${lead.megamek.shut === undefined ? "each one opens" : `${String(lead.megamek.files - lead.megamek.shut[0])} open (not ${lead.megamek.shut[1]})`}; ${lead.megamek.gaps === 1 ? "1 has" : `${String(lead.megamek.gaps)} have`} a part the app does not know, and the import says which.`}
               </p>
               <ol>
-                <li>Open a folder below, find the unit and download its file (.mtf or .blk). Only the .zip must be unpacked.</li>
+                <li>Open a link below, find the unit and download its file (.mtf or .blk). A .zip must be unpacked first.</li>
                 <li>
                   Choose the file in the import on the Classic BattleTech home page: <Link to="/battletech/classic/home">&apos;Mechs</Link> for .mtf, <Link to="/battletech/classic/home?type=aero">aerospace</Link> for a ship&apos;s or
                   fighter&apos;s .blk, <Link to="/battletech/classic/home?type=vehicle">vehicles</Link> for a tank&apos;s.

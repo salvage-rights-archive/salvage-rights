@@ -28,7 +28,7 @@ export interface ArchaeologyLead {
   /** `importable` links the downloads themselves, each a .zip of several designs; how many files they hold, and how many of those have an item the app lacks. */
   readonly packs?: { readonly files: number; readonly gaps: number };
   /** `importable` links folders of MegaMek files (.mtf, .blk); how many they hold, and how many of those have a part the app lacks. */
-  readonly megamek?: { readonly files: number; readonly gaps: number };
+  readonly megamek?: { readonly files: number; readonly gaps: number; /** Those the app cannot open yet, and what they are. */ readonly shut?: readonly [files: number, what: string] };
 }
 
 export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
@@ -104,7 +104,12 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "iscs", title: "ISCS Map Archive", url: "https://iscs.teamspam.net/", credit: "Inner Sphere Cartography Society archive", counts: { Maps: 23 } },
   { id: "jaredblando", title: "Jared Blando - BattleTech", url: "https://jaredblando.com/battletech", credit: "the site's author", counts: { Rules: 1 } },
   { id: "geo-jrients", title: "Jeff's BattleTech Page", url: "http://geocities.com/jrients/battletech.html", archive: "https://web.archive.org/web/20090809102049/http://geocities.com/jrients/battletech.html", credit: "Jeff", counts: { Scenarios: 1 }, offline: true },
-  { id: "jeremylt", title: "jeremylt BattleTech sites", url: "https://battletech.jeremylt.org/", credit: "the site's author", counts: { Units: 25, Rules: 2, Scenarios: 4, Campaigns: 1 } },
+  { id: "jeremylt", title: "jeremylt BattleTech sites", url: "https://battletech.jeremylt.org/", credit: "the site's author", counts: { Units: 25, Rules: 2, Scenarios: 4, Campaigns: 1 }, megamek: { files: 25, gaps: 1, shut: [2, "a support VTOL and a battle armor suit"] }, importable: [
+    ["Atlas AS7-X A \"Magpie\" and AS7-X B \"Nutcracker\"", "https://battletech.jeremylt.org/atlas"],
+    ["Riever \"Raven\" bombers", "https://battletech.jeremylt.org/bomber"],
+    ["Towed Thumper, Sniper and Long Tom guns", "https://battletech.jeremylt.org/basic-artillery"],
+    ["Star League contest designs", "https://battletech.jeremylt.org/star-league"],
+  ] },
   { id: "geo-kioshii", title: "Kioshi Net (Ishitandai MechWyrks)", url: "http://geocities.com/Tokyo/Flats/3025/koichi/index.html", archive: "https://web.archive.org/web/20090805082258/http://geocities.com/Tokyo/Flats/3025/koichi/index.html", credit: "Ishitandai MechWyrks (Kioshi Net)", counts: { Units: 79, Rules: 1 }, offline: true },
   { id: "geo-lazerus", title: "Lazerus's Emporium of Battletech", url: "http://geocities.com/neo_god_nataku/Battletech.html", archive: "https://web.archive.org/web/20090902020605/http://geocities.com/neo_god_nataku/Battletech.html", credit: "Lazerus", counts: { Maps: 1 }, offline: true },
   { id: "geo-lonewolf", title: "Lone Wolf's Battletech Den", url: "http://geocities.com/TimesSquare/Maze/8509/index.html", archive: "https://web.archive.org/web/20090805055600/http://geocities.com/TimesSquare/Maze/8509/index.html", credit: "Lone Wolf", counts: { Units: 7, Rules: 2 }, bay: "LoneWolf", offline: true },

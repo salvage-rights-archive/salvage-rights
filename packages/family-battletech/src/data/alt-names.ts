@@ -190,6 +190,9 @@ export const ALT_NAMES: Record<AltSource, AltName[]> = {
     { name: "SniperAmmo", id: "ammo-sniper-artillery" },
     { name: "ThumperAmmo", id: "ammo-thumper-artillery" },
     { name: "ArrowIVClusterAmmo", id: "ammo-arrow-iv-cluster" },
+    { name: "ArrowIVFuel-AirAmmo", id: "ammo-fuel-air-arrow-iv" },
+    { name: "ArrowIVInferno-IVAmmo", id: "ammo-inferno-iv" },
+    { name: "ArrowIVThunder (FASCAM)Ammo", id: "ammo-thunder-fascam-artillery" },
     // The 'Mech mortars' shaped-charge round is TO:AUE's armor-piercing (shaped-charge) munition, one row for every mortar size.
     { name: "Ammo SC Mortar-1", id: "ammo-mortar-armor-piercing-shaped-charge" },
     { name: "Ammo SC Mortar-2", id: "ammo-mortar-armor-piercing-shaped-charge" },

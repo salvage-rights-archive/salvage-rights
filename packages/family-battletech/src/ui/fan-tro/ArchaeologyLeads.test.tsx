@@ -170,11 +170,19 @@ describe("The sites found but not built yet", () => {
       expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(one.name);
       expect(screen.getByRole("link", { name: `From ${one.maker}` }).getAttribute("href")).toBe(siteHref(one.site));
       expect(screen.getByRole("link", { name: /^Original page/ }).getAttribute("href")).toBe(one.url);
-      expect(screen.queryAllByRole("link", { name: "In English, by Google" })).toHaveLength(one.language === undefined ? 0 : 1);
+      expect(screen.queryAllByRole("link", { name: "In English, by Google" })).toHaveLength(one.language === undefined || one.url.endsWith(".pdf") ? 0 : 1); // Google does not open a PDF by its address.
       cleanup();
     }
     show(ScenarioPage, "/?id=nowhere");
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Not found");
+  });
+
+  it("says how many of a site's MegaMek files open, and which do not", () => {
+    show(ArchaeologySitePage, "/?id=jeremylt");
+    expect(screen.getByText(/We tried all 25 files and 23 open \(not a support VTOL and a battle armor suit\); 1 has a part the app does not know/)).toBeTruthy();
+    cleanup();
+    show(ArchaeologySitePage, "/?id=zhukov_au");
+    expect(screen.getByText(/We tried all 1,059 files and each one opens; 17 have a part/)).toBeTruthy();
   });
 
   it("leads from ReggNet to the C4 parts, whose page links the site's own", () => {

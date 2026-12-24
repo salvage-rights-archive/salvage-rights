@@ -19,6 +19,7 @@ const rule = (title: string, text: string, ours?: string): HexapodRule => ({ let
 const online = "The site is still online, so the wording here is ours and the pages are linked below. You roll these at the table: the map board does not use them.";
 
 const MEMORIAL = "http://battletechmemorial.com/";
+const RENEGADE = "https://ourbattletech.com/wp-content/uploads/2011/02/";
 const SUNDERED = "https://www.sunderedepoch.org/images/pdfs/BattleTech/";
 
 export const SITE_RULES: readonly SiteRules[] = [
@@ -126,6 +127,33 @@ export const SITE_RULES: readonly SiteRules[] = [
         "Role-play with Alpha Strike cards. Damage and armor stay as on the card, best doubled for the players' units, and critical hits go to 'Mech locations. The printed Move counts as running (+1 to hit); half of it is walking (+0), standing still gives -1 and jumping +2. Piloting rolls come back for falls, gyro and leg hits, water and buildings.",
         "Only the outline is here. The full rules and a sheet are in the files.",
       ),
+    ],
+  },
+  {
+    id: "ourbattletech",
+    maker: "Francis Greenaway and Danyel Woods",
+    name: "Renegade Tech: damage by template",
+    line: "Hits carve shapes out of an armor grid, as in Renegade Legion.",
+    credit: `Renegade Tech is by Francis Greenaway; its second edition is by Danyel Woods, on the Our BattleTech site. ${online} To play you need the makers' files, which have the templates and the record sheets.`,
+    pages: [
+      ["Renegade Tech 2.0, ground combat", `${RENEGADE}Renegade-Tech-2.0-Ground-Combat-beta.pdf`],
+      ["Renegade Tech 2.0, weapons of 3025", `${RENEGADE}Renegade-Tech-2.0-Weapons-Book-3025-Tech-Level-D-beta.pdf`],
+      ["Renegade Tech 2.0, aerospace combat", `${RENEGADE}Renegade-Tech-2.0-Aerospace-Combat-beta.pdf`],
+      ["First edition weapons, all eras", `${RENEGADE}rtweapons.pdf`],
+      ["First edition with Maximum Tech", `${RENEGADE}supp1.pdf`],
+      ["'Mech record sheet", `${RENEGADE}rtechmio.pdf`],
+    ],
+    rules: [
+      rule("The idea", "A location is a grid six boxes wide: armor rows on top, structure below, and the equipment itself at the bottom. Each weapon has a shape. Autocannons dig deep, lasers burn wide, missiles pepper the surface."),
+      rule("Filling the grid", "Armor rows are 1 plus a quarter of the location's points, rounded to the nearest. The head has 1 row for 1 or 2 points, 2 for 3 or 4, 3 for 5 or 6, and 4 for more. Structure rows come from tonnage: from none in a light 'Mech's arms to 6 in an assault 'Mech's center torso and legs."),
+      rule("A hit", "Roll to hit and for location as usual, then 1D6 for the column. Put the shape there, against the lowest armor left, and mark off what it covers. A shape two or four boxes wide needs another die: odd is left, even is right. In the torsos it can run into the next location; elsewhere what hangs over is lost."),
+      rule("Order counts", "Declare every shot and its order before any dice are rolled, because the first hit changes what the next one does."),
+      rule("Missiles", "Add what the roll to hit made or missed by to the cluster roll. Some hit even on a near miss."),
+      rule("Widowed armor", "At the end of the turn, armor with no path down to the bottom row through touching boxes falls off."),
+      rule("Critical hits", "There is no roll for them: any damage that reaches a part breaks it. As an option, a 2 on the location roll damages the first part in that column, behind the armor."),
+      rule("Losing a location", "A torso is gone when a breach runs all the way through it, a limb when damage reaches its last row; on 12 on 2D6 the limb comes off."),
+      rule("Blows and falls", "These strip rows. A kick takes 1 and 1 more for each 20 tons, a fall a fortieth of the tonnage for each level fallen and one more. A punch takes a row two boxes wide for each 30 tons."),
+      rule("Vehicles", "Armor rows are a quarter of the points, over one to five rows of structure. Any damage past the last row destroys the vehicle. A rotor loses 1 point a hit, or 2 on a 5 or 6 from the heavier weapons."),
     ],
   },
 ];

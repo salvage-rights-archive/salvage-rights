@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
     kind: "added",
+    title: "Fourteen more fan scenarios, two of them whole sets",
+    text: "Instant Action by Victory Point Productions picks one of 15 missions from the aim each player chooses in secret, and Jeremy L Thompson's Mercenary's Pride tells Pride and Prejudice in 15 battles. With them come four contracts for the Mercenaries campaign, two huge Alpha Strike battles, an arena full of Atlases, an Italian supply raid, two Polish battles, and a solo game and a bridge raid from a Spanish forum.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "found",
+    title: "Jeremy L Thompson's designs, ready to import",
+    text: "The Magpie and Nutcracker Atlases, the Raven bombers, towed artillery and contest 'Mechs are still online as MegaMek files. The site's page under Recovered sites links them, and 23 of the 25 open in the app. Arrow IV fuel-air, Inferno and Thunder rounds in newer MegaMek files are now known by name.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
     title: "Two campaign games from the old Solaris7 site",
     text: "Ghast's Armoury RPG and Dark Vampire's Solaris VII Stables RPG are under Fan rules, with their tables, to play with your group. Each page says what the author wrote and what is ours.",
   },
