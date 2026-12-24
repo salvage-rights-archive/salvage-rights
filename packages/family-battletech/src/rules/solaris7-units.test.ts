@@ -86,10 +86,8 @@ describe("the Solaris7 armories' 'Mechs", () => {
     const bear = (await solaris7MechOf("solaris7-bay-nb-blodig-bjorn-a", catalog, readDigest))?.notes["overview"];
     expect(bear).toContain("Built here under the current rules.");
     expect(bear).toMatch(/Source: https:\/\/battletechfanon\./);
-    // Its page prints its heat sinks as "10 [20]": with ten double ones it fits the book of its own day.
-    const venom = await solaris7MechOf("solaris7-8096", catalog, readDigest);
-    expect(venom?.notes["overview"]).toMatch(/Posted on 22 March 2007, and built here under Master Rules, Revised\./);
-    expect(venom?.chassis.heatSinks).toEqual({ type: "double", count: 10 });
+    // A design of 2007 fits the book of its own day.
+    expect((await solaris7MechOf("solaris7-8997", catalog, readDigest))?.notes["overview"]).toMatch(/Posted on 20 September 2007, and built here under Master Rules, Revised\./);
   });
 
   it("is nothing for another id", async () => {

@@ -7,6 +7,18 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "news",
+    title: "1,441 Solaris7 designs are now on Mordel",
+    text: "We have finished putting the 'Mechs of the old Solaris7 armories on mordel.net: 545 more since our last count, all public, each naming its designer where we know them and linking the page or file it came from. We read every one back and compared it with our build. Import from Mordel opens a design here with your own Mordel key, and Mordel page shows its sheet and card there. The designs Mordel cannot hold as they were drawn stay in the app as before.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "patched",
+    title: "Two big guns that meet in the center torso",
+    text: "A 'Mech can carry a large weapon in each side torso with both running on into the center torso, such as two Heavy Gauss Rifles. When you imported a file like that, we could take one weapon to lie across both side torsos. Each now keeps to its own side. If you imported such a design before, import it again.",
+  },
+  {
+    date: "2026-12-23",
     kind: "patched",
     title: "The Pride and Outreach anthologies are now under Fiction",
     text: "Both are books of stories, so Fiction is where to look for them. Each keeps its own page with its contents and links, and old links still work. Outreach now has its full contents: 17 stories, an article, art and five 'Mechs. Under Fanzines, The Legionnaire now has all eight of its issues.",

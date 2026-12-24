@@ -272,8 +272,13 @@ describe("The Archaeology-TRO", () => {
     await opened(Solaris7BayPage, bayHref("Lonely Coyote"));
     const work = screen.getByText("Trounce TRN-C3", { selector: ".ft-entry__name" }).closest("details") as HTMLElement;
     expect(within(work).getByText(/^Built and in the game: the Trounce TRN-C3, from the same author's armory/)).toBeTruthy();
-    expect(within(work).getByRole("link", { name: "Trounce TRN-C3: Open" }).getAttribute("href")).toBe("/battletech/classic/editor?id=solaris7-4144");
-    expect(within(work).getByRole("link", { name: "Trounce TRN-C3: Alpha Strike card" })).toBeTruthy();
+    // Mordel serves this one; the Magnetar below is ours.
+    expect(within(work).getByRole("link", { name: "Trounce TRN-C3: Import from Mordel" })).toBeTruthy();
+    expect(within(work).getByRole("link", { name: "Trounce TRN-C3: Mordel page" })).toBeTruthy();
+    cleanup();
+    await opened(Solaris7BayPage, bayHref("Luxan"));
+    expect(screen.getByRole("link", { name: "Magnetar: Open", hidden: true }).getAttribute("href")).toBe("/battletech/classic/editor?id=solaris7-bay-magnetar");
+    expect(screen.getByRole("link", { name: "Magnetar: Alpha Strike card", hidden: true })).toBeTruthy();
     expect(SOLARIS7_BAYS.find((bay) => bay.author === "Ironraven")?.state).toBe("all");
     // Every work built as a unit names one the app has, or one that Mordel serves.
     for (const bay of SOLARIS7_BAYS) {

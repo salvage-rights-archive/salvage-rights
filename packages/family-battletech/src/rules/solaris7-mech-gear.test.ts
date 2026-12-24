@@ -116,12 +116,3 @@ describe("the \"as designed\" rule", () => {
     expect(solaris7Kept({})).toBe("");
   });
 });
-
-describe("two weapons of one kind, each split over a side", () => {
-  it("are paired with the part beside them, not across the 'Mech", async () => {
-    const record = await open("solaris7-18933");
-    const snipers = record.mounts.filter((mount) => mount.split !== undefined);
-    expect(snipers.map((mount) => [mount.location, mount.split?.location].map((location) => location?.[0]).join(""))).toEqual(expect.arrayContaining(["LL", "RR"]));
-    expect(snipers).toHaveLength(2);
-  });
-});

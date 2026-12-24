@@ -31,6 +31,6 @@ it("open the import from an old link, by the unit's id or by a layout's", async 
 });
 
 it("leave every other link alone", async () => {
-  await at("/battletech/classic/editor?id=solaris7-448");
+  await at("/battletech/classic/editor?id=solaris7-8997");
   expect(screen.getByText("our own page")).toBeTruthy();
 });

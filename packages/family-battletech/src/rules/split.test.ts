@@ -145,6 +145,36 @@ ${Object.entries(lines)
     expect(errors(record).filter((f) => f.check === "split" || f.check === "slots")).toEqual([]);
   });
 
+  it("gives two such weapons that meet in the center torso a slot there each, and does not pair the side torsos", () => {
+    const gun = (count: number) => Array<string>(count).fill("LB 20-X AC");
+    const result = fromMtf(BARGHEST_MTF.replace(/Left Torso:[^]*?\n\n/, `Left Torso:\n${["Fusion Engine", "Fusion Engine", ...gun(10)].join("\n")}\n\n`).replace(/Right Torso:[^]*?\n\n/, `Right Torso:\n${["Fusion Engine", "Fusion Engine", ...gun(10)].join("\n")}\n\n`), catalog, "total-warfare", NOW, () => "mtf");
+    if (!result.ok) throw new Error(result.message);
+    expect(result.record.mounts.filter((m) => m.equipmentId === "lb-20-x-ac-is").map((m) => [m.location, m.split])).toEqual([
+      ["LT", { location: "CT", slot: 10, slots: 1 }],
+      ["RT", { location: "CT", slot: 11, slots: 1 }],
+    ]);
+  });
+
+  it("pairs two such weapons, each split over an arm and the torso beside it, with their own side", () => {
+    const gun = (count: number) => Array<string>(count).fill("LB 20-X AC");
+    const ARM = ["Shoulder", "Upper Arm Actuator"];
+    const LOWER = ["Hip", "Upper Leg Actuator", "Lower Leg Actuator", "Foot Actuator"];
+    const text = mtf({
+      "Left Arm": [...ARM, ...gun(6)],
+      "Right Arm": [...ARM, ...gun(6)],
+      "Left Torso": [...ENGINE, ...gun(5)],
+      "Right Torso": [...ENGINE, ...gun(5)],
+      "Center Torso": [...ENGINE, "Gyro", "Gyro", "Gyro", "Gyro", ...ENGINE],
+      Head: ["Life Support", "Sensors", "Cockpit", "-Empty-", "Sensors", "Life Support"],
+      "Left Leg": LOWER,
+      "Right Leg": LOWER,
+    }).replace(/Config:.*/, "Config:Biped");
+    const result = fromMtf(text, catalog, "total-warfare", NOW, () => "mtf");
+    if (!result.ok) throw new Error(result.message);
+    const guns = result.record.mounts.filter((m) => m.equipmentId === "lb-20-x-ac-is");
+    expect(guns.map((m) => [m.location, m.split?.location].sort().join("+")).sort()).toEqual(["LA+LT", "RA+RT"]);
+  });
+
   it("imports the Barghest from Mordel's API, where the split weapon is two entries sharing one id, the same way", () => {
     const item = (id: number, name: string, location: string, slots: number) => ({ id, name, location, technology: "Inner Sphere", slots, facing: "Front", associated_id: null, stacks: null, fixed: false });
     const tech = { technology: "Inner Sphere" };
