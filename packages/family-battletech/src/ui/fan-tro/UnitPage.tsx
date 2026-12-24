@@ -73,7 +73,7 @@ function told(unit: FanUnit, models: readonly FanUnit[], name: string): Told {
     return {
       source: (
         <>
-          <p>Its page is still online, with its story and pictures: read those there. We built the &apos;Mech from the figures the page prints.</p>
+          <p>Its page is still online, with its story and pictures: read those there. We built it from the figures printed there.</p>
           <p className="ft-links">
             <a className="bt-button bt-button--secondary" href={unit.origin} target="_blank" rel="noreferrer">
               Original page

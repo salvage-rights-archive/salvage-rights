@@ -14,6 +14,9 @@ const openUnit = async (page: Page, words: string, name: string, model?: string)
   if (model !== undefined) await page.getByRole("combobox").selectOption(model);
 };
 
+// Once the offline worker runs, WebKit lets it fetch the Dig Digests past the fixture, from the live site, which has no new ones yet.
+test.use({ serviceWorkers: "block" });
+
 // The Fan TROs by its tiles: each opens a list, a row opens its page, and Back returns to the list as it was left.
 test("the Fan TROs open tile by tile, and an entry goes back to the list as it was left", async ({ page }) => {
   test.setTimeout(90_000);
@@ -422,6 +425,43 @@ test("the Dragon's Hobbies designs open from their site's page, and Atlas7D says
   await page.goto(`${FAN}/units/unit?id=dragonshobbies-bastage-alpha`);
   await page.getByRole("link", { name: "Bastage Alpha: Alpha Strike card" }).click();
   await expect(page.getByText(/Bastage/).first()).toBeVisible();
+});
+
+test("Technical Readout 2830's vehicles open from their site's page with a sheet and a card, and Operation Red Array reads; clean at 320 px and on a laptop", async ({ page }, info) => {
+  test.setTimeout(120_000);
+  for (const [name, path] of [
+    ["cavalier", "/archaeology/site?id=cavalier_cavalry"],
+    ["red-array", "/scenarios/scenario?id=operation-red-array"],
+    ["hexless", "/rules/rule?id=cavalier_cavalry"],
+    ["agr", "/gear/item?id=assault-gauss-rifle-clan"],
+    ["kanga", "/units/unit?id=clan2830-kanga-2"],
+  ] as const) {
+    for (const width of [320, 1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(`${FAN}${path}`);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      expect((await new AxeBuilder({ page }).analyze()).violations, name).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
+      await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
+    }
+  }
+  await page.goto(`${FAN}/archaeology/site?id=cavalier_cavalry`);
+  await page.getByRole("link", { name: "The 50 vehicles of its Technical Readout 2830" }).click();
+  await page.getByRole("searchbox").fill("hell fire");
+  await page.getByRole("list", { name: "Fan units" }).getByRole("link", { name: /^Hell Fire/ }).click();
+  const unit = page.url();
+  await page.getByRole("link", { name: /: Record sheet$/ }).click();
+  await expect(page.getByRole("heading", { level: 1, name: /record sheet/i })).toBeVisible();
+  await page.locator("svg").first().waitFor();
+  await page.screenshot({ path: info.outputPath("hell-fire-sheet.png"), fullPage: true });
+  await page.goto(unit);
+  await page.getByRole("link", { name: /: Alpha Strike card$/ }).click();
+  await expect(page.getByText(/Hell Fire/).first()).toBeVisible();
+  await page.screenshot({ path: info.outputPath("hell-fire-card.png"), fullPage: true });
+  await page.goto(unit);
+  await page.getByRole("link", { name: /: Open$/ }).click();
+  await expect(page.getByText(/Assault Gauss Rifle/).first()).toBeVisible();
+  await page.screenshot({ path: info.outputPath("hell-fire-editor.png"), fullPage: true });
 });
 
 test("table rules of sites still online, the C4 parts and the import pages are clean at 320 px and on a laptop, and an older MegaMek 'Mech file imports", async ({ page }, info) => {

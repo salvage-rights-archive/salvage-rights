@@ -4,6 +4,7 @@ import { BackToList, DigestStatus, useDigest } from "@salvage-rights/shared";
 import { Link } from "react-router";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
 import { C4_MASTER_ID, C4_SLAVE_ID, DARK_PHOENIX_ID } from "../../data/dark-phoenix";
+import { ASSAULT_GAUSS_ID, CAVALIER_ID, CLAN_2830, CLAN_2830_UNITS, HAAC_ID } from "../../data/clan-2830";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, HEDGEHOG_ID } from "../../data/dragons-hobbies";
 import { DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
 import { LIVE_FICTION } from "../../data/live-fiction";
@@ -24,6 +25,11 @@ const IN_THE_APP: Readonly<Record<string, readonly (readonly [label: string, to:
   [DRAGONS_HOBBIES_ID]: [
     [`Its ${String(DRAGONS_HOBBIES_UNITS.length)} 'Mechs`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(DRAGONS_HOBBIES)}`],
     ["The Hedgehog", gearHref(`${HEDGEHOG_ID}-is`)],
+  ],
+  [CAVALIER_ID]: [
+    [`The ${String(CLAN_2830_UNITS.length)} vehicles of its ${CLAN_2830}`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(CLAN_2830)}`],
+    ["The Assault Gauss Rifle", gearHref(ASSAULT_GAUSS_ID)],
+    ["The Heavy Assault Autocannon/50", gearHref(HAAC_ID)],
   ],
   [DARK_PHOENIX_ID]: [
     ["C4 Command Computer", gearHref(`${C4_MASTER_ID}-is`)],

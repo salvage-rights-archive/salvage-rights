@@ -190,5 +190,20 @@ export const SITE_RULES: readonly SiteRules[] = [
       rule("A random mercenary company", "Start with 60 million C-bills in the Succession Wars and Dark Age, 90 million in other eras, and spend at most 90% on twelve 'Mechs. Roll 2D6 for each: 4 or more finds a light one, 5 a medium, 6 a heavy, 8 an assault, 3 harder for Clan or advanced technology and 2 harder from another faction's list. If you miss, roll one of that weight on a random table."),
     ],
   },
+  {
+    id: "cavalier_cavalry",
+    maker: "Cavalier Cavalry Productions",
+    name: "AeroTech 2 without hexes",
+    line: "Ships and fighters on a bare table, by Cavalier Cavalry Productions.",
+    credit: `This is the outline of a guide by Cavalier Cavalry Productions to playing AeroTech 2 as a miniatures game. ${online}`,
+    pages: [["AeroTech 2 guide", "https://battletech.cavaliercavalry.com/documents/at2guide.pdf"]],
+    rules: [
+      rule("What you need", "A large table, the bigger the better for capital weapons; a tape measure; small dice; a vector chit for each unit; a template for the firing arcs; and a laser level or a string for lines of fire. The guide has an arc template for WarShips to print."),
+      rule("The vector chit", "A hex base with an arrow on one side, next to each unit. The arrow shows where the unit is drifting, and the die on it how fast. The unit's own base shows where it is pointing, which may be another way."),
+      rule("Moving", "Spend thrust as usual to change the speed on the die or the way the chit points. Then measure that many points along the arrow, move the chit there, and set the unit beside it, pointing as it did before.", "The guide does not say how long a point is. We suggest an inch for each hex, or two centimeters on a small table."),
+      rule("Rolling", "Turn the chit over to show that a ship has rolled its other side toward the enemy. A base with two different sides makes it plain."),
+      rule("Arcs and range", "Put the template around the base to see which arcs the target is in, and draw the line from the center of one ship to the center of the other. Measure the range along it."),
+    ],
+  },
 ];
 export const siteRules = (id: string | null | undefined): SiteRules | undefined => SITE_RULES.find((one) => one.id === id);

@@ -14,6 +14,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
     kind: "added",
+    title: "Technical Readout 2830: 50 vehicles of the early Clans",
+    text: "James Shirley's fan book asks what the Clans drove before their OmniMechs. Its 50 tanks, hovercraft and VTOLs are under Fan units, with record sheets and Alpha Strike cards, and so are its Assault Gauss Rifle and the Heavy Assault Autocannon/50. Of the 50, 49 come to the Battle Value the book prints; the Kanga 2's note says why it does not. The Big Ben is left out, because the book never says what its gun does. From the same site, Cavalier Cavalry, comes Operation Red Array, a campaign of 18 battles where each win or loss picks the next, and a way to play AeroTech 2 without hexes.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
     title: "The ComStar blog: 45 scenarios and a page of house rules",
     text: "Stuart Marsh's ComStar blog is still online and full of battles. Its tracks for a Chaos Campaign are now set up in our words, from a skirmish to a city that has to hold against five waves. With them come High Noon at HighWater, three missions for new players that begin with a train robbery; HPG Havoc, where up to eight players want one professor; and the Urbie Derby. There are linked campaigns too, from a hunt for a scientist on Fronc to the fall of New Earth, and cadets holding their academy on Coventry. The house rules cover infantry squads, morale, the battle value of armed buildings and a random mercenary company.",
   },

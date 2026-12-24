@@ -21,6 +21,7 @@ import {
   PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM,
   PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1,
 } from "./pleiades-books";
+import { ASSAULT_GAUSS_ID, CLAN_2830_CITE, GAA_22_ID, HAAC_ID } from "./clan-2830";
 import { HEDGEHOG_CITE, HEDGEHOG_ID } from "./dragons-hobbies";
 import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, IS_HEAVY_LASER_CITE, ONE_SHOT_THUNDERBOLT_CITE, RAIL_GUN_CITE, RECON_POD_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_AS_ROWS, SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK } from "./solaris7-weapon-figures";
@@ -70,6 +71,9 @@ export const FAN_AS_WEAPON_TABLE: AsWeaponRow[] = [
   { ...fan("ballistic", "Rotary Autocannon/10", 18, [4, 4, 4, null], true, [], false, post(CLAN_ROTARY_CITE.book)), tech: "clan" },
   { ...fan("ballistic", "Rotary Autocannon/20", 42, [8, 8, null, null], true, [], false, post(CLAN_ROTARY_CITE.book)), tech: "clan" },
   fan("missile", "Disposable Thunderbolt", 0, [0.029, 0.05, 0.05, null], false, ["Indirect Fire"], true, post(ONE_SHOT_THUNDERBOLT_CITE.book)),
+  // The two of Technical Readout 2830: 25 damage at 2/4/7 with a minimum of 1, and 50 at 2/4/8.
+  { ...fan("ballistic", "Assault Gauss Rifle", 2, [2.292, 2.5, null, null], true, [], false, post(CLAN_2830_CITE.book)), tech: "clan" },
+  { ...fan("ballistic", "Heavy Assault Autocannon/50", 30, [5, 5, null, null], true, [], false, post(CLAN_2830_CITE.book)), tech: "clan" },
   // The Hedgehog of Dragon's Hobbies: 10 damage at 2/4/6, no heat, both tech bases alike.
   fan("ballistic", "Hedgehog", 0, [1, 1, null, null], false, [], false, post(HEDGEHOG_CITE.book)),
   { ...fan("ballistic", "Hedgehog", 0, [1, 1, null, null], false, [], false, post(HEDGEHOG_CITE.book)), tech: "clan" },
@@ -176,6 +180,9 @@ export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string 
   { id: "inner-sphere-heavy-laser-is", tech: "is", name: "Inner Sphere Heavy Laser" },
   { id: "captain-railgun-is", tech: "is", name: "Railgun" },
   { id: "support-weapon-mount-is", tech: "is", name: "Support Weapon Mount" },
+  { id: ASSAULT_GAUSS_ID, tech: "clan", name: "Assault Gauss Rifle" },
+  { id: HAAC_ID, tech: "clan", name: "Heavy Assault Autocannon/50" },
+  { id: GAA_22_ID, tech: "is", name: "Autocannon/2" },
   { id: `${HEDGEHOG_ID}-is`, tech: "is", name: "Hedgehog" },
   { id: `${HEDGEHOG_ID}-clan`, tech: "clan", name: "Hedgehog" },
   ...SOLARIS7_AS_ROW_OF,

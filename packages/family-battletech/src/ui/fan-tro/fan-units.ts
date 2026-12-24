@@ -8,6 +8,7 @@ import { PLEIADES_AERO } from "../../data/pleiades-aero";
 import type { PleiadesAeroSpec } from "../../data/pleiades-aero";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
+import { CAVALIER_ID, CLAN_2830, CLAN_2830_AUTHOR, CLAN_2830_MODEL, CLAN_2830_UNITS, CLAN_2830_URL } from "../../data/clan-2830";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, dragonsHobbiesPage } from "../../data/dragons-hobbies";
 import { DRAGONS_HOBBIES_OMNIS, DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
 import type { DragonsHobbiesRow } from "../../data/dragons-hobbies-units";
@@ -271,7 +272,32 @@ const dragonsHobbiesUnits = (): FanUnit[] =>
     return omni?.[1][0] === id ? [baseUnit(unit, omni[0], twin ? model : "", PAGES.mech), unit] : [unit];
   });
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
+/** The vehicles of Technical Readout 2830 (rules/clan-2830.ts). A test holds every one to a complete card. */
+const clan2830Units = (): FanUnit[] =>
+  CLAN_2830_UNITS.map(([id, chassis, tons]) => {
+    const query = `id=${encodeURIComponent(id)}`;
+    return {
+      chassis,
+      type: "Vehicle",
+      mass: massText(tons),
+      id,
+      name: `${chassis} ${CLAN_2830_MODEL}`,
+      model: CLAN_2830_MODEL,
+      maker: CLAN_2830,
+      about: siteHref(CAVALIER_ID),
+      by: CLAN_2830_AUTHOR,
+      origin: CLAN_2830_URL,
+      editor: `${PAGES.vehicle.editor}?${query}`,
+      sheet: `${PAGES.vehicle.sheet}?${query}`,
+      card: cardHref(id),
+      wiring: [
+        { game: "Classic", wired: true },
+        { game: "Alpha Strike", wired: true },
+      ],
+    };
+  });
+
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...pleiadesUnits(), ...dragonsHobbiesUnits(), ...clan2830Units(), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);

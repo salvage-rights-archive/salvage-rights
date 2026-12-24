@@ -5,6 +5,7 @@ import { ARCHAEOLOGY_LEADS } from "../../data/archaeology-leads";
 import type { ArchaeologyLead } from "../../data/archaeology-leads";
 import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import { DARK_PHOENIX, DARK_PHOENIX_GEAR, DARK_PHOENIX_ID } from "../../data/dark-phoenix";
+import { CAVALIER_ID, CLAN_2830, CLAN_2830_AUTHOR, CLAN_2830_GEAR } from "../../data/clan-2830";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_GEAR, DRAGONS_HOBBIES_ID } from "../../data/dragons-hobbies";
 import { SITE_RULES, siteRules } from "../../data/site-rules";
 import { SITE_SCENARIOS } from "../../data/site-scenarios";
@@ -96,6 +97,7 @@ export const GEAR: readonly Gear[] = [
       return row === undefined ? [] : [{ row, maker: site.title, site: site.id }];
     }),
   ),
+  ...expand(CLAN_2830_GEAR).map((row) => ({ row, maker: CLAN_2830, site: CAVALIER_ID })),
   ...expand(DRAGONS_HOBBIES_GEAR).map((row) => ({ row, maker: DRAGONS_HOBBIES, site: DRAGONS_HOBBIES_ID })),
   ...expand(DARK_PHOENIX_GEAR).map((row) => ({ row, maker: DARK_PHOENIX, site: DARK_PHOENIX_ID })),
 ];
@@ -250,6 +252,7 @@ export const CREATOR_ROWS: readonly ListRow[] = [
   { id: "pleiades", name: PLEIADES, meta: `${chassisOf(PLEIADES)}, ${count(PLEIADES_ROWS.length, "item", "items")} of equipment`, to: creatorHref("pleiades"), values: { from: ["Reddit posts"] } },
   { id: "team", name: TEAM, meta: `${count(SALVAGE_RIGHTS_PUBLISHER.classes.length, "unit class", "unit classes")}, ${count(SALVAGE_RIGHTS_PUBLISHER.units.length, "unit", "units")}`, to: creatorHref("team"), values: { from: ["Our own team"] } },
   ...ARCHAEOLOGY_SITES.map((site) => ({ id: `site ${site.id}`, name: site.title, meta: `Posted by ${site.postedBy}`, to: siteHref(site.id), values: { from: ["Recovered sites"] } })),
+  { id: `site ${CAVALIER_ID}`, name: CLAN_2830_AUTHOR, meta: `${CLAN_2830}: ${chassisOf(CLAN_2830)}`, to: siteHref(CAVALIER_ID), search: CLAN_2830, values: { from: ["Recovered sites"] } },
   { id: `site ${DRAGONS_HOBBIES_ID}`, name: DRAGONS_HOBBIES, meta: `${chassisOf(DRAGONS_HOBBIES)} by ${count(new Set(DRAGONS_HOBBIES_UNITS.map((row) => row[4])).size, "designer", "designers")}`, to: siteHref(DRAGONS_HOBBIES_ID), search: [...new Set(DRAGONS_HOBBIES_UNITS.map((row) => row[4]))].join(" "), values: { from: ["Recovered sites"] } },
   ...SOLARIS7_AUTHORS.map((author) => ({
     id: `solaris7 ${author.name}`,

@@ -21,7 +21,7 @@ import type { UnitId } from "./units";
 const WITH_GOTHIC: GameId[] = ["classic", "gothic"];
 
 export interface Cite {
-  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised" | "A Time of War" | "A Time of War Companion" | "Handbook: House Liao" | `BattleTechnology Issue ${string}` | `Pleiades Mechworks: ${string}` | `Solaris7: ${string}` | `Dragon's Hobbies: ${string}` | `ReggNet Dark Phoenix: ${string}` | `Archaeology-TRO: ${string}`;
+  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised" | "A Time of War" | "A Time of War Companion" | "Handbook: House Liao" | `BattleTechnology Issue ${string}` | `Pleiades Mechworks: ${string}` | `Solaris7: ${string}` | `Dragon's Hobbies: ${string}` | `Technical Readout 2830, by ${string}` | `ReggNet Dark Phoenix: ${string}` | `Archaeology-TRO: ${string}`;
   page: number;
 }
 export type Checked = "page" | "text";

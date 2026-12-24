@@ -47,7 +47,7 @@ import { homebrewSpecOf } from "../../data/homebrew-designs";
 import { homebrewDesignOf } from "../../rules/homebrew-designs";
 import { teamSampleRecordOf } from "../../rules/team-samples";
 import { solaris7OmniVehicleOf } from "../../rules/solaris7-omnis";
-import { solaris7VehicleOf } from "../../rules/solaris7-vehicles";
+import { fanVehicleOf } from "../../rules/fan-vehicles";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { vehicleBookOf, figureNotes, pageOf } from "./book";
 
@@ -92,7 +92,7 @@ function Loader({ id }: { id: string }) {
             if (team?.family === "vehicle") setLoaded({ state: "ready", storage, catalog, doc: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, unsaved: true });
             else {
               const omni = await solaris7OmniVehicleOf(id, loadDigest);
-              const armory = omni === undefined ? await solaris7VehicleOf(id, catalog, loadDigest) : undefined;
+              const armory = omni === undefined ? await fanVehicleOf(id, catalog, loadDigest) : undefined;
               if (!live) return;
               if (omni !== undefined) setLoaded({ state: "ready", storage, catalog, doc: omni.chassis, unsaved: true, startAt: omni.configurationId });
               else setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc: armory, unsaved: true });

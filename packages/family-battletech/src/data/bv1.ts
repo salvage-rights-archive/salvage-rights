@@ -9,6 +9,7 @@
 // An older edition declared against this one reads its own book's figures (plan 1998, task 10): `bv1Book` gives its title, its pages through the lineage's page map, and the TAG ids its note A
 // prints, and `bv1Entry`/`bv1AmmoEntry` print no figure for an item that edition's book dropped, however high the level that offers it again.
 import { C4_MASTER_ID, C4_SLAVE_ID } from "./dark-phoenix";
+import { CLAN_2830_BV1, COMNET_ID } from "./clan-2830";
 import { HEDGEHOG_BV, HEDGEHOG_ID } from "./dragons-hobbies";
 import { SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
@@ -408,11 +409,14 @@ const SOLARIS7_BV1 = new Map<string, Bv1Entry>([
   ...Object.entries(SOLARIS7_MECH_GEAR_BV).map(([id, [bv, ammoBv]]): [string, Bv1Entry] => [id, { bv, ammoBv, pages: [] }]),
   // ReggNet's C4 network adds no Battle Value.
   ...[C4_MASTER_ID, C4_SLAVE_ID].map((id): [string, Bv1Entry] => [`${id}-is`, { bv: 0, pages: [] }]),
+  ...Object.entries(CLAN_2830_BV1).map(([id, [bv, ammoBv]]): [string, Bv1Entry] => [id, { bv, ammoBv, pages: [] }]),
+  [COMNET_ID, { bv: 0, pages: [] }],
   ...["is", "clan"].map((tech): [string, Bv1Entry] => [`${HEDGEHOG_ID}-${tech}`, { bv: HEDGEHOG_BV[0], ammoBv: HEDGEHOG_BV[1], pages: [] }]),
   // The old site's Custom Weaponry: the same Battle Value under the old system; a ton of ammunition is the weapon's / 8.9 (docs/solaris7-weapons-figures.md).
   ...Object.entries(SOLARIS7_WEAPON_VALUES).map(([id, v]): [string, Bv1Entry] => [id, { bv: v.bv, ammoBv: v.ammoBv1, pages: [] }]),
 ]);
 const SOLARIS7_BV1_AMMO = new Map<string, Bv1AmmoEntry>([
+  ...Object.entries(CLAN_2830_BV1).map(([id, [, ammoBv]]): [string, Bv1AmmoEntry] => [`ammo-${id}`, { ammoBv, pages: [] }]),
   ...["is", "clan"].map((tech): [string, Bv1AmmoEntry] => [`ammo-${HEDGEHOG_ID}-${tech}`, { ammoBv: HEDGEHOG_BV[1], pages: [] }]),
   ...Object.entries(SOLARIS7_MECH_GEAR_BV).flatMap(([id, [, ammoBv]]): [string, Bv1AmmoEntry][] => (ammoBv === undefined ? [] : [[`ammo-${id}`, { ammoBv, pages: [] }]])),
   ...Object.entries(SOLARIS7_WEAPON_VALUES).flatMap(([id, v]): [string, Bv1AmmoEntry][] => (v.ammoBv1 === undefined ? [] : [[`ammo-${id}`, { ammoBv: v.ammoBv1, pages: [] }]])),

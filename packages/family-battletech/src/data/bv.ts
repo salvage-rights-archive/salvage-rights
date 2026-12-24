@@ -8,6 +8,7 @@
 // line. A catalog row with no line here has no printed BV: the rules module reports it as unvalued and does not guess.
 
 import { C4_CITE, C4_MASTER_ID, C4_SLAVE_ID } from "./dark-phoenix";
+import { ASSAULT_GAUSS_ID, CLAN_2830_BV, CLAN_2830_CITE, COMNET_ID } from "./clan-2830";
 import { HEDGEHOG_BV, HEDGEHOG_CITE, HEDGEHOG_ID } from "./dragons-hobbies";
 import { ANTI_AIR_LRM_CITE, CAPTAIN_RAILGUN_CITE, IS_HEAVY_LASER_CITE, RAIL_GUN_CITE, CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE, SCABBARD_CITE, SOLARIS7_MECH_GEAR_BV, SUPPORT_MOUNT_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
@@ -667,6 +668,8 @@ export const WEAPON_BV: BvGroup[] = [
   { cite: ANTI_AIR_LRM_CITE, checked: "text", rows: [5, 10, 15, 20].map((n) => `anti-air-lrm-${String(n)}-is`).map((id) => [id, SOLARIS7_MECH_GEAR_BV[id]?.[0] ?? 0, SOLARIS7_MECH_GEAR_BV[id]?.[1]]) },
   // The C4 parts add none of their own, as the C3 parts do not.
   { cite: C4_CITE, checked: "text", rows: [[`${C4_MASTER_ID}-is`, 0, undefined, { none: true }], [`${C4_SLAVE_ID}-is`, 0, undefined, { none: true }]] },
+  // James Shirley's weapons (data/clan-2830.ts). The COMNET adds none of its own.
+  { cite: CLAN_2830_CITE, checked: "text", rows: [...Object.entries(CLAN_2830_BV).map(([id, [bv, ammoBv]]): BvRow => (id === ASSAULT_GAUSS_ID ? [id, bv, ammoBv, G] : [id, bv, ammoBv])), [COMNET_ID, 0, undefined, { none: true }]] },
   { cite: HEDGEHOG_CITE, checked: "text", rows: ["is", "clan"].map((tech) => [`${HEDGEHOG_ID}-${tech}`, HEDGEHOG_BV[0], HEDGEHOG_BV[1]]) },
   // The old Solaris7 site's Custom Weaponry (data/solaris7-weapon-figures.ts): ours, by the method in docs/solaris7-weapons-figures.md.
   {

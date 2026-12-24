@@ -12,6 +12,7 @@
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
 import { C4_CITE, C4_PRICES } from "./dark-phoenix";
+import { CLAN_2830_CITE, CLAN_2830_PRICES } from "./clan-2830";
 import { HEDGEHOG_CITE, HEDGEHOG_ID, HEDGEHOG_PRICE } from "./dragons-hobbies";
 import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, RAIL_GUN_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_PRICES } from "./solaris7-weapon-figures";
@@ -647,6 +648,12 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     cite: C4_CITE,
     checked: "text",
     prices: C4_PRICES,
+  },
+  {
+    // The book's prices, and two of ours (data/clan-2830.ts).
+    cite: CLAN_2830_CITE,
+    checked: "text",
+    prices: CLAN_2830_PRICES,
   },
   {
     // Its page's price (data/dragons-hobbies.ts).

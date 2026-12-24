@@ -23,7 +23,7 @@ import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleCardOf } from "../../rules/team-samples";
 import { solaris7FighterOf, solaris7FighterRow } from "../../rules/solaris7-fighters";
 import { fanMechOf, isFanMech } from "../../rules/fan-mechs";
-import { solaris7VehicleOf, solaris7VehicleRow } from "../../rules/solaris7-vehicles";
+import { fanVehicleOf, isFanVehicle } from "../../rules/fan-vehicles";
 import { formatDamage, formatMove, formatSpecials, newAsUnit, parseDamage, parseMove, parseSpecials, unitFindings, unitTitle } from "../../rules/as-unit";
 import type { AsDamage, AsUnit, AsUnitQuirk } from "../../rules/as-unit";
 import { quirkFindings, quirkName } from "../../rules/as-quirks";
@@ -316,9 +316,9 @@ export default function AsUnitPage() {
             const record = built === undefined ? undefined : { ...built, editionId: DEFAULT_AERO_EDITION, rulesLevel: "fan-made" as const };
             if (record === undefined) setLoaded({ state: "missing" });
             else setLoaded({ state: "ready", storage, unit: aeroConversionDraft(record, convertAero(record, catalog), id, new Date().toISOString()), isNew: true, review: true });
-          } else if (solaris7VehicleRow(id) !== undefined) {
+          } else if (isFanVehicle(id)) {
             const catalog = await loadCatalog();
-            const record = await solaris7VehicleOf(id, catalog, loadDigest);
+            const record = await fanVehicleOf(id, catalog, loadDigest);
             if (!live) return;
             if (record === undefined) setLoaded({ state: "missing" });
             else setLoaded({ state: "ready", storage, unit: conversionDraft(record, convertClassicVehicle(record, catalog), id, new Date().toISOString()), isNew: true, review: true });
