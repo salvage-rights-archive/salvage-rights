@@ -18,6 +18,7 @@ import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { mtfBlocked, toMtf } from "../rules/megamek/mtf-write";
+import { sheetsIn } from "../rules/builder-files/text-sheet";
 import { AERO_BUILDER_EXTENSIONS, BUILDER_EXTENSIONS, PROTO_BUILDER_EXTENSIONS, VEHICLE_BUILDER_EXTENSIONS, builderKind, fromBuilderFile, fromVehicleBuilderFile } from "../rules/builder-files";
 import type { BuilderImport } from "../rules/builder-files";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
@@ -177,6 +178,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
   const [problem, setProblem] = useState("");
   /** True after a vehicle file or an Alpha Strike text was picked here: the page then links to the Alpha Strike home. */
   const [offerAs, setOfferAs] = useState(false);
+  const [pasted, setPasted] = useState("");
   /** True after a Gothic file was picked here: the page then links to the Gothic home. */
   const [offerGothic, setOfferGothic] = useState(false);
   /** The aerospace unit chosen in the new-unit list, when one is: it opens the AeroTech editor under the current rules. */
@@ -754,7 +756,20 @@ function ClassicHome({ type }: { type: ClassicType }) {
   /** A file downloaded from a Mordel unit page: a 'Mech file opens in the editor, unsaved, for the player to review. */
   const uploadMordel = async (event: ChangeEvent<HTMLInputElement>) => {
     const input = event.target;
-    const picked = [...(input.files ?? [])];
+    await openUnitFiles([...(input.files ?? [])]);
+    input.value = "";
+  };
+  /** A sheet the player copied from a page goes the way of a file that holds it. */
+  const readPasted = async () => {
+    if (pasted.trim() === "") return;
+    const sheet = new TextEncoder().encode(pasted);
+    if (sheetsIn(pasted) > 0) await openUnitFiles([new File([sheet], "sheet.txt", { type: "text/plain" })]);
+    else {
+      say("");
+      setProblem("We found no 'Mech sheet in that text. Copy it from the tonnage to the last weapon: we need the internal structure, movement, armor and weapons lines. Nothing was imported.");
+    }
+  };
+  const openUnitFiles = async (picked: File[]) => {
     // The one second file that goes with a design is The Drawing Board's write-up.
     const isWriteUp = (file: File) => /\.hst$/i.test(file.name);
     const writeUpFile = picked.length === 2 ? picked.find(isWriteUp) : undefined;
@@ -859,7 +874,6 @@ function ClassicHome({ type }: { type: ClassicType }) {
       }
     }
     if (message) setProblem(message);
-    input.value = "";
   };
 
   // The new-unit form of the kind on show; a kind the edition does not build has none. A family with several kinds (vehicle motives, aerospace types) gets one list of them.
@@ -1516,10 +1530,22 @@ function ClassicHome({ type }: { type: ClassicType }) {
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
             {type === "mech"
-              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm, with its .hst write-up if you choose both together), Solaris Skunk Werks (.ssw), the first Heavy Metal (.__!), MechWork (.mek), MechEngineer Professional (.mep), RemLab (.xml), .bmi or .bmc. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration its file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
+              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm, with its .hst write-up if you choose both together), Solaris Skunk Werks (.ssw), the first Heavy Metal (.__!), MechWork (.mek), MechEngineer Professional (.mep), RemLab (.xml), .bmi or .bmc. A sheet typed as text works too (.txt, .mch or a saved web page). A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration its file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
               : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the file of an old vehicle builder: Heavy Metal Vehicle (.hmv) or Solaris Armor Werks (.saw)" : type === "aero" ? ", or the .hma file of the old Heavy Metal Aero builder" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
           </p>
         </div>
+        {type === "mech" && (
+          <div className="bt-field">
+            <label htmlFor="bt-paste">Or paste a 'Mech sheet from a web page or a text file</label>
+            <textarea id="bt-paste" rows={4} value={pasted} aria-describedby="bt-paste-hint" onChange={(event) => { setPasted(event.target.value); }} />
+            <p id="bt-paste-hint" className="bt-hint">
+              A sheet in the layout of the technical readouts, with its internal structure, movement, armor and weapons lines. Copy the tonnage and the name above them too. It opens in the editor for you to check.
+            </p>
+            <button type="button" className="bt-button bt-button--secondary" disabled={pasted.trim() === ""} onClick={() => { void readPasted(); }}>
+              Read the sheet
+            </button>
+          </div>
+        )}
         {type === "mech" && (
           <div className="bt-field">
             <label htmlFor="bt-file">Import a file</label>

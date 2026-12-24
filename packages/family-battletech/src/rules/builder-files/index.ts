@@ -20,12 +20,13 @@ import { fromSaw } from "./saw";
 import type { SawImport } from "./saw";
 import { readRemlab, remlabKind } from "./remlab";
 import { readSsw, sswLoadouts } from "./ssw";
+import { readSheet, sheetText, sheetsIn } from "./text-sheet";
 
-export type BuilderKind = "hmp" | "dbm" | "hst" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-other" | "saw" | "hmv" | "hma" | "hmb" | "hml";
+export type BuilderKind = "hmp" | "dbm" | "hst" | "bmi" | "mek" | "mep" | "ssw" | "remlab" | "remlab-other" | "saw" | "hmv" | "hma" | "hmb" | "hml" | "sheet";
 /** For the file picker. */
 export const AERO_BUILDER_EXTENSIONS = [".hma"];
 export const PROTO_BUILDER_EXTENSIONS = [".hml"];
-export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".hst", ".bmi", ".bmc", ".mek", ".mep", ".ssw", ".__!", ".xml"];
+export const BUILDER_EXTENSIONS = [".hmp", ".dbm", ".hst", ".bmi", ".bmc", ".mek", ".mep", ".ssw", ".__!", ".xml", ".mch", ".htm", ".html"];
 export const VEHICLE_BUILDER_EXTENSIONS = [".hmv", ".saw"];
 
 /** Heavy Metal Lite's ProtoMechs start with the same words as Heavy Metal Vehicle's files, but then have the tons (a few) and the name's length where those have the kind of motion and zeros. */
@@ -51,7 +52,8 @@ export function builderKind(data: Uint8Array): BuilderKind | undefined {
   if (/<combatvehicle\s/i.test(head)) return "saw";
   const remlab = remlabKind(head);
   if (remlab) return remlab === "mech" ? "remlab" : "remlab-other";
-  return undefined;
+  // A sheet typed as text has no first bytes of its own; it is told by its statistics, which no unit file has.
+  return sheetsIn(sheetText(data)) > 0 ? "sheet" : undefined;
 }
 
 const DAMAGED = "That file looks like an old unit builder's, but we could not read it to the end. It may be damaged.";
@@ -76,6 +78,8 @@ export function readBuilder(kind: Exclude<BuilderKind, keyof typeof NO_MECH>, da
       return readSsw(new TextDecoder("utf-8").decode(data), catalog);
     case "remlab":
       return readRemlab(new TextDecoder("windows-1252").decode(data), catalog);
+    case "sheet":
+      return readSheet(sheetText(data), catalog);
   }
 }
 
@@ -179,7 +183,14 @@ export function fromBuilderFile(data: Uint8Array, catalog: Catalog, editionId: s
   } catch {
     return { ok: false, message: DAMAGED };
   }
-  return recordOf(mech, catalog, editionId, now, newId);
+  const made = recordOf(mech, catalog, editionId, now, newId);
+  // A sheet is a person's typing: say so when what we read does not add up to it.
+  if (kind === "sheet" && made.ok) {
+    const { tons } = made.record;
+    const total = weights(made.record, catalog.factsOf).total;
+    if (typeof total === "number" && total < tons - 0.5 && !mech.omni) made.notes.splice(1, 0, `What we read comes to ${String(total)} of the design's ${String(tons)} tons. Compare the items with the sheet; one may be missing.`);
+  }
+  return made;
 }
 
 /** A design read from a file, as a record. */
@@ -192,6 +203,6 @@ export function recordOf(mech: BuilderMech, catalog: Catalog, editionId: string,
   if (pointTooMany(result.record, catalog)) mech.notes.push("The design has one armor point more than the armor's weight buys, as its builder rounded up. By our rules that is half a ton too heavy; take one point off.");
   return {
     ...result,
-    notes: [`We read this from a file of ${mech.tool}. It is not saved until you save it. The file does not name its designer.`, ...mech.notes, ...reworded(result.notes, result.record)],
+    notes: [mech.opening ?? `We read this from a file of ${mech.tool}. It is not saved until you save it. The file does not name its designer.`, ...mech.notes, ...reworded(result.notes, result.record)],
   };
 }

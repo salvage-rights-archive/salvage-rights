@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Paste a 'Mech sheet from a web page or a text file",
+    text: "The importer now reads 'Mech sheets that were typed out as text, in the layout of the technical readouts or as Heavy Metal Pro printed them. Paste one into the new box on the Classic home page, or pick a .txt, .mch or saved web page. The 'Mech opens in the editor, with notes on anything we had to guess, so check it against the sheet before you save.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Seventeen missions from Brazil, and three sets for a tournament day",
     text: "Two sites that are still online now have pages under Fan scenarios and Fan rules. Campanha Battletech Histórias is a mercenary campaign in Portuguese: we give its rules and seventeen of its missions in English, from Terra in 2788 to Corydon in 2806. Tales From The Periphery runs events in the UK: here are its six Crown Tourney missions for Classic BattleTech, seven Periphery Assault missions for Alpha Strike, and Chasing Shadows, three linked battles for a cache of the Word of Blake.",
   },

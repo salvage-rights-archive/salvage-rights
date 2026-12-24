@@ -20,6 +20,36 @@ afterEach(cleanup);
 
 const file = (text: string, name: string) => new File([text], name, { type: "text/plain" });
 
+/** A made-up 'Mech in the layout of the technical readouts, as a web page would show it. */
+const SHEET = `Type: Testbed TST-1A
+Technology Base: Inner Sphere
+Tonnage: 50 tons
+
+Equipment                                Mass
+Internal Structure:                      5
+Engine:              200                 8.5
+   Walking MP:       4
+   Running MP:       6
+   Jumping MP:       0
+Heat Sinks:          10                  0
+Gyro:                                    2
+Cockpit:                                 3
+Armor Factor:        128                 8
+                  Internal    Armor
+                  Structure   Value
+Head              3           8
+Center Torso      16          20
+Center Torso (rear)           6
+R/L Torso         12          16/15
+R/L Torso (rear)              5
+R/L Arm           8           12
+R/L Leg           12          14/15
+
+Weapons and Ammo     Location   Critical   Tonnage
+PPC                  RA         3          7
+Medium Laser         LA         1          1
+`;
+
 /** Stands in for the vehicle editor: where the page went, and the notes it was sent. */
 function Where() {
   const location = useLocation();
@@ -81,6 +111,25 @@ describe("Importing a Mordel file on the Classic home", () => {
     await user.upload(input, [new File([hstFile()], "Walker.HST"), new File([dbmFile()], "Walker.dbm")]);
     expect(await screen.findByRole("heading", { level: 1, name: "Test Walker TW-1" })).toBeTruthy();
     expect(screen.getByDisplayValue(/^Manufacturer: Test Yards, Testburg\./)).toBeTruthy();
+  });
+
+  it("opens a 'Mech sheet pasted as text, and says so when the text holds none", async () => {
+    const user = userEvent.setup();
+    renderClassic();
+    const box = await screen.findByLabelText(/^Or paste a 'Mech sheet/);
+    const read = screen.getByRole<HTMLButtonElement>("button", { name: "Read the sheet" });
+    expect(read.disabled).toBe(true);
+    await user.click(box);
+    await user.paste("A story about a 'Mech, with no numbers in it.");
+    await user.click(read);
+    expect(await screen.findByText(/^We found no 'Mech sheet in that text\./)).toBeTruthy();
+    await user.clear(box);
+    await user.click(box);
+    await user.paste(SHEET);
+    await user.click(read);
+    expect(await screen.findByRole("heading", { level: 1, name: "Testbed TST-1A" })).toBeTruthy();
+    expect(screen.getByText("This 'Mech is not saved yet. Review it, then press Save.")).toBeTruthy();
+    expect(screen.queryByText(/on mordel\.net/)).toBeNull();
   });
 
   it("saves an OmniMech's .ssw file as one chassis with every configuration", async () => {

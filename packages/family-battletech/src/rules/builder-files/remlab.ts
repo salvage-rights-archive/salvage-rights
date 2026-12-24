@@ -3,7 +3,8 @@
 // Worked out from the export template and the item names of the program, whose own site no longer makes the file: no design a player saved has turned up yet.
 import type { Catalog } from "../catalog";
 import { emptySlots, fixed, tell } from "./mech";
-import type { BuilderLocation, BuilderMech, Cell, Tech } from "./mech";
+import { LIMBS_AND_SIDES, packer } from "./pack";
+import type { BuilderMech, Tech } from "./mech";
 import { child, childrenOf, numberOf, ours, parseXml, rowFinder, slotCounter, words } from "./skunkworks";
 
 const FILE = /^\s*(?:<\?xml[^>]*>\s*)?<(mech|vehicle|aerotech|protomech|structure)>\s*<generator>\s*<program>\s*REMLAB/i;
@@ -78,9 +79,6 @@ const ARMORS: Record<string, [name: string, innerSphere: number, clan: number]> 
   "Heavy Ferro-Fibrous": ["Heavy Ferro-Fibrous", 21, 21],
   Stealth: ["Stealth", 12, 12],
 };
-const PLACES: Record<string, BuilderLocation> = { H: "HD", CT: "CT", LT: "LT", RT: "RT", LA: "LA", RA: "RA", LL: "LL", RL: "RL" };
-const LIMBS_FIRST: BuilderLocation[] = ["LL", "RL", "LA", "RA", "LT", "RT", "CT", "HD"];
-
 /** Its one name for a design, "Test Walker TW-1" or "TW-1 Test Walker", as chassis and model. */
 export function remlabName(text: string): { chassis: string; model: string } {
   const name = text.replace(/\s+/g, " ").trim();
@@ -147,35 +145,7 @@ export function readRemlab(text: string, catalog: Catalog): BuilderMech {
     fluff: { capabilities: said("capabilities"), deployment: said("deployment"), variants: said("varients"), notables: said("battle", "warriors") },
     notes: [],
   };
-  const { slots } = mech;
-  for (const loc of LIMBS_FIRST) slots[loc] = Array.from({ length: loc === "HD" || loc === "LL" || loc === "RL" || (quad && (loc === "LA" || loc === "RA")) ? 6 : 12 }, () => null);
-  /** Fills the first free slots of a location; false, and nothing filled, when they do not suffice. */
-  const put = (loc: BuilderLocation, cell: Cell, length = 1): boolean => {
-    const free = slots[loc].flatMap((c, i) => (c === null ? [i] : [])).slice(0, length);
-    if (free.length < length) return false;
-    for (const i of free) slots[loc][i] = cell;
-    return true;
-  };
-
-  // The parts every 'Mech has.
-  const torso = cockpit === "Torso Mounted";
-  const second = cockpit === "Command Console" ? fixed("Cockpit") : null;
-  slots.HD = torso
-    ? [fixed("Sensors"), fixed("Sensors"), null, null, null, null]
-    : cockpit === "Small Cockpit"
-      ? [fixed("Life Support"), fixed("Sensors"), fixed("Cockpit"), fixed("Sensors"), null, null]
-      : [fixed("Life Support"), fixed("Sensors"), fixed("Cockpit"), second, fixed("Sensors"), fixed("Life Support")];
-  for (const loc of quad ? (["LA", "RA", "LL", "RL"] as const) : (["LL", "RL"] as const)) for (const name of ["Hip", "Upper Leg Actuator", "Lower Leg Actuator", "Foot Actuator"]) put(loc, fixed(name));
-  put("CT", { kind: "engine" }, 3);
-  put("CT", { kind: "gyro" }, gyro === "Compact" ? 2 : gyro === "XL" ? 6 : 4);
-  if (engine !== "Compact") put("CT", { kind: "engine" }, 3);
-  const side = engine === "Light" ? 2 : engine === "XL" ? (unitTech === "clan" ? 2 : 3) : engine === "XXL" ? (unitTech === "clan" ? 4 : 6) : 0;
-  for (const loc of ["LT", "RT"] as const) {
-    if (side > 0) put(loc, { kind: "engine" }, side);
-    if (torso) put(loc, fixed("Life Support"));
-  }
-  if (torso) for (const name of ["Cockpit", "Sensors"]) put("CT", fixed(name));
-
+  const { put, place, spread } = packer(mech, "file");
   const row = rowFinder(catalog, mech.year ?? 0);
   const counter = slotCounter(catalog, { tech: unitTech, tons, quad, engine, rating: tons * walk });
   const wanted: { names: string[]; at: string }[] = items.filter((item) => !sink.test(item.name)).flatMap((item) => remlabItem(item.name, unitTech).map((names) => ({ names, at: item.at })));
@@ -189,27 +159,6 @@ export function readRemlab(text: string, catalog: Catalog): BuilderMech {
   const found = wanted.map((item) => ({ ...item, row: row(item.names, unitTech) }));
   for (const item of found) if (item.row) counter.arm(item.row, unitTech);
 
-  const misfit = (name: string, at: string) => {
-    const known = PLACES[at] ?? PLACES[at.replace(/R$/, "")] ?? /^[LR]T(?:LA|RA|CT)$/.exec(at);
-    tell(mech, known ? `${name} does not fit where the file puts it (${at}), so it was left out. Add it in the editor.` : `The file does not say where the ${name} is, so it was left out. Add it in the editor.`);
-  };
-  /** Puts one item where the file has it: "LTR" faces the rear, and "LTLA" is split over the torso and the arm. */
-  const place = (name: string, at: string, cell: Cell, length: number) => {
-    const split = /^([LR]T)(LA|RA|CT)$/.exec(at);
-    if (split) {
-      const [first, last] = [split[1] as BuilderLocation, split[2] as BuilderLocation];
-      const here = Math.min(length, slots[first].filter((c) => c === null).length);
-      if (slots[last].filter((c) => c === null).length < length - here) misfit(name, at);
-      else {
-        put(first, cell, here);
-        put(last, cell, length - here);
-      }
-      return;
-    }
-    const rear = !PLACES[at] && at.endsWith("R") ? PLACES[at.slice(0, -1)] : undefined;
-    const loc = PLACES[at] ?? rear;
-    if (!loc || !put(loc, rear && cell.kind === "item" ? { ...cell, rear: true } : cell, length)) misfit(name, at);
-  };
   for (const { names, at, row: ourRow } of found) {
     const name = ourRow?.name ?? names[0] ?? "";
     const tech = ourRow?.techBase === "clan" || ourRow?.techBase === "inner-sphere" ? ourRow.techBase : unitTech;
@@ -221,15 +170,8 @@ export function readRemlab(text: string, catalog: Catalog): BuilderMech {
 
   // What the file names without a place.
   const of = unitTech === "clan" ? 1 : 0;
-  /** Spreads a part over the free slots, `each` at most in a location. */
-  const spread = (what: string, cell: Cell, count: number, places = LIMBS_FIRST, each = count) => {
-    let left = count;
-    for (const loc of places) for (let i = 0; i < each && left > 0 && put(loc, cell); i += 1) left -= 1;
-    if (left > 0) tell(mech, `The design has no free slot for ${String(left)} of the ${String(count)} slots of its ${what}. Make room in the editor.`);
-  };
-  const limbs6: BuilderLocation[] = ["LL", "RL", "LA", "RA", "LT", "RT"];
-  if (armorName === "Stealth") spread("Stealth armor", { kind: "armor" }, armorSlots[of] ?? 0, limbs6, 2);
-  if (words(inside, "targerting") === "Null-Signature") spread("Null-Signature System", { kind: "item", name: "Null-Signature System", tech: "inner-sphere" }, 7, [...limbs6, "CT"], 1);
+  if (armorName === "Stealth") spread("Stealth armor", { kind: "armor" }, armorSlots[of] ?? 0, LIMBS_AND_SIDES, 2);
+  if (words(inside, "targerting") === "Null-Signature") spread("Null-Signature System", { kind: "item", name: "Null-Signature System", tech: "inner-sphere" }, 7, [...LIMBS_AND_SIDES, "CT"], 1);
   if (mech.myomer) spread("Triple-Strength Myomer", { kind: "item", name: "Triple-Strength Myomer", tech: unitTech }, 6);
   if (structure === "Endo Steel") spread("endo steel", { kind: "structure" }, unitTech === "clan" ? 7 : 14);
   if (armorName !== "Stealth" && (armorSlots[of] ?? 0) > 0) spread(`${armorName} armor`, { kind: "armor" }, armorSlots[of] ?? 0);

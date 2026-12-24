@@ -68,6 +68,8 @@ export type Slots = Record<BuilderLocation, (Cell | null)[]>;
 export interface BuilderMech {
   /** The program that wrote the file, as the player knows it. */
   tool: string;
+  /** The first note to the player, where "We read this from a file of ..." does not fit. */
+  opening?: string;
   chassis: string;
   model: string;
   tons: number;
