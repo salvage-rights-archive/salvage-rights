@@ -131,11 +131,13 @@ describe("the chassis list", () => {
     render(<MemoryRouter><ChassisList groups={MAKERS} noun="chassis" /></MemoryRouter>);
     for (let more = screen.queryByRole("button", { name: /^Show more/ }); more !== null; more = screen.queryByRole("button", { name: /^Show more/ })) fireEvent.click(more);
     for (const group of MAKERS.filter((one) => one.models.length > 1)) {
-      const choice = screen.getByRole("combobox", { name: `${group.chassis} ${choiceWord(group)}` });
+      const choice = screen.getByLabelText<HTMLSelectElement>(`${group.chassis} ${choiceWord(group)}`);
+      // Its own row, not the page: a search of the whole page for each of the models took 8 seconds and more.
+      const row = within(choice.closest("li") as HTMLElement);
       for (const one of group.models) {
         fireEvent.change(choice, { target: { value: one.id } });
-        expect(screen.getByRole("link", { name: `${one.name}: Open` }).getAttribute("href")).toBe(one.editor);
-        expect(screen.queryByRole("link", { name: `${one.name}: Alpha Strike card` })?.getAttribute("href")).toBe(one.card);
+        expect(row.getByRole("link", { name: `${one.name}: Open` }).getAttribute("href")).toBe(one.editor);
+        expect(row.queryByRole("link", { name: `${one.name}: Alpha Strike card` })?.getAttribute("href")).toBe(one.card);
       }
     }
   });

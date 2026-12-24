@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "COIL beams, the PPC-X and Enhanced LRTs",
+    text: "Two weapons from the video games are in the builders as Fan-made gear, with tabletop figures players worked out in public threads: the COIL-S, COIL-M and COIL-L, which hit harder the faster their 'Mech runs, and the PPC-X, which fires three bolts. A COIL's Battle Value follows its 'Mech's speed. The map board fires them at the figures shown, so work out the running damage and the bolts yourself. The Enhanced LRT 5 to 20, the Enhanced LRM's underwater form, are there too, at Experimental. No book prints a Battle Value for them, so a design with one says so. Files from Jeff's BattleTech Tools bring all of them in.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Outworlds Wastes: a league with a story",
     text: "BattleTech: Outworlds Wastes, edited by Jeremy L Thompson, is a league where you pay for every repair and pilot in C-bills. Its rules are now a page under Fan rules. Under Fan scenarios are eight quick battles, three campaigns of five or six linked ones, from a buried Castle Brian to a tyrant with a very long name, a guide to its twelve packs for a game master, and four battles for Pride Month. The site is still online, so the words are ours and the links are its own.",
   },

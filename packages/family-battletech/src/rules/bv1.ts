@@ -2,6 +2,7 @@
 // in data/bv1.ts. It shares nothing with Battle Value 2 (rules/bv.ts) but the record it reads, the result's shape and the neutral helpers of
 // rules/walk.ts. Nothing here throws: an item the tables print no figure for is left out of the total and listed in `unvalued`, and
 // `complete` says so. Where the book's text is ambiguous the reading taken is noted at the line as "our reading of p. N".
+import { COIL_IDS, coilMultiple } from "../data/video-game-weapons";
 import { narrowHullOf } from "../data/narrow-hull";
 import {
   ARTEMIS,
@@ -209,7 +210,9 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     const { row, mount } = item;
     if (row.kind !== "weapon") continue;
     const noHeat = "its heat is not printed, so the heat steps cannot be worked out";
-    const heat = (row.heat ?? 0) * heatMultiplier(row.id);
+    // A COIL (fan-made) hits harder and runs hotter the faster its 'Mech runs.
+    const multiple = COIL_IDS.includes(row.id) ? coilMultiple(movementModifier(fastest)) : 1;
+    const heat = (row.heat ?? 0) * heatMultiplier(row.id) * multiple;
     if (row.id === L3.capacitor.id) continue; // valued with the PPC it charges, below
     // An anti-missile system's heat is not counted: the book calls it defensive equipment (p. 152) and counts the heat of the weapons a 'Mech fires (p. 153). Our reading
     // before was that it fires too; the Battle Value printed for the Grim Reaper GRM-R-PR29 in Maximum Tech, Revised (p. 99) is reached only without its 1 heat.
@@ -224,7 +227,8 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
       continue;
     }
     if (row.heat === undefined) unvalued.push({ mountId: mount.id, name: mount.name, why: noHeat });
-    weapons.push({ item, table: figure, bv: figure, heat, rear: mount.rear === true, notes: [] });
+    const value = figure * multiple;
+    weapons.push({ item, table: value, bv: value, heat, rear: mount.rear === true, notes: multiple === 1 ? [] : [`a COIL at a run of ${String(fastest)}: x${String(multiple)}, heat too`] });
   }
 
   // Artemis IV raises the BV of the launcher it serves, not its ammunition: the launcher it is linked to, else the first standard LRM or SRM launcher in its location (a head

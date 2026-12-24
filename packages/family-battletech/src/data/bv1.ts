@@ -13,6 +13,7 @@ import { CLAN_2830_BV1, COMNET_ID } from "./clan-2830";
 import { HEDGEHOG_BV, HEDGEHOG_ID } from "./dragons-hobbies";
 import { SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
+import { VIDEO_GAME_BV } from "./video-game-weapons";
 import { SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { bookPage, rulesetOf } from "./rulesets";
 import { SAMPSON_VALUES } from "./archaeology-sampson-figures";
@@ -412,6 +413,8 @@ const SOLARIS7_BV1 = new Map<string, Bv1Entry>([
   ...Object.entries(CLAN_2830_BV1).map(([id, [bv, ammoBv]]): [string, Bv1Entry] => [id, { bv, ammoBv, pages: [] }]),
   [COMNET_ID, { bv: 0, pages: [] }],
   ...["is", "clan"].map((tech): [string, Bv1Entry] => [`${HEDGEHOG_ID}-${tech}`, { bv: HEDGEHOG_BV[0], ammoBv: HEDGEHOG_BV[1], pages: [] }]),
+  // The video games' weapons: the same figure under both systems.
+  ...Object.entries(VIDEO_GAME_BV).map(([id, bv]): [string, Bv1Entry] => [id, { bv, pages: [] }]),
   // The old site's Custom Weaponry: the same Battle Value under the old system; a ton of ammunition is the weapon's / 8.9 (docs/solaris7-weapons-figures.md).
   ...Object.entries(SOLARIS7_WEAPON_VALUES).map(([id, v]): [string, Bv1Entry] => [id, { bv: v.bv, ammoBv: v.ammoBv1, pages: [] }]),
 ]);

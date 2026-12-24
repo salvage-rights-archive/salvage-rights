@@ -5,6 +5,7 @@
 import { narrowHullOf } from "../data/narrow-hull";
 import { SOLARIS7_ARTICLE_MUNITIONS } from "../data/solaris7-mech-gear";
 import { SOLARIS7_MUNITIONS } from "../data/solaris7-weapon-figures";
+import { COIL_IDS, coilMultiple } from "../data/video-game-weapons";
 import {
   ADVANCED_BV_MODIFIERS,
   ARMOR_BV_MODIFIER,
@@ -604,7 +605,9 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       note(item.mount, item.mount.name, "its heat is not printed, so Heat Efficiency cannot be worked out");
       continue;
     }
-    weapons.push({ item, entry, heat, bv: entry.bv, rearHalf: false, mod: entry.bv, notes: [] });
+    // A COIL (fan-made) hits harder and runs hotter the faster its 'Mech runs.
+    const multiple = COIL_IDS.includes(item.row.id) ? coilMultiple(movementModifier(runMP, false)) : 1;
+    weapons.push({ item, entry, heat: heat * multiple, bv: entry.bv * multiple, rearHalf: false, mod: entry.bv * multiple, notes: multiple === 1 ? [] : [`a COIL at a run of ${String(runMP)}: x${String(multiple)}, heat too`] });
   }
 
   // A PPC capacitor: the pair is worth the table's combined BV and runs 5 hotter.

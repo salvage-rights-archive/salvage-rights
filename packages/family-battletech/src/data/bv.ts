@@ -12,6 +12,7 @@ import { ASSAULT_GAUSS_ID, CLAN_2830_BV, CLAN_2830_CITE, COMNET_ID } from "./cla
 import { HEDGEHOG_BV, HEDGEHOG_CITE, HEDGEHOG_ID } from "./dragons-hobbies";
 import { ANTI_AIR_LRM_CITE, CAPTAIN_RAILGUN_CITE, IS_HEAVY_LASER_CITE, RAIL_GUN_CITE, CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE, SCABBARD_CITE, SOLARIS7_MECH_GEAR_BV, SUPPORT_MOUNT_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_VALUES } from "./solaris7-weapon-figures";
+import { COIL_CITE, COIL_IDS, PPC_X_CITE, VIDEO_GAME_BV } from "./video-game-weapons";
 import { NAVAL_GUN_BV, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE, SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_VALUES } from "./archaeology-sampson-figures";
 import type { SampsonValue } from "./archaeology-sampson-figures";
@@ -321,6 +322,7 @@ const TORPEDO_UNFIXED: Record<string, string> = Object.fromEntries(
 );
 export const UNFIXED: Record<string, string> = {
   ...TORPEDO_UNFIXED,
+  ...Object.fromEntries([5, 10, 15, 20].flatMap((n) => [`enhanced-lrt-${String(n)}-is`, `ammo-enhanced-lrt-${String(n)}-is`]).map((id) => [id, "an Enhanced LRT or its ammunition: the Battle Value tables print no torpedo line, only the Enhanced LRM's (Tactical Operations: Advanced Units and Equipment)"])),
   // Later books' infantry items (the Striker carbine's printed figure is in data/infantry-bv.ts, with the other infantry weapons').
   ...Object.fromEntries(["inf-tag-is", "inf-tag-clan", "inf-gauss-rifle-gungnir-heavy-support-is", "inf-support-ppc-snub-nose-is", "inf-wire-guided-missile-launcher-is", "inf-wire-guided-missile-launcher-clan"].map((id) => [id, "A Time of War and its Companion print no Battle Value for it"])),
   "inf-rifle-striker-carbine-is": "an infantry weapon: its Battle Value a trooper (Handbook: House Liao p. 147) is with the infantry weapons', not a unit item's",
@@ -671,6 +673,9 @@ export const WEAPON_BV: BvGroup[] = [
   // James Shirley's weapons (data/clan-2830.ts). The COMNET adds none of its own.
   { cite: CLAN_2830_CITE, checked: "text", rows: [...Object.entries(CLAN_2830_BV).map(([id, [bv, ammoBv]]): BvRow => (id === ASSAULT_GAUSS_ID ? [id, bv, ammoBv, G] : [id, bv, ammoBv])), [COMNET_ID, 0, undefined, { none: true }]] },
   { cite: HEDGEHOG_CITE, checked: "text", rows: ["is", "clan"].map((tech) => [`${HEDGEHOG_ID}-${tech}`, HEDGEHOG_BV[0], HEDGEHOG_BV[1]]) },
+  // The video games' weapons (data/video-game-weapons.ts). A COIL's figure is multiplied by its 'Mech's speed (rules/bv.ts).
+  { cite: COIL_CITE, checked: "text", rows: COIL_IDS.map((id) => [id, VIDEO_GAME_BV[id] ?? 0]) },
+  { cite: PPC_X_CITE, checked: "text", rows: [["ppc-x-is", VIDEO_GAME_BV["ppc-x-is"] ?? 0]] },
   // The old Solaris7 site's Custom Weaponry (data/solaris7-weapon-figures.ts): ours, by the method in docs/solaris7-weapons-figures.md.
   {
     cite: SOLARIS7_WEAPONS_CITE,

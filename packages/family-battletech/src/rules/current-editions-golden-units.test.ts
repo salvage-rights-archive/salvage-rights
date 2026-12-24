@@ -7,6 +7,7 @@ import { createHash } from "node:crypto";
 import { DARK_PHOENIX_GEAR } from "../data/dark-phoenix";
 import { CLAN_2830_GEAR } from "../data/clan-2830";
 import { DRAGONS_HOBBIES_GEAR } from "../data/dragons-hobbies";
+import { VIDEO_GAME_GEAR } from "../data/video-game-weapons";
 import { SOLARIS7_WEAPONS } from "../data/solaris7-weapons";
 import { writeFileSync } from "node:fs";
 import { beforeAll, describe, expect, it } from "vitest";
@@ -84,6 +85,9 @@ const ADDED_SINCE = new Set([
   ...DARK_PHOENIX_GEAR.flatMap((group) => group.items.map((item) => item.id)), // and the C4 of ReggNet (data/dark-phoenix.ts)
   ...CLAN_2830_GEAR.flatMap((group) => group.items.map((item) => item.id)), // the weapons of Technical Readout 2830 (data/clan-2830.ts)
   ...DRAGONS_HOBBIES_GEAR.flatMap((group) => group.items.map((item) => item.id)),
+  ...VIDEO_GAME_GEAR.flatMap((group) => group.items.map((item) => item.id)),
+  // The Enhanced LRT (TO:AUE), held by rules/video-game-weapons.test.ts.
+  ...[5, 10, 15, 20].flatMap((n) => [`enhanced-lrt-${String(n)}-is`, `ammo-enhanced-lrt-${String(n)}-is`]),
   // The old Solaris7 site's Custom Weaponry (data/solaris7-weapons.ts), held by rules/solaris7-weapons.test.ts and rules/fan-made-rows.test.ts.
   ...SOLARIS7_WEAPONS.flatMap((group) => group.items.map((item) => item.id)),
   // Battle armor: one-shot launchers, anti-personnel mount, mission equipment, advanced PDS (rules/battlearmor/equipment.test.ts).

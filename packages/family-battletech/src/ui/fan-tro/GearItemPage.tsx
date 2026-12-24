@@ -62,11 +62,30 @@ export default function GearItemPage() {
   if (id === PILOT_SUIT) return <PilotSuitPage />;
   const gear = GEAR.find((one) => one.row.id === id);
   if (gear === undefined) return <NotFound back={BACK} what="item" />;
-  const { row, maker, site } = gear;
+  const { row, maker, site, thread } = gear;
   const line = GEAR_ROWS.find((one) => one.id === row.id)?.meta ?? "";
   // Its site is still online: the item links its own page there.
   const rules = siteRules(site);
   const page = rules?.pages[row.cite.book === C4_CITE.book ? 1 : 0]?.[1];
+  if (thread !== undefined) {
+    return (
+      <EntryPage
+        back={BACK}
+        title={row.name}
+        by={`From ${maker}`}
+        line={line}
+        source={
+          <p className="ft-links">
+            <a className="bt-button bt-button--secondary" href={thread} target="_blank" rel="noreferrer">
+              The thread its figures are from
+            </a>
+          </p>
+        }
+      >
+        <EquipmentBody row={row} />
+      </EntryPage>
+    );
+  }
   if (site === undefined) {
     return (
       <EntryPage back={BACK} title={row.name} by={<Link to={creatorHref("pleiades")}>{`By ${maker}`}</Link>} line={line} source={<PleiadesSource name={row.name} book={row.cite.book} />}>

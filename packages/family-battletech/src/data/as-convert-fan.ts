@@ -24,6 +24,7 @@ import {
 import { ASSAULT_GAUSS_ID, CLAN_2830_CITE, GAA_22_ID, HAAC_ID } from "./clan-2830";
 import { HEDGEHOG_CITE, HEDGEHOG_ID } from "./dragons-hobbies";
 import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, IS_HEAVY_LASER_CITE, ONE_SHOT_THUNDERBOLT_CITE, RAIL_GUN_CITE, RECON_POD_CITE } from "./solaris7-mech-gear";
+import { COIL_CITE, PPC_X_CITE } from "./video-game-weapons";
 import { SOLARIS7_AS_ROWS, SOLARIS7_AS_ROW_OF, SOLARIS7_WEAPONS_BOOK } from "./solaris7-weapon-figures";
 
 const SAMPSON = { book: SAMPSON_FIGURES_BOOK, page: 1, checked: "text" as const };
@@ -82,6 +83,11 @@ export const FAN_AS_WEAPON_TABLE: AsWeaponRow[] = [
   fan("ballistic", "Railgun", 5, [0.833, 5, 5, 5], true, [], false, post(CAPTAIN_RAILGUN_CITE.book)),
   // The Rail Gun of Nuts & Bolts: 14 damage at 5/8/12.
   fan("ballistic", "Rail Gun", 1, [1.4, 1.4, null, null], true, [], false, post(RAIL_GUN_CITE.book)),
+  // The video games' weapons: a COIL at its standing damage, the PPC-X's 15 at the 0.63 of a cluster weapon.
+  fan("energy", "COIL-S", 2, [0.3, null, null, null], true, [], false, post(COIL_CITE.book)),
+  fan("energy", "COIL-M", 4, [0.5, 0.5, null, null], true, [], false, post(COIL_CITE.book)),
+  fan("energy", "COIL-L", 9, [0.7, 0.7, null, null], true, [], false, post(COIL_CITE.book)),
+  fan("energy", "PPC-X", 10, [0.945, 0.945, null, null], false, [], false, post(PPC_X_CITE.book)),
   // The old site's Custom Weaponry: built the same way, scaled from the canon weapon each is most like (docs/solaris7-weapons-figures.md).
   ...SOLARIS7_AS_ROWS.map((r): AsWeaponRow => ({ ...fan(r.section, r.name, r.heat, [r.short, r.medium, r.long, r.extreme], r.tc, [...r.notes], false, post(SOLARIS7_WEAPONS_BOOK)), tech: r.tech })),
 ];
@@ -185,6 +191,10 @@ export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string 
   { id: GAA_22_ID, tech: "is", name: "Autocannon/2" },
   { id: `${HEDGEHOG_ID}-is`, tech: "is", name: "Hedgehog" },
   { id: `${HEDGEHOG_ID}-clan`, tech: "clan", name: "Hedgehog" },
+  { id: "coil-s-is", tech: "is", name: "COIL-S" },
+  { id: "coil-m-is", tech: "is", name: "COIL-M" },
+  { id: "coil-l-is", tech: "is", name: "COIL-L" },
+  { id: "ppc-x-is", tech: "is", name: "PPC-X" },
   ...SOLARIS7_AS_ROW_OF,
 ];
 

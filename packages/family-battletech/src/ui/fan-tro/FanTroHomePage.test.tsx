@@ -9,6 +9,7 @@ import { ARCHAEOLOGY_LEADS } from "../../data/archaeology-leads";
 import { DARK_PHOENIX_GEAR } from "../../data/dark-phoenix";
 import { CLAN_2830_GEAR } from "../../data/clan-2830";
 import { DRAGONS_HOBBIES_GEAR } from "../../data/dragons-hobbies";
+import { VIDEO_GAME_GEAR } from "../../data/video-game-weapons";
 import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { FANZINES } from "../../data/fanzines";
@@ -81,7 +82,7 @@ describe("everything in the data is on a list", () => {
   });
 
   it("gear: every Pleiades and recovered row, and every saved Solaris7 weapon page", async () => {
-    const ids = [...PLEIADES_EQUIPMENT, ...ARCHAEOLOGY_EQUIPMENT, ...DRAGONS_HOBBIES_GEAR, ...CLAN_2830_GEAR, ...DARK_PHOENIX_GEAR].flatMap((group) => group.items.map((item) => item.id));
+    const ids = [...PLEIADES_EQUIPMENT, ...ARCHAEOLOGY_EQUIPMENT, ...DRAGONS_HOBBIES_GEAR, ...CLAN_2830_GEAR, ...DARK_PHOENIX_GEAR, ...VIDEO_GAME_GEAR].flatMap((group) => group.items.map((item) => item.id));
     expect(GEAR_ROWS.map((row) => row.id).sort()).toEqual([...ids, PILOT_SUIT].sort());
     const pages = await loadDigest<readonly Solaris7WeaponPage[]>(SOLARIS7_WEAPONS_DIGEST);
     expect(pages).toHaveLength(SOLARIS7_WEAPON_PAGES);

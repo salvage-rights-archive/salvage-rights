@@ -16,6 +16,7 @@ import { CLAN_2830_CITE, CLAN_2830_PRICES } from "./clan-2830";
 import { HEDGEHOG_CITE, HEDGEHOG_ID, HEDGEHOG_PRICE } from "./dragons-hobbies";
 import { CAPTAIN_RAILGUN_CITE, CLAN_ROTARY_CITE, RAIL_GUN_CITE } from "./solaris7-mech-gear";
 import { SOLARIS7_WEAPONS_CITE, SOLARIS7_WEAPON_PRICES } from "./solaris7-weapon-figures";
+import { COIL_CITE, COIL_PRICES, PPC_X_CITE, PPC_X_PRICES } from "./video-game-weapons";
 import { LUXURY_BAY_PRICE, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE } from "./solaris7-vehicle-gear";
 import type { Cite, Checked } from "./chassis";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_PRICES } from "./archaeology-sampson-figures";
@@ -554,6 +555,8 @@ export const EQUIPMENT_COST: PriceGroup[] = [
       "mech-mortar-1": 7_000, "mech-mortar-2": 15_000, "mech-mortar-4": 32_000, "mech-mortar-8": 70_000,
       "vehicular-mine-dispenser": 20_000,
       "enhanced-lrm-5": 37_500, "enhanced-lrm-10": 125_000, "enhanced-lrm-15": 218_750, "enhanced-lrm-20": 312_500,
+      // The Enhanced LRT is the Enhanced LRM's maritime form, and a torpedo launcher costs what its launcher does (TechManual p. 291).
+      "enhanced-lrt-5": 37_500, "enhanced-lrt-10": 125_000, "enhanced-lrt-15": 218_750, "enhanced-lrt-20": 312_500,
       "extended-lrm-5": 60_000, "extended-lrm-10": 200_000, "extended-lrm-15": 350_000, "extended-lrm-20": 500_000,
       "streak-lrm-5": 75_000, "streak-lrm-10": 225_000, "streak-lrm-15": 400_000, "streak-lrm-20": 600_000,
       "m-pod": 6_000, "mrm-apollo-fcs": 125_000,
@@ -673,6 +676,9 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     checked: "text",
     prices: { "inner-sphere-heavy-laser": 267_000, "captain-railgun": 1_000_000 },
   },
+  // The video games' weapons: ours (data/video-game-weapons.ts).
+  { cite: COIL_CITE, checked: "text", prices: COIL_PRICES },
+  { cite: PPC_X_CITE, checked: "text", prices: PPC_X_PRICES },
   {
     // The old Solaris7 site's Custom Weaponry (data/solaris7-weapon-figures.ts): a page's own price where it prints one, else ours, scaled from the canon weapon it is most like (docs/solaris7-weapons-figures.md).
     cite: SOLARIS7_WEAPONS_CITE,

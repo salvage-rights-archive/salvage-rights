@@ -8,6 +8,7 @@ import { DARK_PHOENIX, DARK_PHOENIX_GEAR, DARK_PHOENIX_ID } from "../../data/dar
 import { ABER_TRO } from "../../data/aber-tro";
 import { CAVALIER_ID, CLAN_2830, CLAN_2830_AUTHOR, CLAN_2830_GEAR } from "../../data/clan-2830";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_GEAR, DRAGONS_HOBBIES_ID } from "../../data/dragons-hobbies";
+import { VIDEO_GAMES, VIDEO_GAME_GEAR, videoGameThread } from "../../data/video-game-weapons";
 import { SITE_RULES, siteRules } from "../../data/site-rules";
 import { SITE_SCENARIOS } from "../../data/site-scenarios";
 import { DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
@@ -88,6 +89,8 @@ export interface Gear {
   readonly maker: string;
   /** The recovered site it is from. */
   readonly site?: string;
+  /** The public thread its figures are from, for an item with no site of its own. */
+  readonly thread?: string;
 }
 const siteRows = new Map(expand(ARCHAEOLOGY_EQUIPMENT).map((row) => [row.id, row]));
 export const GEAR: readonly Gear[] = [
@@ -101,6 +104,7 @@ export const GEAR: readonly Gear[] = [
   ...expand(CLAN_2830_GEAR).map((row) => ({ row, maker: CLAN_2830, site: CAVALIER_ID })),
   ...expand(DRAGONS_HOBBIES_GEAR).map((row) => ({ row, maker: DRAGONS_HOBBIES, site: DRAGONS_HOBBIES_ID })),
   ...expand(DARK_PHOENIX_GEAR).map((row) => ({ row, maker: DARK_PHOENIX, site: DARK_PHOENIX_ID })),
+  ...expand(VIDEO_GAME_GEAR).map((row) => ({ row, maker: VIDEO_GAMES, thread: videoGameThread(row.id) })),
 ];
 /** Told apart where both tech bases have an item of one name. */
 const techOf = (row: EquipmentRow): string => (GEAR.some((one) => one.row !== row && one.row.name === row.name && one.row.techBase !== row.techBase) ? `, ${row.techBase === "clan" ? "Clan" : "Inner Sphere"}` : "");

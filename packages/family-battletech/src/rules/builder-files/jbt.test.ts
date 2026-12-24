@@ -24,6 +24,16 @@ const items = (file: unknown) =>
     .sort();
 
 describe("The saves of Jeff's BattleTech Tools", () => {
+  it("brings in the video-game weapons and the Enhanced LRT with its ammunition as our own items", () => {
+    const parts = [
+      { tag: "ppc-x", loc: "ra", slot: 4, crits: 3 },
+      { tag: "coil_s", loc: "la", slot: 4, crits: 4 },
+      { tag: "enhanced-lrt-10", loc: "lt", slot: 1, crits: 4 },
+      { tag: "ammo-is-enhanced-lrt-standard", loc: "lt", slot: 5 },
+    ];
+    const ids = mech(jbtSave({ parts })).record.mounts.map((one) => one.equipmentId);
+    expect(ids).toEqual(expect.arrayContaining(["ppc-x-is", "coil-s-is", "enhanced-lrt-10-is", "ammo-enhanced-lrt-10-is"]));
+  });
   it("reads a design whole", () => {
     const { name, record, notes } = mech(jbtSave());
     expect(name).toBe("Test Walker TW-1");
