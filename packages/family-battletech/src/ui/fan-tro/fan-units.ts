@@ -2,7 +2,6 @@
 // (what groups it, chassis-groups.ts), its model, its maker, and where it opens.
 import { pleiadesWiring } from "../../data/fan-tro-wiring";
 import type { Wiring } from "../../data/fan-tro-wiring";
-import { BTBOOKS } from "../../data/btbooks-mechs";
 import { LIVE_FIGHTERS } from "../../data/live-aero";
 import { LIVE_INFANTRY } from "../../data/live-infantry";
 import { LIVE_SUITS } from "../../data/live-suits";
@@ -10,7 +9,7 @@ import { LIVE_MECHS, LIVE_MECHS_WITHOUT_CARD } from "../../data/live-mechs";
 import { TRO42, TRO42_ALSO } from "../../data/tro42-mechs";
 import { LIVE_CRAFT, LIVE_SHIPS, LIVE_SHIPS_BY, LIVE_SHIPS_PAGE, LIVE_SHIPS_SITE } from "../../data/live-ships";
 import { LIVE_SUPPORT } from "../../data/live-support";
-import { LIVE_VEHICLES, LIVE_VEHICLES_PAGE, LIVE_VEHICLES_SITE, LIVE_VEHICLES_WITHOUT_CARD } from "../../data/live-vehicles";
+import { LIVE_VEHICLES, LIVE_VEHICLES_PAGE, LIVE_VEHICLES_WITHOUT_CARD, liveVehicleSite } from "../../data/live-vehicles";
 import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_AERO } from "../../data/pleiades-aero";
@@ -548,10 +547,11 @@ const liveSuitUnits = (): FanUnit[] =>
 
 /** The vehicles of sites still online (rules/live-vehicles.ts). */
 const liveVehicleUnits = (): FanUnit[] =>
-  LIVE_VEHICLES.map(([id, chassis, model, tons, , page = LIVE_VEHICLES_PAGE, by]) => {
+  LIVE_VEHICLES.map((row) => {
+    const [id, chassis, model, tons, , page = LIVE_VEHICLES_PAGE, by] = row;
     const query = `id=${encodeURIComponent(id)}`;
     const name = `${chassis} ${model}`.trim();
-    const site = by === undefined ? LIVE_VEHICLES_SITE : BTBOOKS;
+    const site = liveVehicleSite(row);
     return {
       chassis,
       type: "Vehicle",

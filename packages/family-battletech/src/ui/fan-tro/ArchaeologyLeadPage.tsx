@@ -12,14 +12,14 @@ import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, HEDGEHOG_ID } from "../../data/dra
 import { DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
 import { BCG3025, BCG3025_ID, BCG3025_MECHS, BCG3025_VEHICLES } from "../../data/bcg3025";
 import { LIVE_FICTION } from "../../data/live-fiction";
-import { LIVE_MECHS, LIVE_MECH_SITES } from "../../data/live-mechs";
 import { siteRules } from "../../data/site-rules";
 import { SITE_SCENARIOS } from "../../data/site-scenarios";
-import { FAN_UNITS_PAGE, LIVE_FICTION_PAGE, SITES_PAGE, bayHref, gearHref, leadDigest, leadKinds, leadMeta, leadState, leadWiring, ruleHref, scenarioHref } from "./archaeology";
+import { FAN_UNITS_PAGE, LIVE_FICTION_PAGE, SITES_PAGE, bayHref, gearHref, leadDigest, leadKinds, leadMeta, leadState, leadWiring, ruleHref, scenarioHref, siteHref, unitHref } from "./archaeology";
 import { LiveWork } from "./LiveFictionPage";
 import { Fields } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
 import { BayEmblem } from "./ArchaeologyTiles";
+import { FAN_UNITS } from "./fan-units";
 import TitleGroups from "./TitleGroups";
 import { StateMark, wiringWords } from "./WiringMark";
 import "../classic.scss";
@@ -45,6 +45,25 @@ const IN_THE_APP: Readonly<Record<string, readonly (readonly [label: string, to:
     ["C4 Slave Unit", gearHref(`${C4_SLAVE_ID}-is`)],
   ],
 };
+
+/** What several of a kind are called, where that is not the kind and an s. */
+const PLURALS: Readonly<Record<string, string>> = { "Battle armor": "battle armor suits", Infantry: "infantry units", "Small craft": "small craft" };
+const pluralOf = (type: string): string => PLURALS[type] ?? `${/^['’]|Ship/.test(type) ? type : type.toLowerCase()}s`;
+
+/** The units built from a site, a button for each kind: how many designs, and in how many layouts where OmniMechs have more; then the designs that another maker's page here shows too. */
+function unitLinks(id: string): (readonly [label: string, to: string])[] {
+  const about = siteHref(id);
+  const units = FAN_UNITS.filter((unit) => unit.about === about && unit.base !== true);
+  return [
+    ...[...new Set(units.map((unit) => unit.type))].map((type) => {
+      const own = units.filter((unit) => unit.type === type);
+      const designs = new Set(own.map((unit) => unit.omni ?? unit.id)).size;
+      const label = `${String(designs)} of its ${pluralOf(type)}${designs === own.length ? "" : `, in ${String(own.length)} layouts`}`;
+      return [label, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(own[0]?.maker ?? "")}&type=${encodeURIComponent(type)}`] as const;
+    }),
+    ...FAN_UNITS.filter((unit) => unit.also?.about === about).map((unit) => [`${unit.chassis}, from ${unit.maker}`, unitHref(unit.id)] as const),
+  ];
+}
 
 type Titles = Readonly<Partial<Record<LeadKind, readonly string[]>>>;
 
@@ -72,9 +91,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
     { label: "In our games", value: lead.book !== undefined ? "A link only: the book may not be passed on in any other form." : lead.importable === undefined ? wiringWords(leadWiring(lead)) : lead.builtIn === undefined ? "Not kept here: its files can be imported." : "Some are built in, and some are files you can import." },
   ];
   const battles = SITE_SCENARIOS.filter((one) => one.site === lead.id).map(({ id, name }) => [`Scenario: ${name}`, scenarioHref(id)] as const);
-  const maker = LIVE_MECH_SITES.find((site) => site.id === lead.id)?.maker;
-  const mechs = LIVE_MECHS.filter((row) => row[4].id === lead.id).length;
-  const built = [...(IN_THE_APP[lead.id] ?? []), ...(maker === undefined ? [] : [[`${String(mechs)} of its 'Mechs`, `${FAN_UNITS_PAGE}?maker=${encodeURIComponent(maker)}`] as const]), ...(siteRules(lead.id) === undefined ? [] : [["Its table rules", ruleHref(lead.id)] as const]), ...(battles.length > MANY ? [] : battles)];
+  const built = [...(IN_THE_APP[lead.id] ?? unitLinks(lead.id)), ...(siteRules(lead.id) === undefined ? [] : [["Its table rules", ruleHref(lead.id)] as const]), ...(battles.length > MANY ? [] : battles)];
   const { data: titles, problem, retry } = useDigest<Titles>(leadDigest(lead));
   // Fiction on a site that is still online is linked there, not kept here.
   const fiction = lead.offline === true ? undefined : LIVE_FICTION.find((site) => site.id === lead.id);

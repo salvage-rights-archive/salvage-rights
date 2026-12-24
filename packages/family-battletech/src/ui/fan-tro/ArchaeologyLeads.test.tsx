@@ -114,6 +114,19 @@ describe("The sites found but not built yet", () => {
     expect(screen.getByRole("link", { name: "Its table rules" }).getAttribute("href")).toContain("rule?id=dragonshobbies");
   });
 
+  it("counts the designs built from a site by kind, and links one that another maker's page shows too", () => {
+    show(ArchaeologySitePage, "/?id=tro42");
+    const units = "/battletech/fan-tros/units";
+    const maker = "maker=DropShipCommand%20Tech%20Readout";
+    const hrefOf = (name: string): string | null => screen.getByRole("link", { name }).getAttribute("href");
+    expect(hrefOf("117 of its 'Mechs, in 228 layouts")).toBe(`${units}?${maker}&type='Mech`);
+    expect(hrefOf("44 of its vehicles")).toBe(`${units}?${maker}&type=Vehicle`);
+    expect(hrefOf("Whiplash, from Solaris7 armories")).toBe(`${units}/unit?id=solaris7-file-whiplash3317-omni`);
+    cleanup();
+    show(ArchaeologySitePage, "/?id=btbooks_ru");
+    expect(screen.getAllByRole("link", { name: /^\d+ of its / }).map((link) => link.textContent)).toEqual(["46 of its 'Mechs, in 51 layouts", "13 of its vehicles", "11 of its support vehicles", "16 of its battle armor suits", "9 of its aerospace fighters", "3 of its WarShips"]);
+  });
+
   it("links the pages that give Atlas7D's files, and says how to import them", () => {
     show(ArchaeologySitePage, "/?id=atlas7d");
     const part = screen.getByRole("region", { name: "Bring its designs into the app" });

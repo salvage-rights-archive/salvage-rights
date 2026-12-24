@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "44 vehicles from the DropShipCommand Tech Readout",
+    text: "The vehicles of tro42.com follow its 'Mechs into Fan units: hovercraft such as the Black Asp and the Grainger, the Tiger and King Tiger tanks, five layouts of the Sabre, the Shilka with its four autocannons, a cargo hauler and a mobile headquarters. The largest are the Geryon of 150 tons and the two Hades of 200, which carry a Long Tom each. Each names its designer and links its page, and what we had to put right is in its notes. The page of every recovered site that is still online now counts what we built from it by kind: 'Mechs, vehicles, battle armor, ships and more.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Heavy Metal Battle Armor files open",
     text: "If you built battle armor with Heavy Metal Battle Armor, your .hmb files now come in through Import on the battle armor page. A file with several configurations gives you a suit for each. We worked the format out from 58 saved files, and all 100 suits in them come to the weight the program gave them. The program lists a hundred or so infantry weapons by number only, and we can name just one of them so far: for the others the import says so, and you choose the weapon yourself. Heavy Metal Aero files gain too: weapons from the custom library that went around for that program now come in as the real thing. RemLab's buildings (.xml) open too, on the buildings page.",
   },

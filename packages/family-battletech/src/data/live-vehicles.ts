@@ -1,11 +1,15 @@
-// The vehicles that the ComStar blog gives only as printed sheets, and those of the btbooks.ru workshop (data/btbooks-mechs.ts), which gives them as text. Light index only; what each is made of is in the Dig Digests (rules/live-vehicles.ts).
+// The vehicles that the ComStar blog gives only as printed sheets, and those of the btbooks.ru workshop (data/btbooks-mechs.ts), which gives them as text, as does the DropShipCommand Tech Readout (data/tro42-vehicles.ts). Light index only; what each is made of is in the Dig Digests (rules/live-vehicles.ts).
 // The site is still online, so each links to its page. The blog's rules for them are linked in data/site-rules.ts. Its Heavy Tracked APC (MG) is an official design: not here.
+import { BTBOOKS } from "./btbooks-mechs";
+import type { LiveMechSite } from "./live-mechs";
+import { TRO42_VEHICLES, TRO42_VEHICLES_WITHOUT_CARD } from "./tro42-vehicles";
+
 export const LIVE_VEHICLES_DIGEST = "site/live-vehicles";
-export const LIVE_VEHICLES_SITE = { id: "comstar_home_blog", maker: "ComStar blog" } as const;
+export const LIVE_VEHICLES_SITE: LiveMechSite = { id: "comstar_home_blog", maker: "ComStar blog", edition: "total-warfare" };
 export const LIVE_VEHICLES_PAGE = "https://comstar.home.blog/2022/05/30/infantry-operations/";
 
-/** Those with no complete Alpha Strike card: a trailer that cannot move by itself, and a layout with mines. */
-export const LIVE_VEHICLES_WITHOUT_CARD: ReadonlySet<string> = new Set(["comstar-field-gun-trailer-ac10", "btbooks-lionheart-b"]);
+/** Those with no complete Alpha Strike card: a trailer that cannot move by itself, and a layout with mines, and one with one-shot SRM 2s. */
+export const LIVE_VEHICLES_WITHOUT_CARD: ReadonlySet<string> = new Set(["comstar-field-gun-trailer-ac10", "btbooks-lionheart-b", ...TRO42_VEHICLES_WITHOUT_CARD]);
 
 const SPW = "Schützenpanzerwagen";
 const SPW_PAGE = "https://comstar.home.blog/2023/03/01/airbase-assault/";
@@ -15,8 +19,10 @@ const thread = (id: number): string => `http://forums.btbooks.ru/viewtopic.php?t
 
 const LIONHEART = "Its page names no year, so ours is a guess. Its page makes it an OmniVehicle. The book fixes one turret weight for all configurations of one, and with that five of these eight would be up to a ton too heavy; so each is built here as a vehicle of its own, with a turret of its own weight.";
 
-/** [id, chassis, model, tons, what a player should know of our build, its page where that is not LIVE_VEHICLES_PAGE, its designer: of the btbooks.ru workshop then] */
-export type LiveVehicleRow = readonly [id: string, chassis: string, model: string, tons: number, remark?: string, page?: string, by?: string];
+/** [id, chassis, model, tons, what a player should know of our build, its page where that is not LIVE_VEHICLES_PAGE, its designer: of the btbooks.ru workshop then, unless it names another site] */
+export type LiveVehicleRow = readonly [id: string, chassis: string, model: string, tons: number, remark?: string, page?: string, by?: string, site?: LiveMechSite];
+/** The site a row is from. */
+export const liveVehicleSite = ([, , , , , , by, site]: LiveVehicleRow): LiveMechSite => site ?? (by === undefined ? LIVE_VEHICLES_SITE : BTBOOKS);
 export const LIVE_VEHICLES: readonly LiveVehicleRow[] = [
   ["comstar-mic-hover-mg", "Mechanized Infantry Carrier (Hover)", "Machine Gun", 5],
   ["comstar-mic-hover-spl", "Mechanized Infantry Carrier (Hover)", "Small Pulse Laser", 5],
@@ -53,4 +59,5 @@ export const LIVE_VEHICLES: readonly LiveVehicleRow[] = [
   ["btbooks-lionheart-f", "Lionheart", "OF", 80, LIONHEART, thread(8427), "acefalcon"],
   ["btbooks-lionheart-g", "Lionheart", "OG", 80, LIONHEART, thread(8427), "acefalcon"],
   ["btbooks-new-tank", "New Tank", "", 5, "New Tank is all the name its page gives it. It names no year either.", thread(8353), "Fulcrum"],
+  ...TRO42_VEHICLES,
 ];

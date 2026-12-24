@@ -51,10 +51,81 @@ const BV: Readonly<Record<string, number>> = {
   "btbooks-lionheart-f": 1794,
   "btbooks-lionheart-g": 1534,
   "btbooks-new-tank": 134,
+  // Of these, three pages print a value: 287 for the Kumo, 336 for the Switch Blade, and 470 for the Tennyson, with a point of armor more.
+  "tro42-dsca-is-armadillo1": 955,
+  "tro42-dsca-is-armadillo2": 909,
+  "tro42-dsca-is-armadillo3": 1106,
+  "tro42-dsca-is-osprey1": 713,
+  "tro42-l3-geryon1": 1563,
+  "tro42-l3-hadesmk1": 2630,
+  "tro42-l3-hadesmk2": 2696,
+  "tro42-vehicles-anaconda1": 534,
+  "tro42-vehicles-black-asp1": 609,
+  "tro42-vehicles-hbr-1swhubris1": 920,
+  "tro42-vehicles-hrc-1swherculescargohauler1": 141,
+  "tro42-vehicles-kumo1": 287,
+  "tro42-vehicles-lns-1swlunis1": 903,
+  "tro42-vehicles-otb-1swoutback": 401,
+  "tro42-vehicles-olympian1": 511,
+  "tro42-vehicles-onager1": 414,
+  "tro42-vehicles-stn-1swsustinere1": 296,
+  "tro42-vehicles-sabre1": 239,
+  "tro42-vehicles-sturmklinge1": 428,
+  "tro42-vehicles-sturmritter1": 461,
+  "tro42-vehicles-switch-blade1": 336,
+  "tro42-vehicles-tennyson1": 469,
+  "tro42-vehicles-trackedprimemover1": 117,
+  "tro42-vehicles-vgl-1swvigil1": 655,
+  "tro42-vehicles-blackmamba1": 882,
+  "tro42-vehicles-dagger1": 467,
+  "tro42-vehicles-flail1": 899,
+  "tro42-vehicles-grainger1": 517,
+  "tro42-vehicles-huntingtiger1": 880,
+  "tro42-vehicles-kingtiger1": 1368,
+  "tro42-vehicles-mastermind1": 608,
+  "tro42-vehicles-nimrod1": 653,
+  "tro42-vehicles-nimrod1-bushmaster": 658,
+  "tro42-vehicles-rapier1": 942,
+  "tro42-vehicles-sabre-a1": 661,
+  "tro42-vehicles-sabre-b1": 497,
+  "tro42-vehicles-sabre-c1": 561,
+  "tro42-vehicles-sabre-d1": 530,
+  "tro42-vehicles-sabre-r1": 231,
+  "tro42-vehicles-shilka1": 505,
+  "tro42-vehicles-templar1": 194,
+  "tro42-vehicles-termite1": 88,
+  "tro42-vehicles-tiger1": 732,
+  "tro42-vehicles-tiger2": 973,
 };
 
-/** Tons free: the first Lionheart's left-out weapon, and half a ton its C does not use. */
-const FREE: Readonly<Record<string, number>> = { "btbooks-lionheart": 1.5, "btbooks-lionheart-c": 0.5 };
+/** Tons free: the first Lionheart's left-out weapon, half a ton its C does not use, and what the parts on the pages of tro42.com leave. */
+const FREE: Readonly<Record<string, number>> = {
+  "btbooks-lionheart": 1.5,
+  "btbooks-lionheart-c": 0.5,
+  "tro42-dsca-is-armadillo1": 0.5,
+  "tro42-dsca-is-armadillo2": 0.5,
+  "tro42-dsca-is-armadillo3": 0.5,
+  "tro42-l3-geryon1": 5.5,
+  "tro42-vehicles-anaconda1": 0.5,
+  "tro42-vehicles-black-asp1": 0.5,
+  "tro42-vehicles-hbr-1swhubris1": 0.5,
+  "tro42-vehicles-lns-1swlunis1": 0.5,
+  "tro42-vehicles-olympian1": 0.5,
+  "tro42-vehicles-onager1": 0.4,
+  "tro42-vehicles-stn-1swsustinere1": 0.5,
+  "tro42-vehicles-tennyson1": 0.04,
+  "tro42-vehicles-trackedprimemover1": 0.5,
+  "tro42-vehicles-vgl-1swvigil1": 1,
+  "tro42-vehicles-flail1": 0.5,
+  "tro42-vehicles-grainger1": 0.5,
+  "tro42-vehicles-huntingtiger1": 0.5,
+  "tro42-vehicles-kingtiger1": 0.5,
+  "tro42-vehicles-mastermind1": 0.5,
+  "tro42-vehicles-nimrod1": 0.5,
+  "tro42-vehicles-rapier1": 1,
+  "tro42-vehicles-shilka1": 0.5,
+  "tro42-vehicles-templar1": 1,
+};
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -65,8 +136,8 @@ describe("the vehicles of sites still online", () => {
   it("have a build each and a name each", async () => {
     const { vehicles } = await readDigest<LiveVehiclesDigest>(LIVE_VEHICLES_DIGEST);
     expect(Object.keys(vehicles)).toEqual(LIVE_VEHICLES.map((row) => row[0]));
-    expect(LIVE_VEHICLES.length).toBe(35);
-    expect(new Set(LIVE_VEHICLES.map(([, chassis, model]) => `${chassis} ${model}`)).size).toBe(35);
+    expect(LIVE_VEHICLES.length).toBe(79);
+    expect(new Set(LIVE_VEHICLES.map(([, chassis, model]) => `${chassis} ${model}`)).size).toBe(79);
   });
 
   it("weigh what they should, break no rule, have a card, name their page and come to their Battle Value", async () => {
@@ -75,11 +146,11 @@ describe("the vehicles of sites still online", () => {
       const record = isFanVehicle(id) ? await fanVehicleOf(id, catalog, readDigest) : undefined;
       if (record === undefined) throw new Error(id);
       const { total } = vehicleTally(record, catalog);
-      const errors = checkVehicle(record, catalog).filter((finding) => finding.level === "error").map((finding) => finding.message);
+      const errors = checkVehicle(record, catalog).filter((finding) => finding.level === "error" && !(id in FREE && finding.message.includes("not used: the book has the weights add up"))).map((finding) => finding.message);
       const { findings, unit } = convertClassicVehicle(record, catalog);
       const faults = findings.filter((finding) => BLOCKS.includes(finding.code)).map((finding) => finding.message);
       const bv = vehicleBattleValue(record, catalog).total;
-      if (total !== tons - (FREE[id] ?? 0) || errors.length > 0 || (faults.length === 0 && (unit.card.pv ?? 0) > 0) === LIVE_VEHICLES_WITHOUT_CARD.has(id) || bv !== BV[id] || !(record.notes["notes"] ?? "").includes(page)) wrong.push([id, total, errors, faults, unit.card.pv, bv, BV[id]]);
+      if (Math.abs(total - tons + (FREE[id] ?? 0)) > 0.001 || errors.length > 0 || (faults.length === 0 && (unit.card.pv ?? 0) > 0) === LIVE_VEHICLES_WITHOUT_CARD.has(id) || bv !== BV[id] || !(record.notes["notes"] ?? "").includes(page)) wrong.push([id, total, errors, faults, unit.card.pv, bv, BV[id]]);
     }
     expect(wrong).toEqual([]);
   });
