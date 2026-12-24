@@ -56,6 +56,7 @@ const PAGES = {
     gear: "/gear",
     rules: "/rules",
     fiction: "/fiction",
+    fanzines: "/fanzines",
     sites: "/sites",
     creators: "/creators",
     search: "/search?q=atlas",
@@ -64,6 +65,7 @@ const PAGES = {
   entries: {
     creator: "/creators/creator?id=pleiades",
     team: "/creators/creator?id=team",
+    fanzine: "/fanzines/fanzine?id=pride-anthology",
     unit: "/units/unit?id=pleiades-sparrow-spa-1g",
     leadWithFiction: "/archaeology/site?id=prideanthology",
     site: "/archaeology/site?id=sampson",

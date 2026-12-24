@@ -4,6 +4,7 @@ import type { ListRow } from "@salvage-rights/shared";
 import { ARCHAEOLOGY_LEADS } from "../../data/archaeology-leads";
 import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
+import { FANZINES } from "../../data/fanzines";
 import { familyState, itemWiring, wiringState } from "../../data/fan-tro-wiring";
 import { LIVE_FICTION } from "../../data/live-fiction";
 import { PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
@@ -13,7 +14,7 @@ import { SOLARIS7_WRITINGS_DIGEST } from "../../data/solaris7-writings";
 import type { Solaris7Writing } from "../../data/solaris7-writings";
 import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
-import { SOLARIS7_HOME, creatorHref, gearHref, leadMeta, leadState, leadWorkCount, ruleHref, rowWiring, siteHref, siteState, unitHref } from "./archaeology";
+import { SOLARIS7_HOME, creatorHref, fanzineHref, gearHref, leadMeta, leadState, leadWorkCount, ruleHref, rowWiring, siteHref, siteState, unitHref } from "./archaeology";
 import { equipmentLine } from "./ArchaeologyEntries";
 import type { ChassisGroup } from "./chassis-groups";
 import { matchesUnit } from "./ChassisList";
@@ -141,6 +142,16 @@ export const storyRows = (works: readonly Solaris7Writing[]): ListRow[] =>
     return [{ id: `solaris7 ${String(i)}`, name: work.title, meta: [kind, ...(work.author === undefined ? [] : [work.author]), "Solaris7, saved copy"].join(" · "), href: work.read, search: work.blurb ?? "", values: { site: [SOLARIS7_STORIES] } }];
   });
 export const useWritings = () => useDigest<readonly Solaris7Writing[]>(SOLARIS7_WRITINGS_DIGEST);
+
+// Fanzines: one row for each magazine; its articles and their authors are searched too.
+
+export const FANZINE_ROWS: readonly ListRow[] = FANZINES.map(({ id, title, by, about, issues }) => ({
+  id,
+  name: title,
+  meta: `${count(issues.length, "issue", "issues")} · ${by}`,
+  to: fanzineHref(id),
+  search: [about, ...issues.flatMap((issue) => [issue.name, ...(issue.contents ?? []).flatMap(([name, author]) => [name, author])])].join(" "),
+}));
 
 // Recovered sites: those with a page of their own, those found and saved, and the live fiction sites that are neither.
 

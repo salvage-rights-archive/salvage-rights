@@ -60,7 +60,7 @@ describe("Fan TROs home", () => {
   it("has a tile for each kind of content, each to a page there is, with its count from the data", () => {
     show(FanTroHomePage);
     const tiles = within(screen.getByRole("list", { name: "Fan TROs" })).getAllByRole("link");
-    expect(tiles.map((tile) => tile.querySelector(".sr-launch__name")?.textContent)).toEqual(["Units", "Gear", "Rules", "Fiction", "Recovered sites", "Solaris7", "By creator"]);
+    expect(tiles.map((tile) => tile.querySelector(".sr-launch__name")?.textContent)).toEqual(["Units", "Gear", "Rules", "Fiction", "Fanzines", "Recovered sites", "Solaris7", "By creator"]);
     const routes = manifest.games.find((game) => game.id === "fan-tros")?.routes.map((route) => `/battletech/fan-tros/${route.path}`);
     for (const tile of tiles) expect(routes).toContain(tile.getAttribute("href"));
     expect(tiles[0]?.textContent).toContain(`${UNIT_ROWS.length.toLocaleString("en-US")} chassis`);

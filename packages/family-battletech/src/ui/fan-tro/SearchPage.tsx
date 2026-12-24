@@ -2,7 +2,7 @@
 import { ListPage, filterOptions } from "@salvage-rights/shared";
 import type { ListRow } from "@salvage-rights/shared";
 import { FAN_TRO_HOME } from "./archaeology";
-import { CREATOR_ROWS, FICTION_ROWS, GEAR_ROWS, RULE_ROWS, SITE_ROWS, UNIT_ROWS, unitRowTo } from "./fan-lists";
+import { CREATOR_ROWS, FANZINE_ROWS, FICTION_ROWS, GEAR_ROWS, RULE_ROWS, SITE_ROWS, UNIT_ROWS, unitRowTo } from "./fan-lists";
 import "./fan-tro.scss";
 
 const LISTS: readonly (readonly [name: string, rows: readonly ListRow[]])[] = [
@@ -10,6 +10,7 @@ const LISTS: readonly (readonly [name: string, rows: readonly ListRow[]])[] = [
   ["Gear", GEAR_ROWS],
   ["Rules", RULE_ROWS],
   ["Fiction", FICTION_ROWS],
+  ["Fanzines", FANZINE_ROWS],
   ["Sites", SITE_ROWS],
   ["Creators", CREATOR_ROWS],
 ];

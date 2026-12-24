@@ -39,8 +39,8 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
   { id: "prideanthology", title: "BattleTech Pride Anthology", url: "https://prideanthology.itch.io/", works: [
     ["BattleTech Pride Anthology 2023", "Battletech Pride Anthology contributors", "Fan anthology / fanzine", "https://prideanthology.itch.io/2023"],
     ["BattleTech Pride Anthology 2024", "Battletech Pride Anthology contributors", "Fan anthology / fanzine", "https://prideanthology.itch.io/2024"],
-    ["BattleTech Pride Anthology 2026", "Battletech Pride Anthology", "Fan anthology page", "https://prideanthology.itch.io/2026"],
-    ["Pride Anthology: Crab CRB-57 Canopus Special Record Sheet", "Battletech Pride Anthology contributors", "Fan record sheet", "https://prideanthology.itch.io/2025"],
+    ["BattleTech Pride Anthology 2025", "Battletech Pride Anthology contributors", "Fan anthology / fanzine", "https://prideanthology.itch.io/2025"],
+    ["BattleTech Pride Anthology 2026", "Battletech Pride Anthology contributors", "Fan anthology / fanzine", "https://prideanthology.itch.io/2026"],
   ] },
   { id: "kerlin_chapters", title: "BT-Chapterhomepage Hamburg Husaren / Death Bringer / The Reivers", url: "https://kerlin.de/alt/homepage/", works: [
     ["Death Bringer - Geschichten (stories)", "Death Bringer chapter members", "Fan story index", "https://kerlin.de/alt/homepage/3058stor.html"],

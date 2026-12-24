@@ -2,8 +2,8 @@
 import { LauncherPage } from "@salvage-rights/shared";
 import type { LauncherTile } from "@salvage-rights/shared";
 import { battletechImage } from "../../artwork/images";
-import { CREATORS_PAGE, FAN_SEARCH_PAGE, FAN_UNITS_PAGE, GEAR_PAGE, LIVE_FICTION_PAGE, RULES_PAGE, SITES_PAGE, SOLARIS7_HOME } from "./archaeology";
-import { CREATOR_ROWS, FICTION_ROWS, GEAR_COUNT, RULE_ROWS, SITE_ROWS, UNIT_ROWS } from "./fan-lists";
+import { CREATORS_PAGE, FANZINES_PAGE, FAN_SEARCH_PAGE, FAN_UNITS_PAGE, GEAR_PAGE, LIVE_FICTION_PAGE, RULES_PAGE, SITES_PAGE, SOLARIS7_HOME } from "./archaeology";
+import { CREATOR_ROWS, FANZINE_ROWS, FICTION_ROWS, GEAR_COUNT, RULE_ROWS, SITE_ROWS, UNIT_ROWS } from "./fan-lists";
 import { SOLARIS7_AUTHORS } from "./solaris7-authors";
 import { MarkKey } from "./WiringMark";
 import "../classic.scss";
@@ -15,6 +15,7 @@ const TILES: readonly LauncherTile[] = [
   tile("gear", GEAR_PAGE, "Gear", "fan-gear", GEAR_COUNT, "items"),
   tile("rules", RULES_PAGE, "Rules", "fan-rules", RULE_ROWS.length, "write-ups"),
   tile("fiction", LIVE_FICTION_PAGE, "Fiction", "fan-fiction", FICTION_ROWS.length, "works and more"),
+  tile("fanzines", FANZINES_PAGE, "Fanzines", "fan-art-comics", FANZINE_ROWS.length, "magazines"),
   tile("sites", SITES_PAGE, "Recovered sites", "fan-sites", SITE_ROWS.length, "sites"),
   tile("solaris7", SOLARIS7_HOME, "Solaris7", "solaris7-bays", SOLARIS7_AUTHORS.length, "authors"),
   tile("creators", CREATORS_PAGE, "By creator", "fan-lore", CREATOR_ROWS.length, "makers"),

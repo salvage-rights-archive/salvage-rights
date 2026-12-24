@@ -51,6 +51,12 @@ A dusty archive hall with faded banners, a cracked war machine helmet in a glass
 An artist's drawing desk with blank comic panels and ink sketches of a giant robot, brushes and a warm desk lamp, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark
 ```
 
+### fan-fanzines: Fanzines (still to make)
+
+```text
+A stack of hand-stapled fan magazines with blank covers beside an old photocopier in a cluttered garage, a small metal robot miniature standing on top of the stack, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark
+```
+
 ### fan-maps: Maps (made 2026-12-23)
 
 ```text

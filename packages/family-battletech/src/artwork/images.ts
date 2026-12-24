@@ -389,7 +389,7 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     file: "fan-art-comics.jpg",
     src: fanArtComics,
     alt: "A drawing desk under a lamp, with inked comic pages of a walking war machine, brushes, ink and pinned sketches.",
-    appears: NOT_SHOWN,
+    appears: "The Fanzines tile on the Fan TROs page, until it has a picture of its own.",
     prompt: "An artist's drawing desk with blank comic panels and ink sketches of a giant robot, brushes and a warm desk lamp, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
   }),
   nanoBanana3({
