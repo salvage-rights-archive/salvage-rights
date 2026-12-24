@@ -1,8 +1,9 @@
 // One piece of fan-made gear: what its maker printed, its figures in our games, and where it came from.
 import { DigestStatus, EntryPage } from "@salvage-rights/shared";
 import { Link, useSearchParams } from "react-router";
-import { DRAGONS_HOBBIES_ID, DRAGONS_HOBBIES_RULE_PAGES } from "../../data/dragons-hobbies";
+import { C4_CITE } from "../../data/dark-phoenix";
 import { PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
+import { siteRules } from "../../data/site-rules";
 import { GEAR_PAGE, SOLARIS7_HOME, creatorHref, ruleHref, siteHref } from "./archaeology";
 import { EquipmentBody } from "./ArchaeologyEntries";
 import { GEAR, GEAR_ROWS, PILOT_SUIT, PLEIADES, useWeaponPages, weaponIdOf, weaponRow } from "./fan-lists";
@@ -64,7 +65,8 @@ export default function GearItemPage() {
   const { row, maker, site } = gear;
   const line = GEAR_ROWS.find((one) => one.id === row.id)?.meta ?? "";
   // Its site is still online: the item links its own page there.
-  const rules = site === DRAGONS_HOBBIES_ID ? DRAGONS_HOBBIES_RULE_PAGES[0] : undefined;
+  const rules = siteRules(site);
+  const page = rules?.pages[row.cite.book === C4_CITE.book ? 1 : 0]?.[1];
   if (site === undefined) {
     return (
       <EntryPage back={BACK} title={row.name} by={<Link to={creatorHref("pleiades")}>{`By ${maker}`}</Link>} line={line} source={<PleiadesSource name={row.name} book={row.cite.book} />}>
@@ -85,10 +87,10 @@ export default function GearItemPage() {
           </Link>
           {rules !== undefined && (
             <>
-              <Link className="bt-button bt-button--secondary" to={ruleHref(DRAGONS_HOBBIES_ID)}>
+              <Link className="bt-button bt-button--secondary" to={ruleHref(rules.id)}>
                 Its rules, in our words
               </Link>
-              <a className="bt-button bt-button--secondary" href={rules[1]} target="_blank" rel="noreferrer">
+              <a className="bt-button bt-button--secondary" href={page} target="_blank" rel="noreferrer">
                 Original page
               </a>
             </>

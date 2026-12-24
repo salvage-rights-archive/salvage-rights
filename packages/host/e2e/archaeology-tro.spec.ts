@@ -423,3 +423,39 @@ test("the Dragon's Hobbies designs open from their site's page, and Atlas7D says
   await page.getByRole("link", { name: "Bastage Alpha: Alpha Strike card" }).click();
   await expect(page.getByText(/Bastage/).first()).toBeVisible();
 });
+
+test("table rules of sites still online, the C4 parts and the import pages are clean at 320 px and on a laptop, and an older MegaMek 'Mech file imports", async ({ page }, info) => {
+  test.setTimeout(120_000);
+  for (const [name, path] of [
+    ["zhukov", "/archaeology/site?id=zhukov_au"],
+    ["oldbattletech", "/archaeology/site?id=oldbattletech"],
+    ["reggnet", "/archaeology/site?id=reggnet_darkphoenix"],
+    ["reggnet-rules", "/rules/rule?id=reggnet_darkphoenix"],
+    ["memorial-rules", "/rules/rule?id=battletechmemorial"],
+    ["sundered-rules", "/rules/rule?id=sunderedepoch"],
+    ["c4", "/gear/item?id=c4-slave-unit-is"],
+  ] as const) {
+    for (const width of [320, 1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(`${FAN}${path}`);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      expect((await new AxeBuilder({ page }).analyze()).violations, name).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
+      await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
+    }
+  }
+  const slots = (name: string, lines: string[]) => `${name}:\n${[...lines, ...Array<string>(12 - lines.length).fill("-Empty-")].join("\n")}\n`;
+  const arm = ["Shoulder", "Upper Arm Actuator", "Lower Arm Actuator", "Hand Actuator"];
+  const leg = ["Hip", "Upper Leg Actuator", "Lower Leg Actuator", "Foot Actuator"];
+  const engine = ["Fusion Engine", "Fusion Engine", "Fusion Engine"];
+  const text = [
+    "Version:1.0", "Oldtimer", "OLD-1", "", "Config:Biped", "techbase:Inner Sphere", "era:3025", "rules level:1", "", "mass:40", "engine:160 Fusion Engine(IS)", "structure:IS Standard", "myomer:Standard", "", "heat sinks:10 Single",
+    "walk mp:4", "jump mp:0", "", "armor:Standard(Inner Sphere)", "LA armor:6", "RA armor:6", "LT armor:8", "RT armor:8", "CT armor:12", "HD armor:9", "LL armor:8", "RL armor:8", "RTL armor:3", "RTR armor:3", "RTC armor:4", "", "Weapons:0", "",
+    slots("Left Arm", arm), slots("Right Arm", arm), slots("Left Torso", []), slots("Right Torso", []), slots("Center Torso", [...engine, "Gyro", "Gyro", "Gyro", "Gyro", ...engine]),
+    slots("Head", ["Life Support", "Sensors", "Cockpit", "-Empty-", "Sensors", "Life Support"]), slots("Left Leg", leg), slots("Right Leg", leg),
+  ].join("\n");
+  await page.goto(FAN.replace("fan-tros", "classic/home"));
+  await page.locator("input[type=file]").first().setInputFiles({ name: "Oldtimer.mtf", mimeType: "text/plain", buffer: Buffer.from(text) });
+  await expect(page.getByText(/Oldtimer/).first()).toBeVisible();
+  await page.screenshot({ path: info.outputPath("oldtimer.png"), fullPage: true });
+});

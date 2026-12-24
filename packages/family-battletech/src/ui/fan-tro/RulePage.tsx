@@ -6,12 +6,12 @@ import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import type { FanTroClass } from "../../data/fan-tro";
 import { teamSamplesForUnit } from "../../data/team-samples";
 import { FAN_UNITS_PAGE, RULES_PAGE, SOLARIS7_HOME, creatorHref, siteHref, unitHref } from "./archaeology";
-import { DRAGONS_HOBBIES_ID } from "../../data/dragons-hobbies";
-import DragonsHobbiesRules from "./DragonsHobbiesRules";
+import { siteRules } from "../../data/site-rules";
 import ExtendableTurretRules from "./ExtendableTurretRules";
 import { HOUSE_RULES, TEAM } from "./fan-lists";
 import HexapodRules from "./HexapodRules";
 import NotFound from "./NotFound";
+import SiteRulesText from "./SiteRulesText";
 import Solaris7MechRules from "./Solaris7MechRules";
 import Solaris7VehicleRules from "./Solaris7VehicleRules";
 import "../classic.scss";
@@ -23,7 +23,6 @@ const WRITE_UPS: Readonly<Record<(typeof HOUSE_RULES)[number]["id"], ComponentTy
   "extendable-turret": ExtendableTurretRules,
   "solaris7-mechs": Solaris7MechRules,
   "solaris7-vehicles": Solaris7VehicleRules,
-  dragonshobbies: DragonsHobbiesRules,
 };
 
 function ClassPage({ type }: { type: FanTroClass }) {
@@ -63,11 +62,18 @@ export default function RulePage() {
   if (id === "rebuilt-designs") return <Navigate to={`${FAN_UNITS_PAGE}?maker=${encodeURIComponent(TEAM)}`} replace />;
   const type = SALVAGE_RIGHTS_PUBLISHER.classes.find((one) => one.id === id);
   if (type !== undefined) return <ClassPage type={type} />;
+  const site = siteRules(id);
+  if (site !== undefined)
+    return (
+      <EntryPage back={BACK} title={site.name} by={<Link to={siteHref(site.id)}>{`From ${site.maker}`}</Link>} line={site.line}>
+        <SiteRulesText site={site} />
+      </EntryPage>
+    );
   const rule = HOUSE_RULES.find((one) => one.id === id);
   if (rule === undefined) return <NotFound back={BACK} what="rule" />;
   const WriteUp = WRITE_UPS[rule.id];
   return (
-    <EntryPage back={BACK} title={rule.name} by={rule.maker === undefined ? <Link to={SOLARIS7_HOME}>From the players of Solaris7</Link> : <Link to={siteHref(DRAGONS_HOBBIES_ID)}>{`From ${rule.maker}`}</Link>} line={rule.line}>
+    <EntryPage back={BACK} title={rule.name} by={<Link to={SOLARIS7_HOME}>From the players of Solaris7</Link>} line={rule.line}>
       <WriteUp top />
     </EntryPage>
   );

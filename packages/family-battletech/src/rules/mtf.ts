@@ -18,9 +18,18 @@ export interface MtfLines {
   weapons: { name: string; where: string }[];
 }
 
+/** The chassis and model of a file from an older MegaMek, which wrote them bare on the two lines after "Version:1.0"; undefined for a file that labels them. */
+export function bareName(text: string): { chassis: string; model: string } | undefined {
+  const lines = text.split(/\r?\n/).map((line) => line.trim());
+  const at = lines.findIndex((line) => line !== "");
+  const chassis = lines[at + 1] ?? "";
+  if (!/^version\s*:/i.test(lines[at] ?? "") || chassis === "" || lines.some((line) => /^chassis\s*:/i.test(line)) || /^(?:model|config|generator|mul id|clanname|mass)\s*:/i.test(chassis)) return undefined;
+  return { chassis, model: lines[at + 2] ?? "" };
+}
+
 /** Splits the text into its key lines, each location's slot lines in order, and the weapons list. */
 export function readMtf(text: string): MtfLines {
-  const out: MtfLines = { keys: new Map(), slots: new Map(), weapons: [] };
+  const out: MtfLines = { keys: new Map(Object.entries(bareName(text) ?? {})), slots: new Map(), weapons: [] };
   let current: LocationCode | undefined;
   let inWeapons = false;
   for (const raw of text.split(/\r?\n/)) {

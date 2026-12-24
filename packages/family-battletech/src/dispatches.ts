@@ -7,6 +7,24 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-23",
+    kind: "found",
+    title: "The Zhukov AU's 1,059 units and Old BattleTech's 28 packs, ready to import",
+    text: "Two sites that are still online give their designs away as files, so we link them and keep no copy. The Zhukov AU, an alternate universe by Steven Cross and friends, has fleets for the Star League and the Great Houses, stealth 'Mechs and more. Old BattleTech, a German site, has 28 packs of designs by its readers and the old MechForce clubs. We tried every file, and every one opens. Their pages under Recovered sites say how to bring one in.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "added",
+    title: "Table rules from three more fan sites, and the C4 network",
+    text: "Under Fan rules: The Neon Samurai's Dark Phoenix rules from 1998, The Battletech Memorial's rules for units whose descriptions promise more than their sheets give, and Randal Snyder's Alpha Strike house rules. All are in our words, with links to the pages. The Dark Phoenix's C4, a C3 with five slaves to a master that a Guardian ECM cannot stop, is in the 'Mech and vehicle builders as Fan-made gear.",
+  },
+  {
+    date: "2026-12-23",
+    kind: "patched",
+    title: "Older MegaMek files open",
+    text: "A 'Mech file (.mtf) from an older MegaMek names its 'Mech without a label, and an old fighter file (.blk) calls its type Aero. The import refused both; now it reads them. It also knows the Autonomous Tactical Analysis Computer by the name MegaMek writes.",
+  },
+  {
+    date: "2026-12-23",
     kind: "added",
     title: "From the old Solaris7 articles: a gun mount, a space Land-Air 'Mech and the Polo",
     text: "Three finds from the articles of the old Solaris7 site. Toby's Modular Support Weapon Mount puts an infantry support weapon on a 'Mech for half a ton; choose it in the 'Mech editor at Fan-made. ketsuen ryu's Protean is a Land-Air 'Mech that can fight in space, with its own movement, hit tables and construction rules, to play at the table. Both are under Fan rules, and each says what is ours. Taipan's Puch-Lorenz \"Polo\" machine gun is new role-playing gear, offered when you turn on fan-made gear. Its article gives no damage, so settle that with your game master.",

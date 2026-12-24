@@ -6,11 +6,14 @@ import { afterEach, describe, expect, it } from "vitest";
 import { ARCHAEOLOGY_LEADS, LEAD_KINDS } from "../../data/archaeology-leads";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
 import { ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
+import { SITE_RULES } from "../../data/site-rules";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { bayHref, leadDigest, leadMeta, leadState, leadTotals, leadWorkCount, siteHref, totalLine } from "./archaeology";
 import ArchaeologySitePage from "./ArchaeologySitePage";
 import { NOT_BUILT } from "./fan-lists";
 import { FAN_UNITS } from "./fan-units";
+import GearItemPage from "./GearItemPage";
+import RulePage from "./RulePage";
 import SitesPage from "./SitesPage";
 
 afterEach(cleanup);
@@ -48,16 +51,16 @@ describe("The sites found but not built yet", () => {
     }
   });
 
-  it("marks every site with the orange X, from the wiring code, but for the one that is built, and turns it yellow or green when games are added", () => {
-    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"]]);
+  it("marks every site with the orange X, from the wiring code, but for those that are built, and turns it yellow or green when games are added", () => {
+    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"], ["reggnet_darkphoenix", "some"]]);
     const sample = NOT_BUILT[0] as ArchaeologyLead;
     expect(leadState({ ...sample, builtIn: ["Classic"] })).toBe("some");
     expect(leadState({ ...sample, builtIn: ["Classic", "Alpha Strike"] })).toBe("all");
   });
 
   it("states the scope in one line: sites, works and the kinds", () => {
-    // The built site and the one whose files import are not among the "not built yet".
-    expect(NOT_BUILT.length).toBe(ARCHAEOLOGY_LEADS.length - 2);
+    // The built sites and those whose files import are not among the "not built yet".
+    expect(NOT_BUILT.length).toBe(ARCHAEOLOGY_LEADS.length - 2 - ARCHAEOLOGY_LEADS.filter((lead) => lead.importable !== undefined).length);
     const totals = leadTotals(NOT_BUILT);
     expect(totals.sites).toBe(NOT_BUILT.length);
     expect(totals.works).toBe(NOT_BUILT.reduce((sum, lead) => sum + leadWorkCount(lead), 0));
@@ -117,6 +120,49 @@ describe("The sites found but not built yet", () => {
     // The site refuses a .zip asked for from elsewhere, so its page is linked.
     for (const link of pages) expect(link.getAttribute("href")).toMatch(/\.htm$/);
     expect(within(part).getByRole("link", { name: "vehicles" }).getAttribute("href")).toBe("/battletech/classic/home?type=vehicle");
+  });
+
+  it("links Old BattleTech's packs themselves, and says what the app reads of them", () => {
+    show(ArchaeologySitePage, "/?id=oldbattletech");
+    const part = screen.getByRole("region", { name: "Bring its designs into the app" });
+    const packs = within(part).getAllByRole("link").filter((link) => link.getAttribute("href")?.endsWith(".zip") === true);
+    expect(packs).toHaveLength(28);
+    // The site's packs of official designs are left to the site.
+    expect(part.innerHTML).not.toMatch(/dbmechs|projectphoenix/);
+    expect(within(part).getByText(/We tried all 824 files/)).toBeTruthy();
+  });
+
+  it("links the Zhukov AU's folders of MegaMek files, and says where each kind goes", () => {
+    show(ArchaeologySitePage, "/?id=zhukov_au");
+    const part = screen.getByRole("region", { name: "Bring its designs into the app" });
+    expect(within(part).getAllByRole("link").filter((link) => link.getAttribute("href")?.startsWith("https://drive.google.com/") === true)).toHaveLength(5);
+    expect(within(part).getByText(/We tried all 1,059 files/)).toBeTruthy();
+    expect(within(part).getByRole("link", { name: "aerospace" }).getAttribute("href")).toBe("/battletech/classic/home?type=aero");
+  });
+
+  it("gives every site's table rules a page of their own, reached from the site and back", () => {
+    for (const site of SITE_RULES) {
+      const lead = ARCHAEOLOGY_LEADS.find((one) => one.id === site.id);
+      expect(lead?.offline, site.id).toBeUndefined();
+      show(ArchaeologySitePage, `/?id=${site.id}`);
+      expect(screen.getByRole("link", { name: "Its table rules" }).getAttribute("href"), site.id).toContain(`rule?id=${site.id}`);
+      cleanup();
+      show(RulePage, `/?id=${site.id}`);
+      expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(site.name);
+      expect(screen.getByRole("link", { name: `From ${site.maker}` }).getAttribute("href")).toBe(siteHref(site.id));
+      expect(screen.getAllByRole("link", { name: /: original page$/ })).toHaveLength(site.pages.length);
+      expect(new Set(site.rules.map((rule) => rule.title)).size, site.id).toBe(site.rules.length);
+      cleanup();
+    }
+  });
+
+  it("leads from ReggNet to the C4 parts, whose page links the site's own", () => {
+    show(ArchaeologySitePage, "/?id=reggnet_darkphoenix");
+    expect(screen.getByRole("link", { name: "C4 Slave Unit" }).getAttribute("href")).toContain("c4-slave-unit-is");
+    cleanup();
+    show(GearItemPage, "/?id=c4-command-computer-is");
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("C4 Command Computer");
+    expect(screen.getByRole("link", { name: "Original page" }).getAttribute("href")).toMatch(/weapons\.htm$/);
   });
 
   it("says so when a site has no such lead", () => {

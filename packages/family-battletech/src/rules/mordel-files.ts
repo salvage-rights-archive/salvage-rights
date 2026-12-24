@@ -11,7 +11,7 @@ import { fromMordel, mordelPartId } from "./mordel";
 import { altRear } from "./alt-names";
 import { megamekRow, spellings } from "./megamek/names";
 import { standardAmmoOf } from "./megamek/munitions";
-import { armActuators, FIXED_LINES, hasShoulder, lineMarks, parseMtfActuators, plainLine, readMtf, SECTION_NAMES } from "./mtf";
+import { armActuators, bareName, FIXED_LINES, hasShoulder, lineMarks, parseMtfActuators, plainLine, readMtf, SECTION_NAMES } from "./mtf";
 import { syncArmorMounts } from "./part-mounts";
 import { LOCATION_NAMES, layout, primitiveSpeedRating, slotsFor } from "./mech";
 import type { LocationCode, MechRecord, MordelSource } from "./mech";
@@ -26,7 +26,7 @@ export function fileKind(text: string, name = ""): FileKind {
   if (/^%PDF-/.test(text) || /\.pdf$/i.test(name)) return "pdf";
   if (/<BlockVersion>|<UnitType>/i.test(text)) return "blk";
   if (/Alpha Strike Conversion/i.test(text) && /^Final Point Value\s*:/im.test(text)) return "as-conversion";
-  if (/^\s*chassis\s*:/im.test(text) && /^\s*mass\s*:/im.test(text)) return "mtf";
+  if ((/^\s*chassis\s*:/im.test(text) || bareName(text) !== undefined) && /^\s*mass\s*:/im.test(text)) return "mtf";
   return "unknown";
 }
 

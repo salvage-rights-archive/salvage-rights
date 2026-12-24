@@ -98,6 +98,12 @@ describe("aerospace .blk files", () => {
     expect(withDefaults(JSON.parse(JSON.stringify(record)))).toEqual(record);
   });
 
+  it("reads the word an older MegaMek wrote for a fighter", () => {
+    const old = FIGHTER.replace("AeroSpaceFighter", "Aero");
+    expect(isAeroBlk(old)).toBe(true);
+    expect(bare(read(old).record)).toEqual(bare(read(FIGHTER).record));
+  });
+
   it("writes a fighter that reads back the same", () => {
     const { text, fileName, warnings } = roundTrip(FIGHTER);
     expect(fileName).toBe("Testhawk TH-1.blk");

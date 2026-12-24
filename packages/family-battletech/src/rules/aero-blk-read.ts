@@ -20,7 +20,8 @@ import { tidy } from "./walk";
 /** `fixedIds` (OmniFighters only) names the mounts that are not pods, for `aeroOmniChassis`. */
 export type AeroImport = { ok: true; record: AeroRecord; notes: string[]; fixedIds?: string[] } | { ok: false; message: string };
 
-const unitTypeOf = (word: string): AeroType | undefined => UNIT_TYPES.find(([w]) => w.toLowerCase() === word.toLowerCase())?.[1];
+/** The type a file names. An older MegaMek wrote "Aero" for an aerospace fighter. */
+const unitTypeOf = (word: string): AeroType | undefined => (word.toLowerCase() === "aero" ? "aerospace-fighter" : UNIT_TYPES.find(([w]) => w.toLowerCase() === word.toLowerCase())?.[1]);
 
 /** True for a .blk file that holds an aerospace unit this reader takes (FixedWingSupport is the Support Vehicle reader's). */
 export const isAeroBlk = (text: string): boolean => unitTypeOf(readBlocks(text).get("unittype")?.[0] ?? "") !== undefined;

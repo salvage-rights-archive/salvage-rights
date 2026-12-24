@@ -78,6 +78,7 @@ export const ALT_NAMES: Record<AltSource, AltName[]> = {
     // Electronics and LAM parts.
     { name: "C3MasterBoostedSystemUnit", id: "c3-boosted-master-is" },
     // The Direct Tactical Analysis Control system of a large craft (IO p. 140), written with no tech prefix and a drone count as its size.
+    { name: "AutoTacticalAnalysisComputer", id: "autonomous-tactical-analysis-computer-is", bare: true },
     { name: "DirectTacticalAnalysisSystem", id: "direct-tactical-analysis-control-system-is", bare: true },
     { name: "C3Sensors", id: "ammo-c3-remote-sensor-launcher-is", note: "the C3 remote sensor launcher's sensors" },
     { name: "Bomb Bay", id: "lam-bomb-bay-is", note: "on a LAM" },

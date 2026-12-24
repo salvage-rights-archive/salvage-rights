@@ -25,6 +25,10 @@ export interface ArchaeologyLead {
   readonly builtIn?: readonly FanGame[];
   /** The site is still online and gives its designs as files our import reads, so we keep no copy: each design's page there, which has its download. */
   readonly importable?: readonly (readonly [design: string, page: string])[];
+  /** `importable` links the downloads themselves, each a .zip of several designs; how many files they hold, and how many of those have an item the app lacks. */
+  readonly packs?: { readonly files: number; readonly gaps: number };
+  /** `importable` links folders of MegaMek files (.mtf, .blk); how many they hold, and how many of those have a part the app lacks. */
+  readonly megamek?: { readonly files: number; readonly gaps: number };
 }
 
 export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
@@ -115,11 +119,40 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "mercs_star_jp", title: "Mercenary's Star (old Infoseek site)", url: "http://mercs.at.infoseek.co.jp/", archive: "https://web.archive.org/web/2/http://mercs.at.infoseek.co.jp/", credit: "Mercenary's Star", counts: { Factions: 11 }, offline: true },
   { id: "jadefalcon_by", title: "Moscow Clan Jade Falcon (Russian BattleTech League)", url: "http://www.jadefalcon.by.ru/", archive: "https://web.archive.org/web/2/http://www.jadefalcon.by.ru/", credit: "Krok and Duke", counts: { Campaigns: 1 }, offline: true },
   { id: "geo-edgerunner_sf", title: "Northern California BattleTech Game Group", url: "http://geocities.com/edgerunner_sf/BattleTech/Campaigns.htm", archive: "https://web.archive.org/web/20091027113617/http://geocities.com/edgerunner_sf/BattleTech/Campaigns.htm", credit: "the site's author", counts: { Campaigns: 1, Factions: 1, Maps: 1 }, offline: true },
-  { id: "oldbattletech", title: "Old BattleTech (oldbattletech.de)", url: "https://oldbattletech.de/artikel.php?id=146", credit: "the Old BattleTech community", counts: { Units: 36 } },
+  { id: "oldbattletech", title: "Old BattleTech (oldbattletech.de)", url: "https://oldbattletech.de/artikel.php?id=146", credit: "the Old BattleTech community", counts: { Units: 36 }, packs: { files: 824, gaps: 51 }, importable: [
+    ["Technical Readout 3034 (Ulf Nemitz and Ulf Wittkopf, 106 files)", "https://oldbattletech.de/img/downloads/mechs/3034.zip"],
+    ["Annihilator 4 AK20 (1 file)", "https://oldbattletech.de/img/downloads/mechs/annihilator4ak20.zip"],
+    ["Assaults (Dunkelskorpion, 6 files)", "https://oldbattletech.de/img/downloads/mechs/carstensmechs.zip"],
+    ["Atlas-7F (1 file)", "https://oldbattletech.de/img/downloads/mechs/atlas7f.zip"],
+    ["Atlas-8K (1 file)", "https://oldbattletech.de/img/downloads/mechs/atlas8k.zip"],
+    ["Atlas-8S (Gert-M., 3 files)", "https://oldbattletech.de/img/downloads/mechs/atlas8s.zip"],
+    ["Atlas-Pack (Ragnaroek, 11 files)", "https://oldbattletech.de/img/downloads/mechs/atlasumruestungen.zip"],
+    ["Black Bear (Henning Schramm, 3 files)", "https://oldbattletech.de/img/downloads/mechs/blackbear.zip"],
+    ["Christians Mechs (Christian, 117 files)", "https://oldbattletech.de/img/downloads/mechs/christiansmechs.zip"],
+    ["Christophs Mechs (Christoph Becker, 107 files)", "https://oldbattletech.de/img/downloads/mechs/christophbecker.zip"],
+    ["Deathclaw Omni (Heribert Jüly, 1 file)", "https://oldbattletech.de/img/downloads/mechs/deathclaw.zip"],
+    ["Diesel Locust (2 files)", "https://oldbattletech.de/img/downloads/mechs/diesellocust.zip"],
+    ["DR1-Runner (1 file)", "https://oldbattletech.de/img/downloads/mechs/runner.zip"],
+    ["Easy Upgrades (William Deveraux, 287 files)", "https://oldbattletech.de/img/downloads/mechs/easyupgrades.zip"],
+    ["Fallbeil (1 file)", "https://oldbattletech.de/img/downloads/mechs/fallbeil.zip"],
+    ["Firestorm (Reinhard Auer, 1 file)", "https://oldbattletech.de/img/downloads/mechs/firestorm.zip"],
+    ["Gausszilla (Bryan Nystul, 1 file)", "https://oldbattletech.de/img/downloads/mechs/gausszilla.zip"],
+    ["Ghost Omnis (4 files)", "https://oldbattletech.de/img/downloads/mechs/ghostomnis.zip"],
+    ["Hummel (Björn Drewes, 2 files)", "https://oldbattletech.de/img/downloads/mechs/hummel.zip"],
+    ["Icedragon (1 file)", "https://oldbattletech.de/img/downloads/mechs/icedragon.zip"],
+    ["MFG-Konstrukteursmeisterschaft (a MechForce Germany design contest, 13 files)", "https://oldbattletech.de/img/downloads/mechs/mechkonstrukteursmeisterschaft.zip"],
+    ["Mystique und mehr (Dunkelskorpion, 17 files)", "https://oldbattletech.de/img/downloads/mechs/dunkelmechs.zip"],
+    ["Nightstar 1A (Henning Schramm, 1 file)", "https://oldbattletech.de/img/downloads/mechs/nightstar1a.zip"],
+    ["Roberts Custom Designs (Robert Stempfe, 115 files)", "https://oldbattletech.de/img/downloads/mechs/robertcustom.zip"],
+    ["Sven Fuhrkens Mechs (Sven Fuhrken, 13 files)", "https://oldbattletech.de/img/downloads/mechs/svenfuhrkenmechs.zip"],
+    ["Terra Post Mechs 1 (from Terra Post 3 to 5, 5 files)", "https://oldbattletech.de/img/downloads/mechs/tp345mechs.zip"],
+    ["Turbo Hunchback (1 file)", "https://oldbattletech.de/img/downloads/mechs/turbohunchback.zip"],
+    ["WoB Mechs (AS-Engelfist, 2 files)", "https://oldbattletech.de/img/downloads/mechs/wobmechs.zip"],
+  ] },
   { id: "ourbattletech", title: "Our BattleTech (OBT)", url: "https://www.ourbattletech.com/", archive: "https://web.archive.org/web/2/https://www.ourbattletech.com/", credit: "Blacknova and the Our BattleTech community", counts: { Units: 2, Rules: 9, Scenarios: 1, Campaigns: 6, Maps: 29 } },
   { id: "puntonadir", title: "Puntonadir Spanish BattleTech forum", url: "https://puntonadir.foroactivo.com/", credit: "the Puntonadir forum members", counts: { Units: 4, Rules: 2, Scenarios: 3, Campaigns: 4, Factions: 4, Maps: 2, RPG: 4 } },
   { id: "rdl_nemo", title: "RDL_NEMO BattleTech card page", url: "http://rdlrussia.chat.ru/Karty00.html", credit: "RDL_NEMO", counts: { Rules: 2 } },
-  { id: "reggnet_darkphoenix", title: "ReggNet Dark Phoenix Headquarters", url: "https://www.geocities.ws/CollegePark/4288/battletech/battletech.htm", credit: "The Neon Samurai", counts: { Equipment: 1, Rules: 1, Factions: 3 } },
+  { id: "reggnet_darkphoenix", title: "ReggNet Dark Phoenix Headquarters", url: "https://www.geocities.ws/CollegePark/4288/battletech/battletech.htm", credit: "The Neon Samurai", counts: { Equipment: 1, Rules: 1, Factions: 3 }, builtIn: ["Classic"] },
   { id: "mechwarrior_ru", title: "Russian Death Legion HQ (mechwarrior.ru)", url: "http://mechwarrior.ru/", credit: "Uncle Dan", counts: { Rules: 1, Factions: 3 } },
   { id: "geo-sasjhwa", title: "Sasjhwa's BattleTech House Rules and Linfield's Company", url: "http://geocities.com/sasjhwa/battletechrules.html", archive: "https://web.archive.org/web/20090902023525/http://geocities.com/sasjhwa/battletechrules.html", credit: "Sasjhwa", counts: { Rules: 1, Campaigns: 2 }, offline: true },
   { id: "scottsgameroom", title: "Scott's Game Room - BattleTech custom units", url: "https://scottsgameroom.com/battletech/", credit: "the site's author", counts: { Units: 4 } },
@@ -135,7 +168,14 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "magpage_company_store", title: "The Company Store / Flynn's Home Page", url: "http://www.magpage.com/~flynnmj/", archive: "https://web.archive.org/web/2/http://www.magpage.com/~flynnmj/", credit: "the site's author", counts: { Factions: 3 }, offline: true },
   { id: "thedragonstears", title: "The Dragons Tears (MechForce UK chapter)", url: "http://www.thedragonstears.org/", archive: "https://web.archive.org/web/2/http://www.thedragonstears.org/", credit: "The Dragons Tears chapter", counts: { Rules: 13 }, offline: true },
   { id: "geo-tgsofgc", title: "The Great Slayer of Gelatinous Cubes", url: "http://geocities.com/tgsofgc/custommechs.html", archive: "https://web.archive.org/web/20090829101018/http://geocities.com/tgsofgc/custommechs.html", credit: "the site's author", counts: { Units: 45, Rules: 2 }, offline: true },
-  { id: "zhukov_au", title: "The Zhukov AU", url: "https://thezhukovau.wordpress.com/", credit: "sharlin648", counts: { Units: 2, Campaigns: 3 } },
+  { id: "sunderedepoch", title: "Sundered Epoch: BattleTech", url: "https://www.sunderedepoch.org/index.php/games/unofficial/battletech", credit: "Randal Snyder", counts: { Rules: 5, Scenarios: 2, Campaigns: 1, Tools: 3 } },
+  { id: "zhukov_au", title: "The Zhukov AU", url: "https://thezhukovau.wordpress.com/", credit: "Steven Cross and friends", counts: { Units: 2, Campaigns: 3 }, megamek: { files: 1059, gaps: 17 }, importable: [
+    ["WarShips of the SLDF: ships, stations, fighters and drones (folder)", "https://drive.google.com/drive/folders/1b97LZxsiDs675FZi9FWvEQg7BuANXE3m"],
+    ["WarShips of the Great Houses (folder)", "https://drive.google.com/drive/folders/1H2-dyH-5VOvsWUkOwPZsUXWwrcGTAv-7"],
+    ["XTRO Ghosts and Shadows: stealth 'Mechs and a DropShip (folder)", "https://drive.google.com/drive/folders/1nRyWGvrXo0Dw01_f68KBebBvVdNGgoCa"],
+    ["XTRO Delranes Combat Equipment 3059: 'Mechs and tanks (folder)", "https://drive.google.com/drive/folders/1ebh8ForocoagffadU3CgjVPY2tpvBwIw"],
+    ["The Wars of Grievance: 48 'Mechs (.zip)", "https://drive.google.com/file/d/1IxrkCPX74Gg28Npohad6HnkoXtJeM7Fk/view"],
+  ] },
   { id: "geo-toadsky", title: "Toadsky's Battletech TCG War Campaign", url: "http://geocities.com/Area51/Comet/9487/toadWar.html", archive: "https://web.archive.org/web/20090829210334/http://geocities.com/Area51/Comet/9487/toadWar.html", credit: "Toadsky", counts: { Rules: 1 }, offline: true },
   { id: "twobt", title: "TWoBT: The World of BattleTech", url: "http://twobt.de/", credit: "TWoBT", counts: { Tools: 1 } },
   { id: "victorypoint", title: "Victory Point Productions", url: "https://victorypointproductions.neocities.org/", credit: "Victory Point Productions", counts: { Rules: 2, Scenarios: 8, Campaigns: 1 } },

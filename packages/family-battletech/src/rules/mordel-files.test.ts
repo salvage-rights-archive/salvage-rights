@@ -15,6 +15,24 @@ function record(text: string) {
   return result;
 }
 
+describe("a 'Mech file from an older MegaMek", () => {
+  it("has its chassis and model bare on the two lines after the version", () => {
+    const old = `Version:1.0\n${STRIDER.replace(/^generator:.*\n/, "").replace(/^\s*chassis:(.*)$/im, "$1").replace(/^\s*model:(.*)$/im, "$1").trimStart()}`;
+    expect(old).not.toMatch(/^\s*(?:chassis|model)\s*:/im);
+    expect(fileKind(old)).toBe("mtf");
+    const { record: r } = record(old);
+    expect(r.name).toEqual({ chassis: "Test Strider", model: "TS-1" });
+    expect(r.mounts).toHaveLength(record(STRIDER).record.mounts.length);
+  });
+  it("may leave the model empty, and a file with no name at all still says so", () => {
+    const rest = "\nConfig:Biped\ntechbase:Inner Sphere\nmass:40\nengine:160 Fusion Engine(IS)\n";
+    const nameless = read(`Version:1.0\n${rest}`);
+    expect(nameless.ok ? "" : nameless.message).toMatch(/no chassis name/);
+    expect(fileKind(`Version:1.0\nAfanc\n${rest}`)).toBe("mtf");
+    expect(fileKind(`Version:1.0\n${rest}`)).toBe("unknown");
+  });
+});
+
 describe("a 'Mech file from Mordel", () => {
   it("becomes a record with its parts, armor with rear facings, items in the slots the file gives them and the arm actuators it lists", () => {
     const { record: r, notes } = record(STRIDER);

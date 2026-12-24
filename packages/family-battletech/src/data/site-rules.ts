@@ -1,0 +1,132 @@
+// Table rules of fan sites that are still online, each a page of its own under Fan rules. The sites keep their text, so the wording here is ours, with the
+// credit first and a link to every page. You roll these at the table: neither the map board nor the Alpha Strike table uses them.
+import { DARK_PHOENIX, DARK_PHOENIX_ID, DARK_PHOENIX_URL } from "./dark-phoenix";
+import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, DRAGONS_HOBBIES_RULES, DRAGONS_HOBBIES_RULES_CREDIT, DRAGONS_HOBBIES_RULE_PAGES } from "./dragons-hobbies";
+import type { HexapodRule } from "./hexapod";
+
+export interface SiteRules {
+  /** The site's id among the recovered sites (data/archaeology-leads.ts), and the rule page's own. */
+  readonly id: string;
+  readonly maker: string;
+  readonly name: string;
+  readonly line: string;
+  readonly credit: string;
+  readonly pages: readonly (readonly [name: string, url: string])[];
+  readonly rules: readonly HexapodRule[];
+}
+
+const rule = (title: string, text: string, ours?: string): HexapodRule => ({ letter: "", title, text, ...(ours === undefined ? {} : { ours }) });
+const online = "The site is still online, so the wording here is ours and the pages are linked below. You roll these at the table: the map board does not use them.";
+
+const MEMORIAL = "http://battletechmemorial.com/";
+const SUNDERED = "https://www.sunderedepoch.org/images/pdfs/BattleTech/";
+
+export const SITE_RULES: readonly SiteRules[] = [
+  {
+    id: DRAGONS_HOBBIES_ID,
+    maker: DRAGONS_HOBBIES,
+    name: "The Hedgehog, hit charts and physical attacks",
+    line: "Table rules of the Dragon's Hobbies site, by Dave Wright and Nathaniel Dragon.",
+    credit: DRAGONS_HOBBIES_RULES_CREDIT,
+    pages: DRAGONS_HOBBIES_RULE_PAGES,
+    rules: DRAGONS_HOBBIES_RULES,
+  },
+  {
+    id: DARK_PHOENIX_ID,
+    maker: DARK_PHOENIX,
+    name: "The C4 network and the Dark Phoenix table rules",
+    line: "New gear and rule changes of a 1998 play group, by The Neon Samurai.",
+    credit: `These are the table rules and new weapons of the Dark Phoenix, a play group's own unit, by The Neon Samurai (1998). ${online}`,
+    pages: [
+      ["Rules variations", `${DARK_PHOENIX_URL}rules.htm`],
+      ["New weapons", `${DARK_PHOENIX_URL}weapons.htm`],
+    ],
+    rules: [
+      rule(
+        "The C4 system",
+        "A better copy of the C3. The command computer weighs 4 tons, takes 2 slots and serves up to five slaves; a slave weighs 1 ton, is built into the cockpit and takes no slot. A unit fires as if from the range of the nearest unit of its network that sees the target, but never past its own weapon's longest range. A Guardian ECM or a Watchdog does not disturb it; an Angel ECM does. A command computer may be the slave of another, so one network can hold 36 units.",
+        "Both parts are in the 'Mech and vehicle builders as Fan-made gear. The page gives no year or price: the year, 3055, is ours, and the prices are those of the C3 computers. They add no Battle Value.",
+      ),
+      rule(
+        "Inferno mines",
+        "Say when you lay them whether they are fired by hand or by weight. One fired by hand goes off once, whenever its owner likes; one fired by weight can go off three times. A 'Mech that is hit gains 10 heat at once and burns for ten turns, during which attacks made with infrared sensors get a -2 modifier. More mines lengthen the fire but add no heat. Unarmored infantry and vehicles are destroyed.",
+        "The page does not say whom the -2 helps. We read it as making the burning 'Mech easier to hit.",
+      ),
+      rule("More torso armor", "The front of a torso location may carry the full double of its internal structure, and the rear up to 40% of that on top. It costs so much that only the unit's Ninja 'Mechs have it, and the page gives no price."),
+      rule("Ultra autocannons", "The second shot has a to-hit roll of its own, at +2, in place of the Missile Hits table."),
+      rule("Losing a side torso with an XL engine", "Roll 1D6 when the side torso is destroyed. On 1 to 3 the engine takes one critical hit, on 4 to 6 two."),
+      rule("Angel ECM", "While it is on, it works against both sides."),
+      rule("Slowing down", "A 'Mech that spent more than its Walking MP must, in its next turn, move at least half as many hexes as it did. Jumping does not count."),
+      rule("Land-Air 'Mechs", "They are allowed, and may be OmniMechs too."),
+      rule("Streak missiles", "All the damage of a Streak launcher that hits goes to one location: 12 points for a Streak SRM 6, 15 for a Streak LRM 15."),
+      rule("Gauss rifles", "They have no minimum range."),
+      rule("Gauss cannon", "Two Gauss rifles that a picture shows as one gun, such as the Behemoth's, may be played as one weapon: 30 points of damage, four shots to a ton, and a critical hit on it does 40 points to the internal structure instead of 20.", "The author says the group had not settled this one, so it is not in the builder."),
+      rule("Skills below zero", "Gunnery and Piloting may be improved past 0. The group had pilots at -2."),
+    ],
+  },
+  {
+    id: "battletechmemorial",
+    maker: "The Battletech Memorial",
+    name: "What the readouts say about a unit, as rules",
+    line: "Strengths and faults of 12 units from their descriptions, and talents for named pilots.",
+    credit: `These optional rules are from The Battletech Memorial, which suggests them for a chosen scenario or a campaign, not for every game. ${online}`,
+    pages: [
+      ["House rules", `${MEMORIAL}hrules.html`],
+      ["'Mech Fu", `${MEMORIAL}campaigns/schticks.html`],
+    ],
+    rules: [
+      rule("Spider", "It may evade while it jumps, for 2 Jumping MP: everyone who fires at it gets +2 to hit. It has no ejection system."),
+      rule("UrbanMech", "Partial cover gives it +2 instead of +1."),
+      rule("Whitworth", "Make a Piloting Skill Roll each time it jumps. If it fails, each leg takes 1 point of internal structure damage. A leg damaged by a fall rolls for a critical hit."),
+      rule("Clint", "-1 to hit with its own autocannon, but not with one put in its place. The 3050 Clint has the -1 with its ER PPC instead."),
+      rule("Centurion", "Its autocannon jams on a to-hit roll of 2, as an Ultra autocannon does."),
+      rule("Scorpion", "-1 to Piloting Skill Rolls, on top of what four legs give. Infantry in its hex may hit its rear armor whichever way it faces."),
+      rule("Quickdraw", "It may flip its arms, though it has every arm actuator."),
+      rule("Marauder-L", "+1 to hit with its large laser."),
+      rule("Goliath", "Its LRM racks and machine guns do not turn when it twists its torso. With a leg gone it can stand but not move. The 3050 Goliath has -1 to hit with its Gauss rifle until a leg or its gyro takes a critical hit."),
+      rule("Cyclops", "Its cowling is 2 more points of head armor, against LRMs and any attack from above only."),
+      rule("Partisan tanks", "Four of them can link as a simple C3 network with one as the master. All four fire at one target and use the master's Gunnery, the others at +1. Each works out its own line of sight and terrain. If the master is destroyed the link is gone."),
+      rule("Schrek PPC Carrier", "Autocannons, machine guns and Gauss rifles get +1 to hit it."),
+      rule("Carrying", "A 'Mech can carry 10% of its weight in each arm."),
+      rule(
+        "'Mech Fu: talents for named pilots",
+        "Ten paths of talents in the manner of the Feng Shui game: for brawlers, hot runners, dodgers, chargers, marksmen, autocannon gunners, missile crews, sneaks and jumpers, and one for masters. A talent usually needs the one before it on its path. A green pilot should have 2 at most, a regular 4 and a veteran 5, and pilots without a name have none. The page prices them for GURPS: the first costs 5 points and each one after it a point more, up to 14.",
+        "Only the outline is here. Each talent's own rule is on the page.",
+      ),
+    ],
+  },
+  {
+    id: "sunderedepoch",
+    maker: "Sundered Epoch",
+    name: "Alpha Strike house rules and Alpha Strike Destiny",
+    line: "Changes to Alpha Strike for a local club, and a way to role-play with it, by Randal Snyder.",
+    credit: "These are Randal Snyder's house rules for Alpha Strike (January 2025), written to replace or add to the Commander's Edition. The site is still online, so the wording here is ours and the files are linked below. You roll these at the table: our Alpha Strike table does not use them.",
+    pages: [
+      ["House rules", `${SUNDERED}Alpha_Strike-House_Rules.pdf`],
+      ["Alpha Strike Destiny", `${SUNDERED}AlphaStrikeDestiny.pdf`],
+      ["Destiny 'Mech sheet", `${SUNDERED}AlphaStrikeDestiny_MechSheet.pdf`],
+    ],
+    rules: [
+      rule("Alternate ammunition", "It costs PV: 1 for each point of the special ability that uses it. AC1/1/0 costs 1 and LRM1/2/2 costs 2. Infantry with LRM or SRM in its name may use it too, and Battle Armor for one attack."),
+      rule("Taking turns", "The side that lost initiative moves half its force, rounded up, then the winner does, and so on."),
+      rule("Sprinting", "+1 to TMM, if the unit ends farther away than its standard move could take it by the shortest way. Whatever changes a unit's Move also changes its TMM."),
+      rule("Burst fire", "Machine guns, flamers and small or micro pulse lasers add damage against conventional infantry: 1 at Short range, and 1 at Medium too for light machine guns and AP Gauss rifles."),
+      rule("Falling", "A 'Mech that takes 2 or more damage in a round rolls 2D6 against its Skill. If it falls, it takes half its Size in damage, rounded down, and moves at half speed in the next round."),
+      rule("Heat from outside", "At most 2 a round; more becomes damage. A unit may give up 2 points of its damage to make 1 heat less."),
+      rule("Friends in the way", "+1 to hit for each friendly base the line of fire crosses. If the shot misses by no more than that, each friend in turn, nearest first, makes a Skill Roll; the first to fail takes 1 damage."),
+      rule("Partial cover", "+1 whenever terrain as tall as the target hides any part of its base, for vehicles as well as 'Mechs."),
+      rule("Infantry and VTOLs", "Conventional infantry is at +1 to be hit, for its size. Every VTOL can carry bombs up to its Size. Range to a flying VTOL is the height or the distance to its base, whichever is more."),
+      rule("Buildings", "Damage is kept for each 2-inch square. A square falls when its Construction Value is gone or too much weight stands on it, and leaves rubble an inch high for each 4 inches, under light smoke. A unit that survives inside cannot move or attack in the next round, and is at +3 to be hit."),
+      rule("Probes, AMS and flak", "A unit with PRB at Medium range or LPRB at Short range rolls its critical hits twice and picks one, if no hostile ECM is in the way. AMS stops a NARC pod on 4+. Flak that misses a unit on the ground by 1 still does its FLK damage."),
+      rule("Artillery", "Roll against the point as indirect fire, -1 if the spotter has TAG. With variable damage, roll one pair of dice for each point of damage."),
+      rule("Twelves", "With one roll for each point of damage, roll every 12 again: 10 or more is a critical hit."),
+      rule("Aerospace", "A Control Roll needs Skill +3, and the unit adds its TMM to the roll. TMM comes from Thrust as it does from Move, with +1 for a target in the air."),
+      rule(
+        "Alpha Strike Destiny",
+        "Role-play with Alpha Strike cards. Damage and armor stay as on the card, best doubled for the players' units, and critical hits go to 'Mech locations. The printed Move counts as running (+1 to hit); half of it is walking (+0), standing still gives -1 and jumping +2. Piloting rolls come back for falls, gyro and leg hits, water and buildings.",
+        "Only the outline is here. The full rules and a sheet are in the files.",
+      ),
+    ],
+  },
+];
+export const siteRules = (id: string | null | undefined): SiteRules | undefined => SITE_RULES.find((one) => one.id === id);
