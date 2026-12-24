@@ -14,7 +14,7 @@ beforeAll(async () => {
   catalog = await loadCatalog();
 });
 
-const lam = (editionId: string | undefined, configuration: "lam" | "bimodal-lam" | "biped" = "lam"): MechRecord => ({
+const lam = (editionId: string | undefined, configuration: "lam" | "bimodal-lam" | "quad-lam" | "biped" = "lam"): MechRecord => ({
   ...bipedRecord({ ...(editionId === undefined ? {} : { editionId }), techBase: "inner-sphere", tons: 50, configuration }),
   chassis: { ...bipedRecord().chassis, engine: { type: "standard", rating: 250 } },
   mounts: Array.from({ length: 5 }, (_, i) => mount(`jj${String(i)}`, "jump-jet-is", "LL", i + 1)),
@@ -66,13 +66,22 @@ describe("the LAM weapon table's Aero column (our reading: the fighter firing ar
     const sheet = drawn(withLaser(lam(undefined)));
     const text = [...sheet.querySelectorAll("svg.bt-sheet text")].map((t) => t.textContent);
     expect(text).toContain("Aero");
-    expect(text).toContain("Left Wing");
+    expect(text).toContain("LW");
     expect(text).toContain("Nose");
     expect(sheet.querySelector("[data-lam-not-printed]")?.textContent).toContain("Our reading");
   });
   it("is absent under the Manual", () => {
     const text = [...drawn(withLaser(lam("manual-1987"))).querySelectorAll("svg.bt-sheet text")].map((t) => t.textContent);
     expect(text).not.toContain("Aero");
+  });
+});
+
+describe("the four-legged LAM's modes page", () => {
+  it("prints the figures we added, which a player needs at the table; a book's LAM has no such section", () => {
+    const house = drawn(lam(undefined, "quad-lam")).querySelector("[data-lam-house]")?.textContent ?? "";
+    expect(house).toContain("at most 1 level above the ground");
+    expect(house).toContain("at least 5 levels");
+    expect(drawn(lam(undefined)).querySelector("[data-lam-house]")).toBeNull();
   });
 });
 

@@ -28,6 +28,7 @@ import { PHYSICAL_BV } from "../data/bv";
 import { FORMULAS, physicalDamage, resolveFormula } from "./formulas";
 import type { FactsOf, LocationCode, MechRecord, Mount, MountFacts, TechBase } from "./mech";
 import { SUPERHEAVY } from "../data/chassis";
+import { QUAD_LAM } from "../data/quad-lam";
 import { bodyOf, superheavyOf, splitOf } from "./mech";
 
 /** The longest range band an aerospace unit's attack reaches, as the weapons table prints it in place of hex ranges. */
@@ -182,7 +183,7 @@ export interface EquipmentRow {
 }
 /** How many separate mounts the book requires of the row on a configuration, or undefined when it is not a fixed-count item. */
 export function mountsRequired(row: EquipmentRow, configuration: string): number | undefined {
-  if (configuration === "quad" || configuration === "quadvee") return row.perMechQuad ?? row.perMech;
+  if (configuration === "quad" || configuration === "quadvee" || configuration === QUAD_LAM) return row.perMechQuad ?? row.perMech;
   // A hexapod takes a quad's rule, and an item that goes once in each of a quad's four legs goes in all six (data/hexapod.ts).
   if (configuration === "hexapod") {
     const quad = row.perMechQuad ?? row.perMech;
@@ -202,7 +203,7 @@ export const podMountable = (row: Pick<EquipmentRow, "pod">): boolean => row.pod
 /** Where the book lets a row go on a configuration; undefined means anywhere. A quad has its own rule where it differs. A tripod
  * mounts equipment as a 'Mech of equal weight does (IO:AE printed p.159), so its center leg is allowed wherever the side legs both are. */
 export function locationsFor(row: EquipmentRow, configuration: string): LocationCode[] | undefined {
-  if (configuration === "quad" || configuration === "quadvee") return row.locationsQuad ?? row.locations;
+  if (configuration === "quad" || configuration === "quadvee" || configuration === QUAD_LAM) return row.locationsQuad ?? row.locations;
   // A hexapod mounts as a quad does, and its middle legs take whatever the quad's legs both take (data/hexapod.ts).
   if (configuration === "hexapod") {
     const quad = row.locationsQuad ?? row.locations;

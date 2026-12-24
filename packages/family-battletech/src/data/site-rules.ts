@@ -9,6 +9,7 @@ import { DAMAGE_INC_RULES, GAUSS_BEAR_RULES } from "./old-site-gear";
 import { ORION_RULES } from "./orion-gear";
 import { OUTWORLDS_WASTES_RULES } from "./outworlds-wastes";
 import { MECHWORLD_RULES } from "./mechworld";
+import { QUAD_LAM_SITE_RULES } from "./quad-lam";
 import { SINGAPORE_BLOG_RULES } from "./singapore-blog";
 import { TALES_PERIPHERY_RULES } from "./tales-periphery";
 
@@ -34,6 +35,7 @@ const RENEGADE = "https://ourbattletech.com/wp-content/uploads/2011/02/";
 const SUNDERED = "https://www.sunderedepoch.org/images/pdfs/BattleTech/";
 
 export const SITE_RULES: readonly SiteRules[] = [
+  QUAD_LAM_SITE_RULES,
   OUTWORLDS_WASTES_RULES,
   TALES_PERIPHERY_RULES,
   CAMPANHA_HISTORIAS_RULES,

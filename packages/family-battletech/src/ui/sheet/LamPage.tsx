@@ -7,6 +7,7 @@ import type { MechRecord } from "../../rules/mech";
 
 /** Where the figures come from: the book, or the older book an edition without Land-Air 'Mech rules borrows from. */
 export function lamSource(modes: LamModes, editionName: string): string {
+  if (modes.houseRules.length > 0) return `A fan-made four-legged Land-Air 'Mech. Its modes use the rules of ${modes.book}, with the changes below.`;
   if (modes.borrowed) return `${editionName} prints no Land-Air 'Mech rules, so this 'Mech is apocryphal here and uses the rules of ${modes.book}.`;
   return `The rules of ${modes.book}.`;
 }
@@ -18,6 +19,19 @@ export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamMode
       <p className="bt-hint" data-lam-source="">
         {lamSource(modes, editionName)}
       </p>
+      {modes.houseRules.length > 0 && (
+        <section aria-label="Four legs" data-lam-house="">
+          <Heading>{"Four legs: the fan-made rules"}</Heading>
+          <dl className="bt-lamtext">
+            {modes.houseRules.map((rule) => (
+              <div key={rule.title}>
+                <dt>{rule.title}</dt>
+                <dd>{rule.ours === undefined ? rule.text : `${rule.text} Our part: ${rule.ours}`}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
       {modes.blocks.map((block) => (
         <section key={block.mode} aria-label={`${block.mode} mode`} data-lam-mode={block.mode}>
           <Heading>{`${block.mode} mode (p. ${String(block.page)})`}</Heading>
@@ -38,7 +52,7 @@ export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamMode
       {modes.text.map((mode) => (
         <section key={mode.mode} aria-label={`${mode.mode}, the book's text`}>
           <Heading>{`${mode.mode} (p. ${String(mode.page)})`}</Heading>
-          <dl className="bt-calc__rows">
+          <dl className="bt-lamtext">
             {mode.figures.map(([what, figure]) => (
               <div key={what}>
                 <dt>{what}</dt>
@@ -110,7 +124,7 @@ export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamMode
       {modes.alpha.length > 0 && (
         <section aria-label="Alpha Strike and BattleForce" data-lam-alpha="">
           <Heading>{"Alpha Strike and BattleForce"}</Heading>
-          <dl className="bt-calc__rows">
+          <dl className="bt-lamtext">
             {modes.alpha.map((rule) => (
               <div key={rule.title}>
                 <dt>{`${rule.title} (${rule.cite})`}</dt>

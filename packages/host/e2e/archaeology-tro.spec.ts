@@ -520,6 +520,33 @@ test("a WarShip, two DropShips, a fighter and the submarine of tro42.com open wi
   }
 });
 
+test("the four-legged Land-Air 'Mechs, an UrbanMech OmniMech and the Osiris of tro42.com open with their sheets, cards and editors", async ({ page }, info) => {
+  test.setTimeout(120_000);
+  for (const id of ["tro42-pub-uberurbie", "tro42-pub-rac-of-lam1", "tro42-pub-umr2-omni-prime", "tro42-industries-osiris"]) {
+    const flies = id === "tro42-pub-uberurbie" || id === "tro42-pub-rac-of-lam1";
+    const unit = `${FAN}/units/unit?id=${id}`;
+    await page.goto(unit);
+    await page.getByRole("link", { name: /: Record sheet$/ }).click();
+    await expect(page.getByRole("heading", { level: 1, name: /record sheet/i })).toBeVisible();
+    await page.locator("svg").first().waitFor();
+    await expect(page.getByText(/A fan-made four-legged Land-Air 'Mech/)).toHaveCount(flies ? 1 : 0);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), `${id} sheet`).toBe(0);
+    await page.screenshot({ path: info.outputPath(`${id}-sheet.png`), fullPage: true });
+    await page.goto(unit);
+    await page.getByRole("link", { name: /: Alpha Strike card$/ }).click();
+    await expect(page.getByText(/^PV \d/).first()).toBeVisible();
+    await page.screenshot({ path: info.outputPath(`${id}-card.png`), fullPage: true });
+    await page.goto(unit);
+    await page.getByRole("link", { name: /: Open$/ }).click();
+    await expect(page.getByText(/It is still online/).first()).toBeAttached();
+    for (const width of flies ? [320, 1280] : [1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), `${id} editor at ${String(width)}`).toBe(0);
+    }
+    await page.screenshot({ path: info.outputPath(`${id}-editor.png`), fullPage: true });
+  }
+});
+
 test("table rules of sites still online, the C4 parts and the import pages are clean at 320 px and on a laptop, and an older MegaMek 'Mech file imports", async ({ page }, info) => {
   test.setTimeout(120_000);
   for (const [name, path] of [

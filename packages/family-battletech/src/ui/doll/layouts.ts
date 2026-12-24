@@ -104,7 +104,7 @@ export interface IDollVariant {
     /** Two or four arms, on any layout: the bodies with arms keep their pair for two; the others gain them. A five-legged
      * body takes two at most. */
     arms?: 2 | 4;
-    /** The Land-Air 'Mech family, on the biped: canopy head and folded wings (LAM, bimodal), a rotor (VTOL), fixed wings. */
+    /** The Land-Air 'Mech family, on the biped (`lam` on the quad too): canopy head and folded wings (LAM, bimodal), a rotor (VTOL), fixed wings. */
     lam?: "lam" | "bimodal" | "vtol" | "partial-wing";
     /** A VTOLAM's folded rotor across the back, on the biped; the head stays the standard one. */
     vtolam?: boolean;
@@ -525,10 +525,10 @@ export const dollLocationName = (loc: string, arms?: 2 | 4): string => {
 };
 
 /** The layout each configuration draws with; none is drawn for the rest yet. */
-const LAYOUT_OF_CONFIGURATION: Record<string, DollLayoutId> = { biped: "biped", quad: "quad", quadvee: "quad", tripod: "tripod", hexapod: "hexapod", lam: "biped", "bimodal-lam": "biped", "narrow-hull": "biped", "extreme-narrow-hull": "biped" };
+const LAYOUT_OF_CONFIGURATION: Record<string, DollLayoutId> = { biped: "biped", quad: "quad", quadvee: "quad", tripod: "tripod", hexapod: "hexapod", lam: "biped", "bimodal-lam": "biped", "quad-lam": "quad", "narrow-hull": "biped", "extreme-narrow-hull": "biped" };
 
 /** The Land-Air 'Mech picture (canopy head, folded wings, fighter-mode inset) for the configurations that are one. */
-const LAM_VARIANT: Record<string, IDollVariant["lam"]> = { lam: "lam", "bimodal-lam": "bimodal" };
+const LAM_VARIANT: Record<string, IDollVariant["lam"]> = { lam: "lam", "bimodal-lam": "bimodal", "quad-lam": "lam" };
 
 const recordLocation = (loc: string) => (Object.hasOwn(RECORD_OF, loc) ? RECORD_OF[loc] : undefined);
 

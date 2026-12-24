@@ -6,6 +6,7 @@
 import { HULL_GROUP_MARKS } from "../../data/narrow-hull";
 import { criticalBoxes, EMPTY_SLOT, lamCriticalBoxes, SHEET_COLUMNS } from "../../data/sheet";
 import type { SheetOwn } from "../../data/sheet";
+import { QUAD_LAM } from "../../data/quad-lam";
 import { bodyOf, locationName } from "../../rules/mech";
 import type { LocationCode, Layout, MechRecord } from "../../rules/mech";
 import { dollUnitFromRecord } from "../doll/layouts";
@@ -152,7 +153,7 @@ export default function CriticalTable({ rect, record, layout, labels, fixed, com
   const middleEnd = top + (columnEnd(middle) - top) * scaleOf(1);
   const hitsTop = middleEnd + 6;
   const unit = dollUnitFromRecord(record);
-  const hitBoxes = own?.hitBoxes ?? (lam ? lamCriticalBoxes(record.chassis.gyro) : criticalBoxes(record.chassis.gyro));
+  const hitBoxes = own?.hitBoxes ?? (lam ? lamCriticalBoxes(record.chassis.gyro, record.configuration === QUAD_LAM) : criticalBoxes(record.chassis.gyro));
   // The structural integrity points, in rows of twelve under the hit boxes (IO:AE LAM Record Sheet).
   const siRows = lam ? Math.ceil(lam.structuralIntegrity / 12) : 0;
   const siRoom = lam ? 34 + siRows * 24 : 0;

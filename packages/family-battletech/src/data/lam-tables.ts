@@ -259,12 +259,13 @@ export const IO_AE_LAM_TABLES: EditionLamTable[] = [
   },
 ];
 
-/** The fighter firing arc of a weapon at a sheet location ("LT", "LT(R)"), by the LAM Fighter Firing Arcs Table (IO:AE p. 106). A split weapon or an unknown place gives "". */
+/** The fighter firing arc of a weapon at a sheet location ("LT", "LT(R)"), by the LAM Fighter Firing Arcs Table (IO:AE p. 106). A split weapon or an unknown place gives "".
+ * The front legs of a fan-made quad Land-Air 'Mech read as arms (data/quad-lam.ts). */
 export function fighterArc(location: string): string {
   const rear = location.endsWith("(R)");
   const code = rear ? location.slice(0, -3) : location;
   const row = IO_AE_LAM_TABLES.find((t) => t.title === "LAM Fighter Firing Arcs Table")?.rows;
-  const name: Record<string, string> = { HD: "Head", CT: "Center Torso", LT: "Left Torso", RT: "Right Torso", LA: "Left Arm", RA: "Right Arm", LL: "Left Leg", RL: "Right Leg" };
+  const name: Record<string, string> = { HD: "Head", CT: "Center Torso", LT: "Left Torso", RT: "Right Torso", LA: "Left Arm", RA: "Right Arm", LL: "Left Leg", RL: "Right Leg", FLL: "Left Arm", FRL: "Right Arm", RLL: "Left Leg", RRL: "Right Leg" };
   const place = name[code];
   if (place === undefined || row === undefined) return "";
   const wanted = rear && ["CT", "LT", "RT"].includes(code) ? `${place} (Rear)` : place;

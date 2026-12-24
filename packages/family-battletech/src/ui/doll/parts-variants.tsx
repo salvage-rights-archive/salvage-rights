@@ -219,7 +219,7 @@ export const ROTOR: IDecor = {
  * that become each of its firing arcs. Interstellar Operations: Alternate Eras, LAM Fighter Firing Arcs Table, p. 106:
  * Head and Center Torso are the Nose; Center Torso (Rear), Left Leg and Right Leg are the Aft; Left Torso, its rear and
  * Left Arm are the Left Wing, and the right side's likewise the Right Wing. Checked against the page image. */
-export const FIGHTER_INSET: IDecor = {
+const fighterInset = (wing: (side: "L" | "R") => readonly string[], aft: string): IDecor => ({
     bounds: [[400, 140], [720, 140], [720, 492], [400, 492]],
     draw: (pen) => {
         const text = (x: number, y: number, line: string, key: string) => (
@@ -237,12 +237,15 @@ export const FIGHTER_INSET: IDecor = {
                 {text(560, 156, "NOSE", "nose")}
                 {text(560, 176, "HD CT", "nose-locations")}
                 {text(458, 406, "LEFT WING", "left")}
-                {text(458, 426, "LT LTR LA", "left-locations")}
+                {wing("L").map((line, row) => text(458, 426 + 20 * row, line, `left-locations-${String(row)}`))}
                 {text(662, 406, "RIGHT WING", "right")}
-                {text(662, 426, "RT RTR RA", "right-locations")}
+                {wing("R").map((line, row) => text(662, 426 + 20 * row, line, `right-locations-${String(row)}`))}
                 {text(560, 468, "AFT", "aft")}
-                {text(560, 488, "CTR LL RL", "aft-locations")}
+                {text(560, 488, aft, "aft-locations")}
             </g>
         );
     },
-};
+});
+export const FIGHTER_INSET: IDecor = fighterInset((side) => [`${side}T ${side}TR ${side}A`], "CTR LL RL");
+/** The four-legged one's: its front legs fire as arms and its rear legs as legs (data/quad-lam.ts). */
+export const FIGHTER_INSET_QUAD: IDecor = fighterInset((side) => [`${side}T ${side}TR`, `F${side}L`], "CTR RLL RRL");

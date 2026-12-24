@@ -1354,6 +1354,32 @@ a.bt-button {
   }
 }
 
+// The rules in words on that page and in the editor's panel: the text beside its name, or under it where the column is narrow.
+.bt-lamtext {
+  margin: 0 0 0.35rem;
+
+  div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+    padding: 0.2rem 0;
+    border-bottom: 1px solid #999;
+    break-inside: avoid;
+  }
+
+  dt {
+    flex: 0 1 11rem;
+    font-weight: 700;
+  }
+
+  dd {
+    flex: 1 1 14rem;
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
 @page bt-sheet {
   margin: 0.35in;
 }

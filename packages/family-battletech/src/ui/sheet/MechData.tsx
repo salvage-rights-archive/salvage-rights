@@ -65,6 +65,9 @@ const LAM_COLUMNS = {
   aero: { at: 603, anchor: "middle" as const },
 };
 
+/** A firing arc as the narrow column prints it: "LW" for the left wing, "LWA" for its aft arc. */
+const shortArc = (arc: string): string => arc.replace("Left Wing", "LW").replace("Right Wing", "RW").replace(" (Aft)", "A");
+
 function Inventory({ x, top, bottom, lines, lam = false }: { x: number; top: number; bottom: number; lines: InventoryLine[]; /** A Land-Air Mech under the current rules: the Aero column (our reading: the fighter firing arc, IO:AE p. 106). */ lam?: boolean }) {
   const cols: Record<string, { at: number; anchor: "start" | "middle"; width?: number }> = lam ? LAM_COLUMNS : COLUMNS;
   const step = inventoryStep(lines.length, bottom - top);
@@ -105,7 +108,7 @@ function Inventory({ x, top, bottom, lines, lam = false }: { x: number; top: num
             {line.short !== "" && cell("sht", line.short)}
             {line.medium !== "" && cell("med", line.medium)}
             {line.long !== "" && cell("lng", line.long)}
-            {lam && !line.sub && fighterArc(line.location) !== "" && cell("aero", fighterArc(line.location))}
+            {lam && !line.sub && fighterArc(line.location) !== "" && cell("aero", shortArc(fighterArc(line.location)))}
           </g>
         );
       })}

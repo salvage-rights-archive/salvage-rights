@@ -7,7 +7,8 @@
 // damage values, the Overheat Value and the Long-range check for the OVL ability, and `convertMech`, which runs all three parts.
 // Specials, role and Point Value are later pieces.
 import { FAN_AS_WEAPON_TABLE, FAN_LRM_AMMO_IDS, FAN_WEAPON_ROW_OF, fanAmmoIds } from "../data/as-convert-fan";
-import { lamModes } from "./lam-modes";
+import { QUAD_LAM } from "../data/quad-lam";
+import { isLandAir, lamModes } from "./lam-modes";
 import { ARMOR, ENGINE_TYPES, HEAT_SINKS, STRUCTURE_TYPES } from "../data/chassis";
 import {
   AES_ARM_IDS,
@@ -132,7 +133,8 @@ export function convertMovement(record: MechRecord, catalog: Catalog): Step<Move
   const findings: Finding[] = [];
   const fail = (finding: Finding): Step<MovementResult> => ({ value: null, working, findings: [...findings, finding] });
 
-  if ((record.configuration === "lam" || record.configuration === "bimodal-lam") && lamModes(record, catalog)?.twoSkills === false && !keepsLamBody(record)) {
+  // The fan-made four-legged one has the same body in every edition, so its own figures serve (data/quad-lam.ts).
+  if (isLandAir(record.configuration) && record.configuration !== QUAD_LAM && lamModes(record, catalog)?.twoSkills === false && !keepsLamBody(record)) {
     return fail({ code: "edition", part: "edition", message: "The Alpha Strike conversion reads the current construction rules' figures. This Land-Air 'Mech is built under an older edition: copy it to the current edition first, check its parts, then convert it.", cite: ASC_PAGES.lam });
   }
   const walk = walkMP(record);
@@ -210,7 +212,7 @@ export function convertMovement(record: MechRecord, catalog: Catalog): Step<Move
   const tmm = tmmOf(ground);
   working.push({ step: "tmm", rule: "TMM from the ground Move", detail: `${String(ground)} in gives +${String(tmm)}`, cite: ASC_PAGES.tmm });
   const result: MovementResult = { move, tmm };
-  if (record.configuration === "lam" || record.configuration === "bimodal-lam") {
+  if (isLandAir(record.configuration)) {
     const modes = lamModes(record, catalog);
     if (modes !== undefined) {
       const thrust = modes.fighter.safeThrust;

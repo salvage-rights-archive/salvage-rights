@@ -11,6 +11,7 @@ import { clanStructure } from "../case";
 import { LOCATION_NAMES, arcLocation, armorTypeAt, donorTons, engineRatingOf, industrialRulesOf, layout, maxArmor, patchworkActive, rearArmorOwnMaximum, splitOf, walkMP } from "../mech";
 import { REAR_ARMOR_OWN_MAXIMUM, alternativeRulesUsed } from "../../data/alternative-rules";
 import { rulesetOf } from "../../data/rulesets";
+import { QUAD_LAM } from "../../data/quad-lam";
 import type { LocationCode, MechRecord, Mount } from "../mech";
 import { altNameFacing } from "../alt-names";
 import { MEGAMEK_LEVELS, NO_YEAR, commonWarnings } from "./export-notes";
@@ -87,6 +88,7 @@ const clanArmor = (type: string, record: MechRecord): boolean => {
 export function mtfBlocked(record: Pick<MechRecord, "configuration" | "mounts" | "heavierStructure">): string | undefined {
   if (record.heavierStructure !== undefined) return "MegaMek has no Heavier Internal Structure, so a 'Mech with it cannot be downloaded for MegaMekLab.";
   if (record.configuration === "hexapod") return "MegaMek has no six-legged body, so a hexapod cannot be downloaded for MegaMekLab.";
+  if (record.configuration === QUAD_LAM) return "MegaMek has no four-legged Land-Air 'Mech, so this one cannot be downloaded for MegaMekLab.";
   if (/narrow-hull$/.test(record.configuration)) return "MegaMek has no narrow hull, so a 'Mech with one cannot be downloaded for MegaMekLab.";
   const turrets: readonly string[] = EXTENDABLE_TURRET_IDS;
   if (record.mounts.some((m) => turrets.includes(m.equipmentId ?? ""))) return "MegaMek has no extendable turret, so a 'Mech that mounts one cannot be downloaded for MegaMekLab.";

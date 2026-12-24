@@ -65,6 +65,7 @@ export interface UnreadProgram {
 /** Programs that write files the app cannot read yet. */
 export const UNREAD_PROGRAMS: readonly UnreadProgram[] = [
   { program: "MechCAD", makes: "'Mechs", link: sarna("mech/windows/mechcad1.zip") },
+  { program: "HMPOmni", makes: "OmniMech sheets, joined from Heavy Metal Pro's", link: { text: "tro42.com's software page", url: "http://www.tro42.com/TRO/software/index.html" } },
   { program: "Omni Conf", makes: "OmniMech configurations", link: sarna("mech/dos/omni_conf.1.5.zip") },
   { program: "Mech Designer 3.3.3", makes: "'Mechs", link: sarna("mech/dos/mech_designer_333.zip") },
   { program: "The Mech Editor", makes: "'Mechs", link: sarna("mech/dos/the_mech_editor_330.zip") },

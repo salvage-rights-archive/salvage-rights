@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "The UrbanMech that walks on four legs and flies",
+    text: "PaleRider's UberUrbie Brigade put a Land-Air 'Mech on four legs, and no book has rules for one. Now there are some, under Fan rules: we worked them out from the Brigade's two designs and Dave Wainio's stories about them, and say which parts are ours. It stalls when it tries to climb as an AirMech, so it needs an airfield or a big drop to become a fighter. The body is in the 'Mech editor of every edition at Fan-made, with a record sheet of its own. Both UberUrbies are under Fan units at Unlimited, with the 10-ton Urbie Lite and two OmniMechs, the UrbanMech II and the UrbanMech IIC, in five layouts each. From the same site come Gary G.'s Osiris, a guess at MechWarrior 4's that fits the rules, and links to the stories and to BattleTech Industries, a list of who builds what.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Btech, MechFactory and MegaMek unit lists open",
     text: "Btech was a Windows 'Mech designer of 1994 that kept a whole library of designs in one .mec file. Import such a file on the 'Mech page and every design in it is saved to your list. We tried it on the 219 designs that came with the program: all open, and 209 of them are within half a ton of their weight. The files say where an item goes but not in which slot, so the slots are our choice. MechFactory's files, which end in the design's tons, open with every slot as it was; keep the file's name as it is, for the design's name is nowhere else. Alpha Strike players can now import a .mul, the list of units that MegaMek and MekHQ save: it becomes a force from the cards on your roster, with each pilot's name and Skill, and we name the units you have no card for.",
   },

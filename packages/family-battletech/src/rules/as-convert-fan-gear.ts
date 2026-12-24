@@ -34,6 +34,7 @@ const TORSO = new Set(["CT", "LT", "RT"]);
 /** The legs a 'Mech of each body has; any other body has the biped's two. */
 const LEGS_OF: Readonly<Record<string, readonly string[]>> = {
   quad: ["FLL", "FRL", "RLL", "RRL"],
+  "quad-lam": ["FLL", "FRL", "RLL", "RRL"],
   tripod: ["LL", "RL", "CL"],
   hexapod: ["FLL", "FRL", "MLL", "MRL", "RLL", "RRL"],
 };

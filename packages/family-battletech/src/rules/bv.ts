@@ -55,6 +55,7 @@ import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../data/control-systems";
 import { oneShotId } from "../data/equipment/one-shot";
 import { apocryphalIn } from "../data/rulesets";
 import type { BvGroup, BvOptions } from "../data/bv";
+import { QUAD_LAM } from "../data/quad-lam";
 import { automaticCase } from "./case";
 import { physicalDamage, talonsAddedDamage } from "./formulas";
 import { arcLocation, armorTypeAt, armorTypesUsed, industrialRulesOf, mountParts, patchworkActive, superheavyOf, totalHeatSinks, walkMP } from "./mech";
@@ -350,8 +351,9 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const has = (ids: string[]) => items.some((i) => ids.includes(i.row.id));
   /** Tons of ammunition in a bin, for BV per ton; a bin whose weight is not known counts as a ton. */
   const binTons = (tons: number | undefined) => (tons !== undefined && tons > 0 ? tons : 1);
-  const isLam = record.configuration === "lam" || record.configuration === "bimodal-lam";
-  const standardLam = record.configuration === "lam";
+  // The fan-made quad Land-Air 'Mech has the three modes of a standard one (data/quad-lam.ts).
+  const standardLam = record.configuration === "lam" || record.configuration === QUAD_LAM;
+  const isLam = standardLam || record.configuration === "bimodal-lam";
   const patchwork = patchworkActive(record);
   const stealth = chassis.armorType === "stealth" && !patchwork; // stealth armor installed as patchwork gives no stealth modifiers (TO:AUE p.189)
   const tsm = tsmOf(record, items) !== undefined;

@@ -33,6 +33,7 @@ import type { EditionRules } from "../data/master-rules";
 import { stemOf } from "./munitions";
 import { HEAVIER_STRUCTURE, heavierArmorMaximum, heavierStructureOf } from "../data/heavier-structure";
 import { customLevel, levelThreeFor, rulesetOf } from "../data/rulesets";
+import { QUAD_LAM, QUAD_LAM_GEAR, QUAD_LAM_MIN_JETS } from "../data/quad-lam";
 import type { Catalog } from "./catalog";
 import type { OmniLinkCore } from "./omni-core";
 
@@ -548,6 +549,7 @@ export function setConfiguration(draft: MechRecord, configuration: string): void
 export function conversionTons(record: MechRecord): number | null {
   const body = own(LAM.conversionPercent, record.configuration) ?? configurationOf(record.configuration)?.conversionPercent;
   if (body === undefined || !(record.tons > 0)) return null;
+  if (configurationOf(record.configuration)?.conversionHalfTon === true) return ceilHalf((record.tons * body) / 100);
   // A book that prints its own conversion share gives that figure, in its own rounding (The BattleTech Compendium p. 105; IO:AE p. 108).
   const lam = rulesetOf(record.editionId).rules?.lam;
   const exact = (record.tons * (lam?.conversionPercent ?? body)) / 100;
@@ -666,6 +668,12 @@ function fixedLabels(record: MechRecord, config: NonNullable<ReturnType<typeof c
         if (free >= 0) set(loc, free, part.label);
       }
     }
+  }
+
+  // A quad Land-Air 'Mech's conversion gear: one slot of the head, the first free one (data/quad-lam.ts).
+  if (record.configuration === QUAD_LAM) {
+    const free = labels[QUAD_LAM_GEAR.location]?.indexOf("") ?? -1;
+    if (free >= 0) set(QUAD_LAM_GEAR.location, free, QUAD_LAM_GEAR.label);
   }
 
   // Cockpit parts that live outside the head (a torso-mounted cockpit): the first free slots, after the engine and gyro.
@@ -1053,8 +1061,8 @@ export function newRecord(options: NewMechOptions, editionId: string, id: string
   }
   // A Land-Air 'Mech needs at least LAM.minJumpMP jump jets (IO:AE p.108); they wait unplaced like the heat sinks. A book that prints no minimum
   // starts the design with none (The BattleTech Compendium p.105).
-  if (own(LAM.conversionPercent, record.configuration) !== undefined) {
-    const jets = rulesetOf(record.editionId).rules?.lam?.plain === true ? 0 : LAM.minJumpMP;
+  if (own(LAM.conversionPercent, record.configuration) !== undefined || record.configuration === QUAD_LAM) {
+    const jets = record.configuration === QUAD_LAM ? QUAD_LAM_MIN_JETS : rulesetOf(record.editionId).rules?.lam?.plain === true ? 0 : LAM.minJumpMP;
     for (let n = 1; n <= jets; n += 1) {
       record.mounts.push({ id: `jump-jet-${n}`, equipmentId: options.techBase === "clan" ? "jump-jet-clan" : "jump-jet-is", name: "Jump Jet", techBase: options.techBase === "clan" ? "clan" : "inner-sphere", location: null, slot: null });
     }

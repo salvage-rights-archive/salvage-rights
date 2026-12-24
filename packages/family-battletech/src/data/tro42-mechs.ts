@@ -31,6 +31,11 @@ const row = (id: string, chassis: string, model: string, tons: number, page: str
   `tro42-${id}`, chassis, model, tons, options.site ?? TRO42, `http://www.tro42.com/${page}`, by, remarkOf(options), options.unused, options.omni,
 ];
 
+/** The five of PaleRider's UberUrbie Brigade, whose pages name the group and no one person; two are four-legged Land-Air 'Mechs (data/quad-lam.ts). */
+const BRIGADE = "PaleRider's UberUrbie Brigade";
+const QUAD_LAM_NOTE = "It walks on four legs and flies. No book has such a 'Mech, so we wrote rules for it from its page and the Brigade's stories: see Fan rules.";
+const URBAN_ARMS = "Its page does not say what its arms are made of. An UrbanMech's end at the elbow, and with such arms all its layouts fit one base.";
+
 export const TRO42_MECHS: readonly LiveMechRow[] = [
   row("dsca-is-agamemnon1-prime", "Agamemnon", "AGM-1ON Prime", 100, "DSCA/IS/agamemnon1.html", "Snake Eyes", { omni: "tro42-dsca-is-agamemnon1", guess: true }),
   row("dsca-is-agamemnon1-a", "Agamemnon", "AGM-1ON A", 100, "DSCA/IS/agamemnon1.html", "Snake Eyes", { omni: "tro42-dsca-is-agamemnon1", guess: true }),
@@ -260,6 +265,20 @@ export const TRO42_MECHS: readonly LiveMechRow[] = [
   row("l2is-serpent1-c", "Serpent", "SPT-1SW C", 55, "TRO/l2is/Serpent1.html", "Perrin42", { omni: "tro42-l2is-serpent1" }),
   row("l2is-serpent1-d", "Serpent", "SPT-1SW D", 55, "TRO/l2is/Serpent1.html", "Perrin42", { omni: "tro42-l2is-serpent1" }),
   row("l2is-serpent1-e", "Serpent", "SPT-1SW E", 55, "TRO/l2is/Serpent1.html", "Perrin42", { omni: "tro42-l2is-serpent1" }),
+  row("pub-uberurbie", "UberUrbie", "UM-Q-R99-LAM", 35, "PUB/uberurbie.html", BRIGADE, { site: TRO42_JOKES, note: QUAD_LAM_NOTE }),
+  row("pub-rac-of-lam1", "UberUrbie", "UM-Q-R99R-LAM", 35, "PUB/rac_of_lam1.html", BRIGADE, { site: TRO42_JOKES, note: `Its page calls it RAC of LAM. ${QUAD_LAM_NOTE}` }),
+  row("pub-urb-lite", "Urbie Lite", "UM-R59", 10, "PUB/urb_lite.html", BRIGADE, { site: TRO42_JOKES }),
+  row("pub-umr2-omni-prime", "UrbanMech II", "UM-R2-O Prime", 40, "PUB/umr2-omni.html", BRIGADE, { omni: "tro42-pub-umr2-omni", guess: true, site: TRO42_JOKES, note: URBAN_ARMS }),
+  row("pub-umr2-omni-a", "UrbanMech II", "UM-R2-O A", 40, "PUB/umr2-omni.html", BRIGADE, { omni: "tro42-pub-umr2-omni", guess: true, site: TRO42_JOKES, note: URBAN_ARMS }),
+  row("pub-umr2-omni-b", "UrbanMech II", "UM-R2-O B", 40, "PUB/umr2-omni.html", BRIGADE, { omni: "tro42-pub-umr2-omni", guess: true, site: TRO42_JOKES, note: URBAN_ARMS }),
+  row("pub-umr2-omni-c", "UrbanMech II", "UM-R2-O C", 40, "PUB/umr2-omni.html", BRIGADE, { omni: "tro42-pub-umr2-omni", guess: true, site: TRO42_JOKES, note: URBAN_ARMS }),
+  row("pub-umr2-omni-d", "UrbanMech II", "UM-R2-O D", 40, "PUB/umr2-omni.html", BRIGADE, { omni: "tro42-pub-umr2-omni", guess: true, site: TRO42_JOKES, note: URBAN_ARMS }),
+  row("pub-u2c-omni-prime", "UrbanMech IIC Omni Prototype", "Prime", 40, "PUB/u2c_omni.html", BRIGADE, { omni: "tro42-pub-u2c-omni", guess: true, site: TRO42_JOKES, note: URBAN_ARMS }),
+  row("pub-u2c-omni-a", "UrbanMech IIC Omni Prototype", "A", 40, "PUB/u2c_omni.html", BRIGADE, { omni: "tro42-pub-u2c-omni", guess: true, site: TRO42_JOKES, note: URBAN_ARMS }),
+  row("pub-u2c-omni-b", "UrbanMech IIC Omni Prototype", "B", 40, "PUB/u2c_omni.html", BRIGADE, { omni: "tro42-pub-u2c-omni", guess: true, site: TRO42_JOKES, note: URBAN_ARMS }),
+  row("pub-u2c-omni-c", "UrbanMech IIC Omni Prototype", "C", 40, "PUB/u2c_omni.html", BRIGADE, { omni: "tro42-pub-u2c-omni", guess: true, site: TRO42_JOKES, note: URBAN_ARMS }),
+  row("pub-u2c-omni-d", "UrbanMech IIC Omni Prototype", "D", 40, "PUB/u2c_omni.html", BRIGADE, { omni: "tro42-pub-u2c-omni", guess: true, site: TRO42_JOKES, note: URBAN_ARMS }),
+  row("industries-osiris", "Osiris", "OSR-6D", 30, "Industries/3060HTML/Osiris.htm", "Gary G.", { guess: true, note: "Its maker's guess at the Osiris of MechWarrior 4, made to fit the rules, so it has no jump jets. Its page gives it no number. Other designs have 2D to 5D, so ours is 6D. The cost on its page is that of a 'Mech without lower arms, so it has none here." }),
 ];
 
 /** Alpha Strike has no figure for a grenade launcher on a 'Mech, so this one has no complete card. */

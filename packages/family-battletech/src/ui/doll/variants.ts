@@ -1,6 +1,6 @@
 // Salvage Rights paper doll engine. GPL-3.0-or-later.
 import { mapPath, outline, polygonPath, round, slab, type IDecor } from "./parts-kit";
-import { BACK_WING, frontPod, frontPodWidth, FIGHTER_INSET, FIXED_WING, FOLDED_WING, ROTOR, SHIELD } from "./parts-variants";
+import { BACK_WING, frontPod, frontPodWidth, FIGHTER_INSET, FIGHTER_INSET_QUAD, FIXED_WING, FOLDED_WING, ROTOR, SHIELD } from "./parts-variants";
 import { HULL_TOP, STAR_AT, STAR_FACE, topPod } from "./parts-top";
 import { PART_PIVOTS, PARTS, type PartId } from "./parts";
 import { placePoint, type IPlacement } from "./geometry";
@@ -118,7 +118,23 @@ const backWinged = (layout: IDollLayout): IDollLayout => {
     return { ...layout, extras: [...(layout.extras ?? []), wing("wing-back-left", false), wing("wing-back-right", true)] };
 };
 
-/** The Land-Air 'Mech family, on the biped: a canopy head, and wings, a rotor or a fighter-mode picture beside the figure.
+const QUAD_WING = { inward: 46, down: 22 } as const;
+const QUAD_REAR_DOWN = 34;
+
+/** A location `down` further down, its labels with it. */
+const lowered = (location: IDollLocation, down: number): IDollLocation => {
+    const lower = (point: BubblePoint | undefined): BubblePoint | undefined => point && [point[0], point[1] + down];
+    return {
+        ...location,
+        at: { ...location.at, y: location.at.y + down },
+        labelAt: [location.labelAt[0], location.labelAt[1] + down],
+        shortHangsFrom: lower(location.shortHangsFrom),
+        shortStandsOn: lower(location.shortStandsOn),
+        shortCentersOn: lower(location.shortCentersOn),
+    };
+};
+
+/** The Land-Air 'Mech family, on the biped (the winged kind on the quad too): a canopy head, and wings, a rotor or a fighter-mode picture beside the figure.
  * The wings and the rotor stand out above the arms' labels, which move out to leave them room. */
 const landAir = (layout: IDollLayout, kind: NonNullable<IDollVariant["lam"]>): IDollLayout => {
     const moveArmLabels = (location: IDollLocation): IDollLocation =>
@@ -137,11 +153,16 @@ const landAir = (layout: IDollLayout, kind: NonNullable<IDollVariant["lam"]>): I
     const landed = withParts(layout, (location) => canopy(kind === "vtol" ? clearOfRotor(location) : moveShield(moveArmLabels(location))));
     // The fighter-mode picture stands right of the figure: beside the leg, under the shield, when the right arm carries one.
     const insetDown = layout.front.some((location) => location.loc === "rsh") ? INSET_UNDER_SHIELD : 0;
+    // The four-legged body has wide side torsos and no arms: its wings stand further in, their roots behind the shoulders, and its rear torsos stand
+    // lower, clear of the names under the feet of a figure drawn small to leave the picture room.
+    const quad = layout.id === "quad";
+    const wings = pair("wing-folded", FOLDED_WING, true).map((extra) => (quad ? { ...extra, at: { ...extra.at, x: extra.at.mirror ? -QUAD_WING.inward : QUAD_WING.inward, y: QUAD_WING.down } } : extra));
+    const rear = quad ? landed.rear.map((location) => lowered(location, QUAD_REAR_DOWN)) : landed.rear;
     const extras: IDollExtra[] =
         kind === "vtol" ? [rotorBehind()]
         : kind === "partial-wing" ? pair("wing-fixed", FIXED_WING, true)
-        : [...pair("wing-folded", FOLDED_WING, true), { id: "fighter-inset", decor: FIGHTER_INSET, at: { x: 0, y: insetDown }, behind: false, uses: ["armor"] }];
-    return { ...landed, extras: [...(layout.extras ?? []), ...extras] };
+        : [...wings, { id: "fighter-inset", decor: quad ? FIGHTER_INSET_QUAD : FIGHTER_INSET, at: { x: 0, y: insetDown }, behind: false, uses: ["armor"] }];
+    return { ...landed, rear, extras: [...(layout.extras ?? []), ...extras] };
 };
 
 /** A pod under the foot of every leg of the figure: tracks on any layout, wheels (QuadVee) on the front-view ones. */
@@ -182,15 +203,7 @@ const withPods = (layout: IDollLayout, kind: "tracks" | "wheels"): IDollLayout =
         return [{ id: `pod-${location.loc}`, decor, at: location.at, behind: false, uses: [...ALL_USES] }];
     });
     // Labels moved down make the rear torsos below them move down too.
-    const down = (location: IDollLocation): IDollLocation => ({
-        ...location,
-        at: { ...location.at, y: location.at.y + POD_CLEARANCE_FRONT },
-        labelAt: [location.labelAt[0], location.labelAt[1] + POD_CLEARANCE_FRONT],
-        shortHangsFrom: location.shortHangsFrom && [location.shortHangsFrom[0], location.shortHangsFrom[1] + POD_CLEARANCE_FRONT],
-        shortStandsOn: location.shortStandsOn && [location.shortStandsOn[0], location.shortStandsOn[1] + POD_CLEARANCE_FRONT],
-        shortCentersOn: location.shortCentersOn && [location.shortCentersOn[0], location.shortCentersOn[1] + POD_CLEARANCE_FRONT],
-    });
-    const rear = layout.view === "front" ? layout.rear.map(down) : layout.rear;
+    const rear = layout.view === "front" ? layout.rear.map((location) => lowered(location, POD_CLEARANCE_FRONT)) : layout.rear;
     return { ...layout, front: layout.front.map(clear), rear, extras: [...(layout.extras ?? []), ...extras] };
 };
 
@@ -508,7 +521,7 @@ export const applyVariant = (layout: IDollLayout, variant: IDollVariant): IDollL
     if (variant.shields && !armless) out = withShields(out, variant.shields);
     if (variant.superheavy && (layout.id === "biped" || layout.id === "tripod")) out = superheavy(out);
     if (armless) out = withParts(out, swapped({ arm: "arm-cap" }));
-    if (variant.lam && layout.id === "biped") out = landAir(out, variant.lam);
+    if (variant.lam && (layout.id === "biped" || (layout.id === "quad" && variant.lam === "lam"))) out = landAir(out, variant.lam);
     if (variant.vtolam && layout.id === "biped") out = vtolam(out);
     if (variant.backWings && layout.id === "biped") out = backWinged(out);
     if (variant.pods) out = withPods(out, variant.pods);

@@ -100,7 +100,7 @@ const GYRO_WORDS: Record<string, Words> = {
   none: { is: "none" }, // an interface cockpit's 'Mech may go without a gyro (IO:AE p.110)
 };
 /** Mordel's configuration words that are not our id once lowercased. */
-const MORDEL_CONFIGURATIONS: Record<string, string> = { "land-air (standard)": "lam", "land-air (bimodal)": "bimodal-lam" };
+const MORDEL_CONFIGURATIONS: Record<string, string> = { "land-air (standard)": "lam", "land-air (bimodal)": "bimodal-lam", "quad lam": "quad-lam" };
 /** The unit types this importer reads, by Mordel's short code: bm is a BattleMech, im an IndustrialMech. */
 export const UNIT_TYPE_OF: Record<string, MechType> = { bm: "mech", im: "industrialmech" };
 // The IndustrialMech words below (internal combustion, fuel cell, fission, industrial cockpit and Industrial TSM) are our best reading of
@@ -460,8 +460,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
       note(`Equipment entry ${index + 1} has no usable name and was skipped.`);
       return;
     }
-    // A QuadVee's conversion gear is the fifth slot of each leg, fixed in its layout, so Mordel's entries for it are not mounts of ours.
-    if (/^conversion gear$/i.test(name) && configuration === "quadvee") return;
+    // The conversion gear of a QuadVee (the fifth slot of each leg) and of a quad Land-Air (one slot of the head) is fixed in the layout, so Mordel's entries for it are not mounts of ours.
+    if (/^conversion gear$/i.test(name) && (configuration === "quadvee" || configuration === "quad-lam")) return;
     // A Land-Air 'Mech's landing gear and avionics cells are fixed in its layout (IO:AE p.108), so Mordel's entries for them are not mounts of ours.
     if (/^(landing gear|avionics)$/i.test(name) && (configuration === "lam" || configuration === "bimodal-lam")) return;
     if (/^advanced fire control system$/i.test(name) && entry["location"] == null && !catalog.match(name, unitClan ? "clan" : "inner-sphere")) {

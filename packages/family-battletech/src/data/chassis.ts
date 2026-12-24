@@ -12,6 +12,7 @@ import type { EditionLamMode, EditionLamTable, LamMovement } from "./master-rule
 import { IO_AE_LAM_TABLES } from "./lam-tables";
 import { PLEIADES_PILOT_SUIT } from "./pleiades-books";
 import { HEXAPOD_CITE } from "./hexapod";
+import { QUAD_LAM_CITE, QUAD_LAM_NAME } from "./quad-lam";
 import { NARROW_HULLS, NARROW_HULL_CITE } from "./narrow-hull";
 import type { GameId } from "./rulesets";
 import type { UnitId } from "./units";
@@ -21,7 +22,7 @@ import type { UnitId } from "./units";
 const WITH_GOTHIC: GameId[] = ["classic", "gothic"];
 
 export interface Cite {
-  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised" | "A Time of War" | "A Time of War Companion" | "Handbook: House Liao" | `BattleTechnology Issue ${string}` | `Pleiades Mechworks: ${string}` | `Solaris7: ${string}` | `Dragon's Hobbies: ${string}` | `Technical Readout 2830, by ${string}` | `ReggNet Dark Phoenix: ${string}` | "BattleTech forums: A Hare-Brained Weapon (COIL beams on the tabletop)" | "r/battletech: the PPC-X on the tabletop" | `Froggie's BattleTech Page: ${string}` | `Damage Inc.: ${string}` | `The Gauss Bear: ${string}` | "Heavy Metal Pro and Heavy Metal Vehicle design files, items added by hand" | "Custom Equipment, a weapons list for Solaris Skunk Werks" | `Orion Aerospace TRO 3062 Addendum: ${string}` | `Archaeology-TRO: ${string}`;
+  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised" | "A Time of War" | "A Time of War Companion" | "Handbook: House Liao" | `BattleTechnology Issue ${string}` | `Pleiades Mechworks: ${string}` | `Solaris7: ${string}` | `Dragon's Hobbies: ${string}` | `Technical Readout 2830, by ${string}` | `ReggNet Dark Phoenix: ${string}` | "BattleTech forums: A Hare-Brained Weapon (COIL beams on the tabletop)" | "r/battletech: the PPC-X on the tabletop" | `Froggie's BattleTech Page: ${string}` | `Damage Inc.: ${string}` | `The Gauss Bear: ${string}` | "Heavy Metal Pro and Heavy Metal Vehicle design files, items added by hand" | "Custom Equipment, a weapons list for Solaris Skunk Werks" | `Orion Aerospace TRO 3062 Addendum: ${string}` | `Archaeology-TRO: ${string}` | `Fan-made: ${string}`;
   page: number;
 }
 export type Checked = "page" | "text";
@@ -1323,6 +1324,8 @@ export interface ConfigurationRow {
   techBase?: "inner-sphere" | "clan";
   /** Conversion equipment, as a percentage of the unit's tonnage rounded up to a whole ton (a QuadVee's; the Land-Air 'Mech's are in LAM). */
   conversionPercent?: number;
+  /** Conversion equipment rounds up to the half ton, not to the whole ton (the fan-made quad Land-Air 'Mech). */
+  conversionHalfTon?: true;
   levelCite?: Cite; // the page that states a rules level other than standard
   construction?: Sourced; // the page that states this body type's construction changes
   structureExtra?: number;
@@ -1425,6 +1428,21 @@ export const SHEET = {
       legStructure: "arm",
       size: { HD: 6, CT: 12, LT: 12, RT: 12, FLL: 6, FRL: 6, MLL: 6, MRL: 6, RLL: 6, RRL: 6 },
       fixed: { FLL: LEG, FRL: LEG, MLL: LEG, MRL: LEG, RLL: LEG, RRL: LEG },
+    },
+    // The four-legged Land-Air 'Mech of PaleRider's UberUrbie Brigade (data/quad-lam.ts), Fan-made in every edition. A quad whose conversion gear is a tenth
+    // of its weight, to the half ton, and one slot of the head. The year is the one the Brigade's designs carry.
+    "quad-lam": {
+      name: QUAD_LAM_NAME,
+      body: "quad",
+      rulesLevel: "fan-made",
+      techBase: "inner-sphere",
+      availability: [{ from: 3050 }],
+      levelCite: QUAD_LAM_CITE,
+      construction: { cite: QUAD_LAM_CITE, checked: "text" },
+      conversionPercent: 10,
+      conversionHalfTon: true,
+      size: { HD: 6, CT: 12, LT: 12, RT: 12, FLL: 6, FRL: 6, RLL: 6, RRL: 6 },
+      fixed: { FLL: LEG, FRL: LEG, RLL: LEG, RRL: LEG },
     },
     lam: { ...LAM_ROW, name: "Land-Air 'Mech", availability: [{ from: 2688, to: 3085 }], clanAvailability: [{ from: 2688, to: 2825 }], prototypeYear: 2683 },
     "bimodal-lam": { ...LAM_ROW, name: "Bimodal Land-Air 'Mech", availability: [{ from: 2684, to: 2781 }], clanAvailability: [{ from: 2684, to: 2801 }], prototypeYear: 2680 },

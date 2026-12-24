@@ -57,6 +57,10 @@ const PRINTED: Readonly<Record<string, number>> = { "froggie-hbk-6g": 1283, "fro
   "tro42-dsca-is-loki1-alpha": 1251, "tro42-dsca-is-loki1-charlie": 1021, "tro42-l2c-nova-wolf1-prime": 3038, "tro42-l2c-nova-wolf1-alpha": 3004, "tro42-l2c-nova-wolf1-beta": 3284, "tro42-l2c-nova-wolf1-charlie": 3150,
   "tro42-l2c-nova-wolf1-delta": 2921, "tro42-l3-clydesdale1": 2261, "tro42-l3-cockroach1": 589, "tro42-l2is-serpent1-prime": 1399, "tro42-l2is-serpent1-a": 1155, "tro42-l2is-serpent1-b": 1293, "tro42-l2is-serpent1-c": 1487,
   "tro42-l2is-serpent1-d": 1111, "tro42-l2is-serpent1-e": 1434,
+  // The UberUrbie Brigade's and BattleTech Industries'.
+  "tro42-pub-uberurbie": 535, "tro42-pub-rac-of-lam1": 719, "tro42-pub-urb-lite": 133, "tro42-pub-umr2-omni-prime": 874, "tro42-pub-umr2-omni-a": 900, "tro42-pub-umr2-omni-b": 801,
+  "tro42-pub-umr2-omni-c": 946, "tro42-pub-umr2-omni-d": 947, "tro42-pub-u2c-omni-prime": 1245, "tro42-pub-u2c-omni-a": 1429, "tro42-pub-u2c-omni-b": 1309, "tro42-pub-u2c-omni-c": 1523,
+  "tro42-pub-u2c-omni-d": 1535, "tro42-industries-osiris": 889,
 };
 
 let catalog: Catalog;
@@ -132,6 +136,8 @@ describe("the text-only 'Mechs of sites still online", () => {
       ["tro42-dsca-is-loki1", 5],
       ["tro42-l2c-nova-wolf1", 6],
       ["tro42-l2is-serpent1", 6],
+      ["tro42-pub-umr2-omni", 5],
+      ["tro42-pub-u2c-omni", 5],
     ]);
     for (const [omni, ids] of omnis) {
       const whole = await fanOmniMechOf(omni, catalog, readDigest);

@@ -330,8 +330,9 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const configCost = own(CONFIGURATION_COST, record.configuration);
   // The book's own conversion share and page where it prints them (The BattleTech Compendium p. 128); IO:AE's table otherwise.
   const lam = own(LAM.conversionPercent, record.configuration) === undefined ? undefined : rulesetOf(record.editionId).rules?.lam;
-  const special: { structureFactor?: number; conversion?: number; cite: BookPage; checked: Checked } | undefined = !configListed
-    ? undefined
+  const special: { structureFactor?: number; conversion?: number; gear?: number; cite: BookPage; checked: Checked } | undefined = !configListed
+    ? // A Fan-made body is on no book's list, and has its own price in every edition.
+      configCost?.gear === undefined ? undefined : configCost
     : lam === undefined
       ? configCost
       : { conversion: lam.costFactor, cite: { book: lam.borrowedFrom ?? rulesetOf(record.editionId).rules?.book ?? LAM.cite.book, page: lam.costPage }, checked: "page" };
@@ -662,12 +663,14 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   // Master Rules, Revised prices the OmniMech as a conversion cost, a quarter of the structural, weapon and equipment cost, added before the final multiplier (p. 149): the same
   // sum as the current 1.25 on the whole, shown as the book shows it.
   const omniShare = edition && omni && !industrial && special?.conversion === undefined ? FINAL_COST.omniFactor - 1 : undefined;
-  const baseConversion = special?.conversion !== undefined ? conversionCost(special.conversion, structuralTotal + equipmentTotal) : omniShare !== undefined ? conversionCost(omniShare, structuralTotal + equipmentTotal) : 0;
+  const baseConversion = special?.gear !== undefined ? special.gear : special?.conversion !== undefined ? conversionCost(special.conversion, structuralTotal + equipmentTotal) : omniShare !== undefined ? conversionCost(omniShare, structuralTotal + equipmentTotal) : 0;
   const gearShare = conversionGearShareOf(record.mounts, catalog);
   const gearCost = tonsKnown ? conversionGearCost(gearShare, structuralTotal + equipmentTotal) : 0;
   const conversion = baseConversion + gearCost;
   const conversionLines: CostLine[] = [];
-  if (special?.conversion !== undefined) {
+  if (special?.gear !== undefined) {
+    conversionLines.push({ label: "Conversion gear", cost: baseConversion, how: money(special.gear), cite: special.cite, checked: special.checked });
+  } else if (special?.conversion !== undefined) {
     conversionLines.push({ label: "Conversion equipment", cost: baseConversion, how: `${special.conversion} x ${money(structuralTotal + equipmentTotal)}`, cite: special.cite, checked: special.checked });
   } else if (pricing && omniShare !== undefined) {
     conversionLines.push({ label: "OmniMech conversion", cost: baseConversion, how: `${omniShare} x ${money(structuralTotal + equipmentTotal)}`, cite: { book: pricing.book, page: pricing.cost.tables.mech }, checked: "page" });

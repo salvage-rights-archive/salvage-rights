@@ -91,6 +91,11 @@ export const LIVE_FICTION: readonly LiveFictionSite[] = [
     ["Battletech: Revista Solaris CPP – Cofradía del Dragón", "Cofradía del Dragón (Madrid, Spain)", "Fan club tournament or magazine post", "https://cofradiadragon.com/?p=12"],
     ["Battletech: Revista Solaris CPP Nº 2 – Cofradía del Dragón", "Cofradía del Dragón (Madrid, Spain)", "Fan club tournament or magazine post", "https://cofradiadragon.com/?p=9"],
   ] },
+  { id: "tro42", title: "DropShipCommand Tech Readout", url: "http://www.tro42.com/", works: [
+    ["BattleTech Industries: who builds what, 3060 to 3065", "Gary G. (Crouton Command)", "Fan sourcebook (fiction setting)", "http://www.tro42.com/Industries/3060HTML/BTInd_3065_A.zip"],
+    ["Urban Legends Two: The Trojan LAM Affair", "Dave Wainio", "Fan fiction", "http://www.tro42.com/PUB/Urban_Legends_2.html"],
+    ["Urban Legends: Flight of the Quad LAM", "Dave Wainio", "Fan fiction", "http://www.tro42.com/PUB/urbie_legends.html"],
+  ] },
   { id: "flaming_devil_monkeys", title: "Flaming Devil Monkeys fan mercenary unit", url: "https://flaming-devil-monkeys.netlify.app/", works: [
     ["Flaming Devil Monkeys - Fiction", "Flaming Devil Monkeys", "Fan mercenary unit site", "https://flaming-devil-monkeys.netlify.app/fiction"],
     ["Flaming Devil Monkeys - Fiction: ATOUK", "Flaming Devil Monkeys", "Fan mercenary unit site", "https://flaming-devil-monkeys.netlify.app/fiction/3069/05/06/atouk"],

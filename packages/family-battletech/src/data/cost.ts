@@ -25,6 +25,7 @@ import { LUXURY_BAY_PRICE, NAVAL_GUN_CITE, OPTICAL_PROBE_CITE } from "./solaris7
 import type { Cite, Checked } from "./chassis";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_PRICES } from "./archaeology-sampson-figures";
 import { PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM, PLEIADES_PILOT_SUIT, PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1 } from "./pleiades-books";
+import { QUAD_LAM_CITE, QUAD_LAM_GEAR_COST } from "./quad-lam";
 
 const TM = "TechManual" as const;
 const IO = "Interstellar Operations: Alternate Eras" as const;
@@ -275,11 +276,13 @@ export const SUPERHEAVY_COST: Sourced & { musculaturePerTon: number; actuatorFac
 /** Primitive 'Mech musculature: 1,000 x the unit's tonnage (IO:AE printed p.181 and the cost table p.215, "Primitive 'Mech Musculature"). */
 export const PRIMITIVE_COST: Sourced & { musculaturePerTon: number } = { cite: { book: IO, page: 215 }, checked: "page", musculaturePerTon: 1_000 };
 
-export const CONFIGURATION_COST: Record<string, { structureFactor?: number; conversion?: number; cite: Cite; checked: Checked }> = {
+export const CONFIGURATION_COST: Record<string, { structureFactor?: number; conversion?: number; /** A fixed price in C-bills in place of a share. */ gear?: number; cite: Cite; checked: Checked }> = {
   tripod: { structureFactor: 1.2, cite: { book: IO, page: 183 }, checked: "page" },
   // The QuadVee: the conversion equipment costs half the structural, weapon and equipment cost, added before the final multiplier (IO:AE printed p.181, table p.215).
   quadvee: { conversion: 0.5, cite: { book: IO, page: 181 }, checked: "page" },
   lam: { conversion: 0.75, cite: { book: IO, page: 181 }, checked: "page" },
+  // The fan-made quad Land-Air 'Mech: the Brigade's price for its conversion gear (data/quad-lam.ts).
+  "quad-lam": { gear: QUAD_LAM_GEAR_COST, cite: QUAD_LAM_CITE, checked: "text" },
   "bimodal-lam": { conversion: 0.65, cite: { book: IO, page: 181 }, checked: "page" },
 };
 

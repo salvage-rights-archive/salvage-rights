@@ -45,6 +45,7 @@ import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBet
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
 import { mechOmni } from "./omni";
 import { EXTENDABLE_TURRET_CITE, EXTENDABLE_TURRET_IDS } from "../data/extendable-turret";
+import { QUAD_LAM, QUAD_LAM_CITE, QUAD_LAM_MIN_JETS, QUAD_LAM_NAME } from "../data/quad-lam";
 import { hasPowerPacks, installPack, powerPackFindings, withoutPowerPacks } from "./power-packs";
 import { mountedShields, missingActuators, shieldStats } from "./shields";
 import { equipmentItems, mascOf, movementPenalty, rowOf, stemOf, TSM_ROWS, tsmOf } from "./walk";
@@ -901,7 +902,8 @@ function configurationCheck({ record }: CheckInput): Finding[] {
  * is a slots finding. */
 function lamCheck({ record, catalog }: CheckInput): Finding[] {
   const lamIds = [...LAM.bombBays.ids, ...LAM.fuelTank.ids];
-  if (!own(LAM.conversionPercent, record.configuration)) {
+  const four = record.configuration === QUAD_LAM;
+  if (!own(LAM.conversionPercent, record.configuration) && !four) {
     // Bomb bays and extra fuel tanks are Land-Air 'Mech equipment alone (IO:AE p.108 and the Land-Air BattleMech Components table).
     return record.mounts
       .filter((m) => lamIds.includes(m.equipmentId ?? ""))
@@ -912,6 +914,9 @@ function lamCheck({ record, catalog }: CheckInput): Finding[] {
   const lam = rules?.lam;
   const cite = lam === undefined ? LAM.cite : { book: lam.borrowedFrom ?? rules?.book ?? LAM.cite.book, page: lam.page };
   const add = (message: string, where?: Finding["where"]) => out.push(finding("lam", "error", message, { where, cite }));
+  // The fan-made four-legged one needs fewer jets than the current book asks, and needs them in every edition (data/quad-lam.ts).
+  const jets = record.mounts.filter((m) => rowOf(catalog, record, m)?.kind === "jump-jet").length;
+  if (four && jets < QUAD_LAM_MIN_JETS) out.push(finding("lam", "error", `A ${QUAD_LAM_NAME} needs at least ${String(QUAD_LAM_MIN_JETS)} jump jets; this one has ${String(jets)}.`, { cite: QUAD_LAM_CITE }));
   // A book whose LAM adds only its own lines to the BattleMech construction rules: the weight cap, and none of IO:AE's restrictions.
   if (lam?.plain === true) {
     if (lam.maxTons !== undefined && isPositive(record.tons) && record.tons > lam.maxTons) add(`A Land-Air 'Mech weighs at most ${tons(lam.maxTons)}; this one is ${tons(record.tons)}.`, { field: "tons" });
@@ -938,8 +943,7 @@ function lamCheck({ record, catalog }: CheckInput): Finding[] {
   for (const arm of ["LA", "RA"] as const) {
     if (armsOf(record)?.[arm]?.lowerArm === false) add(`A Land-Air 'Mech must have both lower arm actuators; the ${locationName(arm)} has none.`, { location: arm });
   }
-  const jets = record.mounts.filter((m) => rowOf(catalog, record, m)?.kind === "jump-jet").length;
-  if (jets < LAM.minJumpMP) add(`A Land-Air 'Mech needs at least ${LAM.minJumpMP} jump jets; this one has ${jets}.`);
+  if (!four && jets < LAM.minJumpMP) add(`A Land-Air 'Mech needs at least ${LAM.minJumpMP} jump jets; this one has ${jets}.`);
   // Bomb bays: at most 20, each in a left or right torso (p.108).
   const bayMounts = record.mounts.filter((m) => LAM.bombBays.ids.includes(m.equipmentId ?? ""));
   if (bayMounts.length > LAM.bombBays.max) add(`A Land-Air 'Mech has at most ${String(LAM.bombBays.max)} bomb bays; this one has ${String(bayMounts.length)}.`);
