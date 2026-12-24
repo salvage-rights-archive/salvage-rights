@@ -47,6 +47,7 @@ export interface Solaris7Served {
 /** Checked on 2026-12-22 against Mordel's whole list (57,655 units). The owner's rule: what Mordel holds, Mordel serves. */
 const FOUND_THERE: readonly Solaris7Served[] = [
   { row: ["solaris7-10038", "Axman", "AXM-2N", 65, "Crumb", ["new-1930"], 1], ref: { unitType: "bm", id: 363, name: "Axman AXM-2N", designer: "Catalyst Game Labs" }, by: "layout" },
+  { row: ["solaris7-10013", "BlackFoot", "GZT-BLF-91", 95, "Fang", ["new-1591"], 1], ref: { unitType: "bm", id: 2222, name: "Blackfoot GZT-BLF-91", designer: "Fang" }, by: "layout" },
   { row: ["solaris7-9731", "Fiery Rose", "GZT-FRR-3D", 25, "Fang", ["new-1591"], 1], ref: { unitType: "bm", id: 2185, name: "Fiery Rose GZT-FRR-3D", designer: "Fang" }, by: "layout" },
   { row: ["solaris7-2416", "Night Hawk", "NTK-2Q", 35, "Dark Vampire", [], 1], ref: { unitType: "bm", id: 505, name: "Night Hawk NTK-2Q", designer: "Catalyst Game Labs" }, by: "layout" },
   { row: ["solaris7-bay-francisca", "Francisca", "FRC-5A", 35, "Snowjeepney", [], 1], ref: { unitType: "bm", id: 5308, name: "Francisca FRC-5A", designer: "Snowjeepney" }, by: "layout" },

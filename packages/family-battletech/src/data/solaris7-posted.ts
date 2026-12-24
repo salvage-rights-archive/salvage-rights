@@ -149,7 +149,6 @@ export const SOLARIS7_POSTED: readonly Solaris7PostedRow[] = [
   [["solaris7-3333","Bison","D",100,"Ek chuah",["new-1087"],1],"bm",102324],
   [["solaris7-17945","Black Hawk","Little Mac",50,"Apo",[],1],"bm",102179],
   [["solaris7-eo-bkw-eo","Black Watch","BKW-EO",85,"Cain",[],1],"bm",102699],
-  [["solaris7-10013","BlackFoot","GZT-BLF-91",95,"Fang",["new-1591"],1],"bm",102181],
   [["solaris7-file-blackguard-3236","Blackguard","BG7-A",50,"",["new-1100"],1],"bm",102183],
   [["solaris7-7421","Blackjack","BJ-2DB",45,"Verian",[],1],"bm",102185],
   [["solaris7-7423","Blackjack","BJ-ARDC",45,"Verian",[],1],"bm",102187],
