@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
+    kind: "patched",
+    title: "Old OmniMech pages bring in every layout",
+    text: "Save an old web page of an OmniMech and import it: the base and each of its layouts now come in together, whether they are called Prime and Alpha or War and Famine. This works for pages made with Heavy Metal Pro and for sheets typed in the same style. The import also finds the arm actuators, the MASC and the triple-strength myomer that such pages only hint at, and tells you what it had to choose.",
+  },
+  {
+    date: "2026-12-24",
     kind: "added",
     title: "A Crab from Canopus, the 122nd Militia, and secrets on Outreach",
     text: "More finds from sites that are still online. The BattleTech Pride Anthology's Crab CRB-57 Canopus Special, with twin plasma cannons and a Void Signature System, and the ComStar blog's 122nd Militia, a tracked platoon in ballistic plate, are now under Fan units, with the blog's SD-KFZ 12 Schützenpanzerwagen, a 50-ton troop carrier in three versions. Under Fan scenarios, CBT Italia's MiniMod sends four forces into Harlech, each with orders the others do not know, and the ComStar blog's War of 3039 has six missions for two teams. Under Fan fiction are links to the six books of the Kapteyn Universe, where the Fourth Succession War went another way.",

@@ -67,7 +67,7 @@ function linesOf(text: string): string[] {
     .replace(/&#0*39;|&[lr]squo;/g, "'")
     .replace(/&amp;/g, "&")
     .replace(/\u2019/g, "'")
-    .replace(/\u00b3/g, "3")
+    .replace(/\u00b3|&sup3;|&#0*179;/g, "3")
     .split(/\r\n?|\n/)
     .map((line) => line.replace(/[|\t]/g, " ").replace(new RegExp(String.raw`\)(?=${LOC}\b)`), ") ").replace(/\s+/g, " ").trim());
   const out: string[] = [];
@@ -91,35 +91,120 @@ function starts(lines: string[]): number[] {
     return block.some((one) => ARMOR.test(one)) && block.some((one) => WEAPONS.test(one)) && block.some((one) => /^Walking/i.test(one)) ? [i] : [];
   });
 }
-const LAYOUT = /^(Fixed|Base|Primary|Prime|Alternate) Config(?:uration)?\b[ :]*(\w{0,12})$/i;
+/** A line of a table's column titles. */
+const HEADING = /^(?:(?:type|name|item|loc(?:ation)?\.?|heat|ammo|shots|dam(?:age)?\.?|min|[smle]|short|med(?:ium)?|long|crit(?:ical)?s?\.?|slots|mass|tonnage|tons?|weight)[ :]*)+$/i;
+const FIXED_PARTS = /^Fixed (?:Equipment )?.*Spaces? Remaining/i;
+const LAYOUT = /^(?:(Fixed|Base|Primary|Prime|Alternate|Alpha|Bravo|Charlie|Delta|Echo|Foxtrot|Golf|Hotel|(?!Weapons?\b|Standard\b|Omni|Pod\b|'?Mech\b|Tech)[a-z]{3,12}) )?Config(?:uration)?\b[ :]*(\w{0,12})$/i;
+/** "Fixed Equipment Spaces Remaining": what the base has where, one line for each part, as the readouts print it. Its jump jets and heat sinks as lines the table's reader knows. */
+function fixedParts(body: string[]): string[] {
+  const from = body.findIndex((line) => FIXED_PARTS.test(line));
+  if (from < 0) return [];
+  const found: Record<"Jump Jet" | "Heat Sink", string[]> = { "Jump Jet": [], "Heat Sink": [] };
+  let at = "";
+  for (const raw of body.slice(from + 1)) {
+    if (LAYOUT.test(raw) || WEAPONS.test(raw) || END.test(raw)) break;
+    const line = shortened(raw).replace(/^Head\b/i, "HD");
+    at = new RegExp(`^(${LOC})\\b`).exec(line)?.[1] ?? at;
+    const part = /(?:^|\s)(\d+)? ?(?:Double |Single )?(Jump Jet|Heat Sink)s?\b/i.exec(line.replace(new RegExp(`^${LOC}\\b`), ""));
+    if (part && at !== "") found[/jump/i.test(part[2] ?? "") ? "Jump Jet" : "Heat Sink"].push(`${part[1] ?? "1"} ${at}`);
+  }
+  return Object.entries(found).flatMap(([what, places]) => (places.length > 0 ? [`(${what} Loc: ${places.join(", ")})`] : []));
+}
+/** How many actuators each arm of the base has, by the free slots that table gives it. Nothing for an arm with other gear of the base in it, whose slots we cannot tell apart. */
+function fixedArms(body: string[]): Partial<Record<BuilderLocation, number>> {
+  const from = body.findIndex((line) => FIXED_PARTS.test(line));
+  const after = from < 0 ? [] : body.slice(from + 1);
+  const end = after.findIndex((line) => LAYOUT.test(line) || WEAPONS.test(line) || END.test(line));
+  const lines = (end < 0 ? after : after.slice(0, end)).map(shortened);
+  // Seven lines of a Clan base's endo steel are its seven slots; fewer lines do not say how many slots each has.
+  const single = lines.filter((line) => /endo/i.test(line)).length === 7;
+  return Object.fromEntries(
+    (["LA", "RA"] as const).flatMap((loc) => {
+      const m = new RegExp(String.raw`^${loc}( Endo[- ]?Steel)? (\d+)$`, "i").exec(lines.find((line) => line.startsWith(`${loc} `)) ?? "");
+      const count = m && (!m[1] || single) ? 12 - Number(m[2]) - (m[1] ? 1 : 0) : 0;
+      return count >= 2 && count <= 4 ? [[loc, count]] : [];
+    }),
+  );
+}
+/**
+ * A layout's rows as Heavy Metal Pro's web pages have them, one row for each thing in a place. Its heat sinks and jump jets stand in lines of their own, with the base's
+ * among them; those are the base's, and what is over is the layout's.
+ */
+function podRows(block: string[], base: string[]): string[] {
+  const placed = (lines: string[], what: RegExp): [BuilderLocation, number][] => lines.flatMap((line) => (what.test(line) ? spots(line) : []));
+  const own = (what: RegExp, row: string): string[] => {
+    const left = placed(base, what);
+    return placed(block, what).flatMap(([loc, count]) => {
+      const mine = left.filter(([at]) => at === loc).reduce((sum, [, n]) => sum + n, 0);
+      return Array<string>(Math.max(0, count - mine)).fill(row.replace("@", loc === "HD" ? "HD" : loc));
+    });
+  };
+  const from = block.findIndex((line) => WEAPONS.test(line));
+  const all = block.slice(from + 1);
+  const end = all.findIndex((line) => END.test(line));
+  const rows: string[] = [];
+  let last = "";
+  for (const line of end < 0 ? all : all.slice(0, end)) {
+    const short = shortened(line);
+    const cased = new RegExp(String.raw`^CASE Equipment:? (${LOC}(?:[/, ]+${LOC})*)`).exec(short);
+    if (/^\(Ammo Loc/i.test(short)) for (const [loc, tons] of spots(short)) rows.push(`Ammo (${last}) ${loc} ${String(tons)} ${String(tons)}`);
+    else if (cased) rows.push(...(cased[1] ?? "").split(/[/, ]+/).map((loc) => `CASE ${loc} 1 0.5`));
+    else if (!HEADING.test(short) && !/^\((?:Jump Jet|Heat Sink) Loc/i.test(short) && (!JETS.test(short) || ROW.test(short))) {
+      last = ROW.exec(short)?.[2] ?? last;
+      rows.push(line);
+    }
+  }
+  const jet = block.some((line) => /improved jump jet/i.test(line)) ? "Improved Jump Jet" : "Jump Jet";
+  return [...rows, ...own(/^\(Heat Sink Loc/i, "Heat Sink @ 1 1"), ...own(/^\(Jump Jet Loc/i, `${jet} @ 1 1`)];
+}
 interface Layouts {
   /** The lines before the first weapons table. */
   head: string[];
   /** The rows every layout has, and each layout's own. */
   fixed: string[];
+  /** How many actuators each arm has, where the sheet's free slots say it. */
+  arms: Partial<Record<BuilderLocation, number>>;
   of: { name: string; rows: string[] }[];
 }
 /** An OmniMech's sheet with a weapons table for the base and one for each layout, as The Drawing Board and BattleMech Designer wrote their pages. Undefined for any other. */
 function layoutsOf(lines: string[], start: number): Layouts | undefined {
   const next = starts(lines)[1];
   const body = lines.slice(start, next);
+  const headed = body.some((line, i) => LAYOUT.test(line) && WEAPONS.test(body[i + 1] ?? ""));
   const titles = body.flatMap((line, i) => {
     const m = LAYOUT.exec(line);
     // Each title has a weapons table of its own under it; the readouts' one table with titles between its rows is another matter.
-    return m && body.slice(i + 1, i + 4).some((one) => WEAPONS.test(one)) ? [{ i, fixed: /^(?:fixed|base)/i.test(m[1] ?? ""), name: /^prim/i.test(m[1] ?? "") ? "Prime" : (m[2] ?? "") }] : [];
+    if (!m) return [];
+    const under = body.slice(i + 1, i + 9);
+    const other = under.findIndex((one) => LAYOUT.test(one));
+    const table = (other < 0 ? under : under.slice(0, other)).findIndex((one) => WEAPONS.test(one));
+    // Heavy Metal Pro has the layout's heat sinks between the title and the table.
+    const known = table >= 0 && (table < 3 || under.slice(0, table).some((one) => /^Heat Sinks:/i.test(one)));
+    if (!known && !(headed && table < 0 && ROW.test(shortened(body[i + 1] ?? "")))) return [];
+    const word = m[1] ?? "";
+    return [{ i, fixed: /^(?:fixed|base)/i.test(word), name: /^prim/i.test(word) ? "Prime" : /^(?:alternate|fixed|base|)$/i.test(word) ? (m[2] ?? "") : word }];
   });
   if (!titles.some((title) => !title.fixed)) return undefined;
   const table = body.findIndex((line) => WEAPONS.test(line));
   const tables = titles.map((title, n) => {
-    const from = title.i + 1 + body.slice(title.i + 1).findIndex((line) => WEAPONS.test(line));
+    const under = body.slice(title.i + 1, titles[n + 1]?.i).findIndex((line) => WEAPONS.test(line));
+    const from = under < 0 ? title.i : title.i + 1 + under;
+    const part = body.slice(title.i + 1, titles[n + 1]?.i);
+    if (part.slice(0, from - title.i).some((line) => /^Heat Sinks:/i.test(line))) return { ...title, rows: podRows(part, body.slice(0, titles[0]?.i)) };
     const rows = body.slice(from + 1, titles[n + 1]?.i);
     const end = rows.findIndex((line) => END.test(line));
     return { ...title, rows: end < 0 ? rows : rows.slice(0, end) };
   });
   const first = titles[0]?.i ?? 0;
+  // The free slots of each location, "Right Arm 10", are not its armor.
+  const spaces = body.findIndex((line) => FIXED_PARTS.test(line));
+  // A base with a table of its own has its totals under it.
+  const own = table < first ? body.slice(table + 1, first) : [];
+  const total = own.findIndex((line) => END.test(line));
   return {
-    head: [...lines.slice(0, start), ...body.slice(0, Math.min(first, table)), body[table] ?? ""],
-    fixed: [...(table < first ? body.slice(table + 1, first) : []), ...tables.filter((one) => one.fixed).flatMap((one) => one.rows)],
+    head: [...lines.slice(0, start), ...body.slice(0, Math.min(first, table, spaces < 0 ? first : spaces)), body[table] ?? ""],
+    fixed: [...fixedParts(body.slice(0, first)), ...(total < 0 ? own : own.slice(0, total)), ...tables.filter((one) => one.fixed).flatMap((one) => one.rows)],
+    arms: fixedArms(body.slice(0, first)),
     of: tables.filter((one) => !one.fixed).map(({ name, rows }) => ({ name, rows })),
   };
 }
@@ -137,7 +222,10 @@ const SPELLINGS: [RegExp, string][] = [
   [/^[*\u00a7/]+|[ *]+$/g, ""],
   [/^Guass\b/, "Gauss"],
   [/^Laser \((\w+)\)$/, "$1 Laser"],
-  [/\bLas$/, "Laser"],
+  [/\bLas\.?$/i, "Laser"],
+  [/^(ER )?([SML])\.? ?Pulse$/, "$1$2. Pulse Laser"],
+  [/^C\(3\)/, "C3"],
+  [/^Ultra[ -]?(\d+)$/, "Ultra AC/$1"],
   [/^Targ(?:\.|et)? Comp(?:\.|uter)?$/, "Targeting Computer"],
   [/^(?:Lt|Light)\. ?/, "Light "],
   [/^(?:Hvy|Heavy)\. ?/, "Heavy "],
@@ -215,8 +303,8 @@ export function loadOf(raw: string): { feeds: string; shots?: number; half?: tru
   const half = /\b1\/2[ -]ton\b/i.test(name);
   const kind = / - (.+?) ammo$/i.exec(name)?.[1];
   const shots = half ? null : /\(?(?<![/\w-])(\d+)(?: (?:rounds|shots|rnds))?\)?$/i.exec(name) ?? /\((\d+)\)/.exec(name);
-  const sized = shots && !/(?:LRM|SRM|MRM|ATM|MML|Streak|AC|LB|Gauss|Thunderbolt|Ultra|Rotary)[ -]?\d+$/i.test(name) ? shots : undefined;
-  const feeds = (sized ? name.replace(sized[0], "") : name)
+  const sized = shots && !/(?:LRM|SRM|MRM|ATM|MML|Streak|AC|LB|Gauss|Thunderbolt|Ultra|Rotary)[ -]?\d+\)?$/i.test(name) ? shots : undefined;
+  const feeds = (sized ? name.replace(sized[0], "") : half ? name.replace(/ ?\(\d+\)$/, "") : name)
     .replace(/ - .+$/, "")
     .replace(/^@|\bammo(?:nition)?\b|\brounds\b|\b1\/2[ -]ton\b/gi, " ")
     .replace(/[():]/g, " ")
@@ -272,9 +360,8 @@ const ROW = new RegExp(String.raw`^(?:(\d+)x? )?(.+?) (${LOC})( ?\((?:R|Rear)\)|
 function tableOf(block: string[]): Table {
   const table: Table = { rows: [], jets: [], sinks: [], structure: [], armor: [], odd: [] };
   const from = block.findIndex((line) => WEAPONS.test(line));
-  const heading = /^(?:(?:type|name|item|loc(?:ation)?\.?|heat|ammo|shots|dam(?:age)?\.?|min|[smle]|short|med(?:ium)?|long|crit(?:ical)?s?\.?|slots|mass|tonnage|tons?|weight)[ :]*)+$/i;
   let body = from + 1;
-  while (body < block.length && heading.test(block[body] ?? "")) body += 1;
+  while (body < block.length && (HEADING.test(block[body] ?? "") || WEAPONS.test(block[body] ?? "") || RULE.test(block[body] ?? ""))) body += 1;
   const columns = [...`${(block[from] ?? "").replace(WEAPONS, "")} ${block.slice(from + 1, body).join(" ")}`.matchAll(/heat|ammo|shots|dam|min|\b[smle]\b|crit|slots|mass|ton|weight/gi)].map((m) => m[0].toLowerCase());
   const critAt = columns.findIndex((column) => column === "crit" || column === "slots");
   const weighed = columns.some((column) => /mass|ton|weight/.test(column));
@@ -314,7 +401,9 @@ function tableOf(block: string[]): Table {
       for (const loc of (cased[2] ?? "").split(/[/, ]+/)) table.rows.push({ name: cased[1] ? "CASE II" : "CASE", at: loc, count: 1, crits: 1, mass: 0.5 });
       continue;
     }
-    const row = ROW.exec(line);
+    // A pod's row may start with its count: "[Pod] 2 ER Medium Lasers".
+    const pod = /^\[Pod\] ?/i.exec(line)?.[0] ?? "";
+    const row = ROW.exec(line.slice(pod.length));
     if (row) {
       const tail = (row[6] ?? "").trim().split(" ").map(amount);
       const locs = [row[3] ?? "", ...(row[5] ?? "").split(/[/,&+ ]+/).filter(Boolean)].map((loc) => PLACES[loc] ?? QUAD_LEGS[loc] ?? loc);
@@ -323,9 +412,10 @@ function tableOf(block: string[]): Table {
       const rear = Boolean(row[4]) || /\((?:R|Rear)\)/i.test(row[2] ?? "");
       // Counted from the last column, as an item without heat or shots often leaves those out.
       const crits = tail.length === 1 ? 1 : (tail[Math.max(0, tail.length - (critAt >= 0 && weighed ? columns.length - critAt : 2))] ?? 1);
-      last = { name: (row[2] ?? "").replace(/ ?\((?:R|Rear)\)/i, "").replace(/:$/, "").trim(), at: `${locs.length === 2 ? [...locs].sort((a, b) => Number(/A$|CT/.test(a)) - Number(/A$|CT/.test(b))).join("") : (locs[0] ?? "")}${rear ? "R" : ""}`, count: one ? 1 : Number(row[1] ?? 1), crits, mass: tail.at(-1) ?? 0, ...((row[3] ?? "") in QUAD_LEGS ? { legs: true } : {}) };
+      last = { name: pod + (row[2] ?? "").replace(/ ?\((?:R|Rear)\)/i, "").replace(/:$/, "").trim(), at: `${locs.length === 2 ? [...locs].sort((a, b) => Number(/A$|CT/.test(a)) - Number(/A$|CT/.test(b))).join("") : (locs[0] ?? "")}${rear ? "R" : ""}`, count: one ? 1 : Number(row[1] ?? 1), crits, mass: tail.at(-1) ?? 0, ...((row[3] ?? "") in QUAD_LEGS ? { legs: true } : {}) };
       table.rows.push(last);
-    } else if (!/^\W*$|^\(/.test(line) && !heading.test(line)) table.odd.push(raw);
+    } else if (/^(?:TSM|(?:3x|Triple)[- ]?(?:Strength )?Myomers?)(?: [\d.]+)*$/i.test(line)) table.rows.push({ name: "Triple-Strength Myomer", at: "", count: 1, crits: 6, mass: 0 });
+    else if (!/^\W*$|^\(/.test(line) && !HEADING.test(line)) table.odd.push(raw);
   }
   return table;
 }
@@ -358,7 +448,7 @@ function armorOf(block: string[]): Pick<BuilderMech, "points" | "rear"> & { foun
     const cells = (named[2] ?? "").replace(/[()]/g, " ").trim().split(/\s+/);
     // The internal structure stands first, but not on a line of its own rear armor.
     const own = isRear || cells.length < 2 ? cells.at(-1) : cells.slice(1).join("/");
-    if (!isRear && cells.length >= 2) inside[/cent/.test(label) ? "CT" : /torso/.test(label) ? "side" : /arm/.test(label) ? "arm" : /leg/.test(label) ? "leg" : "arm"] ??= Number.parseInt(cells[0] ?? "", 10);
+    if (!isRear && cells.length >= 2 && !/head/.test(label)) inside[/cent/.test(label) ? "CT" : /torso/.test(label) ? "side" : /arm/.test(label) ? "arm" : "leg"] ??= Number.parseInt(cells[0] ?? "", 10);
     const [a = 0, b] = (own ?? "").split(/[/,+]/).filter(Boolean).map(Number);
     const both = /\b(?:r|rt\.?|right)\s*[/&]\s*(?:l|lt\.?|left)\b/.test(label) ? "right first" : /\b(?:l|lt\.?|left)\s*[/&]\s*(?:r|rt\.?|right)\b|\b(?:side torso|arms|legs|torsos)\b/.test(label) ? "left first" : undefined;
     const left = both === "right first" ? (b ?? a) : a;
@@ -507,7 +597,7 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
   const byStructure = tonsOf(armorTable.inside);
   const tons = stated || byStructure || 0;
   const walk = amount(/\d+/.exec(stat(/^Walking(?: MP)?(?:'?s)?\s*:?/i))?.[0]);
-  const named = (near(/^(?:Type\/Model|Type|Model|Class|Name|'?Mech Name)\s*:\s*(.+)$/i)?.[1] ?? near(new RegExp(`^(?!\\d+ |[^:]*:|.*(?:LRM|SRM|MRM|ATM|LB|AC)[- /]\\d)((?:${CODE} \\S.{0,40}|\\S.{0,40} ${CODE}))(?: +\\d{2,3} ?[Tt]ons?)?$`))?.[1] ?? "")
+  const named = (near(/^(?:Type\/Model|Type|Model|Class|Name|'?Mech Name)\s*:\s*(.+)$/i)?.[1] ?? near(new RegExp(`^(?!\\d+ |[^:]*:|.*(?<![A-Z])(?:E?LRM|S?SRM|MRM|ATM|LB|[URL]?AC)[- /]\\d)((?:${CODE} \\S.{0,40}|\\S.{0,40} ${CODE}))(?: +\\d{2,3} ?[Tt]ons?)?$`))?.[1] ?? "")
     .replace(/ Mass$/, "")
     .replace(/ +\d{2,3} ?tons?$/i, "")
     .trim();
@@ -519,7 +609,7 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
   const unitTech: Tech = mainTech === "clan" ? "clan" : "inner-sphere";
   const year = /\b([23]\d{3})\b/.exec(techLine)?.[1];
   const config = `${near(/^Config(?:uration)?\s*:?\s*(.+)$/i)?.[1] ?? ""} ${techLine}`;
-  const quad = /\bquad/i.test(config) || block.some((line) => /front legs?\b/i.test(line)) || table.rows.some((one) => one.legs);
+  const quad = /\bquad/i.test(config) || block.some((line) => /front legs?\b/i.test(line)) || table.rows.some((one) => one.legs) || (byStructure !== undefined && armorTable.inside.arm !== undefined && armorTable.inside.arm === armorTable.inside.leg);
 
   const engineLine = stat(/^Engine\s*:?/i);
   const engineNumbers = [...engineLine.matchAll(/(?<![\d.])\d{2,3}(?![\d.])/g)].map((m) => Number(m[0]));
@@ -536,7 +626,10 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
   const podsOf = (pattern: RegExp): number => (layout ? table.rows.filter((one) => /^\[Pod\]/i.test(one.name) && pattern.test(one.name)).reduce((sum, one) => sum + one.count, 0) : 0);
   const heatSinks = ownSinks + podsOf(SINKS);
   const structureLine = stat(STATS);
-  const endo = /endo|\bES\b/i.test(structureLine) || table.structure.length > 0 || table.rows.some((row) => /^endo/i.test(row.name));
+  // A weight half of what the standard structure has, 2.75 of 55 tons, is endo steel, named or not.
+  const structureWeight = amount(/(?:^|\s)(\d*\.?\d+)$/.exec(structureLine)?.[1]);
+  const light = tons > 0 && structureWeight > 0 && Math.abs(structureWeight - tons / 20) < 0.5 && structureWeight < tons * 0.08 && !/standard|composite|\bpts\b/i.test(structureLine);
+  const endo = light || /endo|\bES\b/i.test(structureLine) || table.structure.length > 0 || table.rows.some((row) => /^endo/i.test(row.name));
   const ferro = armor ?? (table.rows.some((row) => /^ferro/i.test(row.name)) ? ARMORS.find(([, name]) => name === "Ferro-Fibrous") : table.armorName ? ARMORS.find(([pattern]) => pattern.test(table.armorName ?? "")) : undefined);
   const tsm = table.rows.some((row) => sheetNames(row.name).includes("Triple-Strength Myomer")) || /triple[- ]strength|\bTSM\b/i.test(stats.join(" "));
 
@@ -588,7 +681,7 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
     }
     one.item = row(sheetNames(bare(one.name)), one.tech);
     // "Medium Laser 2": the count stands behind the name.
-    const counted = one.item ? null : /^(.*[A-Za-z]) \(?x?(\d)\)?$/.exec(bare(one.name));
+    const counted = /^(.*\S) ?\(x?(\d)\)$/.exec(bare(one.name)) ?? (one.item ? null : /^(.*[A-Za-z.]) x?(\d)$/.exec(bare(one.name)));
     const many = counted ? row(sheetNames(counted[1] ?? ""), one.tech) : undefined;
     if (many) {
       one.item = many;
@@ -628,8 +721,9 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
       const needed = items.reduce((sum, one) => (one.at.startsWith(loc) ? sum + (one.load ? Math.max(1, one.crits) : one.count * sizeOf(one, one.tech)) : sum), 0);
       // On an OmniMech these weapons take the lower arm and the hand off (TechManual p.57).
       const heavy = mech.omni && items.some((one) => one.at.startsWith(loc) && !one.load && one.item !== undefined && ARM_HEAVY.test(one.item.id));
-      const lower = heavy ? false : listed ? /\+LA/.test(listed) : needed <= 9 && !without.includes("lower arm");
-      const hand = heavy ? false : listed ? /\+H/.test(listed) : needed <= 8 && !without.includes("hand");
+      const arm = layouts?.arms[loc];
+      const lower = heavy ? false : listed ? /\+LA/.test(listed) : arm ? arm >= 3 : needed <= 9 && !without.includes("lower arm");
+      const hand = heavy ? false : listed ? /\+H/.test(listed) : arm ? arm >= 4 : needed <= 8 && !without.includes("hand");
       for (const part of ["Shoulder", "Upper Arm Actuator", ...(lower ? ["Lower Arm Actuator"] : []), ...(hand ? ["Hand Actuator"] : [])]) put(loc, fixed(part));
     }
   }
@@ -662,6 +756,8 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
     const times = one.load ? Math.max(1, Math.round(one.crits > 0 ? one.crits : one.mass)) : one.count;
     for (let i = 0; i < times; i += 1) place(name, splitOf(one.at, length, name), cell, length);
   };
+  // What is split over two locations goes last: it takes what the others leave.
+  items.sort((a, b) => Number(/^[LR]T(?:LA|RA|CT)/.test(a.at)) - Number(/^[LR]T(?:LA|RA|CT)/.test(b.at)));
   for (const one of items) if (!isPod(one)) placeItem(one);
   // What the statistics name with slots and weight but no place.
   for (const line of [...stats, ...block.slice(weapons + 1)]) {
@@ -672,6 +768,15 @@ function packedSheet(text: string, catalog: Catalog, which: number | "base" | un
     const loc = (["RT", "LT", "CT", "RA", "LA"] as const).find((at) => room(at) >= length && (at !== "CT" || length <= 2));
     if (loc) place(found.name, loc, { kind: "item", name: found.name, tech: unitTech }, length);
     tell(mech, loc ? `The sheet does not say where the ${found.name} is, so we chose the ${loc === "CT" ? "center torso" : `${loc.startsWith("R") ? "right" : "left"} ${loc.endsWith("T") ? "torso" : "arm"}`}.` : `The sheet does not say where the ${found.name} is, and we found no room for it. Add it in the editor.`);
+  }
+
+  const boosted = /(\d+) ?\[(\d+)\]/.exec(stat(/^Walking(?: MP)?(?:'?s)?\s*:?/i));
+  const masc = row(["MASC"], unitTech);
+  if (boosted && walk > 0 && Number(boosted[2]) === walk * 2 && masc && !items.some((one) => /^(?:MASC|Supercharger)$/.test(one.item?.name ?? ""))) {
+    const length = counter.slotsOf(masc, unitTech);
+    const loc = (["CT", "RT", "LT"] as const).find((at) => room(at) >= length);
+    if (loc) place(masc.name, loc, { kind: "item", name: masc.name, tech: unitTech }, length);
+    tell(mech, `The sheet's walking speed doubles to ${boosted[2] ?? ""}, which takes MASC, but its table does not list it${loc ? `. We put it in the ${loc === "CT" ? "center" : loc === "RT" ? "right" : "left"} torso` : ", and we found no room for it"}.`);
   }
 
   // Jump jets and heat sinks: where the sheet has them, else where they usually go.

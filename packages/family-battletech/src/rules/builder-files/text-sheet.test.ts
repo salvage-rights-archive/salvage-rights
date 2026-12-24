@@ -6,7 +6,7 @@ import { weights } from "../mech";
 import { importOmniSet } from "../mordel";
 import { resolveConfiguration } from "../omni";
 import { builderKind, fromBuilderFile } from "./index";
-import { loadOf, sheetLayouts, sheetLines, sheetName, sheetNames, sheetsIn } from "./text-sheet";
+import { loadOf, readSheet, sheetLayouts, sheetLines, sheetName, sheetNames, sheetsIn } from "./text-sheet";
 
 const catalog = await loadCatalog();
 let id = 0;
@@ -345,5 +345,252 @@ Jump Jet(s) LT 1 0 0.5`;
     }
     // A sheet of one design has no layouts.
     expect(sheetLayouts(page.slice(0, page.indexOf("Primary")))).toEqual([]);
+  });
+
+  it("reads every layout of an OmniMech's web page from Heavy Metal Pro", () => {
+    const row = (...cells: (string | number)[]) => `<tr>${cells.map((cell) => `<td>${String(cell)}</td>`).join("\n")}</tr>`;
+    const titles = row("Weapons &amp; Equipment:", "Loc", "Heat", "Ammo", "Crits", "Mass");
+    const page = `<html><body><table>${[
+      row("<b>Type/Model:</b>", "Testbed TST-1O"),
+      row("<b>Tech:</b>", "Inner Sphere / 3060"),
+      row("<b>Config:</b>", "Biped OmniMech"),
+      row("<b>Mass:</b>", "50 tons"),
+      row("Equipment:", "", "Crits", "Mass"),
+      row("Internal Structure:", "83 pts Standard", 0, "5.00"),
+      row("Engine:", "200", 6, "8.50"),
+      row("Walking MP:", 4),
+      row("Running MP:", 6),
+      row("Jumping MP:", 0),
+      row("Heat Sinks:", "11 Double [22]", 9, "1.00"),
+      row("(Heat Sink Loc: 1 LA, 1 LT, 1 RT)"),
+      row("Gyro:", "", 4, "2.00"),
+      row("Cockpit, Life Support, Sensors:", "", 5, "3.00"),
+      row("Actuators:", "L: Sh+UA, R: Sh+UA", 12, ".00"),
+      row("Armor Factor:", "160 pts Standard", 0, "10.00"),
+      row("Head:", 3, 9),
+      row("Center Torso:", 16, 24),
+      row("Center Torso (Rear):", 7),
+      row("L/R Side Torso:", 12, "18/18"),
+      row("L/R Side Torso (Rear):", "6/6"),
+      row("L/R Arm:", 8, "16/16"),
+      row("L/R Leg:", 12, "20/20"),
+      titles,
+      row("<b>TOTALS:</b>", "", 0, "", 36, "29.50"),
+    ].join("\n")}</table><br><b>Primary Configuration</b><br><table>${[
+      row("Equipment:", "", "Crits", "Mass"),
+      row("Heat Sinks:", "13 Double [26]", 15, "3.00"),
+      row("(Heat Sink Loc: 2 LA, 1 RA, 1\nLT, 1 RT)"),
+      row("Actuators:", "L: Sh+UA, R: Sh+UA", 12, ".00"),
+      titles,
+      row("2 ER Medium Lasers", "RA", 10, "", 2, "2.00"),
+      row("1 LRM 10", "LT", 4, 24, 4, "7.00"),
+      row("(Ammo Loc: 1 LT, 1 RT)"),
+      row("1 Improved C&sup3; CPU", "RT", "", "", 2, "2.50"),
+      row("CASE Equipment:", "LT RT", "", "", 2, "1.00"),
+      row("<b>TOTALS:</b>", "", 14, "", 60, "44.00"),
+    ].join("\n")}</table><br><b>Configuration A</b><br><table>${[
+      row("Equipment:", "", "Crits", "Mass"),
+      row("Heat Sinks:", "11 Double [22]", 9, "1.00"),
+      row("(Heat Sink Loc: 1 LA, 1 LT, 1 RT)"),
+      titles,
+      row("1 PPC", "RA", 10, "", 3, "7.00"),
+      row("3 Standard Jump Jets:", "", 3, "1.50"),
+      row("(Jump Jet Loc: 1 CT, 1 LL, 1 RL)"),
+      row("<b>TOTALS:</b>", "", 10, "", 42, "38.00"),
+    ].join("\n")}</table></body></html>`;
+    expect(sheetLayouts(page)).toEqual(["Prime", "A"]);
+    const result = fromBuilderFile(new TextEncoder().encode(page), catalog, "total-warfare", "2026-01-01T00:00:00.000Z", () => "x");
+    if (!result?.ok || !result.omni) throw new Error("no OmniMech");
+    const { base, variants } = result.omni;
+    const loads = (record: typeof base) => record.mounts.map((mount) => `${mount.name} ${String(mount.location)}`).filter((name) => !name.startsWith("Endo Steel")).sort();
+    expect([base, ...variants].map((record) => record.name.model)).toEqual(["TST-1O", "TST-1O Prime", "TST-1O A"]);
+    // Three of the base's heat sinks stand in every layout's own line too; only what is over is the layout's.
+    expect(loads(base).filter((name) => /Heat Sink/.test(name))).toHaveLength(3);
+    expect(loads(variants[0] ?? base).filter((name) => /Heat Sink/.test(name))).toHaveLength(5);
+    expect(loads(variants[0] ?? base).filter((name) => !/Heat Sink/.test(name))).toEqual(["CASE LT", "CASE RT", "ER Medium Laser RA", "ER Medium Laser RA", "Improved C3 Computer RT", "LRM 10 Ammo LT", "LRM 10 Ammo RT", "LRM 10 LT"]);
+    expect(loads(variants[1] ?? base).filter((name) => !/Heat Sink/.test(name))).toEqual(["Jump Jet CT", "Jump Jet LL", "Jump Jet RL", "PPC RA"]);
+    const [own, prime, a] = [base, ...variants].map((record) => weights(record, catalog.factsOf).total ?? 0);
+    expect((prime ?? 0) - (own ?? 0)).toBe(14.5);
+    expect((a ?? 0) - (own ?? 0)).toBe(8.5);
+    expect(result.notes.join(" ")).not.toMatch(/could not read|do not know|left out/);
+  });
+
+  it("reads layouts named Alpha and Bravo under one table heading, and the base's fixed equipment", () => {
+    const page = `Testbed TST-2O
+Mass: 35 tons
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 2
+Engine: 210 XL 4.5
+Walking MP: 6
+Running MP: 9
+Jumping MP: 3
+Heat Sinks: 10(20) - Double
+Gyro: 3
+Cockpit: 3
+Armor Factor: 104 6.5
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 11 15
+Center Torso(rear) 4
+R/L Torso 8 10
+R/L Torso(rear) 4
+R/L Arm 6 10
+R/L Leg 8 14
+Fixed Equipment Spaces Remaining
+Head 1
+Center Torso Jump Jet 1
+Left Torso 3 XL Engine
+7 Endo Steel
+Double Heat Sink 0
+Right Torso 3 XL Engine
+7 Endo Steel 2
+Left Arm Double Heat Sink 7
+Right Arm 10
+Left Leg Jump Jet 1
+Right Leg Jump Jet 1
+Primary Configuration
+Weapons and Ammo Location Critical Tonnage
+Large Pulse Laser LA 2 7
+M. Las. RA 1 1
+Battle Value: 1008
+Alpha Configuration
+MRM 10 LA 2 3
+MRM 10 Ammo (24) H 1 1
+C(3) Slave CT 1 1
+Battle Value: 900
+Bravo Configuration
+Ultra-5 RA 5 9
+Ultra-5 Ammo (20) RA 1 1
+Battle Value: 950`;
+    expect(sheetLayouts(page)).toEqual(["Prime", "Alpha", "Bravo"]);
+    const result = fromBuilderFile(new TextEncoder().encode(page), catalog, "total-warfare", "2026-01-01T00:00:00.000Z", () => "x");
+    if (!result?.ok || !result.omni) throw new Error("no OmniMech");
+    const { base, variants } = result.omni;
+    const loads = (record: typeof base) => record.mounts.map((mount) => `${mount.name} ${String(mount.location)}`).filter((name) => !name.startsWith("Endo Steel")).sort();
+    // The free slots of each location are not its armor.
+    expect([base.armor.HD?.front, base.armor.RA?.front, base.armor.LA?.front]).toEqual([9, 10, 10]);
+    expect(loads(base)).toEqual(["Double Heat Sink LA", "Double Heat Sink LT", "Jump Jet CT", "Jump Jet LL", "Jump Jet RL"]);
+    const own = (record: typeof base) => loads(record).filter((name) => !loads(base).includes(name));
+    expect(variants.map(own)).toEqual([["Large Pulse Laser LA", "Medium Laser RA"], ["C3 Computer (Slave) CT", "MRM 10 Ammo HD", "MRM 10 LA"], ["Ultra AC/5 Ammo RA", "Ultra AC/5 RA"]]);
+  });
+
+  it("puts in the MASC that only the walking speed tells of, and counts lasers written together", () => {
+    const page = `TST-3 Testbed
+Mass: 20 tons
+Technology Base: Inner Sphere
+Internal Structure: 1.0
+Engine: 100 3
+Walking MP: 5[10]
+Running MP: 8
+Jumping MP: 0
+Heat Sinks: 10 10
+Gyro: 1
+Cockpit: 3
+Armor Factor: 48 3
+Head 3 8
+Center Torso 6 8
+Center Torso (rear) 2
+R/L Torso 5 5
+R/L Torso (rear) 2
+R/L Arm 3 4
+R/L Leg 4 4
+Weapons, Ammo, and Equipment:
+-----------------------------
+Weapons and Ammo Location Critical Tonnage
+---------------- -------- -------- -------
+M. Las(3) LT 3 3
+SRM-2 (2) RT 2 2
+S. Las RA 1 .5
+Battle Value: 300`;
+    const result = fromBuilderFile(new TextEncoder().encode(page), catalog, "total-warfare", "2026-01-01T00:00:00.000Z", () => "x");
+    if (!result?.ok || !("mounts" in result.record)) throw new Error("not a 'Mech");
+    const names = (result.record.mounts as { name: string }[]).map((mount) => mount.name).filter((name) => !/Sink|Endo Steel/.test(name)).sort();
+    expect(names).toEqual(["MASC", "Medium Laser", "Medium Laser", "Medium Laser", "SRM 2", "SRM 2", "Small Laser"]);
+    expect(result.notes.join(" ")).toContain("walking speed doubles to 10");
+    // Half of what a standard structure weighs.
+    expect("chassis" in result.record ? result.record.chassis.structure : "").toBe("endo-steel");
+    expect(result.notes.join(" ")).not.toMatch(/could not read|do not know/);
+  });
+
+  it("knows a four-legged 'Mech by its structure, half a ton of ammunition, and myomer without a place", () => {
+    const page = `LSRM-4X Testbed
+Mass: 80 tons
+Technology Base: - Inner Sphere - Level 2
+Internal Structure: 8
+Engine: 320 22.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: 10(20) - Double 0
+Gyro: 4
+Cockpit: 3
+Armor Factor: 240 15
+Head 3 9
+Center Torso 25 35
+Center Torso(rear) 8
+R/L Torso 17 26
+R/L Torso(rear) 8
+R/L Arm 17 30
+R/L Leg 17 30
+Weapons and Ammo Location Critical Tonnage
+Medium Laser CT 1 1
+Machine Gun RT 1 0.5
+Machine Gun Ammo (1/2 ton) (100) RT 1 0.5
+Triple Strength Myomer 6
+Battle Value: 1400`;
+    const result = fromBuilderFile(new TextEncoder().encode(page), catalog, "total-warfare", "2026-01-01T00:00:00.000Z", () => "x");
+    if (!result?.ok || !("mounts" in result.record)) throw new Error("not a 'Mech");
+    const record = result.record as { name: { chassis: string; model?: string }; configuration?: string; mounts: { name: string }[] };
+    // A code that ends in a launcher's letters is still a code.
+    expect(record.name).toMatchObject({ chassis: "Testbed", model: "LSRM-4X" });
+    expect(record.configuration).toBe("quad");
+    expect(record.mounts.map((mount) => mount.name)).toContain("Machine Gun Ammo (Half Ton)");
+    expect(record.mounts.some((mount) => /Triple-Strength Myomer/.test(mount.name))).toBe(true);
+    expect(result.notes.join(" ")).not.toMatch(/could not read|do not know/);
+  });
+
+  it("takes an OmniMech's arm actuators from its free slots, and layouts with names of their own", () => {
+    const page = `HRS-9 Testbed
+Mass: 100 tons
+Technology Base: - Clan - Level 2
+Internal Structure: 10
+Engine: 300 XL 9.5
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks: 12(24) - Double 2
+Gyro: 3
+Cockpit: 3
+Armor Factor: 307 19.5
+Head 3 9
+Center Torso 31 52
+Center Torso(rear) 10
+R/L Torso 21 32
+R/L Torso(rear) 10
+R/L Arm 17 34
+R/L Leg 21 42
+Fixed Equipment Spaces Remaining
+Head 1
+Center Torso 2
+Left Torso 2 XL Engine 10
+Right Torso 2 XL Engine 10
+Left Arm 10
+Right Arm 9
+Left Leg 2
+Right Leg 2
+Death Configuration
+Weapons and Ammo Location Critical Tonnage
+ER Medium Laser LA 1 1
+Battle Value: 1000
+Famine Configuration
+Weapons and Ammo Location Critical Tonnage
+ER Medium Laser RA 1 1
+Battle Value: 1000`;
+    expect(sheetLayouts(page)).toEqual(["Death", "Famine"]);
+    const mech = readSheet(page, catalog, 0);
+    const parts = (loc: "LA" | "RA") => mech.slots[loc].flatMap((cell) => (cell?.kind === "fixed" ? [cell.name] : []));
+    expect([parts("LA").length, parts("RA").length]).toEqual([2, 3]);
   });
 });
