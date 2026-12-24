@@ -6,9 +6,10 @@ import { SOLARIS7_FIGHTERS, SOLARIS7_OMNIS, SOLARIS7_PROTOS, SOLARIS7_SUITS, SOL
 import type { Solaris7UnitRow } from "../data/solaris7-units";
 import { DEFAULT_AERO_EDITION } from "../data/aero";
 import type { AeroRecord } from "./aero";
-import { fighterKind, fighterTally } from "./aero";
+import { fighterKind, fighterTally, locationsOf } from "./aero";
 import { aeroBattleValue } from "./aero-bv";
 import { checkAero } from "./aero-checks";
+import { sidesUnder } from "./aero-copy";
 import { convertAero } from "./as-convert-aero";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
@@ -48,7 +49,7 @@ describe("the Solaris7 armories' fighters and ships", () => {
       const { fighters, omnis } = await sheetsOf(row);
       const marks = (omni === undefined ? fighters?.[id] : omnis?.[omni]?.layouts[id])?.[0] ?? "";
       // The card is made as the Alpha Strike page makes it.
-      const conversion = convertAero({ ...record, editionId: DEFAULT_AERO_EDITION, rulesLevel: "fan-made" }, catalog);
+      const conversion = convertAero({ ...record, ...sidesUnder(record, DEFAULT_AERO_EDITION), editionId: DEFAULT_AERO_EDITION, rulesLevel: "fan-made" }, catalog);
       // Only the current edition has rules levels.
       expect([id, record.id, record.name.chassis, record.name.model, record.tons, record.rulesLevel]).toEqual([id, omni === undefined ? id : `${omni}:${id}`, chassis, model, tons, record.editionId === DEFAULT_AERO_EDITION ? "fan-made" : undefined]);
       expect([id, record.mounts.filter((mount) => mount.equipmentId === null || catalog.byId(mount.equipmentId) === undefined)]).toEqual([id, []]);
@@ -64,6 +65,19 @@ describe("the Solaris7 armories' fighters and ships", () => {
       expect(record.notes["notes"]).toMatch(/Source: https?:\/\//);
     }
   }, 120_000);
+
+  it("have their armor and weapons in the places their own book names, a spheroid DropShip's on its sides and not on wings", async () => {
+    const elsewhere = await Promise.all(
+      SOLARIS7_FIGHTERS.map(async ([id]) => {
+        const record = await open(id);
+        const { armor, arcs } = locationsOf(record);
+        // The hull holds what is no weapon; boats and pods have no arc.
+        const mounted = record.mounts.map((mount) => mount.arc).filter((arc) => arc !== "" && arc !== "FU" && arc !== "WG" && !arcs.includes(arc));
+        return { id, places: [...Object.keys(record.armor.points).filter((place) => !armor.includes(place)), ...new Set(mounted)] };
+      }),
+    );
+    expect(elsewhere.filter((one) => one.places.length > 0)).toEqual([]);
+  });
 
   it("come to the Battle Value their pages print", async () => {
     // 66, the Super Hornet II, carries a targeting computer.

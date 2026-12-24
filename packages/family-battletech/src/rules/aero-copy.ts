@@ -3,8 +3,8 @@
 // check says so); what cannot stay (the Omni structure, the year or level a book does not use) is said here. A copy is never a new design: the OFFICIAL mark does not follow it.
 import { AERO_EDITIONS, DEFAULT_AERO_EDITION, aeroTechBases, FIGHTER_FIGURES, SMALL_AEROSPACE_COCKPIT, aeroEditionName, aeroTypesFor, fighterArmorTypes, figureOf, kindFigureOf } from "../data/aero";
 import { AERO_WEAPON_EDITIONS, aeroWeaponOffered } from "../data/aero-weapons";
-import { fighterHeat, fighterKind } from "./aero";
-import type { AeroRecord } from "./aero";
+import { fighterHeat, fighterKind, locationsOf } from "./aero";
+import type { AeroMount, AeroRecord } from "./aero";
 import { fighterAllowed } from "./aero-omni";
 import { bsFromAero, bsLacksIn, bsLacksOut, bsOutOf } from "./battlespace-copy";
 import { BATTLESPACE } from "./battlespace-section";
@@ -63,6 +63,31 @@ export function aeroLacks(record: AeroRecord, target: string, catalog: Catalog):
   return lacks;
 }
 
+/** A side's names, which differ between the editions' books: a craft's wings in one are its sides in another, and a wing's aft weapons its aft side's. */
+const SIDES = [["LW", "LS", "FL", "AL"], ["RW", "RS", "FR", "AR"]] as const;
+
+/** A craft's armor and weapons under the target edition's own names of its sides; what the target names the same stays, and so does what it has no name for. */
+export function sidesUnder(record: AeroRecord, target: string): Pick<AeroRecord, "armor" | "mounts"> {
+  const { armor, arcs } = locationsOf({ ...record, editionId: target });
+  const armorPlace = (place: string): string => {
+    const [wing, side] = SIDES.find((names) => names[0] === place || names[1] === place) ?? [];
+    const other = place === wing ? side : wing;
+    return !armor.includes(place) && other !== undefined && armor.includes(other) ? other : place;
+  };
+  const moved = (mount: AeroMount): AeroMount => {
+    const names = SIDES.find((side) => (side as readonly string[]).includes(mount.arc));
+    if (!names || arcs.includes(mount.arc)) return mount;
+    const [wing, , fore, aft] = names;
+    if (mount.arc === wing && arcs.includes(fore)) {
+      const { aft: rear, ...rest } = mount;
+      return { ...rest, arc: rear === true ? aft : fore };
+    }
+    if ((mount.arc === fore || mount.arc === aft) && arcs.includes(wing)) return { ...mount, arc: wing, ...(mount.arc === aft ? { aft: true as const } : {}) };
+    return mount;
+  };
+  return { armor: { ...record.armor, points: Object.fromEntries(Object.entries(record.armor.points).map(([place, n]) => [armorPlace(place), n])) }, mounts: record.mounts.map(moved) };
+}
+
 /** The copy of a saved unit under another edition (the plain unit, or the configuration an editor shows): a new id and name, the OFFICIAL mark and the Omni link off, the rules level where the target has one. */
 export function copyAeroToEdition(record: AeroRecord, target: string, catalog: Catalog): AeroCopy {
   const lacks = aeroLacks(record, target, catalog);
@@ -80,7 +105,7 @@ export function copyAeroToEdition(record: AeroRecord, target: string, catalog: C
     if (record.bs.kind === "fighter" && record.bs.heatSinks !== undefined) copy.heatSinks = { type: "single", count: Math.max(0, record.bs.heatSinks - fighterHeat({ ...copy, heatSinks: { type: "single", count: 0 } }).free) };
     delete copy.bs;
     copy.armor = { type: "standard", tons: 0, points: {} };
-  }
+  } else if (record.bs === undefined) Object.assign(copy, sidesUnder(copy, target));
   unclaim(copy);
   // Rules levels belong to the current edition only (AeroRecord.rulesLevel): the other editions have none.
   if (target === DEFAULT_AERO_EDITION) copy.rulesLevel = copy.rulesLevel ?? "standard";

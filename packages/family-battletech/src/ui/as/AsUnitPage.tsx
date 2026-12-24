@@ -18,6 +18,7 @@ import { SAMPSON_FIGHTERS, SAMPSON_LARGE, sampsonFighterId, sampsonLargeId } fro
 import { DEFAULT_AERO_EDITION } from "../../data/aero";
 import { pleiadesAeroOf } from "../../rules/pleiades-aero";
 import { sampsonAeroOf } from "../../rules/sampson-aero";
+import { sidesUnder } from "../../rules/aero-copy";
 import { aeroConversionDraft, convertAero } from "../../rules/as-convert-aero";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleCardOf } from "../../rules/team-samples";
@@ -313,7 +314,7 @@ export default function AsUnitPage() {
             const built = await fanAeroOf(id, loadDigest);
             if (!live) return;
             // The book converts a fighter of the current rules.
-            const record = built === undefined ? undefined : { ...built, editionId: DEFAULT_AERO_EDITION, rulesLevel: "fan-made" as const };
+            const record = built === undefined ? undefined : { ...built, ...sidesUnder(built, DEFAULT_AERO_EDITION), editionId: DEFAULT_AERO_EDITION, rulesLevel: "fan-made" as const };
             if (record === undefined) setLoaded({ state: "missing" });
             else setLoaded({ state: "ready", storage, unit: aeroConversionDraft(record, convertAero(record, catalog), id, new Date().toISOString()), isNew: true, review: true });
           } else if (isFanVehicle(id)) {

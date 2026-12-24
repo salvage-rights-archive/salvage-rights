@@ -159,6 +159,44 @@ ${items}
 </vehicle>`) as Uint8Array<ArrayBuffer>;
 }
 
+const remlabHead = (root: string) => `<?xml version="1.0" encoding="iso-8859-1"?>
+<${root}>
+	<generator>
+		<program>REMLAB 2.9.12 BETA</program>
+		<url>http://remlab.sourceforge.net/</url>
+		<date>Mar 3, 2010</date>
+	</generator>`;
+const remlabItems = (items: [name: string, at: string][]) => `<armament>
+${items.map(([name, at], i) => `<item><id>${String(i)}</id><type>${name}</type><loc>${at}</loc><crits>1</crits></item>`).join("")}
+	</armament>
+	<history><overview>Made up for a test.</overview><capabilities></capabilities><deployment></deployment><varients></varients><battle></battle><warriors></warriors></history>`;
+
+/** A made-up fighter as RemLab's fighter template writes it; the class word of a fighter is misspelled there. */
+export function remlabFighter(o: { kind?: string; tech?: string; tons?: number; engine?: string; advanced?: string; sinks?: [string, number]; armor?: string; cargo?: number; aim?: string; bomb?: string; lifeboat?: string; passengers?: number; items?: [name: string, at: string][] } = {}): Uint8Array<ArrayBuffer> {
+  const tag = (name: string, value: string | number) => `<${name}>${String(value)}</${name}>`;
+  return new TextEncoder().encode(`${remlabHead("fighter")}
+	<chassis><type>Test Kestrel TK-1</type>${tag("technology", o.tech ?? "Inner Sphere")}<rules>2</rules><edition>5</edition><era>3060</era>${tag("class", o.kind ?? "AeroSpace Figher")}${tag("tonnage", o.tons ?? 50)}</chassis>
+	<engine>${tag("type", o.engine ?? "Fusion")}<thrust>6</thrust>${tag("advanced", o.advanced ?? "")}<fuel>5.0</fuel></engine>
+	<heatsinks>${tag("type", o.sinks?.[0] ?? "Single")}${tag("quantity", o.sinks?.[1] ?? 12)}</heatsinks>
+	<internal><si>6</si>${tag("targerting", o.aim ?? "Standard")}${tag("cargo", (o.cargo ?? 0).toFixed(1))}<crew>3</crew><gunners>1</gunners>${tag("passengers", o.passengers ?? 0)}${tag("lifeboat", o.lifeboat ?? "")}</internal>
+	<armor>${tag("type", o.armor ?? "Standard")}<no>40</no><lw>31</lw><rw>30</rw><af>20</af></armor>
+	<hardpoints>${tag("hp1", o.bomb ?? "")}<hp2></hp2></hardpoints>
+	${remlabItems(o.items ?? [["AC/5", "Nose"], ["Medium Laser", "Left"], ["Medium Laser", "Right"], ["Small Laser", "Aft"], ["Ammo (AC/5) 20", "Body"]])}
+</fighter>`) as Uint8Array<ArrayBuffer>;
+}
+
+/** A made-up ProtoMech as RemLab writes it: with ten heat sinks too many, and without its ammunition. */
+export function remlabProto(o: { sinks?: number; gunArmor?: number; items?: [name: string, at: string][] } = {}): Uint8Array<ArrayBuffer> {
+  return new TextEncoder().encode(`${remlabHead("protomech")}
+	<chassis><type>Test Proto TP-1</type><technology>Clan</technology><rules>2</rules><edition>5</edition><era>3060</era><class>ProtoMech</class><tonnage>5</tonnage></chassis>
+	<engine><type>Fusion</type><cruise>5</cruise><advanced>none</advanced></engine>
+	<jumpjets><type>Standard</type><quantity>4</quantity></jumpjets>
+	<heatsinks><quantity>${String(o.sinks ?? 12)}</quantity></heatsinks>
+	<armor><type>Standard</type><h>2</h><t>7</t><la>1</la><ra>2</ra><l>4</l><mg>${String(o.gunArmor ?? 0)}</mg></armor>
+	${remlabItems(o.items ?? [["ER Laser (Small)", "LA"], ["SRM 2", "T"]])}
+</protomech>`) as Uint8Array<ArrayBuffer>;
+}
+
 export interface HmpOptions {
   /** A file of the first Heavy Metal, which has a shorter header and other numbers for ammunition. */
   old?: boolean;

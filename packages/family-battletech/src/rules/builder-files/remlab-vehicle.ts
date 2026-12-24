@@ -74,6 +74,7 @@ export function fromRemlabVehicle(text: string, catalog: Catalog, editionId: str
 
   const points = (name: string) => numberOf(words(armor, name));
   const turret = !vtol && (points("tu") > 0 || items.some((item) => item.at === "Turret"));
+  if ((turret || vtol) && points("tu") === 0) notes.push(`RemLab leaves the armor of a ${vtol ? "rotor" : "turret"} out of its files, so it is 0 here. Set it in the editor.`);
   const armorName = words(armor, "type");
   const writeUp = remlabWriteUp(root);
   const { chassis: name, model } = remlabName(words(chassis, "type"));

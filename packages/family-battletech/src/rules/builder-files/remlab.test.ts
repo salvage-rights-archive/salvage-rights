@@ -82,7 +82,7 @@ describe("RemLab's 'Mech files", () => {
   });
 
   it("tells the player of a file that holds another kind of unit", () => {
-    expect(fromBuilderFile(remlabFile({ root: "fighter" }), catalog, "total-warfare", "", () => "x")).toEqual({ ok: false, message: expect.stringMatching(/RemLab file of a fighter/) as string });
+    expect(fromBuilderFile(remlabFile({ root: "fighter" }), catalog, "total-warfare", "", () => "x")).toEqual({ ok: false, message: expect.stringMatching(/RemLab file .* of a fighter/) as string });
   });
 
   it("weighs the design as our rules do", () => {

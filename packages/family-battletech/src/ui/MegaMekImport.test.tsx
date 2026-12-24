@@ -14,7 +14,7 @@ import { toBaBlk } from "../rules/battlearmor/blk";
 import { toBuildingBlk } from "../rules/building/blk";
 import { newEmplacement } from "../rules/building/make";
 import { newBaRecord } from "../rules/battlearmor/record";
-import { hmlFile } from "../rules/builder-files/fixtures";
+import { hmlFile, remlabFighter, remlabProto } from "../rules/builder-files/fixtures";
 import { hmaFile } from "../rules/builder-files/hma-fixture";
 import { loadCatalog } from "../rules/catalog";
 import { toInfantryBlk } from "../rules/infantry/blk";
@@ -137,7 +137,7 @@ describe("Importing a MegaMekLab .blk file on the Classic home", () => {
   });
 
   it("saves a Heavy Metal Aero file (.hma) and opens the aerospace editor with the reader's notes, an OmniFighter as a chassis", async () => {
-    const aeroFile = async (data: Uint8Array<ArrayBuffer>) => userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel.*\(\.hma\)$/), new File([data], "Fighter1.hma"));
+    const aeroFile = async (data: Uint8Array<ArrayBuffer>) => userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel.*\(\.hma, \.xml\)$/), new File([data], "Fighter1.hma"));
     const router = renderClassic("aero");
     await aeroFile(hmaFile());
     expect(await screen.findByRole("heading", { level: 1, name: "Test Kestrel TK-1" })).toBeTruthy();
@@ -156,9 +156,22 @@ describe("Importing a MegaMekLab .blk file on the Classic home", () => {
 
   it("saves a Heavy Metal Lite file (.hml) and opens the ProtoMech editor with the reader's notes", async () => {
     renderClassic("protomech");
-    await userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel.*\(\.hml\)$/), new File([hmlFile()], "Proto1.hml"));
+    await userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel.*\(\.hml, \.xml\)$/), new File([hmlFile()], "Proto1.hml"));
     expect(await screen.findByRole("heading", { level: 1, name: /Test Proto/ })).toBeTruthy();
     expect(screen.getByText(/We read this from a file of Heavy Metal Lite/)).toBeTruthy();
+    expect(await (await openProtoStorage()).list()).toHaveLength(1);
+  });
+
+  it("saves RemLab's fighter and ProtoMech files (.xml) and opens each in its own editor", async () => {
+    renderClassic("aero");
+    await userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([remlabFighter()], "Fighter.xml"));
+    expect(await screen.findByRole("heading", { level: 1, name: "Test Kestrel TK-1" })).toBeTruthy();
+    expect(screen.getByText(/We read this from a file of RemLab/)).toBeTruthy();
+    expect(await (await openAeroStorage()).list()).toHaveLength(1);
+    cleanup();
+    renderClassic("protomech");
+    await userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([remlabProto()], "Proto.xml"));
+    expect(await screen.findByRole("heading", { level: 1, name: /Test Proto/ })).toBeTruthy();
     expect(await (await openProtoStorage()).list()).toHaveLength(1);
   });
 

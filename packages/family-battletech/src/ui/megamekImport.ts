@@ -8,8 +8,7 @@ import { aeroOmniChassis, fromAeroBlk, isAeroBlk } from "../rules/aero-blk";
 import type { AeroImport } from "../rules/aero-blk";
 import { fighterAllowed } from "../rules/aero-omni";
 import type { AeroRecord } from "../rules/aero";
-import { fromHmaFile } from "../rules/builder-files/hma";
-import { fromHmlFile } from "../rules/builder-files/hml";
+import { fromAeroBuilderFile, fromProtoBuilderFile } from "../rules/builder-files";
 import { fromBaBlk, isBaBlk } from "../rules/battlearmor/blk";
 import { loadCatalog } from "../rules/catalog";
 import type { Catalog } from "../rules/catalog";
@@ -84,14 +83,14 @@ const aero: Opener = async (text, edition) => {
   return keepAero(fromAeroBlk(text, catalog, DEFAULT_AERO_EDITION, new Date().toISOString(), newId), edition, catalog);
 };
 
-/** A Heavy Metal Aero file (.hma), which its reader puts under the rules that program built by. */
-export async function openHmaFile(data: Uint8Array, edition: string): Promise<BlkOpened> {
+/** An old builder's file of an aerospace unit (.hma, or RemLab's .xml), which its reader puts under the rules that program built by. */
+export async function openAeroBuilderFile(data: Uint8Array, edition: string): Promise<BlkOpened> {
   const catalog = await loadCatalog();
-  return keepAero(fromHmaFile(data, catalog, new Date().toISOString(), newId), edition, catalog);
+  return keepAero(fromAeroBuilderFile(data, catalog, new Date().toISOString(), newId), edition, catalog);
 }
 
-/** A Heavy Metal Lite file (.hml), which holds a ProtoMech. */
-export const openHmlFile = plain({ read: fromHmlFile, unitType: "protomech", what: "ProtoMechs", open: openProtoStorage, href: protoEditorHref });
+/** An old builder's file of a ProtoMech (.hml, or RemLab's .xml). */
+export const openProtoBuilderFile = plain({ read: fromProtoBuilderFile, unitType: "protomech", what: "ProtoMechs", open: openProtoStorage, href: protoEditorHref });
 
 /** Saves an aerospace unit read from a file; an OmniFighter's is saved as a chassis. */
 async function keepAero(result: AeroImport, edition: string, catalog: Catalog): Promise<BlkOpened> {

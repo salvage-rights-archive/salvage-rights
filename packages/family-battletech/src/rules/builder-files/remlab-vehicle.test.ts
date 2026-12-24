@@ -52,6 +52,13 @@ describe("RemLab's vehicle files", () => {
     expect(opened({ turretArmor: 0 }).record.turret).toBe(true);
   });
 
+  it("say that the export leaves out the armor of a turret or rotor", () => {
+    const said = (o: Options) => opened(o).notes.join(" ");
+    expect(said({ turretArmor: 0 })).toContain("the armor of a turret out of its files");
+    expect(said({ turretArmor: 0, motive: "VTOL", tons: 20, items: [["Medium Laser", "Front"]] })).toContain("the armor of a rotor out of its files");
+    expect(said({})).not.toContain("out of its files");
+  });
+
   it.each([
     ["Fusion XL", "xl"],
     ["Light", "light"],
@@ -95,7 +102,7 @@ describe("RemLab's vehicle files", () => {
     expect(read(remlabFile())).toBeUndefined();
   });
 
-  it("know RemLab's fighters, ProtoMechs and buildings as files we cannot read yet", () => {
-    for (const root of ["fighter", "protomech", "structure"]) expect(builderKind(remlabFile({ root }))).toBe("remlab-other");
+  it("know RemLab's buildings as files we cannot read yet", () => {
+    expect(builderKind(remlabFile({ root: "structure" }))).toBe("remlab-other");
   });
 });

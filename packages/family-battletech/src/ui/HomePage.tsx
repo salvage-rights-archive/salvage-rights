@@ -33,7 +33,7 @@ import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
 import { duplicateChassis } from "../rules/omni-core";
 import { ConfigurationRows } from "./editor/ConfigurationRows";
 import { downloadForMegaMekLab } from "./editor/megamekDownload";
-import { fileUnitType, openBlkFile, openHmaFile, openHmlFile } from "./megamekImport";
+import { fileUnitType, openBlkFile, openAeroBuilderFile, openProtoBuilderFile } from "./megamekImport";
 import { classicTypeRow, homeHref, mordelHref, parseClassicType } from "./classicTypes";
 import type { ClassicType } from "./classicTypes";
 import UnitTypeNav from "./UnitTypeNav";
@@ -786,21 +786,23 @@ function ClassicHome({ type }: { type: ClassicType }) {
     else if (/\.pdf$/i.test(chosen.name)) message = wrongFileMessage("pdf", "mtf");
     else {
       try {
-        // An old builder's file is told by its first bytes; it holds a 'Mech and goes the way of a 'Mech file, a vehicle (.hmv, .saw, a RemLab .xml) and goes the way of a vehicle file, or an aerospace unit (.hma) or ProtoMech (.hml), each with its own way.
+        // An old builder's file is told by its first bytes; it holds a 'Mech and goes the way of a 'Mech file, a vehicle (.hmv, .saw, a RemLab .xml) and goes the way of a vehicle file, or an aerospace unit (.hma, .xml) or ProtoMech (.hml, .xml), each with its own way.
         const bytes = new Uint8Array(await chosen.arrayBuffer());
         const builder = builderKind(bytes);
+        const aeroBuilder = builder === "hma" || builder === "remlab-aero";
+        const protoBuilder = builder === "hml" || builder === "remlab-proto";
         const text = builder ? "" : await chosen.text();
         const kind = isVehicleBuilder(builder) ? "blk" : builder ? "mtf" : fileKind(text, chosen.name);
         // A file of another kind than this page's is not imported, silently or otherwise: the page says what it holds and offers to switch to that kind.
-        const holds = builder ? (builder === "hma" ? "aero" : isVehicleBuilder(builder) ? "vehicle" : builder === "hml" ? "protomech" : builder === "hmb" || builder === "remlab-other" ? undefined : "mech") : kind === "mtf" || kind === "blk" ? fileUnitType(text, kind) : undefined;
+        const holds = builder ? (aeroBuilder ? "aero" : isVehicleBuilder(builder) ? "vehicle" : protoBuilder ? "protomech" : builder === "hmb" || builder === "remlab-other" ? undefined : "mech") : kind === "mtf" || kind === "blk" ? fileUnitType(text, kind) : undefined;
         const otherKind = holds !== undefined && holds !== type ? holds : undefined;
-        const opened = otherKind !== undefined ? undefined : builder === "hma" ? openHmaFile(bytes, edition) : builder === "hml" ? openHmlFile(bytes, edition) : kind === "blk" && !builder ? openBlkFile(text, edition) : undefined;
+        const opened = otherKind !== undefined ? undefined : aeroBuilder ? openAeroBuilderFile(bytes, edition) : protoBuilder ? openProtoBuilderFile(bytes, edition) : kind === "blk" && !builder ? openBlkFile(text, edition) : undefined;
         if (otherKind !== undefined) {
           const held = classicTypeRow(otherKind).one;
           message = `This file holds ${/^[aeiou]/.test(held) ? "an" : "a"} ${held}, and this page imports ${here.lower}. Nothing was imported.`;
           setElsewhere(otherKind);
         } else if (opened) {
-          // Every .blk family but the combat vehicle, and an .hma or .hml file (./megamekImport.ts): saved in its own store and opened in its editor with the import notes.
+          // Every .blk family but the combat vehicle, and an old builder's aerospace unit or ProtoMech (./megamekImport.ts): saved in its own store and opened in its editor with the import notes.
           const result = await opened;
           if (result.ok) void navigate(result.href, { state: { notes: result.notes, listedOffer: result.listedOffer } });
           else message = result.message;
@@ -1517,7 +1519,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
           <p className="bt-hint">{`mordel.net serves no ${here.lower}; import a MegaMekLab file below.`}</p>
         )}
         <div className="bt-field">
-          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf), or an old builder's" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)${type === "vehicle" ? ", or an old builder's (.hmv, .saw, .xml)" : type === "aero" ? ", or a Heavy Metal Aero file (.hma)" : type === "protomech" ? ", or a Heavy Metal Lite file (.hml)" : ""}`}</label>
+          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf), or an old builder's" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)${type === "vehicle" ? ", or an old builder's (.hmv, .saw, .xml)" : type === "aero" ? ", or an old builder's (.hma, .xml)" : type === "protomech" ? ", or an old builder's (.hml, .xml)" : ""}`}</label>
           <input
             id="bt-mordel-file"
             type="file"
