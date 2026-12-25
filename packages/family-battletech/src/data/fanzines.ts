@@ -51,7 +51,7 @@ const PUNTO_NADIR = { label: "Punto Nadir, its makers' forum", url: "https://pun
 const DROPBOX = "https://www.dropbox.com/";
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"] as const;
-/** Issues 1 to 57 of Magistracy Monthly, one a month from January 2022: the addresses its maker prints at the end of issue 58. Patreon lets no program test them. */
+/** Issues 1 to 60 of Magistracy Monthly, one a month from January 2022: 1 to 57 as its maker prints them at the end of issue 58, 58 to 60 from a reader. Patreon lets no program test them. */
 const MAGISTRACY = [
   "posts/60687819", "posts/62957931", "posts/63601697", "posts/65115227", "posts/66302582", "posts/67525171", "posts/69047600", "posts/70342631", "posts/71982238",
   "posts/73222627", "posts/74455410", "posts/magistracy-issue-75922900", "posts/magistracy-issue-77103504", "posts/78446332", "posts/magistracy-issue-79745106",
@@ -66,6 +66,7 @@ const MAGISTRACY = [
   "posts/magistracy-issue-144732276", "posts/magistracy-issue-146789267", "posts/magistracy-issue-149580861", "posts/magistracy-issue-151971560",
   "posts/magistracy-issue-154840027", "posts/magistracy-issue-157184784", "magestrixriley/posts/magistracy-issue-160335236",
   "magestrixriley/posts/magistracy-issue-162805512", "magestrixriley/posts/magistracy-issue-166397342", "magestrixriley/posts/magistracy-issue-168433141",
+  "magestrixriley/posts/magistracy-issue-171411681", "magestrixriley/posts/magistracy-issue-174403804", "magestrixriley/posts/magistracy-issue-177065146",
 ];
 
 export const FANZINES: readonly Fanzine[] = [
@@ -250,7 +251,7 @@ export const FANZINES: readonly Fanzine[] = [
     unitFiles: "The bonus files of issues 57 and 58 hold their new designs as MegaMek files. We tried all nine: four 'Mechs, four vehicles and a DropShip. Each one opens, with nothing missing.",
     issues: [
       ...MAGISTRACY.map((post, i) => ({ name: `Issue ${String(i + 1)}`, date: `${MONTHS[i % 12] ?? ""} ${String(2022 + Math.floor(i / 12))}`, url: `https://www.patreon.com/${post}` })),
-      { name: "Issues 58, 59 and 60", date: "October, November and December 2026, and newer ones", url: "https://www.patreon.com/magestrixriley/posts" },
+      { name: "Newer issues", date: "From January 2027", url: "https://www.patreon.com/magestrixriley/posts" },
       { name: "Big Project Compendium", date: "Campaigns, readouts and more", url: "https://www.patreon.com/posts/75858319" },
     ],
   },

@@ -74,14 +74,16 @@ describe("fanzines", () => {
   it("links each issue of Magistracy Monthly at its maker's, and says how to import its designs", () => {
     show(<FanzinePage />, "/?id=magistracy-monthly");
     const issues = FANZINES.find((zine) => zine.id === "magistracy-monthly")?.issues ?? [];
-    expect(issues).toHaveLength(59);
+    expect(issues).toHaveLength(62);
     expect(issues.every((issue) => issue.url?.startsWith("https://www.patreon.com/"))).toBe(true);
-    expect([issues[0], issues[12], issues[56]].map((issue) => [issue?.name, issue?.date, issue?.url])).toEqual([
+    expect([issues[0], issues[12], issues[56], issues[57], issues[59]].map((issue) => [issue?.name, issue?.date, issue?.url])).toEqual([
       ["Issue 1", "January 2022", "https://www.patreon.com/posts/60687819"],
       ["Issue 13", "January 2023", "https://www.patreon.com/posts/magistracy-issue-77103504"],
       ["Issue 57", "September 2026", "https://www.patreon.com/magestrixriley/posts/magistracy-issue-168433141"],
+      ["Issue 58", "October 2026", "https://www.patreon.com/magestrixriley/posts/magistracy-issue-171411681"],
+      ["Issue 60", "December 2026", "https://www.patreon.com/magestrixriley/posts/magistracy-issue-177065146"],
     ]);
-    expect(screen.getByRole("link", { name: /^Issues 58, 59 and 60/ }).getAttribute("href")).toBe("https://www.patreon.com/magestrixriley/posts");
+    expect(screen.getByRole("link", { name: /^Newer issues/ }).getAttribute("href")).toBe("https://www.patreon.com/magestrixriley/posts");
     expect(screen.getByRole("heading", { name: "Bring its designs into the app" })).toBeTruthy();
     expect(screen.getByRole("link", { name: "'Mechs" }).getAttribute("href")).toBe("/battletech/classic/home");
   });
