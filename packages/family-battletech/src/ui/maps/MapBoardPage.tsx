@@ -43,6 +43,7 @@ import { catalogFigures, loadScenario, scenarioMapOf, type HeldUnit, type Loaded
 import ScenarioCard from "./ScenarioCard";
 import BoardSetup from "./BoardSetup";
 import OptionalOrders, { optionWords, type Aim } from "./OptionalOrders";
+import AirStrikes from "./AirStrikes";
 import { armourWords, describe, weaponsLine } from "./unitWords";
 import { infantryChoices, mechChoices, withModes, unitFromChoice, vehicleChoices, type UnitChoice } from "./unitChoices";
 
@@ -1117,6 +1118,22 @@ export default function MapBoardPage() {
       )}
 
       <PlayOptionsPanel edition={edition} selection={options} onChange={changeOptions} units={units} sideNames={[sideName(0), sideName(1)]} />
+
+      {phase !== "setup" && (
+        <AirStrikes
+          rules={rules}
+          units={units}
+          turn={turnState}
+          sideNames={[sideName(0), sideName(1)]}
+          mayAct={mayAct}
+          onOrder={(ordered, done) => {
+            order(ordered, undefined, (result) => {
+              if ("error" in result) done(result.error, []);
+              else done(null, result.lines);
+            });
+          }}
+        />
+      )}
 
       <section className="bt-section" aria-labelledby="map-hex">
         <h2 id="map-hex">The hex you picked</h2>

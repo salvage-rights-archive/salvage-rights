@@ -39,6 +39,9 @@ describe("the turn", () => {
   it("reads a turn kept beside a board, and starts again when it cannot be read", () => {
     const kept = { turn: 4, active: 1, seed: 21, initiative: { red: 9, blue: 4 } };
     expect(readTurn(kept)).toEqual(kept);
+    const air = { made: [1, 0], calls: [null, 90], wings: [{ side: 0, id: "a", bombs: 2, due: 9 }] };
+    expect(readTurn({ ...kept, air })).toEqual({ ...kept, air });
+    expect(readTurn({ ...kept, air: { made: "x", wings: [{ side: 3 }, null] } }).air).toEqual({ made: [0, 0], calls: [null, null], wings: [] });
     expect(readTurn(undefined).turn).toBe(1);
     expect(readTurn({ turn: 0, active: 0, seed: 1 }).turn).toBe(1);
     expect(readTurn({ turn: 2, active: 5, seed: 1 }).turn).toBe(1);

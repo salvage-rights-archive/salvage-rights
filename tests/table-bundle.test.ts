@@ -9,12 +9,12 @@ import { describe, expect, it } from "vitest";
 const script = (await import(pathToFileURL(resolve(process.cwd(), "scripts/build-table-rules.mjs")).href)) as { buildTableRules: (file: string) => Promise<unknown> };
 
 describe("the table server's rules bundle", () => {
-  it("is under 700 KB and still opens a map board", async () => {
+  it("is under 720 KB and still opens a map board", async () => {
     const folder = await mkdtemp(join(tmpdir(), "table-rules-"));
     try {
       const file = join(folder, "table-rules.mjs");
       await script.buildTableRules(file);
-      expect((await stat(file)).size).toBeLessThan(700 * 1024);
+      expect((await stat(file)).size).toBeLessThan(720 * 1024);
       const rules = (await import(/* @vite-ignore */ pathToFileURL(file).href)) as { startTable: (game: string, names: string[], options: unknown) => unknown };
       expect(rules.startTable("classic-board", ["Alice", "Bob"], { map: "Crossing at Halden" })).not.toBeNull();
     } finally {

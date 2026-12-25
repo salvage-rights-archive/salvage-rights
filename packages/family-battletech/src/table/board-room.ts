@@ -56,6 +56,9 @@ const SHAPES: Record<BoardOrder["kind"], (order: Loose) => boolean> = {
   eject: (order) => hex(order.at) && oneOf(order.pivot, [-1, 0, 1]),
   climb: (order) => hex(order.at),
   return: (order) => hex(order.at),
+  airCall: () => true,
+  airPick: (order) => Array.isArray(order.wings) && order.wings.length <= 40 && order.wings.every((wing) => object(wing) && text(wing.id) && whole(wing.bombs)),
+  airAttack: (order) => whole(order.wing) && oneOf(order.how, ["strafe", "strike", "bomb"]) && hex(order.at) && oneOf(order.side, [0, 1, 2, 3, 4, 5]) && whole(order.count),
 };
 
 const readOrder = (value: unknown): BoardOrder | null =>

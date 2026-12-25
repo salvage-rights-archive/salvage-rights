@@ -65,6 +65,13 @@ export function hitByPlatoon(target: BoardUnit, points: number, burst: boolean, 
   return takeTroopers(target, troopers, points + extra, die.seed, `${String(points)} damage from infantry, and 1D6 = ${String(extra)} for its heavy burst weapon: ${String(points + extra)} (p. 215)`, clear, true);
 }
 
+/** Bombs on the platoon's hex: an area-effect attack does double damage to conventional infantry (p. 247), and double again in the open. */
+export function hitByBombs(target: BoardUnit, points: number, seed: number, clear: boolean): InfantryHit {
+  const troopers = target.troopers;
+  if (troopers === undefined) return { unit: target, seed, line: "" };
+  return takeTroopers(target, troopers, points * 2, seed, `${String(points)} damage from bombs, doubled for an area-effect weapon: ${String(points * 2)} (p. 247)`, clear, false);
+}
+
 /** Takes the troopers off. `small` for burst fire and infantry weapons, of which a mechanized trooper takes two points (p. 217). */
 function takeTroopers(target: BoardUnit, troopers: TrooperState, base: number, next: number, how: string, clear: boolean, small: boolean): InfantryHit {
   let killed = Math.ceil(base / Math.max(1, troopers.divisor));

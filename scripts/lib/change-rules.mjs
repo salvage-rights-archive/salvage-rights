@@ -122,7 +122,7 @@ export const E2E_MAP = [
   ["*/lam*|*/Lam*", "classic-lam-modes"],
   ["*co-spas*|*PilotSpas*", "classic-pilot-spas"],
   ["*level-three*|*LevelThree*", "master-rules-level-three"],
-  ["*/ui/maps/*|*/maps/*|*/table/*|deploy/sites/*", "classic alpha-strike-table mechwarrior-rpg map-board-shared"],
+  ["*/ui/maps/*|*/maps/*|*/table/*|deploy/sites/*", "classic alpha-strike-table mechwarrior-rpg map-board-shared map-board-options"],
   ["*/ui/aces/*|*/aces/*", "aces aces-game aces-sortie aces-campaigns aces-after"],
   [
     "*/alpha-strike/*|*/ui/as/*|*AsHome*",

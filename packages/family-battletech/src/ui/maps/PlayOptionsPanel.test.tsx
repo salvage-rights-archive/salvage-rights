@@ -15,7 +15,7 @@ describe("the optional rules panel", () => {
     render(<PlayOptionsPanel edition="total-warfare" selection={NO_SELECTION} onChange={vi.fn()} />);
     expect(screen.getByRole("heading", { name: "Optional rules" })).toBeTruthy();
     const boxes = screen.getAllByRole("checkbox") as HTMLInputElement[];
-    expect(boxes).toHaveLength(10);
+    expect(boxes).toHaveLength(11);
     expect(boxes.every((box) => !box.checked)).toBe(true);
     expect(screen.getAllByText(/Licensed non-canon: this edition's book came after the rule\. BattleTechnology Issue 0201, variant 0103-/)).toHaveLength(3);
     // The team house rules (atmosphere, autorotation, reverse OmniMech) are Fan-made and say they are never OFFICIAL; nothing claims to be OFFICIAL.
