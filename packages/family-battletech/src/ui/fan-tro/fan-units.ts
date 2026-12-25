@@ -467,14 +467,14 @@ const liveFighterUnits = (): FanUnit[] =>
     ],
   }));
 
-/** The WarShips and DropShips of sites still online (rules/live-aero.ts). A test holds every card to be complete, but for the one from BattleSpace's weapon lines, which has none. */
+/** The WarShips, JumpShips and DropShips of sites still online (rules/live-aero.ts). A test holds every card to be complete, but for the one from BattleSpace's weapon lines, which has none. */
 const liveShipUnits = (): FanUnit[] => [
   ...LIVE_SHIPS.map((ship): FanUnit => {
     const { id, chassis, model, tons, unitType } = ship;
     const { site, page, by } = shipSource(ship);
     return {
       chassis,
-      type: unitType === "dropship" ? "DropShip" : "WarShip",
+      type: unitType === "dropship" ? "DropShip" : unitType === "jumpship" ? "JumpShip" : "WarShip",
       mass: massText(tons),
       id,
       name: `${chassis} (${model})`,

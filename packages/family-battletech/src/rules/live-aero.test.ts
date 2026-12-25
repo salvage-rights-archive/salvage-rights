@@ -174,6 +174,30 @@ describe("Froggie's Intruder-BA", () => {
   });
 });
 
+describe("Froggie's Courier", () => {
+  it("has the drive, the sail, the heat sinks and the armor its page prints, breaks no rule and makes a card", async () => {
+    const record = await fanAeroOf("froggie-courier", noDigest);
+    if (record === undefined) throw new Error("no Courier");
+    const armor = Object.values(record.armor.points).reduce((sum, one) => sum + one, 0);
+    expect([record.unitType, kfDrive(record)?.integrity, jumpSail(record)?.integrity, capitalHeat(record)?.total, armor]).toEqual(["jumpship", 2, 3, 80, 28]);
+    const { remaining } = capitalTally(record, catalog);
+    expect(remaining).toBeGreaterThanOrEqual(0);
+    expect(remaining).toBeLessThan(1);
+    expect([aeroBattleValue(record, catalog)?.total, checkAero(record, catalog).filter((f) => f.level !== "note").map((f) => f.message)]).toEqual([1234, []]);
+    for (const text of ["Designed by Froggie, from an idea by Mike Miller", "courier.htm", "Built here under AeroTech 2. Its page", "Battle Value of 1,545"]) expect(record.notes.notes).toContain(text);
+    const { findings, unit } = convertAero({ ...record, editionId: DEFAULT_AERO_EDITION }, catalog);
+    expect(findings.filter((f) => CARD_FAULTS.includes(f.code)).map((f) => f.message)).toEqual([]);
+    expect(unit.card.pv).toBeGreaterThan(0);
+  });
+
+  it("copies to every edition with JumpShips, and only its page's twelve doors are too many for the current rules", async () => {
+    const ship = await fanAeroOf("froggie-courier", noDigest);
+    if (ship === undefined) throw new Error("no Courier");
+    const errors = Object.fromEntries(aeroCopyTargets(ship.editionId, ship.unitType).map(({ id }) => [id, errorsOf(copyAeroToEdition(ship, id, catalog).record)]));
+    expect(errors).toEqual({ battlespace: [], "aerotech2-revised": [], [DEFAULT_AERO_EDITION]: ["12 doors are counted against the most Total Warfare / TechManual / Strategic Operations allows, 8."] });
+  });
+});
+
 describe("the small craft of sites still online", () => {
   it("have the thrust, the heat sinks, the armor and the weapons their page prints, break no rule and make a card", async () => {
     // [Max Thrust, heat sinks, what they lose, armor points left over, weapons in tons, tons left over]

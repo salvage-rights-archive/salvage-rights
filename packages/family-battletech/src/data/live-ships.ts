@@ -12,7 +12,7 @@ export interface LiveShip extends Figures {
   readonly arms: readonly (readonly [arcs: string, ...items: readonly (readonly [id: string, count: number, tons?: number])[]])[];
   readonly techBase?: "clan";
   /** Where it is not a WarShip. */
-  readonly unitType?: "dropship";
+  readonly unitType?: "dropship" | "jumpship";
   readonly shape?: "aerodyne" | "spheroid";
   /** Its site, page and designer, where it is not of the btbooks.ru workshop. */
   readonly from?: { readonly site: LiveMechSite; readonly page: string; readonly by?: string };
@@ -94,6 +94,18 @@ export const LIVE_SHIPS: readonly LiveShip[] = [
     ],
     printedBv: 9079, bv: 8954,
     remark: "Its cargo bay holds 128 tons of spare parts, 121 of food and 151 of other cargo, and one ton more: its page gives a platoon of marines 6 tons, where the book's bay for a foot platoon is 5. The crew of 30 is the ship's own; its page adds 4 for the fighters, 96 for the battle armor and 28 marines.",
+  },
+  {
+    id: "froggie-courier", from: { site: { id: FROGGIE_ID, maker: FROGGIE }, page: "http://www.ajfroggie.com/battletech/at2/jumpships/courier.htm", by: "Froggie, from an idea by Mike Miller of rec.games.mecha" },
+    chassis: "Courier", model: "JumpShip", unitType: "jumpship", year: 3050, tons: 50000, safe: 0, si: 1, fuelTons: 200, armor: { type: "improved-ferro-aluminum", tons: 27.5, points: { NO: 4, FL: 5, FR: 5, AL: 5, AR: 5, AF: 4 } },
+    heatSinks: { type: "double", count: 1 }, crew: 14, systems: {}, quarters: { crew: 16, officers: 6 },
+    bays: [{ kind: "small-craft", capacity: 1, doors: 1 }, { kind: "cargo", capacity: 700, doors: 11 }],
+    arms: [
+      ["NO FL FR AL AR AF", [HEAVY_PULSE, 1], [PULSE, 2], ["small-laser-is", 2]],
+      ["NO", ["escape-pod-aerospace-is", 2], ["lifeboat-aerospace-is", 2]],
+    ],
+    printedBv: 1545, bv: 1234,
+    remark: "Its cargo bay holds the 50 tons of improved communications, a rule of the same site, and 650 tons of spare parts, food and cargo. That is 4 tons less than its page has, for its two escape pods weigh 5 tons each by the site's own rule and 7 by the book. Its 28 tons of armor are a little over the most the book allows; 27.5 tons give the same points. Its page gives no year: 3050 is our choice, as its story has it planned shortly before the Clan Invasion.",
   },
 ];
 

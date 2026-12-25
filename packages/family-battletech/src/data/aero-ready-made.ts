@@ -31,7 +31,7 @@ export interface AeroReadyMadeSpec {
   pages?: string;
   chassis: string;
   model: string;
-  unitType: "aerospace-fighter" | "conventional-fighter" | "small-craft" | "dropship" | "warship";
+  unitType: "aerospace-fighter" | "conventional-fighter" | "small-craft" | "dropship" | "jumpship" | "warship";
   shape?: "aerodyne" | "spheroid";
   use?: "civilian" | "military";
   /** The year the book gives, where it gives one. */
@@ -231,7 +231,7 @@ export const aeroReadyMadeId = (spec: Pick<AeroReadyMadeSpec, "edition" | "chass
 export const aeroReadyMadeName = (spec: Pick<AeroReadyMadeSpec, "chassis" | "model">): string => `${spec.model} ${spec.chassis}`.trim();
 
 /** The heading a design is listed under. */
-const SECTIONS: Record<AeroReadyMadeSpec["unitType"], string> = { "aerospace-fighter": "Fighters", "conventional-fighter": "Conventional fighters", "small-craft": "Small craft", dropship: "DropShips", warship: "WarShips" };
+const SECTIONS: Record<AeroReadyMadeSpec["unitType"], string> = { "aerospace-fighter": "Fighters", "conventional-fighter": "Conventional fighters", "small-craft": "Small craft", dropship: "DropShips", jumpship: "JumpShips", warship: "WarShips" };
 const sectionOf = (spec: AeroReadyMadeSpec): string => (spec.source === undefined ? SECTIONS[spec.unitType] : `Record Sheets, from ${spec.source}: ${SECTIONS[spec.unitType]}`);
 
 /** An edition's list as the rows a screen shows (the shared ready-made list's rows). */
