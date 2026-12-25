@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Six fighters out of a 1995 Unix program",
+    text: "meX came with a library of designs that players had posted or printed. Its new 'Mechs and vehicles went to Mordel.net, which takes no fighters, so the fighters are here, under Fan units. The Thunderbolt III, the Backfire and the Stardust are from issue 31 of the fanzine Future Wars. The Spectre II, in two versions, is a jump jet for House Marik that brings an Ultra autocannon or an Arrow IV. The Eaglet is a quick 45-tonner, and nobody wrote down who designed it; if you know, tell us. Each has a record sheet and an Alpha Strike card, and its notes say what we had to change.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "Magistracy Monthly, issue by issue",
     text: "Riley Centrella's Magistracy Monthly has come out every month since January 2022. Its page under Fanzines now links each issue where its maker keeps it, on Patreon. The bonus files of the newest issues hold their designs as MegaMek files: download them there and import them here. We tried the nine of issues 57 and 58, and all of them open.",
   },

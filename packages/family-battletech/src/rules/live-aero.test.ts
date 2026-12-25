@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { DEFAULT_AERO_EDITION } from "../data/aero";
 import { LIVE_FIGHTERS } from "../data/live-aero";
 import { LIVE_CRAFT, LIVE_SHIPS, LIVE_SHIPS_PAGE } from "../data/live-ships";
+import { MEX_FIGHTERS } from "../data/mex-aero";
 import { TRO42_BATTLESPACE_SHIPS, TRO42_SHIPS } from "../data/tro42-aero";
 import { capitalHeat, capitalTally, craftArmor, craftHeat, craftMaxThrust, craftTally, fighterArmorPoints, fighterTally, jumpSail, kfDrive } from "./aero";
 import { aeroBattleValue } from "./aero-bv";
@@ -17,19 +18,21 @@ const catalog = await loadCatalog();
 const noDigest = () => Promise.reject(new Error("a live fighter needs no digest"));
 
 describe("the fighters of sites still online", () => {
+  // The gear for vertical takeoff weighs nothing under the current rules, so the two Spectres have tons left.
+  const lighter: Readonly<Record<string, number>> = { "mex-spectre-ii-mk-i": 48.5, "mex-spectre-ii-mk-ii": 47.5 };
   it("weigh what they should, pass the checks, have the Battle Value and the armor their pages print, and make a card", async () => {
-    expect(LIVE_FIGHTERS).toHaveLength(13);
+    expect(LIVE_FIGHTERS).toHaveLength(19);
     for (const { id, tons, bv, page, by, armor, edition } of LIVE_FIGHTERS) {
       expect(isFanAero(id), id).toBe(true);
       const record = await fanAeroOf(id, noDigest);
       if (record === undefined) throw new Error(id);
       expect([id, checkAero(record, catalog).filter((f) => f.level === "error").map((f) => f.message)]).toEqual([id, []]);
-      expect([id, fighterTally(record, catalog).total, aeroBattleValue(record, catalog)?.total]).toEqual([id, tons, bv]);
+      expect([id, fighterTally(record, catalog).total, aeroBattleValue(record, catalog)?.total]).toEqual([id, lighter[id] ?? tons, bv]);
       expect([id, Object.values(armor.points).reduce((sum, one) => sum + one, 0)]).toEqual([id, fighterArmorPoints(armor.type, armor.tons, edition)]);
       expect(record.mounts.every((mount) => mount.name !== mount.equipmentId), id).toBe(true);
       expect(record.official, id).toBeUndefined();
       expect(record.notes.notes).toContain(page);
-      expect(record.notes.notes).toContain(by);
+      expect(record.notes.notes).toContain(by ?? "Designer unknown");
       expect(convertAero({ ...record, editionId: DEFAULT_AERO_EDITION }, catalog).unit.card.pv, id).toBeGreaterThan(0);
     }
   });
@@ -246,5 +249,33 @@ describe("the small craft of sites still online", () => {
     const bs = copies[0]?.bs;
     expect([bs?.kind, bs?.maxThrust, bs?.armorValue, bs?.heatSinks, bs?.fuelPoints]).toEqual(["small-craft", 5, 5, 4, 7120]);
     expect(bs?.weapons.map((line) => [line.arc, line.weaponClass, line.mounts])).toEqual([["LW", "Laser", 1], ["RW", "Laser", 1], ["Aft", "Point", 1]]);
+  });
+});
+
+describe("the fighters of meX's design library", () => {
+  it("say where they are from, by initials only, and what was changed", async () => {
+    expect(MEX_FIGHTERS.map((one) => one.id)).toEqual(["mex-a-10i", "mex-bk-f1r", "mex-std-002", "mex-spectre-ii-mk-i", "mex-spectre-ii-mk-ii", "mex-eaglet"]);
+    for (const { id, by } of MEX_FIGHTERS) {
+      if (by !== undefined) expect(by, id).toMatch(/^[A-Z]\.[A-Z]\.$/);
+      const notes = (await fanAeroOf(id, noDigest))?.notes.notes;
+      expect(notes, id).toContain("ten points that old cockpits gave for free");
+      expect(notes, id).not.toContain("its story is there");
+    }
+    expect((await fanAeroOf("mex-eaglet", noDigest))?.notes.notes).toContain("Designer unknown. Found in");
+  });
+
+  it("break no rule under AeroTech 2, but for the Spectre whose takeoff gear weighs too much there", async () => {
+    const found: Record<string, readonly string[]> = {};
+    for (const { id } of MEX_FIGHTERS) {
+      const fighter = await fanAeroOf(id, noDigest);
+      if (fighter === undefined) throw new Error(id);
+      for (const edition of ["aerotech2", "aerotech2-revised"]) {
+        const errors = errorsOf(copyAeroToEdition(fighter, edition, catalog).record);
+        if (errors.length > 0) found[`${id} ${edition}`] = errors;
+      }
+    }
+    const over = ["The parts weigh 51 tons, 1 over the unit's 50."];
+    expect(found).toEqual({ "mex-spectre-ii-mk-i aerotech2": over, "mex-spectre-ii-mk-i aerotech2-revised": over });
+    expect((await fanAeroOf("mex-spectre-ii-mk-i", noDigest))?.notes.notes).toContain("a ton too heavy");
   });
 });

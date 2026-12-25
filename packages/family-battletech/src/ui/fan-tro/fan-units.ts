@@ -447,16 +447,16 @@ const liveInfantryUnits = (): FanUnit[] =>
 
 /** The fighters of sites still online (rules/live-aero.ts). A test holds every card to be complete. */
 const liveFighterUnits = (): FanUnit[] =>
-  LIVE_FIGHTERS.map(({ id, chassis, model, tons, site, page, by }) => ({
+  LIVE_FIGHTERS.map(({ id, chassis, model, tons, site, page, by, unitType }) => ({
     chassis,
-    type: "Aerospace fighter",
+    type: unitType === undefined ? "Aerospace fighter" : "Conventional fighter",
     mass: massText(tons),
     id,
     name: `${chassis} ${model}`.trim(),
     model: model || chassis,
     maker: site.maker,
     about: siteHref(site.id),
-    by,
+    ...(by === undefined ? {} : { by }),
     origin: page,
     editor: editorHref(id),
     sheet: sheetHref(id),

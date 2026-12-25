@@ -148,6 +148,7 @@ describe("the chassis rule", () => {
       ["Shadow", "Battle armor", 2],
       ["Piranha", "Aerospace fighter", 3],
       ["Theia II", "Aerospace fighter", 2],
+      ["Spectre II", "Conventional fighter", 2],
       ["Naga", "WarShip", 2],
       ["Half Cross", "'Mech", 2],
       ["Machine Gun Joe", "'Mech", 2],

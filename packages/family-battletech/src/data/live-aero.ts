@@ -3,6 +3,7 @@ import { DEFAULT_AERO_EDITION } from "./aero";
 import type { AeroPlace } from "./aero-ready-made";
 import { BTBOOKS } from "./btbooks-mechs";
 import type { LiveMechSite } from "./live-mechs";
+import { MEX_FIGHTERS } from "./mex-aero";
 import { TRO42_FIGHTERS } from "./tro42-aero";
 
 export interface LiveFighter {
@@ -11,8 +12,14 @@ export interface LiveFighter {
   readonly model: string;
   readonly site: LiveMechSite;
   readonly page: string;
-  /** Its designer, as the site names them. */
-  readonly by: string;
+  /** Its designer, as the site names them; left out where nobody does. */
+  readonly by?: string;
+  /** Who designed it and where it is, in place of the words for a site with a story to it. */
+  readonly source?: string;
+  /** Where it is not an aerospace fighter. */
+  readonly unitType?: "conventional-fighter";
+  /** A conventional fighter with vertical takeoff gear. */
+  readonly vstol?: true;
   /** The AeroTech edition its page builds it under. */
   readonly edition: string;
   readonly year: number;
@@ -84,4 +91,5 @@ export const LIVE_FIGHTERS: readonly LiveFighter[] = [
     mounts: [...times(3, ["NO", "heavy-ppc-is"]), ...times(2, ["NO", SMALL]), ...THEIA_WINGS], bv: 2483, remark: THEIA,
   },
   ...TRO42_FIGHTERS,
+  ...MEX_FIGHTERS,
 ];
