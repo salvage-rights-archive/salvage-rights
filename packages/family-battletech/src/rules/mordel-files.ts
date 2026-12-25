@@ -4,6 +4,7 @@
 // so the equipment matching, the notes and the rules level are the API import's, then each item is put in the slot the file gives it.
 // Nothing throws on text it does not understand: the answer is a plain message instead.
 import { noSuchWeaponNote, readQuirkLines } from "./megamek/quirks";
+import { SPACE_LAM } from "../data/space-lam";
 import { STRUCTURE_TYPES } from "../data/chassis";
 import { ERAS } from "../data/editions";
 import type { Catalog } from "./catalog";
@@ -419,7 +420,7 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   if (chassisBase) record.chassis.base = chassisBase === "clan" ? "clan" : "inner-sphere";
   let kept = [...result.notes];
   // The file's own arm actuators, before the layout below is read: a missing hand frees its cell.
-  if ((record.configuration === "biped" || record.configuration === "tripod") && hasActuators("LA") && hasActuators("RA")) {
+  if ((record.configuration === "biped" || record.configuration === "tripod" || record.configuration === SPACE_LAM) && hasActuators("LA") && hasActuators("RA")) {
     const arms: NonNullable<MechRecord["arms"]> = {};
     for (const arm of ["LA", "RA"] as const) {
       const { lowerArm, hand } = armActuators(file.slots.get(arm) ?? []);

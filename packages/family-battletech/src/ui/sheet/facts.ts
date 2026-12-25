@@ -23,7 +23,7 @@ import { jumpPackMP } from "../../rules/bv1";
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
 import { configurationLevel } from "../../rules/omni";
-import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, stemOf, tidy, tsmOf } from "../../rules/walk";
+import { equipmentItems, jumpMP, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, stemOf, tidy, tsmOf } from "../../rules/walk";
 import type { Layout, LocationCode, MechRecord } from "../../rules/mech";
 import { lamModes, lamMovementLines } from "../../rules/lam-modes";
 import { quirkedHeat } from "../../rules/quirks";
@@ -169,7 +169,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const ruleset = rulesetOf(record.editionId);
   const gothic = ruleset.game === "gothic";
   const walk = walkMP(record);
-  const jumpJets = record.mounts.filter((m) => m.equipmentId !== null && catalog.byId(m.equipmentId)?.kind === "jump-jet").length;
+  const jumpJets = jumpMP(equipmentItems(record, catalog).items, record);
   const penalty = movementPenalty(record, catalog);
   const moved = walk === null ? null : penalisedMovement(walk, penalty);
   const taken = (mp: number, by: number) => String(Math.max(0, mp - by));

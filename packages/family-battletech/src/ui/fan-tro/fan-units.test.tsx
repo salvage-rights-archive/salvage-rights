@@ -149,6 +149,8 @@ describe("the chassis rule", () => {
       ["Piranha", "Aerospace fighter", 3],
       ["Theia II", "Aerospace fighter", 2],
       ["Spectre II", "Conventional fighter", 2],
+      ["StarFire", "Aerospace fighter", 2],
+      ["Tigershark", "Aerospace fighter", 2],
       ["Naga", "WarShip", 2],
       ["Half Cross", "'Mech", 2],
       ["Machine Gun Joe", "'Mech", 2],
@@ -222,7 +224,10 @@ describe("the chassis rule", () => {
 describe("the chassis list", () => {
   it("shows every chassis, a page at a time", () => {
     render(<MemoryRouter><ChassisList groups={MAKERS} noun="chassis" /></MemoryRouter>);
-    for (let more = screen.queryByRole("button", { name: /^Show more/ }); more !== null; more = screen.queryByRole("button", { name: /^Show more/ })) fireEvent.click(more);
+    // By its text: a look by role works out the role and name of everything on the page, and near the end that is every chassis we have, at each press.
+    const moreButton = () => [...document.querySelectorAll("button")].find((one) => one.textContent.startsWith("Show more"));
+    expect(moreButton()).toBeDefined();
+    for (let more = moreButton(); more !== undefined; more = moreButton()) fireEvent.click(more);
     const labels = new Set([...document.querySelectorAll("select")].map((one) => one.getAttribute("aria-label") ?? one.labels[0]?.textContent));
     expect(MAKERS.filter((one) => one.models.length > 1 && !labels.has(`${one.chassis} ${choiceWord(one)}`)).map((one) => one.chassis)).toEqual([]);
   });

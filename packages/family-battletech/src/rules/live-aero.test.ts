@@ -1,6 +1,9 @@
 // The fighters of sites still online: held to the weight and the Battle Value their pages print, with a card each.
 import { describe, expect, it } from "vitest";
 import { DEFAULT_AERO_EDITION } from "../data/aero";
+import { DRAGONS_TEETH_FIGHTERS } from "../data/dragons-teeth-fighters";
+import { DRAGONS_TEETH_MECHS } from "../data/dragons-teeth-mechs";
+import { DRAGONS_TEETH_DIGEST, DRAGONS_TEETH_SHIPS } from "../data/dragons-teeth-ships";
 import { LIVE_FIGHTERS } from "../data/live-aero";
 import { LIVE_CRAFT, LIVE_SHIPS, LIVE_SHIPS_PAGE } from "../data/live-ships";
 import { MEX_FIGHTERS } from "../data/mex-aero";
@@ -13,21 +16,22 @@ import { aeroReadyMadeList, aeroReadyMadeOf } from "./aero-ready-made";
 import { convertAero } from "./as-convert-aero";
 import { loadCatalog } from "./catalog";
 import { fanAeroOf, isFanAero } from "./fan-aero";
+import { readDigest } from "./testdata/read-digest";
 
 const catalog = await loadCatalog();
 const noDigest = () => Promise.reject(new Error("a live fighter needs no digest"));
 
 describe("the fighters of sites still online", () => {
-  // The gear for vertical takeoff weighs nothing under the current rules, so the two Spectres have tons left.
-  const lighter: Readonly<Record<string, number>> = { "mex-spectre-ii-mk-i": 48.5, "mex-spectre-ii-mk-ii": 47.5 };
+  // The gear for vertical takeoff weighs nothing under the current rules, so the two Spectres have tons left. The last two are over their weight as printed, and stay so at Unlimited.
+  const other: Readonly<Record<string, number>> = { "mex-spectre-ii-mk-i": 48.5, "mex-spectre-ii-mk-ii": 47.5, "dragons-teeth-starfire-printed": 42.5, "dragons-teeth-tigershark-printed": 28 };
   it("weigh what they should, pass the checks, have the Battle Value and the armor their pages print, and make a card", async () => {
-    expect(LIVE_FIGHTERS).toHaveLength(19);
+    expect(LIVE_FIGHTERS).toHaveLength(25);
     for (const { id, tons, bv, page, by, armor, edition } of LIVE_FIGHTERS) {
       expect(isFanAero(id), id).toBe(true);
       const record = await fanAeroOf(id, noDigest);
       if (record === undefined) throw new Error(id);
       expect([id, checkAero(record, catalog).filter((f) => f.level === "error").map((f) => f.message)]).toEqual([id, []]);
-      expect([id, fighterTally(record, catalog).total, aeroBattleValue(record, catalog)?.total]).toEqual([id, lighter[id] ?? tons, bv]);
+      expect([id, fighterTally(record, catalog).total, aeroBattleValue(record, catalog)?.total]).toEqual([id, other[id] ?? tons, bv]);
       expect([id, Object.values(armor.points).reduce((sum, one) => sum + one, 0)]).toEqual([id, fighterArmorPoints(armor.type, armor.tons, edition)]);
       expect(record.mounts.every((mount) => mount.name !== mount.equipmentId), id).toBe(true);
       expect(record.official, id).toBeUndefined();
@@ -145,6 +149,77 @@ describe("the ships of the DropShipCommand Tech Readout", () => {
     expect(record?.notes["notes"]).toContain("Designed by Dave");
     expect(record?.notes["notes"]).toContain("Its two bays carry");
     expect(record === undefined ? ["none"] : errorsOf(record)).toEqual([]);
+  });
+});
+
+describe("the Dragon's Teeth ships and fighters, of a site that is gone", () => {
+  it("have the drive, the heat sinks and the armor their pages print, break no rule, now or under AeroTech 2, and make a card", async () => {
+    // [K-F drive integrity, heat sinks, armor of all facings, tons left over]; a DropShip has no drive. The Victory's page has drive integrity 19: it rounds up what the book rounds off.
+    const page: Readonly<Record<string, readonly (number | undefined)[]>> = {
+      "dragons-teeth-istari": [45, 6718, 3648, 11520],
+      "dragons-teeth-yamato": [45, 10500, 4716, 7281.2],
+      "dragons-teeth-greywolf": [19, 4133, 1195, 3285.7],
+      "dragons-teeth-norfolk": [17, 2405, 905, 4249.1],
+      "dragons-teeth-hannibal": [15, 3921, 1307, 2529.5],
+      "dragons-teeth-odin": [14, 3155, 828, 3972],
+      "dragons-teeth-seawolf": [13, 2580, 718, 2782],
+      "dragons-teeth-ajax": [13, 1605, 1074, 2332],
+      "dragons-teeth-iron-horse": [13, 3766, 870, 1873.2],
+      "dragons-teeth-tarawa": [12, 765, 597, 1720.5],
+      "dragons-teeth-feral": [9, 2183, 418, 1887],
+      "dragons-teeth-aquarius": [8, 1377, 470, 1948],
+      "dragons-teeth-baldur": [26, 3533, 1914, 3249],
+      "dragons-teeth-faust": [6, 565, 270, 1071],
+      "dragons-teeth-cortez": [5, 929, 84, 2874],
+      "dragons-teeth-victory": [18, 6500, 930, 1115.1],
+      "dragons-teeth-kearsarge": [16, 3700, 1042, 876.15],
+      "dragons-teeth-onigumi": [undefined, 332, 1975, 186.2],
+      "dragons-teeth-predator": [undefined, 155, 968, 40.8],
+      "dragons-teeth-yamamoto": [undefined, 181, 900, 479.8],
+    };
+    expect(DRAGONS_TEETH_SHIPS.map((ship) => ship.id)).toEqual(Object.keys(page));
+    const wrong: unknown[] = [];
+    for (const { id, bv, from, unitType } of DRAGONS_TEETH_SHIPS) {
+      const record = await fanAeroOf(id, noDigest);
+      if (record === undefined) throw new Error(id);
+      const ship = unitType === undefined;
+      const { remaining } = ship ? capitalTally(record, catalog) : craftTally(record, catalog);
+      const armor = Object.values(record.armor.points).reduce((sum, one) => sum + one, 0);
+      const found = [ship ? kfDrive(record)?.integrity : undefined, (ship ? capitalHeat(record) : craftHeat(record))?.total, armor, remaining];
+      const { findings, unit } = convertAero({ ...record, editionId: DEFAULT_AERO_EDITION }, catalog);
+      const faults = [...errorsOf(record), ...errorsOf(copyAeroToEdition(record, DEFAULT_AERO_EDITION, catalog).record), ...findings.filter((f) => CARD_FAULTS.includes(f.code)).map((f) => f.message)];
+      const total = aeroBattleValue(record, catalog)?.total;
+      if (JSON.stringify(found) !== JSON.stringify(page[id]) || total !== bv || faults.length > 0 || !((unit.card.pv ?? 0) > 0)) wrong.push([id, found, total, faults, unit.card.pv]);
+      expect(record.official, id).toBeUndefined();
+      for (const text of ["Designed by ketsuen_ryu", "The site is gone from the web", from?.page ?? "no page"]) expect(record.notes.notes).toContain(text);
+      expect(record.notes.notes).not.toContain("still online");
+      expect(record.mounts.some((mount) => mount.arc.includes("*")), id).toBe(false);
+    }
+    expect(wrong).toEqual([]);
+    // The one with wings fires some of its guns aft.
+    expect((await fanAeroOf("dragons-teeth-onigumi", noDigest))?.mounts.concat((await fanAeroOf("dragons-teeth-predator", noDigest))?.mounts ?? [], (await fanAeroOf("dragons-teeth-yamamoto", noDigest))?.mounts ?? []).some((mount) => mount.aft === true && mount.arc.endsWith("W"))).toBe(true);
+  });
+
+  it("has the two overweight fighters twice: legal with less fuel, and as printed at Unlimited, each with its reason", async () => {
+    for (const [id, over] of [["dragons-teeth-starfire", "2.5 over the unit's 40"], ["dragons-teeth-tigershark", "3 over the unit's 25"]] as const) {
+      const [legal, printed] = [await fanAeroOf(id, noDigest), await fanAeroOf(`${id}-printed`, noDigest)];
+      if (legal === undefined || printed === undefined) throw new Error(id);
+      expect(checkAero(legal, catalog).filter((f) => f.level !== "note")).toEqual([]);
+      expect([printed.rulesLevel, printed.fuelTons > legal.fuelTons]).toEqual(["unlimited", true]);
+      expect(checkAero(printed, catalog).filter((f) => f.level !== "note").map((f) => [f.level, f.message.includes(over)])).toEqual([["warning", true]]);
+      expect(legal.notes.notes).toContain("This is the legal version");
+      expect(printed.notes.notes).toContain("so it is at Unlimited");
+    }
+  });
+
+  it("keep the stories of their pages in the Dig Digests, under ids that exist", async () => {
+    const { units } = await readDigest<{ units: Record<string, Record<string, string>> }>(DRAGONS_TEETH_DIGEST);
+    const ids = new Set([...[...DRAGONS_TEETH_SHIPS, ...DRAGONS_TEETH_FIGHTERS].map((one) => one.id), ...DRAGONS_TEETH_MECHS.map((row) => row[0])]);
+    expect(Object.keys(units)).toHaveLength(16);
+    for (const [id, story] of Object.entries(units)) {
+      expect(ids.has(id), id).toBe(true);
+      expect(Object.values(story).every((text) => text.length > 100), id).toBe(true);
+    }
   });
 });
 

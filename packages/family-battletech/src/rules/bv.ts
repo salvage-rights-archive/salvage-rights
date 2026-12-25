@@ -58,6 +58,7 @@ import { oneShotId } from "../data/equipment/one-shot";
 import { apocryphalIn } from "../data/rulesets";
 import type { BvGroup, BvOptions } from "../data/bv";
 import { QUAD_LAM } from "../data/quad-lam";
+import { SPACE_LAM } from "../data/space-lam";
 import { automaticCase } from "./case";
 import { physicalDamage, talonsAddedDamage } from "./formulas";
 import { arcLocation, armorTypeAt, armorTypesUsed, industrialRulesOf, mountParts, patchworkActive, superheavyOf, totalHeatSinks, walkMP } from "./mech";
@@ -355,7 +356,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const binTons = (tons: number | undefined) => (tons !== undefined && tons > 0 ? tons : 1);
   // The fan-made quad Land-Air 'Mech has the three modes of a standard one (data/quad-lam.ts).
   const standardLam = record.configuration === "lam" || record.configuration === QUAD_LAM;
-  const isLam = standardLam || record.configuration === "bimodal-lam";
+  const isLam = standardLam || record.configuration === "bimodal-lam" || record.configuration === SPACE_LAM; // the fan-made space one has a bimodal one's two forms (data/space-lam.ts)
   const patchwork = patchworkActive(record);
   const stealth = chassis.armorType === "stealth" && !patchwork; // stealth armor installed as patchwork gives no stealth modifiers (TO:AUE p.189)
   const tsm = tsmOf(record, items) !== undefined;
@@ -377,7 +378,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const unpenalizedRun = masc && supercharger ? Math.ceil(walkMax * 2.5) : supercharger ? walkMax * 2 : masc ? walk * 2 : Math.ceil(walkMax * 1.5);
   const runMP = Math.max(0, unpenalizedRun - penalty.run); // MASC: double the Walking MP, Total Warfare p. 137; running: p. 53
   // A UMU is calculated as if it were a jump jet (TO:AUE p.192, the BattleMech UMU System entry); the highest of the two movements counts.
-  const jumpBase = Math.max(jumpJets(items), items.filter((i) => BV_RULE_ITEMS.superCooledMyomer.umuIds.includes(i.row.id)).length);
+  const jumpBase = Math.max(jumpJets(items, record), items.filter((i) => BV_RULE_ITEMS.superCooledMyomer.umuIds.includes(i.row.id)).length);
   // A Partial Wing adds Jumping MP to a unit that can jump, counted at standard atmosphere: 2 for a light or medium Mech, 1 for a heavy or assault one (TO:AUE pp. 107, 194).
   const partialWing = has(PARTIAL_WING_IDS);
   const jetMP = jumpBase + (partialWing && jumpBase > 0 ? (record.tons <= PARTIAL_WING_BV.mediumMaxTons ? PARTIAL_WING_BV.lightMedium : PARTIAL_WING_BV.heavyAssault) : 0);

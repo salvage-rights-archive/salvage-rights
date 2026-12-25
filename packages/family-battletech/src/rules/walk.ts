@@ -4,6 +4,7 @@
 import { ARMOR } from "../data/chassis";
 import { COOLANT_PACK, coolantPacks, packedSpeed } from "../data/coolant-pack";
 import { SHEET_HEAT_SINKS } from "../data/sheet";
+import { SPACE_LAM } from "../data/space-lam";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypeAt, configurationOf, patchworkActive, slotsTaken, structurePoints, walkMP, weights } from "./mech";
 import type { LocationCode, MechRecord, Mount } from "./mech";
@@ -96,8 +97,11 @@ export function penalisedMovement(walk: number, penalty: Pick<MovementPenalty, "
   return { walk: reduced, run: Math.max(0, Math.ceil(reduced * 1.5) - penalty.run) };
 }
 
-/** Jumping MP: one for each jump jet mounted. */
-export const jumpMP = (items: Item[]) => items.filter((i) => i.row.kind === "jump-jet").length;
+/** Jumping MP: one for each jump jet mounted. A fan-made Space Land-Air 'Mech jumps its Walking MP on its thrusters, without jets (data/space-lam.ts). */
+export const jumpMP = (items: Item[], record: MechRecord): number => {
+  const jets = items.filter((i) => i.row.kind === "jump-jet").length;
+  return record.configuration === SPACE_LAM ? Math.max(jets, walkMP(record) ?? 0) : jets;
+};
 
 // The myomer enhancements: the chassis names the myomer, and the record also carries TSM as its six mounts and MASC as a mount.
 const TSM_ROW = "tsm-is";

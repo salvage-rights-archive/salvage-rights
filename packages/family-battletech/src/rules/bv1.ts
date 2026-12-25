@@ -185,7 +185,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const supercharged = hasThree(L3.superchargerIds);
   const runPenalty = hardened ? L3.hardened.runPenalty : 0; // taken from every running figure below, MASC's and the supercharger's too (p. 90: it "reduces the 'Mech's Running MP")
   const runMP = Math.ceil(walk * 1.5) - runPenalty;
-  const jumpMP = jumpJets(items);
+  const jumpMP = jumpJets(items, record);
   // The highest Target Movement Modifier: running (MASC doubles the Walking MP; triple-strength myomer adds 1 to it first) or jumping, which adds 1.
   // A supercharger works like MASC (Maximum Tech p. 84), so it doubles the Walking MP; with MASC both give 2.5 times, rounded down (p. 84); the factor takes the greatest possible movement (p. 91).
   const superRun = supercharged ? (masc ? Math.floor(walk * 2.5) : walk * ENHANCED_MOVEMENT.mascRunFactor) : 0;
@@ -197,7 +197,8 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   // The most heat movement can make in a turn: running, or jumping (p. 21). An extra-extralight engine runs at 6 and doubles a jump's heat, at least 6 (p. 58); improved jump jets halve a jump's heat, a point for every 2 hexes or
   // part of 2, at least 3 (p. 81), counted as standard jets are otherwise (p. 92). With both, the improved jets' figure is doubled (our reading of pp. 58 and 81, which do not say how the two meet).
   const hot = levelThree && L3.movementHeat.hotEngines.includes(chassis.engine.type);
-  const allImproved = jumpMP > 0 && items.filter((i) => i.row.kind === "jump-jet").every((i) => stemOf(i.row.id) === L3.movementHeat.improvedStem);
+  const jets = items.filter((i) => i.row.kind === "jump-jet");
+  const allImproved = jets.length > 0 && jets.every((i) => stemOf(i.row.id) === L3.movementHeat.improvedStem);
   const jumpHeat = levelThree && allImproved ? Math.max(L3.movementHeat.improvedMinimum, Math.ceil(jumpMP / L3.movementHeat.improvedPerPoint)) : Math.max(MOVEMENT_HEAT.jumpMinimum, jumpMP * MOVEMENT_HEAT.jumpPerHex);
   const movementHeat = Math.max(hot ? L3.movementHeat.running : MOVEMENT_HEAT.running, jumpMP > 0 ? (hot ? Math.max(L3.movementHeat.jumpMinimum, jumpHeat * L3.movementHeat.jumpFactor) : jumpHeat) : 0);
 

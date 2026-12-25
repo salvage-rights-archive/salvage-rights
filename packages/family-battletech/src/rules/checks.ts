@@ -48,6 +48,7 @@ import { locationName, type Layout, type LocationCode, type MechRecord, type Mou
 import { mechOmni } from "./omni";
 import { EXTENDABLE_TURRET_CITE, EXTENDABLE_TURRET_IDS } from "../data/extendable-turret";
 import { QUAD_LAM, QUAD_LAM_CITE, QUAD_LAM_MIN_JETS, QUAD_LAM_NAME } from "../data/quad-lam";
+import { SPACE_LAM, SPACE_LAM_CITE, SPACE_LAM_FUEL, SPACE_LAM_NAME, SPACE_LAM_SAFE_TONS, SPACE_LAM_TARGETING } from "../data/space-lam";
 import { hasPowerPacks, installPack, powerPackFindings, withoutPowerPacks } from "./power-packs";
 import { mountedShields, missingActuators, shieldStats } from "./shields";
 import { equipmentItems, mascOf, movementPenalty, rowOf, stemOf, TSM_ROWS, tsmOf } from "./walk";
@@ -900,11 +901,31 @@ function configurationCheck({ record }: CheckInput): Finding[] {
   return out;
 }
 
+/** The fan-made Space Land-Air 'Mech (data/space-lam.ts): any engine, structure and armor, but a targeting system; and what its weight does to it in the air. */
+function spaceLamCheck(record: MechRecord, catalog: Catalog): Finding[] {
+  const out: Finding[] = [];
+  const cite = SPACE_LAM_CITE;
+  const stems = record.mounts.map((m) => stemOf(rowOf(catalog, record, m)?.id ?? ""));
+  if (!SPACE_LAM_TARGETING.some((stem) => stems.includes(stem))) out.push(finding("lam", "error", `A ${SPACE_LAM_NAME} needs a long-range or anti-aircraft targeting system, or a targeting computer.`, { cite }));
+  for (const m of record.mounts.filter((one) => LAM.bombBays.ids.includes(one.equipmentId ?? ""))) out.push(finding("lam", "error", `A ${SPACE_LAM_NAME} has no bomb bays.`, { where: { mountId: m.id, location: m.location ?? undefined }, cite }));
+  if (!record.mounts.some((m) => m.equipmentId === SPACE_LAM_FUEL)) out.push(finding("lam", "warning", "It has no fuel, so it cannot move in space. Add SLAM Fuel Cells: 1 ton and 1 slot each.", { cite }));
+  if (isPositive(record.tons) && record.tons > SPACE_LAM_SAFE_TONS) {
+    const thrust = (walkMP(record) ?? 0) + 1;
+    out.push(
+      thrust < record.tons / 10
+        ? finding("lam", "warning", `At ${tons(record.tons)} it needs a Safe Thrust of ${num(record.tons / 10)} to stay up, and has ${num(thrust)}: it cannot fly in an atmosphere.`, { cite })
+        : finding("lam", "note", `Over ${tons(SPACE_LAM_SAFE_TONS)}: each turn it flies in an atmosphere costs 2 thrust and 1 point of structure in each arm, leg and side torso.`, { cite }),
+    );
+  }
+  return out;
+}
+
 /** The Land-Air 'Mech construction changes (Interstellar Operations: Alternate Eras, p.108), or the book's own where it prints them (The BattleTech
  * Compendium, p.105). Conversion equipment weight and the landing gear and avionics slots are in weights() and layout(), so a clash on those cells
  * is a slots finding. */
 function lamCheck({ record, catalog }: CheckInput): Finding[] {
-  const lamIds = [...LAM.bombBays.ids, ...LAM.fuelTank.ids];
+  const lamIds = [...LAM.bombBays.ids, ...LAM.fuelTank.ids, SPACE_LAM_FUEL];
+  if (record.configuration === SPACE_LAM) return spaceLamCheck(record, catalog);
   const four = record.configuration === QUAD_LAM;
   if (!own(LAM.conversionPercent, record.configuration) && !four) {
     // Bomb bays and extra fuel tanks are Land-Air 'Mech equipment alone (IO:AE p.108 and the Land-Air BattleMech Components table).

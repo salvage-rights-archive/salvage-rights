@@ -1,6 +1,8 @@
 // 'Mechs that sites still online give as text only, with no file our import could read: built here with credit and a link, and none of their story kept. Light index
 // only; the unit files are in the Dig Digests (rules/live-mechs.ts). A new site is a line of LIVE_MECH_SITES and its rows.
 import { BTBOOKS, BTBOOKS_MECHS, BTBOOKS_WITHOUT_CARD } from "./btbooks-mechs";
+import { DRAGONS_TEETH_MECHS } from "./dragons-teeth-mechs";
+import { DRAGONS_TEETH } from "./dragons-teeth-ships";
 import { OLD_BATTLETECH, OLD_BATTLETECH_MECHS } from "./old-battletech-mechs";
 import { TRO42, TRO42_MECHS, TRO42_WITHOUT_CARD } from "./tro42-mechs";
 
@@ -14,13 +16,15 @@ export interface LiveMechSite {
   readonly edition?: string;
   /** Its jokes, which we build at Unlimited. */
   readonly joke?: true;
+  /** It is no longer online: its pages are the Internet Archive's copies. */
+  readonly gone?: true;
 }
 export const OPEN_TRO: LiveMechSite = { id: "aanhet", maker: "Denebola's Warriors and Open-TRO" };
 const FROGGIE: LiveMechSite = { id: "ajfroggie", maker: "Froggie's BattleTech Page" };
 const INTO_THE_FUTURE: LiveMechSite = { id: "battletechfuture", maker: "Battletech Into The Future", edition: "total-warfare" };
 const COMSTAR_BLOG: LiveMechSite = { id: "comstar_home_blog", maker: "ComStar blog", edition: "total-warfare" };
 const PRIDE: LiveMechSite = { id: "prideanthology", maker: "BattleTech Pride Anthology", edition: "total-warfare" };
-export const LIVE_MECH_SITES: readonly LiveMechSite[] = [OPEN_TRO, FROGGIE, INTO_THE_FUTURE, COMSTAR_BLOG, PRIDE, OLD_BATTLETECH, BTBOOKS, TRO42];
+export const LIVE_MECH_SITES: readonly LiveMechSite[] = [OPEN_TRO, FROGGIE, INTO_THE_FUTURE, COMSTAR_BLOG, PRIDE, OLD_BATTLETECH, BTBOOKS, TRO42, DRAGONS_TEETH];
 
 /** [id, chassis, model, tons, site, its page, designer where the page names one, what a player should know of our build, tons its page leaves unused, the OmniMech it is a configuration of] */
 export type LiveMechRow = readonly [id: string, chassis: string, model: string, tons: number, site: LiveMechSite, page: string, by?: string, remark?: string, unused?: number, omni?: string];
@@ -47,6 +51,7 @@ export const LIVE_MECHS: readonly LiveMechRow[] = [
   ...OLD_BATTLETECH_MECHS,
   ...BTBOOKS_MECHS,
   ...TRO42_MECHS,
+  ...DRAGONS_TEETH_MECHS,
 ];
 
 /** Those with an item that Alpha Strike has no figure for: they have no complete card. */

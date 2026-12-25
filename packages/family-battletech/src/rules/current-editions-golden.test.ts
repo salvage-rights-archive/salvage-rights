@@ -34,7 +34,7 @@ const ADDED_SINCE = new Set([
   // The gear of the old Solaris7 armories' vehicles (data/solaris7-vehicle-gear.ts), held by rules/solaris7-vehicle-gear.test.ts and rules/fan-made-rows.test.ts.
   "advanced-optical-probe-is", "luxury-passenger-bay-is", "vehicle-environmental-sealing-is",
   // The gear of the old Solaris7 armories' 'Mechs (data/solaris7-mech-gear.ts), held by rules/solaris7-mech-gear.test.ts and rules/fan-made-rows.test.ts.
-  "rotary-ac-10-clan", "rotary-ac-20-clan", "ammo-rotary-ac-10-clan", "ammo-rotary-ac-20-clan", "thunderbolt-5-one-shot-is", "recon-pod-is", "torso-scabbard-is", "support-weapon-mount-is", "ammo-support-weapon-mount-is",
+  "rotary-ac-10-clan", "rotary-ac-20-clan", "ammo-rotary-ac-10-clan", "ammo-rotary-ac-20-clan", "thunderbolt-5-one-shot-is", "recon-pod-is", "torso-scabbard-is", "support-weapon-mount-is", "ammo-support-weapon-mount-is", "space-lam-fuel-is",
   "inner-sphere-heavy-laser-is", "captain-railgun-is", "ammo-captain-railgun-is", "naval-gun-16-inch-is", "ammo-naval-gun-16-inch-is",
   "ammo-gauss-rifle-penetrator-is", "ammo-hyper-velocity-lrm-is", "ammo-arrow-iv-falcon-is", "ammo-arrow-iv-falcon-clan", "ammo-thunderbolt-5-falcon-is",
   "rail-gun-is", "ammo-rail-gun-is", "anti-air-lrm-5-is", "ammo-anti-air-lrm-5-is", "anti-air-lrm-10-is", "ammo-anti-air-lrm-10-is", "anti-air-lrm-15-is", "ammo-anti-air-lrm-15-is", "anti-air-lrm-20-is", "ammo-anti-air-lrm-20-is",

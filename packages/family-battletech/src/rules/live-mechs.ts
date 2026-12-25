@@ -1,6 +1,6 @@
 // The text-only 'Mechs of sites still online (data/live-mechs.ts) as Classic records, under the rules of their day: Master Rules, Revised, unless the site names others.
 // An OmniMech is one unit: its base with every configuration the site has, opened by its own id or by the id of a configuration.
-import { liveCredit } from "./live-credit";
+import { siteCredit } from "./live-credit";
 import { LIVE_MECHS, LIVE_MECHS_DIGEST } from "../data/live-mechs";
 import type { LiveMechRow } from "../data/live-mechs";
 import type { Catalog } from "./catalog";
@@ -23,7 +23,7 @@ export interface LiveMechsDigest {
 
 const notesOf = ([, , , , site, page, by, remark]: LiveMechRow): string =>
   [
-    `${liveCredit(site.maker, by)}, and its story is there: ${page}`,
+    siteCredit(site, by, page),
     `Built here under ${site.edition === undefined ? "Master Rules, Revised" : "Total Warfare"}. Where the page does not say which slot an item is in, that is our choice.`,
     ...(remark === undefined ? [] : [remark]),
   ].join(" ");

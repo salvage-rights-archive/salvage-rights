@@ -621,7 +621,9 @@ export const AERO_CHECKS: AeroCheck[] = [typeCheck, weightCheck, engineCheck, lo
 
 /** Every finding for the unit under its own edition. Never throws: a check that fails on a record it does not understand gives a note. */
 export function checkAero(record: AeroRecord, catalog: Catalog): AeroFinding[] {
-  return raiseForPrototypes(record, record.rulesLevel, (rated) => checksOf(rated, catalog));
+  const found = raiseForPrototypes(record, record.rulesLevel, (rated) => checksOf(rated, catalog));
+  // Unlimited: the check still says everything, but nothing it finds blocks the sheet (as runChecks does for a 'Mech).
+  return record.rulesLevel === "unlimited" ? found.map((f) => (f.level === "error" ? { ...f, level: "warning" as const } : f)) : found;
 }
 
 function checksOf(record: AeroRecord, catalog: Catalog): AeroFinding[] {

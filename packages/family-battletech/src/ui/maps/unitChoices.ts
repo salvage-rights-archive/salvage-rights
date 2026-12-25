@@ -110,7 +110,7 @@ function tryRead<T>(read: () => T): T | undefined {
 function mechFromRecord(record: MechRecord, catalog: Catalog | null): { weapons: BoardWeapon[]; mech: NonNullable<UnitChoice["mech"]> } {
   const mounts = record.mounts.map((mount) => ({ id: mount.id, equipmentId: mount.equipmentId, location: arcLocation(mount), ...(mount.rear === true ? { rear: true } : {}) }));
   // A coolant backpack rules out jumping (data/coolant-pack.ts).
-  const jump = catalog === null || coolantPacks(record) > 0 ? undefined : tryRead(() => jumpMP(equipmentItems(record, catalog).items));
+  const jump = catalog === null || coolantPacks(record) > 0 ? undefined : tryRead(() => jumpMP(equipmentItems(record, catalog).items, record));
   const sinks = tryRead(() => heatSinkCapacity(record)) ?? undefined;
   const bare = (arm: "LA" | "RA"): boolean => {
     const actuators = record.arms?.[arm];

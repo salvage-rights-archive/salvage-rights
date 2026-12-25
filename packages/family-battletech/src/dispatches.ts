@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-25",
     kind: "added",
+    title: "A 'Mech that flies in space",
+    text: "Most Land-Air 'Mechs were never made for space. ketsuen ryu wrote rules on the old Solaris7 site for one that is: the Space Land-Air 'Mech. It has two forms, 'Mech and fighter. It jumps without jump jets, and it takes any engine and armor. You can now build one in the 'Mech editor at Fan-made, in any edition, and its record sheet has a page for both forms. The author's two designs are under Fan units: the Valkyrie II, and the Lightning, whose page gave only its weight, speed, fuel and weapons. We worked out the rest of the Lightning, and its page says so.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "added",
+    title: "The fleet of the Dragon's Teeth",
+    text: "A mercenary command with its own shipyard: that was the Dragon's Teeth Mercenary Division, a fan site of about 2001 that is gone. Its author, ketsuen_ryu, wrote the unit's history up to 3095 and built the ships to go with it. Seventeen WarShips are now under Fan units, from the little Faust to the Istari command ship and the Yamato dreadnought, both of 2.4 million tons, with three DropShips and four fighters. Each has a sheet and a card, and where the page told a story, it is there in the author's own words. Two of the fighters, the StarFire and the Tigershark, weigh more than they may as their pages list them. You get both: one with less fuel that is legal, and one just as printed, at Unlimited. Its 'Mechs are on Mordel.net.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "added",
     title: "A star map with the planets of the fans",
     text: "Fan TROs has a new shelf: Planets, a star map you can drag and zoom. Pick a star, or search by system, planet, moon, armory, realm or date: \"draconis 3025\" shows the Combine of that year, and the dates run from 2575 to 3152. Each of our systems opens with its planets, moons, belts and stations. There are 37 that fans made up: Dyrewolfe's Britannic Coalition, whose people fled Terra when the Word of Blake came; the Ring Worlds and the homeworlds of Clan Dire Boar, by James the Dark; Nelson IV, by Crater Mechworks; and the farm planet Inside, by Lone Wolf. You choose whose planets the map shows. Another 290 are official systems where players of the old Solaris7 site set their armories, and where we have an armory's designs, its name opens them. Of four more only the titles are left. The places of the stars and the older borders are the work of the Inner Sphere Cartography Society, the borders after 3062 are from MegaMek's data; where fans did not say how to find their own systems, we guessed, and say so.",
   },

@@ -1,7 +1,8 @@
 // One chassis: its model to choose, the ways to open it, what its maker told of it, and where it came from.
-import { EntryPage } from "@salvage-rights/shared";
+import { DigestStatus, EntryPage, useDigest } from "@salvage-rights/shared";
 import type { ReactNode } from "react";
 import { Link, useLocation, useSearchParams } from "react-router";
+import { DRAGONS_TEETH, DRAGONS_TEETH_DIGEST } from "../../data/dragons-teeth-ships";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { PLEIADES_AERO } from "../../data/pleiades-aero";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
@@ -22,6 +23,34 @@ import "./fan-tro.scss";
 
 const PLEIADES_SPECS = new Map<string, PleiadesAnySpec>([...PLEIADES_DESIGNS, ...PLEIADES_SUITS, ...PLEIADES_AERO].map((spec) => [pleiadesDesignId(spec), spec]));
 const BACK = { to: FAN_UNITS_PAGE, label: "Fan units" };
+
+/** What the pages of a site that is gone tell of its units, by unit id: the words of its maker. */
+interface SiteStories {
+  readonly units: Readonly<Record<string, Readonly<Partial<Record<"overview" | "capabilities" | "deployment" | "variants", string>>>>>;
+}
+const PARTS = [["overview", "Its story"], ["capabilities", "Capabilities"], ["deployment", "Deployment"], ["variants", "Variants"]] as const;
+
+function SiteStory({ id, by }: { id: string; by: string }) {
+  const { data, problem, retry } = useDigest<SiteStories>(DRAGONS_TEETH_DIGEST);
+  if (data === undefined) return <DigestStatus what="its story" problem={problem} retry={retry} />;
+  const story = data.units[id];
+  if (story === undefined) return null;
+  return (
+    <>
+      {PARTS.map(([part, title]) =>
+        story[part] === undefined ? null : (
+          <section key={part}>
+            <h2>{title}</h2>
+            {story[part].split("\n\n").map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </section>
+        ),
+      )}
+      <p className="ft-entry__meta">{`Written by ${by}, word for word.`}</p>
+    </>
+  );
+}
 
 interface Told {
   readonly line?: string;
@@ -71,12 +100,13 @@ function told(unit: FanUnit, models: readonly FanUnit[], name: string): Told {
   }
   if (unit.origin !== undefined) {
     return {
+      ...(unit.maker === DRAGONS_TEETH.maker ? { content: <SiteStory id={unit.id} by={unit.by ?? unit.maker} /> } : {}),
       source: (
         <>
-          <p>Its page is still online, with its story and pictures: read those there. We built it from the figures printed there.</p>
+          <p>{unit.gone === true ? "Its site is gone from the web. We built it from the figures its page printed; the Internet Archive has a copy." : "Its page is still online, with its story and pictures: read those there. We built it from the figures printed there."}</p>
           <p className="ft-links">
             <a className="bt-button bt-button--secondary" href={unit.origin} target="_blank" rel="noreferrer">
-              Original page
+              {unit.gone === true ? "Saved copy of its page" : "Original page"}
             </a>
             <Link className="bt-button bt-button--secondary" to={unit.about}>
               {`${unit.maker}: all its work`}

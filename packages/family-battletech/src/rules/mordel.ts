@@ -100,7 +100,7 @@ const GYRO_WORDS: Record<string, Words> = {
   none: { is: "none" }, // an interface cockpit's 'Mech may go without a gyro (IO:AE p.110)
 };
 /** Mordel's configuration words that are not our id once lowercased. */
-const MORDEL_CONFIGURATIONS: Record<string, string> = { "land-air (standard)": "lam", "land-air (bimodal)": "bimodal-lam", "quad lam": "quad-lam" };
+const MORDEL_CONFIGURATIONS: Record<string, string> = { "land-air (standard)": "lam", "land-air (bimodal)": "bimodal-lam", "quad lam": "quad-lam", "space lam": "space-lam" };
 /** The unit types this importer reads, by Mordel's short code: bm is a BattleMech, im an IndustrialMech. */
 export const UNIT_TYPE_OF: Record<string, MechType> = { bm: "mech", im: "industrialmech" };
 // The IndustrialMech words below (internal combustion, fuel cell, fission, industrial cockpit and Industrial TSM) are our best reading of

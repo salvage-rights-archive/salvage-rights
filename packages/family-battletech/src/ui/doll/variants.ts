@@ -1,6 +1,6 @@
 // Salvage Rights paper doll engine. GPL-3.0-or-later.
 import { mapPath, outline, polygonPath, round, slab, type IDecor } from "./parts-kit";
-import { BACK_WING, frontPod, frontPodWidth, FIGHTER_INSET, FIGHTER_INSET_QUAD, FIXED_WING, FOLDED_WING, ROTOR, SHIELD } from "./parts-variants";
+import { BACK_WING, frontPod, frontPodWidth, FIGHTER_INSET, FIGHTER_INSET_QUAD, FIGHTER_INSET_SPACE, FIXED_WING, FOLDED_WING, ROTOR, SHIELD } from "./parts-variants";
 import { HULL_TOP, STAR_AT, STAR_FACE, topPod } from "./parts-top";
 import { PART_PIVOTS, PARTS, type PartId } from "./parts";
 import { placePoint, type IPlacement } from "./geometry";
@@ -161,7 +161,7 @@ const landAir = (layout: IDollLayout, kind: NonNullable<IDollVariant["lam"]>): I
     const extras: IDollExtra[] =
         kind === "vtol" ? [rotorBehind()]
         : kind === "partial-wing" ? pair("wing-fixed", FIXED_WING, true)
-        : [...wings, { id: "fighter-inset", decor: quad ? FIGHTER_INSET_QUAD : FIGHTER_INSET, at: { x: 0, y: insetDown }, behind: false, uses: ["armor"] }];
+        : [...wings, { id: "fighter-inset", decor: quad ? FIGHTER_INSET_QUAD : kind === "space" ? FIGHTER_INSET_SPACE : FIGHTER_INSET, at: { x: 0, y: insetDown }, behind: false, uses: ["armor"] }];
     return { ...landed, rear, extras: [...(layout.extras ?? []), ...extras] };
 };
 

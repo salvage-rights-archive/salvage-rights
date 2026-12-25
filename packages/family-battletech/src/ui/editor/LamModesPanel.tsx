@@ -11,7 +11,7 @@ export default function LamModesPanel({ record, catalog }: { record: MechRecord;
   return (
     <section className="bt-panel" aria-labelledby="bt-lam-modes" data-lam-panel="">
       <h2 id="bt-lam-modes">Land-Air 'Mech modes</h2>
-      <LamModesBody modes={modes} editionName={editionName(record.editionId)} level={3} />
+      <LamModesBody modes={modes} editionName={editionName(record.editionId)} />
     </section>
   );
 }

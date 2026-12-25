@@ -98,6 +98,14 @@ describe("aerospace rules check", () => {
     expect(checkAero({ ...record, tons: 55 }, catalog).map((f) => f.check)).toContain("official");
   });
 
+  it("at Unlimited says all it finds, but nothing as an error", () => {
+    const heavy = fighter("tw-tm-so", { ...sound, fuelTons: 40 });
+    const [fan, free] = [checkAero({ ...heavy, rulesLevel: "fan-made" }, catalog), checkAero({ ...heavy, rulesLevel: "unlimited" }, catalog)];
+    expect(fan.some((f) => f.level === "error")).toBe(true);
+    expect(free.filter((f) => f.level === "error")).toEqual([]);
+    expect(free.filter((f) => f.level === "warning").map((f) => f.message)).toEqual(expect.arrayContaining(fan.filter((f) => f.level === "error").map((f) => f.message)));
+  });
+
   it("an empty record, an unknown unit type and an unknown edition give findings and no throw", () => {
     const empty = withDefaults({}) as AeroRecord;
     expect(checkAero(empty, catalog).length).toBeGreaterThan(0);

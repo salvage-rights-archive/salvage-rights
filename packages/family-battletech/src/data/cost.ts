@@ -27,6 +27,7 @@ import type { Cite, Checked } from "./chassis";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_PRICES } from "./archaeology-sampson-figures";
 import { PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM, PLEIADES_PILOT_SUIT, PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1 } from "./pleiades-books";
 import { QUAD_LAM_CITE, QUAD_LAM_GEAR_COST } from "./quad-lam";
+import { SPACE_LAM_CITE, SPACE_LAM_COST_SHARE } from "./space-lam";
 
 const TM = "TechManual" as const;
 const IO = "Interstellar Operations: Alternate Eras" as const;
@@ -284,6 +285,8 @@ export const CONFIGURATION_COST: Record<string, { structureFactor?: number; conv
   lam: { conversion: 0.75, cite: { book: IO, page: 181 }, checked: "page" },
   // The fan-made quad Land-Air 'Mech: the Brigade's price for its conversion gear (data/quad-lam.ts).
   "quad-lam": { gear: QUAD_LAM_GEAR_COST, cite: QUAD_LAM_CITE, checked: "text" },
+  // The fan-made Space Land-Air 'Mech: a bimodal one's share, since its article gives no price (data/space-lam.ts).
+  "space-lam": { conversion: SPACE_LAM_COST_SHARE, cite: SPACE_LAM_CITE, checked: "text" },
   "bimodal-lam": { conversion: 0.65, cite: { book: IO, page: 181 }, checked: "page" },
 };
 
@@ -649,10 +652,10 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     prices: { "naval-gun-16-inch": 5_000_000 },
   },
   {
-    // The gear of the old Solaris7 armories' 'Mechs (data/solaris7-mech-gear.ts). All ours: the one-shot Thunderbolt is half its launcher's price, the pod a Recon Camera's.
+    // The gear of the old Solaris7 armories' 'Mechs (data/solaris7-mech-gear.ts). All ours: the one-shot Thunderbolt is half its launcher's price, the pod a Recon Camera's, the fuel cell a Land-Air 'Mech's fuel tank's.
     cite: CLAN_ROTARY_CITE,
     checked: "text",
-    prices: { "rotary-ac-10": 400_000, "rotary-ac-20": 600_000, "thunderbolt-5-one-shot": 25_000, "recon-pod": 10_000, "torso-scabbard": 1_000, "support-weapon-mount": 5_000 },
+    prices: { "rotary-ac-10": 400_000, "rotary-ac-20": 600_000, "thunderbolt-5-one-shot": 25_000, "recon-pod": 10_000, "torso-scabbard": 1_000, "support-weapon-mount": 5_000, "space-lam-fuel": 200 },
   },
   {
     // Ours: the C3 computers' prices (data/dark-phoenix.ts).

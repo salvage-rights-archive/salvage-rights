@@ -2,6 +2,7 @@
 import { DEFAULT_AERO_EDITION } from "./aero";
 import type { AeroPlace } from "./aero-ready-made";
 import { BTBOOKS } from "./btbooks-mechs";
+import { DRAGONS_TEETH_FIGHTERS } from "./dragons-teeth-fighters";
 import type { LiveMechSite } from "./live-mechs";
 import { MEX_FIGHTERS } from "./mex-aero";
 import { TRO42_FIGHTERS } from "./tro42-aero";
@@ -22,6 +23,8 @@ export interface LiveFighter {
   readonly vstol?: true;
   /** The AeroTech edition its page builds it under. */
   readonly edition: string;
+  /** It breaks a rule as its page prints it, and is built so at Unlimited; the remark says which rule. */
+  readonly unlimited?: true;
   readonly year: number;
   readonly tons: number;
   readonly safe: number;
@@ -92,4 +95,5 @@ export const LIVE_FIGHTERS: readonly LiveFighter[] = [
   },
   ...TRO42_FIGHTERS,
   ...MEX_FIGHTERS,
+  ...DRAGONS_TEETH_FIGHTERS,
 ];

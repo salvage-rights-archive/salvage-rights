@@ -1402,6 +1402,11 @@ a.bt-button {
     padding: 0;
   }
 
+  // On paper nothing scrolls: a table that is wide on a phone fits the page.
+  .bt-lampage .bt-aids__scroll {
+    overflow: visible;
+  }
+
   .bt-sheet + .bt-sheet {
     break-before: page;
   }

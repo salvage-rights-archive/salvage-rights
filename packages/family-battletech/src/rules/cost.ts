@@ -6,6 +6,7 @@
 // and the OmniMech's quarter is its own "OmniMech conversion" line (Master Rules, Revised p. 149; The BattleTech Compendium p. 128) where the
 // current books multiply the whole sum by 1.25.
 import { heavierStructureOf } from "../data/heavier-structure";
+import { SPACE_LAM } from "../data/space-lam";
 import { NARROW_HULL_CITE, narrowHullOf } from "../data/narrow-hull";
 import { quirksOffered, reputationFactor } from "./quirks";
 import { CONVERSION_GEAR_COST } from "../data/transformable-gear";
@@ -332,7 +333,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const lam = own(LAM.conversionPercent, record.configuration) === undefined ? undefined : rulesetOf(record.editionId).rules?.lam;
   const special: { structureFactor?: number; conversion?: number; gear?: number; cite: BookPage; checked: Checked } | undefined = !configListed
     ? // A Fan-made body is on no book's list, and has its own price in every edition.
-      configCost?.gear === undefined ? undefined : configCost
+      configCost?.gear === undefined && record.configuration !== SPACE_LAM ? undefined : configCost
     : lam === undefined
       ? configCost
       : { conversion: lam.costFactor, cite: { book: lam.borrowedFrom ?? rulesetOf(record.editionId).rules?.book ?? LAM.cite.book, page: lam.costPage }, checked: "page" };

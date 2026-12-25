@@ -1,6 +1,7 @@
 // The WarShips that the btbooks.ru workshop gives as text, under AeroTech 2, the rules it builds them by: with credit and a link, and none of their story kept. Those of tro42.com (data/tro42-aero.ts) are built the same way.
 import type { AeroPlace, AeroReadyMadeSpec } from "./aero-ready-made";
 import { BTBOOKS } from "./btbooks-mechs";
+import { DRAGONS_TEETH_SHIPS } from "./dragons-teeth-ships";
 import { FROGGIE, FROGGIE_ID } from "./froggie-gear";
 import { OPEN_TRO } from "./live-mechs";
 import type { LiveMechSite } from "./live-mechs";
@@ -9,7 +10,7 @@ import { TRO42_SHIPS } from "./tro42-aero";
 type Figures = Required<Pick<AeroReadyMadeSpec, "chassis" | "model" | "year" | "tons" | "safe" | "si" | "fuelTons" | "armor" | "heatSinks" | "crew" | "bays" | "systems" | "quarters">>;
 export interface LiveShip extends Figures {
   readonly id: string;
-  /** Its weapons and ammunition by arc; a line for two arcs gives what each of the two has. */
+  /** Its weapons and ammunition by arc; a line for two arcs gives what each of the two has. An arc with a star is a wing that fires aft. */
   readonly arms: readonly (readonly [arcs: string, ...items: readonly (readonly [id: string, count: number, tons?: number])[]])[];
   readonly techBase?: "clan";
   /** Where it is not a WarShip. */
@@ -82,6 +83,7 @@ export const LIVE_SHIPS: readonly LiveShip[] = [
   naga("Dystopia", { id: "btbooks-naga-dystopia", sinks: 215, cargo: 116252, missiles: ["FL FR", ["white-shark-is", 1], ["ammo-white-shark-is", 1, 400]], ppc: ["light-n-ppc-is", 2], printedBv: 30605, bv: 31352, remark: DOORS }),
   naga("Dystopia 2.0", { id: "btbooks-naga-dystopia-2", sinks: 2195, cargo: 89732, missiles: ["FL FR", ...barracudas(1)], ppc: ["heavy-n-ppc-is", 3], printedBv: 55303, bv: 56182, remark: DOORS }),
   ...TRO42_SHIPS,
+  ...DRAGONS_TEETH_SHIPS,
   {
     id: "froggie-intruder-ba", from: { site: { id: FROGGIE_ID, maker: FROGGIE }, page: "http://www.ajfroggie.com/battletech/at2/dropships/intruder-ba.htm", by: "Froggie" },
     chassis: "Intruder-BA", model: "Assault Ship", unitType: "dropship", shape: "spheroid", year: 3059, tons: 3200, safe: 4, si: 25, fuelTons: 500, armor: { type: "standard", tons: 90, points: { NO: 460, LS: 380, RS: 380, AF: 320 } },

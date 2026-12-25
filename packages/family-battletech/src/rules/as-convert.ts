@@ -9,6 +9,7 @@
 import { COOLANT_PACK, coolantPacks } from "../data/coolant-pack";
 import { FAN_AS_WEAPON_TABLE, FAN_LRM_AMMO_IDS, FAN_WEAPON_ROW_OF, fanAmmoIds } from "../data/as-convert-fan";
 import { QUAD_LAM } from "../data/quad-lam";
+import { SPACE_LAM } from "../data/space-lam";
 import { isLandAir, lamModes } from "./lam-modes";
 import { ARMOR, ENGINE_TYPES, HEAT_SINKS, STRUCTURE_TYPES } from "../data/chassis";
 import {
@@ -122,7 +123,7 @@ export interface MovementResult {
 export type LamSpecial = { code: "LAM"; ground: number; thrust: number } | { code: "BIM"; thrust: number };
 
 /** The Jumping MP the card's jump Move comes from: the jump jets less a shield's penalty, none when a large shield forbids jumping. */
-const jumpMPOf = (items: Item[], penalty: ReturnType<typeof movementPenalty>) => (penalty.noJump ? 0 : Math.max(0, jumpMP(items) - penalty.jump));
+const jumpMPOf = (items: Item[], penalty: ReturnType<typeof movementPenalty>, record: MechRecord) => (penalty.noJump ? 0 : Math.max(0, jumpMP(items, record) - penalty.jump));
 
 /** How a design names its kept Land-Air body in `asDesigned.kept`: the start of the configuration check's message. */
 export const LAM_BODY = "The Land-Air 'Mech body";
@@ -134,8 +135,8 @@ export function convertMovement(record: MechRecord, catalog: Catalog): Step<Move
   const findings: Finding[] = [];
   const fail = (finding: Finding): Step<MovementResult> => ({ value: null, working, findings: [...findings, finding] });
 
-  // The fan-made four-legged one has the same body in every edition, so its own figures serve (data/quad-lam.ts).
-  if (isLandAir(record.configuration) && record.configuration !== QUAD_LAM && lamModes(record, catalog)?.twoSkills === false && !keepsLamBody(record)) {
+  // The two fan-made ones have the same body in every edition, so their own figures serve (data/quad-lam.ts, data/space-lam.ts).
+  if (isLandAir(record.configuration) && record.configuration !== QUAD_LAM && record.configuration !== SPACE_LAM && lamModes(record, catalog)?.twoSkills === false && !keepsLamBody(record)) {
     return fail({ code: "edition", part: "edition", message: "The Alpha Strike conversion reads the current construction rules' figures. This Land-Air 'Mech is built under an older edition: copy it to the current edition first, check its parts, then convert it.", cite: ASC_PAGES.lam });
   }
   const walk = walkMP(record);
@@ -189,7 +190,7 @@ export function convertMovement(record: MechRecord, catalog: Catalog): Step<Move
     });
   }
 
-  const jumpMPs = jumpMPOf(items, penalty);
+  const jumpMPs = jumpMPOf(items, penalty, record);
   const umuMPs = items.filter((i) => MOVE_EQUIPMENT.umu.includes(stemOf(i.row.id))).length;
   const jump = jumpMPs * MOVE.inchesPerMP.value;
   const umu = umuMPs * MOVE.inchesPerMP.value;
@@ -731,7 +732,7 @@ export function convertMovementHeat(record: MechRecord, catalog: Catalog): Step<
   if (improved > 0 && improved < jets.length) {
     return fail({ code: "mixed-jump-jets", part: "improved and standard jump jets together", message: "The book says what improved jump jets do to jumping heat but not when only some of the jets are improved.", cite: HEAT_PAGES.output });
   }
-  const jumpMPs = jumpMPOf(items, movementPenalty(record, catalog));
+  const jumpMPs = jumpMPOf(items, movementPenalty(record, catalog), record);
   const xxl = MOVEMENT_HEAT.xxlEngines.includes(record.chassis.engine.type);
   let heat: number;
   if (jumpMPs > 0) {

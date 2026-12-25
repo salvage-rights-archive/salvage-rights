@@ -54,7 +54,7 @@ describe("The sites found but not built yet", () => {
   });
 
   it("marks every site with the orange X, from the wiring code, but for those that are built, and turns it yellow or green when games are added", () => {
-    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragonshobbies", "all"], ["fanonwiki", "some"], ["battletechfuture", "all"], ["prideanthology", "all"], ["bcg3025", "all"], ["cavalier_cavalry", "all"], ["comstar_home_blog", "all"], ["aanhet", "all"], ["damageinc", "some"], ["marauder", "some"], ["gaussbear", "some"], ["ajfroggie", "all"], ["mex", "some"], ["oldbattletech", "all"], ["reggnet_darkphoenix", "some"], ["btbooks_ru", "all"], ["tro42", "all"]]);
+    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragons-teeth", "all"], ["dragonshobbies", "all"], ["fanonwiki", "some"], ["battletechfuture", "all"], ["prideanthology", "all"], ["bcg3025", "all"], ["cavalier_cavalry", "all"], ["comstar_home_blog", "all"], ["aanhet", "all"], ["damageinc", "some"], ["marauder", "some"], ["gaussbear", "some"], ["ajfroggie", "all"], ["mex", "some"], ["oldbattletech", "all"], ["reggnet_darkphoenix", "some"], ["btbooks_ru", "all"], ["tro42", "all"]]);
     const sample = NOT_BUILT[0] as ArchaeologyLead;
     expect(leadState({ ...sample, builtIn: ["Classic"] })).toBe("some");
     expect(leadState({ ...sample, builtIn: ["Classic", "Alpha Strike"] })).toBe("all");

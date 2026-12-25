@@ -461,7 +461,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
   const apoWeights = unitType === "mech" && levelAtLeast(level ?? "standard", "licensed-noncanon") ? [...apocryphalIn(edition).keys()].filter((key) => key.startsWith("weight:")).map((key) => Number(key.slice("weight:".length))).filter((t) => Number.isFinite(t) && t > 0) : [];
   // The structure table's rows, plus the rows an edition's own book prints beyond it (Battledroids' 5-ton row, p. 24).
   const editionWeights = Object.keys(ruleset.rules?.structure?.rows ?? {}).map(Number);
-  const tonnages = [...new Set([...TONNAGES.filter((t) => t >= limits.min && t <= limits.max), ...editionWeights, ...apoWeights, ...(heavyOffered && configuration !== "lam" && configuration !== "bimodal-lam" && configuration !== "quad-lam" ? Object.keys(SUPERHEAVY.structure.rows).map(Number) : [])])].sort((a, b) => a - b);
+  const tonnages = [...new Set([...TONNAGES.filter((t) => t >= limits.min && t <= limits.max), ...editionWeights, ...apoWeights, ...(heavyOffered && configuration !== "lam" && configuration !== "bimodal-lam" && configuration !== "quad-lam" && configuration !== "space-lam" ? Object.keys(SUPERHEAVY.structure.rows).map(Number) : [])])].sort((a, b) => a - b);
   const tons = tonnages.includes(draft.tons) ? draft.tons : (tonnages.find((t) => t >= draft.tons) ?? tonnages.at(-1) ?? draft.tons);
 
   // The walking speeds the largest engine in the table allows at this tonnage.

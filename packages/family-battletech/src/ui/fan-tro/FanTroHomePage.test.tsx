@@ -217,6 +217,22 @@ describe("a unit's page", () => {
     expect([...shown].sort()).toEqual(SALVAGE_RIGHTS_PUBLISHER.units.map((unit) => unit.id).sort());
   });
 
+  it("shows the story of a unit whose site is gone, with the saved copy of its page", async () => {
+    show(UnitPage, unitHref("dragons-teeth-tempest"));
+    expect(await screen.findByRole("heading", { name: "Its story" })).toBeTruthy();
+    expect(screen.getByText(/^The Tempest was created to supplement the Blackbird/)).toBeTruthy();
+    expect(screen.getByText("Written by ketsuen_ryu, word for word.")).toBeTruthy();
+    expect(screen.getByText(/Its site is gone from the web/)).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Saved copy of its page" }).getAttribute("href")).toMatch(/^https:\/\/web\.archive\.org\//);
+  });
+
+  it.each(["dragons-teeth-valkyrie-ii", "dragons-teeth-lightning"])("does not call the page of %s online: its site is gone", async (id) => {
+    show(UnitPage, unitHref(id));
+    expect(await screen.findByRole("link", { name: "Saved copy of its page" })).toBeTruthy();
+    expect(screen.getByText(/Its site is gone from the web/)).toBeTruthy();
+    expect(screen.queryByText(/still online/)).toBeNull();
+  });
+
   it("says so when nothing is at the address", () => {
     show(UnitPage, unitHref("no-such-unit"));
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Not found");

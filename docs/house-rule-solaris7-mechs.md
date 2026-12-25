@@ -240,8 +240,9 @@ the same: no heat, damage 1, range 1/2/3, and extra damage to conventional infan
 ## The Protean Space Land-Air 'Mech
 
 A Land-Air 'Mech for space as well as the ground, by ketsuen ryu (24 November 2005). The rules text in the app covers its
-movement, damage and construction. The app does not build one: play it at the table. As a fighter it is hit on these
-tables; a 2 is also a critical hit.
+movement, damage and construction. The 'Mech editor builds one at Fan-made in every edition, and its sheet has a page for
+both forms (`packages/family-battletech/src/data/space-lam.ts`). Its flight is for the table: the map board plays it as a
+'Mech only. As a fighter it is hit on these tables; a 2 is also a critical hit.
 
 | 2D6 | Nose | Aft | Side | Above or below |
 | --- | --- | --- | --- | --- |
@@ -259,4 +260,5 @@ tables; a 2 is also a critical hit.
 
 **Ours:** the article breaks off at a critical hit to the fuel tank, which we treat as a fighter's fuel hit. For "arm or
 leg" we take the arm from above and the leg from below. The conversion gear takes no critical slots, since the article
-names none, and there is no penalty for its weapons on the ground, since the article gives no figure for one.
+names none, and there is no penalty for its weapons on the ground, since the article gives no figure for one. For its
+cost, Battle Value and Alpha Strike card (BIM) we count it as a bimodal Land-Air 'Mech, which has the same two forms.

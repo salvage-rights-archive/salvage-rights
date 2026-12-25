@@ -2,6 +2,7 @@
 // players). Everything else those 'Mechs carry is in a book, read under the edition each was built for. Each item is credited to where the old site had it; what the
 // pages leave open is settled by the Salvage Rights Archive Team and said to be ours.
 import type { Cite } from "./chassis";
+import { SPACE_LAM_CITE, SPACE_LAM_FUEL, SPACE_LAM_RULES, SPACE_LAM_YEAR } from "./space-lam";
 import type { EquipmentGroup } from "../rules/catalog";
 import type { HexapodRule } from "./hexapod";
 
@@ -141,24 +142,7 @@ export const SOLARIS7_MECH_RULES: readonly HexapodRule[] = [
     text: "A quarter of a ton of aiming gear in 1 slot, with modules that change to suit the gun. It holds one ballistic infantry support weapon of up to 250 kg: a support machine gun, a grenade launcher, a recoilless rifle, a sniper rifle. A ton of ammunition is 200 shots.",
     ours: "The weight, the slot, the 250 kg and the 200 shots are Toby's; the page gives no figures for play. Mount and gun count as half a ton together, and whatever gun is in the mount plays the same: no heat, damage 1, range 1/2/3, and extra damage to conventional infantry as a machine gun. The price is a machine gun's, 5,000 C-bills, and the Battle Value is 3, with 1 for a ton of ammunition. The page would also allow the Magshot, but that has a row of its own at its own weight.",
   },
-  {
-    letter: "",
-    title: "Protean Space Land-Air 'Mech: movement",
-    text: "A Land-Air 'Mech that can fight in space. It has two forms, 'Mech and fighter, and none between. Changing costs 2 movement points and happens at the end of the turn; it may be done every turn, but once a turn at most. In each form it moves by that form's rules. As a fighter its safe thrust is its Walking MP + 1 and its maximum thrust half as much again, rounded up. As a 'Mech it jumps its Walking MP without jump jets; without gravity it goes one hex forward at most and turns with the MP left. It burns fuel only in vacuum, and enters and leaves an atmosphere as a fighter does. When it changes and lands in one turn, its legs take the hexes it moved forward times one less than the levels it came down, in groups of 5 on the kick table. In any hex where it is level with the ground it rolls against a crash: 2 if it is changing to a 'Mech, 10 if not, with the usual changes for piloting, terrain and damage.",
-    ours: "The rule is ketsuen ryu's, in our words. The article counts a BattleTech turn as 15 seconds and lets only two weapons fire in a turn of change, but all of them in the minute turns of AeroTech; we keep that. The app does not build or move a Protean: this is for the table.",
-  },
-  {
-    letter: "",
-    title: "Protean Space Land-Air 'Mech: damage",
-    text: "Its parts are sealed one by one. A breach, or damage to the structure, puts nothing out of action: only a critical hit on the item itself does. It ignores the fighter's rule for a hit of a tenth of the armor, but every shot whose two dice show 12 to hit also makes a critical hit. As a 'Mech it uses the 'Mech's hit tables. As a fighter it has its own, by 2D6 from 2 to 12 (2 is also a critical hit). Nose: center torso, right arm, right torso, right torso, center torso, center torso, center torso, left torso, left torso, left arm, head. Aft: center rear, right arm, right arm, right rear, right leg, center rear, left leg, left rear, left arm, left arm, head. Side: that side's torso, the other torso, near arm, center torso, near torso, near torso, near leg, center torso, near arm, the other torso, head. Above or below: center torso, right torso, right arm or leg, right torso, right arm or leg, center torso, left arm or leg, left torso, left arm or leg, left torso, head.",
-    ours: "The rule is ketsuen ryu's, in our words. The article breaks off at a critical hit to the fuel tank: we treat it as a fighter's fuel hit in AeroTech 2. For \"arm or leg\" we take the arm from above and the leg from below. The article calls its weapons slightly less accurate on the ground and gives no figure, so we give no penalty.",
-  },
-  {
-    letter: "",
-    title: "Protean Space Land-Air 'Mech: construction",
-    text: "Build a 'Mech of 20 to 100 tons with any engine, structure and armor, then add conversion gear of a tenth of its tonnage. Fuel comes in cells of 1 ton and 1 slot, each a ton of AeroTech 2 fuel. It must carry a long-range or an anti-air targeting system, or a targeting computer. Torso weapons fire forward, arm weapons to the side and rear torso weapons to the rear, in both forms. Over 55 tons it pays in an atmosphere as a fighter: each turn both arms, both legs and both side torsos take 1 point of structure damage, with rolls for critical hits; 2 thrust go to staying up; and its safe thrust must be a tenth of its tonnage, or it cannot fly. The article's example is the VLF-1P Valkyrie II of 50 tons: XL 300 engine 9.5, cockpit and gyro 6, Endo Steel 2.5, conversion gear 5, fuel 4, Light Ferro-Fibrous armor 8.5, ER PPC with a capacitor 8, two Small X-Pulse Lasers 2, Targeting Computer 3, Guardian ECM 1.5. It walks 6, jumps 6 and flies at 7/11.",
-    ours: "The rule is ketsuen ryu's, in our words. The conversion gear takes no critical slots, since the article names none. The article gives the example's parts and not where they go; we added up the weights, and they come to 50 tons to the half ton.",
-  },
+  ...SPACE_LAM_RULES,
 ];
 
 /** The items' Battle Value and that of a ton of their ammunition, under the old system and the new alike. The rotaries' are worked back from the Battle Values printed for the designs that carry them. */
@@ -167,6 +151,7 @@ export const SOLARIS7_MECH_GEAR_BV: Readonly<Record<string, readonly [bv: number
   "rotary-ac-20-clan": [878, 110],
   "thunderbolt-5-one-shot-is": [13],
   "recon-pod-is": [0],
+  "space-lam-fuel-is": [0],
   "torso-scabbard-is": [0],
   "rail-gun-is": [145, 18],
   "anti-air-lrm-5-is": [64, 8],
@@ -256,6 +241,16 @@ export const SOLARIS7_MECH_GEAR: EquipmentGroup[] = [
         id: "recon-pod-is", name: "Recon Pod", aliases: [], type: "E", availability: [{ from: 2750 }],
         credit: `The Recon Pod is from the armory Kinnetic Impact Weapons Industries of the old Solaris7 site; ${TEAM}.`,
         printedNote: "A camera with a range of 22/44/66 hexes, in any weather and light; works as a Recon Camera (fan-made).",
+      },
+    ],
+  },
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", rulesLevel: "fan-made", checked: "text", tons: 1, slots: 1, units: ["mech"], yearsInferred: true, cite: SPACE_LAM_CITE },
+    items: [
+      {
+        id: SPACE_LAM_FUEL, name: "SLAM Fuel Cell", aliases: [], type: "E", availability: [{ from: SPACE_LAM_YEAR }],
+        credit: `The fuel cell is ketsuen ryu's, from the Space Land-Air 'Mech article on the old Solaris7 site; ${TEAM}.`,
+        printedNote: "80 fuel points for a Space Land-Air 'Mech, used only in vacuum (fan-made).",
       },
     ],
   },

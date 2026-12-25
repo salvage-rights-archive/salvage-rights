@@ -9,6 +9,7 @@ import { LAM_ORDNANCE } from "../data/lam-tables";
 import type { EditionLamMode, EditionLamTable, LamMovement } from "../data/master-rules";
 import { QUAD_LAM, QUAD_LAM_MODE_RULES, quadLamTables } from "../data/quad-lam";
 import { apocryphalIn, rulesetOf } from "../data/rulesets";
+import { SPACE_LAM, SPACE_LAM_BOOK, SPACE_LAM_FUEL, SPACE_LAM_FUEL_PER_TON, SPACE_LAM_RULES, SPACE_LAM_TABLES } from "../data/space-lam";
 import type { Catalog } from "./catalog";
 import { structurePoints, walkMP } from "./mech";
 import type { MechRecord } from "./mech";
@@ -23,9 +24,11 @@ export interface LamFigure {
 export interface LamModeBlock {
   mode: "BattleMech" | "AirMech" | "Fighter";
   figures: LamFigure[];
-  /** The printed page of the figures. */
-  page: number;
+  /** The printed page of the figures; absent for a fan-made body's own. */
+  page?: number;
 }
+/** A table of a book, or of a fan-made body, which has no page. */
+export type LamTable = Omit<EditionLamTable, "page"> & { readonly page?: number };
 export interface LamModes {
   /** The book whose rules these are (the Compendium where the edition borrows them). */
   book: string;
@@ -44,8 +47,8 @@ export interface LamModes {
   /** What the book prints for the modes, as play text. */
   text: readonly EditionLamMode[];
   /** The tables the book prints (conversion limits, critical hits, hit locations, bombs, skills). */
-  tables: readonly EditionLamTable[];
-  /** The fan-made rules a four-legged one adds (data/quad-lam.ts); empty for any other. */
+  tables: readonly LamTable[];
+  /** The fan-made rules a four-legged or a space one adds (data/quad-lam.ts, data/space-lam.ts); empty for any other. */
   houseRules: readonly HexapodRule[];
   /** What the book does not print, in words, so the page can say so. */
   notPrinted: readonly string[];
@@ -82,11 +85,51 @@ export function lamMovementLines(modes: LamModes): { airMech?: string; fighter: 
 /** A product rounded up, with float noise taken off first (6 x 0.33 is 1.98, 3 x 0.33 is 0.99). */
 const up = (x: number): number => Math.ceil(Math.round(x * 1e6) / 1e6);
 
-/** A body with Land-Air modes: the book's two kinds, and the fan-made four-legged one (data/quad-lam.ts). */
-export const isLandAir = (configuration: string): boolean => configuration === "lam" || configuration === "bimodal-lam" || configuration === QUAD_LAM;
+/** A body with Land-Air modes: the book's two kinds, the fan-made four-legged one (data/quad-lam.ts) and the fan-made space one (data/space-lam.ts). */
+export const isLandAir = (configuration: string): boolean => configuration === "lam" || configuration === "bimodal-lam" || configuration === QUAD_LAM || configuration === SPACE_LAM;
+
+/** The fan-made Space Land-Air 'Mech: two forms, the same in every edition, by its author's article (data/space-lam.ts). */
+function spaceLamModes(record: MechRecord, catalog: Catalog): LamModes {
+  const { items } = equipmentItems(record, catalog);
+  const { walk, run } = penalisedMovement(walkMP(record) ?? 0, movementPenalty(record, catalog));
+  const jump = jumpMP(items, record);
+  const safeThrust = walk + 1;
+  const maxThrust = up(safeThrust * 1.5);
+  const fuel = items.filter((i) => i.row.id === SPACE_LAM_FUEL).length * SPACE_LAM_FUEL_PER_TON;
+  return {
+    book: SPACE_LAM_BOOK,
+    apocryphal: false,
+    borrowed: false,
+    bimodal: true,
+    walk,
+    run,
+    jump,
+    fighter: { safeThrust, maxThrust, fuel, structuralIntegrity: 0, bombs: "none", bombBays: 0, bombBayMax: 0 },
+    blocks: [
+      { mode: "BattleMech", figures: [{ label: "Walking", value: String(walk) }, { label: "Running", value: String(run) }, { label: "Jumping", value: String(jump), how: "the Walking MP, without jump jets" }] },
+      {
+        mode: "Fighter",
+        figures: [
+          { label: "Safe Thrust", value: String(safeThrust), how: "the Walking MP and 1" },
+          { label: "Maximum Thrust", value: String(maxThrust), how: "1.5 times Safe Thrust, rounded up" },
+          { label: "Fuel points", value: String(fuel), how: `${String(SPACE_LAM_FUEL_PER_TON)} for each ton, used only in vacuum` },
+          { label: "Damage", value: "structure", how: "it uses its 'Mech armor and internal structure, not structural integrity" },
+        ],
+      },
+    ],
+    text: [],
+    tables: SPACE_LAM_TABLES,
+    houseRules: SPACE_LAM_RULES,
+    notPrinted: [],
+    twoSkills: false,
+    bays: [],
+    alpha: [],
+  };
+}
 
 export function lamModes(record: MechRecord, catalog: Catalog): LamModes | undefined {
   if (!isLandAir(record.configuration)) return undefined;
+  if (record.configuration === SPACE_LAM) return spaceLamModes(record, catalog);
   const quad = record.configuration === QUAD_LAM;
   const bimodal = record.configuration === "bimodal-lam";
   const rules = rulesetOf(record.editionId).rules;
@@ -101,7 +144,7 @@ export function lamModes(record: MechRecord, catalog: Catalog): LamModes | undef
   const base = walkMP(record) ?? 0;
   const moved = penalisedMovement(base, penalty);
   const { items } = equipmentItems(record, catalog);
-  const jump = jumpMP(items);
+  const jump = jumpMP(items, record);
   const { walk, run } = moved;
 
   const amWalk = up(walk * movement.airMechWalk);

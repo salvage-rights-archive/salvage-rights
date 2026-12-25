@@ -63,6 +63,13 @@ const PRINTED: Readonly<Record<string, number>> = { "froggie-hbk-6g": 1283, "fro
   "tro42-pub-u2c-omni-d": 1535, "tro42-industries-osiris": 889,
 };
 
+/** All the unit files are in one large digest: read once, not once for every 'Mech. */
+const files = readDigest<LiveMechsDigest>(LIVE_MECHS_DIGEST);
+const readOnce = <T,>(id: string): Promise<T> => (id === LIVE_MECHS_DIGEST ? (files as Promise<unknown> as Promise<T>) : readDigest<T>(id));
+/** The rows in four parts, each a test with its own time limit. */
+const PART = Math.ceil(LIVE_MECHS.length / 4);
+const PARTS = [0, 1, 2, 3].map((part) => ({ part: part + 1, rows: LIVE_MECHS.slice(part * PART, (part + 1) * PART) }));
+
 let catalog: Catalog;
 beforeAll(async () => {
   catalog = await loadCatalog();
@@ -70,16 +77,17 @@ beforeAll(async () => {
 
 describe("the text-only 'Mechs of sites still online", () => {
   it("has a unit file for each and no e-mail address", async () => {
-    const { mechs } = await readDigest<LiveMechsDigest>(LIVE_MECHS_DIGEST);
+    const { mechs } = await files;
+    expect(PARTS.flatMap(({ rows }) => rows)).toEqual(LIVE_MECHS);
     expect(Object.keys(mechs)).toEqual(LIVE_MECHS.map((row) => row[0]));
     expect(JSON.stringify([mechs, LIVE_MECHS])).not.toMatch(/[\w.]+@[\w-]+\.\w+/);
-    for (const [, , , , site] of LIVE_MECHS) expect(ARCHAEOLOGY_LEADS.find((lead) => lead.id === site.id)?.builtIn).toEqual(["Classic", "Alpha Strike"]);
+    for (const [, , , , site] of LIVE_MECHS) expect(ARCHAEOLOGY_LEADS.find((lead) => lead.id === site.id)?.builtIn).toEqual(expect.arrayContaining(["Classic", "Alpha Strike"]));
   });
 
-  it("gives 'Mechs that weigh what they should, break no rule, have a complete card and name their page", async () => {
-    for (const [id, , , tons, site, page, , remark, unused = 0] of LIVE_MECHS) {
+  it.each(PARTS)("gives 'Mechs that weigh what they should, break no rule, have a complete card and name their page (part $part of 4)", async ({ rows }) => {
+    for (const [id, , , tons, site, page, , remark, unused = 0] of rows) {
       expect(isFanMech(id)).toBe(true);
-      const record = await fanMechOf(id, catalog, readDigest);
+      const record = await fanMechOf(id, catalog, readOnce);
       if (record === undefined) throw new Error(id);
       const conversion = convertClassicMech(record, catalog);
       expect([id, weights(record, catalog.factsOf).total]).toEqual([id, tons - unused]);
@@ -140,9 +148,9 @@ describe("the text-only 'Mechs of sites still online", () => {
       ["tro42-pub-u2c-omni", 5],
     ]);
     for (const [omni, ids] of omnis) {
-      const whole = await fanOmniMechOf(omni, catalog, readDigest);
+      const whole = await fanOmniMechOf(omni, catalog, readOnce);
       expect([omni, whole?.configurationId, whole?.chassis.configurations.map((one) => one.id)]).toEqual([omni, undefined, ids]);
-      expect((await fanOmniMechOf(ids[1] ?? "", catalog, readDigest))?.configurationId).toBe(ids[1]);
+      expect((await fanOmniMechOf(ids[1] ?? "", catalog, readOnce))?.configurationId).toBe(ids[1]);
       const mounts = (whole?.chassis.configurations ?? []).flatMap((one) => one.mounts.map((mount) => mount.id));
       expect([omni, new Set(mounts).size]).toEqual([omni, mounts.length]);
     }

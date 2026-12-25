@@ -291,7 +291,7 @@ export const LAM_BV: Sourced & { cruisePerJumpMP: number; flankFactor: number; a
   flankFactor: 1.5,
   airborneModifier: 1,
   // Each slot of these is counted as a slot of explosive ammunition. "LAM Fuel" (extra fuel tons) is fuel, which the rule names.
-  fuelSlotIds: ["lam-fuel-is", "lam-fuel-tanks-is", "lam-bomb-bay-is"],
+  fuelSlotIds: ["lam-fuel-is", "lam-fuel-tanks-is", "lam-bomb-bay-is", "space-lam-fuel-is"], // the last is the fan-made space one's fuel cell (data/space-lam.ts)
 };
 
 // ---------------------------------------------------------------------------------------------------------------

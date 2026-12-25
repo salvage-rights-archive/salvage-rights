@@ -59,6 +59,8 @@ export interface FanUnit extends ChassisKey {
   readonly by?: string;
   /** Its own page on its maker's site, where that is still online. */
   readonly origin?: string;
+  /** That site is gone, and `origin` is the Internet Archive's copy of the page. */
+  readonly gone?: true;
   /** A second site that shows the same design: its name, its page in the app and the design's own page there. */
   readonly also?: { readonly maker: string; readonly about: string; readonly page: string };
   readonly editor: string;
@@ -413,6 +415,7 @@ const liveMechUnits = (): FanUnit[] =>
       about: siteHref(site.id),
       ...(by === undefined ? {} : { by }),
       origin: page,
+      ...(site.gone === true ? { gone: true as const } : {}),
       editor: `${PAGES.mech.editor}?${query}`,
       sheet: `${PAGES.mech.sheet}?${query}`,
       ...(LIVE_MECHS_WITHOUT_CARD.has(id) ? {} : { card: cardHref(id) }),
@@ -458,6 +461,7 @@ const liveFighterUnits = (): FanUnit[] =>
     about: siteHref(site.id),
     ...(by === undefined ? {} : { by }),
     origin: page,
+    ...(site.gone === true ? { gone: true as const } : {}),
     editor: editorHref(id),
     sheet: sheetHref(id),
     card: cardHref(id),
@@ -483,6 +487,7 @@ const liveShipUnits = (): FanUnit[] => [
       about: siteHref(site.id),
       ...(by === undefined ? {} : { by }),
       origin: page,
+      ...(site.gone === true ? { gone: true as const } : {}),
       editor: editorHref(id),
       sheet: sheetHref(id),
       card: cardHref(id),

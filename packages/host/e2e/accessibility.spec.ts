@@ -54,7 +54,7 @@ test("the Unlimited markers on the build form are text, reachable by keyboard an
     const form = page.getByRole("form", { name: "Build a new one" });
     await form.getByLabel("Rules level").selectOption("unlimited");
     await form.getByLabel("Year").fill("2400");
-    await expectPage(form.getByLabel("Configuration").getByRole("option", { name: "Tripod (not yet)" })).toHaveCount(1);
+    await expectPage(form.getByLabel("Configuration").getByRole("option", { name: "Tripod (not yet)", exact: true })).toHaveCount(1);
     await expectPage(form.getByText("Nothing is hidden at Unlimited", { exact: false })).toBeVisible();
     await form.getByLabel("Configuration").focus();
     await page.keyboard.press("ArrowDown");

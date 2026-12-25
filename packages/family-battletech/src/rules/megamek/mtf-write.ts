@@ -3,6 +3,7 @@
 // structure and armor slots and the items named as MegaMek names them. A resolved OmniMech configuration marks its pods "(OMNIPOD)".
 // What reads it back is `fromMtf` (rules/mordel-files.ts); the corpus test checks that a file read, written and read again is the same.
 import { EXTENDABLE_TURRET_IDS } from "../../data/extendable-turret";
+import { SPACE_LAM } from "../../data/space-lam";
 import { quirkOf } from "../quirks";
 import { quirkWarnings, unitQuirkWords, weaponQuirkWords, written } from "./quirks";
 import type { Catalog } from "../catalog";
@@ -90,6 +91,7 @@ export function mtfBlocked(record: Pick<MechRecord, "configuration" | "mounts" |
   if (record.configuration === "hexapod") return "MegaMek has no six-legged body, so a hexapod cannot be downloaded for MegaMekLab.";
   if (record.configuration === "armless-tripod") return "MegaMek has no tripod without arms and side torsos, so this one cannot be downloaded for MegaMekLab.";
   if (record.configuration === QUAD_LAM) return "MegaMek has no four-legged Land-Air 'Mech, so this one cannot be downloaded for MegaMekLab.";
+  if (record.configuration === SPACE_LAM) return "MegaMek has no Space Land-Air 'Mech, so this one cannot be downloaded for MegaMekLab.";
   if (/narrow-hull$/.test(record.configuration)) return "MegaMek has no narrow hull, so a 'Mech with one cannot be downloaded for MegaMekLab.";
   const turrets: readonly string[] = EXTENDABLE_TURRET_IDS;
   if (record.mounts.some((m) => turrets.includes(m.equipmentId ?? ""))) return "MegaMek has no extendable turret, so a 'Mech that mounts one cannot be downloaded for MegaMekLab.";

@@ -1,27 +1,35 @@
 // A Land-Air 'Mech's three modes (rules/lam-modes.ts): the figures each mode works out to, and the book's own play text for them. It is the second sheet of the
 // record (a printed page of its own) and, as `LamModesBody`, the editor's panel. A borrowed rule says so: the 'Mech is apocryphal where the book prints none.
+import { SPACE_LAM_BOOK } from "../../data/space-lam";
 import { lamModes } from "../../rules/lam-modes";
 import type { LamModes } from "../../rules/lam-modes";
 import type { Catalog } from "../../rules/catalog";
 import type { MechRecord } from "../../rules/mech";
 
+/** A heading with its printed page, where it has one. */
+const paged = (title: string, page: number | undefined): string => (page === undefined ? title : `${title} (p. ${String(page)})`);
+/** The fan-made space one has every rule of its own; the four-legged one changes a book's. */
+const ownRules = (modes: LamModes): boolean => modes.book === SPACE_LAM_BOOK;
+
 /** Where the figures come from: the book, or the older book an edition without Land-Air 'Mech rules borrows from. */
 export function lamSource(modes: LamModes, editionName: string): string {
+  if (ownRules(modes)) return `${modes.book}.`;
   if (modes.houseRules.length > 0) return `A fan-made four-legged Land-Air 'Mech. Its modes use the rules of ${modes.book}, with the changes below.`;
   if (modes.borrowed) return `${editionName} prints no Land-Air 'Mech rules, so this 'Mech is apocryphal here and uses the rules of ${modes.book}.`;
   return `The rules of ${modes.book}.`;
 }
 
-export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamModes; editionName: string; level?: 2 | 3 }) {
-  const Heading = level === 2 ? "h3" : "h4";
+export function LamModesBody({ modes, editionName }: { modes: LamModes; editionName: string }) {
+  // Under an h2 in both places: the sheet page's title and the editor panel's.
+  const Heading = "h3";
   return (
     <>
       <p className="bt-hint" data-lam-source="">
         {lamSource(modes, editionName)}
       </p>
       {modes.houseRules.length > 0 && (
-        <section aria-label="Four legs" data-lam-house="">
-          <Heading>{"Four legs: the fan-made rules"}</Heading>
+        <section aria-label={ownRules(modes) ? "Fan-made rules" : "Four legs"} data-lam-house="">
+          <Heading>{ownRules(modes) ? "The fan-made rules" : "Four legs: the fan-made rules"}</Heading>
           <dl className="bt-lamtext">
             {modes.houseRules.map((rule) => (
               <div key={rule.title}>
@@ -34,7 +42,7 @@ export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamMode
       )}
       {modes.blocks.map((block) => (
         <section key={block.mode} aria-label={`${block.mode} mode`} data-lam-mode={block.mode}>
-          <Heading>{`${block.mode} mode (p. ${String(block.page)})`}</Heading>
+          <Heading>{paged(`${block.mode} mode`, block.page)}</Heading>
           <table className="bt-table">
             <tbody>
               {block.figures.map((figure) => (
@@ -48,7 +56,7 @@ export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamMode
           </table>
         </section>
       ))}
-      <Heading>{`What the book prints for the modes`}</Heading>
+      {modes.text.length > 0 && <Heading>{`What the book prints for the modes`}</Heading>}
       {modes.text.map((mode) => (
         <section key={mode.mode} aria-label={`${mode.mode}, the book's text`}>
           <Heading>{`${mode.mode} (p. ${String(mode.page)})`}</Heading>
@@ -87,7 +95,8 @@ export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamMode
       )}
       {modes.tables.map((table) => (
         <section key={table.title} aria-label={table.title} data-lam-table={table.title}>
-          <Heading>{`${table.title} (p. ${String(table.page)})`}</Heading>
+          <Heading>{paged(table.title, table.page)}</Heading>
+          <div className="bt-aids__scroll" role="region" aria-label={`${table.title}, the table`} tabIndex={0}>
           <table className="bt-table">
             <thead>
               <tr>
@@ -114,6 +123,7 @@ export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamMode
               ))}
             </tbody>
           </table>
+          </div>
           {(table.notes ?? []).map((note) => (
             <p key={note} className="bt-hint">
               {note}
@@ -155,7 +165,7 @@ export default function LamPage({ record, catalog, title, editionName }: { recor
   return (
     <section className="bt-lampage" aria-label={`${title}: Land-Air 'Mech modes`}>
       <h2>{`${title}: Land-Air 'Mech modes`}</h2>
-      <LamModesBody modes={modes} editionName={editionName} level={2} />
+      <LamModesBody modes={modes} editionName={editionName} />
       <p className="bt-quirkpage__source">Not an official record sheet. Made with Salvage Rights, an unofficial fan project.</p>
     </section>
   );

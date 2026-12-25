@@ -1,5 +1,5 @@
 // The fighters, small craft and ships of sites still online (data/live-aero.ts, data/mex-aero.ts, data/live-ships.ts, data/tro42-aero.ts) as records of the edition their page uses, not saved until the player saves one.
-import { liveCredit } from "./live-credit";
+import { liveCredit, siteCredit } from "./live-credit";
 import { DEFAULT_AERO_EDITION } from "../data/aero";
 import { LIVE_FIGHTERS } from "../data/live-aero";
 import { LIVE_CRAFT, LIVE_SHIPS, LIVE_SHIPS_EDITION, shipMounts, shipSource } from "../data/live-ships";
@@ -16,7 +16,7 @@ export const isLiveFighter = (id: string): boolean => LIVE_FIGHTERS.some((one) =
 export async function liveFighterOf(id: string): Promise<AeroRecord | undefined> {
   const design = LIVE_FIGHTERS.find((one) => one.id === id);
   if (design === undefined) return undefined;
-  const { site, page, by, remark, source, unitType = "aerospace-fighter", edition } = design;
+  const { site, page, by, remark, source, unitType = "aerospace-fighter", edition, unlimited } = design;
   const record = aeroSpecRecord(
     { ...design, source: undefined, book: site.maker, page: 1, unitType },
     await loadCatalog(),
@@ -24,8 +24,8 @@ export async function liveFighterOf(id: string): Promise<AeroRecord | undefined>
   delete record.official;
   record.id = id;
   // Only the current edition has rules levels.
-  if (edition === DEFAULT_AERO_EDITION) record.rulesLevel = "fan-made";
-  record.notes = { notes: [source ?? `${liveCredit(site.maker, by)}, and its story is there: ${page}`, ...(remark === undefined ? [] : [remark])].join(" ") };
+  if (edition === DEFAULT_AERO_EDITION) record.rulesLevel = unlimited === true ? "unlimited" : "fan-made";
+  record.notes = { notes: [source ?? siteCredit(site, by, page), ...(remark === undefined ? [] : [remark])].join(" ") };
   return record;
 }
 
@@ -38,11 +38,13 @@ export async function liveShipOf(id: string): Promise<AeroRecord | undefined> {
   const { arms, printedBv, bv, remark, from, unitType = "warship", ...figures } = design;
   const { site, page, by } = shipSource(design);
   const record = aeroSpecRecord({ ...figures, edition: LIVE_SHIPS_EDITION, mounts: shipMounts(arms), book: site.maker, page: 1, unitType, ...(unitType === "dropship" ? { use: "military" as const } : {}) }, await loadCatalog());
+  // An arc with a star is a wing that fires aft.
+  record.mounts = record.mounts.map((mount) => (mount.arc.endsWith("*") ? { ...mount, arc: mount.arc.slice(0, -1), aft: true } : mount));
   delete record.official;
   record.id = id;
   record.notes = {
     notes: [
-      `${liveCredit(site.maker, by)}, and its story is there: ${page}`,
+      siteCredit(site, by, page),
       from === undefined
         ? "Built here under AeroTech 2. Its spare parts are in the cargo bay; its food, life boats and escape pods are the tons left over."
         : Object.keys(figures.quarters).length > 0

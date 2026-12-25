@@ -357,7 +357,7 @@ export const MECH_COMPARE: readonly CompareColumn<MechRecord, OmniChassis>[] = [
       return `${String(heat)} of ${String(heatSinkCapacity(record) ?? "?")}`;
     },
   },
-  { label: "Jump MP", short: "jump", value: (record, catalog) => String(jumpMP(equipmentItems(record, catalog).items)) },
+  { label: "Jump MP", short: "jump", value: (record, catalog) => String(jumpMP(equipmentItems(record, catalog).items, record)) },
   // An edition whose book marks no rules level has no such row.
   { label: "Rules level", short: "rules level", shown: (e) => asksLevels(rulesetOf(e)), value: (record, catalog) => levelRow(configurationLevel(record, catalog)).label },
 ];

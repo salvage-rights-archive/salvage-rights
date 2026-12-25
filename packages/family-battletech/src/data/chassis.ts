@@ -14,6 +14,7 @@ import { PLEIADES_PILOT_SUIT } from "./pleiades-books";
 import { HEDGEHOG_CITE } from "./hedgehog";
 import { HEXAPOD_CITE } from "./hexapod";
 import { QUAD_LAM_CITE, QUAD_LAM_NAME } from "./quad-lam";
+import { SPACE_LAM_CITE, SPACE_LAM_NAME, SPACE_LAM_YEAR } from "./space-lam";
 import { NARROW_HULLS, NARROW_HULL_CITE } from "./narrow-hull";
 import type { GameId } from "./rulesets";
 import type { UnitId } from "./units";
@@ -1458,6 +1459,18 @@ export const SHEET = {
       conversionHalfTon: true,
       size: { HD: 6, CT: 12, LT: 12, RT: 12, FLL: 6, FRL: 6, RLL: 6, RRL: 6 },
       fixed: { FLL: LEG, FRL: LEG, RLL: LEG, RRL: LEG },
+    },
+    // The Space Land-Air 'Mech of ketsuen ryu (data/space-lam.ts), Fan-made in every edition: a biped with conversion gear of a tenth of its weight and no slots for it.
+    "space-lam": {
+      ...LAM_ROW,
+      name: SPACE_LAM_NAME,
+      rulesLevel: "fan-made",
+      techBase: "inner-sphere",
+      availability: [{ from: SPACE_LAM_YEAR }],
+      levelCite: SPACE_LAM_CITE,
+      construction: { cite: SPACE_LAM_CITE, checked: "text" },
+      conversionPercent: 10,
+      conversionHalfTon: true,
     },
     lam: { ...LAM_ROW, name: "Land-Air 'Mech", availability: [{ from: 2688, to: 3085 }], clanAvailability: [{ from: 2688, to: 2825 }], prototypeYear: 2683 },
     "bimodal-lam": { ...LAM_ROW, name: "Bimodal Land-Air 'Mech", availability: [{ from: 2684, to: 2781 }], clanAvailability: [{ from: 2684, to: 2801 }], prototypeYear: 2680 },
