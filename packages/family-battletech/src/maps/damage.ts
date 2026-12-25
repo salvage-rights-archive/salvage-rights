@@ -129,7 +129,7 @@ const destroyed = (state: LocationState | undefined): boolean => state === undef
 
 /**
  * True when the unit is out of the fight: a 'Mech with its head or center torso destroyed, three engine hits or its
- * warrior dead (p. 128); a vehicle with one location's structure gone, or destroyed by a critical hit (p. 128); a
+ * warrior dead (p. 128) or gone from it (maps/ejection.ts); a vehicle with one location's structure gone, or destroyed by a critical hit (p. 128); a
  * platoon with no troopers left (p. 128); a pool unit whose damage reaches its armour.
  */
 export function isOut(unit: BoardUnit): boolean {
@@ -137,7 +137,7 @@ export function isOut(unit: BoardUnit): boolean {
   if (unit.vehicle !== undefined && unit.locations !== undefined && !onMechSheet(unit)) {
     return unit.vehicle.destroyed === true || Object.values(unit.locations).some((state) => destroyed(state));
   }
-  if (unit.locations !== undefined) return destroyed(unit.locations.HD) || destroyed(unit.locations.CT) || engineDestroyed(unit) || warriorDead(unit) || unit.vehicle?.destroyed === true;
+  if (unit.locations !== undefined) return destroyed(unit.locations.HD) || destroyed(unit.locations.CT) || engineDestroyed(unit) || warriorDead(unit) || unit.bailout?.at !== undefined || unit.vehicle?.destroyed === true;
   return damageOf(unit) >= (unit.armour ?? armourFor(unit.tons));
 }
 
@@ -337,7 +337,7 @@ function applyDamage(unit: BoardUnit, code: string, points: number, rear: boolea
   if (unit.locations === undefined || (unit.vehicle !== undefined && !onMechSheet(unit))) return { unit: current, seed: next, notes, line: hit.line };
   // A hit on the head hurts the warrior, even when the armor holds (p. 41).
   if (code === "HD" && options.internal !== true && !destroyed(unit.locations.HD)) {
-    const hurt = hurtWarrior(current, 1, next, "the hit to the head");
+    const hurt = hurtWarrior({ ...current, headHits: (current.headHits ?? 0) + 1 }, 1, next, "the hit to the head");
     current = hurt.unit;
     next = hurt.seed;
     if (hurt.line !== "") notes.push(hurt.line);

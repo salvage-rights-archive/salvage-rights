@@ -11,6 +11,7 @@ import { checkUnit } from "./board-check";
 import { clubOrder, type ClubOrder } from "./clubbing";
 import { afterOrder, infantryOrder, type InfantryOrder } from "./infantry-attacks";
 import { salvageOrder, type SalvageOrder } from "./salvage";
+import { ejectionOrder, type EjectionOrder } from "./ejection";
 import { boardMap, withLog } from "./board-state";
 import { gyroState, legState, legsOf } from "./critical";
 import { endPhase } from "./endphase";
@@ -48,11 +49,12 @@ export type BoardOrder =
   | { kind: "fire"; from: Hex; to: Hex }
   | ClubOrder
   | InfantryOrder
-  | SalvageOrder;
+  | SalvageOrder
+  | EjectionOrder;
 
 export type BoardResult = { board: ClassicBoard; lines: string[] } | { error: string };
 
-type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "raise" | "stand" | "mode" | "fire" }> | ClubOrder | InfantryOrder | SalvageOrder;
+type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "raise" | "stand" | "mode" | "fire" }> | ClubOrder | InfantryOrder | SalvageOrder | EjectionOrder;
 type SetupOrder = Exclude<BoardOrder, PlayOrder>;
 
 /** What a play order reads and changes. */
@@ -131,6 +133,7 @@ function unitOrder(play: Play, order: Exclude<PlayOrder, { kind: "initiative" | 
   const { map, units, turn, rules } = play;
   const { column, row } = held;
   if (held.modes?.changing !== undefined) return { error: `${held.name} is changing to ${held.modes.changing}: it neither moves nor fires this turn (Salvage Rights Archive Team: Transformable Units, section 10.1).` };
+  if (held.bailout?.at !== undefined && order.kind !== "eject" && order.kind !== "climb" && order.kind !== "return") return { error: `There is no one in the cockpit of ${held.name}.` };
   switch (order.kind) {
     case "move":
       return move(play, held, order.to, order.jump);
@@ -181,6 +184,10 @@ function unitOrder(play: Play, order: Exclude<PlayOrder, { kind: "initiative" | 
     case "shake":
     case "disperse":
       return infantryOrder(play, order, held);
+    case "eject":
+    case "climb":
+    case "return":
+      return ejectionOrder(play, order, held);
   }
 }
 

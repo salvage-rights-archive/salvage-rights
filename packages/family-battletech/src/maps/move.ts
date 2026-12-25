@@ -109,6 +109,7 @@ export function stuckProblem(unit: Movable): string | null {
   if (unit.unconscious === true) return `The warrior of ${name} is unconscious, so it cannot move (p. 41).`;
   if (unit.vehicle?.immobile === true) return `${name} is immobile (pp. 193-194).`;
   if (unit.planted === true) return `${name} has fired weapons it cannot move with in the same turn (p. 213; TO:AUE p. 123).`;
+  if (unit.bailout?.hatch === true) return `The warrior of ${name} has climbed out or in, and it does nothing more this turn.`;
   if (unit.arms === "spent") return `${name} has used its arms, and does nothing more this turn.`;
   return null;
 }

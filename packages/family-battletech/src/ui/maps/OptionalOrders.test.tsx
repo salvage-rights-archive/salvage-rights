@@ -6,6 +6,7 @@ import { CLUBBING_ID } from "../../maps/options/clubbing";
 import { INFANTRY_ATTACKS_ID } from "../../maps/options/infantry-against-mechs";
 import { NO_RULES, NO_SELECTION, withOption, withSetting } from "../../maps/play-options";
 import { rulesFor } from "../../maps/play-options-registry";
+import { EJECTION_ID } from "../../maps/options/ejection";
 import { SALVAGE_ID } from "../../maps/options/mech-salvage";
 import { slotsOf, testMech } from "../../maps/test-mech";
 import type { BoardUnit } from "../../maps/units";
@@ -94,6 +95,24 @@ describe("the buttons of the optional attack rules", () => {
     show(searched, [searched], { rules: salvage });
     expect(names()).toEqual([]);
     expect(optionWords(searched)).toMatch(/^Salvage: armor 21 of 42\./);
+  });
+
+  it("offers the warrior the seat, the torso turn and the hatch, and the way back in", () => {
+    const ejection = rulesFor(withOption(NO_SELECTION, EJECTION_ID, true), "total-warfare");
+    const { onOrder } = show(blue(), [blue()], { rules: ejection });
+    expect(names()).toEqual(["Eject", "Turn the torso left and eject", "Turn the torso right and eject", "Climb out by hand"]);
+    fireEvent.click(screen.getByRole("button", { name: "Turn the torso left and eject: Blue" }));
+    expect(onOrder).toHaveBeenCalledWith({ kind: "eject", at: { column: 4, row: 4 }, pivot: -1 }, 1);
+    cleanup();
+    show(blue(), [blue()], { rules: ejection, mine: false });
+    expect(names()).toEqual([]);
+    cleanup();
+    const empty = blue({ bailout: { at: { column: 4, row: 4 }, points: 3 } });
+    const back = show(empty, [empty], { rules: ejection });
+    expect(names()).toEqual(["Climb back in"]);
+    fireEvent.click(screen.getByRole("button", { name: "Climb back in: Blue" }));
+    expect(back.onOrder).toHaveBeenCalledWith({ kind: "return", at: { column: 4, row: 4 } }, 1);
+    expect(optionWords(empty)).toBe("Its warrior stands beside it: 3 of 60 points taken.");
   });
 
   it("gives each side its own buttons on a 'Mech with infantry on it", () => {

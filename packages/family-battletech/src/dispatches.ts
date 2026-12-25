@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-25",
     kind: "added",
+    title: "Punch out",
+    text: "A fourth old rule for the map board, from Stardate magazine, 1987: a MechWarrior can eject. Roll to get clear of the 'Mech, then roll to land, and hope for open ground. A warrior with time to spare may climb out by hand instead, and climb back in later. Switch on Ejection under Optional rules.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "added",
     title: "Search a wreck for parts",
     text: "A third old rule for the map board, from Stardate magazine, 1987: when the field is yours, search a wrecked 'Mech. The board lists what is left on its sheet, rolls a die for each part, and tells you how much of the armor, the engine, the weapons and the rest is worth taking. Switch on 'Mech salvage under Optional rules.",
   },

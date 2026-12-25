@@ -12,6 +12,7 @@
  *    Avoid number its heat reaches, and by itself below 14 (p. 160). Life support hit: the warrior takes 1 point with
  *    heat 15 to 25, 2 at 26 or more (p. 127).
  * 3. An unconscious warrior of that side tries to wake (p. 42).
+ * 4. A mode change ends, and with the ejection rule a trapped warrior, a cockpit fire and a warrior outside get their turn.
  *
  * Our readings: the board keeps one side's half of a turn at a time, so the Heat Phase and the End Phase work is done
  * for the side whose turn ends, and a warrior knocked out before its side's turn ended tries to wake at that end; the
@@ -22,6 +23,7 @@ import { rollDice } from "@salvage-rights/shared";
 import { ammoExplosionAvoid, shutdownAvoid } from "../data/tw-damage-tables";
 import { heatExplosion, hitsOn } from "./critical";
 import { explode, isOut } from "./damage";
+import { cockpitTurn, ejectionFor } from "./ejection";
 import { terrainAt, type MapFile } from "./format";
 import { endOfTurn } from "./move";
 import { fall, resolvePending } from "./pilot";
@@ -127,12 +129,22 @@ function rulesHeat(units: readonly BoardUnit[], ending: 0 | 1, map: MapFile | un
   });
 }
 
+/** With the ejection rule on, whether the 'Mech has been damaged since its own last turn: noted as the other side's turn ends, dropped at the end of its own. */
+function marked(unit: BoardUnit, ending: 0 | 1, rules: PlayRules): BoardUnit {
+  if (unit.side !== ending) return (unit.phaseDamage ?? 0) > 0 && ejectionFor(rules, unit) !== null ? { ...unit, struck: true } : unit;
+  if (unit.struck === undefined) return unit;
+  const next = { ...unit };
+  delete next.struck;
+  return next;
+}
+
 /** The end of `ending`'s turn, on the turn's seed, with the rules in force. */
 export function endPhase(units: readonly BoardUnit[], ending: 0 | 1, seed: number, map?: MapFile, rules: PlayRules = NO_RULES): EndPhase {
   let next = seed;
   const lines: string[] = [];
   // 1. The rolls the phase left waiting, for every unit (p. 60).
-  const settled = units.map((unit) => {
+  const settled = units.map((one) => {
+    const unit = marked(one, ending, rules);
     if (isOut(unit)) {
       const quiet = { ...unit };
       delete quiet.pending;
@@ -169,5 +181,7 @@ export function endPhase(units: readonly BoardUnit[], ending: 0 | 1, seed: numbe
     lines.push(done.text);
     return done.unit;
   });
-  return { units: changed, seed: next, lines };
+  // 5. What the way out of a cockpit left waiting (maps/ejection.ts).
+  const left = cockpitTurn(changed, ending, next);
+  return { units: left.units, seed: left.seed, lines: [...lines, ...left.lines] };
 }

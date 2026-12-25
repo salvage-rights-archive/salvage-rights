@@ -17,11 +17,12 @@ import { REVERSE_OMNIMECH } from "./options/reverse-omnimech";
 import { CLUBBING } from "./options/clubbing";
 import { INFANTRY_ATTACKS } from "./options/infantry-against-mechs";
 import { MECH_SALVAGE } from "./options/mech-salvage";
+import { EJECTION } from "./options/ejection";
 import { CURRENT_EDITIONS } from "../data/editions";
 import { readSelection, resolveSettings, scopeOf, type ActiveOption, type PlayOption, type PlayOptionSelection, type PlayRules } from "./play-options";
 
 /** Every option the app ships, in the order the panel lists them. */
-export const PLAY_OPTIONS: PlayOption[] = [EXTENDED_RANGE, LOW_GRAVITY, VACUUM, ATMOSPHERE, AUTOROTATION, REVERSE_OMNIMECH, CLUBBING, INFANTRY_ATTACKS, MECH_SALVAGE];
+export const PLAY_OPTIONS: PlayOption[] = [EXTENDED_RANGE, LOW_GRAVITY, VACUUM, ATMOSPHERE, AUTOROTATION, REVERSE_OMNIMECH, CLUBBING, INFANTRY_ATTACKS, MECH_SALVAGE, EJECTION];
 
 /** How an option stands: canon, Licensed non-canon, or the team's own Fan-made house rule. */
 export type PlayOptionStanding = RuleStanding | "fan-made";

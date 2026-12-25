@@ -136,6 +136,11 @@ export interface BoardUnit {
   pending?: PendingRoll[];
   /** A Combat Vehicle's damage that is not armor: motive damage and critical hits (pp. 192-198). */
   vehicle?: VehicleState;
+  /** How many hits the head has taken, and whether the 'Mech has been damaged since its own last turn: the ejection roll reads them (maps/ejection.ts). */
+  headHits?: number;
+  struck?: true;
+  /** The warrior's way out of the 'Mech (maps/ejection.ts). */
+  bailout?: Bailout;
   /** What a search of the wreck found (maps/salvage.ts); a wreck is searched once. */
   salvage?: SalvagedPart[];
   /** True for a platoon that fired a field gun, or weapons it cannot move with, this turn: it stays where it is (TO:AUE p. 123). */
@@ -221,6 +226,26 @@ export interface TrooperState {
   hit?: number;
   /** True when a mechanized trooper has taken the first of the two points that eliminate it (p. 217). */
   hurt?: true;
+}
+
+/** What leaving the 'Mech, or trying to, has left behind (maps/ejection.ts). */
+export interface Bailout {
+  /** Where the warrior is on the ground, on the map or off it: the 'Mech's own hex after climbing out. Absent while in the cockpit. */
+  at?: { column: number; row: number };
+  /** True once the ejection seat has fired. */
+  seat?: true;
+  /** MechWarrior points on the warrior under a whole hit of ten. */
+  points?: number;
+  /** Broken arms and legs. */
+  broken?: number;
+  /** The turns the warrior is still trapped; 0 once free to climb out with no roll. */
+  wait?: number;
+  /** True when the warrior is trapped for good. */
+  stuck?: true;
+  /** True while the cockpit burns. */
+  fire?: true;
+  /** True in the turn the warrior climbed out or in: the 'Mech does nothing else. */
+  hatch?: true;
 }
 
 /** One part of a searched wreck: the points its sheet had left, and those of use (maps/salvage.ts). */
@@ -540,6 +565,27 @@ function readOptional(map: MapFile, unit: BoardUnit, value: Record<string, unkno
   }
   if (value.dispersed === true) unit.dispersed = true;
   if (value.planted === true) unit.planted = true;
+  const headHits = whole(value.headHits);
+  if (headHits !== undefined && headHits > 0) unit.headHits = headHits;
+  if (value.struck === true) unit.struck = true;
+  if (isObject(value.bailout) && unit.role === "mech") {
+    const { at, seat, points, broken, wait, stuck, fire, hatch } = value.bailout;
+    const place = isObject(at) && Number.isInteger(at.column) && Number.isInteger(at.row) ? { column: at.column as number, row: at.row as number } : undefined;
+    const under = whole(points);
+    const limbs = whole(broken);
+    const turns = whole(wait);
+    const bailout: Bailout = {
+      ...(place === undefined ? {} : { at: place }),
+      ...(seat === true ? { seat } : {}),
+      ...(under === undefined || under === 0 ? {} : { points: Math.min(9, under) }),
+      ...(limbs === undefined || limbs === 0 ? {} : { broken: Math.min(4, limbs) }),
+      ...(turns === undefined ? {} : { wait: turns }),
+      ...(stuck === true ? { stuck } : {}),
+      ...(fire === true ? { fire } : {}),
+      ...(hatch === true ? { hatch } : {}),
+    };
+    if (Object.keys(bailout).length > 0) unit.bailout = bailout;
+  }
   if (Array.isArray(value.salvage)) {
     unit.salvage = value.salvage.flatMap((one): SalvagedPart[] => {
       if (!isObject(one) || typeof one.part !== "string") return [];

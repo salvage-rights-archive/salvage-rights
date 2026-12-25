@@ -60,15 +60,21 @@ function structureRows(tons: number): StructureRow[] {
 
 const columnOf = (code: string): keyof StructureRow => (code === "CT" ? "ct" : code === "LT" || code === "RT" ? "side" : code === "LA" || code === "RA" || code === "LM" || code === "RM" || code === "CM" ? "arm" : "leg");
 
+/** The internal structure a location of this 'Mech may start with, the usual figure first. */
+export function structureStandards(unit: BoardUnit, code: string): number[] {
+  const superheavy = unit.tons > SUPERHEAVY.standardMaxTons;
+  if (code === "HD") return [superheavy ? SUPERHEAVY.structure.headPoints : HEAD_STRUCTURE.points];
+  const standard = structureRows(unit.tons).map((row) => row[columnOf(code)]);
+  if (code === "CT" && isHedgehogBody(unit.locations) && unit.tons === HEDGEHOG_STRUCTURE.tons) standard.push(HEDGEHOG_STRUCTURE.CT);
+  return standard;
+}
+
 /** A 'Mech's locations: each has the structure of its tonnage and no more armor than it holds (9 on the head, twice the structure elsewhere). */
 function mechLocations(unit: BoardUnit, locations: Partial<Record<string, LocationState>>): string | null {
   const superheavy = unit.tons > SUPERHEAVY.standardMaxTons;
-  const rows = structureRows(unit.tons);
   for (const [code, place] of Object.entries(locations)) {
     if (place === undefined) continue;
-    const standard = code === "HD" ? [superheavy ? SUPERHEAVY.structure.headPoints : HEAD_STRUCTURE.points] : rows.map((row) => row[columnOf(code)]);
-    if (code === "CT" && isHedgehogBody(locations) && unit.tons === HEDGEHOG_STRUCTURE.tons) standard.push(HEDGEHOG_STRUCTURE.CT);
-    if (!standard.includes(place.structure)) return `the ${code} does not have the internal structure of its tonnage.`;
+    if (!structureStandards(unit, code).includes(place.structure)) return `the ${code} does not have the internal structure of its tonnage.`;
     const most = code === "HD" ? (superheavy ? SUPERHEAVY.structure.headMaxArmor : HEAD_MAX_ARMOR.points) : place.structure * 2;
     // An older book, or a rule in force, lets the rear of a torso take the location's maximum of its own.
     if (place.armor < 0 || place.armor > printed(most) || (place.rear ?? 0) < 0 || (place.rear ?? 0) > printed(most)) return `the ${code} carries more armor than it can hold.`;
@@ -110,7 +116,7 @@ function used(unit: BoardUnit, allowed: number): boolean {
     (unit.damage ?? 0) !== allowed ||
     [unit.spent, unit.heat, unit.hexes, unit.heatBuilt, unit.pilotHits, unit.phaseDamage, unit.twist].some(some) ||
     [unit.fired, unit.jumped, unit.prone, unit.armsFlipped, unit.unconscious, unit.shutdown, unit.immobile, unit.dispersed, unit.planted].some((flag) => flag === true) ||
-    [unit.limbs, unit.club, unit.arms, unit.frozen, unit.riders, unit.foam, unit.dented, unit.salvage].some((left) => left !== undefined) ||
+    [unit.limbs, unit.club, unit.arms, unit.frozen, unit.riders, unit.foam, unit.dented, unit.salvage, unit.bailout, unit.headHits, unit.struck].some((left) => left !== undefined) ||
     (unit.pending?.length ?? 0) > 0 ||
     Object.values(unit.slots ?? {}).some((list) => (list ?? []).some((slot) => slot.hit === true)) ||
     (unit.weapons ?? []).some((weapon) => weapon.jammed === true || (weapon.lost ?? 0) > 0) ||

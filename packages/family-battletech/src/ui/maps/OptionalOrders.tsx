@@ -1,9 +1,10 @@
-// The buttons of the optional rules beside a unit on the map board (maps/clubbing.ts, maps/infantry-attacks.ts, maps/salvage.ts), each shown only while its rule is on for that unit, and the words for what the rules
+// The buttons of the optional rules beside a unit on the map board (maps/clubbing.ts, maps/infantry-attacks.ts, maps/salvage.ts, maps/ejection.ts), each shown only while its rule is on for that unit, and the words for what the rules
 // leave on it: a club in its hands, a locked shoulder, infantry climbing it.
 import { useState } from "react";
 import type { BoardOrder } from "../../maps/board-actions";
 import { clubProblem, clubbingFor, grabProblem, limbWords, limbsAt } from "../../maps/clubbing";
 import { LOCATION_WORDS } from "../../maps/damage";
+import { bailoutWords, climbProblem, ejectProblem, ejectionFor, pivotProblem, returnProblem } from "../../maps/ejection";
 import type { HexCoord, MapFile } from "../../maps/format";
 import { assaultProblem, infantryRuleFor, ridersProblem, type AssaultHow } from "../../maps/infantry-attacks";
 import type { PlayRules } from "../../maps/play-options";
@@ -28,6 +29,7 @@ export function optionWords(held: BoardUnit): string {
     held.riders === undefined ? "" : `${held.riders.unit.name} is climbing it.`,
     held.foam === undefined ? "" : `Foam on its heat sinks: ${String(held.foam)} less heat sunk a turn.`,
     held.dispersed === true ? "Dispersed." : "",
+    bailoutWords(held),
     held.salvage === undefined ? "" : salvageWords(held.salvage),
   ]
     .filter((part) => part !== "")
@@ -139,6 +141,23 @@ function RiderOrders({ held, turn, mine, ownSide, onOrder }: Props) {
   );
 }
 
+function WarriorOrders({ held, map, rules, onOrder }: Props) {
+  if (ejectionFor(rules, held) === null) return null;
+  const at = place(held);
+  const eject = (pivot: -1 | 0 | 1): void => onOrder({ kind: "eject", at, pivot }, held.side);
+  const seat = ejectProblem(map, held, rules) === null;
+  const turns = seat && pivotProblem(held) === null;
+  return (
+    <>
+      {seat && <OrderButton text="Eject" name={held.name} onClick={() => eject(0)} />}
+      {turns && <OrderButton text="Turn the torso left and eject" name={held.name} onClick={() => eject(-1)} />}
+      {turns && <OrderButton text="Turn the torso right and eject" name={held.name} onClick={() => eject(1)} />}
+      {climbProblem(held, rules) === null && <OrderButton text="Climb out by hand" name={held.name} onClick={() => onOrder({ kind: "climb", at }, held.side)} />}
+      {returnProblem(held, rules) === null && <OrderButton text="Climb back in" name={held.name} onClick={() => onOrder({ kind: "return", at }, held.side)} />}
+    </>
+  );
+}
+
 /** Either side may search a wreck, so the button goes to the side whose turn it is. */
 function WreckOrders({ held, rules, active, ownSide, onOrder }: Props) {
   if (salvageFor(rules, held) === null || held.role !== "mech" || held.slots === undefined || held.salvage !== undefined || !isOut(held) || (ownSide !== null && ownSide !== active)) return null;
@@ -150,6 +169,7 @@ export default function OptionalOrders(props: Props) {
     <>
       {props.mine && <ClubOrders {...props} />}
       {props.mine && <PlatoonOrders {...props} />}
+      {props.mine && <WarriorOrders {...props} />}
       <RiderOrders {...props} />
       <WreckOrders {...props} />
     </>
