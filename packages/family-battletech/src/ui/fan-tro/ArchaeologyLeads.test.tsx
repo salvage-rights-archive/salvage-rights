@@ -6,7 +6,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { ARCHAEOLOGY_LEADS, LEAD_KINDS } from "../../data/archaeology-leads";
 import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
 import { ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
-import { SITE_RULES } from "../../data/site-rules";
+import { SITE_RULES, rulePageOf } from "../../data/site-rules";
 import { SITE_SCENARIOS } from "../../data/site-scenarios";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { bayHref, leadDigest, leadMeta, leadState, leadTotals, leadWorkCount, scenarioHref, siteHref, totalLine } from "./archaeology";
@@ -54,7 +54,7 @@ describe("The sites found but not built yet", () => {
   });
 
   it("marks every site with the orange X, from the wiring code, but for those that are built, and turns it yellow or green when games are added", () => {
-    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragons-teeth", "all"], ["dragonshobbies", "all"], ["fanonwiki", "some"], ["battletechfuture", "all"], ["prideanthology", "all"], ["bcg3025", "all"], ["cavalier_cavalry", "all"], ["comstar_home_blog", "all"], ["aanhet", "all"], ["damageinc", "some"], ["marauder", "some"], ["gaussbear", "some"], ["ajfroggie", "all"], ["mex", "some"], ["oldbattletech", "all"], ["reggnet_darkphoenix", "some"], ["btbooks_ru", "all"], ["tro42", "all"]]);
+    expect(ARCHAEOLOGY_LEADS.filter((lead) => leadState(lead) !== "none").map((lead) => [lead.id, leadState(lead)])).toEqual([["dragons-teeth", "all"], ["dragonshobbies", "all"], ["fanonwiki", "some"], ["battletechfuture", "all"], ["prideanthology", "all"], ["bcg3025", "all"], ["cavalier_cavalry", "all"], ["comstar_home_blog", "all"], ["aanhet", "all"], ["damageinc", "some"], ["marauder", "some"], ["gaussbear", "some"], ["ajfroggie", "all"], ["henderson", "some"], ["mex", "some"], ["oldbattletech", "all"], ["reggnet_darkphoenix", "some"], ["btbooks_ru", "all"], ["tro42", "all"]]);
     const sample = NOT_BUILT[0] as ArchaeologyLead;
     expect(leadState({ ...sample, builtIn: ["Classic"] })).toBe("some");
     expect(leadState({ ...sample, builtIn: ["Classic", "Alpha Strike"] })).toBe("all");
@@ -164,9 +164,9 @@ describe("The sites found but not built yet", () => {
       // A site that is gone links the saved copies of its pages.
       if (lead?.offline === true) for (const [, url] of site.pages) expect(url).toMatch(/^https:\/\/web\.archive\.org\//);
       show(ArchaeologySitePage, `/?id=${site.id}`);
-      expect(screen.getByRole("link", { name: "Its table rules" }).getAttribute("href"), site.id).toContain(`rule?id=${site.id}`);
+      expect(screen.getByRole("link", { name: site.rulePage === undefined ? "Its table rules" : `Rules: ${site.name}` }).getAttribute("href"), site.id).toMatch(new RegExp(`rule\\?id=${rulePageOf(site)}$`));
       cleanup();
-      show(RulePage, `/?id=${site.id}`);
+      show(RulePage, `/?id=${rulePageOf(site)}`);
       expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(site.name);
       expect(screen.getByRole("link", { name: `From ${site.maker}` }).getAttribute("href")).toBe(siteHref(site.id));
       expect(screen.getAllByRole("link", { name: /: original page$/ })).toHaveLength(site.pages.length);
@@ -174,6 +174,18 @@ describe("The sites found but not built yet", () => {
       expect(new Set(site.rules.map((rule) => rule.title)).size, site.id).toBe(site.rules.length);
       cleanup();
     }
+  });
+
+  it("shows the Gauss Bear's card game rules word for word, with their tables", async () => {
+    expect(new Set(SITE_RULES.map(rulePageOf)).size).toBe(SITE_RULES.length);
+    show(RulePage, "/?id=gaussbear-cards");
+    expect(await screen.findByRole("heading", { name: "The rules, word for word" })).toBeTruthy();
+    expect(await screen.findByRole("heading", { name: "Converting Speed (or why is the Dasher so quick)" })).toBeTruthy();
+    expect(screen.getByText(/^To get the final Attack value simply add all the damage/)).toBeTruthy();
+    const costs = within(screen.getByRole("region", { name: "Armor/Struct., Fast Mech, Mod. Mech, Slow Mech" }));
+    // An armor of 3/11 is for slow 'Mechs alone: the page leaves the other two blank.
+    expect(costs.getByRole("rowheader", { name: "3/11" }).closest("tr")?.textContent).toBe("3/112");
+    expect(costs.getAllByRole("row")).toHaveLength(27);
   });
 
   it("gives every scenario a page of its own, reached from its site and back", () => {

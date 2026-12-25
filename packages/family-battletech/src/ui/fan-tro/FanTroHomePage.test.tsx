@@ -226,7 +226,14 @@ describe("a unit's page", () => {
     expect(screen.getByRole("link", { name: "Saved copy of its page" }).getAttribute("href")).toMatch(/^https:\/\/web\.archive\.org\//);
   });
 
-  it.each(["dragons-teeth-valkyrie-ii", "dragons-teeth-lightning"])("does not call the page of %s online: its site is gone", async (id) => {
+  it("shows the Champ's story from the digest of its own site", async () => {
+    show(UnitPage, unitHref("henderson-chp-3x-lam"));
+    expect(await screen.findByText(/^An offshott of the CHP-1X Champ prototype/)).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Deployment" })).toBeTruthy();
+    expect(screen.getByText("Written by CJ_Keys, word for word.")).toBeTruthy();
+  });
+
+  it.each(["dragons-teeth-valkyrie-ii", "dragons-teeth-lightning", "henderson-chp-3x-lam"])("does not call the page of %s online: its site is gone", async (id) => {
     show(UnitPage, unitHref(id));
     expect(await screen.findByRole("link", { name: "Saved copy of its page" })).toBeTruthy();
     expect(screen.getByText(/Its site is gone from the web/)).toBeTruthy();

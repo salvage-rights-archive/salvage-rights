@@ -212,7 +212,7 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
         </text>
       )}
       {facts.battleValueNote !== undefined && (
-        <text x={x + rect.w - 24} y={y + rect.h - 22} fontSize={MIN_SIZE} fontStyle="italic" textAnchor="end" fill={INK} data-testid="sheet-bv-note" {...squeeze(`${facts.battleValueNote.short} (the book's tables)`, MIN_SIZE, 250)}>
+        <text x={x + rect.w - 24} y={y + rect.h - 22} fontSize={MIN_SIZE} fontStyle="italic" textAnchor="end" fill={INK} data-testid="sheet-bv-note" {...squeeze(`${facts.battleValueNote.short} (the book's tables)`, MIN_SIZE, 232)}>
           {`${facts.battleValueNote.short} (the book's tables)`}
         </text>
       )}

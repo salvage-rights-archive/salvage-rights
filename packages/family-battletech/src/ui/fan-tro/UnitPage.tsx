@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { Link, useLocation, useSearchParams } from "react-router";
 import { DRAGONS_TEETH, DRAGONS_TEETH_DIGEST } from "../../data/dragons-teeth-ships";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
+import { HENDERSON, HENDERSON_DIGEST } from "../../data/henderson";
 import { PLEIADES_AERO } from "../../data/pleiades-aero";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
@@ -24,14 +25,17 @@ import "./fan-tro.scss";
 const PLEIADES_SPECS = new Map<string, PleiadesAnySpec>([...PLEIADES_DESIGNS, ...PLEIADES_SUITS, ...PLEIADES_AERO].map((spec) => [pleiadesDesignId(spec), spec]));
 const BACK = { to: FAN_UNITS_PAGE, label: "Fan units" };
 
+/** The sites that are gone and whose pages told stories: the digest of each, by its maker. */
+const STORIES = new Map([[DRAGONS_TEETH.maker, DRAGONS_TEETH_DIGEST], [HENDERSON.maker, HENDERSON_DIGEST]]);
+
 /** What the pages of a site that is gone tell of its units, by unit id: the words of its maker. */
 interface SiteStories {
   readonly units: Readonly<Record<string, Readonly<Partial<Record<"overview" | "capabilities" | "deployment" | "variants", string>>>>>;
 }
 const PARTS = [["overview", "Its story"], ["capabilities", "Capabilities"], ["deployment", "Deployment"], ["variants", "Variants"]] as const;
 
-function SiteStory({ id, by }: { id: string; by: string }) {
-  const { data, problem, retry } = useDigest<SiteStories>(DRAGONS_TEETH_DIGEST);
+function SiteStory({ id, by, digest }: { id: string; by: string; digest: string }) {
+  const { data, problem, retry } = useDigest<SiteStories>(digest);
   if (data === undefined) return <DigestStatus what="its story" problem={problem} retry={retry} />;
   const story = data.units[id];
   if (story === undefined) return null;
@@ -99,8 +103,9 @@ function told(unit: FanUnit, models: readonly FanUnit[], name: string): Told {
     };
   }
   if (unit.origin !== undefined) {
+    const stories = STORIES.get(unit.maker);
     return {
-      ...(unit.maker === DRAGONS_TEETH.maker ? { content: <SiteStory id={unit.id} by={unit.by ?? unit.maker} /> } : {}),
+      ...(stories === undefined ? {} : { content: <SiteStory id={unit.id} by={unit.by ?? unit.maker} digest={stories} /> }),
       source: (
         <>
           <p>{unit.gone === true ? "Its site is gone from the web. We built it from the figures its page printed; the Internet Archive has a copy." : "Its page is still online, with its story and pictures: read those there. We built it from the figures printed there."}</p>

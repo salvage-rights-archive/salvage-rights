@@ -616,3 +616,84 @@ export function mechFactoryFile(o: { tech?: number; marks?: Record<number, numbe
   const words = [50, 0, 0, 0, 0, 0, ...numbers, 1, 1, 4, ...Array<number>(40).fill(0), ...tables, 0, 0x4040, 0, 0, 0, 0];
   return new Uint8Array(Int16Array.from(words).buffer);
 }
+
+/** A made-up design of The Mech Editor's; the rest is as in `mechEditorDesign`. */
+export interface MechEditorDesign {
+  name?: string;
+  tons?: number;
+  walk?: number;
+  sinks?: number;
+  /** A mark by its place in the record. */
+  marks?: Record<number, number>;
+  /** Head, center, center rear, side, side rear, arm, nothing, leg. */
+  armor?: number[];
+  items?: [code: number, tons: number, place: number][];
+}
+/** Six bytes of Turbo Pascal's: the power of two, then the rest of the number, its first bits last. */
+const pascalReal = (value: number): number[] => {
+  if (value === 0) return [0, 0, 0, 0, 0, 0];
+  const power = Math.floor(Math.log2(value));
+  const part = Math.round((value / 2 ** power - 1) * 2 ** 15);
+  return [power + 129, 0, 0, 0, part % 256, part >> 8];
+};
+const words = (...numbers: number[]): number[] => numbers.flatMap((n) => [n % 256, n >> 8]);
+/** One design of a library, of 50 tons that weighs what it should: standard parts, 9.5 tons of armor. */
+export const mechEditorDesign = (o: MechEditorDesign = {}): number[] => {
+  const bytes = Array<number>(386).fill(0);
+  const name = [...new TextEncoder().encode(o.name ?? "TW-1 Test Walker")];
+  bytes.splice(0, name.length + 1, name.length, ...name);
+  bytes.splice(0x15, 6, ...pascalReal(o.tons ?? 50));
+  bytes.splice(0x1f, 2, ...words(o.walk ?? 4));
+  bytes.splice(0x23, 2, ...words(o.sinks ?? 15));
+  bytes.splice(0x26, 16, ...words(...(o.armor ?? [9, 17, 6, 17, 6, 15, 0, 22])));
+  const items = o.items ?? [[15, 14, 2], [38, 1, 2], [3, 1, 4], [3, 1, 5]];
+  for (let i = 0; i < 25; i += 1) {
+    const [code, tons, place] = items[i] ?? [100, 0, 0];
+    bytes.splice(0x3a + 13 * i, 13, ...words(code), ...pascalReal(tons), ...words(1, 0), place);
+  }
+  bytes.splice(0x17f, 3, 1, 1, 1);
+  for (const [at, mark] of Object.entries(o.marks ?? {})) bytes[Number(at)] = mark;
+  return bytes;
+};
+
+/** A part of a Mech Designer file: name, kind, number, count, tons. */
+export type DesignerPart = [name: string, kind: number, code: number, count: number, tons: number];
+/** A Mech Designer file of a 50-ton 'Mech: `parts` follow those every design has, from number 34 on, and `slots` puts their numbers behind the fixed ones of a location. */
+export function mechDesignerFile(o: { parts?: DesignerPart[]; slots?: Partial<Record<"HD" | "RA" | "LA" | "RL" | "LL" | "RT" | "LT" | "CT", number[]>>; sinks?: number; jump?: number; legs?: number } = {}): Uint8Array {
+  const places = ["Head", "Right Arm", "Left Arm", "Right Leg", "Left Leg", "Right Torso", "Left Torso", "Center Torso"];
+  const parts: DesignerPart[] = [
+    ...places.map((name, i): DesignerPart => [name, 4, i, 0, [9, 15, 15, 22, 22, 17, 17, 17][i] ?? 0]),
+    ...places.map((name, i): DesignerPart => [`${name} - Internal`, 4, 8 + i, 6, [3, o.legs ?? 8, o.legs ?? 8, 12, 12, 12, 12, 16][i] ?? 0]),
+    ...["Right Torso - Rear", "Left Torso - Rear", "Center Torso - Rear"].map((name, i): DesignerPart => [name, 4, 16 + i, 0, 6]),
+    ["200 Test", 2, 38, 200, 8.5],
+    ...["Shoulder", "Upper Arm", "Lower Arm", "Hand", "Hip", "Upper Leg", "Lower Leg", "Foot"].map((name, i): DesignerPart => [`${name} Actuator`, 3, i, 2, 0]),
+    ["Jump Jet", 3, 8, 0, 0], ["Gyroscope", 3, 9, 4, 2], ["Sensors", 3, 10, 2, 0], ["Life Support System", 3, 11, 2, 0], ["Cockpit", 3, 12, 1, 3],
+    ...(o.parts ?? [["AC/20", 0, 17, 10, 14], ["AC/20 Ammo (5)", 1, 4, 5, 1], ["Med. Laser", 0, 4, 1, 1], ["Med. Laser", 0, 4, 1, 1]] as DesignerPart[]),
+  ];
+  const own = { HD: [32, 31, 33, 0, 31, 32], RA: [21, 22, 23, 24], LA: [21, 22, 23, 24], RL: [25, 26, 27, 28], LL: [25, 26, 27, 28], RT: [], LT: [], CT: [20, 20, 20, 30, 30, 30, 30, 20, 20, 20] };
+  const slots = o.slots ?? { RT: [...Array<number>(10).fill(34), 35], RA: [36], LA: [37] };
+  const data = new Uint8Array(372 + 54 * parts.length);
+  const at = new DataView(data.buffer);
+  const write = (text: string, from: number): void => data.set(new TextEncoder().encode(text), from);
+  write("TW-1", 0);
+  write("Test Walker", 0x0c);
+  for (const [from, value] of [[0x62, 50], [0x66, 19], [0x6e, parts.length + 1], [0x72, 4], [0x74, 6], [0x76, o.jump ?? 0], [0x78, o.sinks ?? 10]] as const) at.setUint16(from, value, true);
+  (["HD", "RA", "LA", "RL", "LL", "RT", "LT", "CT"] as const).forEach((loc, i) => data.set([...own[loc], ...(slots[loc] ?? [])], 0xce + 12 * i));
+  parts.forEach(([name, kind, code, count, tons], i) => {
+    const from = 372 + 54 * i;
+    write(name, from);
+    at.setUint16(from + 40, kind, true);
+    at.setUint16(from + 42, code, true);
+    at.setUint16(from + 44, count, true);
+    at.setFloat32(from + 46, tons, true);
+  });
+  return data;
+}
+
+/** A MechEd file of a 50-ton 'Mech, in the order its program saves in. */
+export const mechEdFile = (o: { structure?: string; sinkType?: string; armor?: string; engine?: string; sinks?: number; flags?: number; points?: number[]; items?: string[] } = {}): string =>
+  [
+    "# Mech name", "Test Walker TW-1", "# Mech chasis", o.structure ?? "Standard", "# Heatsink type", o.sinkType ?? "Standard", "# Armor type", o.armor ?? "Standard", "# Engine type", o.engine ?? "Standard", "# Heatsinks", String(o.sinks ?? 5),
+    "# Walking speed", "4", "# Target tonnage", "50", "# flags", String(o.flags ?? 56), "# Armor points", ...(o.points ?? [9, 22, 22, 15, 15, 17, 17, 17, 6, 6, 6]).map(String), "# Weapons",
+    ...(o.items ?? ["RT AC-20", "RT Ammo AC20 5", "RA Medium Laser", "LA Medium Laser"]), "",
+  ].join("\n");

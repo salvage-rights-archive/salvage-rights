@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-25",
     kind: "added",
+    title: "A Star League Land-Air 'Mech, and rules for the card game",
+    text: "The Champ CHP-3X-LAM is a 50-ton Star League prototype, built to see if a Champion could fly. CJ_Keys designed it for Henderson Armaments, a site that is gone. It is now under Fan units with its story and a record sheet. It weighs exactly what its page says. Today's rules do not allow its XL engine or its Endo Steel, so it is built under the rules of its day, and it has no Alpha Strike card. Under Fan rules there is something for players of the BattleTech Trading Card Game: in 1999 the Gauss Bear worked out how board game 'Mechs had been turned into cards, and wrote it down so that you can make your own. That site is gone too, so the text is here whole, with links to the author's lists of finished cards.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "added",
+    title: "Three 'Mech builders from the days of DOS and Unix",
+    text: "If you still have designs from The Mech Editor, Mech Designer or MechEd for Unix, they open now. All three date from the early 1990s. A file of The Mech Editor (.mch) is a whole library, and every design in it is saved to your list. Of the 212 designs that came with the program, 193 weigh exactly what they should here, and five more are within half a ton. Mech Designer's files (.dat) keep every item in its own slot; six of its seven samples weigh exactly right, and the seventh has one armor point too many. We found no design saved by MechEd, so its reader follows the way the program itself saves: if yours comes out wrong, tell us. The Converters page has the links. There are two programs called MechEd, and the DOS one is not read yet.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "added",
     title: "Three nights with Galt's Company, more or less",
     text: "Three scenarios from Stardate, 1987, are in the map board's scenario list. River Crossing: twelve 'Mechs, one river, nine fortifications, and two guns that may blow up their own crews. Flesh and Steel: a scout lance against a whole battalion on foot. Terminus: search a city for anything worth carrying before twelve Vindicators come home. The colonel's uniform is worth fifteen points. We did not ask.",
   },

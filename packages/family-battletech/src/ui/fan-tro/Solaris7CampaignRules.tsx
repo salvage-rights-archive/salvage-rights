@@ -2,7 +2,7 @@
 import { ARMOURY_RPG, STABLES_RPG } from "../../data/solaris7-campaigns";
 import type { CampaignGame, CampaignTable } from "../../data/solaris7-campaigns";
 
-function RuleTable({ table }: { table: CampaignTable }) {
+export function RuleTable({ table }: { table: CampaignTable }) {
   return (
     <div className="bt-compare__scroll" tabIndex={0} role="region" aria-label={table.caption}>
       <table>

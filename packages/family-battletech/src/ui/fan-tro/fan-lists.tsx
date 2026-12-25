@@ -14,7 +14,7 @@ import { ORION, ORION_ADDENDUM, ORION_GEAR, ORION_SITE_ID } from "../../data/ori
 import { FROGGIE, FROGGIE_GEAR, FROGGIE_ID, froggiePage } from "../../data/froggie-gear";
 import { HEAVY_METAL_GEAR, HEAVY_METAL_MAKER, SSW_LIST_MAKER, isSswItem } from "../../data/heavy-metal-gear";
 import { DAMAGE_INC, DAMAGE_INC_GEAR, DAMAGE_INC_ID, DAMAGE_INC_PAGE, GAUSS_BEAR, GAUSS_BEAR_GEAR, GAUSS_BEAR_ID, GAUSS_BEAR_PAGE } from "../../data/old-site-gear";
-import { SITE_RULES, siteRules } from "../../data/site-rules";
+import { SITE_RULES, rulePageOf, siteRules } from "../../data/site-rules";
 import { SITE_SCENARIOS } from "../../data/site-scenarios";
 import { DRAGONS_HOBBIES_UNITS } from "../../data/dragons-hobbies-units";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
@@ -161,7 +161,7 @@ export const HOUSE_RULES: readonly { readonly id: "hexapod" | "extendable-turret
 ];
 export const RULE_ROWS: readonly ListRow[] = [
   ...HOUSE_RULES.map(({ id, name, line }) => ({ id, name, meta: line, to: ruleHref(id), values: { maker: [SOLARIS7] } })),
-  ...SITE_RULES.map(({ id, name, line, maker, rules }) => ({ id, name, meta: line, to: ruleHref(id), search: rules.map((one) => one.title).join(" "), values: { maker: [maker] } })),
+  ...SITE_RULES.map((site) => ({ id: rulePageOf(site), name: site.name, meta: site.line, to: ruleHref(rulePageOf(site)), search: site.rules.map((one) => one.title).join(" "), values: { maker: [site.maker] } })),
   ...SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => ({ id: type.id, name: type.name, meta: `Unit class: ${type.short} · ${TEAM}`, to: ruleHref(type.id), search: type.summary, values: { maker: [TEAM] } })),
 ];
 

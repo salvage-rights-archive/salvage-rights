@@ -5,6 +5,7 @@ import { FROGGIE_RULES } from "./ajfroggie";
 import { DARK_PHOENIX, DARK_PHOENIX_ID, DARK_PHOENIX_URL } from "./dark-phoenix";
 import { DRAGONS_HOBBIES, DRAGONS_HOBBIES_ID, DRAGONS_HOBBIES_RULES, DRAGONS_HOBBIES_RULES_CREDIT, DRAGONS_HOBBIES_RULE_PAGES } from "./dragons-hobbies";
 import type { HexapodRule } from "./hexapod";
+import { GAUSS_BEAR_CARD_RULES } from "./gauss-bear-cards";
 import { DAMAGE_INC_RULES, GAUSS_BEAR_RULES } from "./old-site-gear";
 import { ORION_RULES } from "./orion-gear";
 import { OUTWORLDS_WASTES_RULES } from "./outworlds-wastes";
@@ -14,8 +15,12 @@ import { SINGAPORE_BLOG_RULES } from "./singapore-blog";
 import { TALES_PERIPHERY_RULES } from "./tales-periphery";
 
 export interface SiteRules {
-  /** The site's id among the recovered sites (data/archaeology-leads.ts), and the rule page's own. */
+  /** The site's id among the recovered sites (data/archaeology-leads.ts), and the rule page's own unless `rulePage` gives another. */
   readonly id: string;
+  /** The id of this page, on a second set of rules of one site. */
+  readonly rulePage?: string;
+  /** The digest with the whole text, word for word, where the site is gone and its maker's text is worth keeping: `rules` is then empty. */
+  readonly copy?: string;
   readonly maker: string;
   readonly name: string;
   readonly line: string;
@@ -45,6 +50,7 @@ export const SITE_RULES: readonly SiteRules[] = [
   FROGGIE_RULES,
   DAMAGE_INC_RULES,
   GAUSS_BEAR_RULES,
+  GAUSS_BEAR_CARD_RULES,
   {
     id: "aanhet",
     maker: "Denebola's Warriors and Open-TRO",
@@ -253,4 +259,6 @@ export const SITE_RULES: readonly SiteRules[] = [
     ],
   },
 ];
-export const siteRules = (id: string | null | undefined): SiteRules | undefined => SITE_RULES.find((one) => one.id === id);
+export const rulePageOf = (site: SiteRules): string => site.rulePage ?? site.id;
+/** The set on this rule page: a site's first one goes by the site's own id. */
+export const siteRules = (id: string | null | undefined): SiteRules | undefined => SITE_RULES.find((one) => rulePageOf(one) === id);

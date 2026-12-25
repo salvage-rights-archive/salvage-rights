@@ -81,7 +81,8 @@ describe("the text-only 'Mechs of sites still online", () => {
     expect(PARTS.flatMap(({ rows }) => rows)).toEqual(LIVE_MECHS);
     expect(Object.keys(mechs)).toEqual(LIVE_MECHS.map((row) => row[0]));
     expect(JSON.stringify([mechs, LIVE_MECHS])).not.toMatch(/[\w.]+@[\w-]+\.\w+/);
-    for (const [, , , , site] of LIVE_MECHS) expect(ARCHAEOLOGY_LEADS.find((lead) => lead.id === site.id)?.builtIn).toEqual(expect.arrayContaining(["Classic", "Alpha Strike"]));
+    // A site whose one design has no card is in Classic alone.
+    for (const [id, , , , site] of LIVE_MECHS) expect(ARCHAEOLOGY_LEADS.find((lead) => lead.id === site.id)?.builtIn, id).toEqual(expect.arrayContaining(LIVE_MECHS_WITHOUT_CARD.has(id) ? ["Classic"] : ["Classic", "Alpha Strike"]));
   });
 
   it.each(PARTS)("gives 'Mechs that weigh what they should, break no rule, have a complete card and name their page (part $part of 4)", async ({ rows }) => {
