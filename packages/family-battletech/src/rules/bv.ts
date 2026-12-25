@@ -5,6 +5,7 @@
 import { coolantPacks } from "../data/coolant-pack";
 import { narrowHullOf } from "../data/narrow-hull";
 import { SOLARIS7_ARTICLE_MUNITIONS } from "../data/solaris7-mech-gear";
+import { METALLIC_SMOKE_AMMO } from "../data/metallic-smoke";
 import { SOLARIS7_MUNITIONS } from "../data/solaris7-weapon-figures";
 import { COIL_IDS, coilMultiple } from "../data/video-game-weapons";
 import {
@@ -288,7 +289,7 @@ export function munitionAmmoEntry(row: EquipmentRow, launchers: EquipmentRow[]):
 }
 /** The launcher ammunition a munition of LAUNCHER_MUNITIONS (Artemis-capable rounds and the like) counts as on a vehicle; undefined for any other row. */
 export const launcherMunitionEntry = (row: EquipmentRow, launchers: EquipmentRow[], loadedAs?: string): Entry | string | undefined =>
-  LAUNCHER_MUNITIONS.stems.includes(stemOf(row.id)) || SOLARIS7_ARTICLE_MUNITIONS.includes(stemOf(row.id)) ? launcherAmmo(row, launchers.map((r) => ({ row: r })), loadedAs) : undefined;
+  LAUNCHER_MUNITIONS.stems.includes(stemOf(row.id)) || METALLIC_SMOKE_AMMO.includes(stemOf(row.id)) || SOLARIS7_ARTICLE_MUNITIONS.includes(stemOf(row.id)) ? launcherAmmo(row, launchers.map((r) => ({ row: r })), loadedAs) : undefined;
 /** What a bin of the munition adds to the unit's Defensive Battle Value for each ton, where the tables print that (Retro-Streak ammunition, IO:AE p. 190), else undefined. */
 export const defensiveMunitionBv = (row: EquipmentRow): number | undefined => own(DEFENSIVE_MUNITIONS.rows, stemOf(row.id));
 /** The most Retro-Streak ammunition may add: the BV of the Streak SRM launchers on the unit that can fire it, as ammunition BV is held to its weapons (book panel, IO:AE p. 187: the
@@ -728,7 +729,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   for (const { mount, row, tons } of items) {
     if (row.kind !== "ammunition" || defensiveMunitionBv(row) !== undefined) continue;
     const apo = apocrypha.get(row.id);
-    const resolved = AMMO.get(row.id) ?? (apo !== undefined && row.feeds !== undefined ? launcherAmmo(row, items, mount.loadedAs) : (LAUNCHER_MUNITIONS.stems.includes(stemOf(row.id)) || SOLARIS7_MUNITIONS.includes(stemOf(row.id)) || SOLARIS7_ARTICLE_MUNITIONS.includes(stemOf(row.id)) ? launcherAmmo(row, items, mount.loadedAs) : (deadFireAmmo(row, items) ?? factoredAmmo(row, items))));
+    const resolved = AMMO.get(row.id) ?? (apo !== undefined && row.feeds !== undefined ? launcherAmmo(row, items, mount.loadedAs) : (LAUNCHER_MUNITIONS.stems.includes(stemOf(row.id)) || SOLARIS7_MUNITIONS.includes(stemOf(row.id)) || METALLIC_SMOKE_AMMO.includes(stemOf(row.id)) || SOLARIS7_ARTICLE_MUNITIONS.includes(stemOf(row.id)) ? launcherAmmo(row, items, mount.loadedAs) : (deadFireAmmo(row, items) ?? factoredAmmo(row, items))));
     const entry = typeof resolved === "string" ? undefined : resolved;
     if (!entry) {
       unlisted({ mount, row }, typeof resolved === "string" ? resolved : "ammunition whose BV the books do not print");

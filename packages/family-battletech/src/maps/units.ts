@@ -437,6 +437,7 @@ function readSlot(value: Record<string, unknown>): CritSlot {
   const boom = number(value.boom);
   const sinks = number(value.sinks);
   const perShot = number(value.perShot);
+  const blowout = number(value.blowout);
   return {
     kind,
     label: typeof value.label === "string" ? value.label : "",
@@ -444,6 +445,7 @@ function readSlot(value: Record<string, unknown>): CritSlot {
     ...(value.hit === true ? { hit: true as const } : {}),
     ...(boom === undefined ? {} : { boom }),
     ...(perShot === undefined ? {} : { perShot }),
+    ...(blowout === undefined ? {} : { blowout }),
     ...(sinks === undefined ? {} : { sinks }),
     ...(value.heavy === true ? { heavy: true as const } : {}),
     ...(value.vents === true ? { vents: true as const } : {}),

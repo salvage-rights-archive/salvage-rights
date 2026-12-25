@@ -4,5 +4,6 @@ import type { ItemDef } from "../engine/module";
 import { LASER_PISTOLS_0101 } from "./bt-0101-laser-pistols";
 import { UNDERWATER_WEAPONS_12 } from "./bt-12-underwater-weapons";
 import { SOLARIS7_ARTICLE_GEAR, SOLARIS7_PERSONAL } from "./solaris7-personal";
+import { STARDATE_BODY_ARMOR } from "./stardate-body-armor";
 
-export const SHARED_GEAR: readonly ItemDef[] = [...LASER_PISTOLS_0101, ...UNDERWATER_WEAPONS_12, ...SOLARIS7_PERSONAL, ...SOLARIS7_ARTICLE_GEAR];
+export const SHARED_GEAR: readonly ItemDef[] = [...LASER_PISTOLS_0101, ...UNDERWATER_WEAPONS_12, ...STARDATE_BODY_ARMOR, ...SOLARIS7_PERSONAL, ...SOLARIS7_ARTICLE_GEAR];

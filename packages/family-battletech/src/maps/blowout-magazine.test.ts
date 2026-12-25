@@ -9,7 +9,9 @@ import { bipedRecord, mount } from "../rules/fixtures";
 import type { MechRecord } from "../rules/mech";
 import { heatExplosion, slotsFrom } from "./critical";
 import { explode } from "./damage";
-import type { BoardUnit } from "./units";
+import { emptyMap } from "./format";
+import { testMech } from "./test-mech";
+import { readBoard, type BoardUnit } from "./units";
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -66,6 +68,11 @@ describe("the blowout magazine", () => {
       expect(after.unit.locations?.CT).toEqual(locations.CT);
     }
     expect([...rolls].sort()).toEqual([1, 2, 3, 4, 5, 6]);
+  });
+
+  it("is still there on a board that was saved and opened again", () => {
+    const saved = JSON.parse(JSON.stringify({ units: [testMech({ slots: slotsFrom(unit(1), catalog) ?? {} })] })) as unknown;
+    expect(readBoard(emptyMap("Test", 6, 6), saved).units[0]?.slots?.LT?.find((slot) => slot.kind === "ammo")?.blowout).toBe(16);
   });
 
   it("costs what the page prints", () => {

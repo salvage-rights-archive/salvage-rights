@@ -4,6 +4,7 @@ import type { MagazineMechSpec, MagazineSpec, MagazineVehicleSpec } from "./batt
 import { HEDGEHOG_RULES } from "./hedgehog";
 import { BLOWOUT_MAGAZINE, BLOWOUT_MAGAZINE_RULES } from "./blowout-magazine";
 import { COOLANT_PACK, COOLANT_PACK_RULES } from "./coolant-pack";
+import { METALLIC_SMOKE_CITE, METALLIC_SMOKE_RULES } from "./metallic-smoke";
 import { corrected, undetermined } from "./print-correction";
 
 const NOT_CANON = "Sarna files White Wolf Magazine's designs as Not Canon, so this one is never OFFICIAL, in any edition.";
@@ -308,7 +309,7 @@ export const OTHER_MAGAZINE_ROWS: EquipmentGroup[] = [
     items: [
       {
         id: "smoke-projector-is", name: "Smoke Projector", aliases: ["Krupps-Invicta smoke projector"], tons: 0, slots: 1,
-        printedNote: "It throws a smoke shell up to one hex (30 meters). The smoke is full of metal and weakens laser fire; the article prints no figure for that, no number of shells and no weight.",
+        printedNote: "It throws a smoke shell up to one hex (30 meters). The smoke is full of metal and weakens laser fire; the article prints no figure for that, no number of shells and no weight. Stardate Vol. 3 No. 6 (p. 474) has rules for metallic smoke; see the Metallic Smoke rounds.",
       },
     ],
   },
@@ -323,5 +324,15 @@ export const OTHER_MAGAZINE_ROWS: EquipmentGroup[] = [
   {
     defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, rulesLevel: "licensed-noncanon", levelInferred: true, cite: BLOWOUT_MAGAZINE.cite, availability: [{ from: 3025 }] },
     items: [{ id: BLOWOUT_MAGAZINE.id, name: "Blowout Magazine", aliases: ["Blowout Magazine Kit"], tons: 0, slots: 0, printedNote: `One kit for each ton of ammunition, in the location of the ammunition. The page prints a price and neither weight nor critical spaces, so it takes none of either (our reading). ${BLOWOUT_MAGAZINE_RULES}` }],
+  },
+  {
+    // Metallic smoke. The page dates such smoke to 1997; the rounds start with the weapons that fire them, as the later smoke rounds do. A ton carries the weapon's standard shots: a smoke round weighs what an ordinary one does.
+    defaults: { kind: "ammunition", techBase: "inner-sphere", checked: "page", units: ["mech", "industrialmech", "vehicle"], tons: 1, slots: 1, yearsInferred: true, rulesLevel: "licensed-noncanon", levelInferred: true, cite: METALLIC_SMOKE_CITE, printedNote: METALLIC_SMOKE_RULES },
+    items: [
+      { id: "ammo-metallic-smoke-srm-is", name: "Metallic Smoke SRM Ammo", feeds: ["srm", "mml"], availability: [{ from: 2370 }] },
+      { id: "ammo-metallic-smoke-lrm-is", name: "Metallic Smoke LRM Ammo", feeds: ["lrm", "mml"], availability: [{ from: 2333 }] },
+      { id: "ammo-metallic-smoke-ac-is", name: "Metallic Smoke Autocannon Ammo", feeds: ["ac"], availability: [{ from: 2250 }] },
+      { id: "grenade-metallic-smoke-is", name: "Metallic Smoke Grenade", availability: [{ from: 1997 }], choiceFor: ["vehicular-grenade-launcher"] },
+    ],
   },
 ];

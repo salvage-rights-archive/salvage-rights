@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { SOLARIS7_ARTICLE_MUNITIONS } from "../data/solaris7-mech-gear";
+import { METALLIC_SMOKE_AMMO } from "../data/metallic-smoke";
 import { SOLARIS7_MUNITIONS } from "../data/solaris7-weapon-figures";
 import { BATTLE_ARMOR_BV, CASE_ROWS, DEAD_FIRE_AMMO_BV, DEFENSIVE_MUNITIONS, EQUIPMENT_BV, FACTORED_MUNITIONS, FLUID_MUNITIONS, LAM_BV, LAUNCHER_MUNITIONS, SPECIAL_MUNITIONS, UNFIXED, UNLISTED_IS_ZERO, WEAPON_BV, PHYSICAL_BV } from "../data/bv";
 import { AMMUNITION } from "../data/equipment/ammunition";
@@ -415,7 +416,7 @@ describe("Tactical Operations equipment", () => {
     const byRule = (r: EquipmentRow) => r.choiceFor !== undefined || stemOf(r.id) in FACTORED_MUNITIONS.rows || FLUID_MUNITIONS.stems.includes(stemOf(r.id)) || stemOf(r.id) in DEFENSIVE_MUNITIONS.rows;
     // Rows only Master Rules, Revised prints (onlyEditions, no current book): their Battle Value is the edition's BV1 work, which the edition waits for.
     const oldEditionOnly = (r: EquipmentRow) => r.onlyEditions !== undefined;
-    const leftOpen = (r: EquipmentRow) => byRule(r) || physical(r) || oldEditionOnly(r) || r.id in UNFIXED || SPECIAL_MUNITIONS.stems.includes(stemOf(r.id)) || LAUNCHER_MUNITIONS.stems.includes(stemOf(r.id)) || SOLARIS7_MUNITIONS.includes(stemOf(r.id)) || SOLARIS7_ARTICLE_MUNITIONS.includes(stemOf(r.id)) || stemOf(r.id) in DEAD_FIRE_AMMO_BV.family || newMunitions(r);
+    const leftOpen = (r: EquipmentRow) => byRule(r) || physical(r) || oldEditionOnly(r) || r.id in UNFIXED || SPECIAL_MUNITIONS.stems.includes(stemOf(r.id)) || LAUNCHER_MUNITIONS.stems.includes(stemOf(r.id)) || SOLARIS7_MUNITIONS.includes(stemOf(r.id)) || METALLIC_SMOKE_AMMO.includes(stemOf(r.id)) || SOLARIS7_ARTICLE_MUNITIONS.includes(stemOf(r.id)) || stemOf(r.id) in DEAD_FIRE_AMMO_BV.family || newMunitions(r);
     // Abomination-only rows (Gothic) have no Battle Value: Abominations carry none.
     const abominationOnly = (r: EquipmentRow) => r.units?.length === 1 && r.units[0] === "abomination";
     const open = catalog.all().filter((r) => !abominationOnly(r) && !known.has(r.id) && !zero(r) && !leftOpen(r) && !["heat-sink", "jump-jet"].includes(r.kind) && !LAM_BV.fuelSlotIds.includes(r.id) && !(r.id in CASE_ROWS));
