@@ -37,6 +37,8 @@ test("the optional rules of Stardate play on the map board, down to an air strik
     await page.getByLabel("Facing", { exact: true }).selectOption(facing);
     await page.locator(`[data-hex="5,${String(row)}"]`).click();
     await expectPage(page.locator(`[data-unit="5,${String(row)}"]`)).toHaveCount(1);
+    // A side puts its units down in its own turn.
+    await page.getByRole("button", { name: /^End (the )?turn/ }).click();
   }
   for (const label of STARDATE) await page.getByRole("checkbox", { name: new RegExp(label) }).first().check();
   await expectPage(page.getByRole("button", { name: /^Eject: / }).first()).toBeVisible();
