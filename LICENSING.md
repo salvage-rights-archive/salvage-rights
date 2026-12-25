@@ -25,13 +25,7 @@ grant rights in any third-party material.
 | Shared shell | `packages/shared` | Apache-2.0 | Salvage Rights Archive Team |
 | Example family | `packages/family-example` | Apache-2.0 | Salvage Rights Archive Team |
 | BattleTech family | `packages/family-battletech` | GPL-3.0-or-later | Salvage Rights Archive Team (code). BattleTech intellectual property belongs to its owners; see that package's `NOTICE` |
-| Ten Thousand Fleets | `packages/family-ten-thousand-fleets` | Proprietary, all rights reserved (`UNLICENSED`) | David Niemitz (setting and related material); Salvage Rights Archive Team (code, original rules, documentation) |
-| Ten Thousand Fleets design docs | `docs/ten-thousand-fleets` | Proprietary, all rights reserved | as above |
 | Third-party material | wherever it is recorded | its own license | its own author |
-
-The Ten Thousand Fleets package is **not** Apache-2.0. See
-`packages/family-ten-thousand-fleets/LICENSE` and `content/NOTICE.md`. It stays proprietary until David
-Niemitz authorises an open release in writing.
 
 ### The BattleTech family: free, non-commercial, and Microsoft's Game Content Usage Rules
 
@@ -49,11 +43,8 @@ Rules ask for.
 
 A build must not mix licenses in a way that removes a component's protections.
 
-- The public `free` edition carries the GPL BattleTech family and the proprietary Ten Thousand Fleets
-  family. Each family keeps its own license; the free build does not relicense 10KF. 10KF appears there
-  as its coming-soon tile until its interface ships.
-- The `ten-thousand-fleets` edition is the standalone proprietary 10KF build and contains no GPL family.
-- The `dev` edition includes both for local development only; it is not published.
+- The public `free` edition carries the GPL BattleTech family.
+- The `dev` edition adds the example family, for development only; it is not published.
 
 If a new component is added, put its license in its own `package.json` and `LICENSE`, and add it to the
 edition allow-lists only if that edition can carry it.
@@ -73,9 +64,9 @@ Before adding third-party material:
    - **CC0 / public domain:** use freely; attribution is still good practice.
    - **CC BY:** use with attribution.
    - **CC BY-SA:** use with attribution and share-alike for adaptations of that material.
-   - **CC BY-NC:** only in a non-commercial build; it cannot go into a build David may monetise.
+   - **CC BY-NC:** only in a non-commercial build.
    - **CC BY-ND:** only unmodified; it cannot go into a build that modifies it.
-   - **GPL / AGPL:** only in a GPL-compatible build, never in the proprietary 10KF build.
+   - **GPL / AGPL:** only in a GPL-compatible build.
 4. Do not strip a license or notice to make material fit. If the license does not fit, ask the author for
    permission or do not use it.
 
@@ -91,7 +82,5 @@ A new component needs:
 
 ## 6. What the wrapper license does not do
 
-- It does not make the Ten Thousand Fleets package open source.
 - It does not override GPL obligations in the BattleTech family.
-- It does not grant rights to David Niemitz's setting, names, designs, artwork, or story.
 - It does not grant rights to any CC-licensed or other third-party work.

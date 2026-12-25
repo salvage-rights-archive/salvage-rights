@@ -83,12 +83,11 @@ export function majorAreas(files) {
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
-// 3. Browser specs. Every spec in packages/host/e2e is one of two apps: the BattleTech family on the free edition, and
-//    Ten Thousand Fleets. (The ten-thousand-fleets edition has no spec of its own; its spec drives that family inside
-//    the dev build.) Cross-cutting specs (shell, accessibility, pwa, ocr) belong to the free app.
+// 3. Browser specs. Every spec in packages/host/e2e belongs to one app: the BattleTech family on the free
+//    edition. Cross-cutting specs (shell, accessibility, pwa, ocr) belong to the free app.
 // ---------------------------------------------------------------------------------------------------------------------
 export const E2E_DIR = "packages/host/e2e";
-export const APPS = ["free", "ten-thousand-fleets"];
+export const APPS = ["free"];
 
 /** The spec names (file name without .spec.ts) found in the e2e folder. */
 export function allSpecs(root = process.cwd()) {
@@ -100,7 +99,7 @@ export function allSpecs(root = process.cwd()) {
 
 export function specsForApp(app, specs) {
   if (!APPS.includes(app)) throw new Error(`unknown app "${app}" (one of: ${APPS.join(", ")})`);
-  return specs.filter((name) => (name === "ten-thousand-fleets") === (app === "ten-thousand-fleets"));
+  return [...specs];
 }
 
 /** A shell-style pattern (`*` is any run of characters, `|` separates alternatives) as an anchored expression. */
@@ -110,12 +109,10 @@ export function glob(pattern) {
 }
 
 // Changed path -> the specs that exercise it. First match wins for a file. Same table as .superpowers/quick-check.sh
-// (keep them in step), with three changes: a changed spec maps to itself first (under packages/host/e2e it used to
-// fall into the host rule), the Ten Thousand Fleets package comes early (its `rpg` and `maps` folders are not
-// BattleTech's), and later specs are added: lam modes, pilot SPAs, level three, OCR.
+// (keep them in step), with two changes: a changed spec maps to itself first (under packages/host/e2e it used to
+// fall into the host rule), and later specs are added: lam modes, pilot SPAs, level three, OCR.
 export const E2E_MAP = [
   ["*/e2e/*.spec.ts", null], // the spec itself, named by the path
-  ["packages/family-ten-thousand-fleets/*", "ten-thousand-fleets"],
   ["packages/host/vite/ocr-plugin*|*/scan/*|*/ocr*|*/Ocr*", "ocr"],
   ["packages/shared/src/pages/*|*/ui/fan-tro/*", "archaeology-tro digests page-heights"],
   ["packages/host/*|packages/shared/*", "accessibility pwa page-heights"],

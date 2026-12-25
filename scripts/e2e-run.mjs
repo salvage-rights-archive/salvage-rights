@@ -2,8 +2,7 @@
 //
 //   node scripts/e2e-run.mjs --changed            the specs mapped to the files changed since the base, plus shell as a
 //                                                 smoke test (the map is E2E_MAP in scripts/lib/change-rules.mjs)
-//   node scripts/e2e-run.mjs --app free           every spec of the BattleTech app (all but ten-thousand-fleets)
-//   node scripts/e2e-run.mjs --app ten-thousand-fleets
+//   node scripts/e2e-run.mjs --app free           every spec of the BattleTech app
 // Options: --list (print the specs, run nothing), --no-build, --project chromium (default), --workers N (default 4
 // outside CI), --retries N.
 // It builds the dev and free editions first, as `npm run test:e2e` does, because the config serves both.
@@ -35,7 +34,7 @@ if (args.includes("--app")) {
     why = `every spec, since there is no base (${base.why})`;
   }
 } else {
-  console.error("usage: node scripts/e2e-run.mjs (--changed | --app free|ten-thousand-fleets) [--list] [--no-build] [--project chromium] [--workers N] [--retries N]");
+  console.error("usage: node scripts/e2e-run.mjs (--changed | --app free) [--list] [--no-build] [--project chromium] [--workers N] [--retries N]");
   process.exit(2);
 }
 

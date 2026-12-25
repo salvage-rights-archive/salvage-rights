@@ -69,7 +69,7 @@ describe("the policy of each real edition", () => {
   });
 
   it("keeps an edition with no shared table to our own files and mordel.net", () => {
-    expect(sources(policyOf("ten-thousand-fleets"), "connect-src")).toEqual(["'self'", "https://mordel.net"]);
+    expect(sources(contentSecurityPolicy({ ocr: false, tables: false }), "connect-src")).toEqual(["'self'", "https://mordel.net"]);
   });
 });
 

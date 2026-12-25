@@ -4,7 +4,7 @@ Date: 2026-12-12. Branch in this clone: `freebuff/publishing-salvage-rights-and-
 Repo: `salvage-rights-archive/salvage-rights`, pushed to `main`.
 
 This file is the pickup point for the Classic BattleTech map board. It sits beside
-`docs/ten-thousand-fleets/HANDOFF.md`, which covers the other game. **The two games never mix.**
+the Ten Thousand Fleets handoff, which is kept elsewhere. **The two games never mix.**
 `packages/family-battletech/src/maps/package-boundary.test.ts` fails the build if a 10KF import reaches the
 BattleTech maps code.
 

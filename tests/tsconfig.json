@@ -15,7 +15,6 @@
   "references": [
     { "path": "../packages/shared" },
     { "path": "../packages/family-battletech" },
-    { "path": "../packages/family-ten-thousand-fleets" },
     { "path": "../packages/family-example" }
   ]
 }

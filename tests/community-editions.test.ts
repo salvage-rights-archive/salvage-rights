@@ -3,7 +3,6 @@ import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { communityLinksFor, hasSharedTable, type FamilyManifest } from "@salvage-rights/shared";
 import battletech from "@salvage-rights/family-battletech";
-import tenThousandFleets from "@salvage-rights/family-ten-thousand-fleets";
 import example from "@salvage-rights/family-example";
 
 /**
@@ -11,7 +10,7 @@ import example from "@salvage-rights/family-example";
  * routes. These tests run it on the real families, so a family that renames its shared-table page, or an edition that
  * gains one, is noticed here.
  */
-const families: Record<string, FamilyManifest> = { battletech, "ten-thousand-fleets": tenThousandFleets, example };
+const families: Record<string, FamilyManifest> = { battletech, example };
 
 const editionFamilies = (id: string): FamilyManifest[] => {
   const edition = JSON.parse(readFileSync(resolve(process.cwd(), "editions", `edition.${id}.json`), "utf8")) as { families: string[] };
@@ -25,13 +24,13 @@ describe("which real editions talk about table servers", () => {
   });
 
   it("does not for the family with no shared table", () => {
-    expect(hasSharedTable([tenThousandFleets])).toBe(false);
-    expect(communityLinksFor([tenThousandFleets]).map((link) => link.id)).toEqual(["bug", "enhancement", "comment"]);
+    expect(hasSharedTable([example])).toBe(false);
+    expect(communityLinksFor([example]).map((link) => link.id)).toEqual(["bug", "enhancement", "comment"]);
   });
 
   it("follows the families of each edition file", () => {
     expect(hasSharedTable(editionFamilies("free"))).toBe(true);
-    expect(hasSharedTable(editionFamilies("ten-thousand-fleets"))).toBe(false);
+    expect(hasSharedTable(editionFamilies("dev"))).toBe(true);
   });
 });
 

@@ -182,7 +182,7 @@ describe("the notices of each edition", () => {
     const free = familyNoticeFiles(["battletech"], join(process.cwd(), "packages"));
     expect(free.length).toBeGreaterThan(0);
     for (const file of free) expect(readFileSync(file, "utf8").length).toBeGreaterThan(0);
-    expect(familyNoticeFiles(["ten-thousand-fleets"], join(process.cwd(), "packages")).some((file) => file.includes("family-battletech"))).toBe(false);
+    expect(familyNoticeFiles(["example"], join(process.cwd(), "packages")).some((file) => file.includes("family-battletech"))).toBe(false);
   });
 });
 

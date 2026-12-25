@@ -100,7 +100,6 @@ if (fullReason) {
 // --- editions and builds ----------------------------------------------------------------------------------------------
 run("check:editions", npm("run", "check:editions"));
 run("build free (the Pages artifact)", npm("run", "build:free"));
-run("build ten-thousand-fleets", npm("run", "build:tkf"));
 
 const failed = results.filter(([, ok]) => !ok).map(([label]) => label);
 console.log(`\ncheck:quick: ${failed.length === 0 ? "PASSED" : `FAILED (${failed.join(", ")})`}`);

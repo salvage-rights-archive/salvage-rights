@@ -33,18 +33,15 @@ describe("the e2e map", () => {
     expect(SPECS.length).toBeGreaterThan(30);
   });
 
-  it("gives each spec to one app: Ten Thousand Fleets has its own, the free app has the rest", () => {
+  it("gives every spec to the free app", () => {
     const free = rules.specsForApp("free", SPECS);
-    const fleets = rules.specsForApp("ten-thousand-fleets", SPECS);
-    expect(fleets).toEqual(["ten-thousand-fleets"]);
-    expect([...free, ...fleets].sort()).toEqual(SPECS);
+    expect(free).toEqual(SPECS);
     expect(() => rules.specsForApp("nope", SPECS)).toThrow(/unknown app/);
   });
 
   it("maps a changed file to its specs and always adds the shell smoke test", () => {
     expect(rules.specsForChanges(["docs/readme.txt"], SPECS)).toEqual(["shell"]);
     expect(rules.specsForChanges(["packages/family-battletech/src/ui/gothic/GothicEditor.tsx"], SPECS)).toEqual(["gothic", "shell"]);
-    expect(rules.specsForChanges(["packages/family-ten-thousand-fleets/src/ui/rpg/Character.tsx"], SPECS)).toEqual(["shell", "ten-thousand-fleets"]);
   });
 
   it("runs a changed spec itself, even though it sits under packages/host", () => {
@@ -102,7 +99,6 @@ describe("the major-change rule", () => {
   it("is minor for a family, a host page, a test, a spec and documentation", () => {
     for (const file of [
       "packages/family-battletech/src/ui/EditorPage.tsx",
-      "packages/family-ten-thousand-fleets/src/rules/fleet.ts",
       "packages/host/src/pages/Landing.tsx",
       "packages/host/src/routes.test.tsx",
       "packages/shared/src/table.test.ts",

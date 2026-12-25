@@ -28,6 +28,6 @@ describe("the test file scan", () => {
   });
 
   it("finds the files that read the repository from disk", () => {
-    expect(files.testFilesMatching(files.DISK_READER)).toContain("tests/edition-pins.test.ts");
+    expect(files.testFilesMatching(files.DISK_READER)).toContain("tests/family-packages.test.ts");
   });
 });

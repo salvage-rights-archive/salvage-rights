@@ -2,17 +2,17 @@ import { readFile } from "node:fs/promises";
 import { DEV, FREE, expect, expectPage, tabTo, test } from "./fixtures";
 
 test.describe("dev edition", () => {
-  test("the landing page shows three tiles and the first link of the one with several games opens that game's page", async ({ page }) => {
+  test("the landing page shows two tiles and the first link of the one with several games opens that game's page", async ({ page }) => {
     await page.goto(`${DEV}/`);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Battlefield recovery and salvage for mecha tabletop games.");
     await expect(page.getByRole("heading", { name: "Choose your games" })).toBeVisible();
     const tiles = page.getByTestId("family-tile");
-    await expect(tiles).toHaveCount(3);
+    await expect(tiles).toHaveCount(2);
     for (const tile of await tiles.all()) await expect(tile).toHaveAttribute("data-size", "grid");
-    // A tile with several games is a box holding one link per game; a tile with one game is itself the link. BattleTech,
-    // the Example Yard and Ten Thousand Fleets (Tacticalis and Roleplay) all have several ready games now.
+    // A tile with several games is a box holding one link per game; a tile with one game is itself the link. BattleTech
+    // and the Example Yard both have several ready games now.
     const several = page.locator("div[data-testid='family-tile']");
-    await expect(several).toHaveCount(3);
+    await expect(several).toHaveCount(2);
     for (const tile of await several.all()) expect(await tile.getByRole("link").count()).toBeGreaterThan(1);
     await several.first().getByRole("link").first().click();
     await expect(page).toHaveURL(/\/salvage-rights\/[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-/]+$/);
@@ -51,12 +51,8 @@ test.describe("dev edition", () => {
     await page.goto(`${DEV}/settings`);
     // The "Show ..." checkboxes are the families' own, one each.
     const families = page.getByRole("checkbox", { name: /^Show / });
-    await expect(families).toHaveCount(3);
+    await expect(families).toHaveCount(2);
     await families.first().uncheck();
-    await page.getByRole("link", { name: "Games", exact: true }).click();
-    await expect(page.getByTestId("family-tile")).toHaveCount(2);
-    await page.getByRole("link", { name: "Settings" }).click();
-    await families.nth(1).uncheck();
     await page.getByRole("link", { name: "Games", exact: true }).click();
     await expect(page.getByTestId("family-tile")).toHaveCount(1);
     await expect(page.getByTestId("family-tile")).toHaveAttribute("data-size", "single");
@@ -115,7 +111,7 @@ test.describe("dev edition", () => {
 
   test("Tab reaches every link and Dig Dispatches box in order and each shows a focus outline", async ({ page, browserName }) => {
     await page.goto(`${DEV}/`);
-    await expect(page.getByTestId("family-tile")).toHaveCount(3);
+    await expect(page.getByTestId("family-tile")).toHaveCount(2);
     // Every link in the page's own content, in document order: tiles that are one link, then the links inside the boxes.
     // A Dig Dispatches summary is a stop too: each box ends on its own.
     const contentLinks = page.getByRole("main").locator("a[href], summary");

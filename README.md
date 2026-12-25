@@ -59,11 +59,11 @@ editor and in saved files, to the mordel.net member who made it.
 
 ## Tests
 
-`npm run check` runs the type check, lint, the unit tests and the edition checks, and builds both shipped editions
-(`free` and `ten-thousand-fleets`). It does not run the browser tests.
+`npm run check` runs the type check, lint, the unit tests and the edition checks, and builds the shipped edition
+(`free`). It does not run the browser tests.
 
 `npm run check:quick` is the check for a single change: the type check, lint on the changed files, the unit tests that
-import a changed file, the edition checks and both builds. A push to `main` runs it (`.github/workflows/pages.yml`)
+import a changed file, the edition checks and the build. A push to `main` runs it (`.github/workflows/pages.yml`)
 against the commit `main` was at before the push. The whole unit suite and the browser tests run once a day in
 `.github/workflows/nightly.yml`, and by hand when a change is major (`npm run major-change` says so; `npm run
 check:ship` picks the right check). See `AGENTS.md`, "Tests".
@@ -84,11 +84,10 @@ An edition is a list of families built into one site (`editions/edition.<id>.jso
 
 | Edition | Contains | Used for |
 | --- | --- | --- |
-| `free` | The BattleTech family and the Ten Thousand Fleets coming-soon tile | The public site (BattleTech GPL; 10KF proprietary) |
-| `ten-thousand-fleets` | The Ten Thousand Fleets family only (proprietary; no GPL code) | A standalone proprietary build for 10KF work |
-| `dev` | The BattleTech and Ten Thousand Fleets families and the example family | Development and the browser tests; not published |
+| `free` | The BattleTech family | The public site |
+| `dev` | The BattleTech family and the example family | Development and the browser tests; not published |
 
-Build one with `npm run build:free`, `npm run build:tkf` or `npm run build:dev`.
+Build one with `npm run build:free` or `npm run build:dev`.
 
 ## Security and privacy
 
@@ -108,16 +107,15 @@ The repository wrapper is Apache-2.0, copyright © 2026 **Salvage Rights Archive
 | --- | --- |
 | `packages/shared` | Apache-2.0 |
 | `packages/host` | Apache-2.0 |
-| `packages/family-ten-thousand-fleets` | Proprietary — all rights reserved (see its `LICENSE`; not Apache-2.0) |
 | `packages/family-example` | Apache-2.0 |
 | `packages/family-battletech` | GPL-3.0-or-later |
 | Third-party material | Its own license, recorded in [`THIRD_PARTY.md`](THIRD_PARTY.md) |
 
-A build that includes `packages/family-battletech` carries the GNU General Public License, version 3 or later, for that family. The public `free` edition also carries the proprietary Ten Thousand Fleets tile under its own notice; the free build does not relicense 10KF, which also has a standalone edition.
+A build that includes `packages/family-battletech` carries the GNU General Public License, version 3 or later, for that family.
 
 ## Credits
 
-The repository wrapper is © 2026 **Salvage Rights Archive Team**, under Apache-2.0. Ten Thousand Fleets is created by **David Niemitz**; the setting, names, 'Mech and unit designs, artwork, and story are his. The tabletop rules, code, and documentation are by the **Salvage Rights Archive Team**. All rights reserved; see `packages/family-ten-thousand-fleets/LICENSE`.
+The repository wrapper is © 2026 **Salvage Rights Archive Team**, under Apache-2.0.
 
 These tools are built with AI assistance.
 

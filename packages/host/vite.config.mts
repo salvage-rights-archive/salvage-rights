@@ -9,7 +9,7 @@ import { pwaPlugin } from "./vite/pwa-plugin.ts";
 
 const repoRoot = resolve(import.meta.dirname, "../..");
 
-// The mode names the edition: dev, free or ten-thousand-fleets.
+// The mode names the edition: dev or free.
 export default defineConfig(({ mode }) => {
   const editionPath = join(repoRoot, "editions", `edition.${mode}.json`);
   const edition = readEdition(editionPath);

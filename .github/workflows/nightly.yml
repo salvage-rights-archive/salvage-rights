@@ -79,9 +79,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # `free` is the BattleTech app; the ten-thousand-fleets edition has no spec of its own, so its family's spec runs on
-        # the dev build, which includes it. scripts/e2e-run.mjs knows which specs belong to which app.
-        app: [free, ten-thousand-fleets]
+        app: [free]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

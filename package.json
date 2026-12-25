@@ -11,7 +11,6 @@
   "scripts": {
     "dev": "vite packages/host --mode dev",
     "build:free": "bash scripts/test-lock.sh vite build packages/host --mode free && node scripts/check-edition.mjs free --require-dist && node scripts/build-table-rules.mjs",
-    "build:tkf": "bash scripts/test-lock.sh vite build packages/host --mode ten-thousand-fleets && node scripts/check-edition.mjs ten-thousand-fleets --require-dist",
     "build:dev": "bash scripts/test-lock.sh vite build packages/host --mode dev",
     "test:e2e": "bash scripts/test-lock.sh npm run build:dev && npm run build:free && playwright test -c packages/host/playwright.config.ts --project=chromium",
     "test:e2e:all": "bash scripts/test-lock.sh npm run build:dev && npm run build:free && playwright test -c packages/host/playwright.config.ts --project=chromium && playwright test -c packages/host/playwright.config.ts --project=firefox && playwright test -c packages/host/playwright.config.ts --project=webkit",
@@ -20,8 +19,8 @@
     "test": "bash scripts/test-lock.sh node scripts/vitest.mjs run",
     "test:watch": "bash scripts/test-lock.sh node scripts/vitest.mjs",
     "mordel:smoke": "bash scripts/test-lock.sh node scripts/vitest.mjs run --config vitest.live.config.mts",
-    "check:editions": "node scripts/check-edition.mjs free && node scripts/check-edition.mjs ten-thousand-fleets && node scripts/check-edition.mjs dev",
-    "check": "bash scripts/test-lock.sh npm run typecheck && npm run lint && npm test && npm run check:editions && npm run build:free && npm run build:tkf",
+    "check:editions": "node scripts/check-edition.mjs free && node scripts/check-edition.mjs dev",
+    "check": "bash scripts/test-lock.sh npm run typecheck && npm run lint && npm test && npm run check:editions && npm run build:free",
     "check:quick": "bash scripts/test-lock.sh node scripts/check-quick.mjs",
     "check:ship": "bash scripts/test-lock.sh node scripts/check-ship.mjs",
     "major-change": "node scripts/major-change.mjs",

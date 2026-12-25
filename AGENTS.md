@@ -16,8 +16,6 @@ This repository is public. It holds the Salvage Rights app: a wrapper and one pa
 4. Open the skill for the job, in `.claude/skills/`: `ship`, `heavy-commands`, `add-fan-site`, `post-to-mordel`,
    `battletech-rules`. If your tool does not load skills, read the `SKILL.md` file yourself.
 5. For the game you work on, read its own pages:
-   - Ten Thousand Fleets: `docs/ten-thousand-fleets/HANDOFF.md`, `docs/ten-thousand-fleets/state-2026-12-01.md` and
-     `packages/family-ten-thousand-fleets/RULES.md`.
    - Classic BattleTech map board: `docs/classic-battletech-map-handoff.md`. The two games never mix.
    - Shared tables: `docs/shared-tables.md`.
    - Licences: `LICENSING.md` and `THIRD_PARTY.md`.
@@ -75,13 +73,13 @@ The owner's ruling: test what a change could have touched, and run the browser s
 something major might have broken everything else. Every command below already takes the heavy-command lock.
 
 - **Every change:** `npm run check:quick`. It type-checks, lints the changed files, runs the unit tests that import a
-  changed file (plus the ones that read the repository's files from disk), runs `check:editions` and builds both
-  editions. It measures from `BASE_REF` (a sha or ref; CI passes the push's `before`), else from the merge-base with
+  changed file (plus the ones that read the repository's files from disk), runs `check:editions` and builds the
+  edition. It measures from `BASE_REF` (a sha or ref; CI passes the push's `before`), else from the merge-base with
   `origin/main`. It runs the whole unit suite instead when `package.json`, the lockfile, a `tsconfig`, a vite, vitest
   or playwright config or the test setup changed, when more than 150 files changed, and when there is no base.
   A push to `main` runs it in `.github/workflows/pages.yml` before the deploy.
 - **Browser specs (Playwright) are not run per commit or push.** They run once a day in `.github/workflows/nightly.yml`
-  (the whole unit suite, then each app's specs on Chromium: `free` and `ten-thousand-fleets`; skipped when `main` has no
+  (the whole unit suite, then each app's specs on Chromium: `free`; skipped when `main` has no
   commit in 24 hours; a failure opens or updates one issue labelled `bug`). To run them yourself: `npm run e2e:changed`
   (only the specs mapped to your changed files, map in `scripts/lib/change-rules.mjs`), `npm run test:e2e` (all).
 - **Major change:** `npm run major-change` (`node scripts/major-change.mjs`) prints `MAJOR` and exits 1 when the change
@@ -172,20 +170,13 @@ something major might have broken everything else. Every command below already t
 ## Each game is its own app (25 December 2026)
 
 - Every game family will be split out into an app of its own, and the apps sit together under the wrapper.
-- Share no code between Ten Thousand Fleets and another game. If another game needs something Ten Thousand Fleets already does, write it anew
-  for that game; do not copy or import it.
+- Ten Thousand Fleets is not in this repository and shares no code with it. Do not copy or import any of it here.
 
 ## License guardrails
 
-- `packages/family-ten-thousand-fleets` and `docs/ten-thousand-fleets` are **proprietary, all rights reserved**
-  (`UNLICENSED`). Do not relicense them, remove notices, or add an open-source licence.
-- David Niemitz owns the setting, names, designs, artwork, and story. The Salvage Rights Archive Team owns the
-  original rules, code, and documentation.
 - The repository wrapper is Apache-2.0; each component keeps its own licence. `family-battletech` is
   GPL-3.0-or-later.
-- Third-party CC/GPL material keeps its own licence and must be recorded in `THIRD_PARTY.md`. GPL cannot enter the
-  10KF build.
-- Do not copy prose or tables from the 10KF archive into the app; the rules and data are our own expression.
+- Third-party CC/GPL material keeps its own licence and must be recorded in `THIRD_PARTY.md`.
 - Code is copyright of the Salvage Rights Archive Team. Notices name no private person.
 - Microsoft's Game Content Usage Rules bind the BattleTech family only: free, no sale or paid access, with the required notice.
   Keep them out of the wrapper and the other games.
