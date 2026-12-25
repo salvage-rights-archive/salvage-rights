@@ -14,7 +14,8 @@ export function buildTableRules(file = at("../deploy/sites/table-rules.js")) {
     input: TABLE_RULES_ENTRY,
     // Only the table helpers are wanted from the shared package; the rest of it is React pages.
     resolve: { alias: { "@salvage-rights/shared": at("../packages/shared/src/table.ts") } },
-    treeshake: { moduleSideEffects: (id) => !TABLES_ONLY.test(id) },
+    // Reading a row of a table does nothing else, so a table that is read into one nobody uses may go too.
+    treeshake: { propertyReadSideEffects: false, moduleSideEffects: (id) => !TABLES_ONLY.test(id) },
     // Minified: the bundle carries the board's design data, and it is published by hand.
     output: { file, format: "esm", minify: true },
   });
