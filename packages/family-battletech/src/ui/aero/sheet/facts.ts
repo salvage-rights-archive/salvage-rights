@@ -1,7 +1,7 @@
 // What a fighter's record sheet prints, worked out once from the record: the data block, the weapons and equipment lines, the armor of each
 // area with its Damage Threshold, the heat sinks. Pure; nothing here throws on a record it does not understand (a figure we cannot work out
 // is an empty string, never a made-up one).
-import { aeroLocationName, armorTypeAt, artemisLinked, fighterHeat, fighterPatchworkActive, fighterSI, fuelPoints, maxThrust, vstolTons } from "../../../rules/aero";
+import { aeroLocationName, armorTypeAt, artemisLinked, fighterHeat, fighterPatchworkActive, fighterSI, fuelPoints, maxThrust } from "../../../rules/aero";
 import type { AeroMount, AeroRecord } from "../../../rules/aero";
 import { aeroOfficialState } from "../../../rules/aero-checks";
 import { aeroArtemisAttack, aeroCatalogFigures, aeroMmlSrm, aeroToHit, aeroWeaponFigures } from "../../../data/aero-weapons";
@@ -215,7 +215,7 @@ export function fighterFacts(record: AeroRecord, catalog: Catalog, profile: Shee
     bv: bv && bv.unvalued.length === 0 ? whole(bv.total) : "",
     cost: cost && cost.unpriced.length === 0 ? whole(cost.total) : "",
     notes: record.notes["notes"]?.trim() ?? "",
-    ...(vstolTons(record) > 0 ? { vstol: true } : {}),
+    ...(record.unitType === "conventional-fighter" && record.vstol === true ? { vstol: true } : {}),
     ...(omni === undefined ? {} : { omni }),
     ...(podSpace === undefined ? {} : { podSpace }),
   };

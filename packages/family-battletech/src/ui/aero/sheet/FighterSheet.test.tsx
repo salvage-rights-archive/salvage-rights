@@ -10,7 +10,7 @@ import { aeroBattleValue, aeroCost } from "../../../rules/aero-bv";
 import { MAX_SINKS_DRAWN } from "../../sheet/HeatData";
 import { MAX_BUBBLES_DRAWN, MAX_SI_DRAWN } from "./Diagram";
 import FighterSheet from "./FighterSheet";
-import { linesFor, weaponLines } from "./facts";
+import { fighterFacts, linesFor, weaponLines } from "./facts";
 import { fighterOmni } from "../../../rules/aero-omni";
 import { sabutaiChassis } from "../../../rules/aero-omni-fixtures";
 import { BASE } from "../../../rules/omni-core";
@@ -57,6 +57,13 @@ describe("The fighter record sheets", () => {
       // A browser refuses (and reports as an error) a text length that is not positive.
       expect([...svg.querySelectorAll("[textLength]")].every((t) => Number(t.getAttribute("textLength")) > 0), profile.id).toBe(true);
       cleanup();
+    }
+  });
+
+  it("ticks VSTOL for a conventional fighter built with it, also where the edition asks no weight for the gear", () => {
+    for (const profile of SHEET_PROFILES) {
+      const ticked = (extra: Partial<AeroRecord>) => fighterFacts(fighterFor(profile, extra), catalog, profile).vstol === true;
+      expect([profile.id, ticked({ vstol: true }), ticked({})]).toEqual([profile.id, profile.kind === "conventional", false]);
     }
   });
 

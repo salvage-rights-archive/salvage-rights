@@ -14,7 +14,8 @@ const armor = (tons: number, nose: number, wing: number, aft: number): LiveFight
 const times = (n: number, place: AeroPlace): AeroPlace[] => Array.from({ length: n }, () => place);
 const wings = (item: string, amount?: number): AeroPlace[] => (amount === undefined ? [["LW", item], ["RW", item]] : [["LW", item, amount], ["RW", item, amount]]);
 
-const FOLDED = "Its cockpit and fuselage armor is on the nose, the wings and the aft here, as the current rules have it, without the ten points that old cockpits gave for free.";
+const PLACED = "Its cockpit and fuselage armor is on the nose, the wings and the aft here, as the current rules have it";
+const FOLDED = `${PLACED}, without the ten points that the cockpits of old aerospace fighters gave for free.`;
 const GUESSED = "Its source names no year, so ours is a guess.";
 const VTOL = "It takes off and lands vertically; the current rules ask no weight for the gear, where AeroTech 2 and the Compendium of 1990 ask 2.5 tons.";
 
@@ -24,7 +25,7 @@ const SPECTRE = {
   source: `Designed by J.D. for the newsgroup rec.games.mecha in 1994, from ${MEX.maker}, which Sarna.net keeps: ${MEX_PAGE}`,
   armor: armor(3, 18, 11, 8), heatSinks: { type: "single", count: 0 },
 } as const;
-const SPECTRE_ARMOR = `Its file lists 50 armor points and says 48, which is what its 3 tons give: two came off the aft. ${FOLDED} ${VTOL} ${GUESSED}`;
+const SPECTRE_ARMOR = `Its file lists 50 armor points and says 48, which is what its 3 tons give: two came off the aft. ${PLACED}. ${VTOL} ${GUESSED}`;
 
 export const MEX_FIGHTERS: readonly LiveFighter[] = [
   {

@@ -255,10 +255,12 @@ describe("the small craft of sites still online", () => {
 describe("the fighters of meX's design library", () => {
   it("say where they are from, by initials only, and what was changed", async () => {
     expect(MEX_FIGHTERS.map((one) => one.id)).toEqual(["mex-a-10i", "mex-bk-f1r", "mex-std-002", "mex-spectre-ii-mk-i", "mex-spectre-ii-mk-ii", "mex-eaglet"]);
-    for (const { id, by } of MEX_FIGHTERS) {
+    for (const { id, by, unitType } of MEX_FIGHTERS) {
       if (by !== undefined) expect(by, id).toMatch(/^[A-Z]\.[A-Z]\.$/);
       const notes = (await fanAeroOf(id, noDigest))?.notes.notes;
-      expect(notes, id).toContain("ten points that old cockpits gave for free");
+      expect(notes, id).toContain("Its cockpit and fuselage armor is on the nose");
+      // A conventional fighter's cockpit never gave points for free.
+      expect(notes?.includes("the ten points"), id).toBe(unitType === undefined);
       expect(notes, id).not.toContain("its story is there");
     }
     expect((await fanAeroOf("mex-eaglet", noDigest))?.notes.notes).toContain("Designer unknown. Found in");
