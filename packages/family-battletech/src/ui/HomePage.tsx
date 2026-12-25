@@ -93,6 +93,10 @@ import { offersPleiadesDesigns, pleiadesListFor } from "../data/pleiades-designs
 import { sampsonListFor } from "../data/sampson-designs";
 import { teamSampleListFor } from "../data/team-samples";
 
+/** Whether an edition lists ready-made designs: its own box's, a magazine's or fan work. */
+const listsReadyMade = (edition: string): boolean =>
+  rulesetOf(edition).rules?.readyMade !== undefined || [magazineListFor, pleiadesListFor, sampsonListFor, teamSampleListFor].some((list) => list(edition).length > 0);
+
 const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
 const MAX_IMPORT_BYTES = 1024 * 1024;
 /** This page lists the Classic designs only; Gothic ones are on the Gothic home. */
@@ -174,6 +178,8 @@ function ClassicHome({ type }: { type: ClassicType }) {
   /** The chassis rows opened to show their configurations; the catalog they are valued with loads when the first one opens. */
   const [open, setOpen] = useState<Set<string>>(new Set());
   const [catalog, setCatalog] = useState<Catalog>();
+  /** Whether the reader asked for the ready-made designs of a current book, which are not listed unasked. */
+  const [readyMadeOpen, setReadyMadeOpen] = useState(false);
   const [status, setStatus] = useState("");
   const [problem, setProblem] = useState("");
   /** True after a vehicle file or an Alpha Strike text was picked here: the page then links to the Alpha Strike home. */
@@ -276,11 +282,14 @@ function ClassicHome({ type }: { type: ClassicType }) {
 
   const reload = (s: FamilyStorage) => attempt(STORAGE_READ_FAILED, async () => void setEntries(classicOnly(await s.list())));
 
-  // The box's ready-made 'Mechs become records only with the catalog: it loads when the form is set to that edition.
+  // Ready-made designs become records only with the catalog: it loads when the form is set to an older edition that lists any, a box's own or a magazine's. The current
+  // books (no list of equipment of their own) have long lists above the form of the page most people open: a button shows them (owner, 2026-12-25), and loads the catalog.
+  const readyMadeOnRequest = rulesetOf(edition).equipment === undefined;
+  const readyMadeShown = listsReadyMade(edition) && (!readyMadeOnRequest || readyMadeOpen);
   useEffect(() => {
-    if (rulesetOf(edition).rules?.readyMade === undefined || catalog !== undefined) return;
-    void loadCatalog().then(setCatalog, () => setProblem("We could not load the equipment list, so the box's 'Mechs cannot be listed. Try again."));
-  }, [edition, catalog]);
+    if (!readyMadeShown || catalog !== undefined) return;
+    void loadCatalog().then(setCatalog, () => setProblem("We could not load the equipment list, so the ready-made designs cannot be listed. Try again."));
+  }, [readyMadeShown, catalog]);
 
   /** Takes one of the edition's ready-made units into the player's units: a design of this edition, under an id of its own. */
   const addReadyMade = async (made: MechRecord | VehicleRecord | OmniChassis) => {
@@ -1261,7 +1270,14 @@ function ClassicHome({ type }: { type: ClassicType }) {
       <section className="bt-section" aria-labelledby="bt-add">
         <h2 id="bt-add">{`Add ${/^[aeiou]/i.test(here.one) ? "an" : "a"} ${here.one}`}</h2>
         {/* The box prints twenty-four sheets of its own: they are offered under that edition alone, and only the designs of the kind on show. */}
-        {(type === "mech" || type === "vehicle") && (ruleset.rules?.readyMade !== undefined || magazineListFor(edition).length > 0 || pleiadesListFor(edition).length > 0 || sampsonListFor(edition).length > 0 || teamSampleListFor(edition).length > 0) && catalog !== undefined && (
+        {(type === "mech" || type === "vehicle") && readyMadeOnRequest && listsReadyMade(edition) && (
+          <p>
+            <button type="button" aria-expanded={readyMadeOpen} onClick={() => setReadyMadeOpen(!readyMadeOpen)}>
+              {readyMadeOpen ? "Hide ready-made designs" : "Show ready-made designs"}
+            </button>
+          </p>
+        )}
+        {(type === "mech" || type === "vehicle") && readyMadeShown && catalog !== undefined && (
           <ReadyMadeList ruleset={ruleset} editionId={edition} catalog={catalog} families={type === "mech" ? ["mech", "omni"] : ["vehicle"]} onAdd={(record) => void addReadyMade(record)} />
         )}
         {type === "battle-armor" && offersPleiadesDesigns(edition) && <ReadyMadeSuits />}

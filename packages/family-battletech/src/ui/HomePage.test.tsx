@@ -391,6 +391,32 @@ describe("Classic BattleTech home", () => {
     expect(entry?.record?.id).not.toBe("fourth-edition-box-com-2d");
   });
 
+  it.each(["total-warfare", "bcr-tm"])("lists the ready-made designs of %s only when a button asks for them, and hides them again", async (edition) => {
+    const user = userEvent.setup();
+    renderHome();
+    await user.selectOptions(await screen.findByLabelText<HTMLSelectElement>("Edition"), edition);
+    const show = await screen.findByRole("button", { name: "Show ready-made designs" });
+    expect(show.getAttribute("aria-expanded")).toBe("false");
+    expect(screen.queryByRole("button", { name: "Add PLG-1N Pillager" })).toBeNull();
+    await user.click(show);
+    expect(await screen.findByRole("button", { name: "Add PLG-1N Pillager" }, { timeout: 5000 })).toBeTruthy();
+    const hide = screen.getByRole("button", { name: "Hide ready-made designs" });
+    expect(hide.getAttribute("aria-expanded")).toBe("true");
+    await user.click(hide);
+    expect(screen.queryByRole("button", { name: "Add PLG-1N Pillager" })).toBeNull();
+    // An older edition lists its designs unasked, so it has no such button.
+    await user.selectOptions(screen.getByLabelText<HTMLSelectElement>("Edition"), "manual-1987");
+    expect(screen.queryByRole("button", { name: "Show ready-made designs" })).toBeNull();
+  });
+
+  it.each(["manual-1987", "compendium-1990", "master-rules-1998"])("lists the magazines' designs on a page set straight to %s, which has no box of its own", async (edition) => {
+    const user = userEvent.setup();
+    renderHome();
+    await user.selectOptions(await screen.findByLabelText<HTMLSelectElement>("Edition"), edition);
+    expect(await screen.findByRole("button", { name: "Add PLG-1N Pillager" }, { timeout: 5000 })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Add HdG-2B Hedgehog" })).toBeTruthy();
+  });
+
   it("says \"at least\" in a configuration's list line whose Battle Value leaves an item out, and not in one that is whole", async () => {
     const user = userEvent.setup();
     const odd = { id: "odd", equipmentId: "no-such-item", name: "Frobnicator", techBase: "clan" as const, location: "CT" as const, slot: null };
