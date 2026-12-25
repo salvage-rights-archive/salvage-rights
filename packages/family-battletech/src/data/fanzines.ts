@@ -27,6 +27,8 @@ export interface Fanzine {
   readonly anthology?: true;
   /** How much there is of it, where its issues are not each listed here. */
   readonly run?: string;
+  /** Its makers give its designs as MegaMek files too, which the app imports: what we tried. We link them and keep none (owner ruling 2026-12-24). */
+  readonly unitFiles?: string;
   readonly issues: readonly FanzineIssue[];
 }
 
@@ -47,6 +49,24 @@ const oldBt = (name: string, file: string): FanzineIssue => ({ name, url: `${OLD
 
 const PUNTO_NADIR = { label: "Punto Nadir, its makers' forum", url: "https://puntonadir.foroactivo.com/t194-catalogo-de-proyectos-punto-nadir", foreign: true } as const;
 const DROPBOX = "https://www.dropbox.com/";
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"] as const;
+/** Issues 1 to 57 of Magistracy Monthly, one a month from January 2022: the addresses its maker prints at the end of issue 58. Patreon lets no program test them. */
+const MAGISTRACY = [
+  "posts/60687819", "posts/62957931", "posts/63601697", "posts/65115227", "posts/66302582", "posts/67525171", "posts/69047600", "posts/70342631", "posts/71982238",
+  "posts/73222627", "posts/74455410", "posts/magistracy-issue-75922900", "posts/magistracy-issue-77103504", "posts/78446332", "posts/magistracy-issue-79745106",
+  "posts/magistracy-issue-81419269", "posts/magistracy-issue-82807361", "posts/magistracy-issue-84572109", "posts/magistracy-issue-85971612",
+  "posts/magistracy-issue-87082902", "posts/magistracy-issue-88860877", "posts/magistracy-issue-90317338", "posts/magistracy-issue-92138494",
+  "posts/magistracy-issue-94201850", "posts/magistracy-issue-95774785", "posts/magistracy-issue-98020389", "posts/magistracy-issue-99862908",
+  "posts/magistracy-issue-101652863", "posts/magistracy-issue-104243365", "posts/magistracy-issue-105606737", "posts/magistracy-issue-107544017",
+  "posts/magistracy-issue-109314840", "posts/magistracy-issue-111395808", "posts/magistracy-issue-112988889", "posts/magistracy-issue-115435892",
+  "posts/magistracy-issue-117244029", "posts/magistracy-issue-119426123", "posts/magistracy-issue-121354062", "posts/magistracy-issue-123459928",
+  "posts/magistracy-issue-126233480", "posts/magistracy-issue-128137676", "posts/magistracy-issue-131211567", "posts/magistracy-issue-132502015",
+  "posts/magistracy-issue-135636609", "posts/magistracy-issue-138061079", "posts/magistracy-issue-140129088", "posts/magistracy-issue-142882599",
+  "posts/magistracy-issue-144732276", "posts/magistracy-issue-146789267", "posts/magistracy-issue-149580861", "posts/magistracy-issue-151971560",
+  "posts/magistracy-issue-154840027", "posts/magistracy-issue-157184784", "magestrixriley/posts/magistracy-issue-160335236",
+  "magestrixriley/posts/magistracy-issue-162805512", "magestrixriley/posts/magistracy-issue-166397342", "magestrixriley/posts/magistracy-issue-168433141",
+];
 
 export const FANZINES: readonly Fanzine[] = [
   {
@@ -227,9 +247,11 @@ export const FANZINES: readonly Fanzine[] = [
     home: { label: "Magestrix Riley on Patreon", url: "https://www.patreon.com/magestrixriley" },
     language: "English",
     run: "58 issues to October 2026",
+    unitFiles: "The bonus files of issues 57 and 58 hold their new designs as MegaMek files. We tried all nine: four 'Mechs, four vehicles and a DropShip. Each one opens, with nothing missing.",
     issues: [
-      { name: "Issue 1", date: "January 2022, free", url: "https://www.patreon.com/posts/60687819" },
-      { name: "All issues", date: "January 2022 to now", url: "https://www.patreon.com/magestrixriley/posts" },
+      ...MAGISTRACY.map((post, i) => ({ name: `Issue ${String(i + 1)}`, date: `${MONTHS[i % 12] ?? ""} ${String(2022 + Math.floor(i / 12))}`, url: `https://www.patreon.com/${post}` })),
+      { name: "Issue 58 and later", date: "October 2026 to now", url: "https://www.patreon.com/magestrixriley/posts" },
+      { name: "Big Project Compendium", date: "Campaigns, readouts and more", url: "https://www.patreon.com/posts/75858319" },
     ],
   },
   {

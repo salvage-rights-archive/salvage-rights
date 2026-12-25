@@ -1,7 +1,7 @@
 // One magazine or story anthology: its issues, each with a link to where it is read, or a word that we found none online. Issues whose contents we list come first, newest on
 // top; the rest are one short list, oldest first, so that a magazine of forty issues still fits on the page.
 import { EntryPage } from "@salvage-rights/shared";
-import { Navigate, useLocation, useSearchParams } from "react-router";
+import { Link, Navigate, useLocation, useSearchParams } from "react-router";
 import { FANZINES } from "../../data/fanzines";
 import type { FanzineIssue } from "../../data/fanzines";
 import { FANZINES_PAGE, LIVE_FICTION_PAGE, fanzineHref } from "./archaeology";
@@ -143,6 +143,19 @@ export default function FanzinePage() {
         <IssueWithContents key={issue.name} issue={issue} />
       ))}
       {plain.length > 0 && <IssueList issues={plain} />}
+      {zine.unitFiles !== undefined && (
+        <section className="ft-panel" aria-labelledby="ft-zine-files">
+          <h2 id="ft-zine-files">Bring its designs into the app</h2>
+          <p>{zine.unitFiles} We keep no copy: get them from the maker.</p>
+          <ol>
+            <li>Open an issue above and download its bonus files. A .zip must be unpacked first.</li>
+            <li>
+              Choose a file in the import on the Classic BattleTech home page: <Link to="/battletech/classic/home">&apos;Mechs</Link> for .mtf, <Link to="/battletech/classic/home?type=vehicle">vehicles</Link> for a tank&apos;s
+              .blk, <Link to="/battletech/classic/home?type=aero">aerospace</Link> for a ship&apos;s.
+            </li>
+          </ol>
+        </section>
+      )}
     </EntryPage>
   );
 }

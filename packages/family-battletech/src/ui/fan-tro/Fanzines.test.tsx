@@ -71,6 +71,20 @@ describe("fanzines", () => {
     expect(screen.getByRole("link", { name: "Magestrix Riley on Patreon" }).getAttribute("href")).toBe("https://www.patreon.com/magestrixriley");
   });
 
+  it("links each issue of Magistracy Monthly at its maker's, and says how to import its designs", () => {
+    show(<FanzinePage />, "/?id=magistracy-monthly");
+    const issues = FANZINES.find((zine) => zine.id === "magistracy-monthly")?.issues ?? [];
+    expect(issues).toHaveLength(59);
+    expect(issues.every((issue) => issue.url?.startsWith("https://www.patreon.com/"))).toBe(true);
+    expect([issues[0], issues[12], issues[56]].map((issue) => [issue?.name, issue?.date, issue?.url])).toEqual([
+      ["Issue 1", "January 2022", "https://www.patreon.com/posts/60687819"],
+      ["Issue 13", "January 2023", "https://www.patreon.com/posts/magistracy-issue-77103504"],
+      ["Issue 57", "September 2026", "https://www.patreon.com/magestrixriley/posts/magistracy-issue-168433141"],
+    ]);
+    expect(screen.getByRole("heading", { name: "Bring its designs into the app" })).toBeTruthy();
+    expect(screen.getByRole("link", { name: "'Mechs" }).getAttribute("href")).toBe("/battletech/classic/home");
+  });
+
   it("opens a German web page in English, and says how to translate a file", () => {
     show(<FanzinePage />, "/?id=sternenbund-infobrief");
     expect(screen.getAllByRole("link", { name: "No. 9" }).map((link) => link.getAttribute("href")?.startsWith("https://translate.google.com/translate?"))).toEqual([false, true]);

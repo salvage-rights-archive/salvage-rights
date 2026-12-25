@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "Magistracy Monthly, issue by issue",
+    text: "Riley Centrella's Magistracy Monthly has come out every month since January 2022. Its page under Fanzines now links each issue where its maker keeps it, on Patreon. The bonus files of the newest issues hold their designs as MegaMek files: download them there and import them here. We tried the nine of issues 57 and 58, and all of them open.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "The WarShip they called a patrol boat",
     text: "The Odysseus of the Open-TRO site is the smallest WarShip the rules allow: 100,000 tons, a heavy naval autocannon in the nose, and enough thrust to run from anything bigger. We built the Mark XIV from the figures on its page, under AeroTech 2, and say in its notes where they did not add up. It has a record sheet, an Alpha Strike card and a link to its page, which tells how the Star League came to buy it. We do not know who designed it; if you do, tell us.",
   },
