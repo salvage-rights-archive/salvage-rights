@@ -81,6 +81,7 @@ describe("fanzines", () => {
       ["Issue 13", "January 2023", "https://www.patreon.com/posts/magistracy-issue-77103504"],
       ["Issue 57", "September 2026", "https://www.patreon.com/magestrixriley/posts/magistracy-issue-168433141"],
     ]);
+    expect(screen.getByRole("link", { name: /^Issues 58, 59 and 60/ }).getAttribute("href")).toBe("https://www.patreon.com/magestrixriley/posts");
     expect(screen.getByRole("heading", { name: "Bring its designs into the app" })).toBeTruthy();
     expect(screen.getByRole("link", { name: "'Mechs" }).getAttribute("href")).toBe("/battletech/classic/home");
   });

@@ -246,11 +246,11 @@ export const FANZINES: readonly Fanzine[] = [
     about: "A monthly e-zine since January 2022: unit and faction articles, record sheets, missions, stories and news. Its maker's Patreon is its home: members get an issue first, and it is free later.",
     home: { label: "Magestrix Riley on Patreon", url: "https://www.patreon.com/magestrixriley" },
     language: "English",
-    run: "58 issues to October 2026",
+    run: "60 issues to December 2026",
     unitFiles: "The bonus files of issues 57 and 58 hold their new designs as MegaMek files. We tried all nine: four 'Mechs, four vehicles and a DropShip. Each one opens, with nothing missing.",
     issues: [
       ...MAGISTRACY.map((post, i) => ({ name: `Issue ${String(i + 1)}`, date: `${MONTHS[i % 12] ?? ""} ${String(2022 + Math.floor(i / 12))}`, url: `https://www.patreon.com/${post}` })),
-      { name: "Issue 58 and later", date: "October 2026 to now", url: "https://www.patreon.com/magestrixriley/posts" },
+      { name: "Issues 58, 59 and 60", date: "October, November and December 2026, and newer ones", url: "https://www.patreon.com/magestrixriley/posts" },
       { name: "Big Project Compendium", date: "Campaigns, readouts and more", url: "https://www.patreon.com/posts/75858319" },
     ],
   },
