@@ -24,7 +24,9 @@ test("BattleSpace lists its printed designs; a DropShip is added, its sheet and 
   await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(110);
   await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasText: "Fan-made, not OFFICIAL" }))).toBe(8);
   await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasNotText: "OFFICIAL" }))).toBe(0);
-  await expect.poll(() => designsIn(ready.getByRole("region", { name: "DropShips" }).getByRole("listitem"))).toBe(26);
+  await expect.poll(() => designsIn(ready.getByRole("region", { name: "DropShips" }).getByRole("listitem"))).toBe(24);
+  // The magazine designs stand in a section of their own, after the book's.
+  await expect(ready.getByRole("listitem").filter({ hasText: "Cavalier" }).first()).toContainText("OFFICIAL");
   await expect(ready.getByRole("listitem").filter({ hasText: "Fury, p. 42, OFFICIAL" })).toBeVisible();
   await expect(ready.getByRole("listitem").filter({ hasText: "Lorelei" })).toContainText("OFFICIAL");
   const axe = await new AxeBuilder({ page }).analyze();
