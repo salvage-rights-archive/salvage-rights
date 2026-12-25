@@ -2,6 +2,8 @@
 import type { EquipmentGroup } from "../rules/catalog";
 import type { MagazineMechSpec, MagazineSpec, MagazineVehicleSpec } from "./battletechnology-designs";
 import { HEDGEHOG_RULES } from "./hedgehog";
+import { BLOWOUT_MAGAZINE, BLOWOUT_MAGAZINE_RULES } from "./blowout-magazine";
+import { COOLANT_PACK, COOLANT_PACK_RULES } from "./coolant-pack";
 import { corrected, undetermined } from "./print-correction";
 
 const NOT_CANON = "Sarna files White Wolf Magazine's designs as Not Canon, so this one is never OFFICIAL, in any edition.";
@@ -22,6 +24,24 @@ const HOG_SLIPS = [
 ];
 
 const STARDATE_MECHS: readonly MagazineMechSpec[] = [
+  {
+    // Vol. 3 No. 2, p. 59, both Longbows, read on the page image. Neither is the official design of its name: other armor, sinks and weapons.
+    family: "mech", issue: "SD3-2", page: 59, chassis: "Longbow", model: "LGB-0W", tons: 85, engine: 340, heatSinks: 13, armorFactor: 168,
+    armor: { HD: 9, CT: { front: 23, rear: 10 }, LT: { front: 20, rear: 8 }, RT: { front: 20, rear: 8 }, LA: 15, RA: 15, LL: 20, RL: 20 },
+    mounts: [
+      ["lrm-20-is", "RA"], ["ammo-lrm-20-is", "RT"], ["lrm-20-is", "LA"], ["ammo-lrm-20-is", "LT"], ["lrm-5-is", "RT"], ["lrm-5-is", "LT"], ["ammo-lrm-5-is", "CT"],
+    ],
+    slips: [undetermined("the parts the sheet prints add to 83 tons of its 85, and it does not say what the other two carry. The official Longbow of this name has a small laser and two more tons of LRM ammunition")],
+  },
+  {
+    family: "mech", issue: "SD3-2", page: 59, chassis: "Longbow", model: "LGB-8C", tons: 85, engine: 255, heatSinks: 22, armorFactor: 232,
+    armor: { HD: 9, CT: { front: 35, rear: 14 }, LT: { front: 25, rear: 14 }, RT: { front: 25, rear: 14 }, LA: 28, RA: 28, LL: 20, RL: 20 },
+    mounts: [
+      ["lrm-20-is", "LA"], ["ammo-lrm-20-is", "LT"], ["lrm-20-is", "RA"], ["ammo-lrm-20-is", "RT"], ["lrm-5-is", "LT"], ["lrm-5-is", "RT"], ["ammo-lrm-5-is", "CT"],
+      ["medium-laser-is", "RT"], ["medium-laser-is", "RT", 1, true], ["medium-laser-is", "LT"], ["medium-laser-is", "LT", 1, true],
+    ],
+    slips: [undetermined("the sheet prints 25 points in front and 14 behind on each side torso, 39 in all. The 1987 Manual gives the rear a maximum of its own, so that is legal there; the books that give front and rear one maximum allow 36. The locations add to the printed 232 points and 14.5 tons, so the print is kept and the armor check reports it in those books")],
+  },
   {
     family: "mech", issue: "SD3-5", page: 321, chassis: "Pillager", model: "PLG-1N", tons: 100, engine: 300, heatSinks: 16, armorFactor: 272,
     armor: { HD: 9, CT: { front: 38, rear: 17 }, LT: { front: 26, rear: 11 }, RT: { front: 26, rear: 11 }, LA: 30, RA: 30, LL: 37, RL: 37 },
@@ -295,5 +315,13 @@ export const OTHER_MAGAZINE_ROWS: EquipmentGroup[] = [
   {
     defaults: { kind: "ammunition", techBase: "inner-sphere", checked: "page", units: ["aero"], tons: 1, slots: 1, yearsInferred: true, rulesLevel: "licensed-noncanon", levelInferred: true, cite: { book: "Stardate Vol. 3 No. 2", page: 91 }, availability: [{ from: 3025 }] },
     items: [{ id: "ammo-slayer-grenade-launcher-is", name: "Slayer Grenade Launcher Ammo", shotsPerTon: 100, printedNote: "The page prints the two tons of grenades and not their number: 100 to a ton is ours." }],
+  },
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, rulesLevel: "licensed-noncanon", levelInferred: true, cite: COOLANT_PACK.cite, availability: [{ from: 3025 }] },
+    items: [{ id: COOLANT_PACK.id, name: "Coolant Backpack", aliases: ["Coolant Pack"], tons: COOLANT_PACK.tons, slots: 0, locations: ["CT"], printedNote: `Worn on the back, so it takes no critical space (our reading: the page prints none). It counts as 9 heat sinks and takes 30% off every speed, rounded down. ${COOLANT_PACK_RULES}` }],
+  },
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, rulesLevel: "licensed-noncanon", levelInferred: true, cite: BLOWOUT_MAGAZINE.cite, availability: [{ from: 3025 }] },
+    items: [{ id: BLOWOUT_MAGAZINE.id, name: "Blowout Magazine", aliases: ["Blowout Magazine Kit"], tons: 0, slots: 0, printedNote: `One kit for each ton of ammunition, in the location of the ammunition. The page prints a price and neither weight nor critical spaces, so it takes none of either (our reading). ${BLOWOUT_MAGAZINE_RULES}` }],
   },
 ];

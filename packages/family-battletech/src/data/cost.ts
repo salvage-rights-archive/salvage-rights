@@ -11,6 +11,7 @@
 // book prints one cost for a part both tech bases share. Where the book does not say the Clan version costs the same, the
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
+import { BLOWOUT_MAGAZINE } from "./blowout-magazine";
 import { C4_CITE, C4_PRICES } from "./dark-phoenix";
 import { HEAVY_METAL_CITE, HEAVY_METAL_PRICES, SSW_LIST_CITE, SSW_LIST_PRICES } from "./heavy-metal-gear";
 import { CLAN_2830_CITE, CLAN_2830_PRICES } from "./clan-2830";
@@ -665,6 +666,7 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     checked: "text",
     prices: CLAN_2830_PRICES,
   },
+  { cite: BLOWOUT_MAGAZINE.cite, checked: "page", prices: { "blowout-magazine": BLOWOUT_MAGAZINE.price } },
   {
     // Its page's price (data/dragons-hobbies.ts).
     cite: HEDGEHOG_CITE,

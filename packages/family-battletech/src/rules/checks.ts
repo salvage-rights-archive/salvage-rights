@@ -4,6 +4,8 @@
 // our own words and state the numbers. `where.field` uses the record's own paths: tons, year, techBase, configuration,
 // chassis.engine, chassis.gyro, chassis.cockpit, chassis.structure, chassis.armorType, chassis.myomer,
 // chassis.heatSinks and armor.<location code>.
+import { BLOWOUT_MAGAZINE, blowoutBins } from "../data/blowout-magazine";
+import { COOLANT_PACK, COOLANT_PACK_RULES } from "../data/coolant-pack";
 import { mechQuirkSubject, quirkFindings } from "./quirk-checks";
 import {
   ARMOR,
@@ -1051,9 +1053,21 @@ function partsCheck({ record, catalog }: CheckInput): Finding[] {
     if (part.rules) out.push(finding("parts", "note", `${part.name} ${what}${part.rulesLevel && part.rulesLevel !== "standard" ? ` (${part.rulesLevel} rules)` : ""}: ${part.rules}`, { where, cite: part.rulesCite ?? cite }));
   }
   const slow = movementPenalty(record, catalog);
+  const packs = record.mounts.filter((mount) => mount.equipmentId === COOLANT_PACK.id);
   if (slow.because.length > 0) {
     const armor = own(ARMOR.types, chassis.armorType) ? ARMOR.types[chassis.armorType] : undefined;
-    out.push(finding("parts", "note", `Movement: ${slow.because.join("; ")}. The record sheet and the Battle Value count it.`, { cite: armor?.movement ? (armor.rulesCite ?? ARMOR.cite) : SHIELDS.cite }));
+    out.push(finding("parts", "note", `Movement: ${slow.because.join("; ")}. The record sheet and the Battle Value count it.`, { cite: armor?.movement ? (armor.rulesCite ?? ARMOR.cite) : packs.length > 0 && mountedShields(record, catalog).length === 0 ? COOLANT_PACK.cite : SHIELDS.cite }));
+  }
+  const kits = blowoutBins(record.mounts, (mount) => mount.equipmentId !== null && catalog.rowFor(mount.equipmentId, record.editionId)?.kind === "ammunition" && !/gauss/.test(mount.equipmentId));
+  for (const kit of record.mounts.filter((mount) => mount.equipmentId === BLOWOUT_MAGAZINE.id)) {
+    if (kits.spare.some((one) => one.id === kit.id)) out.push(finding("parts", "warning", `${kit.name} serves no ammunition: it needs a ton of ammunition of its own in the same location.`, { where: { mountId: kit.id, location: kit.location ?? undefined }, cite: BLOWOUT_MAGAZINE.cite }));
+  }
+  for (const [i, pack] of packs.entries()) {
+    const where = { mountId: pack.id, location: pack.location ?? undefined };
+    if (i > 0) out.push(finding("parts", "error", `${pack.name} is one too many; a 'Mech has one back to carry it on.`, { where, cite: COOLANT_PACK.cite }));
+    if (record.tons <= COOLANT_PACK.overTons) out.push(finding("parts", "error", `${pack.name} needs a 'Mech of more than ${num(COOLANT_PACK.overTons)} tons; this one is ${num(record.tons)} tons.`, { where, cite: COOLANT_PACK.cite }));
+    if (record.configuration !== "biped") out.push(finding("parts", "error", `${pack.name} fits only a 'Mech of human or near-human form; a ${record.configuration} cannot carry it.`, { where, cite: COOLANT_PACK.cite }));
+    if (i === 0) out.push(finding("parts", "note", `${pack.name}: ${COOLANT_PACK_RULES}`, { where, cite: COOLANT_PACK.cite }));
   }
   return out;
 }

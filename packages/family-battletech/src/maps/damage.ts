@@ -22,6 +22,7 @@
  * A Combat Vehicle takes damage in maps/vehicles.ts and a platoon in maps/infantry.ts. A unit without armor by
  * location (a board kept before) takes damage on a single pool of armour.
  */
+import { blowoutPoints } from "../data/blowout-magazine";
 import { hitLocation } from "../data/tw-tables";
 import { hitColumn, type ShotArc } from "./arcs";
 import { criticalChance, engineDestroyed, vented, type CritEffect } from "./critical";
@@ -269,6 +270,16 @@ interface Applied {
   notes: string[];
 }
 
+/** The unit less the armor a blowout magazine throws off its location: the rear armor first (ours: the panels face backward, as CASE's do), then the front. None of it goes on. */
+function blowPanels(unit: BoardUnit, code: string, armor: number): { unit: BoardUnit; points: number } {
+  const state = unit.locations?.[code];
+  if (state === undefined) return { unit, points: 0 };
+  const rear = Math.min(state.rear ?? 0, armor);
+  const front = Math.min(state.armor, armor - rear);
+  const left: LocationState = { ...state, armor: state.armor - front, ...(state.rear === undefined ? {} : { rear: state.rear - rear }) };
+  return { unit: { ...unit, locations: { ...unit.locations, [code]: left } }, points: rear + front };
+}
+
 /** The effects a critical hit sets off (p. 125-128): explosions, damage to the warrior, rolls and falls for later. */
 function applyEffects(unit: BoardUnit, effects: readonly CritEffect[], seed: number, depth: number): Applied {
   let current = unit;
@@ -277,7 +288,16 @@ function applyEffects(unit: BoardUnit, effects: readonly CritEffect[], seed: num
   for (const effect of effects) {
     switch (effect.type) {
       case "explosion": {
-        const blast = applyDamage(current, effect.code, effect.points, false, next, { internal: true, vents: vented(current, effect.code) }, depth + 1);
+        let points = effect.points;
+        if (effect.blowout !== undefined) {
+          const die = rollValue(next, 6);
+          next = die.seed;
+          points = blowoutPoints(die.value + 1, effect.blowout.perShot, effect.points);
+          const lost = blowPanels(current, effect.code, effect.blowout.armor);
+          current = lost.unit;
+          notes.push(`The blowout magazine: a roll of ${String(die.value + 1)} makes the explosion ${String(points)} points, and ${String(lost.points)} armor is blown off.`);
+        }
+        const blast = applyDamage(current, effect.code, points, false, next, { internal: true, vents: vented(current, effect.code) }, depth + 1);
         current = blast.unit;
         next = blast.seed;
         notes.push(`The explosion: ${blast.line}.`, ...blast.notes);

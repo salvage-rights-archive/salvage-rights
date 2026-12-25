@@ -187,8 +187,8 @@ describe("the designs of BattleTechnology magazine", () => {
     const manual = render(<ReadyMadeList ruleset={rulesetOf("manual-1987")} editionId="manual-1987" catalog={catalog} onAdd={add} />);
     const rows = everyDesign(within(manual.container).getAllByRole("listitem"));
     // BattleTechnology's three designs, Stardate's thirteen (three of them variants its articles only describe) and the team's four Manual-supported sample modes (Ravelin and Moat).
-    expect(rows).toHaveLength(20);
-    expect(rows.filter((item) => item.textContent?.includes("OFFICIAL") && !item.textContent.includes("not OFFICIAL"))).toHaveLength(12);
+    expect(rows).toHaveLength(22);
+    expect(rows.filter((item) => item.textContent?.includes("OFFICIAL") && !item.textContent.includes("not OFFICIAL"))).toHaveLength(14);
     expect(rows.filter((item) => item.textContent?.includes("Fan-made, not OFFICIAL"))).toHaveLength(4);
     expect(rows.some((item) => item.textContent?.includes("BattleTechnology Issue 0101, p. 41"))).toBe(true);
     expect(rows.some((item) => item.textContent?.includes("Ravelin RVL-1"))).toBe(true);

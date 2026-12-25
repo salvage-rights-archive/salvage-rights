@@ -11,7 +11,7 @@ import type { Catalog } from "./catalog";
 import { loadCatalog } from "./catalog";
 import { runChecks } from "./checks";
 import type { MechRecord } from "./mech";
-import { weights } from "./mech";
+import { rearArmorOwnMaximum, weights } from "./mech";
 import { magazineDesignOf } from "./battletechnology-designs";
 import { craftHeat, craftMaxThrust, craftTally, engineRating, fighterArcs, fighterArmor, fighterHeat, fighterSI, fighterTally, fuelPoints, maxThrust } from "./aero";
 import { aeroOfficialState, checkAero } from "./aero-checks";
@@ -59,8 +59,8 @@ const ERRORS: Readonly<Record<string, readonly string[]>> = {
 describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
   it("gives each an id of its own, none of them BattleTechnology's", () => {
     const all = ids("");
-    expect(all).toHaveLength(30);
-    expect(new Set(all).size).toBe(30);
+    expect(all).toHaveLength(32);
+    expect(new Set(all).size).toBe(32);
     expect(all.every((id) => id.startsWith("magazine-") && isMagazineDesign(id))).toBe(true);
   });
 
@@ -95,6 +95,12 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
           expect([edition, id, total, errors]).toEqual([edition, id, car[kept ? 1 : 2], noHalfTon(id, edition) ? ["type", "weight"] : ["weight"]]);
           continue;
         }
+        // The older Longbow is two tons short; the newer one has the right weight, and three points too many in each side torso where front and rear share one maximum.
+        if (id.startsWith("magazine-sd3-2-lgb-")) {
+          const old = id.endsWith("0w");
+          expect([edition, id, total, errors]).toEqual([edition, id, old ? 83 : 85, old ? (edition.startsWith("master-rules") ? ["weight"] : []) : rearArmorOwnMaximum(unit as MechRecord) ? [] : ["armor"]]);
+          continue;
+        }
         // Both Abrams weigh less by the rules than their sheets say (53 of 60 tons, 62.5 of 63), which the Master Rules books call an error too.
         if (id.startsWith("magazine-sd3-2-")) {
           expect([edition, total, errors]).toEqual([edition, id.endsWith("m1") ? 53 : 62.5, edition.startsWith("master-rules") ? ["weight"] : []]);
@@ -108,7 +114,7 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
 
   it("is canon for Stardate and StarDrive in the FASA-era books from the issue's year on, and Licensed non-canon in the later ones", () => {
     const canon = [...ids("SD")].filter((id) => !["magazine-sd3-5-plg-1f", "magazine-sd3-4-gremlin-b", "magazine-sd3-4-pixie", "magazine-sd3-4-firebug"].includes(id));
-    expect(canon).toHaveLength(20);
+    expect(canon).toHaveLength(22);
     for (const id of canon) {
       for (const edition of offered(id)) {
         const { unit, official } = build(id, edition);

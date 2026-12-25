@@ -2,9 +2,10 @@
 // rating rules (Battle Value in bv.ts, C-Bill cost in cost.ts) both need. Pure functions over plain data; nothing here
 // throws. A mount the catalog does not know is handed back in `unknown` for the caller to report, never guessed.
 import { ARMOR } from "../data/chassis";
+import { COOLANT_PACK, coolantPacks, packedSpeed } from "../data/coolant-pack";
 import { SHEET_HEAT_SINKS } from "../data/sheet";
 import type { Catalog, EquipmentRow } from "./catalog";
-import { armorTypeAt, configurationOf, patchworkActive, slotsTaken, structurePoints, weights } from "./mech";
+import { armorTypeAt, configurationOf, patchworkActive, slotsTaken, structurePoints, walkMP, weights } from "./mech";
 import type { LocationCode, MechRecord, Mount } from "./mech";
 import { shieldMovement } from "./shields";
 
@@ -44,12 +45,13 @@ export function equipmentItems(record: MechRecord, catalog: Catalog): { items: I
   return { items, unknown };
 }
 
-/** The movement points the record's armor and shields take away (never negative), and the words that say why. A large shield also
+/** The movement points the record's armor, shields and coolant backpack take away, and the words that say why. A large shield also
  * forbids jumping in play; the Battle Value rules still use the jump rating as normal (TO:AUE p.193), so `noJump` is separate. */
 export interface MovementPenalty {
   /** Walking MP taken away (a shield's); Running MP is then worked out from the reduced Walking MP, never reduced for the same cause. */
   walk: number;
-  /** Running MP taken away on top of that, for what the book prints as a Running reduction alone (hardened armor, TO:AUE p.93). */
+  /** Running MP taken away on top of that, for what the book prints as a Running reduction alone (hardened armor, TO:AUE p.93). A coolant backpack cuts Running MP by itself, so
+   * where that leaves more than the slower walk would give, this is less than 0. */
   run: number;
   jump: number;
   noJump: boolean;
@@ -78,11 +80,18 @@ export function movementPenalty(record: MechRecord, catalog: Catalog): MovementP
     because.push("Large shield: no jumping");
     short.push("No jump");
   }
-  return { walk: shield.mp, run: armorRun, jump: shield.mp, noJump: shield.noJump, because, short };
+  if (coolantPacks(record) === 0) return { walk: shield.mp, run: armorRun, jump: shield.mp, noJump: shield.noJump, because, short };
+  // The backpack takes 30% off every speed, each rounded down, after what the shields and armor take.
+  const walk = walkMP(record) ?? 0;
+  const before = penalisedMovement(walk, { walk: shield.mp, run: armorRun });
+  const after = { walk: packedSpeed(before.walk), run: packedSpeed(before.run) };
+  because.push("coolant backpack: 30% off every speed, and no jumping");
+  short.push(`Coolant pack: MP -30%${shield.noJump ? "" : ", no jump"}`);
+  return { walk: walk - after.walk, run: Math.ceil(after.walk * 1.5) - after.run, jump: shield.mp, noJump: true, because, short };
 }
 
 /** Walking MP after the penalty, and Running MP derived from that (Walking x 1.5 rounded up) less any Running-only reduction. */
-export function penalisedMovement(walk: number, penalty: MovementPenalty): { walk: number; run: number } {
+export function penalisedMovement(walk: number, penalty: Pick<MovementPenalty, "walk" | "run">): { walk: number; run: number } {
   const reduced = Math.max(0, walk - penalty.walk);
   return { walk: reduced, run: Math.max(0, Math.ceil(reduced * 1.5) - penalty.run) };
 }
@@ -113,7 +122,7 @@ export const armorPoints = (record: MechRecord) => Object.values(record.armor).r
 export const structureTotal = (record: MechRecord) => Object.values(structurePoints(record)).reduce((sum, n) => sum + n, 0);
 
 /** Heat Sink Capacity: each group of the chassis's heat sinks times the heat one of its type takes away (the sheet's table, which the
- * record sheet prints from), the second kind of a mixed record included; null for a type we do not know. */
+ * record sheet prints from), the second kind of a mixed record and a coolant backpack's nine included; null for a type we do not know. */
 export function heatSinkCapacity(record: MechRecord): number | null {
   const { type, count, extra } = record.chassis.heatSinks;
   let total = 0;
@@ -122,7 +131,7 @@ export function heatSinkCapacity(record: MechRecord): number | null {
     if (each === undefined) return null;
     total += group.count * each;
   }
-  return total;
+  return total + coolantPacks(record) * COOLANT_PACK.sinks;
 }
 
 /** The tons of one of the weight rules' chassis lines ("Gyro", "Armor", "Engine"), null when it cannot be worked out. */

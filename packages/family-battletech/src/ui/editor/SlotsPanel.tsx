@@ -554,7 +554,7 @@ export default function SlotsPanel({
       {other.length > 0 && (
         <div className="bt-tray">
           <h3>Sharing a slot, or taking none</h3>
-          <ul className="bt-list bt-slotcol__cells">{other.map((mount) => mountRow(mount, undefined, mount.id))}</ul>
+          <ul className="bt-list bt-slotcol__cells">{other.map((mount) => mountRow(mount, mount.location ?? undefined, mount.id))}</ul>
         </div>
       )}
 

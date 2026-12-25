@@ -19,6 +19,7 @@
  * transfers whenever no slot of the location can take one, whatever phase the earlier hits came in. IndustrialMech,
  * ICE and fuel cell engine rules are not modeled: every engine is read as a fusion engine.
  */
+import { blowoutArmor, blowoutBins } from "../data/blowout-magazine";
 import { HEDGEHOG_INWARD, isHedgehogBody } from "../data/hedgehog";
 import { rollValue } from "@salvage-rights/shared";
 import { determiningCriticals } from "../data/tw-damage-tables";
@@ -61,6 +62,8 @@ export interface CritSlot {
   sinks?: number;
   /** An ammunition bin's damage per shot, to find the most destructive bin when heat sets one off (p. 160). */
   perShot?: number;
+  /** The armor a blowout magazine (data/blowout-magazine.ts) blows off when this bin explodes: the explosion is then one die times one shot's damage at most. */
+  blowout?: number;
   /** True for a heavy-duty gyro (p. 126): three hits destroy it. */
   heavy?: true;
   /** True for a CASE slot: an ammunition explosion in its location vents out the back (p. 125). */
@@ -163,7 +166,7 @@ export function jumpLeft(unit: BoardUnit): number {
 
 /** What a critical hit sets off, for damage.ts and pilot.ts to resolve. */
 export type CritEffect =
-  | { type: "explosion"; code: string; points: number }
+  | { type: "explosion"; code: string; points: number; blowout?: { perShot: number; armor: number } }
   | { type: "psr"; label: string; modifier: number; now: boolean }
   | { type: "fall"; label: string; pilotModifier: number }
   | { type: "pilot"; points: number; label: string }
@@ -175,6 +178,14 @@ export interface CritResult {
   lines: string[];
   effects: CritEffect[];
 }
+
+/** A bin's explosion: all its shots, less where a blowout magazine holds it (damage.ts rolls the die). */
+const ammoBlast = (code: string, slot: CritSlot): CritEffect => ({
+  type: "explosion",
+  code,
+  points: slot.boom ?? 0,
+  ...(slot.blowout === undefined ? {} : { blowout: { perShot: slot.perShot ?? 0, armor: slot.blowout } }),
+});
 
 const WORDS: Record<string, string> = {
   HD: "head",
@@ -283,9 +294,9 @@ function slotEffect(unit: BoardUnit, code: string, slot: CritSlot): { phrase: st
     case "ammo":
       return (slot.boom ?? 0) > 0
         ? {
-            phrase: `${slot.label} explodes for ${String(slot.boom)} points, and the warrior takes 2 (p. 125)`,
+            phrase: slot.blowout === undefined ? `${slot.label} explodes for ${String(slot.boom)} points, and the warrior takes 2 (p. 125)` : `${slot.label} explodes in its blowout magazine, and the warrior takes 2 (p. 125)`,
             effects: [
-              { type: "explosion", code, points: slot.boom ?? 0 },
+              ammoBlast(code, slot),
               { type: "pilot", points: 2, label: "the ammunition explosion" },
             ],
           }
@@ -431,6 +442,10 @@ export function slotsFrom(record: MechRecord, catalog: Pick<Catalog, "byId" | "f
   if (!sheet.supported) return null;
   const mounts = new Map(record.mounts.map((mount) => [mount.id, mount]));
   const heavyGyro = record.chassis.gyro === "heavy-duty";
+  const kits = blowoutBins(record.mounts, (mount) => {
+    const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+    return row !== undefined && binDamage(row, catalog.byId, mount.amount).boom > 0;
+  }).served;
   const slots: Partial<Record<string, CritSlot[]>> = {};
   for (const [code, cells] of Object.entries(sheet.slots)) {
     slots[code] = (cells ?? []).map((cell): CritSlot => {
@@ -452,7 +467,7 @@ export function slotsFrom(record: MechRecord, catalog: Pick<Catalog, "byId" | "f
         }
         case "ammunition": {
           const { boom, perShot } = binDamage(row, catalog.byId, mount.amount);
-          return { kind: "ammo", ...tag, ...(boom > 0 ? { boom, perShot } : {}) };
+          return { kind: "ammo", ...tag, ...(boom > 0 ? { boom, perShot, ...(kits.has(mount.id) ? { blowout: blowoutArmor(mount.amount) } : {}) } : {}) };
         }
         case "heat-sink":
           return { kind: "heatSink", ...tag, sinks: /double|laser heat sink|compact/i.test(row.name) ? 2 : 1 };
@@ -487,10 +502,10 @@ export function heatExplosion(unit: BoardUnit): { unit: BoardUnit; effects: Crit
   return {
     unit: markHit(unit, bin.code, bin.index),
     effects: [
-      { type: "explosion", code: bin.code, points: bin.slot.boom ?? 0 },
+      ammoBlast(bin.code, bin.slot),
       { type: "pilot", points: 2, label: "the ammunition explosion" },
     ],
-    phrase: `${bin.slot.label} in the ${WORDS[bin.code] ?? bin.code} explodes for ${String(bin.slot.boom ?? 0)} points (p. 160)`,
+    phrase: `${bin.slot.label} in the ${WORDS[bin.code] ?? bin.code} explodes ${bin.slot.blowout === undefined ? `for ${String(bin.slot.boom ?? 0)} points` : "in its blowout magazine"} (p. 160)`,
   };
 }
 

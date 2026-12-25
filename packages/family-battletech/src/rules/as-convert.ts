@@ -6,6 +6,7 @@
 // sums. Part three (the end of this file) adds the heat steps: heat output, dissipation, heat-modified damage, the final whole-number
 // damage values, the Overheat Value and the Long-range check for the OVL ability, and `convertMech`, which runs all three parts.
 // Specials, role and Point Value are later pieces.
+import { COOLANT_PACK, coolantPacks } from "../data/coolant-pack";
 import { FAN_AS_WEAPON_TABLE, FAN_LRM_AMMO_IDS, FAN_WEAPON_ROW_OF, fanAmmoIds } from "../data/as-convert-fan";
 import { QUAD_LAM } from "../data/quad-lam";
 import { isLandAir, lamModes } from "./lam-modes";
@@ -689,6 +690,11 @@ export function convertDissipation(record: MechRecord, catalog: Catalog): Step<n
   if (pods > 0) {
     total += pods * DISSIPATION_ITEMS.perPod.each;
     working.push({ step: "heat", rule: "coolant pods, 1 each", detail: `${String(pods)} x ${String(DISSIPATION_ITEMS.perPod.each)} = ${String(pods * DISSIPATION_ITEMS.perPod.each)}`, cite: HEAT_PAGES.dissipation });
+  }
+  const packs = coolantPacks(record);
+  if (packs > 0) {
+    total += packs * COOLANT_PACK.sinks;
+    working.push({ step: "heat", rule: `coolant backpack, as ${String(COOLANT_PACK.sinks)} heat sinks`, detail: `+${String(packs * COOLANT_PACK.sinks)}`, cite: { ...COOLANT_PACK.cite, checked: "text" } });
   }
   for (const once of DISSIPATION_ITEMS.once) {
     if (!items.some((i) => once.ids.includes(i.row.id))) continue;

@@ -22,9 +22,9 @@ export const OTHER_MAGAZINE_BOOKS: Record<string, { printing: string; printed: s
   OTHER_MAGAZINE_ISSUES.map((issue) => [issue.title, { printing: `${issue.publisher.replace(", Ltd.", "")}, ${String(issue.year)}`, printed: `${String(issue.year)}-06`, approx: true as const }]),
 );
 
-/** What Stardate Vol. 3 No. 5 prints that the FASA-era books lack: the Hedgehog's body and its smoke projectors. The books of 1987 and after list both as their own. */
+/** What Stardate prints that the FASA-era books lack: the Hedgehog's body and its smoke projectors (Vol. 3 No. 5), the coolant backpack (No. 2) and the blowout magazine (No. 4). The books of 1987 and after list both as their own. */
 export const STARDATE_PARTS: readonly (readonly [part: string, page: number, book: string])[] = [["configuration:armless-tripod", 324, "Stardate Vol. 3 No. 5"]];
-export const STARDATE_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [["smoke-projector-is", 324, "Stardate Vol. 3 No. 5"]];
+export const STARDATE_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [["smoke-projector-is", 324, "Stardate Vol. 3 No. 5"], ["coolant-pack-is", 86, "Stardate Vol. 3 No. 2"], ["blowout-magazine-is", 252, "Stardate Vol. 3 No. 4"]];
 
 /** The equipment White Wolf 9 prints, as the FASA-era books of 1988 and after list it: at Licensed non-canon, never as the book's own. */
 export const OTHER_MAGAZINE_ITEMS: readonly (readonly [id: string, page: number, book: string, level: "licensed-noncanon"])[] = [

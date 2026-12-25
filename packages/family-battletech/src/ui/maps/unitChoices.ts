@@ -2,6 +2,7 @@
  * The units a player can put on the map board, read from the saved records: what each record gives the board. The page
  * offers these, and the board's checks (maps/board-check.ts) are tested against what this makes.
  */
+import { coolantPacks } from "../../data/coolant-pack";
 import { heavierStructureOf } from "../../data/heavier-structure";
 import { NARROW_HULLS, type NarrowHullId } from "../../data/narrow-hull";
 import { modeName, wearMode } from "../../maps/modes";
@@ -108,7 +109,8 @@ function tryRead<T>(read: () => T): T | undefined {
  */
 function mechFromRecord(record: MechRecord, catalog: Catalog | null): { weapons: BoardWeapon[]; mech: NonNullable<UnitChoice["mech"]> } {
   const mounts = record.mounts.map((mount) => ({ id: mount.id, equipmentId: mount.equipmentId, location: arcLocation(mount), ...(mount.rear === true ? { rear: true } : {}) }));
-  const jump = catalog === null ? undefined : tryRead(() => jumpMP(equipmentItems(record, catalog).items));
+  // A coolant backpack rules out jumping (data/coolant-pack.ts).
+  const jump = catalog === null || coolantPacks(record) > 0 ? undefined : tryRead(() => jumpMP(equipmentItems(record, catalog).items));
   const sinks = tryRead(() => heatSinkCapacity(record)) ?? undefined;
   const bare = (arm: "LA" | "RA"): boolean => {
     const actuators = record.arms?.[arm];

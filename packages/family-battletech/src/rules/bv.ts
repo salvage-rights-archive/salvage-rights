@@ -2,6 +2,7 @@
 // Interstellar Operations: Alternate Eras for the Land-Air 'Mech (p. 186) and the tripod (p. 188). The figures are in data/bv.ts.
 // Nothing here throws: an item the book prints no BV for is left out of the total and listed in `unvalued`, and `complete`
 // says so. The method is read as the book prints it; the places where the printed text is ambiguous are noted at the line.
+import { coolantPacks } from "../data/coolant-pack";
 import { narrowHullOf } from "../data/narrow-hull";
 import { SOLARIS7_ARTICLE_MUNITIONS } from "../data/solaris7-mech-gear";
 import { SOLARIS7_MUNITIONS } from "../data/solaris7-weapon-figures";
@@ -381,7 +382,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const jetMP = jumpBase + (partialWing && jumpBase > 0 ? (record.tons <= PARTIAL_WING_BV.mediumMaxTons ? PARTIAL_WING_BV.lightMedium : PARTIAL_WING_BV.heavyAssault) : 0);
   // Mechanical Jump Boosters: the Jumping MP the designer chose (each leg's mount carries it); the longer of the two jumps counts (TO:AUE pp. 105, 192).
   const boosterMP = items.reduce((most, i) => (MECHANICAL_JUMP_BOOSTER_BV.ids.includes(i.row.id) ? Math.max(most, i.mount.amount ?? i.row.amount?.min ?? 0) : most), 0);
-  const jumpMP = Math.max(jetMP, boosterMP);
+  // A coolant backpack rules out jumping altogether (Stardate Vol. 3 No. 2, p. 86); that a shield's does not count here is the shield rule's own.
+  const jumpMP = coolantPacks(record) > 0 ? 0 : Math.max(jetMP, boosterMP);
   const improvedJets = has(IMPROVED_JUMP_JET_IDS);
   const prototypeJets = has(PROTOTYPE_IMPROVED_JUMP_JET.ids);
   const cruise = jumpMP * LAM_BV.cruisePerJumpMP;
