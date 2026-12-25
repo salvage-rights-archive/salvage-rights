@@ -386,9 +386,10 @@ export function levelThreeFor(ruleset: Ruleset, level: RulesLevel | undefined): 
 /** Whether a unit at `level` is built under Maximum Tech's rules as well as the Master Rules book's: the edition has the book (`EditionRules.levelThree`), or an older book's keys the walk reaches at that level. */
 export const atLevelThree = (ruleset: Ruleset, level: RulesLevel | undefined): boolean => levelThreeFor(ruleset, level) !== undefined;
 
-/** Whether a unit at `level` reaches the level of the list that offers an equipment row (`equipment`) or a part (`kind:key`), for an edition that gives levels by list; always where it does not, or no level is asked. */
+/** Whether a unit at `level` reaches the level of the list that offers an equipment row (`equipment`) or a part (`kind:key`), for an edition that gives levels by list, and in any edition for an item its list names at Licensed non-canon (White Wolf Magazine's); always otherwise, or where no level is asked. */
 export const reachesListed = (kind: "equipment" | "part", key: string, ruleset: Ruleset, level: RulesLevel | undefined): boolean => {
-  const by = ruleset.rules?.levels === "by-list" ? listedLevel(kind, key, ruleset) : undefined;
+  const listed = listedLevel(kind, key, ruleset);
+  const by = ruleset.rules?.levels === "by-list" || listed?.level === "licensed-noncanon" ? listed : undefined;
   return by === undefined || level === undefined || rank(readLevel(level, ruleset)) >= rank(by.level);
 };
 

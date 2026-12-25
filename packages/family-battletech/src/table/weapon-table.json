@@ -493,6 +493,7 @@
 "Sniper Rifle": [{"name":"Sniper Rifle","minimum":2,"short":7,"medium":14,"long":22,"damage":3,"heat":5,"type":"DB, S"}],
 "Snub-Nose Autocannon/10": [{"name":"Snub-Nose Autocannon/10","short":3,"medium":6,"long":9,"damage":10,"heat":2,"type":"DB"}],
 "Snub-Nose PPC": [{"name":"Snub-Nose PPC","short":9,"medium":13,"long":15,"damage":10,"heat":10,"type":"DE, V"}],
+"Sonic Cannon": [{"name":"Sonic Cannon","short":5,"medium":10,"long":15,"damage":10,"heat":5,"type":"DE"}],
 "Streak MRM 10": [{"name":"Streak MRM 10","short":3,"medium":8,"long":15,"damage":1,"heat":4,"missiles":10,"streak":true,"type":"C, M"},{"name":"Streak MRM 10","short":5,"medium":10,"long":15,"damage":1,"heat":4,"missiles":10,"streak":true,"type":"M, C"}],
 "Streak MRM 15": [{"name":"Streak MRM 15","short":3,"medium":8,"long":15,"damage":1,"heat":5,"missiles":15,"streak":true,"type":"C, M"}],
 "Streak MRM 20": [{"name":"Streak MRM 20","short":3,"medium":8,"long":15,"damage":1,"heat":6,"missiles":20,"streak":true,"type":"C, M"},{"name":"Streak MRM 20","short":5,"medium":10,"long":15,"damage":1,"heat":6,"missiles":20,"streak":true,"type":"M, C"}],

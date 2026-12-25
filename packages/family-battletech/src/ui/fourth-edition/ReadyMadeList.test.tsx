@@ -183,12 +183,12 @@ describe("the designs of BattleTechnology magazine", () => {
   it("are offered by a FASA-era book as OFFICIAL and by a current book as Licensed non-canon, each taken as a unit of that edition", async () => {
     const user = userEvent.setup();
     const add = vi.fn<(made: ReadyMadeUnit) => void>();
-    // The Manual (1987) has no list of its own: the magazine's 1987 designs (two 'Mechs and the Devastator, the only vehicle it can build) are all it shows, under their own heading.
+    // The Manual (1987) has no list of its own: the magazine's 1987 designs (BattleTechnology's and Stardate's) are all it shows, under their own heading.
     const manual = render(<ReadyMadeList ruleset={rulesetOf("manual-1987")} editionId="manual-1987" catalog={catalog} onAdd={add} />);
     const rows = everyDesign(within(manual.container).getAllByRole("listitem"));
-    // The magazine's three designs and the team's four Manual-supported sample modes (Ravelin and Moat).
-    expect(rows).toHaveLength(7);
-    expect(rows.filter((item) => item.textContent?.includes("OFFICIAL") && !item.textContent.includes("not OFFICIAL"))).toHaveLength(3);
+    // BattleTechnology's three designs, Stardate's seven and the team's four Manual-supported sample modes (Ravelin and Moat).
+    expect(rows).toHaveLength(14);
+    expect(rows.filter((item) => item.textContent?.includes("OFFICIAL") && !item.textContent.includes("not OFFICIAL"))).toHaveLength(8);
     expect(rows.filter((item) => item.textContent?.includes("Fan-made, not OFFICIAL"))).toHaveLength(4);
     expect(rows.some((item) => item.textContent?.includes("BattleTechnology Issue 0101, p. 41"))).toBe(true);
     expect(rows.some((item) => item.textContent?.includes("Ravelin RVL-1"))).toBe(true);

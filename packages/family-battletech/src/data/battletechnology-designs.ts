@@ -13,6 +13,8 @@
 import { BOOKS, EDITIONS, LEGACY_EDITIONS, offeredEditions } from "./editions";
 import { battletechnologyBook, BATTLETECHNOLOGY_ISSUES, FASA_LICENCE_ENDED } from "./battletechnology-books";
 import { BATTLETECHNOLOGY_NEW_DESIGNS, BATTLETECHNOLOGY_NEW_ISSUES } from "./battletechnology-16-21";
+import { OTHER_MAGAZINE_DESIGNS } from "./other-magazines";
+import { OTHER_MAGAZINE_ISSUES, otherMagazineIssue } from "./other-magazines-books";
 import { apocryphalIn, buildsUnitType, partOffered, rulesetOf } from "./rulesets";
 import { corrected, undetermined } from "./print-correction";
 import type { ReadyMadeDesign } from "./master-rules";
@@ -41,7 +43,7 @@ export interface MagazineMechSpec {
   armorType?: "ferro-fibrous" | "ferro-fibrous-clan";
   /** A Clan design: every item id is the Clan row and the record is Clan tech. Absent: Inner Sphere. */
   clan?: true;
-  /** Never OFFICIAL, in any edition: the magazine prints no sheet for the design, the record is built from the base design and what the magazine says of it, and says so in its slips. */
+  /** Never OFFICIAL, in any edition: the magazine prints no sheet for the design, the record is built from the base design and what the magazine says of it, and says so in its slips; or the magazine itself is not canon (White Wolf). */
   apocryphal?: true;
   /** "double": every sink the sheet counts is a double heat sink. Absent: single. */
   heatSinkType?: "double" | "double-clan";
@@ -104,6 +106,8 @@ export interface MagazineVehicleSpec {
   armorType?: "ferro-fibrous";
   /** Every heat sink the sheet counts (a fusion engine gives ten free). */
   heatSinks: number;
+  /** Never OFFICIAL, in any edition, as for a 'Mech. */
+  apocryphal?: true;
   mounts: readonly VehiclePlaced[];
   slips?: readonly string[];
   /** The name the article heading prints where it differs from the sheet (a heading is text, never a model code): kept as a name variant of the listing so a search finds it. */
@@ -114,7 +118,7 @@ export type MagazineSpec = MagazineMechSpec | MagazineVehicleSpec;
 
 /** A design's record id: the issue and the model (the chassis where the issue gives no model), the same in every edition that offers it (a copy taken into the units gets its own id). */
 export const magazineDesignId = (spec: Pick<MagazineSpec, "issue" | "model" | "chassis">): string =>
-  `battletechnology-${spec.issue}-${(spec.model === "" ? spec.chassis : spec.model).toLowerCase().replaceAll(/[^a-z0-9/]+/g, "-").replace(/^-|-$/g, "")}`;
+  `${otherMagazineIssue(spec.issue) === undefined ? `battletechnology-${spec.issue}` : `magazine-${spec.issue.toLowerCase()}`}-${(spec.model === "" ? spec.chassis : spec.model).toLowerCase().replaceAll(/[^a-z0-9/]+/g, "-").replace(/^-|-$/g, "")}`;
 
 /**
  * The line a sheet of 1987-88 carries for torso armor past twice the structure with front and rear counted together. It is no slip: the Manual of 1987 (p. 80), the Second Edition (p. 40) and Battledroids (p. 25) give each
@@ -785,8 +789,8 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
   ),
 ];
 
-/** Every design: issues 0101 to 15 above, issues 16 to 21 and the Special Editions from data/battletechnology-16-21.ts. */
-export const ALL_MAGAZINE_DESIGNS: readonly MagazineSpec[] = [...MAGAZINE_DESIGNS, ...BATTLETECHNOLOGY_NEW_DESIGNS];
+/** Every design: issues 0101 to 15 above, issues 16 to 21 and the Special Editions from data/battletechnology-16-21.ts, the other magazines from data/other-magazines.ts. */
+export const ALL_MAGAZINE_DESIGNS: readonly MagazineSpec[] = [...MAGAZINE_DESIGNS, ...BATTLETECHNOLOGY_NEW_DESIGNS, ...OTHER_MAGAZINE_DESIGNS];
 
 /** Whether an edition builds combat vehicles of the motive type: its book has vehicle rules and its Vehicle Table names the type (the Second Edition's CityTech has no hydrofoil; the Third and Fourth Edition boxes have no vehicles at all). */
 export const buildsMotive = (editionId: string, motive: string): boolean => {
@@ -796,10 +800,10 @@ export const buildsMotive = (editionId: string, motive: string): boolean => {
 };
 
 /** The year of an issue's copyright line. */
-export const issueYear = (issue: string): number => [...BATTLETECHNOLOGY_ISSUES, ...BATTLETECHNOLOGY_NEW_ISSUES].find((one) => one.id === issue)?.year ?? 0;
+export const issueYear = (issue: string): number => [...BATTLETECHNOLOGY_ISSUES, ...BATTLETECHNOLOGY_NEW_ISSUES, ...OTHER_MAGAZINE_ISSUES].find((one) => one.id === issue)?.year ?? 0;
 
 /** The in-universe year of an issue's masthead, which a design at Licensed non-canon in a dated edition is given (the magazine prints no year of its own for a design). */
-export const issueInUniverseYear = (issue: string): number => [...BATTLETECHNOLOGY_ISSUES, ...BATTLETECHNOLOGY_NEW_ISSUES].find((one) => one.id === issue)?.inUniverse ?? 3025;
+export const issueInUniverseYear = (issue: string): number => [...BATTLETECHNOLOGY_ISSUES, ...BATTLETECHNOLOGY_NEW_ISSUES, ...OTHER_MAGAZINE_ISSUES].find((one) => one.id === issue)?.inUniverse ?? 3025;
 
 /** An edition as the year split reads it: its id and its books (the Classic and the AeroTech editions both have them). */
 export interface PrintedEdition {
@@ -863,7 +867,7 @@ export function magazineListFor(editionId: string): readonly ReadyMadeDesign[] {
   for (const spec of ALL_MAGAZINE_DESIGNS) {
     const { canon, apocryphal, backdated } = magazineEditionsFor(spec);
     const reached = canon.includes(editionId);
-    const isCanon = reached && !(spec.family === "mech" && spec.apocryphal === true);
+    const isCanon = reached && spec.apocryphal !== true;
     if (!reached && !apocryphal.includes(editionId)) continue;
     if (spec.family === "vehicle" && !buildsMotive(editionId, spec.motive)) continue;
     if (spec.family === "vehicle" && !buildsVehicleParts(spec, editionId, isCanon ? "standard" : "licensed-noncanon")) continue;

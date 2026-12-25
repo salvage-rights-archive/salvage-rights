@@ -6,6 +6,12 @@ import type { Dispatch } from "@salvage-rights/shared";
  */
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
+    date: "2026-12-25",
+    kind: "added",
+    title: "Lost magazines: Stardate, StarDrive and White Wolf",
+    text: "BattleTechnology was not the only magazine to print BattleTech machines. Thirteen come from Stardate and StarDrive (1987 and 1988): the 100-ton Pillager and its Matchmaker variant, four vehicles, the 10-ton Mite, and John A. Theisen's six Mini-'Mechs. Six more are the Useless 'Mechs of White Wolf Magazine 9, by Stewart and Stephan Wieck: the Jack that ejects from its Box, the Hawk with its sonic cannon, and four others that deserve the name. Stardate and StarDrive count as canon in the books of their day. White Wolf does not, because Sarna calls those designs not canon. You find them all among the ready-made units, and each says where its sheet did not add up.",
+  },
+  {
     date: "2026-12-24",
     kind: "added",
     title: "Six fighters out of a 1995 Unix program",

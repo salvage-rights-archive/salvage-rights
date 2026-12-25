@@ -11,14 +11,14 @@ import { mountIds, placedMounts, readyMadeMech } from "./ready-made-mech";
 import { markVehicleOfficial } from "./vehicle/checks";
 import { newVehicleRecord } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
-import { rulesetOf } from "../data/rulesets";
+import { mechWeights, rulesetOf } from "../data/rulesets";
 import { ALL_MAGAZINE_DESIGNS, issueInUniverseYear, magazineDesignId, magazineEditionsFor } from "../data/battletechnology-designs";
 import type { MagazineMechSpec, MagazineSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
 import { battletechnologyBook } from "../data/battletechnology-books";
 import { REAR_ARMOR_OWN_MAXIMUM } from "../data/alternative-rules";
 
 /** Apocryphal where the edition's book was printed after FASA's licence ended: Licensed non-canon, never OFFICIAL. */
-const isApocryphalIn = (spec: MagazineSpec, editionId: string): boolean => (spec.family === "mech" && spec.apocryphal === true) || !magazineEditionsFor(spec).canon.includes(editionId);
+const isApocryphalIn = (spec: MagazineSpec, editionId: string): boolean => spec.apocryphal === true || !magazineEditionsFor(spec).canon.includes(editionId);
 
 const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog): MechRecord => {
   const book = battletechnologyBook(spec.issue);
@@ -96,6 +96,9 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
   }
   // The mark names the design as it now stands, every mount added above included.
   if (spec.printedYear !== undefined) record.year = spec.printedYear;
+  // A weight the edition lists only in its second book (Maximum Tech's 10 and 15 tons) takes that book's level.
+  const weightLevel = mechWeights(rulesetOf(editionId)).get(`weight:${String(spec.tons)}`)?.level;
+  if (weightLevel === "experimental") record.rulesLevel = weightLevel;
   markOfficial(record, book, spec.page);
   if (isApocryphalIn(spec, editionId)) {
     record.rulesLevel = "licensed-noncanon";

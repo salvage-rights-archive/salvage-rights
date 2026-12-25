@@ -44,7 +44,7 @@ describe("where BattleTechnology's designs are offered", () => {
   });
 
   it("lists each design with its issue and page, OFFICIAL where canon and Licensed non-canon where not, and leaves each edition's own ready-made builder to its own list", () => {
-    const manual = magazineListFor("manual-1987");
+    const manual = magazineListFor("manual-1987").filter((design) => design.id.startsWith("battletechnology-"));
     expect(manual.map((design) => design.name)).toEqual(["FLC-4N Falcon", "WVR/RFL Wolfman", "DVE-5B Mk III Devastator"]);
     expect(manual.every((design) => design.official !== false && design.apocryphal === undefined)).toBe(true);
     const falcon = magazineListFor("total-warfare").find((design) => design.name === "FLC-4N Falcon");
@@ -68,7 +68,9 @@ describe("the designs as units", () => {
         if (design.apocryphal === true) {
           expect([edition, design.id, state.official, unit.rulesLevel]).toEqual([edition, design.id, false, "licensed-noncanon"]);
         } else {
-          expect([edition, design.id, state.official, unit.rulesLevel]).toEqual([edition, design.id, true, "standard"]);
+          // The 1998 Master Rules builds 10 and 15 tons by Maximum Tech, at its level.
+          const level = edition === "master-rules-1998" && unit.tons < 20 && !("motive" in unit) ? "experimental" : "standard";
+          expect([edition, design.id, state.official, unit.rulesLevel]).toEqual([edition, design.id, true, level]);
           expect(state).toMatchObject({ book: design.book, page: design.sheet });
         }
       }

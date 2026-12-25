@@ -1,6 +1,8 @@
 // The BattleTechnology issues the app cites (Pacific Rim Publishing Company, FASA-licensed magazine). A leaf module, so the edition lists, the book table
 // and the equipment rows can all name an issue without importing one another.
 
+import { otherMagazineIssue } from "./other-magazines-books";
+
 /** The issue that prints the Falcon FLC-4N and the Light Laser (its weapon table, p. 41): the book the editions list that weapon under. */
 export const BATTLETECHNOLOGY_0101 = "BattleTechnology Issue 0101";
 
@@ -30,7 +32,7 @@ export const BATTLETECHNOLOGY_ISSUES = [
 
 /** The title an issue is cited under, as the book table (data/editions.ts `BOOKS`) names it. */
 const SPECIAL_TITLES: Readonly<Record<string, string>> = { LI: "BattleTechnology: The Lost Issues", EY: "BattleTechnology: The Early Years" };
-export const battletechnologyBook = (issue: string): string => SPECIAL_TITLES[issue] ?? `BattleTechnology Issue ${issue}`;
+export const battletechnologyBook = (issue: string): string => otherMagazineIssue(issue)?.title ?? SPECIAL_TITLES[issue] ?? `BattleTechnology Issue ${issue}`;
 
 /** The vehicle equipment issues 0202 and 0204 print and the vehicle chapters of the older books do not list, as the edition lists name it: [catalog id, printed page, issue]. */
 export const BATTLETECHNOLOGY_VEHICLE_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [

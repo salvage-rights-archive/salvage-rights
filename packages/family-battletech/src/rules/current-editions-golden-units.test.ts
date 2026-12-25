@@ -119,6 +119,8 @@ const ADDED_SINCE = new Set([
   "ram-plate-is", "foot-infantry-carrier-is", "jump-infantry-carrier-is", "myomer-whip-is", "dual-cockpit-seat-is",
   // The designs and fittings of BattleTechnology issues 16 to 21 and the two Special Editions, held by rules/bt16-21-*.test.ts.
   "structural-bracing-is", "dual-combat-cockpit-is", "hospital-equipment-is", "sensor-comm-gear-is", "drone-carrying-bay-is", "scout-sensors-is", "battleclaw-mk4-is", "rescue-pod-is", "canister-armor-is",
+  // White Wolf Magazine 9 (pp. 42 and 44), held by rules/other-magazines.test.ts.
+  "housing-frame-is", "sonic-cannon-is",
   // The underwater infantry gear of BattleTechnology issue 12 (pp. 43-45), held by rules/battletechnology-missing.test.ts.
   "underwater-light-spear-gun-is", "underwater-heavy-spear-gun-is", "underwater-srt-pack-is", "underwater-law-t-is", "underwater-vlaw-t-is", "underwater-heavy-srt-pack-is", "underwater-bang-stick-is", "underwater-scuba-is", "underwater-wet-suit-is", "underwater-jump-pack-is", "underwater-aquatic-mammal-is",
   // Issues 09 and 11: the chin turret, the lobster claws and the Icewind cooling unit.

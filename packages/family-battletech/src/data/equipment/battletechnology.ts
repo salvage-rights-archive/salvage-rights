@@ -11,6 +11,7 @@ import { BATTLETECHNOLOGY_NEW_ROWS } from "../battletechnology-16-21";
 import { UNDERWATER_BOOK, UNDERWATER_MELEE, UNDERWATER_PAGES, UNDERWATER_WEAPONS, classicDamageOfPrinted, classicDamageText, reconstructedNote } from "../battletechnology-underwater";
 
 export { BATTLETECHNOLOGY_NEW_ROWS };
+export { OTHER_MAGAZINE_ROWS } from "../other-magazines";
 
 export const BATTLETECHNOLOGY_ROWS: EquipmentGroup[] = [
   {

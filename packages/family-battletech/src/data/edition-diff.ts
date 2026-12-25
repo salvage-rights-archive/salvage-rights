@@ -13,8 +13,8 @@ export interface ListDiff {
   /** Instead of `minus`, for an edition that keeps a small part of the base's list: only these keys are kept. Never with `minus`. */
   only?: readonly string[];
   /** Keys this edition lists and the base does not, each with its printed page, and the book's title where that page is printed in another book than
-   * the edition's own (CityTech's Weapons Table, its three autocannon, p. 34). */
-  plus?: readonly (readonly [key: string, page: number, book?: string])[];
+   * the edition's own (CityTech's Weapons Table, its three autocannon, p. 34), and its level where that is not the ordinary one. */
+  plus?: readonly (readonly [key: string, page: number, book?: string, level?: RulesLevel])[];
 }
 
 export interface PageMap {
@@ -110,7 +110,7 @@ export function deriveList(base: ReadonlyMap<string, ListedBy>, list: ListDiff |
     if (page === undefined) throw new Error(`${key}: base page ${String(by.page)} has no page in the map of ${diff.book}`);
     out.set(key, { level: by.level, book: diff.book, page });
   }
-  for (const [key, page, book] of list?.plus ?? []) out.set(key, { level: ordinary, book: book ?? diff.book, page });
+  for (const [key, page, book, level] of list?.plus ?? []) out.set(key, { level: level ?? ordinary, book: book ?? diff.book, page });
   return out;
 }
 

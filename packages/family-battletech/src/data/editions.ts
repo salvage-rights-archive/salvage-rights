@@ -11,6 +11,7 @@ import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998
 import { RULES_OF_WARFARE as RULES_OF_WARFARE_DIFF } from "./rules-of-warfare";
 import { THIRD_EDITION as THIRD_EDITION_DIFF } from "./third-edition";
 import type { GameId } from "./rulesets";
+import { OTHER_MAGAZINE_BOOKS, OTHER_MAGAZINE_ISSUES } from "./other-magazines-books";
 import { BATTLETECHNOLOGY_NEW_BOOKS, BATTLETECHNOLOGY_NEW_ISSUES } from "./battletechnology-16-21";
 import { PLEIADES_BOOKS } from "./pleiades-books";
 
@@ -356,6 +357,7 @@ export const BOOKS: Record<string, BookDates> = {
   "BattleTechnology Issue 14": { printing: "Pacific Rim Publishing, 1991", printed: "1991-05", approx: true },
   "BattleTechnology Issue 15": { printing: "Pacific Rim Publishing, 1991", printed: "1991-08", approx: true },
   ...BATTLETECHNOLOGY_NEW_BOOKS,
+  ...OTHER_MAGAZINE_BOOKS,
   // The AeroTech line. Each of these prints only a year, so the month is a placeholder (approx).
   AeroTech: { printing: "FASA 1609", printed: "1986-01", approx: true },
   BattleSpace: { printing: "FASA 1680", printed: "1993-01", approx: true },
@@ -462,6 +464,7 @@ const PUBLISHERS: Record<string, string> = {
   "BattleTechnology Issue 14": "Pacific Rim Publishing Company",
   "BattleTechnology Issue 15": "Pacific Rim Publishing Company",
   ...Object.fromEntries(BATTLETECHNOLOGY_NEW_ISSUES.map((issue) => [issue.title, "Pacific Rim Publishing Company"])),
+  ...Object.fromEntries(OTHER_MAGAZINE_ISSUES.map((issue) => [issue.title, issue.publisher])),
   // The sheets print no page numbers: a cite to them gives the PDF page index (index 0 is the cover).
   "BattleTech: Gothic Deluxe Record Sheets": "Catalyst Game Labs",
   "BattleTech: Gothic Primer": "Catalyst Game Labs",
