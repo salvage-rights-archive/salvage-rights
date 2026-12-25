@@ -126,7 +126,8 @@ describe("storedNamespaces", () => {
     });
     const found = await storedNamespaces();
     expect(found).toContain(mine);
-    expect(found.every((name) => name.startsWith("test-"))).toBe(true);
+    // Other test files share this worker and its databases, so only the stranger is ruled out.
+    expect(found.filter((name) => name.includes("someone"))).toEqual([]);
   });
 
   it("is empty when the browser cannot list its databases", async () => {
