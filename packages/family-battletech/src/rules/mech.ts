@@ -36,9 +36,10 @@ import { customLevel, levelThreeFor, rulesetOf } from "../data/rulesets";
 import { QUAD_LAM, QUAD_LAM_GEAR, QUAD_LAM_MIN_JETS } from "../data/quad-lam";
 import type { Catalog } from "./catalog";
 import type { OmniLinkCore } from "./omni-core";
+import { ARMLESS_TRIPOD, HEDGEHOG_STRUCTURE } from "../data/hedgehog";
 
 // MLL and MRL are the middle legs of the fan-made hexapod (Thunder's six-legged 'Mech, rules/hexapod.ts).
-export type LocationCode = "HD" | "CT" | "LT" | "RT" | "LA" | "RA" | "LL" | "RL" | "CL" | "FLL" | "FRL" | "MLL" | "MRL" | "RLL" | "RRL";
+export type LocationCode = "HD" | "CT" | "LT" | "RT" | "LA" | "RA" | "LL" | "RL" | "CL" | "FLL" | "FRL" | "MLL" | "MRL" | "RLL" | "RRL" | "LM" | "RM" | "CM";
 export const LOCATION_NAMES: Record<LocationCode, string> = {
   HD: "Head",
   CT: "Center Torso",
@@ -55,6 +56,10 @@ export const LOCATION_NAMES: Record<LocationCode, string> = {
   MRL: "Middle Right Leg",
   RLL: "Rear Left Leg",
   RRL: "Rear Right Leg",
+  // The mountings the armless tripod's legs hang from (data/hedgehog.ts).
+  LM: "Left Mount",
+  RM: "Right Mount",
+  CM: "Center Mount",
 };
 
 /** A location's display name; a code we do not know prints as itself in quotes, never as "undefined". */
@@ -877,6 +882,13 @@ export function structurePoints(record: MechRecord): Partial<Record<LocationCode
   // An armless 'Mech has no arm structure or armor (Maximum Tech p. 62).
   const armless = record.levelThree?.armless === true;
   const points: Partial<Record<LocationCode, number>> = { HD: superheavyOf(record) ? SUPERHEAVY.structure.headPoints : HEAD_STRUCTURE.points, CT: row.ct, LT: row.side, RT: row.side };
+  if (record.configuration === ARMLESS_TRIPOD) {
+    // It has no side torsos; each mounting has an arm's points, and the body the figure its sheet prints at its tonnage.
+    delete points.LT;
+    delete points.RT;
+    points.LM = points.RM = points.CM = row.arm;
+    if (record.tons === HEDGEHOG_STRUCTURE.tons) points.CT = HEDGEHOG_STRUCTURE.CT;
+  }
   // Every limb of a configuration we lay out: the arms take the arm column, every leg the leg column. A tripod's third leg has
   // the same points as its other two (IO:AE printed p.159).
   // A hexapod's six legs each have an arm's points (data/hexapod.ts, Thunder's rule E).

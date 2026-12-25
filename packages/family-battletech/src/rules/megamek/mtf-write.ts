@@ -88,6 +88,7 @@ const clanArmor = (type: string, record: MechRecord): boolean => {
 export function mtfBlocked(record: Pick<MechRecord, "configuration" | "mounts" | "heavierStructure">): string | undefined {
   if (record.heavierStructure !== undefined) return "MegaMek has no Heavier Internal Structure, so a 'Mech with it cannot be downloaded for MegaMekLab.";
   if (record.configuration === "hexapod") return "MegaMek has no six-legged body, so a hexapod cannot be downloaded for MegaMekLab.";
+  if (record.configuration === "armless-tripod") return "MegaMek has no tripod without arms and side torsos, so this one cannot be downloaded for MegaMekLab.";
   if (record.configuration === QUAD_LAM) return "MegaMek has no four-legged Land-Air 'Mech, so this one cannot be downloaded for MegaMekLab.";
   if (/narrow-hull$/.test(record.configuration)) return "MegaMek has no narrow hull, so a 'Mech with one cannot be downloaded for MegaMekLab.";
   const turrets: readonly string[] = EXTENDABLE_TURRET_IDS;

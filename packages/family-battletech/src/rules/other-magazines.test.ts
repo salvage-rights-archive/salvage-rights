@@ -59,16 +59,16 @@ const ERRORS: Readonly<Record<string, readonly string[]>> = {
 describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
   it("gives each an id of its own, none of them BattleTechnology's", () => {
     const all = ids("");
-    expect(all).toHaveLength(26);
-    expect(new Set(all).size).toBe(26);
+    expect(all).toHaveLength(30);
+    expect(new Set(all).size).toBe(30);
     expect(all.every((id) => id.startsWith("magazine-") && isMagazineDesign(id))).toBe(true);
   });
 
-  it("carries the armor each sheet prints, the Meteor's two points apart", () => {
+  it("carries the armor each sheet prints, the Meteor's two points and the Hedgehogs' six apart", () => {
     const off = OTHER_MAGAZINE_DESIGNS.filter((spec): spec is MagazineMechSpec => spec.family === "mech")
       .map((spec) => [spec.chassis, Object.values(spec.armor).reduce<number>((sum, plate) => sum + (typeof plate === "number" ? plate : plate.front + (plate.rear ?? 0)), 0) - spec.armorFactor])
       .filter(([, difference]) => difference !== 0);
-    expect(off).toEqual([["Meteor", -2]]);
+    expect(off.sort()).toEqual([["Hedgehog", -6], ["Hedgehog", -6], ["Meteor", -2]]);
   });
 
   it("weighs what its sheet says in every edition that offers it, with only the errors its sheet earns", () => {
@@ -81,6 +81,11 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
         // The Hawk is a ton short, which only the two Master Rules books call an error; the Shillelagh is over by its power amplifier.
         if (id === "magazine-ww9-hwk-3w") {
           expect([edition, total, errors]).toEqual([edition, 29, edition.startsWith("master-rules") ? ["weight"] : []]);
+          continue;
+        }
+        // Both Hedgehogs print an engine no 35-ton 'Mech can have, and lasers a ton too heavy, so their parts are a ton short.
+        if (id.startsWith("magazine-sd3-5-hdg-")) {
+          expect([edition, id, total, errors]).toEqual([edition, id, 34, edition.startsWith("master-rules") ? ["engine", "weight"] : ["engine"]]);
           continue;
         }
         // The armored cars keep fractions of a ton, which only the two Master Rules books can (Maximum Tech); a half ton is an error of its own elsewhere.
@@ -102,8 +107,8 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
   });
 
   it("is canon for Stardate and StarDrive in the FASA-era books from the issue's year on, and Licensed non-canon in the later ones", () => {
-    const canon = [...ids("SD")].filter((id) => !["magazine-sd3-5-plg-1f", "magazine-sd3-4-gremlin-b"].includes(id));
-    expect(canon).toHaveLength(18);
+    const canon = [...ids("SD")].filter((id) => !["magazine-sd3-5-plg-1f", "magazine-sd3-4-gremlin-b", "magazine-sd3-4-pixie", "magazine-sd3-4-firebug"].includes(id));
+    expect(canon).toHaveLength(20);
     for (const id of canon) {
       for (const edition of offered(id)) {
         const { unit, official } = build(id, edition);
@@ -118,9 +123,9 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
     expect(bookName("Stardate Vol. 3 No. 5")).toBe("Stardate Vol. 3 No. 5 (Reluctant Publishing, Ltd.)");
   });
 
-  it("is never OFFICIAL for White Wolf 9, nor for the two variants an article only describes", () => {
-    const never = [...ids("WW9"), "magazine-sd3-5-plg-1f", "magazine-sd3-4-gremlin-b"];
-    expect(never).toHaveLength(8);
+  it("is never OFFICIAL for White Wolf 9, nor for the four variants an article only describes", () => {
+    const never = [...ids("WW9"), "magazine-sd3-5-plg-1f", "magazine-sd3-4-gremlin-b", "magazine-sd3-4-pixie", "magazine-sd3-4-firebug"];
+    expect(never).toHaveLength(10);
     for (const id of never) {
       for (const edition of offered(id)) {
         const { unit, official } = build(id, edition);

@@ -36,6 +36,7 @@ const LEGS_OF: Readonly<Record<string, readonly string[]>> = {
   quad: ["FLL", "FRL", "RLL", "RRL"],
   "quad-lam": ["FLL", "FRL", "RLL", "RRL"],
   tripod: ["LL", "RL", "CL"],
+  "armless-tripod": ["LL", "RL", "CL"],
   hexapod: ["FLL", "FRL", "MLL", "MRL", "RLL", "RRL"],
 };
 

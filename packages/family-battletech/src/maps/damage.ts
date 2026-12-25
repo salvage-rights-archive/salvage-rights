@@ -28,6 +28,7 @@ import { criticalChance, engineDestroyed, vented, type CritEffect } from "./crit
 import { armourFor, damageOf, onMechSheet, type BoardUnit, type LocationState, type PendingRoll } from "./units";
 import { hurtWarrior, warriorDead } from "./warrior";
 import { rollDice, rollValue } from "@salvage-rights/shared";
+import { HEDGEHOG_INWARD, hedgehogHit, isHedgehogBody } from "../data/hedgehog";
 import { HEXAPOD_SIDE_LEGS } from "../data/hexapod";
 
 /** The location code a table entry names, for this body: "Right Arm (Right Front Leg)" is RA on a biped, FRL on a quad (and on a hexapod,
@@ -77,6 +78,9 @@ export const LOCATION_WORDS: Record<string, string> = {
   MRL: "middle right leg",
   RLL: "rear left leg",
   RRL: "rear right leg",
+  LM: "left mount",
+  RM: "right mount",
+  CM: "center mount",
   f: "front",
   l: "left side",
   r: "right side",
@@ -87,8 +91,10 @@ export const LOCATION_WORDS: Record<string, string> = {
   ch: "chin turret",
 };
 
-/** The next location inward (p. 123): a limb to the torso on its side, a side torso to the center torso, nothing past that. */
-export function inward(code: string): string | null {
+/** The next location inward (p. 123): a limb to the torso on its side, a side torso to the center torso, nothing past that. `places` are the unit's
+ * locations: on an armless tripod a leg passes its damage to its own mounting (data/hedgehog.ts). */
+export function inward(code: string, places?: Partial<Record<string, unknown>>): string | null {
+  if (isHedgehogBody(places)) return HEDGEHOG_INWARD[code] ?? null;
   switch (code) {
     case "LA":
     case "LL":
@@ -185,7 +191,7 @@ export function damageLocation(unit: BoardUnit, start: string, points: number, r
     const state: LocationState | undefined = locations[code];
     if (destroyed(state) || state === undefined) {
       // A location already gone passes the damage to the next one inward, to its rear armor for a shot from behind.
-      code = options.vents === true ? null : inward(code);
+      code = options.vents === true ? null : inward(code, locations);
       continue;
     }
     const next = { ...state };
@@ -218,7 +224,7 @@ export function damageLocation(unit: BoardUnit, start: string, points: number, r
         }
       }
       if (code === "HD" || code === "CT" || options.vents === true) break;
-      code = inward(code);
+      code = inward(code, locations);
     }
   }
   const vent = options.vents === true && left > 0 ? `, and CASE vents the other ${String(left)} (p. 125)` : "";
@@ -253,7 +259,7 @@ const addPending = (unit: BoardUnit, roll: PendingRoll): BoardUnit => ({ ...unit
 /** The first location from `code` inward that still stands, for a critical chance in a destroyed location (p. 124). */
 function standing(unit: BoardUnit, code: string): string | null {
   let at: string | null = code;
-  while (at !== null && destroyed(unit.locations?.[at])) at = at === "HD" || at === "CT" ? null : inward(at);
+  while (at !== null && destroyed(unit.locations?.[at])) at = at === "HD" || at === "CT" ? null : inward(at, unit.locations);
   return at;
 }
 
@@ -370,7 +376,8 @@ export function strike(target: BoardUnit, groups: readonly number[], direction: 
     const pick = rollDice(next);
     next = pick.seed;
     const entry = hitLocation(pick.total, hitColumn(direction)) ?? "Center Torso";
-    let code = locationOf(entry, unit.body);
+    // An armless tripod has a hit location table of its own (data/hedgehog.ts).
+    let code = isHedgehogBody(unit.locations) ? hedgehogHit(pick.total, hitColumn(direction)) : locationOf(entry, unit.body);
     if (unit.body === "hexapod" && LEGS.has(code)) {
       // A hexapod's limb result is one of three legs on that side (data/hexapod.ts, rule F).
       const leg = hexapodLegRoll(code, direction, next);

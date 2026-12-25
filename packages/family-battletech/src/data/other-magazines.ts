@@ -1,6 +1,7 @@
 // The BattleTech designs of Stardate, StarDrive and White Wolf Magazine (data/other-magazines-books.ts), beside BattleTechnology's. Figures only, each cited to its printed page.
 import type { EquipmentGroup } from "../rules/catalog";
 import type { MagazineMechSpec, MagazineSpec, MagazineVehicleSpec } from "./battletechnology-designs";
+import { HEDGEHOG_RULES } from "./hedgehog";
 import { corrected, undetermined } from "./print-correction";
 
 const NOT_CANON = "Sarna files White Wolf Magazine's designs as Not Canon, so this one is never OFFICIAL, in any edition.";
@@ -12,6 +13,13 @@ const fractions = (printed: string, kept: string, rounded: string): string =>
 const HALF_TON = "Only Maximum Tech's fractional accounting lets a vehicle weigh a fraction of a ton (our reading of it), so a book without it lists this one as not OFFICIAL.";
 const FLANK = corrected("the sheet prints a Flank MP of 8; one and a half times its Cruising MP of 6 is 9");
 const IDLE_SINK = "The sheet weighs a heat sink for a car with no energy weapon. The rules do not ask for one, and the record carries it as printed.";
+
+const HOG_ARMOR = { HD: 0, CT: { front: 22, rear: 0 }, LM: 12, RM: 12, CM: 12, LL: 16, RL: 16, CL: 16 };
+const HOG_SLIPS = [
+  undetermined("the sheet prints 9 Walking MP and 13 Running MP beside a 285 engine of 16.5 tons. At 35 tons, 9 asks for a 315 engine, which weighs 5 tons more than that; 285 is a little over the 280 that gives 8. The engine is kept as printed, so the record walks at 8 and runs at 12, and the engine check reports the rating."),
+  undetermined("the sheet prints an armor factor of 112 for its 7 tons, and its locations add to 106. It does not say where the other 6 points go, so they stay off the record."),
+  "The sheet gives the head no armor, the body no rear armor and the smoke projectors no weight. It prints no critical table: the slots of this body are ours.",
+];
 
 const STARDATE_MECHS: readonly MagazineMechSpec[] = [
   {
@@ -32,6 +40,17 @@ const STARDATE_MECHS: readonly MagazineMechSpec[] = [
       ["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["medium-laser-is", "HD", 1, true], ["jump-jet-is", "LL"], ["jump-jet-is", "RL"],
     ],
     slips: ["The article describes this variant of the Pillager in words, and its sheet is not printed in the magazine: two flamers and a ton of armor in place of the SRM 4 and its ammunition. Where the added ton of armor goes is taken from jymset's record sheet on The LosTech Cache."],
+  },
+  // The HdG-2B Hedgehog and its Harasser: a tripod with a mounting for each leg in place of arms and side torsos (data/hedgehog.ts).
+  {
+    family: "mech", issue: "SD3-5", page: 324, chassis: "Hedgehog", model: "HdG-2B", configuration: "armless-tripod", tons: 35, engine: 285, heatSinks: 10, armorFactor: 112, printedYear: 2602,
+    armor: HOG_ARMOR, mounts: [["medium-laser-is", "CT"], ["smoke-projector-is", "CT", 4]], overview: HEDGEHOG_RULES, 
+    slips: [...HOG_SLIPS, corrected("the sheet weighs the medium laser at 2 tons; it weighs 1, so a ton of the 35 is not used")],
+  },
+  {
+    family: "mech", issue: "SD3-5", page: 324, chassis: "Hedgehog", model: "HdG-2B1", heading: "Harasser", configuration: "armless-tripod", tons: 35, engine: 285, heatSinks: 10, armorFactor: 112, printedYear: 2602,
+    armor: HOG_ARMOR, mounts: [["small-laser-is", "CT", 2], ["smoke-projector-is", "CT", 4]], overview: HEDGEHOG_RULES,
+    slips: [...HOG_SLIPS, corrected("the sheet weighs each small laser at 1 ton; it weighs half a ton, so a ton of the 35 is not used")],
   },
   {
     family: "mech", issue: "SD3-6", page: 436, chassis: "Mite", model: "MTE-12C", tons: 10, engine: 100, heatSinks: 10, armorFactor: 24,
@@ -148,6 +167,18 @@ const VEHICLES: readonly MagazineVehicleSpec[] = [
     slips: ["The article describes this variant in words and prints no sheet: the Gremlin with half its ammunition and a medium laser in the front."],
   },
   {
+    // Text only, as the next one: the armor beyond the Gremlin's 48 points is ours.
+    family: "vehicle", issue: "SD3-4", page: 208, chassis: "Gremlin Armored Car", model: "Pixie", tons: 30, motive: "wheeled", cruise: 7, engine: "standard", turret: true, apocryphal: true,
+    armor: { f: 17, l: 11, r: 11, b: 8, t: 17 }, armorTons: 4, heatSinks: 10, mounts: [["ac-2-is", "t"], ["medium-laser-is", "t"], ["ammo-ac-2-is", "body", 2]],
+    slips: ["The article describes this variant in words and prints no sheet: the Gremlin with an Autocannon/2, a medium laser and more armor in place of its Autocannon/5. It does not say how much armor, or where. The laser in the turret follows jymset's record sheet on The LosTech Cache, which has 3.5 tons of armor and leaves half a ton free; that half ton is armor here, and its placing is ours."],
+  },
+  {
+    family: "vehicle", issue: "SD3-4", page: 208, chassis: "Gremlin Armored Car", model: "Firebug", tons: 30, motive: "wheeled", cruise: 7, engine: "standard", turret: true, apocryphal: true,
+    armor: { f: 10, l: 9, r: 9, b: 6, t: 14 }, armorTons: 3, heatSinks: 11,
+    mounts: [["large-laser-is", "t"], ["flamer-is", "t"], ["vehicle-flamer-is", "t"], ["vehicle-flamer-is", "t"], ["ammo-vehicle-flamer-is", "body", 2]],
+    slips: ["The article describes this variant in words and prints no sheet: the Gremlin with a large laser and three flamers in the turret in place of its autocannon. Three flamers that run off the engine would need more heat sinks than the car can carry, so one is of that kind and two burn fuel, as on jymset's record sheet on The LosTech Cache."],
+  },
+  {
     family: "vehicle", issue: "SD3-6", page: 434, chassis: "Shillelagh Missile Tank", model: "", tons: 40, motive: "tracked", cruise: 5, engine: "ice", turret: true,
     armor: { f: 22, l: 19, r: 19, b: 10, t: 26 }, armorTons: 6, heatSinks: 0, mounts: [["lrm-15-is", "t"], ["ammo-lrm-15-is", "body", 2], ["flamer-is", "f"]],
     slips: [undetermined("the sheet runs its flamer on an internal combustion engine with no heat sinks and no power amplifier, and comes to the 40 tons that way. The rules ask for both, so the weight and heat checks report them; the sheet does not say what would give way, so the print is kept")],
@@ -249,6 +280,15 @@ export const OTHER_MAGAZINE_ROWS: EquipmentGroup[] = [
         id: "slayer-grenade-launcher-is", bayClass: "SRM", name: "Slayer Grenade Launcher", aliases: ["Krupps Invicta grenade launcher"], tons: 0.5, slots: 1, type: "DB", heat: 0, damage: "2", range: [0, 3, 6, 9], by: { aero: { rangeClass: "Short" } },
         printedNote:
           "The door gun of the Wombat, whose sheet gives its weight and its one critical space. It is a grenadier's hand weapon: Stardate Vol. 3 No. 1 (p. 30) gives it the damage and the ranges of a short-range missile launcher and clips of five grenades. No page prints its heat or its shots to a ton for a mounted one: no heat, one grenade a shot, 100 to a ton (as many as a ton holds of the missiles of an SRM 2) and the SRM bay class are ours.",
+      },
+    ],
+  },
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, rulesLevel: "licensed-noncanon", levelInferred: true, cite: { book: "Stardate Vol. 3 No. 5", page: 324 }, availability: [{ from: 2602 }] },
+    items: [
+      {
+        id: "smoke-projector-is", name: "Smoke Projector", aliases: ["Krupps-Invicta smoke projector"], tons: 0, slots: 1,
+        printedNote: "It throws a smoke shell up to one hex (30 meters). The smoke is full of metal and weakens laser fire; the article prints no figure for that, no number of shells and no weight.",
       },
     ],
   },

@@ -34,6 +34,7 @@ const BODY_CELLS: Record<string, Record<string, Cell>> = {
   quad: { HD: [1, 3], FLL: [2, 1], LT: [2, 2], CT: [2, 3], RT: [2, 4], FRL: [2, 5], "LT-rear": [3, 2], "CT-rear": [3, 3], "RT-rear": [3, 4], RLL: [4, 2], RRL: [4, 4] },
   // A tripod's center leg stands between its two side legs.
   tripod: { HD: [1, 3], LA: [2, 1], LT: [2, 2], CT: [2, 3], RT: [2, 4], RA: [2, 5], "LT-rear": [3, 2], "CT-rear": [3, 3], "RT-rear": [3, 4], LL: [4, 2], CL: [4, 3], RL: [4, 4] },
+  "armless-tripod": { HD: [1, 3], LM: [2, 2], CT: [2, 3], RM: [2, 4], CM: [3, 2], "CT-rear": [3, 3], LL: [4, 2], CL: [4, 3], RL: [4, 4] },
   // A hexapod's front legs where a quad's are, its middle legs beside the rear torsos, its rear legs inside.
   hexapod: { HD: [1, 3], FLL: [2, 1], LT: [2, 2], CT: [2, 3], RT: [2, 4], FRL: [2, 5], MLL: [3, 1], "LT-rear": [3, 2], "CT-rear": [3, 3], "RT-rear": [3, 4], MRL: [3, 5], RLL: [4, 2], RRL: [4, 4] },
 };

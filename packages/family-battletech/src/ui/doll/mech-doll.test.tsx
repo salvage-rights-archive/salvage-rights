@@ -339,7 +339,9 @@ describe("the paper doll", () => {
   });
 
   it.each(BODY_TYPES)("sends the damage of every location of a %s to places it has, and reaches the center torso from all but the head", (layoutId) => {
-    const next = Object.fromEntries((DOLL_LAYOUTS[layoutId]?.front ?? []).map((location) => [location.loc, location.transfersTo]));
+    // The center mounting of the armless tripod is a place of its own, drawn below the body beside its rear.
+    const drawn = [...(DOLL_LAYOUTS[layoutId]?.front ?? []), ...(DOLL_LAYOUTS[layoutId]?.rear ?? []).filter((location) => location.loc === "cm")];
+    const next = Object.fromEntries(drawn.map((location) => [location.loc, location.transfersTo]));
     for (const [loc, to] of Object.entries(next)) {
       if (to !== undefined) expect(Object.keys(next), loc).toContain(to);
       let at: string | undefined = loc;

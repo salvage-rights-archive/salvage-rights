@@ -42,7 +42,7 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
     ...(spec.armorType === undefined ? {} : { armorType: spec.armorType }),
     ...arms,
     armor: spec.armor,
-    mounts: placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts, jump: 0, heatSinks: spec.heatSinks - (spec.sinksUnplaced ?? 0), engine: spec.engine, sinkId: sinks, sideEngine: spec.engineType === "xl" ? 3 : spec.engineType === "xl-clan" ? 2 : 0, ...arms }),
+    mounts: placedMounts({ ...(spec.configuration === "armless-tripod" ? { center: 18 } : {}), model: spec.model, editionId, catalog, items: spec.mounts, jump: 0, heatSinks: spec.heatSinks - (spec.sinksUnplaced ?? 0), engine: spec.engine, sinkId: sinks, sideEngine: spec.engineType === "xl" ? 3 : spec.engineType === "xl-clan" ? 2 : 0, ...arms }),
     cite: { book, page: spec.page },
     official: { book, page: spec.page },
   });

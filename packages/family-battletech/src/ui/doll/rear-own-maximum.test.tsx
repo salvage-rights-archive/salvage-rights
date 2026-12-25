@@ -104,6 +104,8 @@ const WITH_REAR: [string, DollLayoutId, Partial<IDollVariant>][] = [
   ["four-armed quad", "quad", { arms: 4 }],
   ["tracked octopod", "octopod", { pods: "tracks" }],
 ];
+/** Those with the three rear torsos: the armless tripod has mountings for side torsos, and only its body has a rear, which keeps its small drawing. */
+const WITH_THREE_REAR = WITH_REAR.filter(([, id]) => id !== "armless-tripod");
 
 const layoutFor = (layoutId: DollLayoutId, variant: Partial<IDollVariant>): IDollLayout => {
   const layout = layoutOf(fullUnit(layoutId, variant));
@@ -154,7 +156,7 @@ describe("the rear torsos of a design whose rear armor has its own maximum", () 
     }
   });
 
-  it.each(WITH_REAR)("are each the front torso's own plates on a %s, the three set out as the front's are, where the small ones stood", (_name, layoutId, variant) => {
+  it.each(WITH_THREE_REAR)("are each the front torso's own plates on a %s, the three set out as the front's are, where the small ones stood", (_name, layoutId, variant) => {
     const plain = layoutFor(layoutId, variant), large = layoutFor(layoutId, { ...variant, fullRear: true });
     // Nothing of the front view moves.
     expect(large.front).toEqual(plain.front);
@@ -185,7 +187,7 @@ describe("the rear torsos of a design whose rear armor has its own maximum", () 
     }
   });
 
-  it.each(WITH_REAR)("hold a rear as full as the front in the front's own circles on a %s: the same count, size, spacing and order", (_name, layoutId, variant) => {
+  it.each(WITH_THREE_REAR)("hold a rear as full as the front in the front's own circles on a %s: the same count, size, spacing and order", (_name, layoutId, variant) => {
     const unit = fullUnit(layoutId, { ...variant, fullRear: true });
     const rings = ringsByLocation(markup(unit, "armor"));
     for (const [rear, front] of REAR_OF_FRONT) {
@@ -294,7 +296,7 @@ describe("the rear torsos of a design whose rear armor has its own maximum", () 
     expect(problems).toEqual([]);
   });
 
-  it.each(WITH_REAR)("fit the sheet's armor box on a %s, the doll's box taking them in, at a size a circle can be read", (_name, layoutId, variant) => {
+  it.each(WITH_THREE_REAR)("fit the sheet's armor box on a %s, the doll's box taking them in, at a size a circle can be read", (_name, layoutId, variant) => {
     const unit = fullUnit(layoutId, { ...variant, fullRear: true });
     const layout = layoutFor(layoutId, { ...variant, fullRear: true });
     const fit = fitDoll(unit, "armor", SHEET_ROOM.width, SHEET_ROOM.height, SHEET_LABEL, true);
@@ -407,6 +409,7 @@ const LAYOUTS_AS_BEFORE: Record<DollLayoutId, string> = {
   biped: "0890b1adf29b7cce", quad: "09d41445761f80c1", tripod: "45497bad8d74c0b6", monoped: "9c24e8b9eb7514dd", legless: "a6c60b1d4e416f8a", pentapod: "0144d80a82bf1dea",
   // The hexapod's legs became the record's front, middle and rear legs (data/hexapod.ts, 2026-12-17), so its doll reads their armor now.
   hexapod: "ac91281e419ef656", octopod: "cf072a895514dbe0", "micro-biped": "c375fcdadf407421", "micro-quad": "a5c1b3d8d5b67072",
+  "armless-tripod": "520302332dfafce1",
 };
 
 const AS_BEFORE: [string, () => IDollUnit, string][] = [

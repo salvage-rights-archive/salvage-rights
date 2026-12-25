@@ -11,7 +11,7 @@ import type { SheetHeat } from "./sheet";
 import { corrected } from "./print-correction";
 import { COMPENDIUM_1990_UNITS } from "./compendium-1990-units";
 import { unitListing } from "./master-rules-units";
-import { OTHER_MAGAZINE_ITEMS } from "./other-magazines-books";
+import { OTHER_MAGAZINE_ITEMS, STARDATE_ITEMS, STARDATE_PARTS } from "./other-magazines-books";
 import { BATTLETECHNOLOGY_BACKDATED_ITEMS } from "./battletechnology-16-21";
 import { BATTLETECHNOLOGY_UNDERWATER } from "./battletechnology-underwater";
 import { BATTLETECHNOLOGY_0101, BATTLETECHNOLOGY_1990_ITEMS, BATTLETECHNOLOGY_CARGO, BATTLETECHNOLOGY_ONE_SHOT, BATTLETECHNOLOGY_TORPEDOES, BATTLETECHNOLOGY_MECH_ITEMS, BATTLETECHNOLOGY_VEHICLE_ITEMS } from "./battletechnology-books";
@@ -219,7 +219,7 @@ export const COMPENDIUM_1990: EditionDiff = {
       ...rowsAt(31, ["hatchet-is"]),
       // The Falcon's Light Laser (BattleTechnology issue 0101, p. 41): canon in the books printed in or after 1987, apocryphal in the later ones (data/apocryphal.ts).
       ["light-laser-is", 41, BATTLETECHNOLOGY_0101],
-      BATTLETECHNOLOGY_CARGO, ...BATTLETECHNOLOGY_VEHICLE_ITEMS, ...BATTLETECHNOLOGY_MECH_ITEMS, ...BATTLETECHNOLOGY_1990_ITEMS, BATTLETECHNOLOGY_ONE_SHOT, ...BATTLETECHNOLOGY_TORPEDOES, ...BATTLETECHNOLOGY_UNDERWATER, ...BATTLETECHNOLOGY_BACKDATED_ITEMS, ...OTHER_MAGAZINE_ITEMS,
+      BATTLETECHNOLOGY_CARGO, ...BATTLETECHNOLOGY_VEHICLE_ITEMS, ...BATTLETECHNOLOGY_MECH_ITEMS, ...BATTLETECHNOLOGY_1990_ITEMS, BATTLETECHNOLOGY_ONE_SHOT, ...BATTLETECHNOLOGY_TORPEDOES, ...BATTLETECHNOLOGY_UNDERWATER, ...BATTLETECHNOLOGY_BACKDATED_ITEMS, ...OTHER_MAGAZINE_ITEMS, ...STARDATE_ITEMS,
       // The special rounds the book's rules chapter describes: Inferno (p. 60), Swarm and Thunder (p. 121), the Artemis- and Narc-capable
       // rounds (pp. 118, 120), and the Arrow IV homing round and the Clan FASCAM round (p. 117).
       ...rowsAt(60, ["ammo-inferno-is", "ammo-inferno-clan"]),
@@ -235,7 +235,7 @@ export const COMPENDIUM_1990: EditionDiff = {
   parts: {
     only: [],
     // Its fixed units are parts of its list too (unitListing): the fifteen platoon types of p. 44 and its one BattleArmor point.
-    plus: [...(PARTS_IN_EDITION["compendium-1990"] ?? []), ...unitListing(COMPENDIUM_1990_UNITS)],
+    plus: [...(PARTS_IN_EDITION["compendium-1990"] ?? []), ...STARDATE_PARTS, ...unitListing(COMPENDIUM_1990_UNITS)],
   },
   // The book builds the BattleMech, the Clan OmniMech, the Land-Air 'Mech and the seven vehicles (pp. 105, 111, 122-125), and lists infantry
   // and battle armor as fixed entries (pp. 44-46). The base builds the BattleMech alone, so `only` keeps it and every other family is new.

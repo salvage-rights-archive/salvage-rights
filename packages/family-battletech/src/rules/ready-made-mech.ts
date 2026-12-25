@@ -34,11 +34,13 @@ class Slots {
   constructor(
     private readonly arms: MechRecord["arms"],
     private readonly sideEngine = 0,
+    private readonly center = 12,
   ) {}
   private cells(location: LocationCode): number[] {
     const free = this.free.get(location);
     if (free !== undefined) return free;
     const made = freeSlots(location, this.arms, this.sideEngine);
+    if (location === "CT") for (let slot = 12; slot < this.center; slot++) made.push(slot);
     this.free.set(location, made);
     return made;
   }
@@ -87,6 +89,8 @@ export interface PlacedMounts {
   split?: readonly string[];
   /** A four-legged 'Mech, whether or not the sheet puts an item in a front leg. */
   quad?: true;
+  /** The slots of a center torso that has more than 12 (the armless tripod's 18). */
+  center?: number;
   /** Cells the sheet fills itself, kept out of the builder's way: [location, first slot, count]. */
   reserve?: readonly (readonly [LocationCode, number, number])[];
 }
@@ -94,7 +98,7 @@ export interface PlacedMounts {
 /** Every mount of a design: the sheet's weapons and rounds, then its unplaced jump jets, then the heat sinks the engine does not hold. */
 export function placedMounts(spec: PlacedMounts): Mount[] {
   const { catalog, editionId, sinkId = "heat-sink-is", jetId = "jump-jet-is" } = spec;
-  const slots = new Slots(spec.arms, spec.sideEngine);
+  const slots = new Slots(spec.arms, spec.sideEngine, spec.center);
   for (const [location, slot, count] of spec.reserve ?? []) slots.reserve(location, slot, count);
   const mounts: Mount[] = [];
   const idOf = mountIds();

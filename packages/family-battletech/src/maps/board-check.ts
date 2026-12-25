@@ -3,6 +3,7 @@
  * record the server never sees, so these are sanity checks: it must be fresh, and nothing on it may be more than the
  * construction rules could give a unit of its kind and tonnage. Both players then see both forces and accept them.
  */
+import { HEDGEHOG_STRUCTURE, isHedgehogBody } from "../data/hedgehog";
 import { narrowHullOf } from "../data/narrow-hull";
 import { HEAD_MAX_ARMOR, HEAD_STRUCTURE, INTERNAL_STRUCTURE, SUPERHEAVY, type StructureRow } from "../data/chassis";
 import { LEGACY_EDITIONS } from "../data/editions";
@@ -23,8 +24,8 @@ const LEAST_MECH_TONS = 5;
 /** The most movement points a platoon has, by any way of getting about. */
 const PLATOON_MOVE = 3;
 
-/** The slots of each location of a critical hit table: six on the head and on a leg, twelve elsewhere. */
-const SHORT_LOCATIONS = new Set(["HD", "LL", "RL", "CL", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL"]);
+/** The slots of each location of a critical hit table: six on the head, on a leg and on a mounting, twelve elsewhere. A narrow hull and an armless tripod have more in the center torso, 24 at most. */
+const SHORT_LOCATIONS = new Set(["HD", "LL", "RL", "CL", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL", "LM", "RM", "CM"]);
 const SLOT_KINDS: ReadonlySet<string> = new Set<SlotKind>([
   "engine", "gyro", "cockpit", "sensors", "lifeSupport", "shoulder", "upperArm", "lowerArm", "hand", "hip", "upperLeg", "lowerLeg", "foot",
   "weapon", "ammo", "heatSink", "jumpJet", "equipment", "none",
@@ -51,7 +52,7 @@ function structureRows(tons: number): StructureRow[] {
   return shared === undefined ? own : [shared, ...own];
 }
 
-const columnOf = (code: string): keyof StructureRow => (code === "CT" ? "ct" : code === "LT" || code === "RT" ? "side" : code === "LA" || code === "RA" ? "arm" : "leg");
+const columnOf = (code: string): keyof StructureRow => (code === "CT" ? "ct" : code === "LT" || code === "RT" ? "side" : code === "LA" || code === "RA" || code === "LM" || code === "RM" || code === "CM" ? "arm" : "leg");
 
 /** A 'Mech's locations: each has the structure of its tonnage and no more armor than it holds (9 on the head, twice the structure elsewhere). */
 function mechLocations(unit: BoardUnit, locations: Partial<Record<string, LocationState>>): string | null {
@@ -60,6 +61,7 @@ function mechLocations(unit: BoardUnit, locations: Partial<Record<string, Locati
   for (const [code, place] of Object.entries(locations)) {
     if (place === undefined) continue;
     const standard = code === "HD" ? [superheavy ? SUPERHEAVY.structure.headPoints : HEAD_STRUCTURE.points] : rows.map((row) => row[columnOf(code)]);
+    if (code === "CT" && isHedgehogBody(locations) && unit.tons === HEDGEHOG_STRUCTURE.tons) standard.push(HEDGEHOG_STRUCTURE.CT);
     if (!standard.includes(place.structure)) return `the ${code} does not have the internal structure of its tonnage.`;
     const most = code === "HD" ? (superheavy ? SUPERHEAVY.structure.headMaxArmor : HEAD_MAX_ARMOR.points) : place.structure * 2;
     // An older book, or a rule in force, lets the rear of a torso take the location's maximum of its own.
@@ -121,7 +123,7 @@ function soundSlots(unit: BoardUnit): boolean {
   if (Object.keys(unit.locations ?? {}).some((code) => (unit.slots?.[code]?.length ?? 0) === 0)) return false;
   if (unit.locations !== undefined && !(unit.slots["CT"] ?? []).some((slot) => slot.kind === "engine")) return false;
   return tables.every(([code, list]) => {
-    const most = SHORT_LOCATIONS.has(code) ? 6 : 12;
+    const most = SHORT_LOCATIONS.has(code) ? 6 : code === "CT" ? 24 : 12;
     return Array.isArray(list) && list.length <= most && list.every((slot) => SLOT_KINDS.has(slot.kind) && (slot.sinks === undefined || slot.sinks === 1 || slot.sinks === 2));
   });
 }

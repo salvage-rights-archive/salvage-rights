@@ -19,6 +19,7 @@
  * transfers whenever no slot of the location can take one, whatever phase the earlier hits came in. IndustrialMech,
  * ICE and fuel cell engine rules are not modeled: every engine is read as a fusion engine.
  */
+import { HEDGEHOG_INWARD, isHedgehogBody } from "../data/hedgehog";
 import { rollValue } from "@salvage-rights/shared";
 import { determiningCriticals } from "../data/tw-damage-tables";
 import type { Catalog, EquipmentRow } from "../rules/catalog";
@@ -191,6 +192,9 @@ const WORDS: Record<string, string> = {
   MRL: "middle right leg",
   RLL: "rear left leg",
   RRL: "rear right leg",
+  LM: "left mount",
+  RM: "right mount",
+  CM: "center mount",
 };
 
 const INWARD: Record<string, string> = { LA: "LT", LL: "LT", FLL: "LT", MLL: "LT", RLL: "LT", RA: "RT", RL: "RT", FRL: "RT", MRL: "RT", RRL: "RT", CL: "CT", LT: "CT", RT: "CT" };
@@ -352,7 +356,7 @@ export function criticalChance(unit: BoardUnit, start: string, seed: number): Cr
   for (let n = 0; n < table.count; n += 1) {
     // A critical hit with no open slot transfers inward, but not out of the head or the center torso (p. 125).
     let code: string | undefined = start;
-    while (code !== undefined && !(current.slots?.[code] ?? []).some(hittable)) code = code === "HD" || code === "CT" ? undefined : INWARD[code];
+    while (code !== undefined && !(current.slots?.[code] ?? []).some(hittable)) code = code === "HD" || code === "CT" ? undefined : (isHedgehogBody(current.slots) ? HEDGEHOG_INWARD : INWARD)[code];
     if (code === undefined) {
       lines.push("no slot left to take it, so it is lost (p. 125)");
       continue;

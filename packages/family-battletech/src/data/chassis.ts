@@ -11,6 +11,7 @@ import type { LocationCode } from "../rules/mech";
 import type { EditionLamMode, EditionLamTable, LamMovement } from "./master-rules";
 import { IO_AE_LAM_TABLES } from "./lam-tables";
 import { PLEIADES_PILOT_SUIT } from "./pleiades-books";
+import { HEDGEHOG_CITE } from "./hedgehog";
 import { HEXAPOD_CITE } from "./hexapod";
 import { QUAD_LAM_CITE, QUAD_LAM_NAME } from "./quad-lam";
 import { NARROW_HULLS, NARROW_HULL_CITE } from "./narrow-hull";
@@ -22,7 +23,7 @@ import type { UnitId } from "./units";
 const WITH_GOTHIC: GameId[] = ["classic", "gothic"];
 
 export interface Cite {
-  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised" | "A Time of War" | "A Time of War Companion" | "Handbook: House Liao" | `BattleTechnology Issue ${string}` | `Pleiades Mechworks: ${string}` | `Solaris7: ${string}` | `Dragon's Hobbies: ${string}` | `Technical Readout 2830, by ${string}` | `ReggNet Dark Phoenix: ${string}` | "BattleTech forums: A Hare-Brained Weapon (COIL beams on the tabletop)" | "r/battletech: the PPC-X on the tabletop" | `Froggie's BattleTech Page: ${string}` | `Damage Inc.: ${string}` | `The Gauss Bear: ${string}` | "Heavy Metal Pro and Heavy Metal Vehicle design files, items added by hand" | "Custom Equipment, a weapons list for Solaris Skunk Werks" | `Orion Aerospace TRO 3062 Addendum: ${string}` | `Archaeology-TRO: ${string}` | `Fan-made: ${string}`;
+  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised" | "A Time of War" | "A Time of War Companion" | "Handbook: House Liao" | `BattleTechnology Issue ${string}` | `Pleiades Mechworks: ${string}` | `Solaris7: ${string}` | `Dragon's Hobbies: ${string}` | `Technical Readout 2830, by ${string}` | `ReggNet Dark Phoenix: ${string}` | "BattleTech forums: A Hare-Brained Weapon (COIL beams on the tabletop)" | "r/battletech: the PPC-X on the tabletop" | `Froggie's BattleTech Page: ${string}` | `Damage Inc.: ${string}` | `The Gauss Bear: ${string}` | "Heavy Metal Pro and Heavy Metal Vehicle design files, items added by hand" | "Custom Equipment, a weapons list for Solaris Skunk Werks" | `Orion Aerospace TRO 3062 Addendum: ${string}` | `Archaeology-TRO: ${string}` | `Fan-made: ${string}` | "Stardate Vol. 3 No. 5";
   page: number;
 }
 export type Checked = "page" | "text";
@@ -1341,6 +1342,7 @@ const BIPED_SIZE = { HD: 6, CT: 12, LT: 12, RT: 12, LA: 12, RA: 12, LL: 6, RL: 6
 const LEG = ["Hip", "Upper Leg Actuator", "Lower Leg Actuator", "Foot Actuator"];
 // A QuadVee's legs carry the conversion gear in the fifth slot and the tracks or wheels in the sixth (the record sheet, IO:AE printed p.226).
 const QUADVEE_LEG = [...LEG, "Conversion Gear"];
+const MOUNTING = ["Mounting Actuator"];
 const ARM = ["Shoulder", "Upper Arm Actuator", "Lower Arm Actuator", "Hand Actuator"];
 // A Land-Air 'Mech is built on a biped's body; both kinds are experimental rules (IO:AE printed p.100).
 const LAM_ROW = {
@@ -1395,6 +1397,19 @@ export const SHEET = {
       cockpit: "tripod",
       size: { ...BIPED_SIZE, CL: 6 },
       fixed: { LA: ARM, RA: ARM, LL: LEG, RL: LEG, CL: LEG },
+    },
+    // The armless tripod of Stardate's Hedgehog (data/hedgehog.ts): a kind of tripod whose legs hang from the body by a mounting each, with no arms or side torsos. The sheet weighs its
+    // structure and cockpit as any 'Mech's, not as Interstellar Operations' tripod. The article dates it to 2602. The magazine prints no critical table, so the slots are ours: 18 in the
+    // body, as a narrow hull has, for the engine, the gyro and all the weapons the sheet puts there, and six in each mounting and leg.
+    "armless-tripod": {
+      name: "Armless tripod",
+      rulesLevel: "licensed-noncanon",
+      techBase: "inner-sphere",
+      availability: [{ from: 2602 }],
+      levelCite: HEDGEHOG_CITE,
+      construction: { cite: HEDGEHOG_CITE, checked: "page" },
+      size: { HD: 6, CT: 18, LM: 6, RM: 6, CM: 6, LL: 6, RL: 6, CL: 6 },
+      fixed: { LM: MOUNTING, RM: MOUNTING, CM: MOUNTING, LL: LEG, RL: LEG, CL: LEG },
     },
     // The QuadVee (IO:AE printed pp.127-128; years from the Construction Options table, p.44: prototype ~3130, production 3135, Clan Hell's Horses). Advanced
     // rules, Clan technology only, a four-legged BattleMech of 20 to 100 tons that may be an OmniMech. Conversion equipment is 10 percent of the tonnage.

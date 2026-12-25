@@ -20,7 +20,7 @@ import type { BubblePoint } from "./shape-bubbles";
 
 export type DollUse = "armor" | "structure" | "transfer";
 
-export type DollLayoutId = "biped" | "tripod" | "quad" | "monoped" | "pentapod" | "hexapod" | "octopod" | "legless" | "micro-biped" | "micro-quad";
+export type DollLayoutId = "biped" | "tripod" | "armless-tripod" | "quad" | "monoped" | "pentapod" | "hexapod" | "octopod" | "legless" | "micro-biped" | "micro-quad";
 
 export interface IDollLocation {
     /** The location code that armor damage and bubble clicks use. */
@@ -287,6 +287,25 @@ const TRIPOD: IDollLayout = {
     rear: rearTorsosMoved(70),
 };
 
+// The armless tripod of Stardate's Hedgehog (data/hedgehog.ts): the tripod's figure without its arms, its side torsos the mountings of the side legs. The center mounting, behind the
+// body in the picture, is drawn below it beside the rear of the body. Damage goes from a leg to its mounting and from there to the body (p. 325).
+const MOUNTED_LEG: IDollLocation = { ...SIDE_LEG, transfersTo: "lm" };
+const LEFT_MOUNT: IDollLocation = { ...LEFT_TORSO, loc: "lm", label: ["LEFT", "MOUNT"] };
+const ARMLESS_TRIPOD_LAYOUT: IDollLayout = {
+    id: "armless-tripod",
+    view: "front",
+    front: [
+        { ...CENTER_LEG, transfersTo: "cm" },
+        MOUNTED_LEG,
+        mirrored(MOUNTED_LEG, "rl", ["RIGHT", "LEG"], "rm"),
+        LEFT_MOUNT,
+        mirrored(LEFT_MOUNT, "rm", ["RIGHT", "MOUNT"], "ct"),
+        TRUNK,
+        HEAD,
+    ],
+    rear: [moved({ ...LEFT_TORSO_REAR, loc: "cm", label: ["CENTER", "MOUNT"], transfersTo: "ct" }, 70), moved(CENTER_TORSO_REAR, 70)],
+};
+
 // A monoped: one broad piston leg hung straight from the pelvis-less center torso, its label beside the foot. The rules for these are not in the app yet, so
 // the arrows are provisional: each arm's damage goes to the torso on its side, a side torso's to the center torso, and the
 // center leg's to the center torso.
@@ -470,6 +489,7 @@ export const DOLL_LAYOUTS: Partial<Record<DollLayoutId, IDollLayout>> = {
     biped: BIPED,
     quad: QUAD,
     tripod: TRIPOD,
+    "armless-tripod": ARMLESS_TRIPOD_LAYOUT,
     monoped: MONOPED,
     legless: LEGLESS,
     pentapod: PENTAPOD,
@@ -486,6 +506,7 @@ const RECORD_OF: Record<string, { code: LocationCode; rear: boolean }> = {
     ll: { code: "LL", rear: false }, rl: { code: "RL", rear: false }, cl: { code: "CL", rear: false },
     fll: { code: "FLL", rear: false }, frl: { code: "FRL", rear: false }, rll: { code: "RLL", rear: false }, rrl: { code: "RRL", rear: false },
     mll: { code: "MLL", rear: false }, mrl: { code: "MRL", rear: false },
+    lm: { code: "LM", rear: false }, rm: { code: "RM", rear: false }, cm: { code: "CM", rear: false },
     ctr: { code: "CT", rear: true }, ltr: { code: "LT", rear: true }, rtr: { code: "RT", rear: true },
 };
 
@@ -525,7 +546,7 @@ export const dollLocationName = (loc: string, arms?: 2 | 4): string => {
 };
 
 /** The layout each configuration draws with; none is drawn for the rest yet. */
-const LAYOUT_OF_CONFIGURATION: Record<string, DollLayoutId> = { biped: "biped", quad: "quad", quadvee: "quad", tripod: "tripod", hexapod: "hexapod", lam: "biped", "bimodal-lam": "biped", "quad-lam": "quad", "narrow-hull": "biped", "extreme-narrow-hull": "biped" };
+const LAYOUT_OF_CONFIGURATION: Record<string, DollLayoutId> = { biped: "biped", quad: "quad", quadvee: "quad", tripod: "tripod", "armless-tripod": "armless-tripod", hexapod: "hexapod", lam: "biped", "bimodal-lam": "biped", "quad-lam": "quad", "narrow-hull": "biped", "extreme-narrow-hull": "biped" };
 
 /** The Land-Air 'Mech picture (canopy head, folded wings, fighter-mode inset) for the configurations that are one. */
 const LAM_VARIANT: Record<string, IDollVariant["lam"]> = { lam: "lam", "bimodal-lam": "bimodal", "quad-lam": "lam" };

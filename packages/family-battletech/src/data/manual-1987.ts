@@ -10,6 +10,7 @@ import { MANUAL_1987_COST } from "./cost-manual-1987";
 import { MANUAL_1987_DROPSHIPS } from "./manual-1987-dropships";
 import { MANUAL_1987_UNITS } from "./manual-1987-units";
 import { BATTLETECHNOLOGY_0101 } from "./battletechnology-books";
+import { STARDATE_ITEMS, STARDATE_PARTS } from "./other-magazines-books";
 
 const BOOK = "The BattleTech Manual: The Rules of Warfare";
 
@@ -131,6 +132,7 @@ export const MANUAL_1987: EditionDiff = {
       ...rowsAt(79, ["heat-sink-is", "jump-jet-is"]),
       // The Falcon's Light Laser (BattleTechnology issue 0101, p. 41): canon in the books printed in or after 1987, apocryphal in the later ones (data/apocryphal.ts).
       ["light-laser-is", 41, BATTLETECHNOLOGY_0101],
+      ...STARDATE_ITEMS,
     ],
   },
   // The construction chapter prints the standard fusion engine, gyro, cockpit, standard structure and armor, the single heat sink, the
@@ -138,7 +140,7 @@ export const MANUAL_1987: EditionDiff = {
   // double sink, no MASC or TSM and no quad.
   parts: {
     only: [],
-    plus: [...(PARTS_IN_EDITION["manual-1987"] ?? [])],
+    plus: [...(PARTS_IN_EDITION["manual-1987"] ?? []), ...STARDATE_PARTS],
   },
   // The book builds the BattleMech and the seven vehicles, and lists fifteen infantry platoons as its own entries; the LAM is a 'Mech body
   // (task 5). It lists no battle armor.

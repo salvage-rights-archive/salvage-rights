@@ -24,7 +24,7 @@ import type { PlacedItem, PrintedPlate } from "../rules/ready-made-mech";
 
 type Torso = "HD" | "CT" | "LT" | "RT";
 /** A biped's eight plates, or a four-legged design's (its front legs where the arms are). */
-type Armor = Readonly<Record<Torso | "LA" | "RA" | "LL" | "RL", PrintedPlate>> | Readonly<Record<Torso | "FLL" | "FRL" | "RLL" | "RRL", PrintedPlate>>;
+type Armor = Readonly<Record<Torso | "LA" | "RA" | "LL" | "RL", PrintedPlate>> | Readonly<Record<Torso | "FLL" | "FRL" | "RLL" | "RRL", PrintedPlate>> | Readonly<Record<"HD" | "CT" | "LM" | "RM" | "CM" | "LL" | "RL" | "CL", PrintedPlate>>;
 
 export interface MagazineMechSpec {
   family: "mech";
@@ -61,8 +61,8 @@ export interface MagazineMechSpec {
   heatSinks: number;
   /** The year of manufacture the text prints, where it prints one (the Wolfman's 2986). Absent: the record takes the masthead year in a dated book. */
   printedYear?: number;
-  /** "lam": a Land-Air 'Mech (the conversion equipment is the rules' own, a tenth of the tonnage), offered only by the editions that print Land-Air 'Mech rules. "quad": four-legged. Absent: a biped. */
-  configuration?: "lam" | "quad";
+  /** "lam": a Land-Air 'Mech (the conversion equipment is the rules' own, a tenth of the tonnage), offered only by the editions that print Land-Air 'Mech rules. "quad": four-legged. "armless-tripod": Stardate's Hedgehog (data/hedgehog.ts). Absent: a biped. */
+  configuration?: "lam" | "quad" | "armless-tripod";
   /** The armor factor the sheet prints, which its locations sometimes do not add up to. */
   armorFactor: number;
   /** A sheet of 1987-88 whose torsos carry front plus rear armor past twice the structure (the Manual of 1987 sets a most for each face and none on the two together): the record switches the

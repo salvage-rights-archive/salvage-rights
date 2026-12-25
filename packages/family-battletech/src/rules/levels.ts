@@ -260,12 +260,14 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
     const dates = superheavyDates(record);
     items.push(asListed({ what: "option", name: "Superheavy 'Mech", ...inPhase(SUPERHEAVY.rulesLevel, phase, dates.prototypeYear, dates.availability), cite: SUPERHEAVY.levelCite, where: { field: "tons" } }, listed(undefined, ruleset), ruleset));
   }
+  // A book that marks no levels (`levels: false`) asks none for what its own list names: a magazine's body, or an artillery piece another book calls Advanced.
+  const booksOwn = (list: ReadonlyMap<string, { level: RulesLevel }> | undefined, key: string): boolean => ruleset.rules?.levels === false && list?.get(key)?.level === DEFAULT_LEVEL;
   const config = configurationOf(record.configuration);
   if (config) {
     // An edition that gives levels by list asks its list for the body, and an unlisted body is for the configuration check to say (not a second error in another game's levels).
     // A Fan-made body (the hexapod) is at its own level in every edition, listed or not (owner ruling 13, 2026-12-03).
     const byList = ruleset.rules?.levels === "by-list" && config.rulesLevel !== "fan-made";
-    const level = byList ? listedPartLevel("configuration", record.configuration, ruleset) : config.rulesLevel === DEFAULT_LEVEL ? partLevel("configuration", record.configuration) : config.rulesLevel;
+    const level = byList ? listedPartLevel("configuration", record.configuration, ruleset) : config.rulesLevel === DEFAULT_LEVEL ? partLevel("configuration", record.configuration) : booksOwn(ruleset.parts, `configuration:${record.configuration}`) ? DEFAULT_LEVEL : config.rulesLevel;
     const bodyUnlisted = byList && listedLevel("part", `configuration:${record.configuration}`, ruleset) === undefined ? { unlisted: true as const } : {};
     const phase = byList ? null : rowPhase(config, record.techBase, window);
     const prototype = record.techBase === "clan" ? (config.clanPrototypeYear ?? config.prototypeYear) : config.prototypeYear;
@@ -350,7 +352,7 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
     const row = catalog.rowFor(mount.equipmentId, record.editionId);
     if (!row) continue;
     seen.add(row.id);
-    items.push(asListed({ what: "equipment", name: row.name, ...inPhase(equipmentLevel(row), phaseIn(row.availability, row.prototypeYear, window), row.prototypeYear, row.availability, row.prototypeLevel), cite: row.levelCite ?? row.cite, where: { mountId: mount.id }, ...(ruleset.rules?.levels === "by-list" && !rowListed(row.id, ruleset) ? { unlisted: true as const } : {}) }, (listed(row.games, ruleset) && rowListed(row.id, ruleset)) || fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel), ruleset));
+    items.push(asListed({ what: "equipment", name: row.name, ...inPhase(booksOwn(ruleset.equipment, row.id) ? DEFAULT_LEVEL : equipmentLevel(row), phaseIn(row.availability, row.prototypeYear, window), row.prototypeYear, row.availability, row.prototypeLevel), cite: row.levelCite ?? row.cite, where: { mountId: mount.id }, ...(ruleset.rules?.levels === "by-list" && !rowListed(row.id, ruleset) ? { unlisted: true as const } : {}) }, (listed(row.games, ruleset) && rowListed(row.id, ruleset)) || fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel), ruleset));
   }
   return items;
 }

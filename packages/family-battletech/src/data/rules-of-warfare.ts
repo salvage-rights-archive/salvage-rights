@@ -14,7 +14,7 @@ import { ENGINE_MAKERS } from "./sheet";
 import type { SheetHeat } from "./sheet";
 import { BATTLETECHNOLOGY_UNDERWATER } from "./battletechnology-underwater";
 import { BATTLETECHNOLOGY_0101, BATTLETECHNOLOGY_1990_ITEMS, BATTLETECHNOLOGY_1991_ITEMS, BATTLETECHNOLOGY_MECH_ITEMS, BATTLETECHNOLOGY_TORPEDOES, BATTLETECHNOLOGY_VEHICLE_ITEMS, BATTLETECHNOLOGY_VEHICLE_JETS } from "./battletechnology-books";
-import { OTHER_MAGAZINE_ITEMS } from "./other-magazines-books";
+import { OTHER_MAGAZINE_ITEMS, STARDATE_ITEMS, STARDATE_PARTS } from "./other-magazines-books";
 import { battletechnologyNewItemsFor } from "./battletechnology-16-21";
 
 /** The table rows the book does not print: 17 Inner Sphere and 9 Clan (audit A 5.1 and 5.2, audit B 2). Every other 1998 row is one of its 90. */
@@ -322,11 +322,11 @@ export const RULES_OF_WARFARE: EditionDiff = {
     },
   },
   // The Falcon's Light Laser (BattleTechnology issue 0101, p. 41): canon in the books printed in or after 1987, apocryphal in the later ones (data/apocryphal.ts).
-  equipment: { minus: [...ROWS_REMOVED, ...AMMO_REMOVED, ...MUNITIONS_REMOVED, ...ONESHOT_REMOVED], plus: [["light-laser-is", 41, BATTLETECHNOLOGY_0101], ...BATTLETECHNOLOGY_VEHICLE_ITEMS, ...BATTLETECHNOLOGY_MECH_ITEMS, ...BATTLETECHNOLOGY_1990_ITEMS, ...BATTLETECHNOLOGY_1991_ITEMS, ...battletechnologyNewItemsFor(1995), ...OTHER_MAGAZINE_ITEMS, BATTLETECHNOLOGY_VEHICLE_JETS, ...BATTLETECHNOLOGY_TORPEDOES, ...BATTLETECHNOLOGY_UNDERWATER] },
+  equipment: { minus: [...ROWS_REMOVED, ...AMMO_REMOVED, ...MUNITIONS_REMOVED, ...ONESHOT_REMOVED], plus: [["light-laser-is", 41, BATTLETECHNOLOGY_0101], ...BATTLETECHNOLOGY_VEHICLE_ITEMS, ...BATTLETECHNOLOGY_MECH_ITEMS, ...BATTLETECHNOLOGY_1990_ITEMS, ...BATTLETECHNOLOGY_1991_ITEMS, ...battletechnologyNewItemsFor(1995), ...OTHER_MAGAZINE_ITEMS, ...STARDATE_ITEMS, BATTLETECHNOLOGY_VEHICLE_JETS, ...BATTLETECHNOLOGY_TORPEDOES, ...BATTLETECHNOLOGY_UNDERWATER] },
   // Its construction chapter prints these twenty parts and no other (design 2.3): the Light engine, stealth armor and ProtoMech parts the
   // 1998 book already lacks stay out. Its fixed units are parts of its list too (unitListing): two battle armor units, not the 1998 book's
   // twenty suits, and the fifteen platoon types on p. 66.
-  parts: { only: [], plus: [...(PARTS_IN_EDITION["rules-of-warfare"] ?? []), ...unitListing(RULES_OF_WARFARE_UNITS)] },
+  parts: { only: [], plus: [...(PARTS_IN_EDITION["rules-of-warfare"] ?? []), ...STARDATE_PARTS, ...unitListing(RULES_OF_WARFARE_UNITS)] },
   // It builds BattleMechs, OmniMechs, vehicles, infantry and battle armor; the 'Mech and the Clan OmniMech are built (plan tasks 2-3), the
   // vehicles (task 6) and the two fixed families (task 7) follow.
   unitTypes: { only: ["mech", "omnimech", "vehicle", "infantry", "battlearmor"] },

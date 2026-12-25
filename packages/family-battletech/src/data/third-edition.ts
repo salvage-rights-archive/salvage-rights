@@ -8,7 +8,7 @@ import type { EditionDiff } from "./edition-diff";
 import { ENGINE_MAKERS, HEAT_EFFECTS } from "./sheet";
 import { THIRD_EDITION_READY_MADE_LIST } from "./third-edition-ready-made";
 import { BATTLETECHNOLOGY_0101, BATTLETECHNOLOGY_1990_ITEMS, BATTLETECHNOLOGY_1991_ITEMS, BATTLETECHNOLOGY_MECH_ITEMS } from "./battletechnology-books";
-import { OTHER_MAGAZINE_ITEMS } from "./other-magazines-books";
+import { OTHER_MAGAZINE_ITEMS, STARDATE_ITEMS, STARDATE_PARTS } from "./other-magazines-books";
 import { battletechnologyNewItemsFor } from "./battletechnology-16-21";
 
 /** The seventeen rows of the Inner Sphere Weapons Table, p. 44 (audit s. 5). Every figure equals the 1998 catalog row's. */
@@ -84,14 +84,14 @@ export const THIRD_EDITION: EditionDiff = {
       ["jump-jet-is", 43],
       // The Falcon's Light Laser (BattleTechnology issue 0101, p. 41): canon in the books printed in or after 1987, apocryphal in the later ones (data/apocryphal.ts).
       ["light-laser-is", 41, BATTLETECHNOLOGY_0101],
-      ...BATTLETECHNOLOGY_MECH_ITEMS, ...BATTLETECHNOLOGY_1990_ITEMS, ...BATTLETECHNOLOGY_1991_ITEMS, ...battletechnologyNewItemsFor(1992, true), ...OTHER_MAGAZINE_ITEMS
+      ...BATTLETECHNOLOGY_MECH_ITEMS, ...BATTLETECHNOLOGY_1990_ITEMS, ...BATTLETECHNOLOGY_1991_ITEMS, ...battletechnologyNewItemsFor(1992, true), ...OTHER_MAGAZINE_ITEMS, ...STARDATE_ITEMS
     ],
   },
   // The construction chapter prints the standard engine (its table p. 44), gyro, cockpit, structure, armor, single heat sink, myomer and
   // the biped body (pp. 42-43). Nothing else of the parts list is in the box.
   parts: {
     only: [],
-    plus: [...(PARTS_IN_EDITION["third-edition"] ?? [])],
+    plus: [...(PARTS_IN_EDITION["third-edition"] ?? []), ...STARDATE_PARTS],
   },
   // The box builds the BattleMech alone: tanks, infantry and fighters are the fiction of pp. 49 and 52 (audit s. 2).
   unitTypes: { only: ["mech"] },

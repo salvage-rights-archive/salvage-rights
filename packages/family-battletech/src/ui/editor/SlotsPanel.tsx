@@ -26,6 +26,8 @@ const SHEET_ROWS: Record<string, string[]> = {
   quad: ["fll lt hd rt frl", "fll lt ct rt frl", ". rll ct rrl ."],
   // The third leg stands under the center torso, in a row of its own.
   tripod: ["la lt hd rt ra", "la lt ct rt ra", ". ll ct rl .", ". . cl . ."],
+  // The body is three bands tall, each side leg stands under its mounting, and the center mounting and leg have the left column.
+  "armless-tripod": ["cm lm hd rm .", "cl ll ct rl .", ". . ct . .", ". . ct . ."],
   // The hexapod's middle legs stand between its front and rear legs.
   hexapod: ["fll lt hd rt frl", "fll lt ct rt frl", "mll . ct . mrl", ". rll ct rrl ."],
 };
@@ -36,6 +38,7 @@ const SHEET_ORDER: Record<string, LocationCode[]> = {
   biped: ["LA", "LT", "LL", "HD", "CT", "RT", "RL", "RA"],
   quad: ["FLL", "LT", "RLL", "HD", "CT", "RT", "RRL", "FRL"],
   tripod: ["LA", "LT", "LL", "HD", "CT", "CL", "RT", "RL", "RA"],
+  "armless-tripod": ["CM", "CL", "LM", "LL", "HD", "CT", "RM", "RL"],
   hexapod: ["FLL", "MLL", "LT", "RLL", "HD", "CT", "RT", "RRL", "MRL", "FRL"],
 };
 

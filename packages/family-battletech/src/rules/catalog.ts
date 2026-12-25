@@ -181,6 +181,9 @@ export interface EquipmentRow {
   cite: { book: string; page: number };
   checked: "page" | "text";
 }
+/** The tripod, and the armless one of Stardate's Hedgehog (data/hedgehog.ts), which has the same three legs. */
+const threeLegs = (configuration: string): boolean => configuration === "tripod" || configuration === "armless-tripod";
+
 /** How many separate mounts the book requires of the row on a configuration, or undefined when it is not a fixed-count item. */
 export function mountsRequired(row: EquipmentRow, configuration: string): number | undefined {
   if (configuration === "quad" || configuration === "quadvee" || configuration === QUAD_LAM) return row.perMechQuad ?? row.perMech;
@@ -192,7 +195,7 @@ export function mountsRequired(row: EquipmentRow, configuration: string): number
   }
   // An item that goes once in each leg (tracks, talons) goes in all three legs of a tripod: the same reading of IO:AE printed p.159 as locationsFor below,
   // where the center leg takes what both side legs take.
-  if (configuration === "tripod" && row.perMech === 2 && row.locations?.length === 2 && row.locations.includes("LL") && row.locations.includes("RL")) return 3;
+  if (threeLegs(configuration) && row.perMech === 2 && row.locations?.length === 2 && row.locations.includes("LL") && row.locations.includes("RL")) return 3;
   return row.perMech;
 }
 /** True when a row may be mounted on the unit type; a row with no `units` is for a BattleMech or IndustrialMech. */
@@ -212,7 +215,7 @@ export function locationsFor(row: EquipmentRow, configuration: string): Location
     return [...quad, ...extra.filter((l) => !quad.includes(l))];
   }
   const listed = row.locations;
-  return configuration === "tripod" && listed?.includes("LL") && listed.includes("RL") ? [...listed, "CL"] : listed;
+  return threeLegs(configuration) && listed?.includes("LL") && listed.includes("RL") ? [...listed, "CL"] : listed;
 }
 
 export interface EquipmentGroup {
@@ -511,7 +514,7 @@ const DASH = "—";
 
 /** The longest range of artillery as the sheet prints it, in the place of the range bands. */
 export const mapsheetsText = (mapsheets: number): string => `Max ${String(mapsheets)} ${mapsheets === 1 ? "mapsheet" : "mapsheets"}`;
-const BIPED_ORDER: LocationCode[] = ["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL", "CL"];
+const BIPED_ORDER: LocationCode[] = ["HD", "CT", "LT", "RT", "LA", "RA", "LM", "RM", "CM", "LL", "RL", "CL"];
 const QUAD_ORDER: LocationCode[] = ["HD", "CT", "LT", "RT", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL"];
 
 /** Position of a location in record-sheet order for the record's configuration; codes outside it sort after the rest. */
