@@ -45,7 +45,9 @@ export async function liveShipOf(id: string): Promise<AeroRecord | undefined> {
       `${liveCredit(site.maker, by)}, and its story is there: ${page}`,
       from === undefined
         ? "Built here under AeroTech 2. Its spare parts are in the cargo bay; its food, life boats and escape pods are the tons left over."
-        : "Built here under AeroTech 2. Its quarters, life boats and escape pods are the tons left over.",
+        : Object.keys(figures.quarters).length > 0
+          ? "Built here under AeroTech 2, with every ton its page prints."
+          : "Built here under AeroTech 2. Its quarters, life boats and escape pods are the tons left over.",
       ...(printedBv === undefined || printedBv === bv ? [] : [`Its page prints a Battle Value of ${printedBv.toLocaleString("en-US")}.`]),
       ...(remark === undefined ? [] : [remark]),
     ].join(" "),

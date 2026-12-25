@@ -29,6 +29,8 @@ export interface ArchaeologyLead {
   readonly importable?: readonly (readonly [design: string, page: string])[];
   /** `importable` links the downloads themselves, each a .zip of several designs; how many files they hold, and how many of those have an item the app lacks. */
   readonly packs?: { readonly files: number; readonly gaps: number; /** What else a player should know of them. */ readonly note?: string };
+  /** Designs of the site that we do not build, and why. */
+  readonly unbuilt?: string;
   /** `importable` links folders of MegaMek files (.mtf, .blk); how many they hold, and how many of those have a part the app lacks. */
   readonly megamek?: { readonly files: number; readonly gaps: number; /** Those the app cannot open yet, and what they are. */ readonly shut?: readonly [files: number, what: string] };
 }
@@ -105,7 +107,7 @@ export const ARCHAEOLOGY_LEADS: readonly ArchaeologyLead[] = [
   { id: "damageinc", title: "Damage Inc.", url: "http://www.angelfire.com/ks/damageinc/", archive: "https://web.archive.org/web/2001/http://www.angelfire.com/ks/damageinc/index.html", credit: "Col. Chuck", counts: { Units: 6, Equipment: 13, Rules: 6 }, builtIn: ["Classic"], offline: true },
   { id: "marauder", title: "Marauder's BattleTech Site", url: "http://www.csc.calpoly.edu/~jmoerdyk/Btech/btech.html", archive: "https://web.archive.org/web/2001/http://www.csc.calpoly.edu/~jmoerdyk/Btech/btech.html", credit: "Marauder", counts: { Units: 22, Factions: 1 }, builtIn: ["AeroTech"], offline: true },
   { id: "gaussbear", title: "The Gauss Bear", url: "http://www.abo.fi/~jivars/gb.htm", archive: "https://web.archive.org/web/2001/http://www.abo.fi/~jivars/index.htm", credit: "the Gauss Bear", counts: { Units: 9, Equipment: 7, Rules: 5, Scenarios: 1 }, builtIn: ["Classic", "AeroTech"], offline: true },
-  { id: "ajfroggie", title: "Froggie's BattleTech Page", url: "http://www.ajfroggie.com/battletech/", credit: "Froggie, with designs and ideas of rec.games.mecha writers", counts: { Units: 35, Equipment: 7, Rules: 9 }, builtIn: ["Classic", "Alpha Strike"], packs: { files: 75, gaps: 3, note: "The designs under 40 tons were weighed to the fraction of a ton, so our half tons put most of them half a ton over. The WarShip is an .hma file: choose it in the import for fighters and ships." }, importable: [
+  { id: "ajfroggie", title: "Froggie's BattleTech Page", url: "http://www.ajfroggie.com/battletech/", credit: "Froggie, with designs and ideas of rec.games.mecha writers", counts: { Units: 35, Equipment: 7, Rules: 9 }, builtIn: ["Classic", "Alpha Strike"], packs: { files: 75, gaps: 3, note: "The designs under 40 tons were weighed to the fraction of a ton, so our half tons put most of them half a ton over. The WarShip is an .hma file: choose it in the import for fighters and ships." }, unbuilt: "The Mine-class Space Station is only on its own page, in Froggie's Aerotech 2 Depot, for it does not fit the rules of AeroTech 2 Revised: it is 6 tons over, as its page has no weight for the controls; its 225 tons of armor give 180 points where its page has 360; and it needs a crew of 61 where its page has 58.", importable: [
     ["All 68 of Froggie's own (.zip)", "http://www.ajfroggie.com/battletech/hmpro/froggies-mechs.zip"],
     ["Thor ST TH7-O by RoosterST, its base and five layouts (files at the end of the page)", "http://www.ajfroggie.com/battletech/rgm/th7-o.htm"],
     ["Potemkin-FC WarShip (.hma, linked on its page)", "http://www.ajfroggie.com/battletech/at2/warships/potemkin-fc.htm"],

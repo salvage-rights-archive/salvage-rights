@@ -196,6 +196,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
               </li>
             ))}
           </ul>
+          {lead.unbuilt === undefined ? null : <p>{lead.unbuilt}</p>}
         </section>
       )}
       <section aria-labelledby="ft-lead-works">

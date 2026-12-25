@@ -145,6 +145,35 @@ describe("the ships of the DropShipCommand Tech Readout", () => {
   });
 });
 
+describe("Froggie's Intruder-BA", () => {
+  it("has the thrust, the heat sinks, the armor, the doors and the weight its page prints, breaks no rule and makes a card", async () => {
+    const record = await fanAeroOf("froggie-intruder-ba", noDigest);
+    if (record === undefined) throw new Error("no Intruder-BA");
+    const heat = craftHeat(record);
+    const armor = Object.values(record.armor.points).reduce((sum, one) => sum + one, 0);
+    const doors = record.bays?.reduce((sum, bay) => sum + (bay.doors ?? 0), 0);
+    expect([craftMaxThrust(record), heat?.total, heat?.capacity, armor, craftArmor(record)?.over, doors, craftTally(record, catalog).remaining]).toEqual([6, 125, 250, 1540, 0, 6, 0]);
+    expect([aeroBattleValue(record, catalog)?.total, checkAero(record, catalog).filter((f) => f.level !== "note").map((f) => f.message)]).toEqual([8954, []]);
+    expect(record.official).toBeUndefined();
+    for (const text of ["Designed by Froggie", "intruder-ba.htm", "with every ton its page prints", "Battle Value of 9,079"]) expect(record.notes.notes).toContain(text);
+    const { findings, unit } = convertAero({ ...record, editionId: DEFAULT_AERO_EDITION }, catalog);
+    expect(findings.filter((f) => CARD_FAULTS.includes(f.code)).map((f) => f.message)).toEqual([]);
+    expect(unit.card.pv).toBeGreaterThan(0);
+  });
+
+  it("copies to every edition with DropShips and breaks no rule there", async () => {
+    const ship = await fanAeroOf("froggie-intruder-ba", noDigest);
+    if (ship === undefined) throw new Error("no Intruder-BA");
+    const targets = aeroCopyTargets(ship.editionId, ship.unitType).map((one) => one.id);
+    expect(targets).toContain(DEFAULT_AERO_EDITION);
+    const copies = targets.map((id) => copyAeroToEdition(ship, id, catalog).record);
+    expect(copies.map((copy) => [copy.editionId, errorsOf(copy)])).toEqual(targets.map((id) => [id, []]));
+    // Sixteen bays for squads of four weigh 32 tons less than sixteen for five.
+    const current = copies.find((copy) => copy.editionId === DEFAULT_AERO_EDITION);
+    expect(current === undefined ? undefined : craftTally(current, catalog).remaining).toBe(32);
+  });
+});
+
 describe("the small craft of sites still online", () => {
   it("have the thrust, the heat sinks, the armor and the weapons their page prints, break no rule and make a card", async () => {
     // [Max Thrust, heat sinks, what they lose, armor points left over, weapons in tons, tons left over]

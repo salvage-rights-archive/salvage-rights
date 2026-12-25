@@ -13,6 +13,23 @@ const craft = (): AeroRecord => ({
   mounts: [mount("a", "NO"), mount("b", "LW"), mount("c", "RW", true), mount("d", "FU")],
 });
 
+describe("a battle armor bay under another edition", () => {
+  const carrier = (techBase: "inner-sphere" | "clan"): AeroRecord => ({
+    ...newAeroRecord({ chassis: "Testball", unitType: "dropship", shape: "spheroid", tons: 3000, safeThrust: 4 }, "aerotech2"),
+    techBase,
+    bays: [{ kind: "battle-armor", capacity: 3, doors: 1 }],
+  });
+  it("becomes the target's own for the unit's people, and goes back", () => {
+    for (const [techBase, kind] of [["inner-sphere", "battle-armor-is"], ["clan", "battle-armor-clan"]] as const) {
+      const { record, lacks } = copyAeroToEdition(carrier(techBase), "tw-tm-so", catalog);
+      expect(record.bays).toEqual([{ kind, capacity: 3, doors: 1 }]);
+      expect(lacks.map((one) => one.what)).toContain("The battle armor bay as it was");
+      expect(copyAeroToEdition(record, "aerotech2-revised", catalog).record.bays).toEqual([{ kind: "battle-armor", capacity: 3, doors: 1 }]);
+    }
+    expect(copyAeroToEdition(carrier("clan"), "aerotech2-revised", catalog).lacks).toEqual([]);
+  });
+});
+
 describe("a craft's sides under another edition", () => {
   it("move from wings to sides and back", () => {
     const { record } = copyAeroToEdition(craft(), "tw-tm-so", catalog);

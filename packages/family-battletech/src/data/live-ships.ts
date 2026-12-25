@@ -55,6 +55,13 @@ const naga = (model: string, own: Pick<LiveShip, "id" | "printedBv" | "bv" | "re
     printedBv, bv, ...(remark === undefined ? {} : { remark }),
   };
 };
+const LRM = [["lrm-20-is", 1], ["artemis-iv-is", 1], ["ammo-lrm-20-is", 1, 5]] as const;
+const lbx = (count: number, tons: number) => [["lb-10-x-ac-is", count], ["ammo-lb-10-x-is", 1, tons]] as const;
+const ER_PPC = ["er-ppc-is", 1] as const;
+/** Four in each arc, its point defense. */
+const POINT = ["small-laser-is", 4] as const;
+const PULSE = "medium-pulse-laser-is";
+const HEAVY_PULSE = "large-pulse-laser-is";
 const DOORS = "Its page gives its fighters and small craft one bay with eight doors; here the small craft have one of the eight.";
 
 export const LIVE_SHIPS: readonly LiveShip[] = [
@@ -74,6 +81,20 @@ export const LIVE_SHIPS: readonly LiveShip[] = [
   naga("Dystopia", { id: "btbooks-naga-dystopia", sinks: 215, cargo: 116252, missiles: ["FL FR", ["white-shark-is", 1], ["ammo-white-shark-is", 1, 400]], ppc: ["light-n-ppc-is", 2], printedBv: 30605, bv: 31352, remark: DOORS }),
   naga("Dystopia 2.0", { id: "btbooks-naga-dystopia-2", sinks: 2195, cargo: 89732, missiles: ["FL FR", ...barracudas(1)], ppc: ["heavy-n-ppc-is", 3], printedBv: 55303, bv: 56182, remark: DOORS }),
   ...TRO42_SHIPS,
+  {
+    id: "froggie-intruder-ba", from: { site: { id: FROGGIE_ID, maker: FROGGIE }, page: "http://www.ajfroggie.com/battletech/at2/dropships/intruder-ba.htm", by: "Froggie" },
+    chassis: "Intruder-BA", model: "Assault Ship", unitType: "dropship", shape: "spheroid", year: 3059, tons: 3200, safe: 4, si: 25, fuelTons: 500, armor: { type: "standard", tons: 90, points: { NO: 460, LS: 380, RS: 380, AF: 320 } },
+    heatSinks: { type: "double", count: 50 }, crew: 30, systems: {}, quarters: { crew: 25, officers: 5 },
+    bays: [{ kind: "fighter", capacity: 2, doors: 2 }, { kind: "battle-armor", capacity: 16, doors: 2 }, { kind: "infantry-foot", capacity: 1, doors: 1 }, { kind: "cargo", capacity: 401, doors: 1 }],
+    arms: [
+      ["NO", ...LRM, ...lbx(1, 3), ER_PPC, [HEAVY_PULSE, 1], [PULSE, 2], POINT, ["escape-pod-aerospace-is", 10], ["lifeboat-aerospace-is", 10]],
+      ["FL FR", ...LRM, ["gauss-rifle-is", 1], ["ammo-gauss-rifle-is", 1, 4], ER_PPC, [PULSE, 2], POINT],
+      ["AL AR", ER_PPC, ...lbx(2, 6), ["streak-srm-6-is", 1], ["ammo-streak-srm-6-is", 1, 2], [PULSE, 4], POINT],
+      ["AF", ...LRM, ...lbx(1, 3), [HEAVY_PULSE, 2], [PULSE, 4], POINT],
+    ],
+    printedBv: 9079, bv: 8954,
+    remark: "Its cargo bay holds 128 tons of spare parts, 121 of food and 151 of other cargo, and one ton more: its page gives a platoon of marines 6 tons, where the book's bay for a foot platoon is 5. The crew of 30 is the ship's own; its page adds 4 for the fighters, 96 for the battle armor and 28 marines.",
+  },
 ];
 
 /** Where a ship is from. */

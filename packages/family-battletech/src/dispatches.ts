@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "A DropShip full of battle armor",
+    text: "Froggie's Intruder-BA is under Fan units: 3,200 tons, with sixteen squads of battle armor, two fighters and a platoon of marines to guard the ship. It is an AeroTech 2 design, and it weighs here to the ton what its page says. It has a record sheet, an Alpha Strike card and a link to its page. When we copied it to today's rules, its battle armor bays had no weight there. That is fixed for every DropShip: the copy now takes TechManual's own bay for a squad or a Clan Point.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "The UrbanMech that walks on four legs and flies",
     text: "PaleRider's UberUrbie Brigade put a Land-Air 'Mech on four legs, and no book has rules for one. Now there are some, under Fan rules: we worked them out from the Brigade's two designs and Dave Wainio's stories about them, and say which parts are ours. It stalls when it tries to climb as an AirMech, so it needs an airfield or a big drop to become a fighter. The body is in the 'Mech editor of every edition at Fan-made, with a record sheet of its own. Both UberUrbies are under Fan units at Unlimited, with the 10-ton Urbie Lite and two OmniMechs, the UrbanMech II and the UrbanMech IIC, in five layouts each. From the same site come Gary G.'s Osiris, a guess at MechWarrior 4's that fits the rules, and links to the stories and to BattleTech Industries, a list of who builds what.",
   },

@@ -1,7 +1,7 @@
 // "Copy to another edition" for an AeroTech unit, as the fighter editor offers it: the fighter is carried to the target edition's rules with its parts kept, and the copy says what
 // the target does not have, so the rules check names it afterwards. Nothing is dropped silently: an engine, armor or heat sink type the target does not list stays on the copy (and its
 // check says so); what cannot stay (the Omni structure, the year or level a book does not use) is said here. A copy is never a new design: the OFFICIAL mark does not follow it.
-import { AERO_EDITIONS, DEFAULT_AERO_EDITION, aeroTechBases, FIGHTER_FIGURES, SMALL_AEROSPACE_COCKPIT, aeroEditionName, aeroTypesFor, fighterArmorTypes, figureOf, kindFigureOf } from "../data/aero";
+import { AERO_EDITIONS, CRAFT_BAYS, DEFAULT_AERO_EDITION, aeroTechBases, FIGHTER_FIGURES, SMALL_AEROSPACE_COCKPIT, aeroEditionName, aeroTypesFor, fighterArmorTypes, figureOf, kindFigureOf } from "../data/aero";
 import { AERO_WEAPON_EDITIONS, aeroWeaponOffered } from "../data/aero-weapons";
 import { aeroLocationName, capitalArmor, capitalKind, craftArmor, fighterArmor, fighterHeat, fighterKind, locationsOf } from "./aero";
 import type { AeroMount, AeroRecord } from "./aero";
@@ -105,6 +105,17 @@ function fitArmorRounding(record: AeroRecord, copy: AeroRecord): Lack | undefine
   return { what: "One armor point", why: `${aeroEditionName(copy.editionId)} rounds the points of ${String(copy.armor.tons)} tons of armor to one less; the copy has it off the ${aeroLocationName(place)}.` };
 }
 
+/** The AeroTech 2 books have one battle armor bay, for five troopers (Revised p. 65); TechManual p. 239 has one for a squad of four and one for a Clan Point of five. A copy takes the target's own
+ * bay for the unit's people, as many as it had; the bay for six has no like in the older books and stays, for the rules check to name. */
+function fitBattleArmorBays(copy: AeroRecord): Lack | undefined {
+  const offered = (kind: string): boolean => figureOf(CRAFT_BAYS.find((row) => row.kind === kind)?.figures ?? [], copy.editionId) !== undefined;
+  const kind = ["battle-armor", copy.techBase === "clan" ? "battle-armor-clan" : "battle-armor-is"].find(offered);
+  const moved = (copy.bays ?? []).filter((bay) => ["battle-armor", "battle-armor-is", "battle-armor-clan"].includes(bay.kind) && !offered(bay.kind));
+  if (kind === undefined || moved.length === 0) return undefined;
+  for (const bay of moved) bay.kind = kind;
+  return { what: "The battle armor bay as it was", why: `${aeroEditionName(copy.editionId)} has its own; the copy has as many of those.` };
+}
+
 /** The copy of a saved unit under another edition (the plain unit, or the configuration an editor shows): a new id and name, the OFFICIAL mark and the Omni link off, the rules level where the target has one. */
 export function copyAeroToEdition(record: AeroRecord, target: string, catalog: Catalog): AeroCopy {
   const lacks = aeroLacks(record, target, catalog);
@@ -125,6 +136,8 @@ export function copyAeroToEdition(record: AeroRecord, target: string, catalog: C
   } else if (record.bs === undefined) Object.assign(copy, sidesUnder(copy, target));
   const rounded = copy.bs === undefined && record.bs === undefined ? fitArmorRounding(record, copy) : undefined;
   if (rounded !== undefined) lacks.push(rounded);
+  const bays = copy.bs === undefined ? fitBattleArmorBays(copy) : undefined;
+  if (bays !== undefined) lacks.push(bays);
   unclaim(copy);
   // Rules levels belong to the current edition only (AeroRecord.rulesLevel): the other editions have none.
   if (target === DEFAULT_AERO_EDITION) copy.rulesLevel = copy.rulesLevel ?? aeroTypesFor(target).find((row) => row.type === copy.unitType)?.level ?? "standard";

@@ -726,6 +726,8 @@ for (const [name, path] of [
   ["gato", `${DEV}/battletech/aerotech/sheet?id=btbooks-gato`],
   ["kc-25", `${DEV}/battletech/aerotech/sheet?id=froggie-kc-25`],
   ["kc-25-card", `${DEV}/battletech/alpha-strike/unit?id=froggie-kc-25`],
+  ["intruder-ba", `${DEV}/battletech/aerotech/sheet?id=froggie-intruder-ba`],
+  ["intruder-ba-card", `${DEV}/battletech/alpha-strike/unit?id=froggie-intruder-ba`],
   ["dystopia-card", `${DEV}/battletech/alpha-strike/unit?id=btbooks-naga-dystopia-2`],
   ["lionheart", `${DEV}/battletech/classic/vehicle-sheet?id=btbooks-lionheart-f`],
   ["void-walker", `${DEV}/battletech/classic/battlearmor-sheet?id=btbooks-vwl-01`],
