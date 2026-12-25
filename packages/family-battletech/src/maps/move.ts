@@ -108,6 +108,8 @@ export function stuckProblem(unit: Movable): string | null {
   if (unit.shutdown === true) return `${name} is shut down and cannot move (p. 160).`;
   if (unit.unconscious === true) return `The warrior of ${name} is unconscious, so it cannot move (p. 41).`;
   if (unit.vehicle?.immobile === true) return `${name} is immobile (pp. 193-194).`;
+  if (unit.planted === true) return `${name} has fired weapons it cannot move with in the same turn (p. 213; TO:AUE p. 123).`;
+  if (unit.arms === "spent") return `${name} has used its arms, and does nothing more this turn.`;
   return null;
 }
 
@@ -320,7 +322,7 @@ const DEFAULT_SINKS = 10;
  */
 export function heatAfter(unit: BoardUnit): number {
   const built = unit.shutdown === true ? 0 : (unit.heatBuilt ?? 0) + moveHeat(unit) + engineHeat(engineHits(unit));
-  const sinks = Math.max(0, (unit.sinks ?? DEFAULT_SINKS) - sinksLost(unit));
+  const sinks = Math.max(0, (unit.sinks ?? DEFAULT_SINKS) - sinksLost(unit) - (unit.foam ?? 0));
   return Math.max(0, (unit.heat ?? 0) + built - sinks);
 }
 
@@ -360,6 +362,9 @@ export function endOfTurn(units: readonly BoardUnit[], ending: 0 | 1): BoardUnit
     }
     const fresh: BoardUnit = { ...unit, spent: 0, jumped: false, fired: false };
     delete fresh.hexes;
+    delete fresh.arms;
+    delete fresh.dispersed;
+    delete fresh.planted;
     return fresh;
   });
 }

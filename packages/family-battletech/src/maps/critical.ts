@@ -25,6 +25,7 @@ import { rollValue } from "@salvage-rights/shared";
 import { determiningCriticals } from "../data/tw-damage-tables";
 import type { Catalog, EquipmentRow } from "../rules/catalog";
 import { layout, type MechRecord } from "../rules/mech";
+import type { LimbHazard } from "./options/clubbing";
 import type { BoardUnit, LocationState } from "./units";
 
 /** What fills one critical slot, as far as the board's rules go. "none" is empty or cannot take a critical hit. */
@@ -325,6 +326,52 @@ function blowOff(unit: BoardUnit, code: string): BoardUnit {
   return { ...unit, locations };
 }
 
+/** What a slot leaves in a blown-off limb that may still go off (Stardate Vol. 3 No. 2, p. 83). */
+function hazardOf(slot: CritSlot): LimbHazard | null {
+  if (slot.hit === true) return null;
+  if (slot.kind === "weapon") return /flamer/i.test(slot.label) ? "flamer" : /\bppc\b|particle/i.test(slot.label) ? "ppc" : null;
+  if (slot.kind !== "ammo") return null;
+  if (/srm|lrm|missile|streak/i.test(slot.label)) return "missiles";
+  return /machine gun|\bmg\b|\bac\b|ac\/|autocannon/i.test(slot.label) ? "rounds" : null;
+}
+
+/** The unit with a blown-off arm or leg left lying in its hex (p. 146). */
+export function dropLimb(unit: BoardUnit, code: string): BoardUnit {
+  const seen = new Set<string>();
+  const hazards = (unit.slots?.[code] ?? []).flatMap((slot, index) => {
+    const hazard = hazardOf(slot);
+    const item = slot.mount ?? String(index);
+    if (hazard === null || seen.has(item)) return [];
+    seen.add(item);
+    return [hazard];
+  });
+  return { ...unit, limbs: [...(unit.limbs ?? []), { code, of: unit.name, column: unit.column, row: unit.row, hazards }] };
+}
+
+/** One slot struck without a roll, and what it sets off. */
+export function strikeSlot(unit: BoardUnit, code: string, index: number): { unit: BoardUnit; phrase: string; effects: CritEffect[] } {
+  const slot = unit.slots?.[code]?.[index];
+  if (slot === undefined) return { unit, phrase: "nothing there to hit", effects: [] };
+  const struck = markHit(unit, code, index);
+  return { unit: struck, ...slotEffect(struck, code, slot) };
+}
+
+/** One open slot of these kinds in a location, by an even roll, or null when none is left. */
+export function randomSlot(unit: BoardUnit, code: string, kinds: ReadonlySet<SlotKind>, seed: number): { index: number; seed: number } | null {
+  const open = (unit.slots?.[code] ?? []).flatMap((slot, index) => (kinds.has(slot.kind) && slot.hit !== true ? [index] : []));
+  if (open.length === 0) return null;
+  const pick = rollValue(seed, open.length);
+  return { index: open[pick.value] ?? 0, seed: pick.seed };
+}
+
+/** A critical hit that needs no roll on the Determining Critical Hits Table, or null when the location has no slot left to take it. */
+export function sureCritical(unit: BoardUnit, code: string, seed: number): { unit: BoardUnit; phrase: string; effects: CritEffect[]; seed: number } | null {
+  const list = unit.slots?.[code] ?? [];
+  if (!list.some(hittable)) return null;
+  const pick = pickSlot(list, seed);
+  return { ...strikeSlot(unit, code, pick.index), seed: pick.seed };
+}
+
 /**
  * One chance for a critical hit on a location (p. 124): the roll on the Determining Critical Hits Table, then each
  * critical hit's slot and effect. In a destroyed location only an explosive slot can be struck (p. 124): our reading is
@@ -353,7 +400,7 @@ export function criticalChance(unit: BoardUnit, start: string, seed: number): Cr
     }
     const leg = LEG_SET.has(start);
     return {
-      unit: blowOff(unit, start),
+      unit: blowOff(dropLimb(unit, start), start),
       seed: next,
       lines: [`critical roll 12: the ${name} is blown off (p. ${leg ? "127" : "125"})`],
       effects: [{ type: "blownOff", code: start }, ...(leg ? [{ type: "fall" as const, label: `the ${name} blown off`, pilotModifier: 0 }] : [])],

@@ -43,7 +43,7 @@ beforeAll(async () => {
   mech = placed(choicesOf(first.id, build(first.id, catalog))[0]);
   const rommel = { id: "v", name: { chassis: "Rommel", model: "Tank" }, tons: 65, motive: "tracked", cruise: 4, engine: { type: "fusion" }, armor: { points: { f: 30, l: 20, r: 20, b: 16 } }, mounts: [{ id: "a", equipmentId: "medium-laser-is", name: "Medium Laser", location: "f" }] };
   tank = placed(vehicleChoices([{ id: "v", record: rommel } as never], catalog)[0]);
-  const platoon = { id: "i", name: { chassis: "Foot", model: "Platoon" }, motive: "foot", primary: "auto-rifle-is", secondary: { weapon: null, perSquad: 0 }, squads: 4, perSquad: 7, specializations: [], armor: null, beast: null, xct: null, fieldGun: { weapon: null }, fieldArtillery: null, paramedics: 0, tagTroops: 0 };
+  const platoon = { id: "i", name: { chassis: "Foot", model: "Platoon" }, motive: "foot", primary: "inf-auto-rifle-is", secondary: { weapon: null, perSquad: 0 }, squads: 4, perSquad: 7, specializations: [], armor: null, beast: null, xct: null, fieldGun: { weapon: null }, fieldArtillery: null, paramedics: 0, tagTroops: 0 };
   foot = placed(infantryChoices([{ id: "i", record: platoon } as never], catalog)[0]);
 });
 
@@ -58,6 +58,7 @@ describe("a unit as the page builds it", () => {
     expect(tank.locations).toBeDefined();
     expect(checkUnit(tank, weapons)).toBeNull();
     expect(foot.troopers).toBeDefined();
+    expect(foot.weapons).toHaveLength(1);
     expect(checkUnit(foot, weapons)).toBeNull();
   });
 

@@ -13,7 +13,8 @@ import { vehicleLocations } from "../../maps/vehicles";
 import { armourFor, bodyOf, weightOf, type BoardUnit, type Facing, type MechBody, type UnitRole } from "../../maps/units";
 import { readWeapons, type BoardWeapon, type WeaponMount } from "../../maps/weapons";
 import type { Catalog } from "../../rules/catalog";
-import { platoonOf } from "../../rules/infantry/platoon";
+import { platoonOf, type Platoon } from "../../rules/infantry/platoon";
+import { troopWeapon } from "../../maps/platoon-fire";
 import { arcLocation, splitOf, structurePoints, type MechRecord } from "../../rules/mech";
 import { resolveConfiguration } from "../../rules/omni";
 import { hasPowerPacks, packRecords } from "../../rules/power-packs";
@@ -272,26 +273,47 @@ export function withModes(choices: readonly UnitChoice[]): UnitChoice[] {
   });
 }
 
+/** A platoon's weapons on the board: its own, as one attack (Total Warfare p. 214), and its field gun with the crew it needs (TO:AUE p. 123). */
+function platoonWeapons(platoon: Platoon, catalog: Catalog): BoardWeapon[] {
+  const { primary, secondary, secondaryTroopers, primaryTroopers, ruling, rangeMods } = platoon;
+  const names = [primaryTroopers > 0 ? primary?.name : undefined, secondaryTroopers > 0 ? secondary?.name : undefined].filter((name) => name !== undefined);
+  const own =
+    names.length === 0 || platoon.totalDamage <= 0
+      ? []
+      : [
+          troopWeapon(names.join(" and "), platoon.totalDamage, {
+            mods: [...rangeMods],
+            ...(platoon.heavyBurst ? { burst: true as const } : {}),
+            ...((ruling?.infantry?.flags ?? "").includes("N") ? { soft: true as const } : {}),
+            ...(platoon.moveOrShoot ? { still: true as const } : {}),
+          }),
+        ];
+  const gun = platoon.fieldGun !== undefined && platoon.fieldGuns > 0 ? readWeapons([{ equipmentId: platoon.fieldGun.id }], (id) => catalog.byId(id)) : [];
+  return [...own, ...gun.map((weapon) => ({ ...weapon, crew: platoon.gunCrew }))];
+}
+
 /**
  * The player's saved infantry platoons, and a platoon that carries artillery. A platoon carries its troopers (p. 212), its
- * armor kit's damage divisor (TO:AUE p. 129) and whether it is mechanized (p. 216).
+ * armor kit's damage divisor (TO:AUE p. 129), whether it is mechanized (p. 216), its weapons and its record's movement.
  */
 export function infantryChoices(entries: readonly InfantryEntry[], catalog: Catalog | null): UnitChoice[] {
   const choices: UnitChoice[] = [];
   for (const entry of entries) {
     const record = entry.record;
     if (record === undefined) continue;
+    const platoon = catalog === null ? undefined : tryRead(() => platoonOf(record, catalog));
+    const weapons = platoon === undefined || catalog === null ? [] : platoonWeapons(platoon, catalog);
     choices.push({
       key: `infantry:${entry.id}`,
       name: `${record.name.chassis} ${record.name.model}`.trim(),
       tons: 0,
       role: isArtillery(record.primary) ? "artillery" : "infantry",
-      move: platoonMove(record.motive),
+      move: platoon?.mp ?? platoonMove(record.motive),
+      ...(weapons.length === 0 ? {} : { weapons }),
       ...(() => {
-        const platoon = catalog === null ? undefined : tryRead(() => platoonOf(record, catalog));
         const troopers = platoon?.troopers ?? record.squads * record.perSquad;
         if (!Number.isFinite(troopers) || troopers <= 0) return {};
-        return { extra: { troopers: { left: troopers, full: troopers, divisor: platoon?.divisor ?? 1, mechanized: platoon?.motive?.mechanized === true } } };
+        return { extra: { troopers: { left: troopers, full: troopers, divisor: platoon?.divisor ?? 1, mechanized: platoon?.motive?.mechanized === true, ...(platoon === undefined ? {} : { hit: platoon.perTrooper }) } } };
       })(),
     });
   }

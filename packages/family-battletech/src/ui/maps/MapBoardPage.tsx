@@ -42,6 +42,7 @@ import { availabilityIn } from "../../scenarios/editions";
 import { catalogFigures, loadScenario, scenarioMapOf, type HeldUnit, type LoadedScenario } from "../../scenarios/loader";
 import ScenarioCard from "./ScenarioCard";
 import BoardSetup from "./BoardSetup";
+import OptionalOrders, { optionWords, type Aim } from "./OptionalOrders";
 import { armourWords, describe, weaponsLine } from "./unitWords";
 import { infantryChoices, mechChoices, withModes, unitFromChoice, vehicleChoices, type UnitChoice } from "./unitChoices";
 
@@ -106,7 +107,7 @@ const pilotWords = (unit: BoardUnit): string => {
 /** An order as the old shared table's action names it. */
 function sentAs(order: BoardOrder): { id: string; target?: string; value?: number } {
   const hex = (at: HexCoord): string => `${String(at.column)},${String(at.row)}`;
-  if (order.kind === "move" || order.kind === "fire") return { id: order.kind, target: `${hex(order.from)}>${hex(order.to)}` };
+  if ("from" in order) return { id: order.kind, target: `${hex(order.from)}>${hex(order.to)}` };
   if (!("at" in order)) return { id: order.kind };
   const value = order.kind === "turn" ? order.sides : order.kind === "twist" || order.kind === "turret" ? order.value : undefined;
   return { id: order.kind, target: hex(order.at), ...(value === undefined ? {} : { value }) };
@@ -185,6 +186,8 @@ export default function MapBoardPage() {
   const [moveProblem, setMoveProblem] = useState<string | null>(null);
   /** The unit picked to fire, and the sentence about the last shot. */
   const [firing, setFiring] = useState<HexCoord | null>(null);
+  /** The optional attack the picked unit makes in place of a shot (OptionalOrders.tsx). */
+  const [aim, setAim] = useState<Aim | null>(null);
   const [fireNote, setFireNote] = useState<string | null>(null);
   /** Whose turn it is, and the seed the dice come from. */
   const [turnState, setTurnState] = useState<BoardTurn>(() => startTurn());
@@ -250,7 +253,7 @@ export default function MapBoardPage() {
   const unit = choices.find((choice) => choice.key === chosen);
   const mover = moving === null ? undefined : unitAt(units, moving.column, moving.row);
   const shooter = firing === null ? undefined : unitAt(units, firing.column, firing.row);
-  const targets = shooter === undefined ? [] : shotsOpen(map, units, shooter, rules);
+  const targets = shooter === undefined ? [] : aim === null ? shotsOpen(map, units, shooter, rules) : aim.open(units);
   const sideName = (which: number): string => map.deploy[which]?.name ?? `Side ${String(which + 1)}`;
   /** The side this seat moves, on a shared table. Null when the board is only on this device. */
   const ownSide: 0 | 1 | null = room === null ? null : room.seat === 1 ? 1 : 0;
@@ -798,10 +801,12 @@ export default function MapBoardPage() {
             return;
           }
           setFiring({ column: held.column, row: held.row });
+          setAim(null);
           setFireNote(null);
           return;
         }
-        order({ kind: "fire", from: firing, to: { column: place.column, row: place.row } }, ownSide ?? gunner.side, (shot) => {
+        const to = { column: place.column, row: place.row };
+        order(aim === null ? { kind: "fire", from: firing, to } : aim.order(firing, to), ownSide ?? gunner.side, (shot) => {
           if ("error" in shot) {
             setFireNote(shot.error);
             return;
@@ -946,7 +951,7 @@ export default function MapBoardPage() {
     boardProblem ??
     boardNotice ??
     (shooter !== undefined
-      ? `${shooter.name} fires. Pick an outlined enemy unit, or the unit's own hex to hold fire.`
+      ? `${shooter.name} ${aim === null ? "fires" : aim.label}. Pick an outlined enemy unit, or the unit's own hex to hold fire.`
       : mover !== undefined
         ? `${mover.name} has ${String(remaining(mover, rules))} movement points left (${movementWords(mover, rules)}). Pick an outlined hex to ${jumping || mover.jumped === true ? "jump" : "move"} there, or the unit's own hex to let it go.`
         : unit === undefined
@@ -1219,6 +1224,30 @@ export default function MapBoardPage() {
                   <span className="bt-hint">{`${held.fired === true ? "Has fired this turn. " : ""}${weaponsLine(held)}`}</span>{" "}
                   {held.pilot !== undefined && <span className="bt-hint">{pilotWords(held)}</span>}{" "}
                   {held.note !== undefined && <span className="bt-hint">{`Scenario start: ${held.note}`}</span>}{" "}
+                  {optionWords(held) !== "" && <span className="bt-hint">{optionWords(held)}</span>}{" "}
+                  <OptionalOrders
+                    held={held}
+                    units={units}
+                    map={map}
+                    rules={rules}
+                    turn={turnState.turn}
+                    mine={mine}
+                    ownSide={ownSide}
+                    onOrder={(ordered, side) => {
+                      order(ordered, ownSide ?? side, (result) => {
+                        setMoveProblem("error" in result ? result.error : null);
+                        if (!("error" in result)) setBoardNotice(result.lines.join(" "));
+                      });
+                    }}
+                    onAim={(next) => {
+                      setFiring({ column: held.column, row: held.row });
+                      setAim(next);
+                      setChosen("");
+                      setMoving(null);
+                      setMoveProblem(null);
+                      setFireNote(null);
+                    }}
+                  />
                   {!mine && <span className="bt-hint">{`The other side's unit: your seat moves ${sideName(ownSide ?? 0)}.`}</span>}
                   {mine && (
                   <>
@@ -1240,6 +1269,7 @@ export default function MapBoardPage() {
                     aria-label={`Fire ${held.name}`}
                     onClick={() => {
                       setFiring({ column: held.column, row: held.row });
+                      setAim(null);
                       setChosen("");
                       setMoving(null);
                       setMoveProblem(null);

@@ -7,6 +7,18 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-25",
+    kind: "patched",
+    title: "Infantry platoons shoot on the map board",
+    text: "A platoon came to the map board without its weapons, so it could never fire. It now brings them from its record sheet, with the range modifiers and damage of Total Warfare, and its field guns too. It also moves as many hexes as its record sheet says. Machine guns and flamers no longer take twice as many mechanized troopers as they should. Take a platoon off a board you saved earlier and place it again to give it its weapons.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "added",
+    title: "Two old rules for the map board: clubs, and infantry that climbs",
+    text: "Stardate magazine printed both in 1987, and the map board now plays them under Optional rules. Clubbing: a 'Mech with two good hands picks up a blown-off arm or leg and swings it, and the club may break, lock a shoulder or blow up in its hands. Infantry against 'Mechs: a platoon next to a 'Mech goes for its heat sinks or leg actuators, or climbs it and attacks the 'Mech or its warrior until it is shaken off. Each rule is off until you switch it on, and so is every part of it that you do not want.",
+  },
+  {
+    date: "2026-12-25",
     kind: "added",
     title: "A 'Mech that flies in space",
     text: "Most Land-Air 'Mechs were never made for space. ketsuen ryu wrote rules on the old Solaris7 site for one that is: the Space Land-Air 'Mech. It has two forms, 'Mech and fighter. It jumps without jump jets, and it takes any engine and armor. You can now build one in the 'Mech editor at Fan-made, in any edition, and its record sheet has a page for both forms. The author's two designs are under Fan units: the Valkyrie II, and the Lightning, whose page gave only its weight, speed, fuel and weapons. We worked out the rest of the Lightning, and its page says so.",

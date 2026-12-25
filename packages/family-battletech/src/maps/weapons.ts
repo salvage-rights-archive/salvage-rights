@@ -47,6 +47,22 @@ export interface BoardWeapon {
   lost?: number;
   /** True while a vehicle's weapon is jammed (Weapon Malfunction, p. 195). */
   jammed?: boolean;
+  /** Set on the one attack a conventional platoon makes with its own weapons (maps/platoon-fire.ts). */
+  troops?: TroopFire;
+  /** The troopers a platoon's field gun needs to fire (TO:AUE p. 123). */
+  crew?: number;
+}
+
+/** How a platoon's own weapons attack (Total Warfare p. 215). */
+export interface TroopFire {
+  /** The to-hit modifier at 0, 1, 2 and more hexes, to the end of its range. */
+  mods: number[];
+  /** True for a Heavy Burst weapon: 1D6 more against conventional infantry. */
+  burst?: true;
+  /** True for a Non-Penetrating weapon: it affects only conventional infantry. */
+  soft?: true;
+  /** True for a platoon that moves or shoots, not both. */
+  still?: true;
 }
 
 /** The band a shot at this distance falls in, or null when the weapon cannot reach it. */

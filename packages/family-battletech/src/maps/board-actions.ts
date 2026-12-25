@@ -8,6 +8,8 @@ import { scenarioById } from "../scenarios/library";
 import type { ClassicBoard } from "../table/games/classic";
 import { weaponTable } from "../table/weapon-table";
 import { checkUnit } from "./board-check";
+import { clubOrder, type ClubOrder } from "./clubbing";
+import { afterOrder, infantryOrder, type InfantryOrder } from "./infantry-attacks";
 import { boardMap, withLog } from "./board-state";
 import { gyroState, legState, legsOf } from "./critical";
 import { endPhase } from "./endphase";
@@ -42,15 +44,17 @@ export type BoardOrder =
   | { kind: "raise"; at: Hex; up: boolean }
   | { kind: "stand"; at: Hex }
   | { kind: "mode"; at: Hex; to: string }
-  | { kind: "fire"; from: Hex; to: Hex };
+  | { kind: "fire"; from: Hex; to: Hex }
+  | ClubOrder
+  | InfantryOrder;
 
 export type BoardResult = { board: ClassicBoard; lines: string[] } | { error: string };
 
-type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "raise" | "stand" | "mode" | "fire" }>;
+type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "raise" | "stand" | "mode" | "fire" }> | ClubOrder | InfantryOrder;
 type SetupOrder = Exclude<BoardOrder, PlayOrder>;
 
 /** What a play order reads and changes. */
-interface Play {
+export interface Play {
   map: MapFile;
   units: BoardUnit[];
   turn: BoardTurn;
@@ -59,7 +63,7 @@ interface Play {
 }
 
 /** What a play order leaves behind, or why it was refused. */
-type Played = { units?: BoardUnit[]; turn?: BoardTurn; lines?: string[] } | { error: string };
+export type Played = { units?: BoardUnit[]; turn?: BoardTurn; lines?: string[]; /** True when a blow was struck at the target, hit or miss. */ struckAt?: true } | { error: string };
 
 const sideNames = (map: MapFile): [string, string] => [map.deploy[0].name, map.deploy[1].name];
 
@@ -166,6 +170,15 @@ function unitOrder(play: Play, order: Exclude<PlayOrder, { kind: "initiative" | 
       const shot = shoot(units, held, target, turn.seed, map, rules);
       return { units: shot.units, turn: { ...turn, seed: shot.seed }, lines: [shot.line] };
     }
+    case "grab":
+    case "club":
+    case "thaw":
+      return clubOrder(play, order, held);
+    case "assault":
+    case "riders":
+    case "shake":
+    case "disperse":
+      return infantryOrder(play, order, held);
   }
 }
 
@@ -185,10 +198,13 @@ function playOrder(play: Play, seat: 0 | 1, order: PlayOrder): Played {
       return { units: ended.units, turn: { ...endTurn(turn), seed: ended.seed }, lines: ended.lines };
     }
     default: {
-      const where = order.kind === "move" || order.kind === "fire" ? order.from : order.at;
+      const where = "from" in order ? order.from : order.at;
       const held = unitAt(units, where.column, where.row);
       if (held === undefined) return { error: "There is no unit on that hex." };
-      if (held.side !== seat) return { error: `${held.name} belongs to ${names[held.side]}. Your seat moves ${names[seat]}.` };
+      // Infantry on a 'Mech is ordered by its own side, on the hex of the 'Mech it climbs.
+      const mover = order.kind === "riders" ? (held.riders?.unit ?? held) : held;
+      if (mover.side !== seat) return { error: `${mover.name} belongs to ${names[mover.side]}. Your seat moves ${names[seat]}.` };
+      if (order.kind === "riders") return infantryOrder(play, order, held);
       return unitOrder(play, order, held);
     }
   }
@@ -270,7 +286,8 @@ export function playBoard(board: ClassicBoard, seat: 0 | 1, order: BoardOrder, s
       if (board.phase === "setup") return { error: "The game has not started: both players must accept the forces." };
       // The dice of this order come from the seed given, never from one a device has seen on the board.
       const turn = { ...(board.turn ?? startTurn(seed)), seed };
-      const result = playOrder({ map, units: board.units, turn, rules: rulesFor(board.options, board.edition), names: sideNames(map) }, seat, order);
+      const play: Play = { map, units: board.units, turn, rules: rulesFor(board.options, board.edition), names: sideNames(map) };
+      const result = afterOrder(play, order, playOrder(play, seat, order));
       if ("error" in result) return result;
       const lines = result.lines ?? [];
       const next: ClassicBoard = {

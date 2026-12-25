@@ -222,7 +222,7 @@ const sniper = (): unknown => ({
 
 const platoon = (): unknown => ({
   id: "i1",
-  record: { id: "i1", name: { chassis: "Foot", model: "Platoon" }, motive: "foot", primary: "auto-rifle-is" },
+  record: { id: "i1", name: { chassis: "Foot", model: "Platoon" }, motive: "foot", primary: "inf-auto-rifle-is", secondary: { weapon: null, perSquad: 0 }, squads: 4, perSquad: 7, specializations: [], armor: null, beast: null, xct: null, fieldGun: { weapon: null, count: 0 }, fieldArtillery: null, paramedics: 0, tagTroops: 0 },
 });
 
 beforeEach(() => {
@@ -420,6 +420,18 @@ describe("the Classic map board page", () => {
     );
     expect(roles).toEqual(["vehicle", "vtol", "artillery", "infantry"]);
     expect(within(container).getByText(/Foot Platoon \(infantry\), Red, /)).toBeTruthy();
+  });
+
+  it("brings a platoon to the board with its weapons, and keeps them", async () => {
+    held.realCatalog = true;
+    await (await import("../../rules/catalog")).loadCatalog();
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "infantry:i1" } });
+    fireEvent.click(hexOf(container, red));
+    await waitFor(() => {
+      expect(held.boards.get(map.name)).toMatchObject([{ role: "infantry", weapons: [{ name: "Auto-Rifle", short: 1, medium: 2, long: 3 }] }]);
+    });
+    expect(within(container).queryByText(/cannot read a weapon/)).toBeNull();
   });
 
   it("refuses a hex that is not a starting hex of the chosen side, and says which hex it is", async () => {

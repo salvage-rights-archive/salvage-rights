@@ -210,6 +210,13 @@ export const NO_RULES: PlayRules = [];
 
 /** The base brackets every weapon has (Total Warfare p. 118): short none, medium +2, long +4. */
 export function baseBrackets(weapon: BoardWeapon): RangeBracket[] {
+  // A platoon's weapons have a modifier for each hex (p. 215).
+  if (weapon.troops !== undefined) {
+    return weapon.troops.mods.map((modifier, upTo) => {
+      const band = modifier <= 0 ? "short" : modifier <= 2 ? "medium" : "long";
+      return { id: band, label: band, upTo, modifier, cite: "p. 215" };
+    });
+  }
   return [
     { id: "short", label: "short", upTo: weapon.short, modifier: 0, cite: "p. 118" },
     { id: "medium", label: "medium", upTo: weapon.medium, modifier: 2, cite: "p. 118" },
@@ -220,6 +227,8 @@ export function baseBrackets(weapon: BoardWeapon): RangeBracket[] {
 /** The brackets of a weapon with the rules in force applied in order, nearest first. */
 export function bracketsFor(weapon: BoardWeapon, rules: PlayRules = NO_RULES, unit?: BoardUnit): RangeBracket[] {
   let brackets = baseBrackets(weapon);
+  // No rule lengthens the reach of a platoon's own weapons: their row is the whole of it.
+  if (weapon.troops !== undefined) return brackets;
   for (const { option, settings } of rulesForUnit(rules, unit)) brackets = option.effects.brackets?.(weapon, brackets, settings) ?? brackets;
   return brackets;
 }

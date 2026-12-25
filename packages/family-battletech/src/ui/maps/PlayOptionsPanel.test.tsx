@@ -15,7 +15,7 @@ describe("the optional rules panel", () => {
     render(<PlayOptionsPanel edition="total-warfare" selection={NO_SELECTION} onChange={vi.fn()} />);
     expect(screen.getByRole("heading", { name: "Optional rules" })).toBeTruthy();
     const boxes = screen.getAllByRole("checkbox") as HTMLInputElement[];
-    expect(boxes).toHaveLength(6);
+    expect(boxes).toHaveLength(8);
     expect(boxes.every((box) => !box.checked)).toBe(true);
     expect(screen.getAllByText(/Licensed non-canon: this edition's book came after the rule\. BattleTechnology Issue 0201, variant 0103-/)).toHaveLength(3);
     // The team house rules (atmosphere, autorotation, reverse OmniMech) are Fan-made and say they are never OFFICIAL; nothing claims to be OFFICIAL.
@@ -31,7 +31,7 @@ describe("the optional rules panel", () => {
   });
 
   it("shows only the options legal in the edition: none in a book older than the rule, and a word while the edition is read", () => {
-    const { rerender } = render(<PlayOptionsPanel edition="manual-1987" selection={NO_SELECTION} onChange={vi.fn()} />);
+    const { rerender } = render(<PlayOptionsPanel edition="battledroids" selection={NO_SELECTION} onChange={vi.fn()} />);
     expect(screen.queryAllByRole("checkbox")).toHaveLength(0);
     expect(screen.getByText("This edition has no optional rules on the board yet.")).toBeTruthy();
     rerender(<PlayOptionsPanel edition={null} selection={NO_SELECTION} onChange={vi.fn()} />);

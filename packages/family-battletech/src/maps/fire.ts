@@ -38,7 +38,8 @@ import { narrowHullOf } from "../data/narrow-hull";
 import { arcLabel, attackDirection, vehicleAttackDirection, weaponCovers } from "./arcs";
 import { armModifier, hitsOn, locationGone, mountLost } from "./critical";
 import { armourLeft, groupings, isOut, strike } from "./damage";
-import { hitPlatoon } from "./infantry";
+import { hitByPlatoon, hitPlatoon } from "./infantry";
+import { affects, plantsPlatoon, platoonVolley, platoonWeaponProblem } from "./platoon-fire";
 import { levelOf, moveMode, waterMotive } from "./move";
 import { pilotGunnery } from "./pilot";
 import { TURRET_CITE, inTurret, turretSights, type TurretSight } from "./extendable-turret";
@@ -240,9 +241,18 @@ export function sightFor(map: MapFile, shooter: BoardUnit, target: BoardUnit, ru
   return { seen: plain, turret: null };
 }
 
-/** Only the shooter's turret weapons, when the shot sees its target over that turret alone (rule D). */
-const turretFilter = (shooter: BoardUnit, sight: TurretSight | null): ((weapon: BoardWeapon) => boolean) | undefined =>
-  sight?.turretWeaponsOnly === true ? (weapon) => inTurret(shooter, weapon) : undefined;
+/**
+ * The weapons this shot may use: only the shooter's turret weapons, when it sees its target over that turret alone (rule
+ * D), and only those that can hurt the target. Our reading: a platoon keeps its field gun for armored targets while its
+ * own weapons reach another platoon, since a gun takes a tenth of its damage in troopers.
+ */
+const shotFilter =
+  (shooter: BoardUnit, target: BoardUnit, range: number, sight: TurretSight | null): ((weapon: BoardWeapon) => boolean) =>
+  (weapon) => {
+    if (sight?.turretWeaponsOnly === true && !inTurret(shooter, weapon)) return false;
+    if (weapon.crew !== undefined && target.troopers !== undefined && (shooter.weapons ?? []).some((own) => own.troops !== undefined && own.long >= range && weaponWorks(shooter, own))) return false;
+    return affects(weapon, target);
+  };
 
 /** A prone hexapod in a higher level than its attacker counts as in partial cover (data/hexapod.ts, rule M): +1, and a leg hit strikes the terrain. */
 export function hexapodProneCover(map: MapFile | undefined, shooter: Pick<BoardUnit, "column" | "row">, target: Pick<BoardUnit, "column" | "row" | "prone" | "body">): number {
@@ -261,12 +271,17 @@ export function partialCoverOf(ground: { label: string } | null, target?: Pick<B
   return ground !== null && /partial cover|depth 1|shallow water/i.test(ground.label) ? TW_TERRAIN_MODIFIER.partialCover : 0;
 }
 
+const inArm = (weapon: BoardWeapon): boolean => weapon.location === "LA" || weapon.location === "RA";
+
 /**
  * True when a weapon can still fire: on a 'Mech, not knocked out by a critical hit (p. 128) nor in a destroyed location;
  * on a vehicle, not destroyed, jammed or stopped by an engine hit (p. 195).
  */
 export function weaponWorks(unit: BoardUnit, weapon: BoardWeapon): boolean {
+  if (unit.troopers !== undefined) return platoonWeaponProblem(unit, weapon) === null;
   if (unit.vehicle !== undefined && !onMechSheet(unit)) return vehicleWeaponWorks(unit, weapon);
+  // A shoulder locked by an overhead swing stops its arm's weapons, and arms used up or at work on it fire nothing (maps/clubbing.ts).
+  if (inArm(weapon) && (unit.frozen === weapon.location || unit.arms === "spent" || unit.arms === "thawing")) return false;
   if (weapon.mounts !== undefined && weapon.mounts.length > 0 && unit.slots !== undefined) return weapon.mounts.some((mount) => !mountLost(unit, mount));
   return weapon.location === undefined || unit.locations === undefined || !locationGone(unit, weapon.location);
 }
@@ -293,8 +308,12 @@ export function shotProblem(map: MapFile, _units: readonly BoardUnit[], shooter:
   const stopped = fireProblem(shooter);
   if (stopped !== null) return stopped;
   const weapons = (shooter.weapons ?? []).filter((weapon) => weaponWorks(shooter, weapon));
+  const idle = (shooter.weapons ?? []).map((weapon) => platoonWeaponProblem(shooter, weapon)).find((why) => why !== null);
+  if (weapons.length === 0 && idle !== undefined && idle !== null) return idle;
   if (weapons.length === 0 && (shooter.weapons ?? []).length > 0) return `Every weapon on ${shooter.name} is out of action.`;
+  if (weapons.length === 0 && shooter.troopers !== undefined) return `${shooter.name} has no weapon on the board. Place it again from your library, or give it a weapon there.`;
   if (weapons.length === 0) return `${shooter.name} carries no weapon the board can read.`;
+  if (!weapons.some((weapon) => affects(weapon, target))) return `The weapons of ${shooter.name} are Non-Penetrating, and affect only conventional infantry (p. 215).`;
   const range = hexDistance(shooter, target);
   if (bestWeapon(weapons, range, () => true, rules, shooter) === null) {
     const barred = weapons.map((weapon) => (bracketAt(weapon, range, rules, shooter) === null ? null : weaponBarredBy(weapon, shooter, rules))).find((why) => why !== null);
@@ -304,7 +323,7 @@ export function shotProblem(map: MapFile, _units: readonly BoardUnit[], shooter:
   }
   const sight = sightFor(map, shooter, target, rules);
   if (!sight.seen.clear) return sight.seen.why;
-  if (weaponAt(shooter, range, target, rules, turretFilter(shooter, sight.turret)) === null) {
+  if (weaponAt(shooter, range, target, rules, shotFilter(shooter, target, range, sight.turret)) === null) {
     if (sight.turret?.turretWeaponsOnly === true) return `Only the raised turret of ${shooter.name} sees ${target.name}, and no turret weapon reaches it in its arc (${TURRET_CITE}, rule D).`;
     return `${target.name} lies outside the firing arc of every weapon on ${shooter.name} that reaches it (pp. 105-106).`;
   }
@@ -323,8 +342,10 @@ function endLine(target: BoardUnit, after: BoardUnit): string {
 }
 
 /** The mark on the shooter that it has fired this turn, and the heat it built (p. 159). */
-const spentShot = (units: readonly BoardUnit[], shooter: BoardUnit, heat: number): BoardUnit[] =>
-  units.map((unit) => (unit.column === shooter.column && unit.row === shooter.row ? { ...unit, fired: true, heatBuilt: (unit.heatBuilt ?? 0) + heat } : unit));
+const spentShot = (units: readonly BoardUnit[], shooter: BoardUnit, heat: number, weapon: BoardWeapon): BoardUnit[] =>
+  units.map((unit) =>
+    unit.column === shooter.column && unit.row === shooter.row ? { ...unit, fired: true, heatBuilt: (unit.heatBuilt ?? 0) + heat, ...(inArm(weapon) && unit.role === "mech" ? { arms: "fired" as const } : {}), ...(plantsPlatoon(weapon) ? { planted: true as const } : {}) } : unit,
+  );
 
 /** One term of the to-hit number, with its page: a Total Warfare page number, or a rule's own cite in words. */
 interface Term {
@@ -421,7 +442,7 @@ export interface Shot {
 export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit, seed: number, map?: MapFile, rules: PlayRules = NO_RULES): Shot {
   const range = hexDistance(shooter, target);
   const sight = map === undefined ? { seen: { clear: true as const, woods: 0 }, turret: null } : sightFor(map, shooter, target, rules);
-  const weapon = weaponAt(shooter, range, target, rules, turretFilter(shooter, sight.turret));
+  const weapon = weaponAt(shooter, range, target, rules, shotFilter(shooter, target, range, sight.turret));
   if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name} in its arc.` };
   const bracket = bracketOf(weapon, range, rules, shooter);
   // A hexapod takes the vehicle diagram (data/hexapod.ts, rule D).
@@ -455,7 +476,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
     // A Streak launcher that fails to lock does not fire, and builds no heat (p. 138).
     const built = weapon.streak === true ? 0 : heat;
     return {
-      units: spentShot(units, shooter, built),
+      units: spentShot(units, shooter, built, weapon),
       seed: roll.seed,
       line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}; rolled ${String(roll.total)}, a miss.${weapon.streak === true ? " The Streak does not lock on, so it does not fire (p. 138)." : ""}`,
     };
@@ -466,12 +487,13 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   if (target.troopers !== undefined) {
     const ground = facts.targetGround;
     const clear = ground === null || (!isWoods(ground.label) && partialCoverOf(ground) === 0 && !/building/i.test(ground.label));
-    const hit = hitPlatoon(target, weapon, roll.seed, clear);
+    const volley = weapon.troops === undefined ? null : platoonVolley(shooter, roll.seed);
+    const hit = volley === null ? hitPlatoon(target, weapon, roll.seed, clear) : hitByPlatoon(target, volley.points, weapon.troops?.burst === true, volley.seed, clear);
     const after = units.map((unit) => (unit.column === target.column && unit.row === target.row ? hit.unit : unit));
     return {
-      units: spentShot(after, shooter, heat),
+      units: spentShot(after, shooter, heat, weapon),
       seed: hit.seed,
-      line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}; rolled ${String(roll.total)}, a hit. ${hit.line} ${endLine(target, hit.unit)}`,
+      line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}; rolled ${String(roll.total)}, a hit. ${volley === null ? "" : `${volley.line} `}${hit.line} ${endLine(target, hit.unit)}`,
     };
   }
 
@@ -480,7 +502,12 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   let next = roll.seed;
   let points: number;
   let clusterNote = "";
-  if (weapon.missiles !== undefined) {
+  if (weapon.troops !== undefined) {
+    const volley = platoonVolley(shooter, next);
+    next = volley.seed;
+    points = volley.points;
+    clusterNote = ` ${volley.line}`;
+  } else if (weapon.missiles !== undefined) {
     let hits = weapon.missiles;
     if (weapon.streak !== true) {
       const cluster = rollDice(next);
@@ -500,7 +527,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   const changed = damageFor({ ...facts, points }, rules);
   const changeNote = changed.notes.map((note) => ` ${note}`).join("");
   // Our reading: a launcher whose grouping is not entered puts each missile on a location of its own.
-  const groups = changed.points <= 0 ? [] : weapon.missiles !== undefined ? groupings(changed.points, weapon.group ?? weapon.damage) : [changed.points];
+  const groups = changed.points <= 0 ? [] : weapon.troops !== undefined ? groupings(changed.points, 2) : weapon.missiles !== undefined ? groupings(changed.points, weapon.group ?? weapon.damage) : [changed.points];
   const cover = hill || partialCoverOf(facts.targetGround, target) > 0 || (map !== undefined && hexapodProneCover(map, shooter, target) > 0);
   const struck =
     target.vehicle !== undefined && onMechSheet(target) ? strikeOnSheet(target, groups, direction, next, cover) : target.vehicle !== undefined ? strikeVehicle(target, groups, direction, next, { kind: map === undefined ? null : (hexAt(map, target.column, target.row)?.terrain ?? null), rules }) : strike(target, groups, direction, next, cover, turretOnly ? target.extTurret?.location : undefined);
@@ -509,8 +536,8 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   const total = groups.reduce((sum, group) => sum + group, 0);
   clusterNote += changeNote;
   return {
-    units: spentShot(after, shooter, heat),
+    units: spentShot(after, shooter, heat, weapon),
     seed: next,
-    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}; rolled ${String(roll.total)}, a hit.${clusterNote} ${String(total)} points: ${struck.places.join("; ")}.${struck.notes.length === 0 ? "" : ` ${struck.notes.join(" ")}`} ${endLine(target, struck.unit)}`,
+    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}; rolled ${String(roll.total)}, a hit.${clusterNote} ${groups.length === 0 ? "No damage." : `${String(total)} points: ${struck.places.join("; ")}.`}${struck.notes.length === 0 ? "" : ` ${struck.notes.join(" ")}`} ${endLine(target, struck.unit)}`,
   };
 }

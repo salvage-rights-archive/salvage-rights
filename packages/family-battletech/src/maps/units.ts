@@ -20,6 +20,7 @@ import type { UnitModes } from "./modes";
 import { inBounds, terrainAt, type MapFile } from "./format";
 import type { BoardWeapon } from "./weapons";
 import type { CritSlot } from "./critical";
+import { LIMB_HAZARDS, type LimbHazard } from "./options/clubbing";
 
 /** The six sides a unit may face, clockwise from the top of the board. */
 export const FACINGS = ["North", "North-east", "South-east", "South", "South-west", "North-west"] as const;
@@ -135,12 +136,39 @@ export interface BoardUnit {
   pending?: PendingRoll[];
   /** A Combat Vehicle's damage that is not armor: motive damage and critical hits (pp. 192-198). */
   vehicle?: VehicleState;
+  /** True for a platoon that fired a field gun, or weapons it cannot move with, this turn: it stays where it is (TO:AUE p. 123). */
+  planted?: true;
   /** A conventional infantry platoon's troopers (p. 212): one box each, and the damage divisor of its armor kit. */
   troopers?: TrooperState;
   /** A 'Mech's extendable turret (Thunder's idea, maps/extendable-turret.ts): its location, its mount and the weapons in it. */
   extTurret?: ExtendableTurret;
   /** True while the extendable turret is raised (data/extendable-turret.ts, rule C). */
   turretRaised?: boolean;
+  /** The arms and legs blown off this 'Mech that still lie on the board (maps/clubbing.ts). */
+  limbs?: DroppedLimb[];
+  /** The limb this 'Mech holds as a club. */
+  club?: Omit<DroppedLimb, "column" | "row">;
+  /** What its arms have done this turn: fired a weapon, been used up (a club, shaking infantry off), or worked on a locked shoulder. */
+  arms?: "fired" | "spent" | "thawing";
+  /** The arm locked at the shoulder by an overhead swing. */
+  frozen?: "LA" | "RA";
+  /** The enemy platoon climbing this 'Mech, the turn it climbed on and the last turn it attacked (maps/infantry-attacks.ts). */
+  riders?: { unit: BoardUnit; boarded: number; acted?: number };
+  /** The heat its foamed-over heat sinks no longer take away. */
+  foam?: number;
+  /** The locations whose armor has been hit, kept while infantry may swarm. */
+  dented?: string[];
+  /** True while a platoon is dispersed: half damage taken and done, until its next turn. */
+  dispersed?: boolean;
+}
+
+/** A blown-off arm or leg: which one, whose it was, where it lies, and what in it may still go off. */
+export interface DroppedLimb {
+  code: string;
+  of: string;
+  column: number;
+  row: number;
+  hazards: LimbHazard[];
 }
 
 /** A piloting skill roll waiting for the end of the phase, or an automatic fall with its modifier to spare the warrior. */
@@ -187,6 +215,10 @@ export interface TrooperState {
   full: number;
   divisor: number;
   mechanized: boolean;
+  /** The damage one trooper does, from the platoon's record. Absent on a board kept before it was read. */
+  hit?: number;
+  /** True when a mechanized trooper has taken the first of the two points that eliminate it (p. 217). */
+  hurt?: true;
 }
 
 /** One location of a 'Mech: armor in front, armor behind (torsos only) and internal structure left. */
@@ -210,7 +242,7 @@ export interface BoardPilot {
 /** One weapon as a saved board carries it, checked before it is kept. */
 function isWeapon(value: unknown): value is BoardWeapon {
   if (typeof value !== "object" || value === null) return false;
-  const { name, short, medium, long, damage, missiles } = value as Record<string, unknown>;
+  const { name, short, medium, long, damage, missiles, troops, crew } = value as Record<string, unknown>;
   const number = (one: unknown): boolean => typeof one === "number" && Number.isFinite(one) && one >= 0;
   return (
     typeof name === "string" &&
@@ -218,7 +250,9 @@ function isWeapon(value: unknown): value is BoardWeapon {
     number(medium) &&
     number(long) &&
     number(damage) &&
-    (missiles === undefined || number(missiles))
+    (missiles === undefined || number(missiles)) &&
+    (crew === undefined || number(crew)) &&
+    (troops === undefined || (isObject(troops) && Array.isArray(troops.mods) && troops.mods.length > 0 && troops.mods.every((one) => typeof one === "number" && Number.isFinite(one))))
   );
 }
 
@@ -467,6 +501,45 @@ function readPilot(value: unknown): BoardPilot | null {
   return pilot.piloting === undefined && pilot.rating === undefined ? null : pilot;
 }
 
+/** The code, the owner and the hazards of a limb on a saved board. */
+function readLimb(value: unknown): Omit<DroppedLimb, "column" | "row"> | null {
+  if (!isObject(value) || typeof value.code !== "string" || typeof value.of !== "string") return null;
+  const hazards = Array.isArray(value.hazards) ? value.hazards.filter((one): one is LimbHazard => typeof one === "string" && Object.hasOwn(LIMB_HAZARDS, one)) : [];
+  return { code: value.code, of: value.of, hazards };
+}
+
+/** What the optional attack rules leave on a unit (maps/clubbing.ts, maps/infantry-attacks.ts). */
+function readOptional(map: MapFile, unit: BoardUnit, value: Record<string, unknown>): void {
+  const whole = (one: unknown): number | undefined => (typeof one === "number" && Number.isInteger(one) && one >= 0 ? one : undefined);
+  if (Array.isArray(value.limbs)) {
+    const limbs = value.limbs.flatMap((one): DroppedLimb[] => {
+      const limb = readLimb(one);
+      const { column, row } = isObject(one) ? one : {};
+      return limb === null || typeof column !== "number" || typeof row !== "number" || !inBounds(map, column, row) ? [] : [{ ...limb, column, row }];
+    });
+    if (limbs.length > 0) unit.limbs = limbs;
+  }
+  const club = readLimb(value.club);
+  if (club !== null) unit.club = club;
+  if (value.arms === "fired" || value.arms === "spent" || value.arms === "thawing") unit.arms = value.arms;
+  if (value.frozen === "LA" || value.frozen === "RA") unit.frozen = value.frozen;
+  const foam = whole(value.foam);
+  if (foam !== undefined && foam > 0) unit.foam = foam;
+  if (Array.isArray(value.dented)) {
+    const dented = value.dented.filter((one): one is string => typeof one === "string");
+    if (dented.length > 0) unit.dented = dented;
+  }
+  if (value.dispersed === true) unit.dispersed = true;
+  if (value.planted === true) unit.planted = true;
+  // A platoon that rides carries no riders of its own, so this goes one level down at most.
+  const riders = value.riders;
+  if (isObject(riders) && isObject(riders.unit) && riders.unit.riders === undefined) {
+    const platoon = readUnit(map, riders.unit);
+    const acted = whole(riders.acted);
+    if (platoon !== null) unit.riders = { unit: platoon, boarded: whole(riders.boarded) ?? 0, ...(acted === undefined ? {} : { acted }) };
+  }
+}
+
 function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (!isObject(value)) return null;
   const { id, name, tons, side, column, row, facing, role, weight, body, move, spent, armour, damage, weapons, fired } = value;
@@ -592,12 +665,13 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
     const full = count(t.full);
     const divisor = count(t.divisor);
     if (left !== undefined && full !== undefined && full > 0) {
-      unit.troopers = { left: Math.min(left, full), full, divisor: divisor !== undefined && divisor > 0 ? divisor : 1, mechanized: t.mechanized === true };
+      unit.troopers = { left: Math.min(left, full), full, divisor: divisor !== undefined && divisor > 0 ? divisor : 1, mechanized: t.mechanized === true, ...(count(t.hit) === undefined ? {} : { hit: count(t.hit) }), ...(t.hurt === true ? { hurt: true as const } : {}) };
     }
   }
   const pilot = readPilot(value.pilot);
   if (pilot !== null) unit.pilot = pilot;
   if (typeof value.note === "string" && value.note.trim() !== "") unit.note = value.note.trim();
+  readOptional(map, unit, value);
   return unit;
 }
 

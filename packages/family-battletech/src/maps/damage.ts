@@ -25,7 +25,7 @@
 import { blowoutPoints } from "../data/blowout-magazine";
 import { hitLocation } from "../data/tw-tables";
 import { hitColumn, type ShotArc } from "./arcs";
-import { criticalChance, engineDestroyed, vented, type CritEffect } from "./critical";
+import { criticalChance, dropLimb, engineDestroyed, vented, type CritEffect } from "./critical";
 import { armourFor, damageOf, onMechSheet, type BoardUnit, type LocationState, type PendingRoll } from "./units";
 import { hurtWarrior, warriorDead } from "./warrior";
 import { rollDice, rollValue } from "@salvage-rights/shared";
@@ -186,6 +186,7 @@ export function damageLocation(unit: BoardUnit, start: string, points: number, r
   const notes: string[] = [];
   const struck: string[] = [];
   const gone: string[] = [];
+  const off: string[] = [];
   let left = points;
   let code: string | null = start;
   while (left > 0 && code !== null) {
@@ -222,6 +223,7 @@ export function damageLocation(unit: BoardUnit, start: string, points: number, r
           locations[limb] = { armor: 0, structure: 0 };
           notes.push(`the ${LOCATION_WORDS[limb] ?? limb} is blown off`);
           gone.push(limb);
+          off.push(limb);
         }
       }
       if (code === "HD" || code === "CT" || options.vents === true) break;
@@ -231,7 +233,7 @@ export function damageLocation(unit: BoardUnit, start: string, points: number, r
   const vent = options.vents === true && left > 0 ? `, and CASE vents the other ${String(left)} (p. 125)` : "";
   const after = notes.length === 0 ? "" : `, and ${notes.join(", ")}`;
   return {
-    unit: { ...unit, locations },
+    unit: off.reduce(dropLimb, { ...unit, locations }),
     line: `${String(points)} on the ${LOCATION_WORDS[start] ?? start}${options.internal === true ? " structure" : ""}${rear && HAS_REAR.has(start) && options.internal !== true ? " (rear)" : ""}${after}${vent}`,
     struck,
     destroyed: gone,

@@ -35,7 +35,7 @@ describe("the registry", () => {
   it("holds well-formed options: unique ids, off by default, never OFFICIAL by level, tables that are rectangular", () => {
     const ids = PLAY_OPTIONS.map((option) => option.id);
     expect(new Set(ids).size).toBe(ids.length);
-    expect(ids).toEqual(["extended-range-0103-a", "low-gravity-0103-b", "vacuum-heat-0103-b", "atmosphere-thin-air", "autorotation", "reverse-omnimech"]);
+    expect(ids).toEqual(["extended-range-0103-a", "low-gravity-0103-b", "vacuum-heat-0103-b", "atmosphere-thin-air", "autorotation", "reverse-omnimech", "clubbing-stardate-0302", "infantry-against-mechs-stardate-0304"]);
     for (const option of PLAY_OPTIONS) {
       expect(option.defaultOn).toBe(false);
       expect(option.level).toBe(option.houseRule === true ? "fan-made" : "licensed-noncanon");
@@ -64,9 +64,11 @@ describe("the registry", () => {
     }
     for (const edition of ["manual-1987", "second-edition", "battledroids", "gothic", undefined]) {
       expect(playOptionStanding(extended, edition)).toBeUndefined();
-      expect(playOptionsFor(edition)).toEqual([]);
     }
-    expect(playOptionsFor("total-warfare").map((offer) => offer.standing)).toEqual(["licensed-noncanon", "licensed-noncanon", "licensed-noncanon", "fan-made", "fan-made", "fan-made"]);
+    for (const edition of ["second-edition", "battledroids", "gothic", undefined]) expect(playOptionsFor(edition)).toEqual([]);
+    // Stardate printed its two rules in 1987, the year of the BattleTech Manual.
+    expect(playOptionsFor("manual-1987").map((offer) => [offer.option.id, offer.standing])).toEqual([["clubbing-stardate-0302", "canon"], ["infantry-against-mechs-stardate-0304", "canon"]]);
+    expect(playOptionsFor("total-warfare").map((offer) => offer.standing)).toEqual(["licensed-noncanon", "licensed-noncanon", "licensed-noncanon", "fan-made", "fan-made", "fan-made", "licensed-noncanon", "licensed-noncanon"]);
     // The team's house rule is offered only in the current editions, and never as canon.
     const air = playOption("atmosphere-thin-air");
     if (air === undefined) throw new Error("the atmosphere option is missing");

@@ -12,6 +12,9 @@ import { LARGE_VEHICLE_ENGINE, MOTIVES, SUPER_HEAVY, VEHICLE_RULES } from "../da
 import type { Scenario } from "../scenarios/types";
 import type { SlotKind } from "./critical";
 import type { WeaponRow } from "./weapon-rows";
+import type { BoardWeapon } from "./weapons";
+import { soundTroopRow, troopWeapon } from "./platoon-fire";
+import { BEASTS, FIELD_GUN_RULES, MOTIVES as PLATOON_MOTIVES, SPECIALIZATIONS } from "../data/infantry-tables";
 import { BODIES, ROLES, WEIGHT_CLASSES, armourFor, mechRules, type BoardUnit, type LocationState } from "./units";
 
 /** The figures a weapon on a unit must share with a row of its name. */
@@ -21,8 +24,11 @@ const FIGURES = ["minimum", "short", "medium", "long", "damage", "heat", "missil
 const MOST_TONS = { mech: 200, vehicle: 555, vtol: 60, artillery: 555, infantry: 0 } as const;
 const LEAST_MECH_TONS = 5;
 
-/** The most movement points a platoon has, by any way of getting about. */
-const PLATOON_MOVE = 3;
+/** The most damage to allow for one trooper: more than any platoon's share with two support weapons a squad. */
+const MOST_TROOPER_DAMAGE = 5;
+
+/** The most movement points a platoon has, by any way of getting about or on any creature. */
+const PLATOON_MOVE = Math.max(...PLATOON_MOTIVES.map((motive) => motive.mp), ...BEASTS.map((beast) => beast.mp), ...SPECIALIZATIONS.map((one) => one.mp ?? 0));
 
 /** The slots of each location of a critical hit table: six on the head, on a leg and on a mounting, twelve elsewhere. A narrow hull and an armless tripod have more in the center torso, 24 at most. */
 const SHORT_LOCATIONS = new Set(["HD", "LL", "RL", "CL", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL", "LM", "RM", "CM"]);
@@ -103,11 +109,12 @@ function used(unit: BoardUnit, allowed: number): boolean {
   return (
     (unit.damage ?? 0) !== allowed ||
     [unit.spent, unit.heat, unit.hexes, unit.heatBuilt, unit.pilotHits, unit.phaseDamage, unit.twist].some(some) ||
-    [unit.fired, unit.jumped, unit.prone, unit.armsFlipped, unit.unconscious, unit.shutdown, unit.immobile].some((flag) => flag === true) ||
+    [unit.fired, unit.jumped, unit.prone, unit.armsFlipped, unit.unconscious, unit.shutdown, unit.immobile, unit.dispersed, unit.planted].some((flag) => flag === true) ||
+    [unit.limbs, unit.club, unit.arms, unit.frozen, unit.riders, unit.foam, unit.dented].some((left) => left !== undefined) ||
     (unit.pending?.length ?? 0) > 0 ||
     Object.values(unit.slots ?? {}).some((list) => (list ?? []).some((slot) => slot.hit === true)) ||
     (unit.weapons ?? []).some((weapon) => weapon.jammed === true || (weapon.lost ?? 0) > 0) ||
-    (unit.troopers !== undefined && unit.troopers.left !== unit.troopers.full) ||
+    (unit.troopers !== undefined && (unit.troopers.left !== unit.troopers.full || unit.troopers.hurt === true)) ||
     (unit.vehicle !== undefined &&
       ((unit.vehicle.motiveHits?.length ?? 0) > 0 || (unit.vehicle.crits?.length ?? 0) > 0 || unit.vehicle.stunned === true || unit.vehicle.destroyed === true || unit.vehicle.immobile === true))
   );
@@ -153,6 +160,15 @@ function parts(unit: BoardUnit): string | null {
   return null;
 }
 
+/** A platoon's own weapons: a printed range row, the bands read from it, and the damage its troopers add up to. */
+function soundTroopWeapon(unit: BoardUnit, weapon: BoardWeapon): boolean {
+  const { troopers } = unit;
+  const fire = weapon.troops;
+  if (fire === undefined || troopers?.hit === undefined || typeof weapon.name !== "string" || !soundTroopRow(fire.mods)) return false;
+  const made = troopWeapon(weapon.name, weapon.damage, fire);
+  return (["short", "medium", "long", "heat"] as const).every((figure) => made[figure] === weapon[figure]) && weapon.crew === undefined && weapon.missiles === undefined && Math.abs(weapon.damage - troopers.full * troopers.hit) <= 1;
+}
+
 function fault(unit: BoardUnit, weapons: ReadonlyMap<string, readonly WeaponRow[]>, scenario: Scenario | undefined): string | null {
   if (!ROLES.includes(unit.role) || (unit.weight !== undefined && !WEIGHT_CLASSES.includes(unit.weight)) || (unit.body !== undefined && !BODIES.includes(unit.body)) || (unit.hull !== undefined && narrowHullOf(unit.hull) === undefined)) {
     return "the board does not know this kind of unit.";
@@ -162,6 +178,8 @@ function fault(unit: BoardUnit, weapons: ReadonlyMap<string, readonly WeaponRow[
   if (!Number.isFinite(tons) || (platoon ? tons !== 0 : tons < (unit.role === "mech" ? LEAST_MECH_TONS : 1) || tons > MOST_TONS[unit.role])) {
     return "its tonnage is outside what the board takes.";
   }
+  const hit = unit.troopers?.hit;
+  if (hit !== undefined && !(hit >= 0 && hit <= MOST_TROOPER_DAMAGE)) return "its troopers do more damage than any weapon they could carry.";
   const start = rosterStart(unit, scenario);
   if (used(unit, start.lost)) return "it is not fresh: it carries damage, heat or part of a turn already played.";
   if ((unit.pilot === undefined ? "" : pilotKey(unit.pilot)) !== start.pilot) return "its pilot is not the one a scenario gives it.";
@@ -189,6 +207,11 @@ function fault(unit: BoardUnit, weapons: ReadonlyMap<string, readonly WeaponRow[
   if (part !== null) return part;
 
   for (const weapon of unit.weapons ?? []) {
+    if (weapon.troops !== undefined) {
+      if (!soundTroopWeapon(unit, weapon)) return `its ${String(weapon.name)} is not one a platoon of its size could carry.`;
+      continue;
+    }
+    if (weapon.crew !== undefined && !(platoon && Number.isInteger(weapon.crew) && weapon.crew >= FIELD_GUN_RULES.minCrew)) return `its ${String(weapon.name)} has no crew.`;
     const match = (weapons.get(weapon.name) ?? []).some((row) => FIGURES.every((figure) => row[figure] === weapon[figure]));
     if (!match) return `its ${String(weapon.name)} does not match the equipment table.`;
   }

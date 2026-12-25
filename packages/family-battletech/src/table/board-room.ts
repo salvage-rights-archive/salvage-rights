@@ -45,6 +45,13 @@ const SHAPES: Record<BoardOrder["kind"], (order: Loose) => boolean> = {
   stand: (order) => hex(order.at),
   mode: (order) => hex(order.at) && text(order.to),
   fire: (order) => hex(order.from) && hex(order.to),
+  grab: (order) => hex(order.at),
+  club: (order) => hex(order.from) && hex(order.to) && typeof order.overhead === "boolean",
+  thaw: (order) => hex(order.at) && whole(order.heat),
+  assault: (order) => hex(order.from) && hex(order.to) && oneOf(order.how, ["sinks", "foam", "actuators", "swarm"]) && oneOf(order.leg, [undefined, "left", "right"]),
+  riders: (order) => hex(order.at) && oneOf(order.target, ["mech", "warrior"]),
+  shake: (order) => hex(order.at),
+  disperse: (order) => hex(order.at),
 };
 
 const readOrder = (value: unknown): BoardOrder | null =>
