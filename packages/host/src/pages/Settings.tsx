@@ -2,7 +2,7 @@ import { useState } from "react";
 import type { ChangeEvent } from "react";
 import { Link } from "react-router";
 import { STORED_PATH, TableServerBox, hasSharedTable, keepsFanArchive, openableFamilies } from "@salvage-rights/shared";
-import type { FamilyManifest, Settings, Theme } from "@salvage-rights/shared";
+import type { FamilyManifest, ModuleDescription, Settings, Theme } from "@salvage-rights/shared";
 import { BackupEverything } from "../components/BackupEverything";
 import { InstallApp } from "../components/InstallApp";
 import { useSettings } from "../settings-context";
@@ -23,7 +23,7 @@ function toggled(ids: string[], id: string, hidden: boolean): string[] {
   return hidden ? [...without(ids, id), id] : without(ids, id);
 }
 
-export function SettingsPage({ families }: { families: FamilyManifest[] }) {
+export function SettingsPage({ families, modules }: { families: FamilyManifest[]; modules?: ModuleDescription[] }) {
   const { settings, update, persistent, saveFailed, loaded, exportSettings, importSettings } = useSettings();
   const [problems, setProblems] = useState<string[]>([]);
   const [imported, setImported] = useState(false);
@@ -178,7 +178,7 @@ export function SettingsPage({ families }: { families: FamilyManifest[] }) {
 
           <InstallApp />
 
-          <BackupEverything families={families} />
+          <BackupEverything families={families} modules={modules} />
 
           <fieldset className="sr-settings__group">
             <legend>Back up your settings</legend>

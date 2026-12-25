@@ -11,7 +11,7 @@
 // or empty dist/<edition id>/ an error. Family ids are not searched for: a short id such as "example" also
 // occurs in library code.
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { join, resolve, sep } from "node:path";
 
 const root = resolve(import.meta.dirname, "..");
 const args = process.argv.slice(2);
@@ -105,8 +105,11 @@ const excluded = readdirSync(join(root, "packages"))
   .map(readFamily);
 
 const distDir = join(root, "dist", editionId);
+// A game that is an app of its own lies in a folder beside the wrapper, with its description in modules.json. It may name itself there.
+const placedGames = (readJson(join(root, "site.config.json")).modules ?? []).map((game) => game.id);
+const isPlacedGame = (file) => file === join(distDir, "modules.json") || placedGames.some((id) => file.startsWith(join(distDir, id) + sep));
 const built = existsSync(distDir)
-  ? readdirSync(distDir, { recursive: true, withFileTypes: true }).filter((entry) => entry.isFile())
+  ? readdirSync(distDir, { recursive: true, withFileTypes: true }).filter((entry) => entry.isFile() && !isPlacedGame(join(entry.parentPath, entry.name)))
   : [];
 
 if (built.length === 0) {

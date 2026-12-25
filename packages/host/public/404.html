@@ -4,13 +4,18 @@
     <meta charset="UTF-8" />
     <title>Salvage Rights</title>
     <script>
-      // Static hosting has no route for deep links. Remember the address and let the app restore it.
+      // Static hosting has no route for deep links. Remember the address and let the app it belongs to restore it: a game with a
+      // folder of its own, or else the wrapper. A game's front page that is itself missing goes to the wrapper, so nothing loops.
+      var target = "%BASE_URL%";
+      %GAMES%.forEach(function (game) {
+        if (location.pathname.indexOf(game) === 0 && location.pathname !== game) target = game;
+      });
       try {
         sessionStorage.setItem("sr-redirect", location.pathname + location.search + location.hash);
       } catch (e) {
         // Without session storage the visitor lands on the start page.
       }
-      location.replace("%BASE_URL%");
+      location.replace(target);
     </script>
   </head>
   <body>

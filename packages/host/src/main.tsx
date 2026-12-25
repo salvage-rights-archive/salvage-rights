@@ -10,6 +10,7 @@ import "./styles/shell.scss";
 import "./styles/landing.scss";
 import "./styles/pages.scss";
 import { editionId, families } from "virtual:families";
+import { modules } from "virtual:modules";
 
 // public/404.html leaves the address the visitor asked for here before sending them to the base path.
 const REDIRECT_KEY = "sr-redirect";
@@ -42,7 +43,7 @@ if (problems.length > 0) {
   );
 } else {
   // A data router, so a page can ask to hold a navigation (the editor does, while it has unsaved changes).
-  const router = createBrowserRouter([{ path: "*", element: <App families={families} editionId={editionId} /> }], {
+  const router = createBrowserRouter([{ path: "*", element: <App families={families} editionId={editionId} modules={modules} /> }], {
     basename: import.meta.env.BASE_URL,
   });
   createRoot(container).render(

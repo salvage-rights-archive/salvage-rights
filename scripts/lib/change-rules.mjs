@@ -115,7 +115,7 @@ export const E2E_MAP = [
   ["*/e2e/*.spec.ts", null], // the spec itself, named by the path
   ["packages/host/vite/ocr-plugin*|*/scan/*|*/ocr*|*/Ocr*", "ocr"],
   ["packages/shared/src/pages/*|*/ui/fan-tro/*", "archaeology-tro digests page-heights"],
-  ["packages/host/*|packages/shared/*", "accessibility pwa page-heights"],
+  ["packages/host/*|packages/shared/*", "accessibility pwa game-apps page-heights"],
   ["*/lam*|*/Lam*", "classic-lam-modes"],
   ["*co-spas*|*PilotSpas*", "classic-pilot-spas"],
   ["*level-three*|*LevelThree*", "master-rules-level-three"],

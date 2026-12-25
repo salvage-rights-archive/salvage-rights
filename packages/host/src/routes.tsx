@@ -1,6 +1,6 @@
 import { Route, Routes } from "react-router";
 import { HOST_A_TABLE_PATH, RIGHTS_PATH, STORED_PATH, hasSharedTable, keepsFanArchive } from "@salvage-rights/shared";
-import type { FamilyManifest } from "@salvage-rights/shared";
+import type { FamilyManifest, ModuleDescription } from "@salvage-rights/shared";
 import { About } from "./pages/About";
 import { FamilyRoutePage } from "./pages/FamilyRoutePage";
 import { Images } from "./pages/Images";
@@ -11,7 +11,7 @@ import { Rights } from "./pages/Rights";
 import { SettingsPage } from "./pages/Settings";
 import { Stored } from "./pages/Stored";
 
-export function AppRoutes({ families, editionId }: { families: FamilyManifest[]; editionId: string }) {
+export function AppRoutes({ families, editionId, modules }: { families: FamilyManifest[]; editionId: string; modules?: ModuleDescription[] }) {
   return (
     <Routes>
       <Route path="/" element={<Landing families={families} />} />
@@ -22,7 +22,7 @@ export function AppRoutes({ families, editionId }: { families: FamilyManifest[];
       {/* Only a build that keeps old fan sites holds other people's names and work. */}
       {keepsFanArchive(families) && <Route path={RIGHTS_PATH} element={<Rights />} />}
       {keepsFanArchive(families) && <Route path={STORED_PATH} element={<Stored />} />}
-      <Route path="/settings" element={<SettingsPage families={families} />} />
+      <Route path="/settings" element={<SettingsPage families={families} modules={modules} />} />
       <Route path="/:family/*" element={<FamilyRoutePage families={families} />} />
       <Route path="*" element={<NotFound />} />
     </Routes>

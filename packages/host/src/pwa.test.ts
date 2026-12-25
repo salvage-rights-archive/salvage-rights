@@ -56,17 +56,20 @@ describe("watchRegistration", () => {
 });
 
 describe("resetAppCache", () => {
-  it("unregisters the worker, deletes only this app's caches, then reloads", async () => {
+  it("unregisters the worker, deletes only this app's caches, then reloads; a game beside it keeps both", async () => {
     const unregister = vi.fn(() => Promise.resolve(true));
+    const gameUnregister = vi.fn(() => Promise.resolve(true));
+    const scope = new URL(import.meta.env.BASE_URL, window.location.href).href;
     const deleteCache = vi.fn((name: string) => Promise.resolve(name !== ""));
     const reload = vi.fn();
     await resetAppCache({
-      registrations: () => Promise.resolve([{ unregister }]),
-      cacheNames: () => Promise.resolve(["sr-shell-abc", "someone-elses", "sr-ocr-abc", "sr-shell-old"]),
+      registrations: () => Promise.resolve([{ scope, unregister }, { scope: `${scope}test-game/`, unregister: gameUnregister }]),
+      cacheNames: () => Promise.resolve(["sr-shell-abc", "someone-elses", "sr-app:test-game:abc", "sr-ocr-abc", "sr-shell-old"]),
       deleteCache,
       reload,
     });
     expect(unregister).toHaveBeenCalledOnce();
+    expect(gameUnregister).not.toHaveBeenCalled();
     expect(deleteCache.mock.calls.map(([name]) => name)).toEqual(["sr-shell-abc", "sr-ocr-abc", "sr-shell-old"]);
     expect(reload).toHaveBeenCalledOnce();
   });

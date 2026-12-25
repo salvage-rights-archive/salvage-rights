@@ -59,11 +59,17 @@ export function notFoundPolicy(html: string): string {
 
 const meta = (policy: string) => `<meta http-equiv="Content-Security-Policy" content="${policy}" />`;
 
+/** The built 404 page: the site's base path, the games with a folder of their own (by id), and the page's policy filled in. */
+export function notFoundPage(source: string, base: string, games: readonly string[] = []): string {
+  const html = source.replaceAll("%BASE_URL%", base).replace("%GAMES%", JSON.stringify(games.map((id) => `${base}${id}/`)));
+  return html.replace(/<head>/, `<head>\n    ${meta(notFoundPolicy(html))}`);
+}
+
 /**
  * Puts the policy first in the head of the built index.html, and gives the built 404.html (a public file, copied as it
  * is) its base path and its own policy. Built sites only: the dev server reloads modules in ways the policy forbids.
  */
-export function cspPlugin(options: { ocr: boolean; tables: boolean; base: string }): Plugin {
+export function cspPlugin(options: { ocr: boolean; tables: boolean; base: string; games?: readonly string[] }): Plugin {
   let outDir = "";
   return {
     name: "salvage-rights-csp",
@@ -77,8 +83,7 @@ export function cspPlugin(options: { ocr: boolean; tables: boolean; base: string
     },
     closeBundle() {
       const file = join(outDir, "404.html");
-      const html = readFileSync(file, "utf8").replaceAll("%BASE_URL%", options.base);
-      writeFileSync(file, html.replace(/<head>/, `<head>\n    ${meta(notFoundPolicy(html))}`));
+      writeFileSync(file, notFoundPage(readFileSync(file, "utf8"), options.base, options.games));
     },
   };
 }

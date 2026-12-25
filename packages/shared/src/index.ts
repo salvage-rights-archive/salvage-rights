@@ -1,4 +1,5 @@
 export * from "./family";
+export * from "./module";
 export * from "./image-credits";
 export * from "./validate-manifest";
 export * from "./store";

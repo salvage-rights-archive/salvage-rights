@@ -170,6 +170,8 @@ something major might have broken everything else. Every command below already t
 ## Each game is its own app (25 December 2026)
 
 - Every game family will be split out into an app of its own, and the apps sit together under the wrapper.
+- `docs/game-apps.md` is what such an app must have and what it must leave alone. Read it before you touch offline files, `404.html`,
+  storage names or backups.
 - Ten Thousand Fleets is not in this repository and shares no code with it. Do not copy or import any of it here.
 
 ## License guardrails

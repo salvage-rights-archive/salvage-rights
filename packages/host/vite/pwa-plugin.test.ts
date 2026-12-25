@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { cacheVersion, manifestJson, precacheFiles, serviceWorkerSource } from "./pwa-plugin";
+import { CACHE_PREFIX, cacheVersion, gameCachePrefix, manifestJson, precacheFiles, serviceWorkerSource } from "./pwa-plugin";
 
 describe("precacheFiles", () => {
   it("keeps the app's files, in order with forward slashes, and leaves out the worker, maps and the 404 page", () => {
@@ -13,6 +13,10 @@ describe("precacheFiles", () => {
       "icon-512.png",
     ]);
     expect(files).toEqual(["assets/app-1.js", "assets/font.woff2", "icon-512.png", "index.html"]);
+  });
+
+  it("leaves out the games in folders of their own, and only those", () => {
+    expect(precacheFiles(["index.html", "mek/index.html", "mek/assets/a.js", "mek.png", "mek-two/index.html"], ["mek"])).toEqual(["index.html", "mek-two/index.html", "mek.png"]);
   });
 });
 
@@ -39,6 +43,37 @@ describe("serviceWorkerSource", () => {
     expect(source).toContain('"/salvage-rights/assets/x.js"');
     // mordel.net is another origin and is never answered by the worker.
     expect(source).toContain("url.origin !== self.location.origin");
+  });
+});
+
+describe("two apps on one site", () => {
+  it("no app's cache prefix covers another's", () => {
+    const prefixes = [CACHE_PREFIX, gameCachePrefix("mek"), gameCachePrefix("mek-two")];
+    for (const a of prefixes) for (const b of prefixes) expect(`${b}abc123`.startsWith(a)).toBe(a === b);
+  });
+
+  it("the wrapper's worker leaves a game's addresses alone, and answers its own", () => {
+    type FetchEvent = { request: { method: string; url: string; mode: string }; respondWith: (answer: Promise<Response>) => void };
+    const listeners = new Map<string, (event: FetchEvent) => void>();
+    const worker = {
+      addEventListener: (type: string, listener: (event: FetchEvent) => void) => listeners.set(type, listener),
+      location: { origin: "https://example.test" },
+    };
+    const caches = { open: () => Promise.resolve({ match: () => Promise.resolve(new Response("shell")) }) };
+    const build = new Function("self", "caches", "fetch", "Response", serviceWorkerSource("abc123", "/salvage-rights/", [], { games: ["mek"] }));
+    build(worker, caches, () => Promise.reject(new Error("no network")), Response);
+    const answers = (path: string) => {
+      let answered = false;
+      listeners.get("fetch")?.({
+        request: { method: "GET", url: `https://example.test${path}`, mode: "navigate" },
+        respondWith: () => {
+          answered = true;
+        },
+      });
+      return answered;
+    };
+    for (const path of ["/salvage-rights/mek", "/salvage-rights/mek/", "/salvage-rights/mek/a/deep/link?x=1"]) expect(answers(path), path).toBe(false);
+    for (const path of ["/salvage-rights/", "/salvage-rights/battletech/home", "/salvage-rights/mek-two/"]) expect(answers(path), path).toBe(true);
   });
 });
 

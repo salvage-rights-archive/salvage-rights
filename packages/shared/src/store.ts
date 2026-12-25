@@ -102,6 +102,18 @@ function idbStore(namespace: string, db: IDBDatabase): Store {
   };
 }
 
+const DATABASE_PREFIX = "salvage-rights:";
+
+/** The namespaces that have a database on this device, whichever app of ours made them. Empty when the browser cannot list its databases. */
+export async function storedNamespaces(): Promise<string[]> {
+  try {
+    const names = (await indexedDB.databases()).map((database) => database.name ?? "");
+    return names.filter((name) => name.startsWith(DATABASE_PREFIX)).map((name) => name.slice(DATABASE_PREFIX.length)).sort();
+  } catch {
+    return [];
+  }
+}
+
 /** Opens the namespace's database, or falls back to memory if IndexedDB cannot be opened. */
 export async function openStore(
   namespace: string,
@@ -117,7 +129,7 @@ export async function openStore(
   });
   try {
     const db = await Promise.race([
-      openDatabase(`salvage-rights:${namespace}`, () => abandoned),
+      openDatabase(`${DATABASE_PREFIX}${namespace}`, () => abandoned),
       timeout,
     ]);
     return idbStore(namespace, db);

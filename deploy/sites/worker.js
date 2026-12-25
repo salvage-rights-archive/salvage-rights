@@ -537,6 +537,22 @@ function assets(request, env) {
   return env.ASSETS.fetch(request);
 }
 
+let gameIds;
+/**
+ * The games that are apps of their own, from the list the build writes at the root of the site. A site that answers every unknown address with
+ * its front page gives that instead of a list, which reads as no games. A failed read is tried again on the next request.
+ */
+function games(request, env) {
+  gameIds ??= env.ASSETS.fetch(new Request(new URL("/modules.json", request.url)))
+    .then((response) => (response.ok ? response.json() : []))
+    .then((list) => (Array.isArray(list) ? list.map((game) => game.id) : []))
+    .catch(() => {
+      gameIds = undefined;
+      return [];
+    });
+  return gameIds;
+}
+
 /** Every table route, so one place adds the cross-origin headers. */
 async function api(request, env, url) {
   if (url.pathname === "/api/table/health" && request.method === "GET") return health(env);
@@ -561,9 +577,16 @@ export default {
       return response;
     }
 
+    const wantsPage = request.method === "GET" && (request.headers.get("accept") ?? "").includes("text/html");
+    // A page of a game with a folder of its own gets that game's front page. This comes before the assets, because a host set to answer
+    // unknown addresses itself would give the wrapper's. An address that names a file is the assets' to answer.
+    const [, first, ...rest] = url.pathname.split("/");
+    if (wantsPage && rest.length > 0 && !rest.at(-1).includes(".") && (await games(request, env)).includes(first)) {
+      return env.ASSETS.fetch(new Request(new URL(`/${first}/`, request.url), request));
+    }
+
     // The app decides its own pages, so a navigation to an unknown path gets the app shell, and a deep link works.
     const response = await assets(request, env);
-    const wantsPage = request.method === "GET" && (request.headers.get("accept") ?? "").includes("text/html");
     if (response.status === 404 && wantsPage) return env.ASSETS.fetch(new Request(new URL("/index.html", request.url), request));
     return response;
   },

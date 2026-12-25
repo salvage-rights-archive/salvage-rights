@@ -1,6 +1,6 @@
 import "fake-indexeddb/auto";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { openStore } from "./store";
+import { openStore, storedNamespaces } from "./store";
 
 let counter = 0;
 const ns = () => `test-${String(++counter)}`;
@@ -114,5 +114,23 @@ describe("openStore fallback", () => {
       throw new Error("blocked");
     });
     await checkMemory();
+  });
+});
+
+describe("storedNamespaces", () => {
+  it("names our databases on this device and nobody else's", async () => {
+    const mine = ns();
+    await openStore(mine);
+    await new Promise((done) => {
+      indexedDB.open("someone-elses", 1).onsuccess = done;
+    });
+    const found = await storedNamespaces();
+    expect(found).toContain(mine);
+    expect(found.every((name) => name.startsWith("test-"))).toBe(true);
+  });
+
+  it("is empty when the browser cannot list its databases", async () => {
+    vi.spyOn(indexedDB, "databases").mockRejectedValue(new Error("not here"));
+    expect(await storedNamespaces()).toEqual([]);
   });
 });

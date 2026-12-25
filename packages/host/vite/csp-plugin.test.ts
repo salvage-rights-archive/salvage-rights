@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { describe, expect, it } from "vitest";
-import { contentSecurityPolicy, familyKeepsTables, notFoundPolicy } from "./csp-plugin";
+import { contentSecurityPolicy, familyKeepsTables, notFoundPage, notFoundPolicy } from "./csp-plugin";
 
 /** One directive's sources, as the browser reads them. */
 function sources(policy: string, directive: string): string[] {
@@ -80,5 +80,39 @@ describe("a family that keeps a shared table", () => {
     expect(familyKeepsTables({ salvageRights: { sharedTables: "yes" } })).toBe(false);
     expect(familyKeepsTables({})).toBe(false);
     expect(familyKeepsTables(null)).toBe(false);
+  });
+});
+
+describe("the built 404 page", () => {
+  const source = readFileSync(join(import.meta.dirname, "../public/404.html"), "utf8");
+  /** Runs the page's script at an address and says where it sends the visitor and what it leaves for the app. */
+  function visit(path: string, base: string, games: string[]) {
+    const script = /<script>([\s\S]*?)<\/script>/.exec(notFoundPage(source, base, games))?.[1] ?? "";
+    const sent: string[] = [];
+    const kept: string[] = [];
+    const run = new Function("location", "sessionStorage", script);
+    run({ pathname: path, search: "?a=1", hash: "", replace: (to: string) => sent.push(to) }, { setItem: (_key: string, value: string) => kept.push(value) });
+    return { sent, kept };
+  }
+
+  it("sends a deep link to the game it belongs to, and everything else to the wrapper", () => {
+    const at = (path: string) => visit(path, "/salvage-rights/", ["mek", "mek-two"]).sent;
+    expect(at("/salvage-rights/mek/units/7")).toEqual(["/salvage-rights/mek/"]);
+    expect(at("/salvage-rights/mek-two/units")).toEqual(["/salvage-rights/mek-two/"]);
+    expect(at("/salvage-rights/battletech/classic/home")).toEqual(["/salvage-rights/"]);
+    expect(at("/salvage-rights/mek-three/x")).toEqual(["/salvage-rights/"]);
+    expect(visit("/mek/x", "/", ["mek"]).sent).toEqual(["/mek/"]);
+  });
+
+  it("remembers the whole address, and never sends a missing front page to itself", () => {
+    expect(visit("/salvage-rights/mek/x", "/salvage-rights/", ["mek"]).kept).toEqual(["/salvage-rights/mek/x?a=1"]);
+    expect(visit("/salvage-rights/mek/", "/salvage-rights/", ["mek"]).sent).toEqual(["/salvage-rights/"]);
+  });
+
+  it("works with no games, and its policy names the filled-in script", () => {
+    expect(visit("/salvage-rights/x/y", "/salvage-rights/", []).sent).toEqual(["/salvage-rights/"]);
+    const page = notFoundPage(source, "/salvage-rights/", ["mek"]);
+    expect(page).not.toMatch(/%[A-Z_]+%/);
+    expect(page).toContain(notFoundPolicy(page).split("'")[3]);
   });
 });

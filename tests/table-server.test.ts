@@ -513,6 +513,39 @@ describe("the other routes", () => {
   });
 });
 
+describe("games that are apps of their own", () => {
+  /** A site that answers every unknown address with the wrapper's front page, as FreeBuff Sites does. */
+  const site = (list: string): TableServerEnv["ASSETS"] => ({
+    fetch(request: Request) {
+      const { pathname } = new URL(request.url);
+      const files: Record<string, string> = { "/modules.json": list, "/mek/": "mek front page", "/mek/readme.html": "mek readme" };
+      return Promise.resolve(new Response(files[pathname] ?? "wrapper"));
+    },
+  });
+  /** A fresh copy of the Worker, since it reads the list of games once. */
+  async function open(list: string) {
+    vi.resetModules();
+    const fresh = ((await import("../deploy/sites/worker.js")) as { default: typeof server }).default;
+    return async (path: string, accept = "text/html") =>
+      (await fresh.fetch(new Request(`${BASE}${path}`, { headers: { accept } }), { ...env, ASSETS: site(list) })).text();
+  }
+
+  it("gives a game's deep link that game's front page, and leaves files and other addresses alone", async () => {
+    const at = await open(JSON.stringify([{ id: "mek" }]));
+    expect(await at("/mek/")).toBe("mek front page");
+    expect(await at("/mek/units/7")).toBe("mek front page");
+    expect(await at("/mek/readme.html")).toBe("mek readme");
+    expect(await at("/mek-two/units")).toBe("wrapper");
+    expect(await at("/battletech/classic/home")).toBe("wrapper");
+    expect(await at("/mek/data", "*/*")).toBe("wrapper");
+  });
+
+  it("treats a site with no list as one with no games", async () => {
+    const at = await open("<html>wrapper</html>");
+    expect(await at("/mek/units/7")).toBe("wrapper");
+  });
+});
+
 describe("the Classic map board, played by orders", () => {
   /** An open field where each side's starting hex is in the other's reach. */
   const field: MapFile = {

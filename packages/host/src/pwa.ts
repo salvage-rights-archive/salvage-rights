@@ -123,6 +123,16 @@ function dismissOfflineReady() {
   set({ offlineReady: false });
 }
 
+/** Where this app's own worker runs. A game with a folder of its own on this site has another worker, with a scope below this one. */
+const ownScope = (): string => new URL(import.meta.env.BASE_URL, window.location.href).href;
+
+/** This app's worker, never a game's: the browser answers with the closest one, which may belong to another app. */
+async function ownRegistration(): Promise<ServiceWorkerRegistration | undefined> {
+  const scope = ownScope();
+  const registration = await navigator.serviceWorker.getRegistration(scope);
+  return registration?.scope === scope ? registration : undefined;
+}
+
 /** Asks the waiting worker to take over, then reloads once it has. Does nothing while there are unsaved changes. */
 export async function applyUpdate(): Promise<"applied" | "unsaved"> {
   if (hasUnsavedEdits()) {
@@ -130,7 +140,7 @@ export async function applyUpdate(): Promise<"applied" | "unsaved"> {
     return "unsaved";
   }
   set({ updateBlocked: false });
-  const registration = await navigator.serviceWorker.getRegistration();
+  const registration = await ownRegistration();
   reloadOnTakeover = true;
   registration?.waiting?.postMessage("SKIP_WAITING");
   return "applied";
@@ -138,7 +148,7 @@ export async function applyUpdate(): Promise<"applied" | "unsaved"> {
 
 /** Asks the running worker for its version, or null when none runs. */
 export async function workerVersion(): Promise<string | null> {
-  const worker = (await navigator.serviceWorker.getRegistration())?.active;
+  const worker = (await ownRegistration())?.active;
   if (!worker) return null;
   return new Promise((done) => {
     const channel = new MessageChannel();
@@ -153,14 +163,14 @@ export async function workerVersion(): Promise<string | null> {
 }
 
 export interface ResetDeps {
-  registrations(): Promise<readonly { unregister(): Promise<boolean> }[]>;
+  registrations(): Promise<readonly { readonly scope: string; unregister(): Promise<boolean> }[]>;
   cacheNames(): Promise<string[]>;
   deleteCache(name: string): Promise<boolean>;
   reload(): void;
 }
 
 /**
- * Unregisters the worker, deletes this app's caches and reloads. The saved 'Mechs, the settings and the kept copies of the Dig Digests are in IndexedDB and
+ * Unregisters this app's worker, deletes its caches and reloads. The games beside it on the site keep theirs. The saved 'Mechs, the settings and the kept copies of the Dig Digests are in IndexedDB and
  * are not touched, and neither are caches that belong to anything else.
  */
 export async function resetAppCache(
@@ -174,7 +184,8 @@ export async function resetAppCache(
   },
 ): Promise<void> {
   try {
-    await Promise.all((await deps.registrations()).map((registration) => registration.unregister()));
+    const scope = ownScope();
+    await Promise.all((await deps.registrations()).filter((registration) => registration.scope === scope).map((registration) => registration.unregister()));
     await Promise.all((await deps.cacheNames()).filter((name) => name.startsWith(CACHE_PREFIX) || name.startsWith(OCR_CACHE_PREFIX)).map(deps.deleteCache));
     try {
       localStorage.removeItem(ANNOUNCED_KEY);

@@ -8,6 +8,11 @@ export const SERVICE_WORKER_FILE = "sw.js";
 export const MANIFEST_FILE = "manifest.webmanifest";
 /** Every cache this app makes starts with this, so "reset" can clear ours and nobody else's. */
 export const CACHE_PREFIX = "sr-shell-";
+/**
+ * The cache prefix of a game that is an app of its own on this site. It does not start with the wrapper's prefix, because a wrapper that updates
+ * deletes everything that does. The colons keep "mek" from matching "mek-two": an id has none.
+ */
+export const gameCachePrefix = (id: string): string => `sr-app:${id}:`;
 
 /** Files that are never precached: the worker itself, source maps, and the Pages fallback (the worker replaces it). */
 const NOT_PRECACHED = [SERVICE_WORKER_FILE, "404.html", ".nojekyll"];
@@ -24,11 +29,15 @@ export interface PwaOptions {
   backgroundColor: string;
 }
 
-/** Build files to precache: everything except the worker, maps and the 404 page. Sorted, with `/` separators. */
-export function precacheFiles(files: string[]): string[] {
+/**
+ * Build files to precache: everything except the worker, maps, the 404 page and the games placed in folders of their own (`games`), which each keep
+ * their own files. Sorted, with `/` separators.
+ */
+export function precacheFiles(files: string[], games: readonly string[] = []): string[] {
   return files
     .map((file) => file.replaceAll("\\", "/"))
     .filter((file) => !file.endsWith(".map") && !NOT_PRECACHED.includes(file) && !file.startsWith(OCR_FOLDER))
+    .filter((file) => !games.some((id) => file.startsWith(`${id}/`)))
     .sort();
 }
 
@@ -75,17 +84,20 @@ export function manifestJson(options: PwaOptions): string {
  * install fetches every file fresh into a cache named for the version; the new worker then waits until the page asks
  * it to take over; activation deletes the older caches; same-origin GETs come from the cache; a page navigation is
  * answered with the app shell (the SPA decides what to show), so deep links work offline. Everything else, including
- * every request to mordel.net, is left to the network untouched.
+ * every request to mordel.net, is left to the network untouched. So is every address of a game with a folder of its own (`games`, by id): the game's
+ * own worker answers it once the game is on the device. A game that uses this worker passes its own `prefix`.
  */
-export function serviceWorkerSource(version: string, base: string, urls: string[]): string {
-  const cacheName = `${CACHE_PREFIX}${version}`;
+export function serviceWorkerSource(version: string, base: string, urls: string[], options: { games?: readonly string[]; prefix?: string } = {}): string {
+  const prefix = options.prefix ?? CACHE_PREFIX;
+  const cacheName = `${prefix}${version}`;
   return `// Salvage Rights service worker, written by the build (vite/pwa-plugin.ts). Do not edit.
 const VERSION = ${JSON.stringify(version)};
 const CACHE = ${JSON.stringify(cacheName)};
-const PREFIX = ${JSON.stringify(CACHE_PREFIX)};
+const PREFIX = ${JSON.stringify(prefix)};
 const BASE = ${JSON.stringify(base)};
 const SHELL = BASE + "index.html";
 const URLS = ${JSON.stringify(urls)};
+const GAMES = ${JSON.stringify((options.games ?? []).map((id) => `${base}${id}`))};
 const OCR_PREFIX = ${JSON.stringify(OCR_CACHE_PREFIX)};
 const OCR_FOLDER = BASE + ${JSON.stringify(OCR_FOLDER)};
 
@@ -131,6 +143,7 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin || !url.pathname.startsWith(BASE)) return;
+  if (GAMES.some((game) => url.pathname === game || url.pathname.startsWith(game + "/"))) return;
   if (url.pathname.startsWith(OCR_FOLDER)) {
     event.respondWith(fromReaderCache(request).catch(networkError));
     return;
@@ -157,12 +170,23 @@ function listFiles(dir: string): string[] {
   });
 }
 
+/** Writes the worker of the finished build in `dir`, served at `base`. */
+export function writeServiceWorker(dir: string, base: string, options: { games?: readonly string[]; prefix?: string } = {}): void {
+  const files = precacheFiles(
+    listFiles(dir).map((file) => relative(dir, file)),
+    options.games,
+  );
+  const version = cacheVersion(files.map((file) => ({ file, content: readFileSync(join(dir, file)) })));
+  const urls = files.map((file) => `${base}${file}`);
+  writeFileSync(join(dir, SERVICE_WORKER_FILE), serviceWorkerSource(version, base, urls, options));
+}
+
 /**
  * Writes the manifest and the service worker for the edition being built. The manifest is a normal build asset; the
  * worker is written last, after every other file (including the public ones) is in the build folder, so its list and
  * version cover the whole edition. In the dev server only the manifest is served; no worker runs there.
  */
-export function pwaPlugin(options: PwaOptions): Plugin {
+export function pwaPlugin(options: PwaOptions, games: readonly string[] = []): Plugin {
   let outDir = "";
   return {
     name: "salvage-rights-pwa",
@@ -182,10 +206,7 @@ export function pwaPlugin(options: PwaOptions): Plugin {
       order: "post",
       handler() {
         if (outDir === "") return;
-        const files = precacheFiles(listFiles(outDir).map((file) => relative(outDir, file)));
-        const version = cacheVersion(files.map((file) => ({ file, content: readFileSync(join(outDir, file)) })));
-        const urls = files.map((file) => `${options.base}${file}`);
-        writeFileSync(join(outDir, SERVICE_WORKER_FILE), serviceWorkerSource(version, options.base, urls));
+        writeServiceWorker(outDir, options.base, { games });
       },
     },
   };
