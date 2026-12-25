@@ -18,6 +18,12 @@ export const SCENARIO_PLAY_OPTION_IDS: Readonly<Record<string, string>> = {
   "scenario.setup-distance": "A limit on how near a side's units may start to a named unit",
   "scenario.ammo-explosion-transfer": "An ammunition explosion damages the units it touches",
   "scenario.first-initiative": "A side holds the initiative in the first round",
+  "scenario.guns-may-burst": "A gun may explode when it fires, more likely with each shot",
+  "scenario.mines": "Charges in hexes noted in secret, set off by the side that laid them",
+  "scenario.entrenchments": "Dug-in hexes that make one platoon harder to hit",
+  "scenario.close-assault": "Infantry in a slow 'Mech's hex may attack chosen parts of it",
+  "scenario.search-turns": "One-minute turns in which a 'Mech searches a building",
+  "scenario.traps": "Hidden traps that go off when their hex is searched",
 };
 
 /** Whether an id names a play option this build knows: one in the registry, or a scenario-only rule listed above. */

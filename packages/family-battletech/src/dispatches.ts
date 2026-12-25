@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-25",
     kind: "added",
+    title: "Three nights with Galt's Company, more or less",
+    text: "Three scenarios from Stardate, 1987, are in the map board's scenario list. River Crossing: twelve 'Mechs, one river, nine fortifications, and two guns that may blow up their own crews. Flesh and Steel: a scout lance against a whole battalion on foot. Terminus: search a city for anything worth carrying before twelve Vindicators come home. The colonel's uniform is worth fifteen points. We did not ask.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "added",
+    title: "Death from above, by appointment",
+    text: "The fifth and last of the old Stardate rules for the map board: air strikes. Call for fighters, see how many tons answer, choose them, and wait. A Seydlitz gets there first; a loaded Thunderbird takes its time. When they arrive they strafe, strike or drop bombs, and the bombs do not check whose 'Mech is under them. Switch on Air spotting and air strikes under Optional rules.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "added",
     title: "Punch out",
     text: "A fourth old rule for the map board, from Stardate magazine, 1987: a MechWarrior can eject. Roll to get clear of the 'Mech, then roll to land, and hope for open ground. A warrior with time to spare may climb out by hand instead, and climb back in later. Switch on Ejection under Optional rules.",
   },

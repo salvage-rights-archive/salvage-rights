@@ -165,8 +165,11 @@ export function loadScenario(scenario: Scenario, options: { edition: string | nu
     const zone = map.deploy[which].hexes;
     for (const entry of side.roster) {
       let figures: UnitFigures;
+      let men: number | undefined;
       if ("stock" in entry.design) {
-        figures = { ...entry.design.stock };
+        const { troopers, ...stock } = entry.design.stock;
+        figures = stock;
+        men = troopers;
       } else {
         const found = options.figures(entry.design, options.edition);
         if (found === null) {
@@ -192,6 +195,7 @@ export function loadScenario(scenario: Scenario, options: { edition: string | nu
         ...(figures.weight === undefined ? {} : { weight: figures.weight }),
         ...(figures.body === undefined ? {} : { body: figures.body }),
         ...(figures.weapons === undefined ? {} : { weapons: figures.weapons }),
+        ...(men === undefined ? {} : { troopers: { left: men, full: men, divisor: 1, mechanized: false } }),
         ...(entry.pilot === undefined ? {} : { pilot: { name: entry.pilot.name, ...(entry.pilot.piloting === undefined ? {} : { piloting: entry.pilot.piloting }), ...(entry.pilot.gunnery === undefined ? {} : { gunnery: entry.pilot.gunnery }), ...(entry.pilot.rating === undefined ? {} : { rating: entry.pilot.rating }) } }),
         ...(note === undefined && entry.note === undefined ? {} : { note: [note, entry.note].filter((part): part is string => part !== undefined).join(" ") }),
       };

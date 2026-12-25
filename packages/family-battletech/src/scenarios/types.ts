@@ -39,6 +39,8 @@ export interface StockFigures {
   role: "mech" | "vehicle" | "vtol" | "artillery" | "infantry";
   tons: number;
   move: number;
+  /** A foot or jump platoon's men. Such a unit weighs 0 on the board. */
+  troopers?: number;
 }
 
 export type SkillRating = "green" | "regular" | "veteran" | "elite";
