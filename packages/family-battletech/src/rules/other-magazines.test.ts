@@ -4,6 +4,7 @@ import { apocryphalIn, rulesetOf } from "../data/rulesets";
 import { bookName } from "../data/editions";
 import { isMagazineDesign, magazineDesignId, magazineListFor } from "../data/battletechnology-designs";
 import type { MagazineMechSpec } from "../data/battletechnology-designs";
+import { MAGAZINE_AERO_DESIGNS, magazineAeroListFor } from "../data/battletechnology-aero";
 import { OTHER_MAGAZINE_DESIGNS } from "../data/other-magazines";
 import type { Catalog } from "./catalog";
 import { loadCatalog } from "./catalog";
@@ -11,6 +12,9 @@ import { runChecks } from "./checks";
 import type { MechRecord } from "./mech";
 import { weights } from "./mech";
 import { magazineDesignOf } from "./battletechnology-designs";
+import { craftHeat, craftMaxThrust, craftTally, engineRating, fighterArmor, fighterHeat, fighterSI, fighterTally, fuelPoints, maxThrust } from "./aero";
+import { aeroOfficialState, checkAero } from "./aero-checks";
+import { aeroMagazineList, magazineAeroRecord } from "./aero-ready-made";
 import { officialState } from "./official";
 import { checkVehicle, vehicleOfficialState } from "./vehicle/checks";
 import { vehicleTally } from "./vehicle/vehicle";
@@ -107,6 +111,51 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
     expect(build("magazine-sd3-6-mte-12c", "fourth-edition").unit.rulesLevel).toBe("standard");
   });
 
+  it("builds the five fighters of Stardate as their sheets print them, to the ton, canon in the FASA-era AeroTech books", () => {
+    const fighters = MAGAZINE_AERO_DESIGNS.filter((spec) => spec.issue === "SD3-3" && spec.unitType === "aerospace-fighter");
+    const seen = fighters.map((spec) => {
+      const r = magazineAeroRecord(spec, "compendium-1990", catalog);
+      expect(fighterTally(r, catalog), spec.model).toMatchObject({ total: spec.tons, unknown: [] });
+      expect(checkAero(r, catalog).filter((finding) => finding.level === "error"), spec.model).toEqual([]);
+      expect(aeroOfficialState(r).official, spec.model).toBe(true);
+      const armor = fighterArmor(r);
+      expect([spec.model, armor.allocated]).toEqual([spec.model, (armor.bought ?? 0) + armor.free]);
+      return [spec.model, engineRating(r), maxThrust(r), fighterSI(r), fuelPoints(r), fighterHeat(r).total];
+    });
+    expect(seen).toEqual([["GDF-L4", 135, 17, 11, 45, 10], ["TR-11A", 360, 12, 8, 150, 10], ["SL-23", 60, 6, 4, 105, 12], ["F-95", 160, 6, 8, 150, 22], ["ARN-E1", 50, 6, 4, 75, 10]]);
+    for (const spec of fighters) {
+      const id = magazineDesignId(spec);
+      expect(id.startsWith("magazine-sd3-3-"), id).toBe(true);
+      expect(magazineAeroListFor("tw-tm-so").find((one) => one.id === id)?.apocryphal, id).toBe(true);
+      // The Manual is of 1987, the issue's own year, and builds each without a fault.
+      expect(magazineAeroListFor("manual-1987").some((one) => one.id === id && one.apocryphal !== true), id).toBe(true);
+      expect(checkAero(magazineAeroRecord(spec, "manual-1987", catalog), catalog).filter((finding) => finding.level === "error"), id).toEqual([]);
+    }
+    // BattleSpace takes fighters from 20 tons, so not the 15-ton Gadfly.
+    const inBattleSpace = aeroMagazineList("battlespace").map((one) => one.id);
+    expect(fighters.filter((spec) => !inBattleSpace.includes(magazineDesignId(spec))).map((spec) => spec.model)).toEqual(["GDF-L4"]);
+  });
+
+  it("builds the Cavalier DropShips of Stardate as printed, and says by how much their parts are over the 600 tons", () => {
+    const ships = MAGAZINE_AERO_DESIGNS.filter((spec) => spec.chassis === "Cavalier");
+    const seen = ships.map((spec) => {
+      const r = magazineAeroRecord(spec, "aerotech2", catalog);
+      expect(aeroOfficialState(r), spec.model).toMatchObject({ official: true, page: spec.page });
+      // The five printed areas add to 480 points, the 30 tons at 16 a ton, and the four facings to the same.
+      expect(r.armor.points, spec.model).toEqual({ NO: 125, LW: 110, RW: 110, AF: 135 });
+      expect(spec.slips, spec.model).toHaveLength(2);
+      expect(spec.slips?.every((slip) => slip.startsWith("Undetermined: ")), spec.model).toBe(true);
+      expect(checkAero(r, catalog).filter((finding) => finding.level === "error").map((finding) => finding.check), spec.model).toHaveLength(2);
+      const { total, unknown } = craftTally(r, catalog);
+      expect(unknown, spec.model).toEqual([]);
+      return [spec.model, craftMaxThrust(r), craftHeat(r)?.total, total];
+    });
+    expect(seen).toEqual([["Courier", 8, 42, 626.16], ["Transport", 8, 47, 656.16]]);
+    // The Compendium builds no DropShip; the later books list both as Licensed non-canon.
+    const listed = (edition: string) => magazineAeroListFor(edition).filter((one) => one.name.endsWith("Cavalier")).map((one) => one.apocryphal === true);
+    expect(["compendium-1990", "aerotech2", "aerotech2-revised", "tw-tm-so"].map(listed)).toEqual([[], [false, false], [true, true], [true, true]]);
+  });
+
   it("offers the sonic cannon and the housing frame at Licensed non-canon in every edition from 1988 on", () => {
     for (const [id, page] of [["sonic-cannon-is", 44], ["housing-frame-is", 42]] as const) {
       expect(catalog.byId(id)?.rulesLevel, id).toBe("licensed-noncanon");
@@ -123,7 +172,7 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
       expect([edition, said("standard"), said("licensed-noncanon")]).toEqual([edition, 1, 0]);
     }
     const cannon = catalog.byId("sonic-cannon-is");
-    expect([cannon?.tons, cannon?.slots, cannon?.heat, cannon?.damage]).toEqual([5, 2, 5, "10"]);
+    expect([cannon?.tons, cannon?.slots, cannon?.heat, cannon?.damage, cannon?.range]).toEqual([5, 2, 5, "10", [0, 3, 6, 9]]);
     expect(cannon?.printedNote).toContain("prints no range");
   });
 });

@@ -111,7 +111,8 @@ describe("which AeroTech edition offers each design", () => {
     // The Compendium builds no DropShip.
     expect(editions.map((edition) => kind(edition, "SRK"))).toEqual(["none", "none", "none", "none", "canon", "licensed", "licensed"]);
     expect(aeroReadyMadeBuilder("compendium-1990")).toBeDefined();
-    expect(aeroReadyMadeBuilder("manual-1987")).toBeUndefined();
+    // The Manual takes none of BattleTechnology's, which came later, but the fighters Stardate printed in its own year.
+    expect(magazineAeroListFor("manual-1987").every((design) => design.id.startsWith("magazine-sd3-3-"))).toBe(true);
   });
 });
 

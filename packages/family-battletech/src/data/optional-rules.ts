@@ -2,7 +2,7 @@
 // (maps/play-options-registry.ts): an id, the words for a checkbox, where it is printed, and how it stands in an edition. The two
 // kinds keep their own lists and their own effects; this file holds the shared shape and the one question both ask, "is it canon here?".
 import type { RulesLevel } from "./chassis";
-import { magazineEditionsOf } from "./battletechnology-designs";
+import { magazineEditionsOf } from "./magazine-editions";
 
 export interface OptionalRule {
   /** The key a record or a board saves. */

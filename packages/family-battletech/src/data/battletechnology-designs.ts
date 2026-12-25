@@ -10,9 +10,11 @@
 // Where the printed figures do not add up, the owner's ruling of 2026-12-10 holds: the figure the rules need is stored and the slip starts "Corrected from
 // the original print: " (data/print-correction.ts), or, where the rules cannot say which figure is the slip, the print is kept and the slip says it is
 // undetermined. The magazine prints no price and no Battle Value for any of these, and a year of manufacture for one only (the Wolfman, 2986).
-import { BOOKS, EDITIONS, LEGACY_EDITIONS, offeredEditions } from "./editions";
-import { battletechnologyBook, BATTLETECHNOLOGY_ISSUES, FASA_LICENCE_ENDED } from "./battletechnology-books";
+export { magazineEditionsOf } from "./magazine-editions";
+export type { PrintedEdition } from "./magazine-editions";
+import { battletechnologyBook, BATTLETECHNOLOGY_ISSUES } from "./battletechnology-books";
 import { BATTLETECHNOLOGY_NEW_DESIGNS, BATTLETECHNOLOGY_NEW_ISSUES } from "./battletechnology-16-21";
+import { magazineEditionsOf } from "./magazine-editions";
 import { OTHER_MAGAZINE_DESIGNS } from "./other-magazines";
 import { OTHER_MAGAZINE_ISSUES, otherMagazineIssue } from "./other-magazines-books";
 import { apocryphalIn, buildsUnitType, partOffered, rulesetOf } from "./rulesets";
@@ -804,32 +806,6 @@ export const issueYear = (issue: string): number => [...BATTLETECHNOLOGY_ISSUES,
 
 /** The in-universe year of an issue's masthead, which a design at Licensed non-canon in a dated edition is given (the magazine prints no year of its own for a design). */
 export const issueInUniverseYear = (issue: string): number => [...BATTLETECHNOLOGY_ISSUES, ...BATTLETECHNOLOGY_NEW_ISSUES, ...OTHER_MAGAZINE_ISSUES].find((one) => one.id === issue)?.inUniverse ?? 3025;
-
-/** An edition as the year split reads it: its id and its books (the Classic and the AeroTech editions both have them). */
-export interface PrintedEdition {
-  id: string;
-  books: readonly { role: string; title: string }[];
-}
-
-/** The Classic editions the build offers. */
-const offeredClassic = (): PrintedEdition[] => {
-  const offered = new Set(offeredEditions().map((edition) => edition.id));
-  return [...EDITIONS, ...LEGACY_EDITIONS].filter((edition) => offered.has(edition.id));
-};
-
-/** Where a design of the given year is canon (the FASA-era books printed in or after it) and where it is apocryphal (every later book), by edition id. The editions looked at are the Classic ones
- * unless the caller names another family's (the AeroTech editions, data/battletechnology-aero.ts), so the owner's one ruling serves every family. */
-export function magazineEditionsOf(year: number, among: readonly PrintedEdition[] = offeredClassic()): { canon: string[]; apocryphal: string[] } {
-  const canon: string[] = [];
-  const apocryphal: string[] = [];
-  for (const edition of among) {
-    const title = edition.books.find((book) => book.role === "play")?.title ?? "";
-    const printed = Object.hasOwn(BOOKS, title) ? Number(BOOKS[title]?.printed.slice(0, 4)) : undefined;
-    if (printed === undefined || printed < year) continue;
-    (printed <= FASA_LICENCE_ENDED ? canon : apocryphal).push(edition.id);
-  }
-  return { canon, apocryphal };
-}
 
 /** Where a design is canon and where it is apocryphal. A Land-Air 'Mech printed after every FASA-era book that builds one (the Compendium of 1990 is the last, the Total Warfare and BCR/TM rules the next) is
  * offered as canon by the nearest FASA-era books that build it, going back from its year (owner ruling 2026-12-11), and as apocryphal by the newer books that build it. Any other design follows its year. */

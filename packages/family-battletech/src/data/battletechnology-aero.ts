@@ -90,6 +90,76 @@ export const MAGAZINE_AERO_DESIGNS: readonly MagazineAeroSpec[] = [
       "The sheet's 21 small craft cubicles weigh 210 tons; the rules weigh each cubicle at 200 tons, which 21 of would not fit the hull, so the record carries no small craft bay and the rest of the weight stays unused. The rules cannot say which figure is the slip (undetermined).",
     ],
   },
+  // Stardate Vol. 3 No. 3 (1987), "Five of a Kind", by John A. Theisen: a fighter for each Successor State (the sheets, pp. 132-133). Each weighs exactly what its sheet says.
+  {
+    family: "aero", issue: "SD3-3", page: 132, chassis: "Gadfly", model: "GDF-L4", unitType: "aerospace-fighter", tons: 15, safe: 11, fuelTons: 3,
+    armor: { type: "standard", tons: 2.5, points: { CP: 10, NO: 9, LW: 6, RW: 6, FU: 13, EN: 6 } },
+    heatSinks: { type: "single", count: 0 },
+    mounts: [["NO", ML], ["NO", ML]],
+  },
+  {
+    family: "aero", issue: "SD3-3", page: 132, chassis: "Traverse", model: "TR-11A", unitType: "aerospace-fighter", tons: 60, safe: 8, fuelTons: 10,
+    armor: { type: "standard", tons: 11, points: { CP: 13, NO: 45, LW: 28, RW: 28, FU: 48, EN: 24 } },
+    heatSinks: { type: "single", count: 0 },
+    mounts: [["AF", "lrm-5-is"], ["AF", "ammo-lrm-5-is", 1]],
+  },
+  {
+    family: "aero", issue: "SD3-3", page: 132, chassis: "Siren", model: "SL-23", unitType: "aerospace-fighter", tons: 30, safe: 4, fuelTons: 7,
+    armor: { type: "standard", tons: 8, points: { CP: 14, NO: 31, LW: 17, RW: 17, FU: 43, EN: 16 } },
+    heatSinks: { type: "single", count: 2 },
+    mounts: [["NO", "ppc-is"], ["NO", "small-laser-is"], ["AF", ML]],
+    notes: { printed: "The text says many pilots have the PPC taken out for four medium lasers and more heat sinks. It prints no figures for that, so it is not built." },
+    slips: [corrected("the sheet weighs the small laser at 5 tons; it weighs half a ton, and with that the parts make the 30 tons")],
+  },
+  {
+    family: "aero", issue: "SD3-3", page: 132, chassis: "Cyclone", model: "F-95", unitType: "aerospace-fighter", tons: 80, safe: 4, fuelTons: 10,
+    armor: { type: "standard", tons: 15, points: { CP: 16, NO: 62, LW: 39, RW: 39, FU: 62, EN: 32 } },
+    heatSinks: { type: "single", count: 12 },
+    mounts: [
+      ["NO", "srm-6-is"], ["NO", "ammo-srm-6-is", 2], ["NO", ML], ["NO", ML], ["NO", ML],
+      ...["LW", "RW"].flatMap((arc) => [[arc, "lrm-15-is"], [arc, "ammo-lrm-15-is", 3], [arc, ML], [arc, ML]] as const), ["AF", ML], ["AF", ML],
+    ],
+  },
+  {
+    family: "aero", issue: "SD3-3", page: 133, chassis: "Ariane", model: "ARN-E1", unitType: "aerospace-fighter", tons: 25, safe: 4, fuelTons: 5,
+    armor: { type: "standard", tons: 5.5, points: { CP: 13, NO: 23, LW: 11, RW: 11, FU: 29, EN: 11 } },
+    heatSinks: { type: "single", count: 0 },
+    mounts: [["NO", "ac-5-is"], ["NO", "ammo-ac-5-is", 1], ["NO", ML]],
+  },
+  // Stardate Vol. 3 No. 3 (1987), the Cavalier class DropShip, by C. W. Hess (pp. 181-184): one hull, printed as a courier and as a transport.
+  // The sheets print heat sinks in total (42 and 47); the engine gives 9 free in each edition that builds a DropShip, so the record adds 33 and 38.
+  {
+    family: "aero", issue: "SD3-3", page: 183, chassis: "Cavalier", model: "Courier", unitType: "dropship", shape: "aerodyne", use: "military", tons: 600, safe: 5, si: 8, fuelTons: 83,
+    armor: { type: "standard", tons: 30, points: { NO: 90, RW: 75, LW: 75, FU: 140, EN: 100 } },
+    heatSinks: { type: "single", count: 33 },
+    mounts: [
+      ...["NO", "AF"].flatMap((arc) => [[arc, LL], [arc, ML], [arc, ML]] as const),
+      ...["LW", "RW"].flatMap((arc) => [[arc, LL], [arc, "lrm-15-is"], [arc, "ammo-lrm-15-is", 1]] as const),
+    ],
+    crew: 6,
+    bays: [{ kind: "small-craft", capacity: 1, doors: 1 }, { kind: "cargo", capacity: 15, doors: 1 }],
+    notes: { printed: "Overthrust 8, 42 heat sinks in all and 1,162 fuel points at 14 a ton. The sheet also counts 4 passengers and the text an escape pod; neither has a printed weight, so the record leaves both out. The two tons of LRM ammunition are read as one for each wing's rack." },
+    slips: [
+      undetermined("the sheet prints 600 tons and no weights for the parts. By the rules the parts come to about 626 tons (the 195-ton engine and the 200-ton small craft bay are the largest), and the weight check reports the difference (26 or 27, by the edition's rounding). The rules do not say which figure is the slip, so the record keeps the printed ones."),
+      undetermined("the sheet prints a crew of 6; the rules ask 5 to run the ship and 2 gunners, and the crew check reports the one missing."),
+    ],
+  },
+  {
+    family: "aero", issue: "SD3-3", page: 184, chassis: "Cavalier", model: "Transport", unitType: "dropship", shape: "aerodyne", use: "military", tons: 600, safe: 5, si: 8, fuelTons: 83,
+    armor: { type: "standard", tons: 30, points: { NO: 90, RW: 75, LW: 75, FU: 140, EN: 100 } },
+    heatSinks: { type: "single", count: 38 },
+    mounts: [
+      ...["NO", "AF"].flatMap((arc) => [[arc, LL], [arc, ML], [arc, ML]] as const),
+      ...["LW", "RW"].flatMap((arc) => [[arc, "ppc-is"], [arc, "lrm-15-is"], [arc, "ammo-lrm-15-is", 2], [arc, ML], [arc, ML]] as const),
+    ],
+    crew: 6,
+    bays: [{ kind: "cargo", capacity: 150, doors: 1 }, { kind: "cargo", capacity: 80, doors: 1 }],
+    notes: { printed: "Overthrust 8, 47 heat sinks in all and 1,162 fuel points at 14 a ton. The 230 tons of cargo lie in an aft hold of 150 tons and a forward one of 80, and take 16 light vehicles at most. The text describes a rebuilt transport, the Vendetta (a nose PPC, LRM 20s and more wing lasers, for staterooms, a large laser and the LRM 15s), but prints no sheet for it, so it is not built." },
+    slips: [
+      undetermined("the sheet prints 600 tons and no weights for the parts. By the rules the parts come to about 656 tons (the 230 tons of cargo and the 195-ton engine are the largest), and the weight check reports the difference (56 or 57, by the edition's rounding). The rules do not say which figure is the slip, so the record keeps the printed ones."),
+      undetermined("the sheet prints a crew of 6; the rules ask 5 to run the ship and 3 gunners, and the crew check reports the two missing."),
+    ],
+  },
 ];
 
 /** Whether an AeroTech edition builds the design's unit type at its tonnage through the AeroTech construction steps: its type row exists and the weight is inside the band. BattleSpace

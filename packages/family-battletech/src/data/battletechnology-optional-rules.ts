@@ -5,7 +5,7 @@
 // Issue 19 (May-June 3052, copyright 1992): the Field Modification Kits rules (pp. 25-27) and the task force of John, Margarie and Mitsou Forces (pp. 28-29, 31, 37).
 // Issue 20 (July 3053, copyright 1993): Quicksand (pp. 32-34), "One Man, One Death" (pp. 36-40), Random Inclinations for NPCs (p. 42) and Leadership (p. 43).
 import { battletechnologyBook } from "./battletechnology-books";
-import { magazineEditionsOf } from "./battletechnology-designs";
+import { magazineEditionsOf } from "./magazine-editions";
 import { CASUALTY_TABLE } from "./battletechnology-casualties";
 import type { CasualtyRow } from "./battletechnology-casualties";
 import { RPG_EDITION_YEARS, rpgStandingOf } from "./rpg-edition-years";

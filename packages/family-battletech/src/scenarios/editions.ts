@@ -4,7 +4,7 @@
  * Classic edition printed in or after that year, apocryphal (Licensed non-canon) in every later edition, and not offered
  * in an edition printed before it.
  */
-import { magazineEditionsOf } from "../data/battletechnology-designs";
+import { magazineEditionsOf } from "../data/magazine-editions";
 import type { Scenario } from "./types";
 
 export type Availability = "canon" | "apocryphal" | "not-offered";

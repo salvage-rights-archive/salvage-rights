@@ -40,11 +40,11 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     expect(new Set(names).size).toBe(10);
   });
 
-  it("offers each edition its own designs and the editions with none no list", () => {
+  it("offers each edition its own designs, and the Manual of 1987, which prints none, the magazine fighters of its year", () => {
     const at2 = render(<AeroReadyMadeList editionId="aerotech2" catalog={catalog} onAdd={() => undefined} />);
     // The book's own worked fighter, then the Record Sheets' designs under headings that name the readout they came from, then Sampson Mechanized Industries' eight (Fan-made).
     const rows = everyDesign(within(at2.container).getAllByRole("listitem")).map((row) => row.textContent);
-    expect(rows).toHaveLength(72);
+    expect(rows).toHaveLength(79);
     expect(rows.filter((row) => row?.includes("Fan-made, not OFFICIAL"))).toHaveLength(8);
     expect(rows[0]).toContain("EST-R3 Eisensturm, p. 49, OFFICIAL");
     expect(rows.find((row) => row?.startsWith("SYD Z1 Seydlitz"))).toContain("p. 18, OFFICIAL");
@@ -53,8 +53,10 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     const revised = render(<AeroReadyMadeList editionId="aerotech2-revised" catalog={catalog} onAdd={() => undefined} />);
     expect(within(revised.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "WarShips", "More designs for this edition"]);
     cleanup();
-    const none = render(<AeroReadyMadeList editionId="manual-1987" catalog={catalog} onAdd={() => undefined} />);
-    expect(none.container.textContent).toBe("");
+    const manual = render(<AeroReadyMadeList editionId="manual-1987" catalog={catalog} onAdd={() => undefined} />);
+    const fromMagazine = everyDesign(within(manual.container).getAllByRole("listitem")).map((row) => row.textContent ?? "");
+    expect(fromMagazine).toHaveLength(5);
+    for (const row of fromMagazine) expect(row).toContain("OFFICIAL");
   });
 
   it("lists BattleTechnology's designs OFFICIAL in the FASA-era editions and Licensed non-canon, not OFFICIAL, in the later ones, with the slips said in words", () => {
@@ -65,16 +67,16 @@ describe("the AeroTech printed designs, as the list shows them", () => {
       return rows;
     };
     const compendium = rowsOf("compendium-1990");
-    expect(compendium).toHaveLength(3);
+    expect(compendium).toHaveLength(8);
     for (const row of compendium) expect(row).toContain("OFFICIAL");
     expect(compendium.find((row) => row.includes("Wildcat"))).toMatch(/Corrected from the original print/);
     expect(compendium.find((row) => row.includes("Cerberus"))).toMatch(/Kept as printed: .*undetermined/);
     // The current rules also list Sampson Mechanized Industries' four fighters and four large craft (the Archaeology-TRO) and Pleiades Mechworks' DropShip, Fan-made.
     const current = rowsOf("tw-tm-so").filter((row) => !row.includes("Fan-made"));
-    expect(current).toHaveLength(6);
+    expect(current).toHaveLength(13);
     expect(rowsOf("tw-tm-so").filter((row) => row.includes("Fan-made, not OFFICIAL"))).toHaveLength(9);
     for (const row of current) expect(row).toContain("Licensed non-canon here, not OFFICIAL");
-    expect(rowsOf("aerotech2-revised").filter((row) => row.includes("Licensed non-canon"))).toHaveLength(6);
+    expect(rowsOf("aerotech2-revised").filter((row) => row.includes("Licensed non-canon"))).toHaveLength(13);
   });
 
   it("takes one into the player's units as a design of this edition under an id of its own, OFFICIAL as printed", async () => {
@@ -122,8 +124,8 @@ describe("the AeroTech home", () => {
     expect(screen.queryByRole("button", { name: "Add Eagle" })).toBeNull();
     await user.click(screen.getByRole("button", { name: "Build a unit under Total Warfare / TechManual / Strategic Operations" }));
     await waitFor(() => { expect(screen.queryByRole("button", { name: "Add Mjolnir" })).toBeNull(); });
-    // The magazine's six, Sampson Mechanized Industries' eight (four fighters and four large craft) and Pleiades Mechworks' DropShip, Fan-made.
+    // The magazines' thirteen, Sampson Mechanized Industries' eight (four fighters and four large craft) and Pleiades Mechworks' DropShip, Fan-made.
     const shown = (await screen.findByRole("heading", { name: "Ready-made units" })).closest("div");
-    expect(everyDesign([...(shown?.querySelectorAll("li") ?? [])]).filter((row) => row.querySelector("button")?.textContent.startsWith("Add "))).toHaveLength(15);
+    expect(everyDesign([...(shown?.querySelectorAll("li") ?? [])]).filter((row) => row.querySelector("button")?.textContent.startsWith("Add "))).toHaveLength(22);
   });
 });

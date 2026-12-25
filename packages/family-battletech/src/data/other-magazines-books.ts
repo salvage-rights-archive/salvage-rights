@@ -5,6 +5,7 @@
 
 /** id, the year of the copyright line, the in-universe year a dated edition gives a design (the articles describe 3025 and print no masthead year), the title the issue is cited under, and its publisher. */
 export const OTHER_MAGAZINE_ISSUES = [
+  { id: "SD3-3", year: 1987, inUniverse: 3025, title: "Stardate Vol. 3 No. 3", publisher: "Reluctant Publishing, Ltd." },
   { id: "SD3-4", year: 1987, inUniverse: 3025, title: "Stardate Vol. 3 No. 4", publisher: "Reluctant Publishing, Ltd." },
   { id: "SD3-5", year: 1987, inUniverse: 3025, title: "Stardate Vol. 3 No. 5", publisher: "Reluctant Publishing, Ltd." },
   { id: "SD3-6", year: 1987, inUniverse: 3025, title: "Stardate Vol. 3 No. 6", publisher: "Reluctant Publishing, Ltd." },

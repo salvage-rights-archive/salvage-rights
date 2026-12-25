@@ -160,15 +160,18 @@ const WHITE_WOLF: readonly MagazineMechSpec[] = [
 
 export const OTHER_MAGAZINE_DESIGNS: readonly MagazineSpec[] = [...STARDATE_MECHS, ...VEHICLES, ...WHITE_WOLF];
 
-/** The two items White Wolf 9 prints. The issue gives no year, price or Battle Value for either; the year is the floor of 3025, marked inferred. */
+/** The two items White Wolf 9 prints. The issue gives no year, price or Battle Value for either; the year is the floor of 3025, marked inferred.
+ * It gives the sonic cannon no range either, so the ranges are ours, from how sound travels. Above 20 kHz the air swallows about half a decibel a meter (45 dB, all but a thirty-thousandth, in three hexes)
+ * and a beam from a 30 cm muzzle opens some 4 degrees to each side, where a laser's stays a point. Sea water swallows about a hundred and fifty times less, and passes some 12% of the sound into steel where
+ * air passes 0.004%. So the cannon reaches less far than the large laser in air, as far as it in water, and does nothing in a vacuum. The damage and the heat stay as printed. */
 export const OTHER_MAGAZINE_ROWS: EquipmentGroup[] = [
   {
     defaults: { kind: "weapon", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, rulesLevel: "licensed-noncanon", levelInferred: true, cite: { book: "White Wolf Magazine 9", page: 44 }, availability: [{ from: 3025 }] },
     items: [
       {
-        id: "sonic-cannon-is", name: "Sonic Cannon", tons: 5, slots: 2, type: "DE", heat: 5, damage: "10", range: [0, 5, 10, 15], directFire: true,
+        id: "sonic-cannon-is", name: "Sonic Cannon", tons: 5, slots: 2, type: "DE", heat: 5, damage: "10", range: [0, 3, 6, 9], directFire: true,
         printedNote:
-          "The magazine prints no range: 5/10/15 is the large laser's, the weapon many Hawks carry instead. On a hit, roll 2D6: 10 or more is also an internal critical hit. A hit to the head wounds the pilot once, as a fall does. After about a year of use the cannon fires only on a 7 or more, rolled for each shot.",
+          "The magazine prints no range, so the ranges are ours: 3/6/9 in air, which swallows and spreads high sound; 5/10/15 when both the cannon and its target are under water, which carries it well; none in a vacuum, which carries no sound. As printed: on a hit, roll 2D6: 10 or more is also an internal critical hit. A hit to the head wounds the pilot once, as a fall does. After about a year of use the cannon fires only on a 7 or more, rolled for each shot.",
       },
     ],
   },
