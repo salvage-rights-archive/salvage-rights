@@ -396,6 +396,46 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     ],
   },
   {
+    // Issue 11, p. 57 (text only, under Variants), as the two after it: the Titan with a medium laser moved from each arm to the side torso beside it.
+    family: "mech", issue: "11", page: 57, chassis: "Titan", model: "TI-1B", heading: "Titan II", tons: 100, engine: 300, heatSinks: 22, armorFactor: 304, apocryphal: true,
+    armor: { HD: 9, CT: { front: 50, rear: 11 }, LT: { front: 35, rear: 7 }, RT: { front: 35, rear: 7 }, LA: 34, RA: 34, LL: 41, RL: 41 },
+    mounts: [
+      ["ppc-is", "RT"], ["ppc-is", "LT"], ["medium-laser-is", "RA", 2], ["medium-laser-is", "LA", 2], ["medium-laser-is", "RT"], ["medium-laser-is", "LT"], ["srm-4-is", "RT", 2], ["ammo-srm-4-is", "RT"],
+      ["srm-4-is", "LT", 2], ["ammo-srm-4-is", "LT"], ["srm-6-is", "CT"], ["ammo-srm-6-is", "LT"],
+    ],
+    slips: [
+      "The article describes this variant, the Titan II, in words, and its sheet is not printed in the magazine: one medium laser of each arm moves to the side torso.",
+      "The article prints no sheet and no model code for it: the code and the layout follow jymset's record sheet on The LosTech Cache.",
+    ],
+  },
+  {
+    // The jumping variant.
+    family: "mech", issue: "11", page: 57, chassis: "Titan", model: "TI-1J", tons: 100, engine: 300, heatSinks: 20, armorFactor: 304, apocryphal: true,
+    armor: { HD: 9, CT: { front: 50, rear: 11 }, LT: { front: 35, rear: 7 }, RT: { front: 35, rear: 7 }, LA: 34, RA: 34, LL: 41, RL: 41 },
+    mounts: [
+      ["ppc-is", "RT"], ["ppc-is", "LT"], ["medium-laser-is", "RA", 3], ["medium-laser-is", "LA", 3], ["srm-4-is", "RT"], ["ammo-srm-4-is", "RT"], ["srm-4-is", "LT"], ["ammo-srm-4-is", "LT"],
+      ["srm-6-is", "LT"], ["ammo-srm-6-is", "LT"], ["jump-jet-is", "CT"], ["jump-jet-is", "LL"], ["jump-jet-is", "RL"],
+    ],
+    slips: [
+      "The article describes this variant in words, and its sheet is not printed in the magazine: jump jets in place of two SRM 4s and two heat sinks. The six tons that frees are three jets of a 100-ton 'Mech.",
+      "The article prints no sheet and no model code for it: the code and the layout follow jymset's record sheet on The LosTech Cache.",
+    ],
+  },
+  {
+    // The one its opponents call a suicide special, for the five tons of inferno rounds.
+    family: "mech", issue: "11", page: 57, chassis: "Titan", model: "TI-1SS", tons: 100, engine: 300, heatSinks: 22, armorFactor: 304, apocryphal: true,
+    armor: { HD: 9, CT: { front: 50, rear: 11 }, LT: { front: 35, rear: 7 }, RT: { front: 35, rear: 7 }, LA: 34, RA: 34, LL: 41, RL: 41 },
+    mounts: [
+      ["ppc-is", "RT"], ["ppc-is", "LT"], ["medium-laser-is", "RA", 3], ["medium-laser-is", "LA", 3], ["srm-4-is", "RT"], ["ammo-srm-4-is", "RT"], ["srm-4-is", "LT"], ["ammo-srm-4-is", "LT"],
+      ["srm-4-is", "CT"], ["srm-2-is", "CT"], ["ammo-srm-2-is", "RT", 2], ["ammo-srm-2-is", "LT", 3],
+    ],
+    slips: [
+      "The article describes this variant in words, and its sheet is not printed in the magazine: an SRM 4 for the SRM 6, less SRM 4 ammunition, and an SRM 2 with five tons of infernos. Read so it is 4 tons too heavy, so one SRM 4 of each side torso is left out, as jymset's record sheet does.",
+      "The five tons of SRM 2 rounds are infernos: choose them as the ammunition.",
+      "The article prints no sheet and no model code for it: the code and the layout follow jymset's record sheet on The LosTech Cache.",
+    ],
+  },
+  {
     // Issue 11, p. 53. The Defiance variant of the Dervish: an LRM 10 and its rounds in each side torso, an SRM 2 with its rounds in the right arm, an SRM 2 and a medium laser facing the rear
     // from the centre torso with the SRM's rounds, a small laser in each arm, five jump jets.
     family: "mech", issue: "11", page: 53, chassis: "Dervish", model: "DV-7S", tons: 55, engine: 275, heatSinks: 10, armorFactor: 120,

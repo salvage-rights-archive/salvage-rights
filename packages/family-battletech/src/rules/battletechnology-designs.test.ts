@@ -336,9 +336,9 @@ describe("the audit fixes and the left-out items of issues 13 to 15", () => {
     expect(devastator.mounts.filter((mount) => mount.equipmentId === "small-laser-is").map((mount) => mount.location).sort()).toEqual(["l", "r"]);
   });
 
-  it("builds the variants the magazine only describes (Guardian, Shadow Hawk-K, Marauder) as Licensed non-canon in every edition that offers them, never OFFICIAL, each saying it is completed", () => {
+  it("builds the variants the magazine only describes (three Titans, Guardian, Shadow Hawk-K, Marauder) as Licensed non-canon in every edition that offers them, never OFFICIAL, each saying it is completed", () => {
     const variants = MECHS.filter((one) => one.apocryphal === true);
-    expect(variants.map((one) => one.chassis)).toEqual(["Guardian", "Shadow Hawk-K", "Modified Marauder"]);
+    expect(variants.map((one) => one.chassis)).toEqual(["Titan", "Titan", "Titan", "Guardian", "Shadow Hawk-K", "Modified Marauder"]);
     for (const one of variants) {
       expect(one.slips?.[0], one.chassis).toContain("not printed in the magazine");
       const editions = [...FASA_1987, ...LATER].filter((edition) => magazineListFor(edition).some((design) => design.id === magazineDesignId(one)));

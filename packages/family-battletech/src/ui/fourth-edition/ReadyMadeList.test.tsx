@@ -228,7 +228,7 @@ describe("the list's chassis entries", () => {
     const add = vi.fn<(made: ReadyMadeUnit) => void>();
     const view = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />);
     const chooser = within(view.container).getByRole("combobox", { name: "Titan model" });
-    expect(within(chooser).getAllByRole("option").map((option) => option.textContent)).toEqual(["TI-1A", "TIA-1D", "TIA-2D"]);
+    expect(within(chooser).getAllByRole("option").map((option) => option.textContent)).toEqual(["TI-1A", "TI-1B", "TI-1J", "TI-1SS", "TIA-1D", "TIA-2D", "TI-1AJ", "TI-1AG"]);
     const entry = chooser.closest("li");
     if (entry === null) throw new Error("no entry");
     expect(within(entry).getAllByRole("button", { name: /^Add / })).toHaveLength(1);

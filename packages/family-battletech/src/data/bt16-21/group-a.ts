@@ -129,6 +129,32 @@ const MECHS: readonly MagazineMechSpec[] = [
     ],
   },
   {
+    // Issue 17, p. 44 (text only, under Variants), as the one after it: a TIA-1A with Star League gear, jump jets and extended-range PPCs.
+    family: "mech", issue: "17", page: 44, chassis: "Titan", model: "TI-1AJ", tons: 100, engine: 300, heatSinkType: "double", heatSinks: 16, armorFactor: 304, apocryphal: true,
+    armor: { HD: 9, CT: { front: 50, rear: 11 }, LT: { front: 35, rear: 7 }, RT: { front: 35, rear: 7 }, LA: 34, RA: 34, LL: 41, RL: 41 },
+    mounts: [
+      ["er-ppc-is", "RT"], ["er-ppc-is", "LT"], ["medium-laser-is", "RA", 2], ["medium-laser-is", "LA", 2], ["medium-laser-is", "RT", 3], ["srm-4-is", "RT", 2], ["ammo-srm-4-is", "RT"], ["case-is", "RT"],
+      ["srm-4-is", "LT", 2], ["ammo-srm-4-is", "LT"], ["case-is", "LT"], ["srm-4-is", "CT"], ["jump-jet-is", "CT"], ["jump-jet-is", "LL"], ["jump-jet-is", "RL"],
+    ],
+    slips: [
+      "The article describes this upgrade of the TIA-1A in words: six heat sinks and the SRM 6 go, the other sinks become double ones, and it gains jump jets, a medium laser, an SRM 4, CASE in both side torsos and extended-range PPCs.",
+      "The article prints no sheet and no model code for it: the code and the layout follow jymset's record sheet on The LosTech Cache.",
+    ],
+  },
+  {
+    // The same upgrade with a third PPC in place of the jump jets.
+    family: "mech", issue: "17", page: 44, chassis: "Titan", model: "TI-1AG", tons: 100, engine: 300, heatSinkType: "double", heatSinks: 16, armorFactor: 304, apocryphal: true,
+    armor: { HD: 9, CT: { front: 50, rear: 11 }, LT: { front: 35, rear: 7 }, RT: { front: 35, rear: 7 }, LA: 34, RA: 34, LL: 41, RL: 41 },
+    mounts: [
+      ["ppc-is", "RA"], ["ppc-is", "RT"], ["ppc-is", "LT"], ["medium-laser-is", "RA", 2], ["medium-laser-is", "LA", 2], ["medium-laser-is", "RT", 2], ["srm-4-is", "RT", 2], ["case-is", "RT"],
+      ["srm-4-is", "LT", 2], ["ammo-srm-4-is", "LT", 2], ["case-is", "LT"], ["srm-4-is", "CT"],
+    ],
+    slips: [
+      "The article describes this upgrade of the TIA-1A in words: six heat sinks and the SRM 6 go, the other sinks become double ones, and it gains an SRM 4, CASE and a third PPC.",
+      "The article prints no sheet and no model code for it: the code and the layout follow jymset's record sheet on The LosTech Cache.",
+    ],
+  },
+  {
     // Issue 17, p. 50 (table), p. 51 (record sheet). The unit leader of the NAIS lance: a large pulse laser in the left arm and the right torso, an anti-missile system in the head with two tons of rounds, the C3 master
     // computer in the left torso, four jump jets (two a side torso), endo steel structure and ten double sinks.
     family: "mech", issue: "17", page: 50, chassis: "Pulse Leader", model: "LDR-1A", tons: 50, engine: 200, structure: "endo-steel", heatSinkType: "double", heatSinks: 10, armorFactor: 168,
