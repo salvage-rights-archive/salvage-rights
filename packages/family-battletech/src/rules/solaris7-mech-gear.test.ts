@@ -114,7 +114,9 @@ describe("the \"as designed\" rule", () => {
     const plain = { ...record };
     delete plain.asDesigned;
     expect(convertClassicMech(plain, catalog).findings.some((finding) => finding.code === "edition")).toBe(true);
-    expect(errors(plain).some((message) => message.startsWith("The Land-Air 'Mech body is not in"))).toBe(true);
+    // A fan-made unit may have an older book's body, so the check does not refuse it; below Licensed non-canon it does.
+    expect(errors(plain).some((message) => message.startsWith("The Land-Air 'Mech body is not in"))).toBe(false);
+    expect(errors({ ...plain, rulesLevel: "standard" }).some((message) => message.startsWith("The Land-Air 'Mech body is not in"))).toBe(true);
   });
   it("is told in plain words, and not where nothing is kept", () => {
     expect(solaris7Kept({ over: 1, kept: ["CASE", "14 heat sinks are placed"] })).toBe("Our \"as designed\" house rule keeps what its book does not allow: it weighs 1 ton more than its tonnage, and it has CASE where the book does not allow it and heat sinks with no slots left.");

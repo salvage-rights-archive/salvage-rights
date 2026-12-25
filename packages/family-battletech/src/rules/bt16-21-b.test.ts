@@ -35,13 +35,15 @@ const armorSum = (spec: MagazineMechSpec): number =>
 const slipsOf = (name: string): readonly string[] => specOf(name).slips ?? [];
 
 describe("where issues 18 and 19 are offered", () => {
-  it("dates both issues 1992, so no book before 1992 lists them, and each edition offers only the designs whose parts its book has", () => {
+  it("dates both issues 1992, so no book before 1992 lists them, and each edition offers as canon only the designs whose parts its book has", () => {
     expect([issueYear("18"), issueYear("19")]).toEqual([1992, 1992]);
     for (const id of ["manual-1987", "compendium-1990", "battledroids", "second-edition"]) expect(offeredIn(id), id).toEqual([]);
-    // The boxed sets build the standard biped's light parts only: the UrbanMechs and no other design of these issues.
-    expect(offeredIn("third-edition")).toEqual(["UM-R60 Design 1", "UM-R60 Design 2", "UM-R690"].map((model) => magazineDesignId(specOf(model))));
+    // The boxed sets build the standard biped's light parts only: the UrbanMechs are canon, the other 'Mechs apocryphal, and the vehicles are left out.
+    const canonIn = (edition: string): string[] => { const own = offeredIn(edition); return magazineListFor(edition).filter((one) => own.includes(one.id) && one.apocryphal !== true).map((one) => one.id); };
+    expect(canonIn("third-edition")).toEqual(["UM-R60 Design 1", "UM-R60 Design 2", "UM-R690"].map((model) => magazineDesignId(specOf(model))));
     // The vehicles come with the books that build vehicles: the Rules of Warfare of 1992 and after.
-    expect(offeredIn("fourth-edition")).toHaveLength(3);
+    expect(canonIn("fourth-edition")).toHaveLength(3);
+    expect(offeredIn("fourth-edition")).toHaveLength(DESIGNS.length - VEHICLES.length);
     expect(offeredIn("rules-of-warfare").length).toBeGreaterThan(offeredIn("fourth-edition").length);
     for (const id of ["master-rules-1998", ...LATER]) expect(offeredIn(id).length, id).toBeGreaterThanOrEqual(offeredIn("rules-of-warfare").length);
   });

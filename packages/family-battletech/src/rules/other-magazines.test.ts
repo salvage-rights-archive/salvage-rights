@@ -3,7 +3,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { apocryphalIn, rulesetOf } from "../data/rulesets";
 import { bookName } from "../data/editions";
 import { isMagazineDesign, magazineDesignId, magazineListFor } from "../data/battletechnology-designs";
-import type { MagazineMechSpec } from "../data/battletechnology-designs";
+import type { MagazineMechSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
 import { MAGAZINE_AERO_DESIGNS, magazineAeroListFor } from "../data/battletechnology-aero";
 import { OTHER_MAGAZINE_DESIGNS } from "../data/other-magazines";
 import type { Catalog } from "./catalog";
@@ -14,10 +14,11 @@ import { weights } from "./mech";
 import { magazineDesignOf } from "./battletechnology-designs";
 import { craftHeat, craftMaxThrust, craftTally, engineRating, fighterArmor, fighterHeat, fighterSI, fighterTally, fuelPoints, maxThrust } from "./aero";
 import { aeroOfficialState, checkAero } from "./aero-checks";
-import { aeroMagazineList, magazineAeroRecord } from "./aero-ready-made";
+import { aeroMagazineList, aeroReadyMadeBuilder, magazineAeroRecord } from "./aero-ready-made";
 import { officialState } from "./official";
 import { checkVehicle, vehicleOfficialState } from "./vehicle/checks";
 import { vehicleTally } from "./vehicle/vehicle";
+import type { VehicleRecord } from "./vehicle/vehicle";
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -46,8 +47,8 @@ const ERRORS: Readonly<Record<string, readonly string[]>> = {
 describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
   it("gives each an id of its own, none of them BattleTechnology's", () => {
     const all = ids("");
-    expect(all).toHaveLength(19);
-    expect(new Set(all).size).toBe(19);
+    expect(all).toHaveLength(21);
+    expect(new Set(all).size).toBe(21);
     expect(all.every((id) => id.startsWith("magazine-") && isMagazineDesign(id))).toBe(true);
   });
 
@@ -70,6 +71,11 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
           expect([edition, total, errors]).toEqual([edition, 29, edition.startsWith("master-rules") ? ["weight"] : []]);
           continue;
         }
+        // Both Abrams weigh less by the rules than their sheets say (53 of 60 tons, 62.5 of 63), which the Master Rules books call an error too.
+        if (id.startsWith("magazine-sd3-2-")) {
+          expect([edition, total, errors]).toEqual([edition, id.endsWith("m1") ? 53 : 62.5, edition.startsWith("master-rules") ? ["weight"] : []]);
+          continue;
+        }
         if (id !== "magazine-sd3-6-shillelagh-missile-tank") expect([edition, id, total]).toEqual([edition, id, unit.tons]);
         expect([edition, id, errors]).toEqual([edition, id, ERRORS[id] ?? []]);
       }
@@ -78,7 +84,7 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
 
   it("is canon for Stardate and StarDrive in the FASA-era books from the issue's year on, and Licensed non-canon in the later ones", () => {
     const canon = [...ids("SD")].filter((id) => !["magazine-sd3-5-plg-1f", "magazine-sd3-4-gremlin-b"].includes(id));
-    expect(canon).toHaveLength(11);
+    expect(canon).toHaveLength(13);
     for (const id of canon) {
       for (const edition of offered(id)) {
         const { unit, official } = build(id, edition);
@@ -131,9 +137,33 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
       expect(magazineAeroListFor("manual-1987").some((one) => one.id === id && one.apocryphal !== true), id).toBe(true);
       expect(checkAero(magazineAeroRecord(spec, "manual-1987", catalog), catalog).filter((finding) => finding.level === "error"), id).toEqual([]);
     }
-    // BattleSpace takes fighters from 20 tons, so not the 15-ton Gadfly.
-    const inBattleSpace = aeroMagazineList("battlespace").map((one) => one.id);
-    expect(fighters.filter((spec) => !inBattleSpace.includes(magazineDesignId(spec))).map((spec) => spec.model)).toEqual(["GDF-L4"]);
+    // BattleSpace's fighters start at 20 tons, so the 15-ton Gadfly is apocryphal there and the other four are canon.
+    const inBattleSpace = fighters.map((spec) => aeroMagazineList("battlespace").find((one) => one.id === magazineDesignId(spec)));
+    expect(inBattleSpace.map((one) => one?.apocryphal)).toEqual([true, undefined, undefined, undefined, undefined]);
+    const made = fighters.slice(0, 2).map((spec) => aeroReadyMadeBuilder("battlespace")?.(magazineDesignId(spec), catalog));
+    expect(made.map((unit) => unit !== undefined && aeroOfficialState(unit).official)).toEqual([false, true]);
+  });
+
+  it("builds both Abrams tanks of Stardate at the speed their printed engine allows", () => {
+    const tanks = OTHER_MAGAZINE_DESIGNS.filter((spec): spec is MagazineVehicleSpec => spec.family === "vehicle" && spec.chassis === "Abrams");
+    expect(tanks.map((spec) => [spec.model, spec.page, vehicleTally(magazineDesignOf(magazineDesignId(spec), "manual-1987", catalog) as VehicleRecord, catalog).total])).toEqual([["M1", 102, 53], ["M1A1", 102, 62.5]]);
+    for (const spec of tanks) {
+      expect(Object.values(spec.armor).reduce((sum, n) => sum + n, 0), spec.model).toBe(spec.armorTons * 16);
+      for (const edition of ["manual-1987", "compendium-1990", "rules-of-warfare", "total-warfare"]) {
+        const unit = magazineDesignOf(magazineDesignId(spec), edition, catalog) as VehicleRecord;
+        expect(checkVehicle(unit, catalog).filter((finding) => finding.level === "error"), `${edition} ${spec.model}`).toEqual([]);
+        expect([edition, vehicleOfficialState(unit).official]).toEqual([edition, edition !== "total-warfare"]);
+      }
+    }
+  });
+
+  it("reads every magazine vehicle of the Manual of 1987 with every check", () => {
+    const vehicles = magazineListFor("manual-1987").filter((design) => design.family === "vehicle");
+    expect(vehicles.length).toBeGreaterThan(5);
+    for (const design of vehicles) {
+      const found = checkVehicle(magazineDesignOf(design.id, "manual-1987", catalog) as VehicleRecord, catalog);
+      expect(found.filter((finding) => finding.message.includes("could not read this unit")), design.name).toEqual([]);
+    }
   });
 
   it("builds the Cavalier DropShips of Stardate as printed, and says by how much their parts are over the 600 tons", () => {

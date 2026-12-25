@@ -90,13 +90,15 @@ describe("the Early Years and Lost Issues designs, as printed", () => {
 
   it("offers each design from its book's year: the Lost Issues' four from 1992, the Early Years' from 1995, the Sandmans canon in the Compendium (the last FASA-era book that builds a Land-Air 'Mech) and Licensed non-canon in Total Warfare and BCR/TM", () => {
     const names = (edition: string): string[] => magazineListFor(edition).filter((design) => DESIGNS.some((spec) => magazineDesignId(spec) === design.id)).map((design) => design.name);
-    expect(names("fourth-edition")).toEqual(["New Gladiator", "Trooper", "Cobra", "Lumberer"]);
+    const canon = (edition: string): string[] => names(edition).filter((name) => magazineListFor(edition).some((design) => design.name === name && design.apocryphal !== true));
+    expect(canon("fourth-edition")).toEqual(["New Gladiator", "Trooper", "Cobra", "Lumberer"]);
+    expect(names("fourth-edition")).toEqual(expect.arrayContaining(["CH-1M Chimera", "WS-2P Wisp", "SND-01 Sandman"]));
     for (const edition of ["manual-1987", "battledroids", "second-edition"]) expect(names(edition), edition).toEqual([]);
     expect(names("compendium-1990")).toEqual(["SND-01 Sandman", "SND-02 Sandman"]);
     // The Wisp, Chimera and vehicles come with the books of 1995 and after.
     expect(names("rules-of-warfare")).toEqual(expect.arrayContaining(["CH-1M Chimera", "WS-2P Wisp", "SYH-A5 Sylph", "HLF-M5 Hellfire"]));
     for (const edition of ALL_EDITIONS) {
-      for (const model of ["SND-01", "SND-02"]) expect(names(edition).some((name) => name.startsWith(model)), `${edition} ${model}`).toBe(["compendium-1990", "total-warfare", "bcr-tm"].includes(edition));
+      for (const model of ["SND-01", "SND-02"]) expect(names(edition).some((name) => name.startsWith(model)), `${edition} ${model}`).toBe(!["manual-1987", "battledroids", "second-edition", "third-edition"].includes(edition));
     }
     const sandman = magazineListFor("total-warfare").find((design) => design.name.startsWith("SND-01"));
     expect([sandman?.official, sandman?.apocryphal]).toEqual([false, true]);

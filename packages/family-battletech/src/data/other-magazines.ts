@@ -71,6 +71,27 @@ const STARDATE_MECHS: readonly MagazineMechSpec[] = [
 ];
 
 const VEHICLES: readonly MagazineVehicleSpec[] = [
+  // Stardate Vol. 3 No. 2, "Off the Shelf": the American battle tank of the 1980s, with BattleTech sheets for both guns (p. 102).
+  {
+    family: "vehicle", issue: "SD3-2", page: 102, chassis: "Abrams", model: "M1", tons: 60, motive: "tracked", cruise: 4, engine: "ice", turret: true,
+    armor: { f: 30, l: 20, r: 20, b: 15, t: 35 }, armorTons: 7.5, heatSinks: 0,
+    mounts: [["ac-5-is", "t"], ["ammo-ac-5-is", "body", 2], ["machine-gun-is", "t"], ["machine-gun-is", "t"], ["machine-gun-is", "t"], ["ammo-machine-gun-is", "body", 1]],
+    slips: [
+      corrected("the sheet prints a Cruising MP of 5 (Flank 8) beside a 250 engine of 25 tons. A 60-ton tracked vehicle needs a 300 engine for that, and its 38 tons put the tank 8 tons over. The sheet's own weights add to the 60 tons only with the smaller engine, and that is enough for a Cruising MP of 4, which the record carries (Flank 6, a 240 engine of 23 tons)"),
+      "The sheet weighs the internal structure at 7 tons and the turret at 5; the rules give 6 and 1, so the parts come to 53 tons and 7 are left over. It names no place for the three machine guns: the record puts them in the turret.",
+    ],
+  },
+  {
+    family: "vehicle", issue: "SD3-2", page: 102, chassis: "Abrams", model: "M1A1", tons: 63, motive: "tracked", cruise: 4, engine: "ice", turret: true,
+    armor: { f: 30, l: 20, r: 20, b: 15, t: 35 }, armorTons: 7.5, heatSinks: 0,
+    mounts: [["ac-10-is", "t"], ["ammo-ac-10-is", "body", 3], ["machine-gun-is", "t"], ["machine-gun-is", "t"], ["machine-gun-is", "t"], ["ammo-machine-gun-is", "body", 1]],
+    slips: [
+      corrected("the sheet prints a Cruising MP of 5 (Flank 8) beside a 250 engine of 25 tons. A 63-ton tracked vehicle needs a 315 engine for that, which puts the tank 16.5 tons over, so the record carries a Cruising MP of 4 (Flank 6, a 255 engine of 26 tons)"),
+      corrected("the sheet weighs the autocannon/10 at 10 tons; it weighs 12"),
+      corrected("the sheet counts 40 autocannon rounds in 3 tons; a ton holds 10, so the 3 tons are 30 rounds, and a fourth ton would put the tank half a ton over"),
+      "The sheet weighs the internal structure at 7 tons, the controls at 3 and the turret at 5; the rules give 6.5, 3.5 and 1.5, so the parts come to 62.5 tons. It names no place for the three machine guns: the record puts them in the turret.",
+    ],
+  },
   {
     family: "vehicle", issue: "SD3-4", page: 206, chassis: "Quicksilver Hover Scout", model: "", tons: 35, motive: "hover", cruise: 13, engine: "standard", turret: false,
     armor: { f: 10, l: 8, r: 8, b: 6 }, armorTons: 2, heatSinks: 10, mounts: [],

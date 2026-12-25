@@ -186,17 +186,17 @@ describe("the designs of BattleTechnology magazine", () => {
     // The Manual (1987) has no list of its own: the magazine's 1987 designs (BattleTechnology's and Stardate's) are all it shows, under their own heading.
     const manual = render(<ReadyMadeList ruleset={rulesetOf("manual-1987")} editionId="manual-1987" catalog={catalog} onAdd={add} />);
     const rows = everyDesign(within(manual.container).getAllByRole("listitem"));
-    // BattleTechnology's three designs, Stardate's seven and the team's four Manual-supported sample modes (Ravelin and Moat).
-    expect(rows).toHaveLength(14);
-    expect(rows.filter((item) => item.textContent?.includes("OFFICIAL") && !item.textContent.includes("not OFFICIAL"))).toHaveLength(8);
+    // BattleTechnology's three designs, Stardate's nine and the team's four Manual-supported sample modes (Ravelin and Moat).
+    expect(rows).toHaveLength(16);
+    expect(rows.filter((item) => item.textContent?.includes("OFFICIAL") && !item.textContent.includes("not OFFICIAL"))).toHaveLength(10);
     expect(rows.filter((item) => item.textContent?.includes("Fan-made, not OFFICIAL"))).toHaveLength(4);
     expect(rows.some((item) => item.textContent?.includes("BattleTechnology Issue 0101, p. 41"))).toBe(true);
     expect(rows.some((item) => item.textContent?.includes("Ravelin RVL-1"))).toBe(true);
     manual.unmount();
     // Total Warfare has no ruleset of its own: the edition id the page holds names it.
     const current = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />);
-    // Total Warfare builds every design but the Land-Air Mech, whose book is the Compendium (its own rules ask another build).
-    const OFFERED_TW = ALL_MAGAZINE_DESIGNS.filter((spec) => spec.family !== "mech" || spec.configuration !== "lam" || spec.chassis === "Sandman").length;
+    // Total Warfare lists every design, the Land-Air Mech too, though its own rules ask another build.
+    const OFFERED_TW = ALL_MAGAZINE_DESIGNS.length;
     // The two current editions also offer Pleiades Mechworks' 47 units, Sampson Mechanized Industries' 30 (the Archaeology-TRO) and the Salvage Rights Archive Team's 15 Classic samples, Fan-made and never OFFICIAL.
     const TEAM_CLASSIC = TEAM_SAMPLES.filter((spec) => spec.family !== "aero").length;
     expect(TEAM_CLASSIC).toBe(18);

@@ -162,20 +162,27 @@ export const MAGAZINE_AERO_DESIGNS: readonly MagazineAeroSpec[] = [
   },
 ];
 
-/** Whether an AeroTech edition builds the design's unit type at its tonnage through the AeroTech construction steps: its type row exists and the weight is inside the band. BattleSpace
- * builds on a section of its own (rules/battlespace-section.ts) and offers none of these. A design is hidden, not flagged, where it cannot be built. */
+/** Whether an AeroTech edition builds the design's unit type through the AeroTech construction steps. BattleSpace builds on a section of its own (rules/battlespace-section.ts) and takes the
+ * designs by conversion instead. A design is hidden only where the edition has no such unit type at all. */
+const aeroEditionHas = (editionId: string, spec: Pick<MagazineAeroSpec, "unitType" | "shape">): boolean => {
+  const row = aeroTypesFor(editionId).find((one) => one.type === spec.unitType);
+  return row !== undefined && aeroFigures(row, spec.shape).sheet !== "battlespace";
+};
+
+/** Whether it builds the type at the design's tonnage, the weight being inside the band. */
 export function aeroEditionBuilds(editionId: string, spec: Pick<MagazineAeroSpec, "unitType" | "shape" | "tons">): boolean {
   const row = aeroTypesFor(editionId).find((one) => one.type === spec.unitType);
-  if (row === undefined) return false;
-  const figures = aeroFigures(row, spec.shape);
-  if (figures.sheet === "battlespace") return false;
-  const { min, max } = figures.weight;
+  if (row === undefined || !aeroEditionHas(editionId, spec)) return false;
+  const { min, max } = aeroFigures(row, spec.shape).weight;
   return (min === undefined || spec.tons >= min) && (max === undefined || spec.tons <= max);
 }
 
-/** The AeroTech editions that build the design, split into where it is canon and where it is apocryphal. */
+/** The AeroTech editions that have the design's unit type, split into where it is canon and where it is apocryphal: a FASA-era edition whose weights leave the design out holds it as apocryphal
+ * (owner ruling 2026-12-25). */
 export function magazineAeroEditionsOf(spec: Pick<MagazineAeroSpec, "issue" | "unitType" | "shape" | "tons">): { canon: string[]; apocryphal: string[] } {
-  return magazineEditionsOf(issueYear(spec.issue), AERO_EDITIONS.filter((edition) => aeroEditionBuilds(edition.id, spec)));
+  const { canon, apocryphal } = magazineEditionsOf(issueYear(spec.issue), AERO_EDITIONS.filter((edition) => aeroEditionHas(edition.id, spec)));
+  const builds = (id: string): boolean => aeroEditionBuilds(id, spec);
+  return { canon: canon.filter(builds), apocryphal: [...canon.filter((id) => !builds(id)), ...apocryphal] };
 }
 
 /** Whether the design is Licensed non-canon (a later book) rather than canon in the edition. */

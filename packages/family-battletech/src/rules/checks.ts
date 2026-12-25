@@ -856,7 +856,8 @@ function configurationCheck({ record }: CheckInput): Finding[] {
   if (!row) return [];
   const out: Finding[] = [];
   const ruleset = rulesetOf(record.editionId);
-  if (ruleset.rules && !partListed("configuration", record.configuration, ruleset) && !listsOpen(ruleset, record.rulesLevel) && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel)) {
+  // An older book's body is offered at Licensed non-canon (`partOffered`), so a unit at that level may have it.
+  if (ruleset.rules && !partListed("configuration", record.configuration, ruleset) && !listsOpen(ruleset, record.rulesLevel) && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel) && apocryphalAt(`configuration:${record.configuration}`, record.editionId, record.rulesLevel) === undefined) {
     out.push(finding("configuration", "error", notListed(`The ${row.name} body`, ruleset.rules), { where: { field: "configuration" }, cite: constructionCite(ruleset.rules) }));
   }
   if (record.configuration === "tripod" && record.techBase === "clan" && !(lendsStarLeague(ruleset) && isStarLeagueTech(row.techBase, row.availability))) {
@@ -1006,7 +1007,7 @@ function partsCheck({ record, catalog }: CheckInput): Finding[] {
       [record.frankenmech !== undefined, "frankenmech", "The FrankenMech option", "frankenmech"],
     ];
     for (const [used, key, name, field] of options) {
-      if (used && !partListed("option", key, ruleset) && !listsOpen(ruleset, record.rulesLevel)) out.push(finding("parts", "error", notListed(name, edition), { where: { field }, cite: constructionCite(edition) }));
+      if (used && !partListed("option", key, ruleset) && !listsOpen(ruleset, record.rulesLevel) && apocryphalAt(`option:${key}`, record.editionId, record.rulesLevel) === undefined) out.push(finding("parts", "error", notListed(name, edition), { where: { field }, cite: constructionCite(edition) }));
     }
   }
   for (const [what, table, key, field, kind] of parts) {
@@ -1020,7 +1021,8 @@ function partsCheck({ record, catalog }: CheckInput): Finding[] {
       const books = part.onlyEditions.map((id) => rulesetOf(id).rules?.name ?? id).join(" or ");
       out.push(finding("parts", "error", `${part.name} ${what} is printed only in ${books}; a 'Mech under ${editionName(record.editionId)} may not carry it.`, { where, cite }));
     }
-    if (edition && !partListed(kind, key, ruleset) && !listsOpen(ruleset, record.rulesLevel)) {
+    // An older book's part is offered at Licensed non-canon (`partOffered`), so a unit at that level may carry it.
+    if (edition && !partListed(kind, key, ruleset) && !listsOpen(ruleset, record.rulesLevel) && apocryphalAt(`${kind}:${key}`, record.editionId, record.rulesLevel) === undefined) {
       out.push(finding("parts", "error", notListed(`${part.name} ${what}`, edition), { where, cite: constructionCite(edition) }));
     }
     const clanOnly = part.techBase === "clan" && record.techBase === "inner-sphere";

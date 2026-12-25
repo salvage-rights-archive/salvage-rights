@@ -80,15 +80,19 @@ export function bsBuilds(spec: Pick<MagazineAeroSpec, "unitType" | "shape" | "to
 
 const bsCanon = (spec: Pick<MagazineAeroSpec, "issue">): boolean => magazineEditionsOf(issueYear(spec.issue), AERO_EDITIONS.filter((edition) => edition.id === BATTLESPACE)).canon.includes(BATTLESPACE);
 
-/** The magazine's fighters and DropShip BattleSpace takes (canon there: its printing year is not before the issue year), by the Rulebook's conversion. */
+const bsHasType = (spec: Pick<MagazineAeroSpec, "unitType">): boolean => aeroTypesFor(BATTLESPACE).some((one) => one.type === spec.unitType);
+
+/** The magazines' fighters and DropShips BattleSpace takes (its printing year is not before the issue year), by the Rulebook's conversion: canon there, but apocryphal where its weights leave the
+ * design out, as the 15-ton Gadfly's do (owner ruling 2026-12-25). */
 const bsConvertedList = (): readonly ReadyMadeDesign[] =>
-  MAGAZINE_AERO_DESIGNS.filter((spec) => bsBuilds(spec) && bsCanon(spec)).map((spec) => ({
+  MAGAZINE_AERO_DESIGNS.filter((spec) => bsHasType(spec) && bsCanon(spec)).map((spec) => ({
     id: magazineDesignId(spec),
     name: spec.model === "" ? spec.chassis : `${spec.model} ${spec.chassis}`,
     sheet: spec.page,
     book: battletechnologyBook(spec.issue),
     section: spec.unitType === "dropship" ? "DropShips" : "Fighters",
     ...(spec.slips === undefined ? {} : { slips: spec.slips }),
+    ...(bsBuilds(spec) ? {} : { official: false, apocryphal: true as const }),
   }));
 
 /** The designs BattleTechnology magazine prints that an AeroTech edition takes (data/battletechnology-aero.ts, data/battletechnology-large.ts): canon in the FASA-era editions, Licensed non-canon in the later ones; BattleSpace takes the fighters, the DropShip and the two large craft, as canon. */
@@ -121,7 +125,8 @@ export function magazineBsConvertedRecord(spec: MagazineAeroSpec, catalog: Catal
   }
   record.notes.conversion = `Converted by BattleSpace pp. 78-79, from the AeroTech statistics the page prints. ${lacks.map((lack) => `${lack.what}${lack.why === undefined ? "" : ` (${lack.why})`}`).join("; ")}`;
   record.year = issueInUniverseYear(spec.issue);
-  markAeroOfficial(record, book, spec.page);
+  if (bsBuilds(spec)) markAeroOfficial(record, book, spec.page);
+  else delete record.official;
   return record;
 }
 

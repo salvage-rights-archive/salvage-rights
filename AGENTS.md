@@ -129,6 +129,9 @@ something major might have broken everything else. Every command below already t
 - **Live site:** a link and our own words, never their text. If its files can be imported, link and explain the import; do not build
   them. If it has text only, build from the figures with credit and a link.
 - A maker's printed terms win over all of this. Read the site's or book's terms before you build anything from it.
+- **A design a later edition cannot build** (a weight, body or part its book lacks) is not hidden there. It is apocryphal: not
+  OFFICIAL, at the first rules level that reaches its parts (Licensed non-canon, or else Unlimited). Leave it out only of an
+  edition older than the design, or one that has no such kind of unit at all.
 - **Unknown designer:** say so, and where the design was found. Leave `by` out of the data; `rules/live-credit.ts` and
   `designerOf` in `ui/fan-tro/fan-units.ts` write the line.
 - **Original lost, but enough to go on:** build our own version in our own Fan TRO. List it as a unit, never as a rule, and say whose

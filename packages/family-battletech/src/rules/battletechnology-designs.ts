@@ -12,13 +12,16 @@ import { markVehicleOfficial } from "./vehicle/checks";
 import { newVehicleRecord } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
 import { mechWeights, rulesetOf } from "../data/rulesets";
-import { ALL_MAGAZINE_DESIGNS, issueInUniverseYear, magazineDesignId, magazineEditionsFor } from "../data/battletechnology-designs";
+import { ALL_MAGAZINE_DESIGNS, issueInUniverseYear, magazineDesignId, magazineOffer } from "../data/battletechnology-designs";
 import type { MagazineMechSpec, MagazineSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
 import { battletechnologyBook } from "../data/battletechnology-books";
 import { REAR_ARMOR_OWN_MAXIMUM } from "../data/alternative-rules";
 
 /** Apocryphal where the edition's book was printed after FASA's licence ended: Licensed non-canon, never OFFICIAL. */
-const isApocryphalIn = (spec: MagazineSpec, editionId: string): boolean => spec.apocryphal === true || !magazineEditionsFor(spec).canon.includes(editionId);
+const apocryphalLevel = (spec: MagazineSpec, editionId: string): "licensed-noncanon" | "unlimited" | undefined => {
+  const offer = magazineOffer(spec, editionId);
+  return offer === "canon" ? undefined : (offer ?? "licensed-noncanon");
+};
 
 const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog): MechRecord => {
   const book = battletechnologyBook(spec.issue);
@@ -100,8 +103,9 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
   const weightLevel = mechWeights(rulesetOf(editionId)).get(`weight:${String(spec.tons)}`)?.level;
   if (weightLevel === "experimental") record.rulesLevel = weightLevel;
   markOfficial(record, book, spec.page);
-  if (isApocryphalIn(spec, editionId)) {
-    record.rulesLevel = "licensed-noncanon";
+  const level = apocryphalLevel(spec, editionId);
+  if (level !== undefined) {
+    record.rulesLevel = level;
     unmarkOfficial(record);
     // A dated edition (the current books) asks a Licensed non-canon unit for a year: the masthead's, the date its stats are given as of.
     if (rulesetOf(editionId).dated && spec.printedYear === undefined) record.year = issueInUniverseYear(spec.issue);
@@ -136,8 +140,9 @@ const vehicleRecord = (spec: MagazineVehicleSpec, editionId: string, catalog: Ca
     location,
     ...(tons === undefined ? {} : { amount: tons }),
   }));
-  if (isApocryphalIn(spec, editionId)) {
-    record.rulesLevel = "licensed-noncanon";
+  const level = apocryphalLevel(spec, editionId);
+  if (level !== undefined) {
+    record.rulesLevel = level;
     if (rulesetOf(editionId).dated) record.year = issueInUniverseYear(spec.issue);
   } else markVehicleOfficial(record, book, spec.page);
   return record;

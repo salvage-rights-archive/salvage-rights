@@ -78,13 +78,10 @@ describe("the Fisher FSH-9R (The Early Years, p. 69), reconstructed from its she
       const unit = fisherIn(edition);
       expect([edition, officialState(unit).official, unit.rulesLevel]).toEqual([edition, false, "licensed-noncanon"]);
       // Only the half ton under the tonnage (a book that bars it) is reported, and the slips say so.
-      // The Fourth Edition has no endo steel, extralight engine or double heat sink, so it reports those three parts and nothing else.
+      // The Fourth Edition has no endo steel, extralight engine or double heat sink, but an older book has, and Licensed non-canon reaches those.
       const found = runChecks(unit, catalog).filter((finding) => finding.level !== "note");
       const rest = found.filter((finding) => finding.check !== "weight");
-      if (edition === "fourth-edition") {
-        expect(rest.map((finding) => finding.check), edition).toEqual(["parts", "parts", "parts"]);
-        expect(rest.map((finding) => finding.message.split(" is not in")[0]).sort(), edition).toEqual(["Double heat sink", "Endo Steel structure", "XL Fusion engine"]);
-      } else expect(rest, edition).toEqual([]);
+      expect(rest, edition).toEqual([]);
     }
   });
 });

@@ -99,7 +99,8 @@ describe("which editions offer them", () => {
     const names = (edition: string) => aeroMagazineList(edition).map((design) => design.id);
     expect(names("battlespace")).toEqual(expect.arrayContaining(["battletechnology-10-at-1b", "battletechnology-10-cbr-6s", "battletechnology-12-srk"]));
     expect(names("battlespace")).not.toContain("battletechnology-12-stc-13");
-    expect(aeroMagazineList("battlespace").some((design) => design.apocryphal === true)).toBe(false);
+    // All canon but the 15-ton Gadfly of Stardate, under the 20 tons a BattleSpace fighter starts at.
+    expect(aeroMagazineList("battlespace").filter((design) => design.apocryphal === true).map((design) => design.name)).toEqual(["GDF-L4 Gadfly"]);
     // The Compendium (1990) and AeroTech 2 print after issue 12 and build conventional fighters; the Manual (1987) is earlier; the later books make it Licensed non-canon.
     expect(names("compendium-1990")).toContain("battletechnology-12-stc-13");
     expect(names("aerotech2")).toContain("battletechnology-12-stc-13");

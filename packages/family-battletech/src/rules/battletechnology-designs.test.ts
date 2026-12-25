@@ -1,7 +1,7 @@
 // BattleTechnology magazine's designs of issues 0101 to 15 (1987-1991): canon in the FASA-era books printed in or after each issue's year, apocryphal in the
 // FanPro and Catalyst books (owner ruling 2026-12-11), each built as a unit of the edition that offers it and checked against that edition's rules.
 import { beforeAll, describe, expect, it } from "vitest";
-import { MAGAZINE_DESIGNS, issueYear, magazineDesignId, magazineEditionsOf, magazineListFor } from "../data/battletechnology-designs";
+import { MAGAZINE_DESIGNS, issueYear, magazineDesignId, magazineEditionsOf, magazineListFor, magazineOffer } from "../data/battletechnology-designs";
 import type { MagazineMechSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
 import { checkVehicle } from "./vehicle/checks";
 import { engineWeight, vehicleTally } from "./vehicle/vehicle";
@@ -49,15 +49,15 @@ describe("where BattleTechnology's designs are offered", () => {
     expect(manual.every((design) => design.official !== false && design.apocryphal === undefined)).toBe(true);
     const falcon = magazineListFor("total-warfare").find((design) => design.name === "FLC-4N Falcon");
     expect([falcon?.book, falcon?.sheet, falcon?.official, falcon?.apocryphal]).toEqual(["BattleTechnology Issue 0101", 41, false, true]);
-    // The Land-Air Mech is offered only where the book builds one, never by the Fourth Edition box.
-    expect(magazineListFor("fourth-edition").map((design) => design.name)).not.toContain("MN-1B Munin");
+    // The Fourth Edition box builds no Land-Air Mech, so the Munin is apocryphal there (owner ruling 2026-12-25).
+    expect(magazineListFor("fourth-edition").find((design) => design.name === "MN-1B Munin")).toMatchObject({ official: false, apocryphal: true });
     expect(readyMadeBuilder("master-rules-1998")).toBeUndefined();
     expect(magazineBuilder("master-rules-1998")).toBeDefined();
   });
 });
 
 describe("the designs as units", () => {
-  it("builds every design under every edition that offers it, OFFICIAL with the issue and page where canon, at Licensed non-canon with no mark where not", () => {
+  it("builds every design under every edition that offers it, OFFICIAL with the issue and page where canon, at Licensed non-canon or Unlimited with no mark where not", () => {
     for (const edition of [...FASA_1987, ...LATER]) {
       for (const design of magazineListFor(edition)) {
         const unit = magazineDesignOf(design.id, edition, catalog);
@@ -66,7 +66,7 @@ describe("the designs as units", () => {
         if (!("motive" in unit)) expect(unit.source?.kind === "book" ? unit.source.cite : undefined, design.id).toEqual({ book: design.book, page: design.sheet });
         const state = "motive" in unit ? vehicleOfficialState(unit) : officialState(unit);
         if (design.apocryphal === true) {
-          expect([edition, design.id, state.official, unit.rulesLevel]).toEqual([edition, design.id, false, "licensed-noncanon"]);
+          expect([edition, design.id, state.official, unit.rulesLevel]).toEqual([edition, design.id, false, design.unlimited === true ? "unlimited" : "licensed-noncanon"]);
         } else {
           // The 1998 Master Rules builds 10 and 15 tons by Maximum Tech, at its level.
           const level = edition === "master-rules-1998" && unit.tons < 20 && !("motive" in unit) ? "experimental" : "standard";
@@ -101,8 +101,8 @@ describe("the designs as units", () => {
         if (found.length > 0) expect(design.slips?.length ?? 0, `${edition} ${design.name}`).toBeGreaterThan(0);
       }
     }
-    // These build clean everywhere they are offered (the Munin where its book builds Land-Air Mechs). The Battleax now closes at its 70 tons: its armor distribution adds to the sheet's factor of 128, a reconstruction its slip names.
-    for (const model of ["FLC-4N", "BNC-3S", "CGR-SB", "WLF-1", "LYN-5X", "MLS-1A", "TI-1A", "MN-1B", "BTX-7K"]) expect(flagged.filter((line) => line.includes(model)), model).toEqual([]);
+    // These build clean everywhere they are offered. The Battleax now closes at its 70 tons: its armor distribution adds to the sheet's factor of 128, a reconstruction its slip names.
+    for (const model of ["FLC-4N", "BNC-3S", "CGR-SB", "WLF-1", "LYN-5X", "MLS-1A", "TI-1A", "BTX-7K"]) expect(flagged.filter((line) => line.includes(model)), model).toEqual([]);
   });
 
   it("adds each armor factor up as printed, except the nine sheets whose locations do not, each of which says so and keeps the print", () => {
@@ -250,7 +250,7 @@ describe("the vehicles", () => {
 describe("the designs of issues 07 to 11", () => {
   const idOf = (chassis: string): string => magazineDesignId(MAGAZINE_DESIGNS.find((spec) => spec.chassis === chassis) as MagazineMechSpec | MagazineVehicleSpec);
 
-  it("dates the issues 1988 (07 to 10) and 1989 (11), so the Manual of 1987 does not list them and the Compendium does, and offers the Land-Air Mech only where its book builds it clean: the Compendium", () => {
+  it("dates the issues 1988 (07 to 10) and 1989 (11), so the Manual of 1987 does not list them and the Compendium does, and offers the Land-Air Mech as canon only where its book builds it clean, the Compendium, and as apocryphal in the later books", () => {
     expect(issueYear("07")).toBe(1988);
     expect(issueYear("10")).toBe(1988);
     expect(issueYear("11")).toBe(1989);
@@ -258,7 +258,8 @@ describe("the designs of issues 07 to 11", () => {
     expect(magazineListFor("compendium-1990").map((design) => design.id)).toContain(idOf("Alliance"));
     const munin = idOf("Munin");
     for (const edition of ["compendium-1990"]) expect(magazineListFor(edition).map((design) => design.id), edition).toContain(munin);
-    for (const edition of ["fourth-edition", "master-rules-1998", "master-rules-revised", "total-warfare", "bcr-tm"]) expect(magazineListFor(edition).map((design) => design.id), edition).not.toContain(munin);
+    for (const edition of ["fourth-edition", "master-rules-1998", "master-rules-revised", "total-warfare", "bcr-tm"]) expect(magazineListFor(edition).find((design) => design.id === munin), edition).toMatchObject({ official: false, apocryphal: true });
+    expect(magazineListFor("manual-1987").map((design) => design.id)).not.toContain(munin);
     const unit = magazineDesignOf(munin, "compendium-1990", catalog) as MechRecord;
     expect(unit.configuration).toBe("lam");
     expect(runChecks(unit, catalog).filter((finding) => finding.level === "error")).toEqual([]);
@@ -282,18 +283,25 @@ describe("the designs of issues 07 to 11", () => {
 
 describe("the designs of issues 12 to 15", () => {
   const idOf = (chassis: string): string => magazineDesignId(MAGAZINE_DESIGNS.find((spec) => spec.chassis === chassis) as MagazineMechSpec | MagazineVehicleSpec);
-  const offers = (edition: string, chassis: string): boolean => magazineListFor(edition).some((design) => design.id === idOf(chassis));
+  const offers = (edition: string, chassis: string): string | undefined => magazineOffer(MAGAZINE_DESIGNS.find((spec) => spec.chassis === chassis) as MagazineMechSpec | MagazineVehicleSpec, edition);
   const mech = (chassis: string, edition: string): MechRecord => magazineDesignOf(idOf(chassis), edition, catalog) as MechRecord;
 
-  it("dates issues 12 and 13 to 1990 and 14 and 15 to 1991, so the 1990 Compendium lists only the first two, and hides a design from a book that lacks a part or an item it is built of", () => {
+  it("dates issues 12 and 13 to 1990 and 14 and 15 to 1991, so the 1990 Compendium lists only the first two, and makes a design apocryphal in a book that lacks a part or an item it is built of", () => {
     expect(["12", "13", "14", "15"].map(issueYear)).toEqual([1990, 1990, 1991, 1991]);
-    expect([offers("compendium-1990", "Charger-KH"), offers("compendium-1990", "Omega"), offers("rules-of-warfare", "Omega")]).toEqual([true, false, true]);
+    expect([offers("compendium-1990", "Charger-KH"), offers("compendium-1990", "Omega"), offers("rules-of-warfare", "Omega")]).toEqual(["canon", undefined, "canon"]);
     // The boxed sets build standard bipeds only, and list no Thumper at their own level.
     for (const edition of ["third-edition", "fourth-edition"]) {
-      expect([edition, offers(edition, "Charger-KH"), offers(edition, "Rhino"), offers(edition, "Templar"), offers(edition, "Huntress")]).toEqual([edition, true, false, false, false]);
+      expect([edition, offers(edition, "Charger-KH"), offers(edition, "Rhino"), offers(edition, "Templar"), offers(edition, "Huntress")]).toEqual([edition, "canon", "unlimited", "licensed-noncanon", "licensed-noncanon"]);
     }
-    // Reinforced structure comes with Maximum Tech's rules.
-    expect([offers("compendium-1990", "Rhino"), offers("rules-of-warfare", "Rhino"), offers("master-rules-1998", "Rhino")]).toEqual([false, false, true]);
+    // Reinforced structure comes with Maximum Tech's rules, so no older book lends it and only Unlimited reaches it before.
+    expect([offers("compendium-1990", "Rhino"), offers("rules-of-warfare", "Rhino"), offers("master-rules-1998", "Rhino")]).toEqual(["unlimited", "unlimited", "canon"]);
+    // The unit carries the level, is never OFFICIAL, and the check does not refuse the parts the level reaches.
+    for (const [chassis, level] of [["Rhino", "unlimited"], ["Templar", "licensed-noncanon"]] as const) {
+      const unit = mech(chassis, "third-edition");
+      expect([chassis, unit.rulesLevel, officialState(unit).official]).toEqual([chassis, level, false]);
+      expect(runChecks(unit, catalog).filter((finding) => finding.message.includes("may not use it")), chassis).toEqual([]);
+    }
+    expect(magazineListFor("third-edition").find((design) => design.id === idOf("Rhino"))).toMatchObject({ official: false, apocryphal: true, unlimited: true });
   });
 
   it("carries the Osprey as the issue 18 reprint corrects it, still cited to its first printing, builds the four-legged Rhino and lays an extralight engine and a gun over two locations without two items in one slot, and lists the 1991 second cockpit seat in no book of 1990", () => {
@@ -342,10 +350,10 @@ describe("the audit fixes and the left-out items of issues 13 to 15", () => {
     }
   });
 
-  it("builds the four Dragonfly configurations as Clan 'Mechs of 40 tons with eight jump jets, free of errors where a book offers them", () => {
+  it("builds the four Dragonfly configurations as Clan 'Mechs of 40 tons with eight jump jets, free of errors where a book has Clan technology", () => {
     const configs = MECHS.filter((one) => one.chassis === "Dragonfly");
     expect(configs.map((one) => one.model)).toEqual(["Configuration A", "Configuration B", "Configuration C", "Configuration D"]);
-    const edition = [...FASA_1987, ...LATER].find((id) => magazineListFor(id).some((design) => design.id === magazineDesignId(configs[0] as MagazineMechSpec)));
+    const edition = [...FASA_1987, ...LATER].find((id) => magazineListFor(id).some((design) => design.id === magazineDesignId(configs[0] as MagazineMechSpec) && design.unlimited !== true));
     expect(edition).toBeDefined();
     for (const one of configs) {
       const unit = magazineDesignOf(magazineDesignId(one), edition as string, catalog) as MechRecord;

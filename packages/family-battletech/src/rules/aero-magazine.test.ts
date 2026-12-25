@@ -29,6 +29,8 @@ describe("which AeroTech editions take a magazine design", () => {
     // The Compendium builds no DropShip, and no edition builds a hull past its weight band.
     expect(magazineAeroEditionsOf(heavyShip)).toEqual({ canon: ["aerotech2"], apocryphal: ["aerotech2-revised", "tw-tm-so"] });
     expect(aeroEditionBuilds("aerotech2", { ...heavyShip, tons: 40000 })).toBe(false);
+    // An edition that has the type but not the weight holds it as apocryphal (owner ruling 2026-12-25).
+    expect(magazineAeroEditionsOf({ ...heavyShip, tons: 40000 })).toEqual({ canon: [], apocryphal: ["aerotech2", "aerotech2-revised", "tw-tm-so"] });
     // A conventional fighter of 1990: not the Manual (1987) or the AeroTech (1986) book, which came out before it.
     expect(magazineAeroEditionsOf(conventional).canon).toEqual(["compendium-1990", "aerotech2"]);
   });

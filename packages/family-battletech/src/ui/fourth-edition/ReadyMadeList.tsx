@@ -190,7 +190,7 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
     <>
       <span className="bt-row__text">
         <strong>{design.name}</strong>, {design.book ?? ""}, p. {String(design.sheet)}
-        {design.fanMade === true ? ", Fan-made, not OFFICIAL" : design.official === false ? (design.apocryphal === true ? ", Licensed non-canon here, not OFFICIAL" : "") : ", OFFICIAL"}
+        {design.fanMade === true ? ", Fan-made, not OFFICIAL" : design.official === false ? (design.apocryphal === true ? `, ${design.unlimited === true ? "Unlimited" : "Licensed non-canon"} here, not OFFICIAL` : "") : ", OFFICIAL"}
       </span>
       <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
         Add {design.name}

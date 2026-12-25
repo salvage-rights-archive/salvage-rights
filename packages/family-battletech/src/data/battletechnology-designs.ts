@@ -17,7 +17,7 @@ import { BATTLETECHNOLOGY_NEW_DESIGNS, BATTLETECHNOLOGY_NEW_ISSUES } from "./bat
 import { magazineEditionsOf } from "./magazine-editions";
 import { OTHER_MAGAZINE_DESIGNS } from "./other-magazines";
 import { OTHER_MAGAZINE_ISSUES, otherMagazineIssue } from "./other-magazines-books";
-import { apocryphalIn, buildsUnitType, partOffered, rulesetOf } from "./rulesets";
+import { apocryphalIn, buildsUnitType, partOffered, rulesetOf, techBaseOffered } from "./rulesets";
 import { corrected, undetermined } from "./print-correction";
 import type { ReadyMadeDesign } from "./master-rules";
 import type { PlacedItem, PrintedPlate } from "../rules/ready-made-mech";
@@ -413,6 +413,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     family: "mech", issue: "10", page: 55, chassis: "Munin", model: "MN-1B", configuration: "lam", tons: 45, engine: 225, heatSinks: 15, armorFactor: 120,
     armor: { HD: 9, CT: { front: 20, rear: 5 }, LT: { front: 14, rear: 4 }, RT: { front: 14, rear: 4 }, LA: 10, RA: 10, LL: 15, RL: 15 },
     mounts: [["large-laser-is", "RA"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"], ["small-laser-is", "LA"]],
+    slips: ["Not a slip of the sheet: the Compendium of 1990 builds it clean. The Total Warfare and BCR/TM rules weigh the conversion gear differently, give it slots of its own and ask at least three jump jets of a Land-Air 'Mech, so there the checks report half a ton over, two shared slots and no jump jets."],
   },
   // ---- Issue 08 to 11 vehicles ------------------------------------------------------------------------------------------------------------------------------------------
   {
@@ -807,49 +808,59 @@ export const issueYear = (issue: string): number => [...BATTLETECHNOLOGY_ISSUES,
 /** The in-universe year of an issue's masthead, which a design at Licensed non-canon in a dated edition is given (the magazine prints no year of its own for a design). */
 export const issueInUniverseYear = (issue: string): number => [...BATTLETECHNOLOGY_ISSUES, ...BATTLETECHNOLOGY_NEW_ISSUES, ...OTHER_MAGAZINE_ISSUES].find((one) => one.id === issue)?.inUniverse ?? 3025;
 
-/** Where a design is canon and where it is apocryphal. A Land-Air 'Mech printed after every FASA-era book that builds one (the Compendium of 1990 is the last, the Total Warfare and BCR/TM rules the next) is
- * offered as canon by the nearest FASA-era books that build it, going back from its year (owner ruling 2026-12-11), and as apocryphal by the newer books that build it. Any other design follows its year. */
-export function magazineEditionsFor(spec: MagazineSpec): { canon: string[]; apocryphal: string[]; backdated?: true } {
+/** Where a design's year puts it: canon in the FASA-era books from its year on, apocryphal in the later ones. A Land-Air 'Mech printed after every FASA-era book that builds one (the Compendium of 1990 is the
+ * last) is canon in the FASA-era books that build it, going back from its year (owner ruling 2026-12-11). `magazineOffer` then asks what each book can build. */
+export function magazineEditionsFor(spec: MagazineSpec): { canon: string[]; apocryphal: string[] } {
   const base = magazineEditionsOf(issueYear(spec.issue));
-  if (spec.family !== "mech" || spec.configuration !== "lam" || base.canon.some((id) => partOffered("configuration", "lam", id, "standard"))) return base;
-  const all = magazineEditionsOf(0);
-  const builds = (id: string): boolean => partOffered("configuration", "lam", id, "standard");
-  return { canon: all.canon.filter(builds), apocryphal: all.apocryphal.filter(builds), backdated: true };
+  const lam = (id: string): boolean => partOffered("configuration", "lam", id, "standard");
+  if (spec.family !== "mech" || spec.configuration !== "lam" || base.canon.some(lam)) return base;
+  return { canon: [...new Set([...magazineEditionsOf(0).canon.filter(lam), ...base.canon])], apocryphal: base.apocryphal };
 }
 
-/** Whether a book can build the design's body: every chassis part past the standard biped's, and every item its list does not lack. A design is hidden, not flagged, where it cannot. */
-const buildsMech = (spec: MagazineMechSpec, editionId: string, level: "standard" | "licensed-noncanon"): boolean => {
+type OfferLevel = "standard" | "licensed-noncanon";
+
+/** Whether a book can build the design at a level: its body and tech base, every chassis part past the standard biped's, and every item its list does not lack. */
+const buildsMech = (spec: MagazineMechSpec, editionId: string, level: OfferLevel): boolean => {
   const parts: [string, string | undefined][] = [
-    ["configuration", spec.configuration === "quad" ? "quad" : undefined],
+    ["configuration", spec.configuration],
     ["engine", spec.engineType],
     ["structure", spec.structure],
     ["heatSink", spec.heatSinkType],
     ["armor", spec.armorType],
     ["myomer", spec.myomer],
   ];
+  if (spec.clan === true && !techBaseOffered(rulesetOf(editionId), "clan")) return false;
   if (!parts.every(([kind, key]) => key === undefined || partOffered(kind, key, editionId, level))) return false;
   const listed = rulesetOf(editionId).equipment;
   const items = [...spec.mounts.map(([id]) => id), ...(spec.split ?? []).map(([id]) => id)];
   return listed === undefined || items.every((id) => listed.has(id) || (level === "licensed-noncanon" && apocryphalIn(editionId).has(id)));
 };
 
-/** Whether a book can build a vehicle's engine and armor where they are past the standard ones (an extralight engine, ferro-fibrous armor). A design is hidden, not flagged, where it cannot. */
-const buildsVehicleParts = (spec: MagazineVehicleSpec, editionId: string, level: "standard" | "licensed-noncanon"): boolean =>
-  (spec.engine !== "xl" || partOffered("engine", "xl", editionId, level)) && (spec.armorType === undefined || partOffered("armor", spec.armorType, editionId, level));
+/** Whether a book can build a vehicle at a level: its motive type, and its engine and armor where they are past the standard ones (an extralight engine, ferro-fibrous armor). */
+const buildsVehicle = (spec: MagazineVehicleSpec, editionId: string, level: OfferLevel): boolean =>
+  buildsMotive(editionId, spec.motive) && (spec.engine !== "xl" || partOffered("engine", "xl", editionId, level)) && (spec.armorType === undefined || partOffered("armor", spec.armorType, editionId, level));
+
+/** How an edition offers a design: "canon", or apocryphal at a rules level; undefined where the book is older than the issue or has no such kind of unit at all (a box with no vehicles).
+ * Owner ruling 2026-12-25: a design a later book cannot build as canon is not hidden there. It is apocryphal, at the first level that reaches its parts: Licensed non-canon, where an older book's
+ * parts are open, or else Unlimited. */
+export function magazineOffer(spec: MagazineSpec, editionId: string): "canon" | "licensed-noncanon" | "unlimited" | undefined {
+  const { canon, apocryphal } = magazineEditionsFor(spec);
+  const reached = canon.includes(editionId);
+  if (!reached && !apocryphal.includes(editionId)) return undefined;
+  if (spec.family === "vehicle" && !buildsUnitType(editionId, "vehicle")) return undefined;
+  const builds = (level: OfferLevel): boolean => (spec.family === "vehicle" ? buildsVehicle(spec, editionId, level) : buildsMech(spec, editionId, level));
+  if (reached && spec.apocryphal !== true && builds("standard")) return "canon";
+  // A book older than the issue, reached by going back from its year, holds the design as canon or not at all.
+  if (reached && !magazineEditionsOf(issueYear(spec.issue)).canon.includes(editionId)) return undefined;
+  return builds("licensed-noncanon") ? "licensed-noncanon" : "unlimited";
+}
 
 /** The designs a book of the edition offers: each with its issue and page, OFFICIAL where the edition's book is FASA-era and Licensed non-canon where it is not. */
 export function magazineListFor(editionId: string): readonly ReadyMadeDesign[] {
   const out: ReadyMadeDesign[] = [];
   for (const spec of ALL_MAGAZINE_DESIGNS) {
-    const { canon, apocryphal, backdated } = magazineEditionsFor(spec);
-    const reached = canon.includes(editionId);
-    const isCanon = reached && spec.apocryphal !== true;
-    if (!reached && !apocryphal.includes(editionId)) continue;
-    if (spec.family === "vehicle" && !buildsMotive(editionId, spec.motive)) continue;
-    if (spec.family === "vehicle" && !buildsVehicleParts(spec, editionId, isCanon ? "standard" : "licensed-noncanon")) continue;
-    if (spec.family === "mech" && !buildsMech(spec, editionId, isCanon ? "standard" : "licensed-noncanon")) continue;
-    // The Land-Air Mech is offered only where its book builds one clean as printed: the Compendium. Revised refuses the body at Licensed non-canon, and the Total Warfare and BCR/TM rules ask a different build (three jump jets, other conversion weights).
-    if (spec.family === "mech" && spec.configuration === "lam" && !((isCanon || backdated === true) && partOffered("configuration", "lam", editionId, "standard"))) continue;
+    const offer = magazineOffer(spec, editionId);
+    if (offer === undefined) continue;
     out.push({
       id: magazineDesignId(spec),
       name: spec.model === "" ? spec.chassis : `${spec.model} ${spec.chassis}`,
@@ -858,7 +869,8 @@ export function magazineListFor(editionId: string): readonly ReadyMadeDesign[] {
       family: spec.family,
       ...(spec.slips === undefined ? {} : { slips: spec.slips }),
       ...(spec.heading === undefined ? {} : { aliases: [`${spec.heading} ${spec.chassis}`] }),
-      ...(isCanon ? {} : { official: false, apocryphal: true as const }),
+      ...(offer === "canon" ? {} : { official: false, apocryphal: true as const }),
+      ...(offer === "unlimited" ? { unlimited: true as const } : {}),
     });
   }
   return out;

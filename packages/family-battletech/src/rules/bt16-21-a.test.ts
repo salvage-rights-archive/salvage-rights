@@ -83,7 +83,9 @@ describe("BattleTechnology issues 16 and 17", () => {
           expect([state.official, unit.rulesLevel, listed?.apocryphal]).toEqual([false, "licensed-noncanon", true]);
         }
       }
-      for (const edition of ["third-edition", "fourth-edition", "compendium-1990", "manual-1987", "second-edition"]) expect(magazineListFor(edition).some((one) => one.id === design), `${edition} ${design}`).toBe(false);
+      for (const edition of ["compendium-1990", "manual-1987", "second-edition"]) expect(magazineListFor(edition).some((one) => one.id === design), `${edition} ${design}`).toBe(false);
+      // The boxes of 1992 and 1996 lack these designs' parts: a 'Mech is apocryphal there, and a vehicle is left out, the boxes having none.
+      for (const edition of ["third-edition", "fourth-edition"]) expect(magazineListFor(edition).find((one) => one.id === design)?.apocryphal, `${edition} ${design}`).toBe(spec.family === "vehicle" ? undefined : true);
     }
     expect(magazineDesignOf(id("16", "rmp-1c"), "total-warfare", catalog).year).toBe(3050);
     expect(magazineDesignOf(id("17", "pls-1a"), "bcr-tm", catalog).year).toBe(3051);

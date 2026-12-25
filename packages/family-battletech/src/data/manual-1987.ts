@@ -148,6 +148,8 @@ export const MANUAL_1987: EditionDiff = {
   // The book prints no level word at all, so the ladder's first rung is the app's own name rather than a borrowed level.
   ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"], levelLabels: { standard: "Standard" } },
   rules: {
+    // The book lists no item a unit may carry only one of: ECM, TAG and the targeting computer came later.
+    onePerUnit: [],
     // Nothing is tested for a level: the book marks none (audit s. 11).
     levels: false,
     // 10 to 100 tons in 5-ton steps (p. 78). The book prints no under-weight rule at all, so unused tonnage is legal.

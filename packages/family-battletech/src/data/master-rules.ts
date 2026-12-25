@@ -554,6 +554,8 @@ export interface ReadyMadeDesign {
   /** true: the design is a Licensed non-canon (apocryphal) one of the edition, a licensed magazine's design in a book printed after the licence ended (BattleTechnology,
    * data/battletechnology-designs.ts). Absent: not apocryphal here. */
   apocryphal?: true;
+  /** true: no level under Unlimited reaches the design's parts in this edition. */
+  unlimited?: true;
   /** true: the design is a Fan-made one of the edition (Pleiades Mechworks' posts, data/pleiades-designs.ts). Never OFFICIAL. */
   fanMade?: true;
   /** Our own note shown with the design (the maker's credit for a homebrew design). */

@@ -41,11 +41,12 @@ const savedFury = async (): Promise<AeroRecord> => {
 };
 
 describe("BattleSpace's list of printed designs", () => {
-  it("lists the 90 under five headings and the magazines' eleven and Sampson's eight under another, each OFFICIAL with its Sourcebook page but Sampson's (Fan-made), the slips said in words", () => {
+  it("lists the 90 under five headings and the magazines' twelve and Sampson's eight under another, each OFFICIAL with its Sourcebook page but Sampson's (Fan-made) and the 15-ton Gadfly (too light for the book), the slips said in words", () => {
     const view = render(<AeroReadyMadeList editionId="battlespace" catalog={catalog} onAdd={() => undefined} />);
     expect(within(view.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "DropShips", "JumpShips", "WarShips", "Space stations", "More designs for this edition"]);
     const rows = everyDesign(within(view.container).getAllByRole("listitem"));
-    expect(rows).toHaveLength(109);
+    expect(rows).toHaveLength(110);
+    expect(rows.filter((row) => row.textContent?.includes("Licensed non-canon here, not OFFICIAL")).map((row) => row.textContent?.split(",")[0])).toEqual(["GDF-L4 Gadfly"]);
     const sampson = rows.filter((row) => row.textContent?.includes("Fan-made, not OFFICIAL"));
     expect(sampson.map((row) => row.textContent?.split(" (")[0]?.slice(0, 9))).toEqual(["Star Fire", "Star Scre", "Arrow II ", "Arrow II ", "Conqueror", "Conqueror", "Conqueror", "Halifax E"]);
     for (const row of rows) expect(row.textContent, row.textContent ?? "").toContain("OFFICIAL");
@@ -57,7 +58,7 @@ describe("BattleSpace's list of printed designs", () => {
     expect(sparrowhawk?.textContent).not.toContain("Kept as printed");
     const vengeance = rows.find((row) => row.textContent?.startsWith("Vengeance"));
     expect(vengeance?.textContent).toMatch(/Kept as printed: .*undetermined/i);
-    expect(new Set(rows.map((row) => row.querySelector("button")?.textContent)).size).toBe(109);
+    expect(new Set(rows.map((row) => row.querySelector("button")?.textContent)).size).toBe(110);
   });
 
   it("takes one into the player's units under an id of its own, as the design with its section", async () => {

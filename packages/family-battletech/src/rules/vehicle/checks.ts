@@ -152,10 +152,13 @@ const weightCheck: VehicleCheck = {
     // The base of an OmniVehicle is not a finished unit: what its fixed parts leave is pod space, which the Omni check says, not waste.
     else if (tally.total < record.tons && omniLinkOf(record.omni)?.isBase !== true && !isFlatbed(record)) {
       const edition = bookOf(record);
+      const underweight: { level: string } | undefined = edition?.book.underweight;
+      // The Manual of 1987 prints nothing on a total that falls short, so nothing is said, as for a 'Mech.
+      if (edition !== undefined && underweight === undefined) return out;
       // Master Rules, Revised p. 127: "may not exceed or fall short" of the tonnage, as for a 'Mech; cargo space (p. 135) is how a vehicle puts tonnage to use.
       // A book that says only that the total may not exceed the tonnage (the Rules of Warfare, p. 107 step 2) leaves the shortfall a note, as for a 'Mech
       // (owner rulings 30 and 32): its own Condor adds to 49.7 tons.
-      if (edition !== undefined && edition.book.underweight.level === "note") {
+      if (edition !== undefined && underweight?.level === "note") {
         out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: the book has the weights not exceed the vehicle's ${tons(record.tons)}, and prints no rule against falling short.`, { where: { field: "tons" }, cite: { book: vehicleBook(edition.book), page: edition.rules.checkPages.weight ?? 107 }, rule: "weight" }));
       } else if (edition !== undefined) out.push(finding("weight", "error", `${tons(record.tons - tally.total)} are not used: the book has the weights add up to the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(107) }));
       else out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: they may be cargo space, or are wasted.`, { where: { field: "tons" }, cite: tm(107) }));
