@@ -169,6 +169,12 @@ something major might have broken everything else. Every command below already t
   old readers cannot read needs a new `format` number.
 - `rules/` and `data/` fetch nothing. The page passes `loadDigest` in.
 
+## Each game is its own app (25 December 2026)
+
+- Every game family will be split out into an app of its own, and the apps sit together under the wrapper.
+- Share no code between Ten Thousand Fleets and another game. If another game needs something Ten Thousand Fleets already does, write it anew
+  for that game; do not copy or import it.
+
 ## License guardrails
 
 - `packages/family-ten-thousand-fleets` and `docs/ten-thousand-fleets` are **proprietary, all rights reserved**
@@ -182,4 +188,4 @@ something major might have broken everything else. Every command below already t
 - Do not copy prose or tables from the 10KF archive into the app; the rules and data are our own expression.
 - Code is copyright of the Salvage Rights Archive Team. Notices name no private person.
 - Microsoft's Game Content Usage Rules bind the BattleTech family only: free, no sale or paid access, with the required notice.
-  Keep them out of the wrapper and the other games. A game that clashes with them becomes its own app under the wrapper.
+  Keep them out of the wrapper and the other games.
