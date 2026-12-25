@@ -2,6 +2,7 @@
 import type { AeroPlace, AeroReadyMadeSpec } from "./aero-ready-made";
 import { BTBOOKS } from "./btbooks-mechs";
 import { FROGGIE, FROGGIE_ID } from "./froggie-gear";
+import { OPEN_TRO } from "./live-mechs";
 import type { LiveMechSite } from "./live-mechs";
 import { TRO42_SHIPS } from "./tro42-aero";
 
@@ -106,6 +107,20 @@ export const LIVE_SHIPS: readonly LiveShip[] = [
     ],
     printedBv: 1545, bv: 1234,
     remark: "Its cargo bay holds the 50 tons of improved communications, a rule of the same site, and 650 tons of spare parts, food and cargo. That is 4 tons less than its page has, for its two escape pods weigh 5 tons each by the site's own rule and 7 by the book. Its 28 tons of armor are a little over the most the book allows; 27.5 tons give the same points. Its page gives no year: 3050 is our choice, as its story has it planned shortly before the Clan Invasion.",
+  },
+  {
+    id: "opentro-odysseus-14", from: { site: OPEN_TRO, page: "http://games.aanhet.net/bt/un_03.html" },
+    chassis: "Odysseus", model: "Mk XIV", year: 2678, tons: 100000, safe: 5, si: 80, fuelTons: 2500, armor: { type: "improved-ferro-aluminum", tons: 160, points: { NO: 35, FL: 31, FR: 31, AL: 31, AR: 31, AF: 45 } },
+    heatSinks: { type: "double", count: 61 }, crew: 111, systems: { "docking-hardpoint": 1, "grav-deck-small": 1, "lithium-fusion-battery": 1 }, quarters: { "first-class": 18, "second-class": 128, steerage: 38 },
+    bays: [{ kind: "fighter", capacity: 6, doors: 3 }, { kind: "small-craft", capacity: 2, doors: 1 }, { kind: "cargo", capacity: 3404, doors: 1 }],
+    arms: [
+      ["NO FL FR LB RB AL AR AF", [HEAVY_PULSE, 4], ["er-large-laser-is", 4], ["medium-laser-is", 4], ["ams-is", 4], ["ammo-ams-is", 1, 20]],
+      ["NO", ["nac-30-is", 1], ["ammo-nac-30-is", 1, 40], ["escape-pod-aerospace-is", 8], ["lifeboat-aerospace-is", 8]],
+      ["AL AR", ...barracudas(1)],
+      ["AF", ["killer-whale-is", 1], ["ammo-killer-whale-is", 1, 500]],
+    ],
+    bv: 29338,
+    remark: "The lines of its page add up to 40 tons more than the ship, so its cargo is 40 tons less here. It has the 350 heat sinks of its page, of which the book gives 289 free where the page counts 264; the 25 tons saved are in the cargo bay, with the spare parts, the food and the workshop. Its page names no armor type: its 204 points on 160 tons fit improved ferro-aluminum, with 4 points to spare. It names no doors either, so those are our choice. The year is that of the first Odysseus.",
   },
 ];
 

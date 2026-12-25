@@ -198,6 +198,21 @@ describe("Froggie's Courier", () => {
   });
 });
 
+describe("the Odysseus of Open-TRO", () => {
+  it("has the thrust, the heat sinks, the armor and the weight its page prints, breaks no rule in any edition and makes a card", async () => {
+    const record = await fanAeroOf("opentro-odysseus-14", noDigest);
+    if (record === undefined) throw new Error("no Odysseus");
+    const armor = Object.values(record.armor.points).reduce((sum, one) => sum + one, 0);
+    const engine = capitalTally(record, catalog).lines.find((line) => line.label === "Engine")?.tons;
+    expect([record.unitType, engine, capitalHeat(record)?.total, armor, capitalTally(record, catalog).remaining, aeroBattleValue(record, catalog)?.total]).toEqual(["warship", 30000, 350, 204, 0, 29338]);
+    for (const copy of [record, ...aeroCopyTargets(record.editionId, record.unitType).map(({ id }) => copyAeroToEdition(record, id, catalog).record)]) expect([copy.editionId, errorsOf(copy)]).toEqual([copy.editionId, []]);
+    for (const text of ["Designer unknown. Found at", "un_03.html", "add up to 40 tons more"]) expect(record.notes.notes).toContain(text);
+    const { findings, unit } = convertAero({ ...record, editionId: DEFAULT_AERO_EDITION }, catalog);
+    expect(findings.filter((f) => CARD_FAULTS.includes(f.code)).map((f) => f.message)).toEqual([]);
+    expect(unit.card.pv).toBeGreaterThan(0);
+  });
+});
+
 describe("the small craft of sites still online", () => {
   it("have the thrust, the heat sinks, the armor and the weapons their page prints, break no rule and make a card", async () => {
     // [Max Thrust, heat sinks, what they lose, armor points left over, weapons in tons, tons left over]

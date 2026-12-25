@@ -730,6 +730,8 @@ for (const [name, path] of [
   ["intruder-ba-card", `${DEV}/battletech/alpha-strike/unit?id=froggie-intruder-ba`],
   ["courier", `${DEV}/battletech/aerotech/sheet?id=froggie-courier`],
   ["courier-card", `${DEV}/battletech/alpha-strike/unit?id=froggie-courier`],
+  ["odysseus", `${DEV}/battletech/aerotech/sheet?id=opentro-odysseus-14`],
+  ["odysseus-card", `${DEV}/battletech/alpha-strike/unit?id=opentro-odysseus-14`],
   ["dystopia-card", `${DEV}/battletech/alpha-strike/unit?id=btbooks-naga-dystopia-2`],
   ["lionheart", `${DEV}/battletech/classic/vehicle-sheet?id=btbooks-lionheart-f`],
   ["void-walker", `${DEV}/battletech/classic/battlearmor-sheet?id=btbooks-vwl-01`],

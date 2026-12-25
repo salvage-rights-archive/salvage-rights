@@ -196,7 +196,6 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
               </li>
             ))}
           </ul>
-          {lead.unbuilt === undefined ? null : <p>{lead.unbuilt}</p>}
         </section>
       )}
       <section aria-labelledby="ft-lead-works">
@@ -214,6 +213,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
         {titles !== undefined && (
           <TitleGroups groups={kinds.map(([kind, count]) => ({ key: kind, label: kind, count, titles: titles[kind] ?? [] }))} />
         )}
+        {lead.unbuilt === undefined ? null : <p>{lead.unbuilt}</p>}
       </section>
       {fiction !== undefined && (
         <section aria-labelledby="ft-lead-fiction">

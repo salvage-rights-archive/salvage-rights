@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-24",
     kind: "added",
+    title: "The WarShip they called a patrol boat",
+    text: "The Odysseus of the Open-TRO site is the smallest WarShip the rules allow: 100,000 tons, a heavy naval autocannon in the nose, and enough thrust to run from anything bigger. We built the Mark XIV from the figures on its page, under AeroTech 2, and say in its notes where they did not add up. It has a record sheet, an Alpha Strike card and a link to its page, which tells how the Star League came to buy it. We do not know who designed it; if you do, tell us.",
+  },
+  {
+    date: "2026-12-24",
+    kind: "added",
     title: "A DropShip full of battle armor, and a mail ship",
     text: "Froggie's Intruder-BA is under Fan units: 3,200 tons, with sixteen squads of battle armor, two fighters and a platoon of marines to guard the ship. It is an AeroTech 2 design, and it weighs here to the ton what its page says. His Courier, from an idea by Mike Miller, is the smallest JumpShip there can be: 50,000 tons to carry the mail from star to star, with no docking collar. Both have a record sheet, an Alpha Strike card and a link to their pages. When we copied the Intruder-BA to today's rules, its battle armor bays had no weight there. That is fixed for every DropShip: the copy now takes TechManual's own bay for a squad or a Clan Point.",
   },

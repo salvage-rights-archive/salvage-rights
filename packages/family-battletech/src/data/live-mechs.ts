@@ -15,7 +15,7 @@ export interface LiveMechSite {
   /** Its jokes, which we build at Unlimited. */
   readonly joke?: true;
 }
-const OPEN_TRO: LiveMechSite = { id: "aanhet", maker: "Denebola's Warriors and Open-TRO" };
+export const OPEN_TRO: LiveMechSite = { id: "aanhet", maker: "Denebola's Warriors and Open-TRO" };
 const FROGGIE: LiveMechSite = { id: "ajfroggie", maker: "Froggie's BattleTech Page" };
 const INTO_THE_FUTURE: LiveMechSite = { id: "battletechfuture", maker: "Battletech Into The Future", edition: "total-warfare" };
 const COMSTAR_BLOG: LiveMechSite = { id: "comstar_home_blog", maker: "ComStar blog", edition: "total-warfare" };
