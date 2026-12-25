@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { useLocation } from "react-router";
+import { useLocation, useNavigationType } from "react-router";
 import type { FamilyManifest } from "@salvage-rights/shared";
 import { AppErrorBoundary } from "./components/AppErrorBoundary";
 import { DigestBar } from "./components/DigestBar";
@@ -22,7 +22,9 @@ function focusHeading(container: HTMLElement | null) {
 function Frame({ families, editionId }: { families: FamilyManifest[]; editionId: string }) {
   const { settings } = useSettings();
   const { pathname, key } = useLocation();
+  const how = useNavigationType();
   const main = useRef<HTMLElement>(null);
+  const announced = useRef<string>(undefined);
 
   useEffect(() => {
     document.body.classList.remove("light", "dark");
@@ -30,14 +32,16 @@ function Frame({ families, editionId }: { families: FamilyManifest[]; editionId:
   }, [settings.theme]);
 
   // On every route change the document title follows the page heading and focus moves to it. Lazy pages
-  // arrive later, so wait for the heading to appear. The first page shown does not take focus.
+  // arrive later, so wait for the heading to appear. The first page shown does not take focus,
+  // and a page that rewrites its own address (a search box, a filter, a pick on a map) leaves it where the reader is.
   useEffect(() => {
     const container = main.current;
     if (!container) return;
-    const moveFocus = key !== "default";
+    const moveFocus = key !== "default" && !(how === "REPLACE" && announced.current === pathname);
     const announce = () => {
       const heading = container.querySelector("h1");
       if (!heading) return false;
+      announced.current = pathname;
       document.title = `${heading.textContent ?? ""} · ${SITE_NAME}`;
       if (moveFocus) {
         heading.tabIndex = -1;
@@ -53,7 +57,7 @@ function Frame({ families, editionId }: { families: FamilyManifest[]; editionId:
     return () => {
       observer.disconnect();
     };
-  }, [pathname, key]);
+  }, [pathname, key, how]);
 
   return (
     <div className="sr-frame">

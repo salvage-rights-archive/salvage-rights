@@ -2,7 +2,8 @@
 // place and a link can be shared. A row opens its entry; the entry's back link is told where the reader was (EntryPage).
 import { useId, useSyncExternalStore } from "react";
 import type { ReactNode } from "react";
-import { Link, useLocation, useSearchParams } from "react-router";
+import { Link, useLocation } from "react-router";
+import { useAddressSearch } from "./address-search";
 import { clampPage, filterRows, searchWords } from "./list-state";
 import type { BackLink, ListFilter, ListRow } from "./list-state";
 import { About, Back, useStartAtTop } from "./PageTop";
@@ -71,7 +72,7 @@ export function ListPage({ back, title, line, about, searchLabel, noun, rows, fi
   useStartAtTop();
   const id = useId();
   const { pathname, search } = useLocation();
-  const [params, setParams] = useSearchParams();
+  const { params, text, set } = useAddressSearch();
   const size = useSyncExternalStore(watchWidth, rowsPerPage);
 
   const query = params.get("q") ?? "";
@@ -88,19 +89,6 @@ export function ListPage({ back, title, line, about, searchLabel, noun, rows, fi
   const page = clampPage(params.get("p"), pages);
   const shown = found.slice((page - 1) * size, page * size);
 
-  const set = (changes: Readonly<Record<string, string>>) => {
-    setParams(
-      (now) => {
-        const next = new URLSearchParams(now);
-        for (const [key, value] of Object.entries(changes)) {
-          if (value === "") next.delete(key);
-          else next.set(key, value);
-        }
-        return next;
-      },
-      { replace: true },
-    );
-  };
   const turn = (to: number) => {
     set({ p: to === 1 ? "" : String(to) });
   };
@@ -118,7 +106,7 @@ export function ListPage({ back, title, line, about, searchLabel, noun, rows, fi
             id={`${id}q`}
             type="search"
             autoComplete="off"
-            value={query}
+            value={text}
             onChange={(event) => {
               set({ q: event.target.value, p: "" });
             }}

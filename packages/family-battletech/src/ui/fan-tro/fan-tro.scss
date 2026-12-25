@@ -656,3 +656,258 @@
     gap: var(--sr-space-1);
   }
 }
+
+// The star map of the Fan planets, with its list and the card of the star that was picked. The sky is dark in both themes.
+.ft-atlas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sr-space-3);
+
+  &__map {
+    min-width: 0;
+    scroll-margin-top: var(--sr-space-2);
+  }
+
+  &__list {
+    min-width: 0;
+  }
+
+  .sr-rows {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  &__card {
+    padding: var(--sr-space-2) var(--sr-space-3);
+    background: var(--sr-surface);
+    border: var(--sr-border) solid var(--sr-line);
+
+    // Nothing picked yet: the box stays, for a screen reader to hear what comes into it.
+    &:empty {
+      padding: 0;
+      border: 0;
+    }
+
+    h2,
+    p {
+      margin: 0 0 var(--sr-space-1);
+    }
+  }
+
+  &__row {
+    width: 100%;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+
+    &:hover {
+      background: var(--sr-surface-alt);
+    }
+
+    &[aria-pressed="true"] {
+      border-color: var(--sr-ink);
+      box-shadow: inset 4px 0 0 var(--sr-ink);
+    }
+
+    &:focus-visible {
+      outline: 3px solid var(--sr-focus);
+      outline-offset: -3px;
+    }
+  }
+}
+
+.ft-map {
+  position: relative;
+
+  // On the map, in its corner.
+  &__zoom {
+    position: absolute;
+    top: var(--sr-space-1);
+    right: var(--sr-space-1);
+    display: grid;
+    gap: var(--sr-space-1);
+  }
+
+  &__custom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--sr-space-1) var(--sr-space-2);
+    margin: var(--sr-space-2) 0;
+
+    label {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--sr-space-1);
+      min-height: 44px;
+      font-weight: 700;
+    }
+
+    input {
+      width: 1.25rem;
+      height: 1.25rem;
+    }
+  }
+
+  &__sky {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    height: clamp(16rem, 36vh, 24rem);
+    background: #070b12;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+
+    &:active {
+      cursor: grabbing;
+    }
+
+    &:focus-visible {
+      outline: 3px solid var(--sr-focus);
+      outline-offset: 2px;
+    }
+  }
+
+  &__dots,
+  &__ring,
+  &__gap {
+    fill: none;
+    stroke-linecap: round;
+  }
+
+  &__ring {
+    stroke: #fff;
+  }
+
+  &__gap {
+    stroke: #070b12;
+  }
+
+  &__square {
+    fill: none;
+    stroke: #ff9d2e;
+    stroke-linecap: square;
+  }
+
+  &__area {
+    fill: rgb(255 157 46 / 10%);
+    stroke: #ff9d2e;
+  }
+
+  &__picked {
+    fill: none;
+    stroke: #fff;
+    stroke-width: 3;
+  }
+
+  &__name {
+    fill: #c9d3de;
+    stroke: #070b12;
+    stroke-width: 3px;
+    paint-order: stroke;
+    font-size: 12px;
+    pointer-events: none;
+
+    &--fan {
+      fill: #fff;
+      font-weight: 700;
+    }
+  }
+
+  &__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sr-space-1);
+    margin: var(--sr-space-1) 0;
+  }
+
+  &__key {
+    margin: 0;
+
+    ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr));
+      gap: var(--sr-space-1);
+      margin: 0 0 var(--sr-space-2);
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: var(--sr-space-2);
+    }
+  }
+
+  &__mark {
+    flex: none;
+    box-sizing: border-box;
+    width: 0.9rem;
+    height: 0.9rem;
+    background: var(--ft-star);
+    border: 1px solid var(--sr-line-strong);
+    border-radius: 50%;
+
+    &--ring {
+      background: #070b12;
+      border: 2px solid #fff;
+      outline: 1px solid #070b12;
+    }
+
+    &--square {
+      background: #ff9d2e;
+      border-radius: 0;
+    }
+  }
+
+  &__dots {
+    stroke: var(--ft-star);
+
+    &--dim {
+      opacity: 0.25;
+    }
+  }
+
+  &__bodies {
+    margin: 0 0 var(--sr-space-2);
+    padding-left: 1.25rem;
+  }
+}
+
+@each $realm, $color in (terra: #f4f6f8, cc: #55c767, dc: #ff5a50, fc: #d3a7ff, fs: #ffd84a, fwl: #a873f0, lc: #58a6ff, frr: #58dbe8, periphery: #c29a6b, clans: #1fc9a0, small: #e59ab8, nobody: #6d7b8a) {
+  .ft-map__dots--#{$realm},
+  .ft-map__mark--#{$realm} {
+    --ft-star: #{$color};
+  }
+}
+
+.ft-makers {
+  margin: 0 0 var(--sr-space-3);
+  padding: 0;
+  list-style: none;
+
+  label {
+    display: flex;
+    align-items: center;
+    gap: var(--sr-space-2);
+    min-height: 44px;
+    padding: var(--sr-space-1) 0;
+  }
+
+  input {
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+}
+
+@media (min-width: 60rem) {
+  .ft-atlas {
+    grid-template-columns: minmax(0, 1fr) 22rem;
+  }
+
+  .ft-map__sky {
+    height: clamp(22rem, 62vh, 44rem);
+  }
+}

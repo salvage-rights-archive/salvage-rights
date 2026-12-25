@@ -1,6 +1,6 @@
 import "fake-indexeddb/auto";
 import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
-import { RouterProvider, createMemoryRouter } from "react-router";
+import { RouterProvider, createMemoryRouter, useSearchParams } from "react-router";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -11,6 +11,24 @@ import { loadPage } from "./pages/FamilyRoutePage";
 
 function FixturePage() {
   return <h1>Fixture page</h1>;
+}
+
+/** Keeps what is typed in its address, as every list does. */
+function AddressPage() {
+  const [params, setParams] = useSearchParams();
+  return (
+    <>
+      <h1>Address page</h1>
+      <input
+        type="search"
+        aria-label="Search"
+        value={params.get("q") ?? ""}
+        onChange={(event) => {
+          setParams({ q: event.target.value }, { replace: true });
+        }}
+      />
+    </>
+  );
 }
 
 function BrokenPage(): never {
@@ -26,6 +44,8 @@ const playRoute: FamilyRoute = {
 
 const brokenRoute: FamilyRoute = { ...playRoute, path: "broken", load: () => Promise.resolve({ default: BrokenPage }) };
 
+const addressRoute: FamilyRoute = { ...playRoute, path: "address", load: () => Promise.resolve({ default: AddressPage }) };
+
 const slowRoute: FamilyRoute = { ...playRoute, path: "slow", load: () => new Promise(() => undefined) };
 
 const testbed: FamilyManifest = {
@@ -34,7 +54,7 @@ const testbed: FamilyManifest = {
   blurb: "A made-up family for host tests.",
   accent: "rust",
   games: [
-    { id: "ready", shortName: "Ready", fullName: "Testbed Ready", ready: true, routes: [playRoute, brokenRoute, slowRoute] },
+    { id: "ready", shortName: "Ready", fullName: "Testbed Ready", ready: true, routes: [playRoute, brokenRoute, slowRoute, addressRoute] },
     { id: "pending", shortName: "Pending", fullName: "Testbed Pending", ready: false, routes: [playRoute] },
   ],
   unitTypes: [],
@@ -211,6 +231,13 @@ describe("host frame", () => {
       expect(document.activeElement).toBe(heading);
     });
     expect(document.title).toBe("About Salvage Rights · Salvage Rights");
+  });
+
+  it("leaves the focus alone when a page only rewrites its own address", async () => {
+    renderAt("/testbed/ready/address");
+    await userEvent.type(await screen.findByRole("searchbox"), "laser");
+    expect((screen.getByRole("searchbox") as HTMLInputElement).value).toBe("laser");
+    expect(document.activeElement).toBe(screen.getByRole("searchbox"));
   });
 
   it("puts the chosen theme on the body", async () => {

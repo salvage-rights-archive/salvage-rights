@@ -14,6 +14,6 @@ export interface Solaris7Writing {
 }
 
 export const SOLARIS7_WRITINGS_DIGEST = "list/solaris7-writings";
-export const SOLARIS7_WRITING_COUNT = 1006;
+export const SOLARIS7_WRITING_COUNT = 1143;
 /** Those with a page to read. */
-export const SOLARIS7_WRITINGS_TO_READ = 539;
+export const SOLARIS7_WRITINGS_TO_READ = 676;

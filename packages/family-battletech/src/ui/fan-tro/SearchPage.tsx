@@ -1,4 +1,4 @@
-// One search over every Fan TROs list. The lists that are fetched (Solaris7's weapons and stories) are searched on their own pages.
+// One search over every Fan TROs list. The lists that are fetched (Solaris7's weapons and stories, and the planets) are searched on their own pages.
 import { ListPage, filterOptions } from "@salvage-rights/shared";
 import type { ListRow } from "@salvage-rights/shared";
 import { FAN_TRO_HOME } from "./archaeology";
@@ -23,7 +23,7 @@ export default function SearchPage() {
     <ListPage
       back={{ to: FAN_TRO_HOME, label: "Fan TROs" }}
       title="Search the Fan TROs"
-      line="Solaris7's weapons and stories are not searched here: look in Gear and Fiction."
+      line="The planets and Solaris7's weapons and stories are not searched here: look in Planets, Gear and Fiction."
       searchLabel="Search by name, maker or kind"
       noun={["result", "results"]}
       rows={ROWS}

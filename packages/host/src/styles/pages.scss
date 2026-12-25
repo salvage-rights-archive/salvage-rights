@@ -293,6 +293,11 @@ a.sr-row:hover {
 }
 
 @media (min-width: 64rem) {
+  // Nine tiles or more: five to a row, so the page stays short.
+  .sr-launch:has(> :nth-child(9)) {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
   .sr-launcher__band {
     display: block;
     width: 100%;

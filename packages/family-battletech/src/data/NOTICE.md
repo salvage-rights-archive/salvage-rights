@@ -140,3 +140,21 @@ CC BY-NC 4.0 material is non-commercial. It stays in `packages/family-battletech
 which is free and non-commercial, and it is not added to the proprietary Ten Thousand
 Fleets package or any build that may be monetised. The package's GPL licence does not
 relicense this material.
+
+## Stars and bodies of official systems in the Fan planets list
+
+- What: for about 290 official star systems, the star's type and the names and places of planets and moons. Only entries that MegaMek's data cites to a
+  published book are used. No description, no picture and none of the data's own additions are copied.
+- Looked up in: MegaMek Data, by The MegaMek Team, <https://github.com/MegaMek/mm-data>
+- Licence: CC BY-NC-SA 4.0, <https://creativecommons.org/licenses/by-nc-sa/4.0/>
+- Changed: selected, shortened and joined with the armories of the old Solaris7 site.
+
+## Places and holders of the star systems on the Fan planets map
+
+- What: the names and coordinates of about 2,190 star systems, and who held each in 2575, 2750, 3025, 3030, 3040, 3052, 3057 and 3062.
+- And, from MegaMek Data (above, CC BY-NC-SA 4.0): who held them at the end of 3067, 3075, 3085, 3100, 3130, 3135, 3145 and 3152, the names of those
+  holders, and the systems the society's file does not have. That part of the list stays under CC BY-NC-SA 4.0.
+- Made by: the Inner Sphere Cartography Society, <https://iscs.teamspam.net/>, from its data files for all eras. The files state no licence.
+- Changed: coordinates rounded to a tenth of a light year; the places of five systems that are misprinted in the file
+  (Blue Diamond, Jarett, Regulus, Sanda, Zdice) and the spelling of about 20 names taken from MegaMek's data; the systems that
+  fans made up added in places of our own guess, marked as such.

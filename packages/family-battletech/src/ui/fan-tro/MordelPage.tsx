@@ -1,13 +1,12 @@
 // mordel.net's designs, found with the player's own key.
-import { Back, searchWords } from "@salvage-rights/shared";
-import { useSearchParams } from "react-router";
+import { Back, searchWords, useAddressSearch } from "@salvage-rights/shared";
 import { FAN_UNITS_PAGE } from "./archaeology";
 import MordelUnits from "./MordelUnits";
 import "../classic.scss";
 import "./fan-tro.scss";
 
 export default function MordelPage() {
-  const [params, setParams] = useSearchParams();
+  const { params, text, set } = useAddressSearch();
   const query = params.get("q") ?? "";
   return (
     <div className="sr-page sr-listpage ft-page">
@@ -18,9 +17,9 @@ export default function MordelPage() {
         <input
           id="ft-mordel-search"
           type="search"
-          value={query}
+          value={text}
           onChange={(event) => {
-            setParams(event.target.value === "" ? {} : { q: event.target.value }, { replace: true });
+            set({ q: event.target.value });
           }}
         />
       </div>

@@ -42,10 +42,10 @@ test("the Fan TROs open tile by tile, and an entry goes back to the list as it w
   // Solaris7 is one of the recovered sites, with no tile of its own.
   await page.goto(`${FAN}/home`);
   await expect(page.getByRole("link", { name: /^Solaris7/ })).toHaveCount(0);
-  // Eight tiles in two even rows of four.
-  await expect(page.getByRole("list", { name: "Fan TROs" }).getByRole("listitem")).toHaveCount(8);
+  // Nine tiles, five to a row.
+  await expect(page.getByRole("list", { name: "Fan TROs" }).getByRole("listitem")).toHaveCount(9);
   const tops = await page.getByRole("list", { name: "Fan TROs" }).getByRole("listitem").evaluateAll((items) => items.map((item) => Math.round(item.getBoundingClientRect().top)));
-  expect([...new Set(tops)].map((top) => tops.filter((one) => one === top).length)).toEqual([4, 4]);
+  expect([...new Set(tops)].map((top) => tops.filter((one) => one === top).length)).toEqual([5, 4]);
   await page.getByRole("link", { name: /^Recovered sites/ }).click();
   await page.getByRole("list", { name: "Recovered sites" }).getByRole("link", { name: /^Solaris7/ }).click();
   await expect(page.getByRole("link", { name: "Recovered sites", exact: true }).first()).toBeVisible();
@@ -548,7 +548,7 @@ test("the four-legged Land-Air 'Mechs, an UrbanMech OmniMech and the Osiris of t
 });
 
 test("table rules of sites still online, the C4 parts and the import pages are clean at 320 px and on a laptop, and an older MegaMek 'Mech file imports", async ({ page }, info) => {
-  test.setTimeout(120_000);
+  test.setTimeout(240_000);
   for (const [name, path] of [
     ["zhukov", "/archaeology/site?id=zhukov_au"],
     ["oldbattletech", "/archaeology/site?id=oldbattletech"],
@@ -559,6 +559,10 @@ test("table rules of sites still online, the C4 parts and the import pages are c
     ["c4", "/gear/item?id=c4-slave-unit-is"],
     ["scenarios", "/scenarios"],
     ["scenario", "/scenarios/scenario?id=lamento-del-oso"],
+    ["planets", "/planets"],
+    ["star on the map", "/planets?q=draconis+3025&at=ulysses"],
+    ["system", "/planets/system?id=ulysses"],
+    ["official system", "/planets/system?id=addicks"],
     ["arjade", "/archaeology/site?id=arjadesrangers"],
     ["instant action", "/scenarios/scenario?id=instant-action"],
     ["renegade", "/rules/rule?id=ourbattletech"],
@@ -756,3 +760,77 @@ for (const [name, path] of [
     }
   });
 }
+
+test("the star map of the Fan planets answers to the mouse, the search, the date and the creators, and is clean at 320 px and on a laptop", async ({ page }, info) => {
+  test.setTimeout(120_000);
+  for (const [width, height] of [[1366, 768], [320, 800]] as const) {
+    await page.setViewportSize({ width, height });
+    await page.goto(`${FAN}/planets`);
+    const map = page.getByRole("group", { name: "Star map" });
+    const card = page.getByRole("region", { name: "The star you picked" });
+    const names = map.locator("text");
+    const clean = async (name: string) => {
+      expect((await new AxeBuilder({ page }).analyze()).violations, name).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), name).toBe(0);
+      await page.screenshot({ path: info.outputPath(`${name}-${String(width)}.png`), fullPage: true });
+    };
+    await expect(names.filter({ hasText: /^Terra$/ })).toBeVisible();
+    await clean("map");
+
+    // From the list to the map, and from there to a star beside it.
+    // Key by key: the search box keeps the focus while the address follows it.
+    await page.getByRole("searchbox").pressSequentially("solaris 3025");
+    await expect(page.getByRole("searchbox")).toHaveValue("solaris 3025");
+    await expect(page.getByRole("searchbox")).toBeFocused();
+    await page.getByRole("button", { name: /^Solaris / }).first().click();
+    await expect(card.getByRole("heading", { name: "Solaris", exact: true })).toBeVisible();
+    await expect(card.getByText("In 3025: Lyran Commonwealth.")).toBeVisible();
+    await page.getByRole("searchbox").fill("");
+    await page.getByRole("button", { name: "Zoom in" }).click();
+    await map.scrollIntoViewIfNeeded();
+    const label = (await names.filter({ hasNotText: /^Solaris$/ }).first().boundingBox())!;
+    const other = (await names.filter({ hasNotText: /^Solaris$/ }).first().textContent())!;
+    await page.mouse.click(label.x - 7, label.y + label.height / 2);
+    await expect(card.getByRole("heading", { level: 2 })).not.toHaveText("Solaris");
+    info.annotations.push({ type: "picked beside Solaris", description: other });
+
+    // The wheel zooms and a drag moves the sky, and neither picks a star.
+    const picked = await card.getByRole("heading", { level: 2 }).textContent();
+    const sky = map.locator("g").first();
+    const box = (await map.boundingBox())!;
+    const at = [box.x + box.width / 2, box.y + box.height / 2] as const;
+    const before = await sky.getAttribute("transform");
+    await page.mouse.move(...at);
+    await page.mouse.wheel(0, 300);
+    await expect(sky).not.toHaveAttribute("transform", before!);
+    const zoomed = await sky.getAttribute("transform");
+    await page.mouse.down();
+    await page.mouse.move(at[0] + 60, at[1] + 30, { steps: 5 });
+    await page.mouse.up();
+    await expect(sky).not.toHaveAttribute("transform", zoomed!);
+    await expect(card.getByRole("heading", { level: 2 })).toHaveText(picked!);
+
+    // Another date, then a fan's own system: opened, and back to the map as it was.
+    await page.getByRole("searchbox").fill("capellan dark age");
+    await page.getByRole("button", { name: "Inner Sphere", exact: true }).click();
+    await clean("dark-age");
+    await page.getByRole("searchbox").fill("luna tourism");
+    await page.getByRole("button", { name: /^Normandy / }).click();
+    await clean("normandy");
+    await card.getByRole("link", { name: "Open Normandy" }).click();
+    await expect(page.getByRole("heading", { level: 1, name: "Normandy" })).toBeVisible();
+    await page.getByRole("link", { name: "Fan planets" }).click();
+    await expect(page.getByRole("searchbox")).toHaveValue("luna tourism");
+    await expect(card.getByRole("heading", { name: "Normandy" })).toBeVisible();
+
+    await page.getByRole("button", { name: /^Choose creators/ }).click();
+    const dialog = page.getByRole("dialog", { name: "Whose planets to show" });
+    await dialog.getByRole("checkbox", { name: /^James the Dark/ }).uncheck();
+    await clean("creators");
+    await dialog.getByRole("button", { name: "Done" }).click();
+    await expect(card.getByText(/whose planets are hidden/)).toBeVisible();
+    await card.getByRole("button", { name: "Show them" }).click();
+    await page.getByText("Key to the map").click();
+    await clean("key");
+  }
+});

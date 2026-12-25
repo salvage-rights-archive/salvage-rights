@@ -1,5 +1,5 @@
-import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
-import { MemoryRouter, Route, Routes, useLocation } from "react-router";
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { EntryPage } from "./EntryPage";
 import { LauncherPage } from "./LauncherPage";
@@ -71,6 +71,25 @@ describe("ListPage", () => {
     fireEvent.change(screen.getByLabelText("Search units"), { target: { value: "zzz" } });
     expect(screen.getByRole("status").textContent).toBe("No unit matches.");
     expect(screen.queryByRole("list")).toBeNull();
+  });
+
+  it("loses no letter and no filter when the changes come faster than the address, and takes the words of a link to itself", async () => {
+    const router = createMemoryRouter([
+      { path: "/list", element: <ListPage back={{ to: "/", label: "Home" }} title="Units" line="Every unit." searchLabel="Search units" noun={["unit", "units"]} rows={ROWS} filters={FILTERS} /> },
+    ], { initialEntries: ["/list"] });
+    render(<RouterProvider router={router} />);
+    const box = screen.getByLabelText<HTMLInputElement>("Search units");
+    fireEvent.change(box, { target: { value: "u" } });
+    expect(box.value).toBe("u");
+    fireEvent.change(box, { target: { value: "un" } });
+    fireEvent.change(screen.getByLabelText("Type"), { target: { value: "Vehicle" } });
+    await waitFor(() => { expect(router.state.location.search).toBe("?q=un&type=Vehicle"); });
+    expect(box.value).toBe("un");
+    await act(() => router.navigate("/list?q=hidden"));
+    expect(box.value).toBe("hidden");
+    expect(names()).toEqual(["Unit 5"]);
+    fireEvent.change(screen.getByLabelText("Type"), { target: { value: "Vehicle" } });
+    await waitFor(() => { expect(router.state.location.search).toBe("?q=hidden&type=Vehicle"); });
   });
 
   it("ignores a filter value it does not have, and a page past the end", () => {

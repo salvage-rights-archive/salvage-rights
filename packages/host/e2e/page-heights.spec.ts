@@ -10,6 +10,7 @@ const PAGES: Readonly<Record<string, number | undefined>> = {
   [`${FAN}/units`]: LIST,
   [`${FAN}/gear`]: LIST,
   [`${FAN}/rules`]: LIST,
+  [`${FAN}/planets`]: LIST,
   [`${FAN}/fiction`]: LIST,
   [`${FAN}/fanzines`]: LIST,
   [`${FAN}/fiction/anthology?id=pride-anthology`]: LIST,

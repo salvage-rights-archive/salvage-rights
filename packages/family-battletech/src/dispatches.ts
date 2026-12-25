@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-25",
     kind: "added",
+    title: "A star map with the planets of the fans",
+    text: "Fan TROs has a new shelf: Planets, a star map you can drag and zoom. Pick a star, or search by system, planet, moon, armory, realm or date: \"draconis 3025\" shows the Combine of that year, and the dates run from 2575 to 3152. Each of our systems opens with its planets, moons, belts and stations. There are 37 that fans made up: Dyrewolfe's Britannic Coalition, whose people fled Terra when the Word of Blake came; the Ring Worlds and the homeworlds of Clan Dire Boar, by James the Dark; Nelson IV, by Crater Mechworks; and the farm planet Inside, by Lone Wolf. You choose whose planets the map shows. Another 290 are official systems where players of the old Solaris7 site set their armories, and where we have an armory's designs, its name opens them. Of four more only the titles are left. The places of the stars and the older borders are the work of the Inner Sphere Cartography Society, the borders after 3062 are from MegaMek's data; where fans did not say how to find their own systems, we guessed, and say so.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "patched",
+    title: "Search boxes let you type again",
+    text: "On every list, the search box let go after one letter, and the next ones went nowhere. It now keeps what you type.",
+  },
+  {
+    date: "2026-12-25",
+    kind: "added",
     title: "Lost magazines: Stardate, StarDrive and White Wolf",
     text: "BattleTechnology was not the only magazine to print BattleTech machines. Twenty-nine come from Stardate and StarDrive (1987 and 1988): the 100-ton Pillager and its Matchmaker variant, eleven vehicles (among them the M1 Abrams tank of the 1980s and five real armored cars, from the Saladin to the V-600), the 10-ton Mite, and John A. Theisen's six Mini-'Mechs and five fighters, one for each Successor State. The Cavalier DropShip by C. W. Hess is there too, as a courier and as a transport, and so is the Wombat, a medevac craft with grenade launchers in its doors. Six more are the Useless 'Mechs of White Wolf Magazine 9, by Stewart and Stephan Wieck: the Jack that ejects from its Box, the Hawk with its sonic cannon (short-ranged in air, better under water, silent in space: those ranges are ours), and four others that deserve the name. Stardate and StarDrive count as canon in the books of their day. White Wolf does not, because Sarna calls those designs not canon. You find them all among the ready-made units, and each says where its sheet did not add up. A magazine design that a later book cannot build is no longer hidden there: it is listed as not OFFICIAL, at a higher rules level.",
   },

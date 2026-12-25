@@ -398,7 +398,7 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     file: "fan-maps.jpg",
     src: fanMaps,
     alt: "A hand-drawn map of hills, rivers and ruins spread over crates, with a compass, brass dividers and small metal markers.",
-    appears: NOT_SHOWN,
+    appears: "The Planets tile on the Fan TROs page, until it has a picture of its own.",
     prompt: "A large hand-drawn terrain map of hills, rivers and ruins spread on crates, compass and brass dividers on top, no lettering, cinematic retro sci-fi book cover art, oil painting texture, rust orange and verdigris green palette, dramatic side light, one clear subject in the centre, uncluttered background, no text, no logo, no watermark",
   }),
   nanoBanana3({
