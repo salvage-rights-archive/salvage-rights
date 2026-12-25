@@ -10,6 +10,7 @@ import { weaponTable } from "../table/weapon-table";
 import { checkUnit } from "./board-check";
 import { clubOrder, type ClubOrder } from "./clubbing";
 import { afterOrder, infantryOrder, type InfantryOrder } from "./infantry-attacks";
+import { salvageOrder, type SalvageOrder } from "./salvage";
 import { boardMap, withLog } from "./board-state";
 import { gyroState, legState, legsOf } from "./critical";
 import { endPhase } from "./endphase";
@@ -46,11 +47,12 @@ export type BoardOrder =
   | { kind: "mode"; at: Hex; to: string }
   | { kind: "fire"; from: Hex; to: Hex }
   | ClubOrder
-  | InfantryOrder;
+  | InfantryOrder
+  | SalvageOrder;
 
 export type BoardResult = { board: ClassicBoard; lines: string[] } | { error: string };
 
-type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "raise" | "stand" | "mode" | "fire" }> | ClubOrder | InfantryOrder;
+type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "raise" | "stand" | "mode" | "fire" }> | ClubOrder | InfantryOrder | SalvageOrder;
 type SetupOrder = Exclude<BoardOrder, PlayOrder>;
 
 /** What a play order reads and changes. */
@@ -125,7 +127,7 @@ function stand({ map, units, turn, rules }: Play, held: BoardUnit): Played {
 }
 
 /** The order for one unit, which its caller has found and checked the side of. */
-function unitOrder(play: Play, order: Exclude<PlayOrder, { kind: "initiative" | "endTurn" }>, held: BoardUnit): Played {
+function unitOrder(play: Play, order: Exclude<PlayOrder, { kind: "initiative" | "endTurn" | "salvage" }>, held: BoardUnit): Played {
   const { map, units, turn, rules } = play;
   const { column, row } = held;
   if (held.modes?.changing !== undefined) return { error: `${held.name} is changing to ${held.modes.changing}: it neither moves nor fires this turn (Salvage Rights Archive Team: Transformable Units, section 10.1).` };
@@ -196,6 +198,11 @@ function playOrder(play: Play, seat: 0 | 1, order: PlayOrder): Played {
       // (endphase.ts); then the other side moves and fires afresh.
       const ended = endPhase(units, turn.active, turn.seed, map, rules);
       return { units: ended.units, turn: { ...endTurn(turn), seed: ended.seed }, lines: ended.lines };
+    }
+    case "salvage": {
+      // Either side may search a wreck, its own or the other's.
+      const wreck = unitAt(units, order.at.column, order.at.row);
+      return wreck === undefined ? { error: "There is no unit on that hex." } : salvageOrder(play, order, wreck, seat);
     }
     default: {
       const where = "from" in order ? order.from : order.at;

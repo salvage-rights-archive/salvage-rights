@@ -1,4 +1,4 @@
-// The buttons of the optional attack rules beside a unit on the map board (maps/clubbing.ts, maps/infantry-attacks.ts), each shown only while its rule is on for that unit, and the words for what the rules
+// The buttons of the optional rules beside a unit on the map board (maps/clubbing.ts, maps/infantry-attacks.ts, maps/salvage.ts), each shown only while its rule is on for that unit, and the words for what the rules
 // leave on it: a club in its hands, a locked shoulder, infantry climbing it.
 import { useState } from "react";
 import type { BoardOrder } from "../../maps/board-actions";
@@ -7,6 +7,8 @@ import { LOCATION_WORDS } from "../../maps/damage";
 import type { HexCoord, MapFile } from "../../maps/format";
 import { assaultProblem, infantryRuleFor, ridersProblem, type AssaultHow } from "../../maps/infantry-attacks";
 import type { PlayRules } from "../../maps/play-options";
+import { isOut } from "../../maps/damage";
+import { salvageFor, salvageWords } from "../../maps/salvage";
 import type { BoardUnit } from "../../maps/units";
 
 /** An attack that waits for its target: what the page writes, the units it may be made on, and the order a picked hex gives. */
@@ -26,6 +28,7 @@ export function optionWords(held: BoardUnit): string {
     held.riders === undefined ? "" : `${held.riders.unit.name} is climbing it.`,
     held.foam === undefined ? "" : `Foam on its heat sinks: ${String(held.foam)} less heat sunk a turn.`,
     held.dispersed === true ? "Dispersed." : "",
+    held.salvage === undefined ? "" : salvageWords(held.salvage),
   ]
     .filter((part) => part !== "")
     .join(" ");
@@ -37,6 +40,8 @@ interface Props {
   map: MapFile;
   rules: PlayRules;
   turn: number;
+  /** The side whose turn it is. */
+  active: 0 | 1;
   /** Whether this device gives the unit's orders, and the side it moves on a shared table (null on one device). */
   mine: boolean;
   ownSide: 0 | 1 | null;
@@ -134,12 +139,19 @@ function RiderOrders({ held, turn, mine, ownSide, onOrder }: Props) {
   );
 }
 
+/** Either side may search a wreck, so the button goes to the side whose turn it is. */
+function WreckOrders({ held, rules, active, ownSide, onOrder }: Props) {
+  if (salvageFor(rules, held) === null || held.role !== "mech" || held.slots === undefined || held.salvage !== undefined || !isOut(held) || (ownSide !== null && ownSide !== active)) return null;
+  return <OrderButton text="Search the wreck for parts" name={held.name} onClick={() => onOrder({ kind: "salvage", at: place(held) }, active)} />;
+}
+
 export default function OptionalOrders(props: Props) {
   return (
     <>
       {props.mine && <ClubOrders {...props} />}
       {props.mine && <PlatoonOrders {...props} />}
       <RiderOrders {...props} />
+      <WreckOrders {...props} />
     </>
   );
 }

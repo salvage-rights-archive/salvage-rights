@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-25",
+    kind: "added",
+    title: "Search a wreck for parts",
+    text: "A third old rule for the map board, from Stardate magazine, 1987: when the field is yours, search a wrecked 'Mech. The board lists what is left on its sheet, rolls a die for each part, and tells you how much of the armor, the engine, the weapons and the rest is worth taking. Switch on 'Mech salvage under Optional rules.",
+  },
+  {
+    date: "2026-12-25",
     kind: "patched",
     title: "Infantry platoons shoot on the map board",
     text: "A platoon came to the map board without its weapons, so it could never fire. It now brings them from its record sheet, with the range modifiers and damage of Total Warfare, and its field guns too. It also moves as many hexes as its record sheet says. Machine guns and flamers no longer take twice as many mechanized troopers as they should. Take a platoon off a board you saved earlier and place it again to give it its weapons.",

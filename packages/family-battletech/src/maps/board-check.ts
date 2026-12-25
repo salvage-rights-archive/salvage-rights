@@ -110,7 +110,7 @@ function used(unit: BoardUnit, allowed: number): boolean {
     (unit.damage ?? 0) !== allowed ||
     [unit.spent, unit.heat, unit.hexes, unit.heatBuilt, unit.pilotHits, unit.phaseDamage, unit.twist].some(some) ||
     [unit.fired, unit.jumped, unit.prone, unit.armsFlipped, unit.unconscious, unit.shutdown, unit.immobile, unit.dispersed, unit.planted].some((flag) => flag === true) ||
-    [unit.limbs, unit.club, unit.arms, unit.frozen, unit.riders, unit.foam, unit.dented].some((left) => left !== undefined) ||
+    [unit.limbs, unit.club, unit.arms, unit.frozen, unit.riders, unit.foam, unit.dented, unit.salvage].some((left) => left !== undefined) ||
     (unit.pending?.length ?? 0) > 0 ||
     Object.values(unit.slots ?? {}).some((list) => (list ?? []).some((slot) => slot.hit === true)) ||
     (unit.weapons ?? []).some((weapon) => weapon.jammed === true || (weapon.lost ?? 0) > 0) ||

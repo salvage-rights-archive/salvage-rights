@@ -136,6 +136,8 @@ export interface BoardUnit {
   pending?: PendingRoll[];
   /** A Combat Vehicle's damage that is not armor: motive damage and critical hits (pp. 192-198). */
   vehicle?: VehicleState;
+  /** What a search of the wreck found (maps/salvage.ts); a wreck is searched once. */
+  salvage?: SalvagedPart[];
   /** True for a platoon that fired a field gun, or weapons it cannot move with, this turn: it stays where it is (TO:AUE p. 123). */
   planted?: true;
   /** A conventional infantry platoon's troopers (p. 212): one box each, and the damage divisor of its armor kit. */
@@ -219,6 +221,13 @@ export interface TrooperState {
   hit?: number;
   /** True when a mechanized trooper has taken the first of the two points that eliminate it (p. 217). */
   hurt?: true;
+}
+
+/** One part of a searched wreck: the points its sheet had left, and those of use (maps/salvage.ts). */
+export interface SalvagedPart {
+  part: string;
+  left: number;
+  got: number;
 }
 
 /** One location of a 'Mech: armor in front, armor behind (torsos only) and internal structure left. */
@@ -531,6 +540,14 @@ function readOptional(map: MapFile, unit: BoardUnit, value: Record<string, unkno
   }
   if (value.dispersed === true) unit.dispersed = true;
   if (value.planted === true) unit.planted = true;
+  if (Array.isArray(value.salvage)) {
+    unit.salvage = value.salvage.flatMap((one): SalvagedPart[] => {
+      if (!isObject(one) || typeof one.part !== "string") return [];
+      const left = whole(one.left);
+      const got = whole(one.got);
+      return left === undefined || got === undefined ? [] : [{ part: one.part, left, got: Math.min(got, left) }];
+    });
+  }
   // A platoon that rides carries no riders of its own, so this goes one level down at most.
   const riders = value.riders;
   if (isObject(riders) && isObject(riders.unit) && riders.unit.riders === undefined) {

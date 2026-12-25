@@ -6,6 +6,7 @@ import { CLUBBING_ID } from "../../maps/options/clubbing";
 import { INFANTRY_ATTACKS_ID } from "../../maps/options/infantry-against-mechs";
 import { NO_RULES, NO_SELECTION, withOption, withSetting } from "../../maps/play-options";
 import { rulesFor } from "../../maps/play-options-registry";
+import { SALVAGE_ID } from "../../maps/options/mech-salvage";
 import { slotsOf, testMech } from "../../maps/test-mech";
 import type { BoardUnit } from "../../maps/units";
 import OptionalOrders, { optionWords, type Aim } from "./OptionalOrders";
@@ -24,7 +25,7 @@ const foot: BoardUnit = { id: "f", name: "Foot Platoon", tons: 0, side: 0, colum
 function show(held: BoardUnit, units: BoardUnit[], patch: Partial<Parameters<typeof OptionalOrders>[0]> = {}) {
   const onOrder = vi.fn();
   const aims: Aim[] = [];
-  render(<OptionalOrders held={held} units={units} map={map} rules={rules} turn={2} mine={true} ownSide={null} onOrder={onOrder} onAim={(aim) => aims.push(aim)} {...patch} />);
+  render(<OptionalOrders held={held} units={units} map={map} rules={rules} turn={2} active={0} mine={true} ownSide={null} onOrder={onOrder} onAim={(aim) => aims.push(aim)} {...patch} />);
   return { onOrder, aims };
 }
 const names = (): (string | null)[] => screen.queryAllByRole("button").map((button) => button.textContent);
@@ -74,6 +75,25 @@ describe("the buttons of the optional attack rules", () => {
     cleanup();
     show(foot, [foot], { rules: rulesFor(withSetting(both, INFANTRY_ATTACKS_ID, "swarm", 0), "total-warfare") });
     expect(names()).not.toContain("Swarm a 'Mech");
+  });
+
+  it("offers the side whose turn it is a search of a wreck, once, and then shows what was found", () => {
+    const salvage = rulesFor(withOption(NO_SELECTION, SALVAGE_ID, true), "total-warfare");
+    const dead = blue({ pilotHits: 6 });
+    const { onOrder } = show(dead, [dead], { rules: salvage, mine: false, ownSide: 0 });
+    fireEvent.click(screen.getByRole("button", { name: "Search the wreck for parts: Blue" }));
+    expect(onOrder).toHaveBeenCalledWith({ kind: "salvage", at: { column: 4, row: 4 } }, 0);
+    cleanup();
+    show(dead, [dead], { rules: salvage, mine: true, ownSide: 1 });
+    expect(names()).toEqual([]);
+    cleanup();
+    show(blue(), [blue()], { rules: salvage });
+    expect(names()).toEqual([]);
+    cleanup();
+    const searched = { ...dead, salvage: [{ part: "armor", left: 42, got: 21 }] };
+    show(searched, [searched], { rules: salvage });
+    expect(names()).toEqual([]);
+    expect(optionWords(searched)).toMatch(/^Salvage: armor 21 of 42\./);
   });
 
   it("gives each side its own buttons on a 'Mech with infantry on it", () => {

@@ -1231,6 +1231,7 @@ export default function MapBoardPage() {
                     map={map}
                     rules={rules}
                     turn={turnState.turn}
+                    active={turnState.active}
                     mine={mine}
                     ownSide={ownSide}
                     onOrder={(ordered, side) => {

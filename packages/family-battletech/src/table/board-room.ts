@@ -52,6 +52,7 @@ const SHAPES: Record<BoardOrder["kind"], (order: Loose) => boolean> = {
   riders: (order) => hex(order.at) && oneOf(order.target, ["mech", "warrior"]),
   shake: (order) => hex(order.at),
   disperse: (order) => hex(order.at),
+  salvage: (order) => hex(order.at),
 };
 
 const readOrder = (value: unknown): BoardOrder | null =>
