@@ -15,7 +15,8 @@ A green test that encodes the wrong rule is still a bug. Check the rule first, t
 4. MegaMek and its data: a cross-check for names, technology base and shot counts. It is not canon.
 5. Fan wikis: for fan-made items only.
 
-On the owner's machine the books' text is in the private archive; `RULES-PRIVATE.md` says where.
+On the owner's machine the books' text is in the private archive; `RULES-PRIVATE.md` says where. Do not open it if your service keeps
+what it is sent or trains on it (Freebuff may): ask the owner for the figure instead.
 
 ## Working rules
 
