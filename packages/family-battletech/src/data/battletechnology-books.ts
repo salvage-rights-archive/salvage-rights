@@ -72,7 +72,11 @@ export const BATTLETECHNOLOGY_1991_ITEMS: readonly (readonly [id: string, page: 
 export const BATTLETECHNOLOGY_VEHICLE_JETS: readonly [id: string, page: number, book: string] = ["vehicular-jump-jets-is", 45, battletechnologyBook("14")];
 /** The aerospace equipment BattleTechnology prints that the AeroTech books lack (the Wildcat tanker's service refueling arms, issue 10, p. 29): [catalog id, printed page, issue]. The AeroTech editions
  * of the FASA years printed in or after the issue's year list it (the current edition reaches it at Licensed non-canon, by the row's own level). */
-export const BATTLETECHNOLOGY_AERO_ITEMS: readonly (readonly [id: string, page: number, issue: string])[] = [["service-refueling-arm-is", 29, "10"]];
+export const BATTLETECHNOLOGY_AERO_ITEMS: readonly (readonly [id: string, page: number, issue: string])[] = [
+  ["service-refueling-arm-is", 29, "10"],
+  // The Wombat medevac (Stardate Vol. 3 No. 2): the grenade launchers in its doors, and its cargo space.
+  ["slayer-grenade-launcher-is", 91, "SD3-2"], ["cargo-standard-is", 91, "SD3-2"],
+];
 /** Cargo space, which the Whirlwind sheet and its note print (0202, p. 49): the Compendium alone lacks it, the books from the Rules of Warfare on list it. */
 export const BATTLETECHNOLOGY_CARGO: readonly [id: string, page: number, book: string] = ["cargo-standard-is", 49, battletechnologyBook("0202")];
 

@@ -239,15 +239,19 @@ export const AT2_OTHER_OFFERED: string[] = ["case-is", "targeting-computer-is", 
 const fanOffered = (editionId: string, row: { credit?: string } | undefined): boolean =>
   row?.credit !== undefined && (Object.values(AERO_WEAPON_EDITIONS) as string[]).includes(editionId);
 
+/** Whether a magazine of the FASA years prints the item for a fighter, and the edition is of the issue's year or later. */
+const magazineOffered = (editionId: string, id: string): boolean =>
+  BATTLETECHNOLOGY_AERO_ITEMS.some(([item, , issue]) => item === id && magazineEditionsOf(issueYear(issue), AERO_EDITIONS).canon.includes(editionId));
+
 export function aeroOtherOffered(editionId: string, id: string, row?: { credit?: string }): boolean {
   if (fanOffered(editionId, row)) return true;
   if ((editionId === AERO_WEAPON_EDITIONS.at2 || editionId === AERO_WEAPON_EDITIONS.at2r) && AT2_OTHER_OFFERED.includes(id)) return true;
-  return BATTLETECHNOLOGY_AERO_ITEMS.some(([item, , issue]) => item === id && magazineEditionsOf(issueYear(issue), AERO_EDITIONS).canon.includes(editionId));
+  return magazineOffered(editionId, id);
 }
 
 /** Whether an edition lists the item. AeroTech (1986) lists 17 weapons and BattleSpace (Fire Factors, a later piece) none yet. */
 export function aeroWeaponOffered(editionId: string, id: string, row?: { credit?: string }): boolean {
-  if (fanOffered(editionId, row)) return true;
+  if (fanOffered(editionId, row) || magazineOffered(editionId, id)) return true;
   switch (editionId) {
     case AERO_WEAPON_EDITIONS.at1:
     case AERO_WEAPON_EDITIONS.m87:

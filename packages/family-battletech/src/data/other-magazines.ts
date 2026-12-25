@@ -6,6 +6,13 @@ import { corrected, undetermined } from "./print-correction";
 const NOT_CANON = "Sarna files White Wolf Magazine's designs as Not Canon, so this one is never OFFICIAL, in any edition.";
 const priced = (cbills: string): string => `The magazine prices it at ${cbills} C-bills.`;
 
+/** StarDrive's armored cars keep the fractions of a ton, which the books of their day round up. */
+const fractions = (printed: string, kept: string, rounded: string): string =>
+  undetermined(`the sheet keeps the fractions of its weights (structure, controls, turret), and its parts add to ${printed} tons. By the rules they come to ${kept} tons where fractions may be kept (Maximum Tech), and to ${rounded} tons where each is rounded up to the half ton. The sheet does not say what would give way, so the print is kept and the weight check reports it`);
+const HALF_TON = "Only Maximum Tech's fractional accounting lets a vehicle weigh a fraction of a ton (our reading of it), so a book without it lists this one as not OFFICIAL.";
+const FLANK = corrected("the sheet prints a Flank MP of 8; one and a half times its Cruising MP of 6 is 9");
+const IDLE_SINK = "The sheet weighs a heat sink for a car with no energy weapon. The rules do not ask for one, and the record carries it as printed.";
+
 const STARDATE_MECHS: readonly MagazineMechSpec[] = [
   {
     family: "mech", issue: "SD3-5", page: 321, chassis: "Pillager", model: "PLG-1N", tons: 100, engine: 300, heatSinks: 16, armorFactor: 272,
@@ -91,6 +98,41 @@ const VEHICLES: readonly MagazineVehicleSpec[] = [
       corrected("the sheet counts 40 autocannon rounds in 3 tons; a ton holds 10, so the 3 tons are 30 rounds, and a fourth ton would put the tank half a ton over"),
       "The sheet weighs the internal structure at 7 tons, the controls at 3 and the turret at 5; the rules give 6.5, 3.5 and 1.5, so the parts come to 62.5 tons. It names no place for the three machine guns: the record puts them in the turret.",
     ],
+  },
+  // StarDrive Vol. 1 No. 1, "Off the Shelf: Armored Cars" (pp. 60-62): five armored cars of the twentieth century.
+  {
+    family: "vehicle", issue: "SDR1-1", page: 60, chassis: "Alvis Saladin", model: "", tons: 15.5, motive: "wheeled", cruise: 4, engine: "ice", turret: true, fractional: true,
+    armor: { f: 4, l: 3, r: 3, b: 3, t: 3 }, armorTons: 1, heatSinks: 1,
+    mounts: [["ac-2-is", "t"], ["ammo-ac-2-is", "body", 1], ["machine-gun-is", "t"], ["machine-gun-is", "t"], ["ammo-machine-gun-is", "body", 1]],
+    slips: [fractions("15.4", "16.03", "17"), HALF_TON, IDLE_SINK],
+  },
+  {
+    family: "vehicle", issue: "SDR1-1", page: 61, chassis: "Panhard ALM", model: "", tons: 17.5, motive: "wheeled", cruise: 6, engine: "ice", turret: true, fractional: true,
+    armor: { f: 2, l: 2, r: 2, b: 1, t: 1 }, armorTons: 0.5, heatSinks: 1,
+    mounts: [["ac-2-is", "t"], ["ammo-ac-2-is", "body", 1], ["machine-gun-is", "t"], ["ammo-machine-gun-is", "body", 0.5]],
+    slips: [fractions("17.5", "17.78", "18.5"), HALF_TON, FLANK, IDLE_SINK],
+  },
+  {
+    family: "vehicle", issue: "SDR1-1", page: 61, chassis: "BRDM-1", model: "", tons: 16, motive: "wheeled", cruise: 5, engine: "ice", turret: true, fractional: true,
+    armor: { f: 10, l: 8, r: 8, b: 8, t: 6 }, armorTons: 2.5, heatSinks: 4,
+    mounts: [["srm-6-is", "t"], ["ammo-srm-6-is", "body", 1]],
+    slips: [
+      fractions("16", "16.2", "17"),
+      undetermined("the sheet gives the turret 6 points of armor but no weight, and places the SRM 6 in the body. The record puts the launcher in the turret, as jymset's record sheet on The LosTech Cache does"),
+      "The sheet weighs four heat sinks for a car with no energy weapon. The rules do not ask for them, and the record carries them as printed.",
+    ],
+  },
+  {
+    family: "vehicle", issue: "SDR1-1", page: 61, chassis: "Renault VBC-90", model: "", tons: 17.5, motive: "wheeled", cruise: 6, engine: "ice", turret: true, fractional: true,
+    armor: { f: 2, l: 2, r: 2, b: 1, t: 1 }, armorTons: 0.5, heatSinks: 0,
+    mounts: [["ac-2-is", "t"], ["ammo-ac-2-is", "body", 1], ["machine-gun-is", "t"], ["machine-gun-is", "t"], ["ammo-machine-gun-is", "body", 0.5]],
+    slips: [fractions("17.225", "17.33", "18"), HALF_TON, FLANK],
+  },
+  {
+    family: "vehicle", issue: "SDR1-1", page: 62, chassis: "Cadillac Gage V-600", model: "", tons: 17.5, motive: "wheeled", cruise: 5, engine: "ice", turret: true, fractional: true,
+    armor: { f: 2, l: 2, r: 2, b: 1, t: 1 }, armorTons: 0.5, heatSinks: 1,
+    mounts: [["ac-2-is", "t"], ["ammo-ac-2-is", "body", 1], ["machine-gun-is", "t"], ["machine-gun-is", "t"], ["ammo-machine-gun-is", "body", 0.5]],
+    slips: [fractions("17.225", "17.33", "18"), HALF_TON, IDLE_SINK],
   },
   {
     family: "vehicle", issue: "SD3-4", page: 206, chassis: "Quicksilver Hover Scout", model: "", tons: 35, motive: "hover", cruise: 13, engine: "standard", turret: false,
@@ -199,5 +241,19 @@ export const OTHER_MAGAZINE_ROWS: EquipmentGroup[] = [
   {
     defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, rulesLevel: "licensed-noncanon", levelInferred: true, cite: { book: "White Wolf Magazine 9", page: 42 }, availability: [{ from: 3025 }] },
     items: [{ id: "housing-frame-is", name: "Housing Frame", aliases: ["Jack Housing Frame"], tons: 3.5, slots: 2, locations: ["CT"] }],
+  },
+  {
+    defaults: { kind: "weapon", techBase: "inner-sphere", checked: "page", units: ["aero"], yearsInferred: true, rulesLevel: "licensed-noncanon", levelInferred: true, cite: { book: "Stardate Vol. 3 No. 2", page: 91 }, availability: [{ from: 3025 }] },
+    items: [
+      {
+        id: "slayer-grenade-launcher-is", bayClass: "SRM", name: "Slayer Grenade Launcher", aliases: ["Krupps Invicta grenade launcher"], tons: 0.5, slots: 1, type: "DB", heat: 0, damage: "2", range: [0, 3, 6, 9], by: { aero: { rangeClass: "Short" } },
+        printedNote:
+          "The door gun of the Wombat, whose sheet gives its weight and its one critical space. It is a grenadier's hand weapon: Stardate Vol. 3 No. 1 (p. 30) gives it the damage and the ranges of a short-range missile launcher and clips of five grenades. No page prints its heat or its shots to a ton for a mounted one: no heat, one grenade a shot, 100 to a ton (as many as a ton holds of the missiles of an SRM 2) and the SRM bay class are ours.",
+      },
+    ],
+  },
+  {
+    defaults: { kind: "ammunition", techBase: "inner-sphere", checked: "page", units: ["aero"], tons: 1, slots: 1, yearsInferred: true, rulesLevel: "licensed-noncanon", levelInferred: true, cite: { book: "Stardate Vol. 3 No. 2", page: 91 }, availability: [{ from: 3025 }] },
+    items: [{ id: "ammo-slayer-grenade-launcher-is", name: "Slayer Grenade Launcher Ammo", shotsPerTon: 100, printedNote: "The page prints the two tons of grenades and not their number: 100 to a ton is ours." }],
   },
 ];

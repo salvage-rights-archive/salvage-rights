@@ -4,6 +4,7 @@ import { apocryphalIn, rulesetOf } from "../data/rulesets";
 import { bookName } from "../data/editions";
 import { isMagazineDesign, magazineDesignId, magazineListFor } from "../data/battletechnology-designs";
 import type { MagazineMechSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
+import { aeroWeaponFigures, aeroWeaponOffered } from "../data/aero-weapons";
 import { MAGAZINE_AERO_DESIGNS, magazineAeroListFor } from "../data/battletechnology-aero";
 import { OTHER_MAGAZINE_DESIGNS } from "../data/other-magazines";
 import type { Catalog } from "./catalog";
@@ -12,7 +13,7 @@ import { runChecks } from "./checks";
 import type { MechRecord } from "./mech";
 import { weights } from "./mech";
 import { magazineDesignOf } from "./battletechnology-designs";
-import { craftHeat, craftMaxThrust, craftTally, engineRating, fighterArmor, fighterHeat, fighterSI, fighterTally, fuelPoints, maxThrust } from "./aero";
+import { craftHeat, craftMaxThrust, craftTally, engineRating, fighterArcs, fighterArmor, fighterHeat, fighterSI, fighterTally, fuelPoints, maxThrust } from "./aero";
 import { aeroOfficialState, checkAero } from "./aero-checks";
 import { aeroMagazineList, aeroReadyMadeBuilder, magazineAeroRecord } from "./aero-ready-made";
 import { officialState } from "./official";
@@ -38,6 +39,17 @@ const build = (id: string, edition: string) => {
 };
 
 /** The errors a sheet earns, by design; every other design has none. */
+/** StarDrive's armored cars: tons, then the parts' weight with fractions kept and with each rounded up. */
+const CARS: Readonly<Record<string, readonly [tons: number, kept: number, rounded: number]>> = {
+  "magazine-sdr1-1-alvis-saladin": [15.5, 16.03, 17],
+  "magazine-sdr1-1-panhard-alm": [17.5, 17.78, 18.5],
+  "magazine-sdr1-1-brdm-1": [16, 16.2, 17],
+  "magazine-sdr1-1-renault-vbc-90": [17.5, 17.33, 18],
+  "magazine-sdr1-1-cadillac-gage-v-600": [17.5, 17.33, 18],
+};
+/** The books that cannot build the car's half ton. */
+const noHalfTon = (id: string, edition: string): boolean => !Number.isInteger(CARS[id]?.[0] ?? 0) && !edition.startsWith("master-rules");
+
 const ERRORS: Readonly<Record<string, readonly string[]>> = {
   "magazine-sd3-6-shillelagh-missile-tank": ["heat", "weight"],
   "magazine-ww9-mtr-5h": ["jump", "slots"],
@@ -47,8 +59,8 @@ const ERRORS: Readonly<Record<string, readonly string[]>> = {
 describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
   it("gives each an id of its own, none of them BattleTechnology's", () => {
     const all = ids("");
-    expect(all).toHaveLength(21);
-    expect(new Set(all).size).toBe(21);
+    expect(all).toHaveLength(26);
+    expect(new Set(all).size).toBe(26);
     expect(all.every((id) => id.startsWith("magazine-") && isMagazineDesign(id))).toBe(true);
   });
 
@@ -71,6 +83,13 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
           expect([edition, total, errors]).toEqual([edition, 29, edition.startsWith("master-rules") ? ["weight"] : []]);
           continue;
         }
+        // The armored cars keep fractions of a ton, which only the two Master Rules books can (Maximum Tech); a half ton is an error of its own elsewhere.
+        const car = CARS[id];
+        if (car !== undefined) {
+          const kept = edition.startsWith("master-rules");
+          expect([edition, id, total, errors]).toEqual([edition, id, car[kept ? 1 : 2], noHalfTon(id, edition) ? ["type", "weight"] : ["weight"]]);
+          continue;
+        }
         // Both Abrams weigh less by the rules than their sheets say (53 of 60 tons, 62.5 of 63), which the Master Rules books call an error too.
         if (id.startsWith("magazine-sd3-2-")) {
           expect([edition, total, errors]).toEqual([edition, id.endsWith("m1") ? 53 : 62.5, edition.startsWith("master-rules") ? ["weight"] : []]);
@@ -84,13 +103,13 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
 
   it("is canon for Stardate and StarDrive in the FASA-era books from the issue's year on, and Licensed non-canon in the later ones", () => {
     const canon = [...ids("SD")].filter((id) => !["magazine-sd3-5-plg-1f", "magazine-sd3-4-gremlin-b"].includes(id));
-    expect(canon).toHaveLength(13);
+    expect(canon).toHaveLength(18);
     for (const id of canon) {
       for (const edition of offered(id)) {
         const { unit, official } = build(id, edition);
-        const isCanon = !LATER.includes(edition);
+        const isCanon = !LATER.includes(edition) && !noHalfTon(id, edition);
         expect([edition, id, official, listed(edition, id)?.apocryphal]).toEqual([edition, id, isCanon, isCanon ? undefined : true]);
-        if (!isCanon) expect([edition, id, unit.rulesLevel]).toEqual([edition, id, "licensed-noncanon"]);
+        if (!isCanon) expect([edition, id, unit.rulesLevel, listed(edition, id)?.unlimited === true]).toEqual([edition, id, noHalfTon(id, edition) ? "unlimited" : "licensed-noncanon", noHalfTon(id, edition)]);
       }
     }
     expect(offered("magazine-sd3-5-plg-1n")).toContain("manual-1987");
@@ -144,6 +163,46 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
     expect(made.map((unit) => unit !== undefined && aeroOfficialState(unit).official)).toEqual([false, true]);
   });
 
+  it("builds both Wombats of Stardate as fighters on a 120 engine, with every fault of their sheets explained", () => {
+    const wombats = MAGAZINE_AERO_DESIGNS.filter((spec) => spec.chassis === "Wombat");
+    const seen = wombats.map((spec) => {
+      const r = magazineAeroRecord(spec, "compendium-1990", catalog);
+      const tally = fighterTally(r, catalog);
+      expect(tally.unknown, spec.model).toEqual([]);
+      return [spec.model, spec.page, engineRating(r), maxThrust(r), tally.total, fighterArmor(r).allocated];
+    });
+    expect(seen).toEqual([["GMBh Mk. I", 91, 120, 5, 40, 64], ["GMBh Mk. II", 91, 120, 5, 37.5, 56]]);
+    // What the checks report, by edition: the armor over the type's limit everywhere, the 1987 gear, and the racks without reloads.
+    const faults = (spec: (typeof wombats)[number], edition: string) =>
+      [...new Set(checkAero(magazineAeroRecord(spec, edition, catalog), catalog).filter((finding) => finding.level === "error").map((finding) => finding.check))].sort();
+    const editions = ["manual-1987", "compendium-1990", "aerotech2", "aerotech2-revised", "tw-tm-so"];
+    expect(wombats.map((spec) => editions.map((edition) => faults(spec, edition).join(" ")))).toEqual([
+      ["armor weight", "armor", "armor", "armor", "armor"],
+      ["ammo armor", "ammo armor", "armor", "armor", "armor"],
+    ]);
+    for (const spec of wombats) {
+      const standing = editions.map((edition) => aeroMagazineList(edition).find((one) => one.id === magazineDesignId(spec))?.apocryphal === true);
+      expect(standing, spec.model).toEqual([false, false, false, true, true]);
+      // BattleSpace builds no conventional fighter.
+      expect(aeroMagazineList("battlespace").some((one) => one.id === magazineDesignId(spec)), spec.model).toBe(false);
+    }
+  });
+
+  it("offers the Slayer grenade launcher to fighters from the year of its magazine, and marks our own figures", () => {
+    const slayer = "slayer-grenade-launcher-is";
+    expect(["aerotech-1986", "manual-1987", "compendium-1990", "aerotech2", "aerotech2-revised", "tw-tm-so"].map((edition) => aeroWeaponOffered(edition, slayer))).toEqual([false, true, true, true, false, true]);
+    expect(catalog.byId(slayer)).toMatchObject({ tons: 0.5, damage: "2", range: [0, 3, 6, 9], rulesLevel: "licensed-noncanon", units: ["aero"] });
+    expect(catalog.byId(slayer)?.printedNote).toMatch(/are ours/);
+    expect(aeroWeaponFigures(catalog, slayer, "compendium-1990")).toMatchObject({ tons: 0.5, ammoPerTon: 100 });
+  });
+
+  it("does not count cargo space as weapons in a fighter's arc", () => {
+    const [first] = MAGAZINE_AERO_DESIGNS.filter((spec) => spec.chassis === "Wombat");
+    if (first === undefined) throw new Error("no Wombat");
+    const aft = fighterArcs(magazineAeroRecord(first, "manual-1987", catalog), catalog).find((one) => one.arc === "AF");
+    expect(aft).toMatchObject({ items: 0, weaponTons: 0 });
+  });
+
   it("builds both Abrams tanks of Stardate at the speed their printed engine allows", () => {
     const tanks = OTHER_MAGAZINE_DESIGNS.filter((spec): spec is MagazineVehicleSpec => spec.family === "vehicle" && spec.chassis === "Abrams");
     expect(tanks.map((spec) => [spec.model, spec.page, vehicleTally(magazineDesignOf(magazineDesignId(spec), "manual-1987", catalog) as VehicleRecord, catalog).total])).toEqual([["M1", 102, 53], ["M1A1", 102, 62.5]]);
@@ -154,6 +213,23 @@ describe("the designs of Stardate, StarDrive and White Wolf Magazine", () => {
         expect(checkVehicle(unit, catalog).filter((finding) => finding.level === "error"), `${edition} ${spec.model}`).toEqual([]);
         expect([edition, vehicleOfficialState(unit).official]).toEqual([edition, edition !== "total-warfare"]);
       }
+    }
+  });
+
+  it("builds StarDrive's five armored cars at the speed and engine printed, with fractional accounting where Maximum Tech gives it", () => {
+    const cars = OTHER_MAGAZINE_DESIGNS.filter((spec): spec is MagazineVehicleSpec => spec.family === "vehicle" && spec.issue === "SDR1-1");
+    expect(cars.map(magazineDesignId)).toEqual(Object.keys(CARS));
+    const seen = cars.map((spec) => {
+      expect(Object.values(spec.armor).reduce((sum, n) => sum + n, 0), spec.chassis).toBe(spec.armorTons * 16);
+      // Tons times Cruising MP less 20, the wheeled factor: the ratings the sheets print.
+      return [spec.chassis, spec.page, spec.tons * spec.cruise - 20];
+    });
+    expect(seen).toEqual([["Alvis Saladin", 60, 42], ["Panhard ALM", 61, 85], ["BRDM-1", 61, 60], ["Renault VBC-90", 61, 85], ["Cadillac Gage V-600", 62, 67.5]]);
+    for (const spec of cars) {
+      const at = (edition: string) => magazineDesignOf(magazineDesignId(spec), edition, catalog) as VehicleRecord;
+      expect([at("master-rules-1998").rulesLevel, at("master-rules-1998").levelThree], spec.chassis).toEqual(["experimental", { fractional: true }]);
+      expect(at("rules-of-warfare").levelThree, spec.chassis).toBeUndefined();
+      expect(vehicleOfficialState(at("master-rules-1998")).official, spec.chassis).toBe(true);
     }
   });
 

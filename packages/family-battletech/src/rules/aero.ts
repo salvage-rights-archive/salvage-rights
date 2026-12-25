@@ -587,7 +587,8 @@ export function fighterArcs(record: AeroRecord, catalog?: Catalog): FighterArc[]
   const patchwork = fighterPatchworkActive(record);
   if (!arms || fighterKind(record) === undefined) return [];
   return locationsOf(record).arcs.map((arc) => {
-    const inArc = record.mounts.filter((m) => m.arc === arc);
+    // Cargo space is no weapon: it takes no place in the arc and none of its weapon tons.
+    const inArc = record.mounts.filter((m) => m.arc === arc && m.equipmentId?.startsWith("cargo-") !== true);
     // The limit is on weapons: ammunition counts only where the edition says (AeroTech), and what the edition names as taking no slot (CASE) never does.
     const counted = inArc.filter((m) => (arms.countsAmmo === true || !isAmmoMount(m, catalog)) && !(arms.noSlot ?? []).includes(stemOf(m.equipmentId ?? "")));
     const weaponTons = tidy(inArc.filter((m) => !isAmmoMount(m, catalog)).reduce((sum, m) => sum + (mountFacts(m, record, catalog)?.tons ?? 0), 0));

@@ -202,7 +202,9 @@ describe("the designs of BattleTechnology magazine", () => {
     expect(TEAM_CLASSIC).toBe(18);
     const everyRow = everyDesign(within(current.container).getAllByRole("listitem"));
     expect(everyRow).toHaveLength(OFFERED_TW + 47 + 30 + TEAM_CLASSIC);
-    expect(everyRow.filter((row) => /Licensed non-canon here, not OFFICIAL/.test(row.textContent))).toHaveLength(OFFERED_TW);
+    // Four of StarDrive's armored cars weigh a half ton, which Total Warfare does not build: they are at Unlimited.
+    expect(everyRow.filter((row) => /Unlimited here, not OFFICIAL/.test(row.textContent))).toHaveLength(4);
+    expect(everyRow.filter((row) => /Licensed non-canon here, not OFFICIAL/.test(row.textContent))).toHaveLength(OFFERED_TW - 4);
     expect(everyRow.filter((row) => /Fan-made, not OFFICIAL/.test(row.textContent))).toHaveLength(47 + 30 + TEAM_CLASSIC);
     for (const name of ["Add FLC-4N Falcon", "Add Viking", "Add Thagomizer 2"]) showDesign(current.container, name);
     await user.click(within(current.container).getByRole("button", { name: "Add FLC-4N Falcon" }));

@@ -19,12 +19,12 @@ test("BattleSpace lists its printed designs; a DropShip is added, its sheet and 
   await form.getByLabel("Edition").selectOption("battlespace");
   const ready = page.locator(".bt-ready");
   await expectPage(ready.getByRole("heading", { level: 3, name: /ready-made units/ })).toBeVisible();
-  // The 95 printed designs, and the 8 Sampson craft from the Archaeology-TRO: fan work goes to every edition, and
+  // The 95 printed designs, Stardate's 7, and the 8 Sampson craft from the Archaeology-TRO: fan work goes to every edition, and
   // BattleSpace has no rules levels to hold it back. Each says which it is.
-  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(103);
+  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(110);
   await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasText: "Fan-made, not OFFICIAL" }))).toBe(8);
   await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasNotText: "OFFICIAL" }))).toBe(0);
-  await expect.poll(() => designsIn(ready.getByRole("region", { name: "DropShips" }).getByRole("listitem"))).toBe(24);
+  await expect.poll(() => designsIn(ready.getByRole("region", { name: "DropShips" }).getByRole("listitem"))).toBe(26);
   await expect(ready.getByRole("listitem").filter({ hasText: "Fury, p. 42, OFFICIAL" })).toBeVisible();
   await expect(ready.getByRole("listitem").filter({ hasText: "Lorelei" })).toContainText("OFFICIAL");
   const axe = await new AxeBuilder({ page }).analyze();

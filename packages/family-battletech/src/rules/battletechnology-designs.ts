@@ -12,7 +12,7 @@ import { markVehicleOfficial } from "./vehicle/checks";
 import { newVehicleRecord } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
 import { mechWeights, rulesetOf } from "../data/rulesets";
-import { ALL_MAGAZINE_DESIGNS, issueInUniverseYear, magazineDesignId, magazineOffer } from "../data/battletechnology-designs";
+import { hasFractional, ALL_MAGAZINE_DESIGNS, issueInUniverseYear, magazineDesignId, magazineOffer } from "../data/battletechnology-designs";
 import type { MagazineMechSpec, MagazineSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
 import { battletechnologyBook } from "../data/battletechnology-books";
 import { REAR_ARMOR_OWN_MAXIMUM } from "../data/alternative-rules";
@@ -140,6 +140,11 @@ const vehicleRecord = (spec: MagazineVehicleSpec, editionId: string, catalog: Ca
     location,
     ...(tons === undefined ? {} : { amount: tons }),
   }));
+  if (spec.fractional === true && hasFractional(editionId)) {
+    // Fractional accounting is Maximum Tech's, so the design takes that book's level.
+    record.levelThree = { fractional: true };
+    record.rulesLevel = "experimental";
+  }
   const level = apocryphalLevel(spec, editionId);
   if (level !== undefined) {
     record.rulesLevel = level;

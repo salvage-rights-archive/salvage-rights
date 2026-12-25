@@ -44,7 +44,7 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     const at2 = render(<AeroReadyMadeList editionId="aerotech2" catalog={catalog} onAdd={() => undefined} />);
     // The book's own worked fighter, then the Record Sheets' designs under headings that name the readout they came from, then Sampson Mechanized Industries' eight (Fan-made).
     const rows = everyDesign(within(at2.container).getAllByRole("listitem")).map((row) => row.textContent);
-    expect(rows).toHaveLength(79);
+    expect(rows).toHaveLength(81);
     expect(rows.filter((row) => row?.includes("Fan-made, not OFFICIAL"))).toHaveLength(8);
     expect(rows[0]).toContain("EST-R3 Eisensturm, p. 49, OFFICIAL");
     expect(rows.find((row) => row?.startsWith("SYD Z1 Seydlitz"))).toContain("p. 18, OFFICIAL");
@@ -55,7 +55,7 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     cleanup();
     const manual = render(<AeroReadyMadeList editionId="manual-1987" catalog={catalog} onAdd={() => undefined} />);
     const fromMagazine = everyDesign(within(manual.container).getAllByRole("listitem")).map((row) => row.textContent ?? "");
-    expect(fromMagazine).toHaveLength(5);
+    expect(fromMagazine).toHaveLength(7);
     for (const row of fromMagazine) expect(row).toContain("OFFICIAL");
   });
 
@@ -67,16 +67,16 @@ describe("the AeroTech printed designs, as the list shows them", () => {
       return rows;
     };
     const compendium = rowsOf("compendium-1990");
-    expect(compendium).toHaveLength(8);
+    expect(compendium).toHaveLength(10);
     for (const row of compendium) expect(row).toContain("OFFICIAL");
     expect(compendium.find((row) => row.includes("Wildcat"))).toMatch(/Corrected from the original print/);
     expect(compendium.find((row) => row.includes("Cerberus"))).toMatch(/Kept as printed: .*undetermined/);
     // The current rules also list Sampson Mechanized Industries' four fighters and four large craft (the Archaeology-TRO) and Pleiades Mechworks' DropShip, Fan-made.
     const current = rowsOf("tw-tm-so").filter((row) => !row.includes("Fan-made"));
-    expect(current).toHaveLength(13);
+    expect(current).toHaveLength(15);
     expect(rowsOf("tw-tm-so").filter((row) => row.includes("Fan-made, not OFFICIAL"))).toHaveLength(9);
     for (const row of current) expect(row).toContain("Licensed non-canon here, not OFFICIAL");
-    expect(rowsOf("aerotech2-revised").filter((row) => row.includes("Licensed non-canon"))).toHaveLength(13);
+    expect(rowsOf("aerotech2-revised").filter((row) => row.includes("Licensed non-canon"))).toHaveLength(15);
   });
 
   it("takes one into the player's units as a design of this edition under an id of its own, OFFICIAL as printed", async () => {
@@ -126,6 +126,6 @@ describe("the AeroTech home", () => {
     await waitFor(() => { expect(screen.queryByRole("button", { name: "Add Mjolnir" })).toBeNull(); });
     // The magazines' thirteen, Sampson Mechanized Industries' eight (four fighters and four large craft) and Pleiades Mechworks' DropShip, Fan-made.
     const shown = (await screen.findByRole("heading", { name: "Ready-made units" })).closest("div");
-    expect(everyDesign([...(shown?.querySelectorAll("li") ?? [])]).filter((row) => row.querySelector("button")?.textContent.startsWith("Add "))).toHaveLength(22);
+    expect(everyDesign([...(shown?.querySelectorAll("li") ?? [])]).filter((row) => row.querySelector("button")?.textContent.startsWith("Add "))).toHaveLength(24);
   });
 });

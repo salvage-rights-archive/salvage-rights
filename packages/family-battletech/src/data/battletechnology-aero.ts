@@ -28,6 +28,13 @@ const ML = "medium-laser-is";
 const LL = "large-laser-is";
 const ARM = "service-refueling-arm-is";
 
+const MG = "machine-gun-is";
+const CARGO = "cargo-standard-is";
+/** What both Wombat sheets print of the engine, against the rules. */
+const WOMBAT_ENGINE = "the text and the engine fit a 40-ton fighter, which is stored. The sheet rates the engine 96 and weighs it at 4 tons, with 2 tons of ramjets; the rules ask 120 for 40 tons at Safe Thrust 3, and that engine weighs the same 6 tons. The ramjets' Overthrust of 6 is 5 by the rules.";
+const WOMBAT_ARMOR = (points: number): string => undetermined(`the sheet's armor areas add to ${points} points, more than a conventional fighter of 40 tons may carry. No figure on the page says which area is too high, so the print is kept and the check reports it.`);
+const WOMBAT_GEAR = (over: number): string => undetermined(`the Manual of 1987 weighs vertical takeoff gear at a tenth of the craft, 4 tons and not the 2 of later books, so there the parts are ${over} tons over the 40.`);
+
 /** The designs, in the order of the issues. */
 export const MAGAZINE_AERO_DESIGNS: readonly MagazineAeroSpec[] = [
   {
@@ -88,6 +95,35 @@ export const MAGAZINE_AERO_DESIGNS: readonly MagazineAeroSpec[] = [
     slips: [
       "The sheet gives the engine 1,150 tons; the rules weigh the engine of a 2,670-ton DropShip at Safe Thrust 4 at about 694 tons. The 40 tons of armor it prints are over the 31.5 tons the structure of a ship that size allows, and 2,670 is not a step of 100 tons. The rules cannot say which of these figures is the slip (undetermined), so the record keeps the printed ones and its checks report the three.",
       "The sheet's 21 small craft cubicles weigh 210 tons; the rules weigh each cubicle at 200 tons, which 21 of would not fit the hull, so the record carries no small craft bay and the rest of the weight stays unused. The rules cannot say which figure is the slip (undetermined).",
+    ],
+  },
+  // Stardate Vol. 3 No. 2 (1987), the GMBh Wombat (pp. 90-91): a medevac and cargo craft that takes off straight up, on a fusion engine with ramjets. The rules know it as a conventional fighter.
+  // Its door guns are Slayer grenade launchers, one in each side door, read as the wings' arcs; the cargo space is held in the aft arc, the sheet naming none.
+  {
+    family: "aero", issue: "SD3-2", page: 91, chassis: "Wombat", model: "GMBh Mk. I", unitType: "conventional-fighter", tons: 40, safe: 3, vstol: true, fuelTons: 2,
+    armor: { type: "standard", tons: 4, points: { CP: 12, NO: 12, LW: 10, RW: 10, FU: 16, EN: 4 } },
+    heatSinks: { type: "single", count: 4 },
+    mounts: [["NO", MG], ["NO", MG], ["NO", MG], ["NO", MG], ["NO", "ammo-machine-gun-is", 4], ["LW", "small-laser-is"], ["RW", "small-laser-is"], ["AF", CARGO, 11]],
+    slips: [
+      corrected(`the sheet's 39 tons are the sum of its parts, not a chassis weight; ${WOMBAT_ENGINE} The cargo space is printed as 10.8 tons and stored as 11, the rules counting half tons`),
+      WOMBAT_ARMOR(64),
+      WOMBAT_GEAR(2),
+    ],
+  },
+  {
+    family: "aero", issue: "SD3-2", page: 91, chassis: "Wombat", model: "GMBh Mk. II", unitType: "conventional-fighter", tons: 40, safe: 3, vstol: true, fuelTons: 2,
+    armor: { type: "standard", tons: 3.5, points: { CP: 12, NO: 12, LW: 10, RW: 10, FU: 10, EN: 2 } },
+    heatSinks: { type: "single", count: 8 },
+    mounts: [
+      ["NO", MG], ["NO", MG], ["NO", "ammo-machine-gun-is", 2], ["LW", "srm-2-is"], ["RW", "srm-2-is"],
+      ["LW", "slayer-grenade-launcher-is"], ["RW", "slayer-grenade-launcher-is"], ["AF", "ammo-slayer-grenade-launcher-is", 2], ["AF", CARGO, 4],
+    ],
+    notes: { printed: "The page calls this one the Super Wombat too. Its SRM 2 racks are loaded once and carry no reloads." },
+    slips: [
+      corrected(`the sheet's 36.4 tons are the sum of its parts, not a chassis weight; ${WOMBAT_ENGINE} The cargo space is printed as 3.7 tons and stored as 4, the rules counting half tons`),
+      WOMBAT_ARMOR(56),
+      undetermined("the later books fold the six areas into four facings, each rounded up, which makes the 56 points 58, 2 more than the 3.5 tons buy."),
+      undetermined("the two SRM 2 racks are printed loaded once, with no ammunition. The Manual and the Compendium have no rule for that and ask for a ton, so their checks report it."),
     ],
   },
   // Stardate Vol. 3 No. 3 (1987), "Five of a Kind", by John A. Theisen: a fighter for each Successor State (the sheets, pp. 132-133). Each weighs exactly what its sheet says.

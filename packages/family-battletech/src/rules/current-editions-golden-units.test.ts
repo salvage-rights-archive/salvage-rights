@@ -121,6 +121,8 @@ const ADDED_SINCE = new Set([
   "structural-bracing-is", "dual-combat-cockpit-is", "hospital-equipment-is", "sensor-comm-gear-is", "drone-carrying-bay-is", "scout-sensors-is", "battleclaw-mk4-is", "rescue-pod-is", "canister-armor-is",
   // White Wolf Magazine 9 (pp. 42 and 44), held by rules/other-magazines.test.ts.
   "housing-frame-is", "sonic-cannon-is",
+  // Stardate Vol. 3 No. 2 (p. 91), held by rules/other-magazines.test.ts.
+  "slayer-grenade-launcher-is", "ammo-slayer-grenade-launcher-is",
   // The underwater infantry gear of BattleTechnology issue 12 (pp. 43-45), held by rules/battletechnology-missing.test.ts.
   "underwater-light-spear-gun-is", "underwater-heavy-spear-gun-is", "underwater-srt-pack-is", "underwater-law-t-is", "underwater-vlaw-t-is", "underwater-heavy-srt-pack-is", "underwater-bang-stick-is", "underwater-scuba-is", "underwater-wet-suit-is", "underwater-jump-pack-is", "underwater-aquatic-mammal-is",
   // Issues 09 and 11: the chin turret, the lobster claws and the Icewind cooling unit.

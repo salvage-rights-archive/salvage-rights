@@ -68,8 +68,8 @@ describe("the designs as units", () => {
         if (design.apocryphal === true) {
           expect([edition, design.id, state.official, unit.rulesLevel]).toEqual([edition, design.id, false, design.unlimited === true ? "unlimited" : "licensed-noncanon"]);
         } else {
-          // The 1998 Master Rules builds 10 and 15 tons by Maximum Tech, at its level.
-          const level = edition === "master-rules-1998" && unit.tons < 20 && !("motive" in unit) ? "experimental" : "standard";
+          // The 1998 Master Rules builds 10 and 15 tons, and a vehicle that keeps its fractions, by Maximum Tech, at its level.
+          const level = edition === "master-rules-1998" && ("motive" in unit ? unit.levelThree?.fractional === true : unit.tons < 20) ? "experimental" : "standard";
           expect([edition, design.id, state.official, unit.rulesLevel]).toEqual([edition, design.id, true, level]);
           expect(state).toMatchObject({ book: design.book, page: design.sheet });
         }

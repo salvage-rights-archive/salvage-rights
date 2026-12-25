@@ -14,8 +14,8 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await page.setViewportSize({ width: 320, height: 900 });
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
-  // The current rules, chosen at first, list the magazine's six, Sampson Mechanized Industries' eight (four fighters and four large craft; Fan-made, the Archaeology-TRO) and Pleiades Mechworks' DropShip (Fan-made).
-  await expect.poll(() => designsIn(page.locator(".bt-ready").getByRole("listitem"))).toBe(15);
+  // The current rules, chosen at first, list the magazines' fifteen, Sampson Mechanized Industries' eight (four fighters and four large craft; Fan-made, the Archaeology-TRO) and Pleiades Mechworks' DropShip (Fan-made).
+  await expect.poll(() => designsIn(page.locator(".bt-ready").getByRole("listitem"))).toBe(24);
   await expect.poll(() => designsIn(page.locator(".bt-ready").getByRole("listitem").filter({ hasText: "Fan-made, not OFFICIAL" }))).toBe(9);
 
   const form = page.getByRole("form", { name: "Build a new unit" });
@@ -39,11 +39,11 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await expectPage(page.getByRole("heading", { level: 1, name: "Eagle record sheet" })).toBeVisible();
   await expect(page.getByRole("img", { name: /Eagle .*record sheet/ })).toBeVisible();
 
-  // The Revised edition lists its Eisensturm and Mjolnir, not the older book's designs, and Sampson Mechanized Industries' eight (Fan-made).
+  // The Revised edition lists its Eisensturm and Mjolnir, not the older book's designs, the magazines' fifteen, and Sampson Mechanized Industries' eight (Fan-made).
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await form.getByLabel("Edition").selectOption("aerotech2-revised");
-  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(16);
+  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(25);
   await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasText: "Fan-made, not OFFICIAL" }))).toBe(8);
   await expect(ready.getByRole("button", { name: "Add Eagle" })).toHaveCount(0);
   await ready.getByRole("button", { name: "Add EST-R3 Eisensturm" }).click();
@@ -52,11 +52,11 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await revised.getByRole("link", { name: "Record sheet of Eisensturm EST-R3" }).click();
   await expectPage(page.getByRole("heading", { level: 1, name: "Eisensturm EST-R3 record sheet" })).toBeVisible();
 
-  // AeroTech 2 lists its own Eisensturm and, under a heading that names the readout, the Record Sheets designs taken so far (the Boomerang, 38 fighters and 4 DropShips of TRO 3025, then 14 more, and four from BattleTechnology), and Sampson Mechanized Industries' eight.
+  // AeroTech 2 lists its own Eisensturm and, under a heading that names the readout, the Record Sheets designs taken so far (the Boomerang, 38 fighters and 4 DropShips of TRO 3025, then 14 more, and four from BattleTechnology), Stardate's nine, and Sampson Mechanized Industries' eight.
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await form.getByLabel("Edition").selectOption("aerotech2");
-  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(72);
+  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(81);
   await expect.poll(() => designsIn(ready.getByRole("region", { name: "Record Sheets, from TRO 3025: Fighters" }).getByRole("listitem"))).toBe(38);
   await expect(ready.getByRole("listitem").filter({ hasText: "SYD Z1 Seydlitz, p. 18, OFFICIAL" })).toBeVisible();
   // The Transit is a chassis entry: its TR-11 is chosen first.
@@ -68,12 +68,12 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await second.getByRole("link", { name: "Record sheet of Seydlitz SYD Z1" }).click();
   await expectPage(page.getByRole("heading", { level: 1, name: "Seydlitz SYD Z1 record sheet" })).toBeVisible();
 
-  // The current rules list BattleTechnology's six, Licensed non-canon and none OFFICIAL, Sampson's eight Fan-made designs and Pleiades Mechworks' DropShip; one is taken, opened in the editor, and both pages are scanned in each theme.
+  // The current rules list BattleTechnology's six and Stardate's seven, Licensed non-canon and none OFFICIAL, Sampson's eight Fan-made designs and Pleiades Mechworks' DropShip; one is taken, opened in the editor, and both pages are scanned in each theme.
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await expect(form.getByLabel("Edition")).toHaveValue("tw-tm-so");
-  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(15);
-  await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasText: "Licensed non-canon here, not OFFICIAL" }))).toBe(6);
+  await expect.poll(() => designsIn(ready.getByRole("listitem"))).toBe(24);
+  await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasText: "Licensed non-canon here, not OFFICIAL" }))).toBe(15);
   await expect.poll(() => designsIn(ready.getByRole("listitem").filter({ hasText: /^OFFICIAL/ }))).toBe(0);
   await ready.getByRole("button", { name: /^Add CBR-6S/ }).click();
   await expect(page.getByRole("status")).toContainText("Added");

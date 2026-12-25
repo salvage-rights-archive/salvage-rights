@@ -110,6 +110,8 @@ export interface MagazineVehicleSpec {
   heatSinks: number;
   /** Never OFFICIAL, in any edition, as for a 'Mech. */
   apocryphal?: true;
+  /** The sheet keeps the fractions of its weights instead of rounding up to the half ton: the record is built with fractional accounting where the edition has it (Maximum Tech p. 57). */
+  fractional?: true;
   mounts: readonly VehiclePlaced[];
   slips?: readonly string[];
   /** The name the article heading prints where it differs from the sheet (a heading is text, never a model code): kept as a name variant of the listing so a search finds it. */
@@ -819,6 +821,9 @@ export function magazineEditionsFor(spec: MagazineSpec): { canon: string[]; apoc
 
 type OfferLevel = "standard" | "licensed-noncanon";
 
+/** Whether an edition's vehicles can be built with fractional accounting (Maximum Tech p. 57), the only way to a tonnage that is not whole. */
+export const hasFractional = (editionId: string): boolean => rulesetOf(editionId).rules?.vehicle?.levelThree !== undefined;
+
 /** Whether a book can build the design at a level: its body and tech base, every chassis part past the standard biped's, and every item its list does not lack. */
 const buildsMech = (spec: MagazineMechSpec, editionId: string, level: OfferLevel): boolean => {
   const parts: [string, string | undefined][] = [
@@ -838,7 +843,7 @@ const buildsMech = (spec: MagazineMechSpec, editionId: string, level: OfferLevel
 
 /** Whether a book can build a vehicle at a level: its motive type, and its engine and armor where they are past the standard ones (an extralight engine, ferro-fibrous armor). */
 const buildsVehicle = (spec: MagazineVehicleSpec, editionId: string, level: OfferLevel): boolean =>
-  buildsMotive(editionId, spec.motive) && (spec.engine !== "xl" || partOffered("engine", "xl", editionId, level)) && (spec.armorType === undefined || partOffered("armor", spec.armorType, editionId, level));
+  buildsMotive(editionId, spec.motive) && (Number.isInteger(spec.tons) || hasFractional(editionId)) && (spec.engine !== "xl" || partOffered("engine", "xl", editionId, level)) && (spec.armorType === undefined || partOffered("armor", spec.armorType, editionId, level));
 
 /** How an edition offers a design: "canon", or apocryphal at a rules level; undefined where the book is older than the issue or has no such kind of unit at all (a box with no vehicles).
  * Owner ruling 2026-12-25: a design a later book cannot build as canon is not hidden there. It is apocryphal, at the first level that reaches its parts: Licensed non-canon, where an older book's

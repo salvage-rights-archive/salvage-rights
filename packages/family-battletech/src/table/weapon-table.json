@@ -482,6 +482,7 @@
 "Semiportable Heavy Laser (mounted)": [{"name":"Semiportable Heavy Laser (mounted)","short":0,"medium":1,"long":3,"damage":2,"heat":0,"type":"DE"}],
 "Series GAA-22 Autocannon/2": [{"name":"Series GAA-22 Autocannon/2","minimum":4,"short":8,"medium":16,"long":24,"damage":2,"heat":1,"type":"DB"}],
 "Silver Bullet Gauss": [{"name":"Silver Bullet Gauss","minimum":2,"short":7,"medium":15,"long":22,"damage":15,"heat":1,"type":"DB, C, F, X"}],
+"Slayer Grenade Launcher": [{"name":"Slayer Grenade Launcher","short":3,"medium":6,"long":9,"damage":2,"heat":0,"type":"DB"}],
 "Small Chemical Laser": [{"name":"Small Chemical Laser","short":1,"medium":2,"long":3,"damage":3,"heat":1,"type":"DE"}],
 "Small Gauss": [{"name":"Small Gauss","minimum":4,"short":7,"medium":14,"long":21,"damage":4,"heat":1,"type":"DB, X"}],
 "Small Laser": [{"name":"Small Laser","short":1,"medium":2,"long":3,"damage":3,"heat":1,"type":"DE"}],
