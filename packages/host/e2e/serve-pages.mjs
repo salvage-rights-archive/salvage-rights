@@ -1,7 +1,7 @@
 // Usage: node packages/host/e2e/serve-pages.mjs <dist folder> <port>
 //
 // A static server that behaves like GitHub Pages for the base path /salvage-rights/: files come from the dist
-// folder, a directory serves its index.html, any unknown path is answered with the dist folder's 404.html and
+// folder, but not hidden ones (the upload step of GitHub Pages leaves those out), a directory serves its index.html, any unknown path is answered with the dist folder's 404.html and
 // status 404, and anything outside the base path is answered 404.
 //
 // A file that exists but cannot be read for a moment (the machine is out of file handles, or a scanner holds the
@@ -56,6 +56,7 @@ export function createPagesHandler(root, io = { readFile, stat }, retry = { atte
     } catch {
       return null;
     }
+    if (relative.split("/").some((part) => part.startsWith("."))) return null;
     let target = resolve(root, relative);
     if (target !== root && !target.startsWith(root + sep)) return null;
     try {

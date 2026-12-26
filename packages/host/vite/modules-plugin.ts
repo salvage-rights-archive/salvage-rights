@@ -88,6 +88,8 @@ export function findModules(entries: ModuleEntry[], options: { root: string; bas
     for (const needed of ["index.html", SERVICE_WORKER_FILE, ...(description.picture ? [description.picture.src] : [])]) if (!existsSync(join(dir, needed))) problems.push(`${id}: the build has no ${needed}`);
     // An update of the wrapper deletes every cache with the wrapper's prefix, so a game that used it would lose its files.
     const worker = join(dir, SERVICE_WORKER_FILE);
+    // GitHub Pages is not given hidden files, and one missing file stops the whole download.
+    if (existsSync(worker) && /"[^"\s]*\/\.[^"\s]*"/.test(readFileSync(worker, "utf8"))) problems.push(`${id}: its worker downloads a hidden file, which GitHub Pages does not publish`);
     if (existsSync(worker) && readFileSync(worker, "utf8").includes(CACHE_PREFIX)) problems.push(`${id}: its worker uses the wrapper's cache prefix "${CACHE_PREFIX}"`);
     found.push({ description, dir, ...(wasBuiltIn === true ? { wasBuiltIn } : {}) });
   }

@@ -82,6 +82,7 @@ describe("placing games", () => {
     ["the build of another game", () => { build("mek", { id: "cav", base: `${BASE}cav/` }); }, 'of "cav"'],
     ["a bad description", () => { build("mek", { license: "" }); }, "license"],
     ["the wrapper's cache prefix", () => { build("mek", {}, "sr-shell-"); }, "cache prefix"],
+    ["a worker that downloads a hidden file", () => { build("mek"); writeFileSync(join(root, "builds/mek/sw.js"), 'const URLS = ["/salvage-rights/mek/index.html","/salvage-rights/mek/.nojekyll"];'); }, "hidden file"],
     ["no build at all", () => undefined, "cannot read"],
     ["no worker", () => { build("mek"); rmSync(join(root, "builds/mek/sw.js")); }, "no sw.js"],
   ])("refuses %s", (_name, make, message) => {
