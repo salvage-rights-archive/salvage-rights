@@ -2,19 +2,13 @@ import { useId, useState } from "react";
 import type { PlacedGame } from "@salvage-rights/shared";
 import { downloadBackup } from "../backup";
 import { addGame, removeGame, updateGame, useGames } from "../games";
+import { addProblem, spaceWords, useFreeSpace } from "../space";
 
 const FAILED = {
-  add: (name: string) => `We could not add ${name}. Check your connection and the space on this device, close any open ${name} page, then try again.`,
   update: (name: string) => `The new version of ${name} did not start. Close any open ${name} page, then try again.`,
   remove: (name: string) => `This browser did not let us remove ${name}.`,
   delete: (name: string) => `${name} is removed, but another open page kept its saved data in use. Close it, add ${name} and remove it again.`,
 };
-
-/** "11 MB", or "0.4 MB" for a small one. */
-export function megabytes(bytes: number): string {
-  const size = bytes / 1_000_000;
-  return `${size < 1 ? Math.max(size, 0.1).toFixed(1) : String(Math.round(size))} MB`;
-}
 
 /** The question before a game is removed: keep the saved work, or delete it too. */
 function ConfirmRemove({ game, modules, onDone }: { game: PlacedGame; modules: PlacedGame[]; onDone: () => void }) {
@@ -67,11 +61,12 @@ export function GameCopy({ game, modules }: { game: PlacedGame; modules: PlacedG
   const { copy, updateReady, busy, failed } = useGames()(game);
   const [asking, setAsking] = useState(false);
   const adding = copy === "adding";
+  const free = useFreeSpace(copy);
   return (
     <>
       <p role="status" className="sr-game__status">
         {copy === "unavailable" && "This browser cannot keep games, so it needs a connection here."}
-        {copy === "none" && busy === undefined && "Not on this device."}
+        {copy === "none" && busy === undefined && `Not on this device. ${spaceWords(game.bytes, free)}`}
         {adding && `Adding ${game.name}…`}
         {busy === "update" && "Updating…"}
         {busy === "remove" && "Removing…"}
@@ -102,7 +97,7 @@ export function GameCopy({ game, modules }: { game: PlacedGame; modules: PlacedG
           )}
         </div>
       )}
-      {failed !== undefined && <p role="alert" className="sr-game__problem">{FAILED[failed](game.name)}</p>}
+      {failed !== undefined && <p role="alert" className="sr-game__problem">{failed === "add" ? addProblem(game.name, game.bytes, free, navigator.onLine) : FAILED[failed](game.name)}</p>}
     </>
   );
 }

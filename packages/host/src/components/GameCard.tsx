@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { PlacedGame } from "@salvage-rights/shared";
-import { GameCopy, megabytes } from "./GameCopy";
+import { megabytes } from "../space";
+import { GameCopy } from "./GameCopy";
 
 /** One game on the Modules page, or on the front page of a visitor who has added none: what it is, what it costs to keep, and what to do with it. */
 export function GameCard({ game, modules, front = false }: { game: PlacedGame; modules: PlacedGame[]; front?: boolean }) {
@@ -16,7 +17,7 @@ export function GameCard({ game, modules, front = false }: { game: PlacedGame; m
         <p>{game.blurb}</p>
         <dl className="sr-game__facts">
           <div>
-            <dt>Download</dt>
+            <dt>Space needed</dt>
             <dd>{megabytes(game.bytes)}</dd>
           </div>
           <div>

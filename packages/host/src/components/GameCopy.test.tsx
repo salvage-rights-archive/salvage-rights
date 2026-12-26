@@ -5,7 +5,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import * as games from "../games";
 import type { GameState } from "../games";
 import { testGame } from "../test-games";
-import { GameCopy, megabytes } from "./GameCopy";
+import { GameCopy } from "./GameCopy";
 
 const game = testGame("mek", { name: "Mek" });
 const show = (state: Partial<GameState>) => {
@@ -25,7 +25,7 @@ afterEach(() => {
 
 describe("what a player can do with a game", () => {
   it.each<[Partial<GameState>, string, string[]]>([
-    [{ copy: "none" }, "Not on this device.", ["Add Mek", "Try Mek without adding it"]],
+    [{ copy: "none" }, "Not on this device. It needs 11 MB of space.", ["Add Mek", "Try Mek without adding it"]],
     [{ copy: "adding" }, "Adding Mek…", ["Add Mek", "Try Mek without adding it"]],
     [{}, "On this device. Works without a connection.", ["Remove Mek", "Open Mek"]],
     [{ updateReady: true }, "A new version is ready.", ["Update Mek", "Remove Mek", "Open Mek"]],
@@ -58,14 +58,10 @@ describe("what a player can do with a game", () => {
 
   it("says what went wrong", () => {
     show({ copy: "none", failed: "add" });
-    expect(screen.getByRole("alert").textContent).toContain("We could not add Mek.");
+    expect(screen.getByRole("alert").textContent).toContain("We could not add Mek: part of the download did not arrive.");
     act(() => {
       games.setGameStates({ mek: { copy: "none", updateReady: false, failed: "delete" } });
     });
     expect(screen.getByRole("alert").textContent).toContain("kept its saved data in use");
   });
-});
-
-it("gives a download size as a reader would", () => {
-  expect([10_894_125, 400_000, 1000].map(megabytes)).toEqual(["11 MB", "0.4 MB", "0.1 MB"]);
 });

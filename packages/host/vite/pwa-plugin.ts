@@ -106,9 +106,29 @@ function networkError() {
 }
 
 // "reload" skips the browser's own HTTP cache, so a half-finished deploy cannot fill the cache with old files.
+// A phone's connection drops a request now and then, so each file gets three tries.
+async function keepFile(cache, url) {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      const response = await fetch(new Request(url, { cache: "reload" }));
+      if (!response.ok) throw new Error(url + " answered " + response.status);
+      return await cache.put(url, response);
+    } catch (error) {
+      if (attempt === 3) throw error;
+      await new Promise((done) => setTimeout(done, attempt * 500));
+    }
+  }
+}
+
 async function keepFiles() {
   const cache = await caches.open(CACHE);
-  await cache.addAll(URLS.map((url) => new Request(url, { cache: "reload" })));
+  try {
+    await Promise.all(URLS.map((url) => keepFile(cache, url)));
+  } catch (error) {
+    // All of it or none: half a copy would only take up room.
+    await caches.delete(CACHE);
+    throw error;
+  }
   // Some hosts redirect index.html to its folder, and a browser refuses a redirected answer when it opens a page. A copy has no such mark.
   const shell = await cache.match(SHELL);
   if (shell?.redirected) await cache.put(SHELL, new Response(await shell.blob(), { headers: shell.headers }));

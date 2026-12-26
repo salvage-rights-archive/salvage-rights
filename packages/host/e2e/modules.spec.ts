@@ -151,7 +151,7 @@ test("a download that fails says so and leaves nothing behind", async ({ page, s
   await page.goto(`${site.url}/modules`);
   const one = card(page, "Yard One");
   await one.getByRole("button", { name: "Add Yard One" }).click();
-  await expectPage(one.getByRole("alert")).toContainText("We could not add Yard One.");
+  await expectPage(one.getByRole("alert")).toContainText("We could not add Yard One: part of the download did not arrive.");
   await expect(one.getByText("Not on this device.")).toBeVisible();
   expect(await gameCaches(page)).toEqual([]);
 });
@@ -179,4 +179,15 @@ test("an address that moved into a game leads there, with its query", async ({ p
   await page.goto(`${site.url}/about/yard?room=AB12C`);
   await expectPage(heading(page)).toHaveText("yard-one first");
   await expect(page.locator("#address")).toHaveText(`${new URL(site.url).pathname}/yard-one/about/yard?room=AB12C`);
+});
+
+test("the space a game needs is told before anybody adds it, with a warning when there is too little", async ({ page, site }) => {
+  await page.goto(`${site.url}/modules`);
+  const one = card(page, "Yard One");
+  await expectPage(one.getByRole("status")).toHaveText(/^Not on this device\. It needs .+ MB of space\. About .+ is free for this site\.$/);
+  await page.addInitScript(() => {
+    navigator.storage.estimate = () => Promise.resolve({ quota: 10, usage: 10 });
+  });
+  await page.reload();
+  await expectPage(one.getByRole("status")).toContainText("Make some room on the device first.");
 });

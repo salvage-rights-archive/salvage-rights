@@ -72,7 +72,9 @@ To update a game or go back a version, change `version` and `commit`. Every publ
   - `storage.localKeys` says how the game's `localStorage` and `sessionStorage` keys start. They go when a player removes the game with its saved
     work.
 
-- **`sw.js`**, its own offline worker, with its own folder as the scope.
+- **`sw.js`**, its own offline worker, with its own folder as the scope. It downloads no hidden file (a name that starts with a dot): GitHub
+  Pages does not publish those, and one missing file stops the whole download. The build refuses such a game.
+- **`bytes`** counts every file the worker keeps. Players see it as the space needed before they add the game.
 
 ## Added, updated, removed
 

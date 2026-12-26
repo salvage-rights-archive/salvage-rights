@@ -77,22 +77,61 @@ describe("two apps on one site", () => {
   });
 });
 
-describe("the worker's copy of the front page", () => {
-  it("is a plain answer, also from a host that redirects index.html", async () => {
-    const redirected = Object.defineProperty(new Response("shell"), "redirected", { value: true });
-    const put = vi.fn<(url: string, answer: Response) => Promise<void>>(() => Promise.resolve());
+describe("the worker's download", () => {
+  /** Runs the install of a worker with two files against `fetch`. */
+  async function install(fetch: (request: Request) => Promise<Response>) {
+    vi.useFakeTimers();
+    const kept = new Map<string, Response>();
     let work: Promise<unknown> = Promise.resolve();
     const worker = {
       addEventListener: (type: string, listener: (event: { waitUntil: (promise: Promise<unknown>) => void }) => void) => {
         if (type === "install") listener({ waitUntil: (promise) => (work = promise) });
       },
     };
-    const cache = { addAll: () => Promise.resolve(), match: () => Promise.resolve(redirected), put };
-    new Function("self", "caches", serviceWorkerSource("new", "/", []))(worker, { open: () => Promise.resolve(cache) });
-    await work;
-    const [url, answer] = put.mock.calls[0] ?? [];
-    expect(url).toBe("/index.html");
-    expect([answer?.redirected, await answer?.text()]).toEqual([false, "shell"]);
+    const cache = {
+      put: (url: string, answer: Response) => {
+        kept.set(url, answer);
+        return Promise.resolve();
+      },
+      match: (url: string) => Promise.resolve(kept.get(url)),
+    };
+    const caches = {
+      open: () => Promise.resolve(cache),
+      delete: () => {
+        kept.clear();
+        return Promise.resolve(true);
+      },
+    };
+    const Asked = function (this: { url: string }, url: string) {
+      this.url = url;
+    };
+    new Function("self", "caches", "fetch", "Request", serviceWorkerSource("new", "/", ["/a.js", "/index.html"]))(worker, caches, fetch, Asked);
+    const outcome = work.then(
+      () => "installed",
+      () => "failed",
+    );
+    await vi.runAllTimersAsync();
+    vi.useRealTimers();
+    return { outcome: await outcome, kept };
+  }
+
+  it("tries a file again when the connection drops", async () => {
+    let drops = 2;
+    const { outcome, kept } = await install(({ url }) => (url === "/a.js" && drops-- > 0 ? Promise.reject(new Error("dropped")) : Promise.resolve(new Response(url))));
+    expect(outcome).toBe("installed");
+    expect([...kept.keys()].sort()).toEqual(["/a.js", "/index.html"]);
+  });
+
+  it("keeps nothing when a file is not there", async () => {
+    const { outcome, kept } = await install(({ url }) => Promise.resolve(new Response("", { status: url === "/a.js" ? 404 : 200 })));
+    expect(outcome).toBe("failed");
+    expect(kept.size).toBe(0);
+  });
+
+  it("keeps the front page as a plain answer, also from a host that redirects index.html", async () => {
+    const { kept } = await install(({ url }) => Promise.resolve(Object.defineProperty(new Response(url), "redirected", { value: url === "/index.html" })));
+    expect(kept.get("/index.html")?.redirected).toBe(false);
+    expect(await kept.get("/index.html")?.text()).toBe("/index.html");
   });
 });
 
