@@ -84,9 +84,11 @@ test("a new player is offered our sample cards, can start a game with them, keep
   await page.goto(`${DEV}${ACES}/new-game`);
   await page.getByLabel("Add a unit to your force").selectOption({ label: "Sample Hammer SH-1 (PV 30)" });
   await page.getByRole("button", { name: "Add to your force", exact: true }).click();
+  await openTab(page, "Automated force");
   await page.getByLabel("Add a unit to automated force").selectOption({ label: "Sample Longbow SL-1 (PV 33)" });
   await page.getByRole("button", { name: "Add to automated force", exact: true }).click();
   await expectPage(page.getByLabel("Aces deck of Sample Longbow SL-1")).toContainText("Usual deck (Sniper)");
+  await openTab(page, "Command");
   await page.getByLabel("Commander", { exact: true }).selectOption("Sample Captain");
   await page.getByRole("button", { name: "Start the game" }).click();
   await expectPage(page.getByRole("heading", { level: 2, name: "Turn 1: Initiative" })).toBeVisible();
@@ -201,17 +203,19 @@ test("an invented commander card A is entered at 320 px, with a special order an
   await fitsPhone(page, "support card");
 
   await page.goto(`${DEV}${ACES}/cards`);
-  await openTab(page, "Support cards");
+  await openTab(page, "Command decks");
   await expectPage(page.getByRole("heading", { name: "Invented Marshal (Invented House)" })).toBeVisible();
   await expect(page.getByText("Recorded A. Missing B, C, D, E.")).toBeVisible();
+  await openTab(page, "Special orders");
   await expect(page.getByText("1 of 5 recorded. Missing Forced withdrawal, Movement objective, Destroy objective, Indirect attacks.")).toBeVisible();
+  await openTab(page, "Support cards");
   await expect(page.getByRole("link", { name: "Open Invented Barrage support card" })).toBeVisible();
   await fitsPhone(page, "library with every kind");
 });
 
 async function addUnits(page: Page, side: string, names: string[], pv: number): Promise<void> {
+  await openTab(page, side === "your force" ? "Your force" : "Automated force");
   for (const name of names) {
-    await openTab(page, "Automated force");
     await page.getByLabel(`Add a unit to ${side}`).selectOption({ label: `${name} (PV ${String(pv)})` });
     await page.getByRole("button", { name: `Add to ${side}`, exact: true }).click();
   }

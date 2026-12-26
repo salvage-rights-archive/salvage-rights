@@ -2,7 +2,7 @@
 // record sheet. The sheet is the 1984 one: the DroidWarrior block, a grid of 30 heat sink boxes, the critical groups marked 1 and 2, no technology base, cost,
 // year or Battle Value; the quad's sheet prints the three special rules of the Crabgunner kit box back under that back's name.
 import type { Page } from "@playwright/test";
-import { CLASSIC, DEV, expect, expectPage, openTab, test } from "./fixtures";
+import { CLASSIC, DEV, expect, expectPage, openTab, showDesign, test } from "./fixtures";
 
 const HOME = `${DEV}${CLASSIC}/home`;
 
@@ -88,12 +88,13 @@ test("build a droid and a four-legged droid under Battledroids, save them and op
 test("the Goliath of the Crabgunner box back is offered with the designs outside the book, as the kit back's and not OFFICIAL", async ({ page }) => {
   await page.goto(HOME);
   await page.getByLabel("Edition", { exact: true }).selectOption("battledroids");
-  const more = page.getByRole("region", { name: "More designs for this edition" });
-  const row = more.getByRole("listitem").filter({ hasText: "GOL-1H Goliath" });
+  const more = page.getByRole("region", { name: "More designs for this edition", includeHidden: true });
+  const row = more.getByRole("listitem", { includeHidden: true }).filter({ hasText: "GOL-1H Goliath" });
   await openTab(page, "Ready-made");
   await expectPage(row).toHaveCount(1);
   await expect(row).toContainText("TCI Battledroids kit backs");
   await expect(row).not.toContainText("OFFICIAL");
+  await showDesign(page, "Add GOL-1H Goliath");
   await row.getByRole("button", { name: "Add GOL-1H Goliath" }).click();
   await expect(page.getByRole("status").filter({ hasText: "Added Goliath to your 'Mechs." })).toBeVisible();
   await openTab(page, "Your 'Mechs");
@@ -103,25 +104,26 @@ test("a printed booklet design and a reconstruction of a kit label are offered a
   await page.goto(HOME);
   await page.getByLabel("Edition", { exact: true }).selectOption("battledroids");
   // Printed: the Locust of the Set 2 booklet is among the designs printed outside the book, not OFFICIAL.
-  const more = page.getByRole("region", { name: "More designs for this edition" });
-  const printed = more.getByRole("listitem").filter({ hasText: "LCT-1V Locust" });
+  const more = page.getByRole("region", { name: "More designs for this edition", includeHidden: true });
+  const printed = more.getByRole("listitem", { includeHidden: true }).filter({ hasText: "LCT-1V Locust" });
   await openTab(page, "Ready-made");
   await expectPage(printed).toHaveCount(1);
   await expect(printed).toContainText("TCI kit set booklets");
   await expect(printed).not.toContainText("OFFICIAL");
   await expect(printed).not.toContainText("reconstruction");
   // Reconstructed: the Thunderbolt TDR-5S sits under its own heading, says it is not printed and names where each figure came from.
-  const rebuilt = page.getByRole("region", { name: "Our reconstructions of kit designs" });
+  const rebuilt = page.getByRole("region", { name: "Our reconstructions of kit designs", includeHidden: true });
   const scorpion = rebuilt.locator(".bt-list > li").filter({ hasText: "TDR-5S Thunderbolt" });
   await expectPage(scorpion).toHaveCount(1);
   await expect(scorpion).toContainText("our reconstruction: not printed");
   await expect(scorpion).not.toContainText("OFFICIAL");
-  await expect(more.getByRole("listitem").filter({ hasText: "TDR-5S Thunderbolt" })).toHaveCount(0);
+  await expect(more.getByRole("listitem", { includeHidden: true }).filter({ hasText: "TDR-5S Thunderbolt" })).toHaveCount(0);
   // The Scorpion is printed on the Set 1 booklet sheet, so it is offered with the printed designs and not as a reconstruction.
-  const scp = more.getByRole("listitem").filter({ hasText: "SCP-1N Scorpion" });
+  const scp = more.getByRole("listitem", { includeHidden: true }).filter({ hasText: "SCP-1N Scorpion" });
   await expectPage(scp).toHaveCount(1);
   await expect(scp).toContainText("TCI kit set booklets");
   await expect(scp).not.toContainText("reconstruction");
+  await openTab(page, "Our reconstructions");
   await scorpion.getByText("Where each figure came from").click();
   await expect(scorpion).toContainText("kit label");
   await expect(scorpion).toContainText("later book");

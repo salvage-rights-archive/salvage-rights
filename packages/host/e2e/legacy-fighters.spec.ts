@@ -1,4 +1,4 @@
-import { DEV, expect, test } from "./fixtures";
+import { DEV, expect, test, openTab } from "./fixtures";
 
 const AERO = "/battletech/aerotech";
 
@@ -7,6 +7,7 @@ test("build a fighter under the 1987 Manual, save it and open its record sheet",
   // The file input is the last thing storage opens for: waiting for it is waiting for the page to be ready.
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new unit" });
+  await openTab(page, "Build a new unit");
   await form.getByLabel("Name").fill("Manual Sabre");
   await form.getByLabel("Edition").selectOption("manual-1987");
   await form.getByRole("button", { name: "Start building" }).click();

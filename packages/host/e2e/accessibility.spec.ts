@@ -399,6 +399,7 @@ test("the Gothic Abomination units page, its form, a custom form and a unit shee
     await page.getByLabel("Add a weapon").selectOption({ label: "SRM 5" });
     await page.getByRole("button", { name: "Add weapon" }).click();
     await scan(page, theme, "the custom form");
+    await openTab(page, "Your units");
     await page.getByRole("button", { name: "Record sheet for Pack (Werebeast)" }).first().click();
     await expectPage(page.getByRole("heading", { level: 1 })).toHaveText("Pack (Werebeast) record sheet");
     await scan(page, theme, "the unit sheet");

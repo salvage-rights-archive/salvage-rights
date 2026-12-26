@@ -3,7 +3,7 @@ import AxeBuilder from "@axe-core/playwright";
 import type { BrowserContext, Page } from "@playwright/test";
 
 import type { TableDatabase, TableServerEnv } from "../../../deploy/sites/worker.js";
-import { DEV, expect, expectPage, importMech, routeMordel, test } from "./fixtures";
+import { DEV, expect, expectPage, importMech, routeMordel, test, openTab } from "./fixtures";
 
 const BOARD = `${DEV}/battletech/classic/map-board`;
 
@@ -84,6 +84,7 @@ test("two players set up a shared map board, and both see the move and the shot"
     // The host loads a map and opens a table on it; the guest joins by its code.
     await page.getByLabel("Load a map file").setInputFiles({ name: "open.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(OPEN_GROUND)) });
     await expectPage(page.getByLabel("Map", { exact: true })).toHaveValue("Open ground");
+    await openTab(page, "Shared table");
     await page.getByLabel("Your name", { exact: true }).fill("Kai");
     await page.getByRole("button", { name: "Start a shared table" }).click();
     const opened = page.getByText(/^Table [2-9A-HJ-NP-Z]{5}, seat 1\.$/);
@@ -91,6 +92,7 @@ test("two players set up a shared map board, and both see the move and the shot"
     const code = /Table (\w{5})/.exec((await opened.textContent()) ?? "")?.[1] ?? "";
     await expect(page.getByRole("region", { name: "Waiting for players" })).toBeVisible();
 
+    await openTab(guest, "Shared table");
     await guest.getByLabel("Your name", { exact: true }).fill("Rin");
     await guest.getByLabel("Room code", { exact: true }).fill(code);
     await guest.getByRole("button", { name: "Join a table" }).click();
@@ -99,11 +101,13 @@ test("two players set up a shared map board, and both see the move and the shot"
     await expectPage(page.getByRole("region", { name: "Waiting for players" })).toHaveCount(0);
 
     // Each places one unit, facing the other.
+    await openTab(page, "Units");
     await page.getByLabel("Unit", { exact: true }).selectOption(hostMech);
     await page.getByLabel("Facing", { exact: true }).selectOption("3");
     await hex(page, 2, 1).click();
     await expectPage(unit(page, 2, 1)).toHaveCount(1);
     await expectPage(unit(guest, 2, 1)).toHaveCount(1);
+    await openTab(guest, "Units");
     await guest.getByLabel("Unit", { exact: true }).selectOption(guestMech);
     await guest.getByLabel("Facing", { exact: true }).selectOption("0");
     await hex(guest, 2, 4).click();

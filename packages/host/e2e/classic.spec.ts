@@ -404,6 +404,7 @@ test("build an OmniMech, add a configuration, compare them and reach a configura
 async function buildThrough(page: import("@playwright/test").Page, fill: (form: import("@playwright/test").Locator) => Promise<void>) {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await fill(form);
   const start = form.getByRole("button", { name: "Start building" });
   await start.focus();
@@ -436,7 +437,6 @@ test("build a QuadVee by keyboard, see its crew, conversion and weight, and reac
 
 test("build a 150-ton superheavy 'Mech and a Primitive BattleMech through the form", async ({ page }) => {
   await buildThrough(page, async (form) => {
-    await openTab(page, "New");
     await form.getByLabel("Name").fill("Omega");
     await form.getByLabel("Rules level").selectOption("advanced");
     await form.getByLabel("Year").fill("3080");

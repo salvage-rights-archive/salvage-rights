@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
 
-import { DEV, expect, expectPage, importMech, test } from "./fixtures";
+import { DEV, expect, expectPage, importMech, test, openTab } from "./fixtures";
 
 /** Open ground, nine hexes square: Red starts along the top row and Blue along the bottom. */
 const OPEN_GROUND = {
@@ -40,10 +40,13 @@ test("the optional rules of Stardate play on the map board, down to an air strik
     // A side puts its units down in its own turn.
     await page.getByRole("button", { name: /^End (the )?turn/ }).click();
   }
+  await openTab(page, "Optional rules");
   for (const label of STARDATE) await page.getByRole("checkbox", { name: new RegExp(label) }).first().check();
+  await openTab(page, "Units");
   await expectPage(page.getByRole("button", { name: /^Eject: / }).first()).toBeVisible();
 
   // Red calls, takes the fastest fighter it is offered, and passes turns until that fighter is over the field.
+  await openTab(page, "Air strikes");
   await page.getByRole("button", { name: "Call an air strike for Red" }).click();
   const fighter = page.getByLabel("Fighter", { exact: true });
   await expectPage(fighter).toBeVisible();
@@ -54,7 +57,9 @@ test("the optional rules of Stardate play on the map board, down to an air strik
   await expectPage(page.getByRole("list", { name: "Fighters called" })).toContainText("Red: F-10 Cheetah, no bombs, arrives on turn");
   const send = page.getByRole("button", { name: "Send it in" });
   // At most 60 Distance Points at thrust 12: 5 turns of each side.
+  await openTab(page, "Units");
   for (let half = 0; half < 10; half += 1) await page.getByRole("button", { name: /^End (the )?turn/ }).click();
+  await openTab(page, "Air strikes");
   await expectPage(send).toBeVisible();
   await page.getByLabel("Hex, column", { exact: true }).fill("5");
   await page.getByLabel("Row", { exact: true }).fill("9");

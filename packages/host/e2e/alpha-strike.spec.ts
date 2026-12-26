@@ -130,6 +130,7 @@ test("build a four-unit force, change skills and watch the totals, copy it, and 
     if (box) expect(box.height).toBeGreaterThanOrEqual(44);
   }
   await page.goto(`${DEV}${ALPHA}/home`);
+  await openTab(page, "Forces");
   await expectPage(page.getByRole("list").getByText("Strike lance copy")).toBeVisible();
 });
 
@@ -179,6 +180,7 @@ test("the rules level and game year narrow the force picker and the aids, and th
   await expect.poll(picker).toEqual(["Archer", "Cougar"]);
 
   await page.goto(`${DEV}${ALPHA}/home`);
+  await openTab(page, "Forces");
   await expectPage(page.getByLabel("Rules level")).toBeEnabled();
   await page.getByLabel("Rules level").selectOption("advanced");
   await page.getByLabel("Game year").fill("3040");
@@ -197,8 +199,10 @@ test("the rules level and game year narrow the force picker and the aids, and th
   // The aids follow the same setting: Extreme range is offered at Advanced and not at Standard.
   await page.goto(`${DEV}${ALPHA}/aids`);
   await expectPage(page.getByLabel("Extreme range is in play")).toBeVisible();
+  await openTab(page, "Ranges");
   await expect(page.getByRole("heading", { name: "Ranges" })).toBeVisible();
   await expect(page.getByText(/past 60" to the board edge/)).toBeVisible();
+  await page.getByText("Play setting", { exact: true }).click();
   await page.getByLabel("Rules level").selectOption("standard");
   await expect(page.getByLabel("Extreme range is in play")).toHaveCount(0);
   await expect(page.getByText(/past 60" to the board edge/)).toHaveCount(0);

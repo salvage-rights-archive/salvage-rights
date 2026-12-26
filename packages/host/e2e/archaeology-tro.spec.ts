@@ -231,7 +231,7 @@ test("the Pleiades Mechworks fluff reads on its pages, clean in both themes and 
     await clean(`hammerhands-${theme}`);
     await page.goto(`${FAN}/gear`);
     await page.getByRole("searchbox").fill("spitfire");
-    await page.getByRole("list", { name: "Fan gear" }).getByRole("link", { name: /^Spitfire LRM/ }).first().click();
+    await page.getByRole("list", { name: "Fan equipment" }).getByRole("link", { name: /^Spitfire LRM/ }).first().click();
     await expect(page.getByRole("heading", { level: 1, name: /^Spitfire LRM/ })).toBeVisible();
     await clean(`spitfire-${theme}`);
   }
