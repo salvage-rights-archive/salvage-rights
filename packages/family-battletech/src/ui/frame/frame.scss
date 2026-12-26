@@ -1,0 +1,504 @@
+// The BattleTech section's look: light steel or dark steel, white or slate panels, rust for links and the main action, and two plain typefaces. The
+// site's own colours are custom properties, so the section only gives them other values. They go on the body, so the page's edges, the header and the
+// footer match; the class is only there while a BattleTech page is shown. The Gothic pages set their own colours inside this.
+// Contrast is checked in packages/host/src/styles/tokens.test.ts.
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./fonts/Barlow-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./fonts/Barlow-SemiBold.woff2") format("woff2");
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Saira Semi Condensed";
+  src: url("./fonts/SairaSemiCondensed-SemiBold.woff2") format("woff2");
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@mixin bt-light {
+  --sr-bg: #e9edec;
+  --sr-surface: #ffffff;
+  --sr-surface-alt: #f1f4f3;
+  --sr-surface-sunk: #d9dfde;
+  --sr-ink: #1a2022;
+  --sr-ink-muted: #4d5859;
+  --sr-ink-disabled: #6f7a7a;
+  --sr-line: #cbd2d1;
+  --sr-line-strong: #7d8887;
+  --sr-accent: #a03c0d;
+  --sr-accent-hover: #742a07;
+  --sr-accent-bg: #a8410f;
+  --sr-accent-bg-hover: #8a340b;
+  --sr-on-accent: #ffffff;
+  --sr-secondary-bg: #34474a;
+  --sr-secondary-bg-hover: #26373a;
+  --sr-on-secondary: #ffffff;
+  --sr-patina: #1f5f57;
+  --sr-field-bg: #ffffff;
+  --sr-field-bg-focus: #ffffff;
+  --sr-field-ink: #1a2022;
+  --sr-field-line: #7d8887;
+  --sr-focus: #7a3b00;
+  --sr-shadow: 0 1px 3px rgba(20, 32, 34, .14);
+  --sr-paper-ink: #1a2022;
+  --bt-chosen-bg: #dbe8e5;
+  --bt-chosen-ink: #123f39;
+}
+
+@mixin bt-dark {
+  --sr-bg: #161b1c;
+  --sr-surface: #202728;
+  --sr-surface-alt: #293133;
+  --sr-surface-sunk: #101415;
+  --sr-ink: #e8ecec;
+  --sr-ink-muted: #aab5b5;
+  --sr-ink-disabled: #7f8a8a;
+  --sr-line: #3b4648;
+  --sr-line-strong: #6a7779;
+  --sr-accent: #f0a06a;
+  --sr-accent-hover: #f8c4a0;
+  --sr-accent-bg: #d06a30;
+  --sr-accent-bg-hover: #e28247;
+  --sr-on-accent: #120d09;
+  --sr-secondary-bg: #3b4d50;
+  --sr-secondary-bg-hover: #4a5f63;
+  --sr-on-secondary: #f3f6f6;
+  --sr-patina: #74c7b6;
+  --sr-field-bg: #eef2f1;
+  --sr-field-bg-focus: #ffffff;
+  --sr-field-ink: #1a2022;
+  --sr-field-line: #0c1011;
+  --sr-shadow: 0 1px 4px rgba(0, 0, 0, .4);
+  --sr-paper-ink: #d5dcdc;
+  --bt-chosen-bg: #234a45;
+  --bt-chosen-ink: #e2f3ef;
+}
+
+@mixin bt-type {
+  --sr-font-body: "Barlow", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --sr-font-stencil: "Saira Semi Condensed", "Arial Narrow", Arial, sans-serif;
+  --sr-font-tag: var(--sr-font-body);
+  --sr-radius: 4px;
+  --sr-header-bg: #1c2426;
+  --sr-header-ink: #f1eee6;
+  --sr-header-link: #c9d3d2;
+  --sr-header-line: #1c2426;
+}
+
+body:has(.bt-frame) {
+  @include bt-type;
+  @include bt-dark;
+
+  @media (prefers-color-scheme: light) {
+    @include bt-light;
+  }
+
+  &.dark {
+    @include bt-dark;
+  }
+
+  &.light {
+    @include bt-light;
+  }
+
+  // The site's name keeps the stencil. It leads to every game, so the section's own bar is the only one that says "Games".
+  .sr-header {
+    padding-block: 0;
+    border-bottom: 0;
+
+    &__name {
+      font-family: "Stardos Stencil", "Rockwell", "Courier New", serif;
+      font-size: 1.3rem;
+    }
+
+    &__nav a[href$="/"] {
+      display: none;
+    }
+  }
+}
+
+.bt-frame {
+  h1 {
+    font-size: 2rem;
+  }
+
+  // Not in print: a record sheet fills its page to the edge.
+  @media screen {
+    .sr-page {
+      padding-block: var(--sr-space-3);
+    }
+  }
+}
+
+.bt-areas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--sr-space-4);
+  padding: 0 var(--sr-space-3);
+  background: #263134;
+  color: #ffffff;
+
+  &__name {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: inherit;
+    font-family: var(--sr-font-stencil);
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      color: inherit;
+      text-decoration: underline;
+    }
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 clamp(6px, 1.5vw, 12px);
+    color: #d3dcdb;
+    font-size: .95rem;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    &[aria-current] {
+      color: #ffffff;
+      box-shadow: inset 0 -3px 0 #e07a3f;
+    }
+  }
+
+  :focus-visible {
+    outline-color: var(--sr-header-focus);
+    outline-offset: -3px;
+  }
+}
+
+.bt-parts {
+  max-width: min(100%, 84rem);
+  margin: 0 auto;
+  padding: 0 var(--sr-space-3);
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 clamp(14px, 2vw, 20px);
+    margin: 0;
+    padding: 0;
+    border-bottom: var(--sr-border) solid var(--sr-line);
+    list-style: none;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--sr-ink-muted);
+    font-size: .95rem;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      color: var(--sr-ink);
+      text-decoration: underline;
+    }
+
+    &[aria-current] {
+      color: var(--sr-accent);
+      box-shadow: inset 0 -2px 0 var(--sr-accent);
+    }
+  }
+
+  // The part above says where the reader is; this row only switches between its two lists.
+  &--lists ul {
+    border-bottom: 0;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .bt-areas {
+    gap: 0;
+
+    nav {
+      margin-inline: -6px;
+    }
+
+    // The bar's first link and the name go to one place: a phone keeps the bar.
+    &__name {
+      display: none;
+    }
+  }
+
+  .bt-frame h1 {
+    font-size: 1.7rem;
+  }
+
+  // The site's name and its two links stay on one line.
+  body:has(.bt-frame) .sr-header {
+    flex-wrap: nowrap;
+    gap: var(--sr-space-2);
+
+    &__name {
+      font-size: 1.1rem;
+      letter-spacing: .04em;
+    }
+
+    &__nav {
+      flex-wrap: nowrap;
+      gap: 0;
+
+      a {
+        padding: 0 var(--sr-space-2);
+      }
+    }
+  }
+}
+
+@media print {
+  .bt-areas,
+  .bt-parts {
+    display: none;
+  }
+}
+
+// The area pages.
+.bt-hub {
+  h1 {
+    margin: 0;
+  }
+
+  &__line {
+    max-width: 68ch;
+    margin: var(--sr-space-1) 0 var(--sr-space-3);
+    color: var(--sr-ink-muted);
+  }
+
+  &__sections {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sr-space-3);
+  }
+
+  &__section {
+    padding: var(--sr-space-2) var(--sr-space-3) var(--sr-space-3);
+    background: var(--sr-surface);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+
+    h2 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+
+    p {
+      margin: 0;
+      color: var(--sr-ink-muted);
+      font-size: .95rem;
+    }
+
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 var(--sr-space-3);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-weight: 600;
+    }
+  }
+}
+
+// The front page: the games to play on the left, the four other areas on the right.
+.bt-front {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sr-space-3);
+
+  &__games {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--sr-space-2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__game {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    background: var(--sr-surface);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+    color: var(--sr-ink);
+    text-decoration: none;
+
+    &:hover {
+      background: var(--sr-surface-alt);
+      border-color: var(--sr-line-strong);
+      color: var(--sr-ink);
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 84px;
+      object-fit: cover;
+    }
+  }
+
+  &__name {
+    padding: var(--sr-space-2) var(--sr-space-2) 0;
+    font-family: var(--sr-font-stencil);
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  &__note {
+    padding: 0 var(--sr-space-2) var(--sr-space-2);
+    color: var(--sr-ink-muted);
+    font-size: .95rem;
+  }
+
+  &__soon {
+    margin: var(--sr-space-2) 0 0;
+    color: var(--sr-ink-muted);
+  }
+
+  &__areas {
+    display: grid;
+    align-content: start;
+    gap: var(--sr-space-2);
+  }
+
+  &__area {
+    display: flex;
+    overflow: hidden;
+    background: var(--sr-surface);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+
+    > img {
+      display: none;
+      flex: none;
+      width: 104px;
+      object-fit: cover;
+    }
+
+    > div {
+      min-width: 0;
+      padding: var(--sr-space-2) var(--sr-space-3) 0;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+
+    p {
+      margin: 0;
+      color: var(--sr-ink-muted);
+      font-size: .95rem;
+    }
+
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 var(--sr-space-3);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-weight: 600;
+    }
+  }
+}
+
+@media (min-width: 48rem) {
+  .bt-hub__sections {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bt-front {
+    &__games {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--sr-space-3);
+    }
+
+    &__game img {
+      height: 150px;
+    }
+
+    &__area > img {
+      display: block;
+    }
+  }
+}
+
+@media (min-width: 72rem) {
+  .bt-front {
+    grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+  }
+}
+
+// On a phone the names say enough, and the pages stay short.
+@media (max-width: 47.99rem) {
+  .bt-hub__section p,
+  .bt-front__area p,
+  .bt-front__note {
+    display: none;
+  }
+
+  .bt-front__name {
+    padding-bottom: var(--sr-space-2);
+  }
+
+  .bt-hub .bt-hub__section {
+    padding-bottom: var(--sr-space-1);
+  }
+
+  .bt-hub .bt-hub__sections {
+    gap: var(--sr-space-2);
+  }
+}

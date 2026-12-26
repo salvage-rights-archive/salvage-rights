@@ -911,3 +911,229 @@
     height: clamp(22rem, 62vh, 44rem);
   }
 }
+
+// The Fan units page: how to browse, the groups and kinds, and one panel with the search, the rows and the pages.
+.ft-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+
+  button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 0 12px;
+    background: var(--sr-surface);
+    border: var(--sr-border) solid var(--sr-line-strong);
+    border-radius: var(--sr-radius);
+    color: var(--sr-ink);
+    font: inherit;
+    font-size: .95rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+
+    span {
+      font-weight: 400;
+    }
+
+    &:hover {
+      background: var(--sr-surface-alt);
+    }
+
+    &[aria-pressed="true"] {
+      background: var(--sr-secondary-bg);
+      border-color: var(--sr-secondary-bg);
+      color: var(--sr-on-secondary);
+    }
+  }
+
+  &--minor button[aria-pressed="true"] {
+    background: var(--bt-chosen-bg, var(--sr-surface-alt));
+    border-color: var(--sr-patina);
+    color: var(--bt-chosen-ink, var(--sr-ink));
+  }
+}
+
+.ft-browse {
+  &__top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--sr-space-1) var(--sr-space-3);
+    margin-bottom: var(--sr-space-2);
+
+    h1 {
+      margin: 0;
+    }
+  }
+
+  &__groups {
+    display: grid;
+    gap: 6px;
+    margin-bottom: var(--sr-space-2);
+  }
+
+  &__pickers {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--sr-space-2);
+    margin-bottom: var(--sr-space-2);
+  }
+
+  &__panel {
+    padding: var(--sr-space-2) 12px;
+    background: var(--sr-surface);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+  }
+
+  &__foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--sr-space-1) var(--sr-space-3);
+    margin-top: var(--sr-space-2);
+
+    p {
+      margin: 0;
+      color: var(--sr-ink-muted);
+    }
+
+    .sr-pager {
+      margin-top: 0;
+    }
+  }
+
+  .sr-about {
+    margin-top: var(--sr-space-1);
+  }
+}
+
+.ft-listing,
+.ft-names {
+  margin: var(--sr-space-2) 0 0;
+  padding: 0;
+  border-top: 2px solid var(--sr-line-strong);
+  list-style: none;
+}
+
+.ft-listed {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0 var(--sr-space-3);
+  min-height: 44px;
+  padding: 2px var(--sr-space-2);
+  border-bottom: var(--sr-border) solid var(--sr-line);
+  color: var(--sr-ink);
+  text-decoration: none;
+
+  &:hover {
+    background: var(--sr-surface-alt);
+    color: var(--sr-ink);
+  }
+
+  &__name {
+    display: flex;
+    align-items: center;
+    gap: var(--sr-space-2);
+    min-width: 0;
+
+    .sr-row__name {
+      -webkit-line-clamp: 1;
+      color: var(--sr-accent);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .ft-mark {
+      flex: none;
+    }
+  }
+
+  // A phone keeps the name and the mass.
+  &__kind {
+    display: none;
+  }
+
+  &__by {
+    display: none;
+    overflow: hidden;
+    color: var(--sr-ink-muted);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+.ft-names {
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--sr-space-2);
+    min-height: 44px;
+    padding: 0 var(--sr-space-2);
+    border-bottom: var(--sr-border) solid var(--sr-line);
+    font-weight: 600;
+    text-decoration: none;
+
+    span:first-child {
+      text-decoration: underline;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    span:last-child {
+      color: var(--sr-ink-muted);
+      font-weight: 400;
+    }
+  }
+}
+
+@media (max-width: 47.99rem) {
+  // One picker beside the search box, on the same line.
+  .ft-browse__controls:has(> :nth-child(2):last-child) {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+
+    .sr-list__search {
+      grid-column: auto;
+    }
+  }
+}
+
+@media (min-width: 48rem) {
+  .ft-browse .ft-browse__controls {
+    display: flex;
+
+    .sr-list__search {
+      flex: 2 1 0;
+    }
+
+    .sr-list__filter {
+      flex: 1 1 0;
+    }
+  }
+
+  .ft-listed {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 6fr);
+
+    &__kind {
+      display: inline;
+    }
+
+    &__by {
+      display: block;
+    }
+  }
+
+  .ft-names {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--sr-space-4);
+  }
+}

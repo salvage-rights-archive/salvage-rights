@@ -158,6 +158,35 @@ describe("Aero and Gothic contrast", () => {
   });
 });
 
+describe("BattleTech section contrast", () => {
+  const frame = source("frame/frame.scss");
+  const block = (mixin: string): string => frame.slice(frame.indexOf(`${mixin} {`), frame.indexOf("\n}", frame.indexOf(`${mixin} {`)));
+  it.each([
+    ["dark", "@mixin sr-dark", "@mixin bt-dark"],
+    ["light", "@mixin sr-light", "@mixin bt-light"],
+  ])("%s: text holds 4.5:1; the field edge and the focus ring hold 3:1", (_mood, hostMixin, mixin) => {
+    // The shell values first, the section's on top, as the browser applies them.
+    const tokens = new Map([...colors(blockAfter(":root")), ...colors(blockAfter(hostMixin)), ...colors(block("@mixin bt-type")), ...colors(block(mixin))]);
+    for (const m of block(mixin).matchAll(/(--bt-[a-z-]+):\s*(#[0-9a-fA-F]{6})\s*;/g)) tokens.set(m[1] ?? "", m[2] ?? "");
+    const get = (name: string): string => tokens.get(name) ?? "#ff00ff";
+    const text: [string, string][] = [
+      ...PAIRS,
+      ["--sr-ink-muted", "--sr-surface-sunk"],
+      ["--sr-accent", "--sr-surface-sunk"],
+      ["--sr-on-accent", "--sr-accent-bg-hover"],
+      ["--sr-on-secondary", "--sr-secondary-bg"],
+      ["--sr-on-secondary", "--sr-secondary-bg-hover"],
+      ["--sr-field-ink", "--sr-field-bg"],
+      ["--sr-paper-ink", "--sr-surface"],
+      ["--bt-chosen-ink", "--bt-chosen-bg"],
+    ];
+    const rings: [string, string][] = [["--sr-focus", "--sr-bg"], ["--sr-focus", "--sr-surface"], ["--sr-focus", "--sr-surface-alt"]];
+    const fields = ["--sr-surface", "--sr-bg"].flatMap((surface) => (Math.max(contrast(get("--sr-field-bg"), get(surface)), contrast(get("--sr-field-line"), get(surface))) >= 3 ? [] : [`field on ${surface}`]));
+    const under = (pairs: [string, string][], least: number) => pairs.filter(([a, b]) => contrast(get(a), get(b)) < least).map(([a, b]) => `${a} on ${b}: ${ratioOf(get(a), get(b))} (needs ${String(least)})`);
+    expect([...fields, ...under(text, 4.5), ...under(rings, 3)]).toEqual([]);
+  });
+});
+
 describe("shell non-text contrast", () => {
   it.each([
     ["dark", "@mixin sr-dark"],

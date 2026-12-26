@@ -31,7 +31,7 @@ async function scan(page: Page, theme: string, where: string, heading: string) {
 
 test("the tile opens six book cards and each opens its own page with the book's facts and its converter", async ({ page }) => {
   test.setTimeout(150_000);
-  const cards = page.locator("main").getByRole("list").getByRole("listitem");
+  const cards = page.locator("main").getByRole("listitem").filter({ has: page.getByRole("heading", { level: 3 }) });
   for (const [i, book] of BOOKS.entries()) {
     // Each pass starts on the tile page: the cards are looked up there, since the last pass left on a book's page.
     await page.goto(`${BASE}/home`);

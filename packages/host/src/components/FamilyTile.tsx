@@ -116,7 +116,8 @@ export function FamilyTile({
   );
 
   const only = games.length === 1 && soon.length === 0 ? games[0] : undefined;
-  const onlyPath = only ? firstPath(family, only) : null;
+  // A family with a front page of its own lists its games there.
+  const onlyPath = family.front !== undefined ? `/${family.id}/${family.front}` : only ? firstPath(family, only) : null;
   const common = {
     "data-testid": "family-tile",
     "data-size": size,

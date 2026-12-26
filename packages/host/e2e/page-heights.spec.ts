@@ -6,8 +6,15 @@ const LAUNCHER = 1.5;
 const LIST = 2;
 const FAN = "/battletech/fan-tros";
 const PAGES: Readonly<Record<string, number | undefined>> = {
+  "/battletech/home": LAUNCHER,
+  "/battletech/workshop": LAUNCHER,
+  "/battletech/role-playing": LAUNCHER,
+  "/battletech/rules": LAUNCHER,
   [`${FAN}/home`]: LAUNCHER,
-  [`${FAN}/units`]: LIST,
+  [`${FAN}/units`]: LAUNCHER,
+  [`${FAN}/units?by=source`]: LAUNCHER,
+  [`${FAN}/units?by=creator`]: LAUNCHER,
+  [`${FAN}/units?maker=BCG3025`]: LAUNCHER,
   [`${FAN}/gear`]: LIST,
   [`${FAN}/rules`]: LIST,
   [`${FAN}/planets`]: LIST,

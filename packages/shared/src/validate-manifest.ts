@@ -236,6 +236,12 @@ export function validateManifest(manifest: unknown): string[] {
     ? games.flatMap((game) => (isRec(game) && typeof game["id"] === "string" ? [game["id"]] : []))
     : [];
   checkRoutes(manifest["routes"], "routes", out, gameIds);
+  const front = manifest["front"];
+  const routes = manifest["routes"];
+  if (front !== undefined && !(Array.isArray(routes) && routes.some((route) => isRec(route) && route["path"] === front))) {
+    out.push("front must be the path of one of the family's routes");
+  }
+  if (manifest["frame"] !== undefined && typeof manifest["frame"] !== "function") out.push("frame must be a component");
 
   return out;
 }

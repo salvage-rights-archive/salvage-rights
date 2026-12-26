@@ -1,6 +1,7 @@
 import type { FamilyManifest, FamilyRoute } from "@salvage-rights/shared";
 import { BATTLETECH_DISPATCHES } from "./dispatches";
 import { EDITIONS, ERAS } from "./data/editions";
+import BattletechFrame from "./ui/frame/BattletechFrame";
 import { orServed } from "./ui/served";
 import "./ui/shared-styles";
 import { FAMILY_ART, GAME_ART } from "./artwork/games";
@@ -150,6 +151,14 @@ const campaignRoutes: FamilyRoute[] = [
   { path: "alpha-strike/campaign", label: "Alpha Strike campaign", section: "workshop", load: () => import("./ui/campaign/AsCampaignPage") },
 ];
 
+// The section's front page and the pages of its areas (ui/frame/areas.ts).
+const areaRoutes: FamilyRoute[] = [
+  { path: "home", label: "BattleTech", section: "play", load: () => import("./ui/frame/FrontPage") },
+  { path: "workshop", label: "BattleTech: Workshop", section: "workshop", load: () => import("./ui/frame/WorkshopPage") },
+  { path: "role-playing", label: "BattleTech: Role-playing and campaigns", section: "workshop", load: () => import("./ui/frame/RolePlayingPage") },
+  { path: "rules", label: "BattleTech: Rules", section: "archive", load: () => import("./ui/frame/RulesAreaPage") },
+];
+
 const manifest: FamilyManifest = {
   id: "battletech",
   name: "BattleTech",
@@ -173,7 +182,9 @@ const manifest: FamilyManifest = {
   unitTypes: (EDITIONS[0]?.unitTypes ?? []).filter((unit) => unit.ready), // the types the edition can build (data/editions.ts)
   eras: ERAS, // the Master Unit List's twelve (data/editions.ts)
   measures: ["hexes"],
-  routes: gothicPreviewRoutes,
+  routes: [...areaRoutes, ...gothicPreviewRoutes],
+  front: "home",
+  frame: BattletechFrame,
   // Every picture in ./artwork, with where it appears and how it was made; the Images page lists them.
   images: BATTLETECH_IMAGES,
   // The player's Mordel key (ui/storage.ts).

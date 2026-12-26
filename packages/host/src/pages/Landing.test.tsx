@@ -6,7 +6,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { DEFAULT_SETTINGS, openStore, saveSettings } from "@salvage-rights/shared";
 import type { FamilyManifest, Settings } from "@salvage-rights/shared";
 import { SettingsProvider } from "../settings-context";
-import { FIXTURE_ARTWORK, fixtureFamily, fixtureGame } from "../test-fixtures";
+import { FIXTURE_ARTWORK, fixtureFamily, fixtureGame, fixtureRoute } from "../test-fixtures";
 import { Landing } from "./Landing";
 
 async function renderLanding(families: FamilyManifest[], settings: Partial<Settings> = {}) {
@@ -70,6 +70,14 @@ describe("landing page", () => {
     expect(links[0]?.getAttribute("href")).toBe("/alpha/one/play");
     expect(within(tile).queryByText("Alpha Late")).toBeNull();
     expect(screen.getByRole("heading", { name: "Choose your games" })).toBeTruthy();
+  });
+
+  it("makes the whole tile the link to the front page of a family that has one", async () => {
+    const alpha = fixtureFamily("alpha", { games: [fixtureGame("one", "Alpha One"), fixtureGame("two", "Alpha Two")], routes: [{ ...fixtureRoute, path: "home" }], front: "home" });
+    await renderLanding([alpha]);
+    const tile = await screen.findByTestId("family-tile");
+    expect(tile.getAttribute("href")).toBe("/alpha/home");
+    expect(screen.queryByRole("link", { name: /Alpha One/ })).toBeNull();
   });
 
   it("makes the whole tile the link when a family lists one game", async () => {

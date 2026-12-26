@@ -69,7 +69,7 @@ describe("Fan TROs home", () => {
   it("has a tile for each kind of content, each to a page there is, with its count from the data", () => {
     show(FanTroHomePage);
     const tiles = within(screen.getByRole("list", { name: "Fan TROs" })).getAllByRole("link");
-    expect(tiles.map((tile) => tile.querySelector(".sr-launch__name")?.textContent)).toEqual(["Units", "Gear", "Rules", "Scenarios", "Planets", "Fiction", "Fanzines", "Recovered sites", "By creator"]);
+    expect(tiles.map((tile) => tile.querySelector(".sr-launch__name")?.textContent)).toEqual(["Units", "Gear", "Scenarios", "Planets", "Fiction", "Fanzines", "Recovered sites", "By creator"]);
     const routes = manifest.games.find((game) => game.id === "fan-tros")?.routes.map((route) => `/battletech/fan-tros/${route.path}`);
     for (const tile of tiles) expect(routes).toContain(tile.getAttribute("href"));
     expect(tiles[0]?.textContent).toContain(`${UNIT_ROWS.length.toLocaleString("en-US")} chassis`);
@@ -124,6 +124,54 @@ describe("Fan units", () => {
     expect(screen.getByRole("link", { name: /^Hammerhands/ }).getAttribute("href")).toBe(unitHref(wanted?.id ?? ""));
     fireEvent.change(screen.getByRole("searchbox"), { target: { value: "no such thing" } });
     expect(screen.getByRole("status").textContent).toBe("No chassis matches.");
+  });
+
+  it("opens on the BattleMechs, with a button for each group and for each kind in it that has a unit", () => {
+    show(FanUnitsPage);
+    const buttons = (group: string) => within(screen.getByRole("group", { name: group })).getAllByRole("button");
+    const said = (group: string) => buttons(group).map((button) => (button.textContent ?? "").replace(/ [\d,]+$/, ""));
+    const chosen = (group: string) => buttons(group).filter((button) => button.getAttribute("aria-pressed") === "true").map((button) => button.textContent);
+    expect(said("Group")).toEqual(["Ground", "Air", "Wet Navy", "Black Navy", "Special", "Not sorted yet"]);
+    expect(said("Kind")).toEqual(["BattleMechs", "IndustrialMechs", "ProtoMechs", "QuadVees", "Combat Vehicles", "Support Vehicles", "Infantry", "Battle Armor"]);
+    expect(chosen("Browse")).toEqual(["By type"]);
+    const count = UNIT_ROWS.filter((row) => row.kind === "BattleMechs").length.toLocaleString("en-US");
+    expect(chosen("Kind")).toEqual([`BattleMechs ${count}`]);
+    expect(names()).toHaveLength(10);
+    fireEvent.click(screen.getByRole("button", { name: /^Wet Navy/ }));
+    fireEvent.click(screen.getByRole("button", { name: /^Subsurface/ }));
+    expect(names().sort()).toEqual(UNIT_ROWS.filter((row) => row.kind === "Subsurface").map((row) => row.name).sort());
+  });
+
+  it("counts every chassis once over the groups", () => {
+    show(FanUnitsPage);
+    const counts = within(screen.getByRole("group", { name: "Group" })).getAllByRole("button").map((button) => Number(button.querySelector("span")?.textContent.replaceAll(",", "")));
+    expect(counts.reduce((sum, n) => sum + n, 0)).toBe(UNIT_ROWS.length);
+  });
+
+  it("narrows the BattleMechs by weight, and only them", () => {
+    show(FanUnitsPage, "/?kind=BattleMechs&weight=superheavy");
+    const heavy = UNIT_ROWS.filter((row) => row.kind === "BattleMechs" && Number(row.group.mass.replace(/ t$/, "").replaceAll(",", "")) > 100);
+    expect(screen.getByRole("status").textContent).toMatch(new RegExp(`^${String(heavy.length)} chassis\\.`));
+    cleanup();
+    show(FanUnitsPage, "/?kind=Infantry");
+    expect(screen.queryByRole("combobox", { name: "Weight" })).toBeNull();
+  });
+
+  it("goes from a source or a creator to its units, and an old maker link still works", () => {
+    show(FanUnitsPage);
+    fireEvent.click(screen.getByRole("button", { name: "By source" }));
+    const [first] = within(screen.getByRole("list", { name: "All sources" })).getAllByRole("link");
+    const href = first?.getAttribute("href") ?? "";
+    expect(href).toMatch(/\?maker=/);
+    const maker = new URLSearchParams(href.split("?")[1]).get("maker") ?? "";
+    const rows = UNIT_ROWS.filter((row) => row.makers.includes(maker));
+    cleanup();
+    show(FanUnitsPage, href);
+    expect(screen.getByRole("status").textContent).toMatch(new RegExp(`^${rows.length.toLocaleString("en-US")} chassis\\.`));
+    cleanup();
+    show(FanUnitsPage, "/?by=creator");
+    fireEvent.change(screen.getByRole("searchbox", { name: "Search the creators" }), { target: { value: "acefalcon" } });
+    expect(within(screen.getByRole("list", { name: "All creators" })).getAllByRole("link").map((link) => link.getAttribute("href"))).toEqual([`${FAN_UNITS_PAGE}?creator=acefalcon`]);
   });
 
   it("opens an Omni on a configuration, and on its base only when that is asked for", () => {

@@ -35,6 +35,8 @@ import { SOLARIS7_HOME, creatorHref, fanzineHref, gearHref, leadMeta, leadState,
 import { equipmentLine } from "./ArchaeologyEntries";
 import type { ChassisGroup } from "./chassis-groups";
 import { matchesUnit } from "./ChassisList";
+import { kindOfChassis } from "./unit-homes";
+import type { UnitKind } from "./unit-homes";
 import { designerOf, FAN_UNITS, entryName, groupFanUnits } from "./fan-units";
 import type { FanUnit } from "./fan-units";
 import { GEAR_KINDS, PLEIADES_ROWS, amount, slotsText } from "./PleiadesParts";
@@ -56,6 +58,11 @@ export const UNIT_TYPES: readonly string[] = ["'Mech", "Vehicle", "Support vehic
 
 export interface UnitRow extends ListRow {
   readonly group: ChassisGroup<FanUnit>;
+  /** Its kind on the Fan units page (unit-homes.ts). */
+  readonly kind: UnitKind;
+  readonly makers: readonly string[];
+  /** Whoever its pages name as a designer. */
+  readonly designers: readonly string[];
 }
 
 /** Our own versions of a fan's design are found by the original's name and its designer too. */
@@ -70,6 +77,9 @@ export const UNIT_ROWS: readonly UnitRow[] = groupFanUnits(FAN_UNITS)
     return {
       id: group.key,
       group,
+      kind: kindOfChassis(group),
+      makers,
+      designers,
       name: entryName(group),
       meta: [`${group.type}, ${group.mass}`, ...(models > 1 ? [`${String(models)} models`] : []), designers.length === 1 ? `${makers.join(", ")}: ${designers[0] ?? ""}` : makers.join(", ")].join(" · "),
       mark: <StateMark state={familyState(group.models.map((unit) => wiringState(unit.wiring)))} />,

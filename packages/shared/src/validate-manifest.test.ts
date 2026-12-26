@@ -42,6 +42,12 @@ describe("validateManifest", () => {
     expect(validateManifest(fixture())).toEqual([]);
   });
 
+  it("wants the front page among the family's routes, and a component as the frame", () => {
+    expect(mutate((m) => { m.front = "workshop/unit"; m.frame = () => null; })).toEqual([]);
+    expectMessage(mutate((m) => { m.front = "nowhere"; }), "front must be the path of one of the family's routes");
+    expectMessage(mutate((m) => { m.frame = "bar" as unknown as NonNullable<FamilyManifest["frame"]>; }), "frame must be a component");
+  });
+
   it("checks Dig Dispatches: date, kind, title and text, newest first", () => {
     expect(
       mutate((m) => {

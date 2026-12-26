@@ -1,4 +1,4 @@
-import type { ComponentType } from "react";
+import type { ComponentType, ReactNode } from "react";
 import type { ImageCredit } from "./image-credits";
 
 export type Measure = "hexes" | "inches" | "meters" | "kilometers";
@@ -82,6 +82,10 @@ export interface FamilyManifest {
   measures: Measure[];
   /** Family-wide pages, mounted at /<family id>/<path>. Game routes mount at /<family id>/<game id>/<path>. */
   routes: FamilyRoute[];
+  /** The path of the family route that is its front page. The landing page's tile then opens that page, which lists the games itself. */
+  front?: string;
+  /** Goes around every page of the family, and stays while a page loads: its own navigation and look. */
+  frame?: ComponentType<{ children: ReactNode }>;
   credits: Credits;
   /** Every picture the family ships, with where it appears and how it was made; the Images page lists them. */
   images?: ImageCredit[];

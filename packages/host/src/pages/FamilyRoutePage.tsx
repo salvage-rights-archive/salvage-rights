@@ -106,10 +106,11 @@ export function FamilyRoutePage({ families }: { families: FamilyManifest[] }) {
   const { pathname } = useLocation();
   const family = families.find((candidate) => candidate.id === familyId);
   const route = family ? findRoute(family, rest) : undefined;
-  if (!route) return <NotFound />;
-  return (
+  if (!family || !route) return <NotFound />;
+  const page = (
     <PageErrorBoundary key={pathname}>
       <Suspense fallback={<p role="status" className="sr-page">Loading…</p>}>{createElement(pageOf(route))}</Suspense>
     </PageErrorBoundary>
   );
+  return family.frame === undefined ? page : createElement(family.frame, null, page);
 }

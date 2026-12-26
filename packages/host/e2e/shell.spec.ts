@@ -9,10 +9,10 @@ test.describe("dev edition", () => {
     const tiles = page.getByTestId("family-tile");
     await expect(tiles).toHaveCount(2);
     for (const tile of await tiles.all()) await expect(tile).toHaveAttribute("data-size", "grid");
-    // A tile with several games is a box holding one link per game; a tile with one game is itself the link. BattleTech
-    // and the Example Yard both have several ready games now.
+    // A tile with several games is a box holding one link per game; a tile with one game, or with a front page of its own
+    // as BattleTech has, is itself the link. The Example Yard has several ready games.
     const several = page.locator("div[data-testid='family-tile']");
-    await expect(several).toHaveCount(2);
+    await expect(several).toHaveCount(1);
     for (const tile of await several.all()) expect(await tile.getByRole("link").count()).toBeGreaterThan(1);
     await several.first().getByRole("link").first().click();
     await expect(page).toHaveURL(/\/salvage-rights\/[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-/]+$/);
@@ -21,30 +21,38 @@ test.describe("dev edition", () => {
     await expect(page).toHaveTitle(`${(await heading.textContent()) ?? ""} · Salvage Rights`);
   });
 
-  test("the tiles show each game's icon and the coming-soon games, and fit 320 px with 44 px links", async ({ page }) => {
+  test("the BattleTech tile opens the front page, which has the games and the areas, and fits 320 px with 44 px links", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 700 });
     await page.goto(`${DEV}/`);
-    const tile = page.getByTestId("family-tile").first();
-    await expectPage(tile.getByRole("link", { name: "Classic, BattleTech" }).locator("img")).toBeVisible();
-    await expect(tile.getByRole("link", { name: /AeroTech/ })).toHaveCount(1);
-    await expect(tile.getByText("AeroTech (coming soon)")).toHaveCount(0);
-    // A game entry would start with the name; a Dig Dispatch may mention the book in its text.
-    await expect(tile.getByText(/^AeroTech 2/)).toHaveCount(0);
-    await expect(tile.getByText("Nova Combat (coming soon)")).toBeVisible();
-    await expect(tile.getByText("MechWarrior RPG (coming soon)")).toHaveCount(0);
-    await expect(tile.getByRole("link", { name: /MechWarrior RPG/ })).toHaveAttribute("href", /\/battletech\/mechwarrior-rpg\/home$/);
-    await expect(tile.getByText("Campaign play (coming soon)")).toHaveCount(0);
-    await expect(tile.getByRole("link", { name: /Campaign play/ })).toHaveAttribute("href", /\/battletech\/campaign-play\/home$/);
-    await expect(tile.getByText("Succession Wars (coming soon)")).toHaveCount(0);
-    await expect(tile.getByRole("link", { name: /Succession Wars/ })).toBeVisible();
-    await expect(tile.getByRole("link", { name: /Nova Combat/ })).toHaveCount(0);
+    await page.locator("a[data-testid='family-tile']").first().click();
+    await expect(page).toHaveURL(/\/battletech\/home$/);
+    await expect(page.getByRole("heading", { level: 1, name: "BattleTech" })).toBeVisible();
+    const games = page.getByRole("list", { name: "Games" }).getByRole("link");
+    await expect(games).toHaveCount(6);
+    for (const [name, id] of [["Classic BattleTech", "classic"], ["AeroTech", "aerotech"], ["Gothic", "gothic"], ["Succession Wars", "succession-wars"]] as const) {
+      await expect(games.filter({ hasText: name })).toHaveAttribute("href", new RegExp(`/battletech/${id}/home$`));
+    }
+    await expect(page.getByText("Coming next: Nova Combat")).toBeVisible();
+    await expect(page.getByRole("link", { name: /Nova Combat/ })).toHaveCount(0);
+    await expect(page.getByRole("link", { name: "MechWarrior", exact: true })).toHaveAttribute("href", /\/battletech\/mechwarrior-rpg\/home$/);
+    await expect(page.getByRole("link", { name: "Campaigns", exact: true })).toHaveAttribute("href", /\/battletech\/campaign-play\//);
     const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
     expect(widths.scroll).toBe(widths.client);
-    for (const link of await tile.getByRole("link").all()) {
+    for (const link of await page.getByRole("main").getByRole("link").all()) {
       const box = await link.boundingBox();
-      if (box) expect(box.height).toBeGreaterThanOrEqual(44);
+      if (box) expect(box.height, (await link.textContent()) ?? "").toBeGreaterThanOrEqual(44);
     }
-    await expect(tile.getByRole("link", { name: /Gothic/ })).toHaveAttribute("href", /\/battletech\/gothic\/home$/);
+  });
+
+  test("the BattleTech bar leads to each area and marks the one that is open", async ({ page }) => {
+    await page.goto(`${DEV}/battletech/home`);
+    const bar = page.getByRole("navigation", { name: "BattleTech" });
+    for (const [name, path] of [["Workshop", "workshop"], ["Role-playing", "role-playing"], ["Fan TROs", "fan-tros/home"], ["Rules", "rules"], ["Games", "home"]] as const) {
+      await bar.getByRole("link", { name, exact: true }).click();
+      await expect(page).toHaveURL(new RegExp(`/battletech/${path}$`));
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      await expect(bar.locator("[aria-current]")).toHaveText(name);
+    }
   });
 
   test("hiding the families one at a time reaches the single layout, then the all-hidden line, and survives a reload", async ({ page }) => {

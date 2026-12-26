@@ -24,7 +24,7 @@ test("the Fan TROs open tile by tile, and an entry goes back to the list as it w
   await page.getByRole("link", { name: /^Recovered sites/ }).click();
   await page.getByRole("link", { name: /^Sampson Mechanized Industries/ }).click();
   await expect(page.getByRole("heading", { level: 1, name: /^Sampson Mechanized Industries/ })).toBeVisible();
-  await page.getByRole("link", { name: "Recovered sites", exact: true }).first().click();
+  await page.locator(".sr-back").click();
 
   // The sites found but not built yet have the orange mark, and a found site opens on its own page.
   await page.getByLabel("In the app").selectOption({ index: 3 });
@@ -36,16 +36,16 @@ test("the Fan TROs open tile by tile, and an entry goes back to the list as it w
   await rows.getByRole("link", { name: /^ISCS Map Archive/ }).click();
   await expect(page.getByRole("heading", { level: 1, name: "ISCS Map Archive" })).toBeVisible();
   expect((await page.getByRole("link", { name: "Original page" }).boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
-  await page.getByRole("link", { name: "Recovered sites", exact: true }).first().click();
+  await page.locator(".sr-back").click();
   await expect(page.getByLabel("Search by site or maker")).toHaveValue("cartography");
 
   // Solaris7 is one of the recovered sites, with no tile of its own.
   await page.goto(`${FAN}/home`);
   await expect(page.getByRole("link", { name: /^Solaris7/ })).toHaveCount(0);
-  // Nine tiles, five to a row.
-  await expect(page.getByRole("list", { name: "Fan TROs" }).getByRole("listitem")).toHaveCount(9);
+  // Eight tiles, four to a row.
+  await expect(page.getByRole("list", { name: "Fan TROs" }).getByRole("listitem")).toHaveCount(8);
   const tops = await page.getByRole("list", { name: "Fan TROs" }).getByRole("listitem").evaluateAll((items) => items.map((item) => Math.round(item.getBoundingClientRect().top)));
-  expect([...new Set(tops)].map((top) => tops.filter((one) => one === top).length)).toEqual([5, 4]);
+  expect([...new Set(tops)].map((top) => tops.filter((one) => one === top).length)).toEqual([4, 4]);
   await page.getByRole("link", { name: /^Recovered sites/ }).click();
   await page.getByRole("list", { name: "Recovered sites" }).getByRole("link", { name: /^Solaris7/ }).click();
   await expect(page.getByRole("link", { name: "Recovered sites", exact: true }).first()).toBeVisible();
