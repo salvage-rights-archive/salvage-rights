@@ -1,7 +1,7 @@
 name: Deploy to GitHub Pages
 
-# Builds the free edition and publishes it. A push runs the quick check, which tests what the push changed (typecheck,
-# lint and unit tests for the changed files, the edition checks and both builds); a failure stops the deploy. The full unit
+# Builds each game from its own repository, builds the site around them and publishes it. A push runs the quick check, which tests what the push
+# changed (typecheck, lint and unit tests for the changed files, and the build); a failure stops the deploy. The full unit
 # suite and the browser tests run once a day in nightly.yml, and by hand before a major change ships (AGENTS.md, "Tests").
 # A manual run has no push to measure from, so it runs everything the quick check can: the whole unit suite.
 on:
@@ -27,20 +27,21 @@ jobs:
           persist-credentials: false
           # The quick check compares with the commit main was at before this push, which may be several commits back.
           fetch-depth: 0
-          submodules: true # the Dig Digests, which the unit tests read
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      # check:quick builds the free edition into dist/free, which is what is published below. With no usable base (a manual
+      # Each game from the exact commit site.config.json names.
+      - run: npm run games -- pages
+      # check:quick builds the site into dist/site, which is what is published below. With no usable base (a manual
       # run, an all-zero `before`, a sha that is not in the clone) it falls back to the full unit suite.
       - run: npm run check:quick
         env:
           BASE_REF: ${{ github.event.before }}
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
-          path: dist/free
+          path: dist/site
 
   deploy:
     needs: build

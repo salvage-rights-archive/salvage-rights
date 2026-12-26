@@ -1,8 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
-import { CommunityButtons, HOST_A_TABLE_PATH, RIGHTS_PATH, communityLinksFor, hasSharedTable, keepsFanArchive } from "@salvage-rights/shared";
-import type { FamilyManifest } from "@salvage-rights/shared";
-import { LinkedText } from "../components/LinkedText";
+import { CommunityButtons, REPO_URL } from "@salvage-rights/shared";
+import type { PlacedGame } from "@salvage-rights/shared";
 import { resetAppCache, workerVersion } from "../pwa";
 
 const FONTS = [
@@ -20,8 +19,7 @@ const FONTS = [
   },
 ];
 
-const SOURCE_URL = "https://github.com/salvage-rights-archive/salvage-rights";
-/** The same name as NOTICES_FILE in vite/families-plugin.ts, which writes the file. */
+/** The same name as NOTICES_FILE in vite/notices-plugin.ts, which writes the file. */
 const NOTICES_FILE = "third-party-notices.txt";
 
 /** The app's offline copy: which version is saved, and the way out if it ever misbehaves. */
@@ -49,7 +47,7 @@ function AppCache() {
       </p>
       <p>
         If the app looks broken or stuck on an old version, reset it. This removes only the saved copy of the app and
-        reloads the page. Your saved 'Mechs and settings are kept.
+        reloads the page. The games you added, your saved work and your settings are kept.
       </p>
       <p>
         <button
@@ -66,8 +64,7 @@ function AppCache() {
   );
 }
 
-export function About({ families, editionId }: { families: FamilyManifest[]; editionId: string }) {
-  const gplFamilies = families.filter((family) => family.credits.license.startsWith("GPL"));
+export function About({ modules }: { modules: PlacedGame[] }) {
   return (
     <div className="sr-page">
       <h1>About Salvage Rights</h1>
@@ -82,50 +79,25 @@ export function About({ families, editionId }: { families: FamilyManifest[]; edi
           Found a bug, or have an idea? Tell us on GitHub. The buttons open the project&rsquo;s GitHub pages in a new tab,
           and you need a free GitHub account to post there. Nothing here costs anything.
         </p>
-        <CommunityButtons links={communityLinksFor(families)} />
-        {hasSharedTable(families) && (
-          <p>
-            Playing online with a friend? Read how to <Link to={HOST_A_TABLE_PATH}>host your own table</Link>.
-          </p>
-        )}
+        <CommunityButtons />
       </section>
 
-      {keepsFanArchive(families) && (
-        <section aria-labelledby="owners-heading">
-          <h2 id="owners-heading">To the owners of the old bays and sites</h2>
+      {modules.length > 0 && (
+        <section id="credits" aria-labelledby="credits-heading">
+          <h2 id="credits-heading">The games</h2>
           <p>
-            We keep designs from old fan sites so that people can still play them. If one of them was yours and you would like us to
-            remove your username or hide it further, tell us and we will. If you do not want the words you wrote here, we will replace
-            them with our own.
+            Each game is an app of its own, with its own license. Its About page names its owners and sources, and says whom to ask when something
+            in it is yours.
           </p>
-          <p>
-            <Link to={RIGHTS_PATH}>Names, privacy and copyright</Link> says how to ask, and what the GDPR and copyright law do and do not
-            cover.
-          </p>
+          <ul>
+            {modules.map((game) => (
+              <li key={game.id}>
+                <a href={`${game.base}${game.about ?? ""}`}>{game.about === undefined ? game.name : `About ${game.name}`}</a>, license: {game.license}.
+              </li>
+            ))}
+          </ul>
         </section>
       )}
-
-      <section id="credits" aria-labelledby="credits-heading">
-        <h2 id="credits-heading">Credits</h2>
-        {families.map((family) => (
-          <section key={family.id} aria-labelledby={`credits-${family.id}`} className="sr-credits">
-            <h3 id={`credits-${family.id}`}>{family.name}</h3>
-            <p>
-              <LinkedText text={family.credits.owner} />
-            </p>
-            <p>License of this section's code: {family.credits.license}.</p>
-            {family.credits.notes.length > 0 && (
-              <ul>
-                {family.credits.notes.map((note) => (
-                  <li key={note}>
-                    <LinkedText text={note} />
-                  </li>
-                ))}
-              </ul>
-            )}
-          </section>
-        ))}
-      </section>
 
       <section aria-labelledby="images-heading">
         <h2 id="images-heading">Images</h2>
@@ -147,26 +119,17 @@ export function About({ families, editionId }: { families: FamilyManifest[]; edi
       <section aria-labelledby="source-heading">
         <h2 id="source-heading">Source code and licenses</h2>
         <p>
-          The complete source code of this site is public: <a href={SOURCE_URL}>{SOURCE_URL}</a>. Each part carries its
+          The complete source code of this site is public: <a href={REPO_URL}>{REPO_URL}</a>. Each part carries its
           own license there.
         </p>
-        {gplFamilies.length > 0 && (
-          <p>
-            This build includes {gplFamilies.map((family) => family.name).join(", ")}, so the build as a whole is free
-            software under the <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>,
-            version 3 or later. You may use, study, share and change it under that license. It comes with no warranty.
-          </p>
-        )}
         <p>
-          {/* Written by the build (see the families plugin); the dev server has no such file. */}
+          {/* Written by the build (see the notices plugin); the dev server has no such file. */}
           <a href={`${import.meta.env.BASE_URL}${NOTICES_FILE}`}>Third-party notices</a>: the software and fonts made
           by others that this build contains, with their licenses.
         </p>
       </section>
 
       <AppCache />
-
-      <p className="sr-edition">Edition: {editionId}</p>
     </div>
   );
 }

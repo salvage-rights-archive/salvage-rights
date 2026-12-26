@@ -8,6 +8,8 @@ export const SERVICE_WORKER_FILE = "sw.js";
 export const MANIFEST_FILE = "manifest.webmanifest";
 /** Every cache this app makes starts with this, so "reset" can clear ours and nobody else's. */
 export const CACHE_PREFIX = "sr-shell-";
+/** What the wrapper kept while BattleTech was part of it: the card reader's files, several megabytes. BattleTech keeps its own now, so the wrapper clears these. */
+const OLD_CACHE_PREFIX = "sr-ocr-";
 /**
  * The cache prefix of a game that is an app of its own on this site. It does not start with the wrapper's prefix, because a wrapper that updates
  * deletes everything that does. The colons keep "mek" from matching "mek-two": an id has none.
@@ -16,12 +18,9 @@ export const gameCachePrefix = (id: string): string => `sr-app:${id}:`;
 
 /** Files that are never precached: the worker itself, source maps, and the Pages fallback (the worker replaces it). */
 const NOT_PRECACHED = [SERVICE_WORKER_FILE, "404.html", ".nojekyll"];
-/** The card reader's files (several megabytes) are kept only when a player asks, in a cache of their own (vite/ocr-plugin.ts). */
-const OCR_FOLDER = "ocr/";
-const OCR_CACHE_PREFIX = "sr-ocr-";
 
 export interface PwaOptions {
-  /** Name shown under the icon. The free edition is "Salvage Rights"; others add their edition id. */
+  /** Name shown under the icon. */
   name: string;
   shortName: string;
   base: string;
@@ -36,7 +35,7 @@ export interface PwaOptions {
 export function precacheFiles(files: string[], games: readonly string[] = []): string[] {
   return files
     .map((file) => file.replaceAll("\\", "/"))
-    .filter((file) => !file.endsWith(".map") && !NOT_PRECACHED.includes(file) && !file.startsWith(OCR_FOLDER))
+    .filter((file) => !file.endsWith(".map") && !NOT_PRECACHED.includes(file))
     .filter((file) => !games.some((id) => file.startsWith(`${id}/`)))
     .sort();
 }
@@ -83,8 +82,8 @@ export function manifestJson(options: PwaOptions): string {
  * The service worker, written out by hand (no library). The page URLs are absolute paths under the base. Behaviour:
  * install fetches every file fresh into a cache named for the version; the new worker then waits until the page asks
  * it to take over; activation deletes the older caches; same-origin GETs come from the cache; a page navigation is
- * answered with the app shell (the SPA decides what to show), so deep links work offline. Everything else, including
- * every request to mordel.net, is left to the network untouched. So is every address of a game with a folder of its own (`games`, by id): the game's
+ * answered with the app shell (the SPA decides what to show), so deep links work offline. Everything else is left
+ * to the network untouched. So is every address of a game with a folder of its own (`games`, by id): the game's
  * own worker answers it once the game is on the device. A game that uses this worker passes its own `prefix`.
  */
 export function serviceWorkerSource(version: string, base: string, urls: string[], options: { games?: readonly string[]; prefix?: string } = {}): string {
@@ -93,13 +92,11 @@ export function serviceWorkerSource(version: string, base: string, urls: string[
   return `// Salvage Rights service worker, written by the build (vite/pwa-plugin.ts). Do not edit.
 const VERSION = ${JSON.stringify(version)};
 const CACHE = ${JSON.stringify(cacheName)};
-const PREFIX = ${JSON.stringify(prefix)};
+const PREFIXES = ${JSON.stringify(options.prefix === undefined ? [CACHE_PREFIX, OLD_CACHE_PREFIX] : [prefix])};
 const BASE = ${JSON.stringify(base)};
 const SHELL = BASE + "index.html";
 const URLS = ${JSON.stringify(urls)};
 const GAMES = ${JSON.stringify((options.games ?? []).map((id) => `${base}${id}`))};
-const OCR_PREFIX = ${JSON.stringify(OCR_CACHE_PREFIX)};
-const OCR_FOLDER = BASE + ${JSON.stringify(OCR_FOLDER)};
 
 // A page that navigates away cancels its own loads, and the browser then rejects the fetch this handler answers. Firefox reports the
 // rejection as the worker's own error ("A ServiceWorker intercepted the request and encountered an unexpected error", its run of the
@@ -108,27 +105,25 @@ function networkError() {
   return Response.error();
 }
 
-// The card reader's files: from the reader's own cache when the player has kept it, else from the network (never stored here).
-async function fromReaderCache(request) {
-  for (const name of await caches.keys()) {
-    if (!name.startsWith(OCR_PREFIX)) continue;
-    const hit = await (await caches.open(name)).match(request);
-    if (hit) return hit;
-  }
-  return fetch(request);
+// "reload" skips the browser's own HTTP cache, so a half-finished deploy cannot fill the cache with old files.
+async function keepFiles() {
+  const cache = await caches.open(CACHE);
+  await cache.addAll(URLS.map((url) => new Request(url, { cache: "reload" })));
+  // Some hosts redirect index.html to its folder, and a browser refuses a redirected answer when it opens a page. A copy has no such mark.
+  const shell = await cache.match(SHELL);
+  if (shell?.redirected) await cache.put(SHELL, new Response(await shell.blob(), { headers: shell.headers }));
 }
 
 self.addEventListener("install", (event) => {
-  // "reload" skips the browser's own HTTP cache, so a half-finished deploy cannot fill the cache with old files.
   // If any file fails, the install fails and the old worker stays in charge.
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(URLS.map((url) => new Request(url, { cache: "reload" })))));
+  event.waitUntil(keepFiles());
 });
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((names) => Promise.all(names.filter((name) => name.startsWith(PREFIX) && name !== CACHE).map((name) => caches.delete(name))))
+      .then((names) => Promise.all(names.filter((name) => PREFIXES.some((prefix) => name.startsWith(prefix)) && name !== CACHE).map((name) => caches.delete(name))))
       .then(() => self.clients.claim()),
   );
 });
@@ -136,6 +131,11 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("message", (event) => {
   if (event.data === "SKIP_WAITING") void self.skipWaiting();
   if (event.data === "GET_VERSION" && event.ports[0]) event.ports[0].postMessage(VERSION);
+  // An app that is removed and added again while one of its pages is open gets this same worker back, without its files.
+  if (event.data === "KEEP_FILES" && event.ports[0]) {
+    const answer = (kept) => event.ports[0].postMessage(kept);
+    event.waitUntil(keepFiles().then(() => answer(true), () => answer(false)));
+  }
 });
 
 self.addEventListener("fetch", (event) => {
@@ -144,10 +144,6 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin || !url.pathname.startsWith(BASE)) return;
   if (GAMES.some((game) => url.pathname === game || url.pathname.startsWith(game + "/"))) return;
-  if (url.pathname.startsWith(OCR_FOLDER)) {
-    event.respondWith(fromReaderCache(request).catch(networkError));
-    return;
-  }
   event.respondWith(
     caches
       .open(CACHE)
@@ -182,9 +178,9 @@ export function writeServiceWorker(dir: string, base: string, options: { games?:
 }
 
 /**
- * Writes the manifest and the service worker for the edition being built. The manifest is a normal build asset; the
+ * Writes the manifest and the service worker. The manifest is a normal build asset; the
  * worker is written last, after every other file (including the public ones) is in the build folder, so its list and
- * version cover the whole edition. In the dev server only the manifest is served; no worker runs there.
+ * version cover the whole build. In the dev server only the manifest is served; no worker runs there.
  */
 export function pwaPlugin(options: PwaOptions, games: readonly string[] = []): Plugin {
   let outDir = "";

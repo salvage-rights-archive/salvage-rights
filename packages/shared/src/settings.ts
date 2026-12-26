@@ -19,7 +19,7 @@ function strings(value: unknown): string[] {
   return [...new Set(items.filter((item): item is string => typeof item === "string"))];
 }
 
-/** Ids are kept even when no installed family matches them. */
+/** Ids are kept even when no family on the site matches them. */
 export function readSettings(raw: unknown): Settings {
   if (typeof raw !== "object" || raw === null) return { ...DEFAULT_SETTINGS, hiddenFamilies: [], hiddenGames: [] };
   const record = raw as Record<string, unknown>;

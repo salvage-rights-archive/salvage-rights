@@ -1,4 +1,4 @@
-// Landing page: who we are, the three options, and the family tiles.
+// Landing page: who we are, the three options, and the games.
 
 .sr-landing {
   max-width: 84rem;
@@ -92,130 +92,23 @@
   }
 }
 
-// Families with no game to open yet, under the tiles: the same clipped surface as a game tile, with the family's
-// accent line, so the coming game belongs on the page instead of reading as an afterthought.
-.sr-coming-list {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--sr-space-3);
-  margin: var(--sr-space-4) 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.sr-coming {
-  --coming-accent: var(--sr-line-strong);
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  padding: 0;
-  overflow: hidden;
-  border: var(--sr-border) solid var(--sr-line-strong);
-  border-top: 4px solid var(--coming-accent);
-  background: var(--sr-surface);
-  color: var(--sr-ink);
-  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
-
-  &[data-accent="patina"] {
-    --coming-accent: var(--sr-patina);
-  }
-
-  &[data-accent="hazard"] {
-    --coming-accent: var(--sr-hazard);
-  }
-
-  &[data-accent="info"] {
-    --coming-accent: var(--sr-info);
-  }
-
-  // Landscape key art across the top, not a square crest, so the scene stays readable.
-  &__art {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-height: 24rem;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    object-position: center 42%;
-    border-bottom: var(--sr-border) solid var(--sr-line-strong);
-    background: var(--sr-surface-sunk);
-  }
-
-  &__text {
-    min-width: 0;
-    padding: var(--sr-space-4);
-  }
-
-  &__name {
-    margin: 0;
-    font-family: var(--sr-font-stencil);
-    font-size: clamp(1.35rem, 4vw, 1.75rem);
-    line-height: 1.05;
-    text-wrap: balance;
-  }
-
-  &__mark {
-    display: inline-block;
-    margin: var(--sr-space-2) 0;
-    padding: .1rem .45rem;
-    border: var(--sr-border) solid var(--sr-line-strong);
-    border-radius: var(--sr-radius-tag);
-    font-family: var(--sr-font-tag);
-    font-size: .72rem;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-    color: var(--sr-patina);
-  }
-
-  &__blurb {
-    margin: 0;
-    color: var(--sr-ink-muted);
-  }
-
-  &__license {
-    margin: var(--sr-space-2) 0 0;
-    color: var(--sr-patina);
-    font-size: .85rem;
-  }
-
-  @media (max-width: 480px) {
-    &__text {
-      padding: var(--sr-space-3);
-    }
-  }
-}
-
 .sr-tile {
-  --tile-accent: var(--sr-accent-bg);
   position: relative;
   display: flex;
   min-width: 0;
   background: var(--sr-surface);
   color: var(--sr-ink);
   border: var(--sr-border) solid var(--sr-line-strong);
-  border-top: 4px solid var(--tile-accent);
+  border-top: 4px solid var(--sr-accent-bg);
   clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
   text-decoration: none;
-
-  &[data-accent="patina"] {
-    --tile-accent: var(--sr-patina);
-  }
-
-  &[data-accent="hazard"] {
-    --tile-accent: var(--sr-hazard);
-  }
-
-  &[data-accent="info"] {
-    --tile-accent: var(--sr-info);
-  }
 
   &:hover {
     color: var(--sr-ink);
   }
 
   // Focus rings: anything on the page background uses --sr-focus; anything on the dark --sr-header-bg panel
-  // (the single layout's text and game links) keeps --sr-header-focus.
+  // (the single layout's text) keeps --sr-header-focus.
   // The clip would cut an outside outline, so the whole-tile ring is an overlay inside the edge: a --sr-focus
   // line over a solid --sr-bg band, visible whatever the artwork looks like.
   &:focus-visible {
@@ -260,57 +153,7 @@
     color: var(--sr-accent);
   }
 
-  &__games {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
-    gap: var(--sr-space-2);
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  &__game {
-    display: flex;
-    align-items: center;
-    min-height: 44px;
-    padding: var(--sr-space-2) var(--sr-space-3);
-    background: var(--sr-bg);
-    border: var(--sr-border) solid var(--sr-line-strong);
-    font-family: var(--sr-font-tag);
-    overflow-wrap: anywhere;
-    text-decoration: none;
-  }
-
-  // A decorative icon beside a game's name, shown at 40 px from a 128 px picture.
-  &__icon {
-    flex: none;
-    width: 40px;
-    height: 40px;
-    margin-right: var(--sr-space-2);
-    object-fit: cover;
-  }
-
-  // A game that is not ready: the same row as a game link, but not a link, so a dashed border and no fill.
-  &__soon {
-    display: flex;
-    align-items: center;
-    min-height: 44px;
-    padding: var(--sr-space-2) var(--sr-space-3);
-    color: var(--sr-ink);
-    border: var(--sr-border) dashed var(--sr-line-strong);
-    font-family: var(--sr-font-tag);
-    overflow-wrap: anywhere;
-  }
-
-  &__soon-mark {
-    font-size: .85rem;
-  }
-
-  a.sr-tile__game:focus-visible {
-    outline-offset: -5px;
-  }
-
-  // One family fills the row: the text sits on a solid steel panel beside the artwork.
+  // One game fills the row: the text sits on a solid steel panel beside the artwork.
   &[data-size="single"] {
     flex-wrap: wrap;
     background: var(--sr-header-bg);
@@ -333,29 +176,14 @@
       font-size: 1.1rem;
     }
 
-    .sr-tile__open,
-    a.sr-tile__game {
+    .sr-tile__open {
       color: var(--sr-header-link);
     }
 
-    .sr-tile__game {
-      background: transparent;
-      border-color: var(--sr-header-line);
-    }
-
-    .sr-tile__soon {
-      background: transparent;
-      color: var(--sr-header-ink);
-      border-color: var(--sr-header-line);
-    }
-
-    a.sr-tile__game:focus-visible {
-      outline-color: var(--sr-header-focus);
-    }
   }
 
-  // Two families side by side: each leads with its banner, and the name, the blurb and the game entries sit
-  // beneath it. Both families stay art-first instead of reading as text-only cards.
+  // Two games side by side: each leads with its banner, and the name and the blurb sit
+  // beneath it. Both stay art-first instead of reading as text-only cards.
   &[data-size="grid"] {
     flex-direction: column;
 
@@ -381,7 +209,7 @@
   }
 
   &__art {
-    // After the text in the document, so the link's name starts with the family name; first on screen.
+    // After the text in the document, so the link's name starts with the game's name; first on screen.
     order: -1;
     position: relative;
     flex: 2 1 18rem;
@@ -411,7 +239,7 @@
   }
 }
 
-// Dig Dispatches: the family news list, closed until pressed. Colours inherit, so it reads on the steel panel of a
+// Dig Dispatches: a game's news list, closed until pressed. Colours inherit, so it reads on the steel panel of a
 // single tile and on the page background alike.
 .sr-dispatches {
   border: var(--sr-border) solid var(--sr-line-strong);

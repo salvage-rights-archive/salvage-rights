@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { findModules, placeModules, readModuleEntries } from "./modules-plugin";
+import { findModules, placeModules, placedGame, readModuleEntries } from "./modules-plugin";
 import { gameCachePrefix } from "./pwa-plugin";
 
 let root = "";
@@ -15,7 +15,7 @@ afterEach(() => {
 });
 
 const BASE = "/salvage-rights/";
-const options = () => ({ root, base: BASE, taken: ["battletech", "about"] });
+const options = () => ({ root, base: BASE });
 const entry = (id: string, version = "1.0.0") => ({ id, version, from: `builds/${id}` });
 
 function build(id: string, patch: Record<string, unknown> = {}, worker = gameCachePrefix(id)): void {
@@ -56,12 +56,23 @@ describe("placing games", () => {
     expect(list.map(({ id }) => id)).toEqual(["mek", "cav"]);
   });
 
-  it("never writes over a folder the wrapper has", () => {
-    build("assets");
+  it("keeps a copy of a game's picture for the wrapper, under the game's version, and passes on that it was built in", () => {
+    build("mek", { picture: { src: "assets/tile.jpg", alt: "A yard.", credit: "Us" } });
+    const found = () => findModules([{ ...entry("mek"), wasBuiltIn: true }], options());
+    expect(found).toThrow("no assets/tile.jpg");
+    writeFileSync(join(root, "builds/mek/assets/tile.jpg"), "picture");
     const out = join(root, "out");
-    mkdirSync(join(out, "assets"), { recursive: true });
+    placeModules(out, found());
+    expect(found().map(placedGame)).toMatchObject([{ id: "mek", pictureFile: "pictures/mek-1.0.0.jpg", wasBuiltIn: true }]);
+    expect(readFileSync(join(out, "pictures/mek-1.0.0.jpg"), "utf8")).toBe("picture");
+  });
+
+  it("never writes over a folder the wrapper has", () => {
+    build("mek");
+    const out = join(root, "out");
+    mkdirSync(join(out, "mek"), { recursive: true });
     expect(() => {
-      placeModules(out, findModules([entry("assets")], options()));
+      placeModules(out, findModules([entry("mek")], options()));
     }).toThrow("already has");
   });
 
@@ -84,7 +95,7 @@ describe("placing games", () => {
     build("mek");
     build("cav", { storage: { name: "mek", privateKeys: [] } });
     expect(() => findModules([entry("mek"), entry("cav")], options())).toThrow("storage name is taken");
-    build("cav", { storage: { name: "battletech", privateKeys: [] } });
-    expect(() => findModules([entry("cav")], options())).toThrow("storage name is taken");
+    build("cav", { storage: { name: "cav", privateKeys: [], downloads: ["mek"] } });
+    expect(() => findModules([entry("mek"), entry("cav")], options())).toThrow("storage name is taken");
   });
 });

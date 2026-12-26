@@ -23,31 +23,22 @@ grant rights in any third-party material.
 | --- | --- | --- | --- |
 | Host app | `packages/host` | Apache-2.0 | Salvage Rights Archive Team |
 | Shared shell | `packages/shared` | Apache-2.0 | Salvage Rights Archive Team |
-| Example family | `packages/family-example` | Apache-2.0 | Salvage Rights Archive Team |
-| BattleTech family | `packages/family-battletech` | GPL-3.0-or-later | Salvage Rights Archive Team (code). BattleTech intellectual property belongs to its owners; see that package's `NOTICE` |
 | Third-party material | wherever it is recorded | its own license | its own author |
 
-### The BattleTech family: free, non-commercial, and Microsoft's Game Content Usage Rules
+### The games
 
-The BattleTech family is free and non-commercial. It is not sold, it has no paid access or paywalled feature, and
-it carries no advertising. Its `NOTICE` names the owners of BattleTech's intellectual property and says it is
-unofficial and not affiliated with, endorsed by or licensed by them, Microsoft among them.
+Each game is a separate app, built in its own repository under its own license. The site places its finished build in a folder beside the wrapper. The
+two share no code and are not linked together: the wrapper reads a description file and opens the game's address. The license in that file is shown on
+the Modules page.
 
-As project policy the team follows the conditions of Microsoft's Game Content Usage Rules
-(<https://www.xbox.com/en-US/developers/rules>): no selling, no paid access, no advertising, and no use of
-Microsoft's logos or names to suggest endorsement. The family does **not** claim to be made under those Rules,
-because it uses no Microsoft game assets (no game files, art, audio or logos), so it carries none of the notice the
-Rules ask for.
+| Game | Repository | License |
+| --- | --- | --- |
+| BattleTech | `salvage-rights-archive/salvage-rights-battletech` | GPL-3.0-or-later; its `LICENSING.md` and `NOTICE` have the terms on BattleTech's intellectual property |
 
 ## 3. Builds and license compatibility
 
-A build must not mix licenses in a way that removes a component's protections.
-
-- The public `free` edition carries the GPL BattleTech family.
-- The `dev` edition adds the example family, for development only; it is not published.
-
-If a new component is added, put its license in its own `package.json` and `LICENSE`, and add it to the
-edition allow-lists only if that edition can carry it.
+A build must not mix licenses in a way that removes a component's protections. Everything built into the wrapper must be compatible with Apache-2.0
+(`packages/host/vite/notices-plugin.ts` stops the build otherwise). Code under the GPL belongs in a game's own repository.
 
 ## 4. Third-party material
 
@@ -77,10 +68,9 @@ A new component needs:
 - its own `LICENSE` file and `package.json` `license` field;
 - an entry in this table;
 - an entry in the root README table;
-- an edition allow-list entry only where the license is compatible;
 - third-party notices in `THIRD_PARTY.md`, if it carries any.
 
 ## 6. What the wrapper license does not do
 
-- It does not override GPL obligations in the BattleTech family.
+- It does not cover the games, or override the terms of any game's own license.
 - It does not grant rights to any CC-licensed or other third-party work.

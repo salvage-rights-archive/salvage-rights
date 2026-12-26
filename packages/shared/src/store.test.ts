@@ -1,6 +1,6 @@
 import "fake-indexeddb/auto";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { openStore, storedNamespaces } from "./store";
+import { deleteStore, openStore, storedNamespaces } from "./store";
 
 let counter = 0;
 const ns = () => `test-${String(++counter)}`;
@@ -133,5 +133,29 @@ describe("storedNamespaces", () => {
   it("is empty when the browser cannot list its databases", async () => {
     vi.spyOn(indexedDB, "databases").mockRejectedValue(new Error("not here"));
     expect(await storedNamespaces()).toEqual([]);
+  });
+});
+
+describe("deleteStore", () => {
+  it("deletes one database, even while a page of ours has it open, and leaves the others", async () => {
+    const [mine, other] = [ns(), ns()];
+    await (await openStore(mine)).set("a", 1);
+    await (await openStore(other)).set("a", 1);
+    expect(await deleteStore(mine)).toBe(true);
+    const left = await storedNamespaces();
+    expect(left).not.toContain(mine);
+    expect(left).toContain(other);
+  });
+
+  it("gives up when another connection does not close", async () => {
+    const name = ns();
+    const held = await new Promise<IDBDatabase>((done) => {
+      const request = indexedDB.open(`salvage-rights:${name}`, 1);
+      request.onsuccess = () => {
+        done(request.result);
+      };
+    });
+    expect(await deleteStore(name, { timeoutMs: 20 })).toBe(false);
+    held.close();
   });
 });

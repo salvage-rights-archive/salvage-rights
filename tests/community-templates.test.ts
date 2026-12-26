@@ -31,10 +31,9 @@ describe("the issue forms", () => {
     for (const id of ["game", "build", "steps", "expected", "actual", "browser"]) expect(bug).toContain(`id: ${id}`);
   });
 
-  it("send questions and community hosting to the same Discussions pages as the app", () => {
+  it("send questions to the same Discussions page as the app", () => {
     const config = read("config.yml");
     expect(config).toContain(communityLink("comment").href);
-    expect(config).toContain(communityLink("host").href);
     expect(config).toContain("blank_issues_enabled: false");
     expect(config).toContain(REPO_URL);
   });

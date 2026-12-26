@@ -2,9 +2,8 @@ import { useSyncExternalStore } from "react";
 
 /** Same value as CACHE_PREFIX in vite/pwa-plugin.ts, which names the caches. */
 const CACHE_PREFIX = "sr-shell-";
-/** The card reader's own cache (vite/ocr-plugin.ts); a reset clears it too. */
-const OCR_CACHE_PREFIX = "sr-ocr-";
-const ANNOUNCED_KEY = "sr-offline-ready-announced";
+/** Set once this app has been kept on the device and has said so. */
+export const OFFLINE_READY_KEY = "sr-offline-ready-announced";
 const CHECK_EVERY_MS = 60 * 60 * 1000;
 
 export interface PwaState {
@@ -17,7 +16,7 @@ export interface PwaState {
   canPrompt: boolean;
   /** The page runs as an installed app (or has just been installed). */
   installed: boolean;
-  /** The update was asked for while the editor had unsaved changes, so it did not go ahead. */
+  /** The update was asked for while a page had unsaved changes, so it did not go ahead. */
   updateBlocked: boolean;
 }
 
@@ -43,7 +42,7 @@ export function isIos(agent = navigator.userAgent, platform = navigator.platform
 }
 
 /**
- * True when leaving the page now would lose work. It asks the same question the browser asks on reload: the editor
+ * True when leaving the page now would lose work. It asks the same question the browser asks on reload: a page
  * answers "beforeunload" with a prevented event while it holds changes that are not saved, so this reuses that
  * logic rather than keeping a second record of it.
  */
@@ -109,8 +108,8 @@ export function watchRegistration(
 /** The "Offline ready" message is shown once, ever: later visits do not repeat it. */
 function announceOfflineReady() {
   try {
-    if (localStorage.getItem(ANNOUNCED_KEY) === "1") return;
-    localStorage.setItem(ANNOUNCED_KEY, "1");
+    if (localStorage.getItem(OFFLINE_READY_KEY) === "1") return;
+    localStorage.setItem(OFFLINE_READY_KEY, "1");
   } catch {
     // Without storage the message may repeat after a restart; better than never saying it.
   }
@@ -170,7 +169,7 @@ export interface ResetDeps {
 }
 
 /**
- * Unregisters this app's worker, deletes its caches and reloads. The games beside it on the site keep theirs. The saved 'Mechs, the settings and the kept copies of the Dig Digests are in IndexedDB and
+ * Unregisters this app's worker, deletes its caches and reloads. The games beside it on the site keep theirs. The saved work and the settings are in IndexedDB and
  * are not touched, and neither are caches that belong to anything else.
  */
 export async function resetAppCache(
@@ -186,9 +185,9 @@ export async function resetAppCache(
   try {
     const scope = ownScope();
     await Promise.all((await deps.registrations()).filter((registration) => registration.scope === scope).map((registration) => registration.unregister()));
-    await Promise.all((await deps.cacheNames()).filter((name) => name.startsWith(CACHE_PREFIX) || name.startsWith(OCR_CACHE_PREFIX)).map(deps.deleteCache));
+    await Promise.all((await deps.cacheNames()).filter((name) => name.startsWith(CACHE_PREFIX)).map(deps.deleteCache));
     try {
-      localStorage.removeItem(ANNOUNCED_KEY);
+      localStorage.removeItem(OFFLINE_READY_KEY);
     } catch {
       // Nothing to clear.
     }

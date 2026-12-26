@@ -12,9 +12,5 @@
   "exclude": [
     "dist"
   ],
-  "references": [
-    { "path": "../packages/shared" },
-    { "path": "../packages/family-battletech" },
-    { "path": "../packages/family-example" }
-  ]
+  "references": [{ "path": "../packages/shared" }]
 }

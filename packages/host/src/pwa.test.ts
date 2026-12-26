@@ -64,13 +64,13 @@ describe("resetAppCache", () => {
     const reload = vi.fn();
     await resetAppCache({
       registrations: () => Promise.resolve([{ scope, unregister }, { scope: `${scope}test-game/`, unregister: gameUnregister }]),
-      cacheNames: () => Promise.resolve(["sr-shell-abc", "someone-elses", "sr-app:test-game:abc", "sr-ocr-abc", "sr-shell-old"]),
+      cacheNames: () => Promise.resolve(["sr-shell-abc", "someone-elses", "sr-app:test-game:abc", "sr-shell-old"]),
       deleteCache,
       reload,
     });
     expect(unregister).toHaveBeenCalledOnce();
     expect(gameUnregister).not.toHaveBeenCalled();
-    expect(deleteCache.mock.calls.map(([name]) => name)).toEqual(["sr-shell-abc", "sr-ocr-abc", "sr-shell-old"]);
+    expect(deleteCache.mock.calls.map(([name]) => name)).toEqual(["sr-shell-abc", "sr-shell-old"]);
     expect(reload).toHaveBeenCalledOnce();
   });
 });

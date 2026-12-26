@@ -1,4 +1,3 @@
-import { fileURLToPath } from "node:url";
 import { configDefaults, defineConfig } from "vitest/config";
 import { MOCKS_A_MODULE, testFilesMatching } from "./scripts/lib/test-files.mjs";
 
@@ -7,7 +6,7 @@ import { MOCKS_A_MODULE, testFilesMatching } from "./scripts/lib/test-files.mjs"
 //   logic     every `*.test.ts`: rules, data, maps, stores, plugins. No React render. One worker runs many files and keeps
 //             its modules between them (`isolate: false`), so the large data tables are imported once, not once per file.
 //             That is the whole difference: 456 files took 72 s with a fresh worker for each and 7 s without
-//             (docs/test-diet-plan.md, E3). A file in this project must leave nothing behind: put back what it patches on
+//             A file in this project must leave nothing behind: put back what it patches on
 //             `globalThis` (`indexedDB`, `fetch`, `localStorage`), and keep module-level state out of the code it tests.
 //   isolated  the `*.test.ts` files that call `vi.mock` or `vi.doMock`, found by reading them (scripts/lib/test-files.mjs).
 //             A worker that keeps its modules has the real module cached from an earlier file, so the mock is not applied
@@ -21,23 +20,18 @@ import { MOCKS_A_MODULE, testFilesMatching } from "./scripts/lib/test-files.mjs"
 const mocking = testFilesMatching(MOCKS_A_MODULE).filter((file) => file.endsWith(".test.ts"));
 
 export default defineConfig({
-  // The table server imports its rules as a built file. Tests read the source it is built from, so they are never stale.
-  resolve: {
-    alias: [{ find: /^\.\/table-rules\.js$/, replacement: fileURLToPath(new URL("./packages/family-battletech/src/table/server-rules.ts", import.meta.url)) }],
-  },
   test: {
     environment: "happy-dom",
     setupFiles: ["tests/setup.ts"],
     // UI tests drive whole pages; 5 s is too tight when the machine is busy (see tests/setup.ts).
     testTimeout: 20000,
-    exclude: [...configDefaults.exclude, "tests/live/**"], // the live check runs only by hand: npm run mordel:smoke
     projects: [
       {
         extends: true,
         test: {
           name: "logic",
           include: ["packages/*/{src,vite}/**/*.test.ts", "tests/**/*.test.ts"],
-          exclude: [...configDefaults.exclude, "tests/live/**", ...mocking],
+          exclude: [...configDefaults.exclude, ...mocking],
           isolate: false,
         },
       },

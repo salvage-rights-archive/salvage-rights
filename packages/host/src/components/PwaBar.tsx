@@ -19,7 +19,7 @@ export function PwaBar() {
   const messages = [
     !pwa.online && (
       <p key="offline" className="sr-pwa-bar__item">
-        You are offline. Your saved 'Mechs and the tools work as usual. Importing from Mordel needs a connection.
+        You are offline. The games you added work as usual.
       </p>
     ),
     pwa.offlineReady && (

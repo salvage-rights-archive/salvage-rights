@@ -1,4 +1,17 @@
 {
   "basePath": "/salvage-rights/",
-  "modules": []
+  "modules": [
+    {
+      "id": "battletech",
+      "version": "1.0.0",
+      "from": "games/battletech",
+      "wasBuiltIn": true,
+      "source": {
+        "repository": "salvage-rights-archive/salvage-rights-battletech",
+        "commit": "9c1b8f8ad11d4f3581dfe76abce29f90153fddb8",
+        "build": "build:free",
+        "output": "dist/free/battletech"
+      }
+    }
+  ]
 }

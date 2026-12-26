@@ -10,9 +10,9 @@ export function InstallApp() {
   const ios = isIos();
   return (
     <fieldset className="sr-settings__group">
-      <legend>Keep it on this device</legend>
+      <legend>Install Salvage Rights</legend>
       {installed ? (
-        <p>This is the installed app. It works without a connection.</p>
+        <p>This is the installed app. It opens without a connection, and so do the games you added.</p>
       ) : (
         <>
           {canPrompt && (
@@ -39,9 +39,9 @@ export function InstallApp() {
         </>
       )}
       <p className="sr-settings__hint">
-        Your 'Mechs are saved in this browser, on this device only. A browser can clear a site's saved data if the site
+        What you make is saved in this browser, on this device only. A browser can clear a site's saved data if the site
         goes unused for a while: Safari on iPhone and iPad may do so after about a week unless the site is added to the
-        Home Screen. Export the 'Mechs you want to keep, from each game's Home page, so you always have a copy.
+        Home Screen. Make a backup now and then, below, so you always have a copy.
       </p>
     </fieldset>
   );

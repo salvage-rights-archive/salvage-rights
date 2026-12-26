@@ -6,7 +6,7 @@
 //   3. the unit tests that import a changed file (`vitest related`), plus the tests that read the repository's files
 //      from disk, which no import graph can see; the whole suite instead when a dependency, a TypeScript or build
 //      setting or the test setup changed, when the change is large, or when there is no base to measure from;
-//   4. check:editions and the two edition builds (dist/free is what the Pages deploy publishes).
+//   4. the build with the games of site.config.json (dist/site is what the Pages deploy publishes). `npm run games -- pages` gets them first.
 //
 // The base is BASE_REF (a sha or ref; CI passes the push's `before`), else the merge-base of HEAD and origin/main. A base
 // that is missing, all zeros or not in the clone means a full run. Usage: node scripts/check-quick.mjs [--full]
@@ -97,9 +97,8 @@ if (fullReason) {
   );
 }
 
-// --- editions and builds ----------------------------------------------------------------------------------------------
-run("check:editions", npm("run", "check:editions"));
-run("build free (the Pages artifact)", npm("run", "build:free"));
+// --- build ------------------------------------------------------------------------------------------------------------
+run("build (the Pages artifact)", npm("run", "build"));
 
 const failed = results.filter(([, ok]) => !ok).map(([label]) => label);
 console.log(`\ncheck:quick: ${failed.length === 0 ? "PASSED" : `FAILED (${failed.join(", ")})`}`);

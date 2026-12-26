@@ -1,12 +1,9 @@
-import type { Artwork } from "./family";
-
 /**
- * One picture and how it was made. A family lists its pictures once, as an array of these on its manifest. The Images
- * page (About, then Images) shows that list, and each picture's alt text and artwork record are made from its entry,
- * so a new picture needs one entry and nothing else.
+ * One picture and how it was made. The Images page (About, then Images) shows the list, and each picture's alt text is made
+ * from its entry, so a new picture needs one entry and nothing else.
  */
 export interface ImageCredit {
-  /** Lower case letters, digits and hyphens; unique in the family's list. */
+  /** Lower case letters, digits and hyphens; unique in the list. */
   id: string;
   /** A short name for the list, such as "Classic BattleTech picture". */
   title: string;
@@ -42,16 +39,4 @@ export const GENERATED_ALT_NOTE = "(AI-generated)";
 export function imageAlt(image: Pick<ImageCredit, "alt" | "tool">): string {
   if (image.alt === "" || image.tool === undefined) return image.alt;
   return `${image.alt} ${GENERATED_ALT_NOTE}`;
-}
-
-/** The artwork record a manifest wants, made from a picture's entry. The picture must have a `src`. */
-export function artworkOf(image: ImageCredit): Artwork {
-  if (image.src === undefined) throw new Error(`Image "${image.id}" has no src, so it cannot be used as artwork`);
-  return {
-    src: image.src,
-    alt: imageAlt(image),
-    credit: image.tool === undefined ? image.madeBy : `${image.madeBy} (${image.tool})`,
-    permission:
-      image.tool === undefined ? `Made by ${image.madeBy}` : `Generated with ${image.tool}; made by ${image.madeBy}`,
-  };
 }

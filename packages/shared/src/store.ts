@@ -114,6 +114,27 @@ export async function storedNamespaces(): Promise<string[]> {
   }
 }
 
+/** Deletes the namespace's database. False when the browser would not, for instance while another page holds it open. */
+export function deleteStore(namespace: string, options: { timeoutMs?: number } = {}): Promise<boolean> {
+  return new Promise((resolve) => {
+    // Pages of ours close their connection when asked. One that does not answer leaves the request waiting, so do not wait for ever.
+    const timer = setTimeout(() => {
+      resolve(false);
+    }, options.timeoutMs ?? OPEN_TIMEOUT_MS);
+    const end = (worked: boolean) => () => {
+      clearTimeout(timer);
+      resolve(worked);
+    };
+    try {
+      const request = indexedDB.deleteDatabase(`${DATABASE_PREFIX}${namespace}`);
+      request.onsuccess = end(true);
+      request.onerror = end(false);
+    } catch {
+      end(false)();
+    }
+  });
+}
+
 /** Opens the namespace's database, or falls back to memory if IndexedDB cannot be opened. */
 export async function openStore(
   namespace: string,

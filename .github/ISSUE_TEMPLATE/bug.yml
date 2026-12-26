@@ -27,9 +27,9 @@ body:
   - type: input
     id: build
     attributes:
-      label: Edition or build
-      description: The edition is at the bottom of the About page. Also say whether you use the GitHub Pages site, the FreeBuff site or your own copy.
-      placeholder: "Edition: free, on GitHub Pages"
+      label: Version
+      description: The Modules page gives each game's version. Also say whether you use the GitHub Pages site, the FreeBuff site or your own copy.
+      placeholder: "BattleTech 1.0.0, on GitHub Pages"
     validations:
       required: true
   - type: textarea

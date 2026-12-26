@@ -38,7 +38,13 @@ describe("validateModule", () => {
     [{ pages: [{ path: "home", label: "Home", section: "nowhere" }] }, "pages"],
     [{ storage: { name: "test-game" } }, "storage"],
     [{ storage: { name: "host", privateKeys: [] } }, "storage"],
-    [{ storage: { name: "digests", privateKeys: [] } }, "storage"],
+    [{ storage: { name: "test-game", privateKeys: [], downloads: ["host"] } }, "downloads"],
+    [{ storage: { name: "test-game", privateKeys: [], downloads: ["test-game"] } }, "downloads"],
+    [{ storage: { name: "test-game", privateKeys: [], localKeys: ["sr"] } }, "localKeys"],
+    [{ about: "/about" }, "about"],
+    [{ oldPages: [{ from: "", to: "about" }] }, "oldPages"],
+    [{ oldPages: [{ from: "about/rights", to: "../about" }] }, "oldPages"],
+    [{ dispatches: [{ date: "2026-12-25", kind: "gossip", title: "A", text: "B" }] }, "dispatches"],
   ])("refuses %j", (patch, word) => {
     const problems = validateModule({ ...good, ...patch });
     expect(problems.length).toBeGreaterThan(0);

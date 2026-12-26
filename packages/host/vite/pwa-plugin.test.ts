@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { CACHE_PREFIX, cacheVersion, gameCachePrefix, manifestJson, precacheFiles, serviceWorkerSource } from "./pwa-plugin";
 
 describe("precacheFiles", () => {
@@ -41,7 +41,7 @@ describe("serviceWorkerSource", () => {
     expect(() => new Function(source)).not.toThrow();
     expect(source).toContain('"sr-shell-abc123"');
     expect(source).toContain('"/salvage-rights/assets/x.js"');
-    // mordel.net is another origin and is never answered by the worker.
+    // Another origin is never answered by the worker.
     expect(source).toContain("url.origin !== self.location.origin");
   });
 });
@@ -74,6 +74,52 @@ describe("two apps on one site", () => {
     };
     for (const path of ["/salvage-rights/mek", "/salvage-rights/mek/", "/salvage-rights/mek/a/deep/link?x=1"]) expect(answers(path), path).toBe(false);
     for (const path of ["/salvage-rights/", "/salvage-rights/battletech/home", "/salvage-rights/mek-two/"]) expect(answers(path), path).toBe(true);
+  });
+});
+
+describe("the worker's copy of the front page", () => {
+  it("is a plain answer, also from a host that redirects index.html", async () => {
+    const redirected = Object.defineProperty(new Response("shell"), "redirected", { value: true });
+    const put = vi.fn<(url: string, answer: Response) => Promise<void>>(() => Promise.resolve());
+    let work: Promise<unknown> = Promise.resolve();
+    const worker = {
+      addEventListener: (type: string, listener: (event: { waitUntil: (promise: Promise<unknown>) => void }) => void) => {
+        if (type === "install") listener({ waitUntil: (promise) => (work = promise) });
+      },
+    };
+    const cache = { addAll: () => Promise.resolve(), match: () => Promise.resolve(redirected), put };
+    new Function("self", "caches", serviceWorkerSource("new", "/", []))(worker, { open: () => Promise.resolve(cache) });
+    await work;
+    const [url, answer] = put.mock.calls[0] ?? [];
+    expect(url).toBe("/index.html");
+    expect([answer?.redirected, await answer?.text()]).toEqual([false, "shell"]);
+  });
+});
+
+describe("the worker's clean-up", () => {
+  /** What is left of these caches once a worker written with these options has taken over. */
+  async function left(options: { prefix?: string }, names: string[]) {
+    const kept = new Set(names);
+    let work: Promise<unknown> = Promise.resolve();
+    const worker = {
+      addEventListener: (type: string, listener: (event: { waitUntil: (promise: Promise<unknown>) => void }) => void) => {
+        if (type === "activate") listener({ waitUntil: (promise) => (work = promise) });
+      },
+      clients: { claim: () => undefined },
+    };
+    const caches = { keys: () => Promise.resolve([...kept]), delete: (name: string) => Promise.resolve(kept.delete(name)) };
+    new Function("self", "caches", serviceWorkerSource("new", "/", [], options))(worker, caches);
+    await work;
+    return [...kept];
+  }
+  const names = ["sr-shell-new", "sr-shell-old", "sr-ocr-1", "sr-app:mek:new", "sr-app:mek:old", "someone-elses"];
+
+  it("clears the wrapper's old copies and nothing of a game's", async () => {
+    expect(await left({}, names)).toEqual(["sr-shell-new", "sr-app:mek:new", "sr-app:mek:old", "someone-elses"]);
+  });
+
+  it("clears only its own when a game uses it", async () => {
+    expect(await left({ prefix: gameCachePrefix("mek") }, names)).toEqual(["sr-shell-new", "sr-shell-old", "sr-ocr-1", "sr-app:mek:new", "someone-elses"]);
   });
 });
 

@@ -2,13 +2,13 @@
 //
 //   node scripts/e2e-run.mjs --changed            the specs mapped to the files changed since the base, plus shell as a
 //                                                 smoke test (the map is E2E_MAP in scripts/lib/change-rules.mjs)
-//   node scripts/e2e-run.mjs --app free           every spec of the BattleTech app
+//   node scripts/e2e-run.mjs --all                every spec
 // Options: --list (print the specs, run nothing), --no-build, --project chromium (default), --workers N (default 4
 // outside CI), --retries N.
-// It builds the dev and free editions first, as `npm run test:e2e` does, because the config serves both.
+// It builds the test site first, as `npm run test:e2e` does.
 // The browser run is not part of the per-change check; use it for a major change (scripts/major-change.mjs), and let
-// .github/workflows/nightly.yml run `--app` once a day.
-import { allSpecs, E2E_DIR, specsForApp, specsForChanges } from "./lib/change-rules.mjs";
+// .github/workflows/nightly.yml run `--all` once a day.
+import { allSpecs, E2E_DIR, specsForChanges } from "./lib/change-rules.mjs";
 import { changedFiles, resolveBase, short } from "./lib/changes.mjs";
 import { node, npm, step } from "./lib/run.mjs";
 
@@ -21,9 +21,9 @@ const option = (name, fallback) => {
 const specs = allSpecs();
 let chosen;
 let why;
-if (args.includes("--app")) {
-  chosen = specsForApp(option("--app"), specs);
-  why = `app ${option("--app")}`;
+if (args.includes("--all")) {
+  chosen = specs;
+  why = "all of them";
 } else if (args.includes("--changed")) {
   const base = resolveBase();
   if (base.sha) {
@@ -34,7 +34,7 @@ if (args.includes("--app")) {
     why = `every spec, since there is no base (${base.why})`;
   }
 } else {
-  console.error("usage: node scripts/e2e-run.mjs (--changed | --app free) [--list] [--no-build] [--project chromium] [--workers N] [--retries N]");
+  console.error("usage: node scripts/e2e-run.mjs (--changed | --all) [--list] [--no-build] [--project chromium] [--workers N] [--retries N]");
   process.exit(2);
 }
 
@@ -45,7 +45,7 @@ if (chosen.length === 0) process.exit(0);
 
 let ok = true;
 if (!args.includes("--no-build")) {
-  ok = step("build dev", npm("run", "build:dev")) && step("build free", npm("run", "build:free"));
+  ok = step("build the test site", npm("run", "build:test"));
 }
 if (ok) {
   const playwright = ["node_modules/@playwright/test/cli.js", "test", "-c", "packages/host/playwright.config.ts", `--project=${option("--project", "chromium")}`];

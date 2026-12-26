@@ -1,9 +1,8 @@
 .superpowers/
 node_modules/
 dist/
-# Built from the rules modules by scripts/build-table-rules.mjs.
-deploy/sites/table-rules.js
-.wrangler/
+# The games' finished builds (npm run games).
+games/
 test-results/
 playwright-report/
 

@@ -11,6 +11,7 @@ export function Header() {
         <NavLink to="/" end>
           Games
         </NavLink>
+        <NavLink to="/modules">Modules</NavLink>
         <NavLink to="/about">About</NavLink>
         <NavLink to="/settings">Settings</NavLink>
       </nav>

@@ -18,10 +18,10 @@ function dayOf(date: string): string {
 }
 
 /**
- * Dig Dispatches: a family's latest news on its tile, closed until pressed. Each line says what was patched and why,
- * what was found and where, or what was added. The list is written by hand in the family's manifest, newest first.
+ * Dig Dispatches: a game's latest news on its tile, closed until pressed. Each line says what was patched and why,
+ * what was found and where, or what was added. The list comes with the game, newest first.
  */
-export function DigDispatches({ familyName, dispatches }: { familyName: string; dispatches: Dispatch[] | undefined }) {
+export function DigDispatches({ gameName, dispatches }: { gameName: string; dispatches: Dispatch[] | undefined }) {
   const [all, setAll] = useState(false);
   if (dispatches === undefined || dispatches.length === 0) return null;
   const shown = all ? dispatches : dispatches.slice(0, DISPATCHES_SHOWN);
@@ -30,7 +30,7 @@ export function DigDispatches({ familyName, dispatches }: { familyName: string; 
   const latest = dayOf(shown[0]?.date ?? "");
   return (
     <details className="sr-dispatches" data-testid="dig-dispatches">
-      <summary aria-label={`Dig Dispatches latest ${latest}, ${familyName}`}>
+      <summary aria-label={`Dig Dispatches latest ${latest}, ${gameName}`}>
         Dig Dispatches <span className="sr-dispatches__latest">latest {latest}</span>
       </summary>
       <ol className="sr-dispatches__list">

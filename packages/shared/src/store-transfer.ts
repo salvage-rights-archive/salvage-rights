@@ -8,7 +8,7 @@ export interface ExportFile {
   entries: Record<string, unknown>;
 }
 
-/** `omit` names keys that never leave the device (a family's `privateKeys`). */
+/** `omit` names keys that never leave the device (a game's `privateKeys`). */
 export async function exportStore(store: Store, omit: readonly string[] = []): Promise<ExportFile> {
   const entries: Record<string, unknown> = {};
   for (const key of await store.keys()) {

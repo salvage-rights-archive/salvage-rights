@@ -1,0 +1,89 @@
+// The games to add (the Modules page, and the front page of a visitor who has added none): a card for each, its picture beside what it is.
+
+.sr-games {
+  display: grid;
+  gap: var(--sr-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sr-game {
+  display: flex;
+  flex-wrap: wrap;
+  min-width: 0;
+  background: var(--sr-surface);
+  border: var(--sr-border) solid var(--sr-line-strong);
+  border-top: 4px solid var(--sr-accent-bg);
+  overflow-wrap: anywhere;
+
+  &__art {
+    flex: 1 1 18rem;
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    max-height: 22rem;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: var(--sr-surface-sunk);
+  }
+
+  &__text {
+    flex: 2 1 20rem;
+    min-width: 0;
+    padding: var(--sr-space-3) var(--sr-space-4);
+  }
+
+  &__name {
+    margin: 0;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+  }
+
+  &__facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sr-space-2) var(--sr-space-4);
+    margin: 0;
+
+    dt {
+      color: var(--sr-ink-muted);
+      font-family: var(--sr-font-tag);
+      font-size: .85rem;
+    }
+
+    dd {
+      margin: 0;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sr-space-2);
+  }
+
+  &__problem {
+    margin-bottom: 0;
+    color: var(--sr-danger);
+  }
+
+  .sr-button:disabled {
+    cursor: default;
+    opacity: .7;
+  }
+
+  @media (max-width: 480px) {
+    &__text {
+      padding: var(--sr-space-3);
+    }
+  }
+}
+
+// The question before a game is removed.
+.sr-confirm {
+  padding: var(--sr-space-2) var(--sr-space-3) var(--sr-space-3);
+  background: var(--sr-bg);
+  border: var(--sr-border) solid var(--sr-line-strong);
+  border-left: 6px solid var(--sr-hazard);
+  border-radius: var(--sr-radius);
+}

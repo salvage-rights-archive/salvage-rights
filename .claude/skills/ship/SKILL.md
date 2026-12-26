@@ -1,6 +1,6 @@
 ---
 name: ship
-description: Use when work in salvage-rights is ready to commit, push or deploy, or when asked whether something is live. Covers the checks, the privacy scan, digests first, both git hosts and the deploy check.
+description: Use when work in salvage-rights is ready to commit, push or deploy, or when asked whether something is live. Covers the checks, the privacy scan, new versions of the games, both git hosts and the deploy check.
 ---
 
 # Ship a change
@@ -15,7 +15,7 @@ The owner wants finished work shipped as it becomes ready, without asking for ea
    nothing. Read the exit code itself: a pipe into `tail` hides it. Do not edit the worktree while it runs.
 4. Stage files by name. Read `git diff --cached` for names, e-mail addresses, tokens, home-folder paths, source files (PDF, zip)
    and text of live sites. Any hit stops the ship.
-5. Digests first, when they changed: commit and push `salvage-rights-dig-digests` to both hosts, then `git add digests` here.
+5. When a game has a new version, change its version and commit in `site.config.json` and run `npm run games -- pages` before the check.
 6. Commit as the team, with no trailer. Check `git log -1 --format='%an <%ae>%n%B'`.
 7. `git fetch`. If `main` moved, rebase your own commits onto it and check again.
 8. `git push origin HEAD:main`, then `git push gitlab HEAD:public-main`. Never force a push.

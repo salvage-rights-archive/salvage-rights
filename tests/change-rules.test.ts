@@ -4,17 +4,15 @@ import { pathToFileURL } from "node:url";
 import { describe, expect, it } from "vitest";
 
 // The rules that decide how much a change tests (scripts/lib/change-rules.mjs). They are plain data, so this keeps them
-// honest: every spec the map names exists, every spec belongs to exactly one app, and the major-change rule says what
+// honest: every spec the map names exists, and the major-change rule says what
 // AGENTS.md says it does.
 const rules = (await import(pathToFileURL(resolve(process.cwd(), "scripts/lib/change-rules.mjs")).href)) as {
-  APPS: string[];
   E2E_MAP: { re: RegExp; specs: string[] | null }[];
   FULL_UNIT_TRIGGERS: RegExp[];
   allSpecs: (root?: string) => string[];
   glob: (pattern: string) => RegExp;
   majorAreas: (files: string[]) => { area: string; files: string[] }[];
   matchesAny: (file: string, patterns: RegExp[]) => boolean;
-  specsForApp: (app: string, specs: string[]) => string[];
   specsForChanges: (files: string[], specs: string[]) => string[];
 };
 
@@ -30,22 +28,16 @@ describe("the e2e map", () => {
   it("finds every spec file in packages/host/e2e", () => {
     const onDisk = readdirSync(resolve(process.cwd(), "packages/host/e2e")).filter((name) => name.endsWith(".spec.ts"));
     expect(SPECS).toHaveLength(onDisk.length);
-    expect(SPECS.length).toBeGreaterThan(30);
-  });
-
-  it("gives every spec to the free app", () => {
-    const free = rules.specsForApp("free", SPECS);
-    expect(free).toEqual(SPECS);
-    expect(() => rules.specsForApp("nope", SPECS)).toThrow(/unknown app/);
+    expect(SPECS).toContain("modules");
   });
 
   it("maps a changed file to its specs and always adds the shell smoke test", () => {
     expect(rules.specsForChanges(["docs/readme.txt"], SPECS)).toEqual(["shell"]);
-    expect(rules.specsForChanges(["packages/family-battletech/src/ui/gothic/GothicEditor.tsx"], SPECS)).toEqual(["gothic", "shell"]);
+    expect(rules.specsForChanges(["site.config.json"], SPECS)).toEqual(["accessibility", "game-apps", "modules", "pwa", "shell"]);
   });
 
   it("runs a changed spec itself, even though it sits under packages/host", () => {
-    expect(rules.specsForChanges(["packages/host/e2e/infantry.spec.ts"], SPECS)).toEqual(["infantry", "shell"]);
+    expect(rules.specsForChanges(["packages/host/e2e/pwa.spec.ts"], SPECS)).toEqual(["pwa", "shell"]);
   });
 
   it("reads a pattern as a whole-path glob where * is any run of characters", () => {
@@ -75,7 +67,7 @@ describe("the major-change rule", () => {
       "tests/setup-user-event.ts",
       "scripts/test-lock.sh",
       ".github/workflows/pages.yml",
-      "editions/edition.free.json",
+      "site.config.json",
       "packages/host/vite/csp-plugin.ts",
       "packages/host/e2e/fixtures.ts",
     ]) {
@@ -84,26 +76,25 @@ describe("the major-change rule", () => {
   });
 
   it("is major for packages/shared and for the host's core", () => {
-    expect(areas(["packages/shared/src/table.ts"])).toEqual(["packages/shared"]);
+    expect(areas(["packages/shared/src/store.ts"])).toEqual(["packages/shared"]);
     for (const file of [
       "packages/host/src/routes.tsx",
       "packages/host/src/main.tsx",
       "packages/host/src/App.tsx",
-      "packages/host/src/pages/FamilyRoutePage.tsx",
+      "packages/host/src/components/Header.tsx",
       "packages/host/index.html",
     ]) {
       expect(areas([file]), file).toEqual(["host core (shell, router, app entry)"]);
     }
   });
 
-  it("is minor for a family, a host page, a test, a spec and documentation", () => {
+  it("is minor for a host page, a test, a spec and documentation", () => {
     for (const file of [
-      "packages/family-battletech/src/ui/EditorPage.tsx",
       "packages/host/src/pages/Landing.tsx",
       "packages/host/src/routes.test.tsx",
-      "packages/shared/src/table.test.ts",
+      "packages/shared/src/store.test.ts",
       "packages/host/e2e/shell.spec.ts",
-      "docs/test-diet-plan.md",
+      "docs/game-apps.md",
       "AGENTS.md",
       "README.md",
     ]) {
@@ -112,16 +103,16 @@ describe("the major-change rule", () => {
   });
 
   it("lists every area a mixed change touches", () => {
-    expect(areas(["package.json", "packages/shared/src/table.ts", "packages/host/src/pages/About.tsx"])).toEqual(["dependencies", "packages/shared"]);
+    expect(areas(["package.json", "packages/shared/src/store.ts", "packages/host/src/pages/About.tsx"])).toEqual(["dependencies", "packages/shared"]);
   });
 });
 
 describe("the full-unit-suite triggers", () => {
   it("name the files that change how every test runs, and not an ordinary test or source file", () => {
-    for (const file of ["package.json", "package-lock.json", "packages/host/tsconfig.json", "vitest.config.mts", "vitest.live.config.mts", "packages/host/vite.config.mts", "tests/setup.ts", "tests/setup-user-event.ts"]) {
+    for (const file of ["package.json", "package-lock.json", "packages/host/tsconfig.json", "vitest.config.mts", "packages/host/vite.config.mts", "tests/setup.ts", "tests/setup-user-event.ts"]) {
       expect(rules.matchesAny(file, rules.FULL_UNIT_TRIGGERS), file).toBe(true);
     }
-    for (const file of ["packages/shared/src/table.ts", "packages/family-battletech/src/ui/EditorPage.test.tsx", "docs/x.md", "eslint.config.mjs"]) {
+    for (const file of ["packages/shared/src/store.ts", "packages/host/src/pages/Settings.test.tsx", "docs/x.md", "eslint.config.mjs"]) {
       expect(rules.matchesAny(file, rules.FULL_UNIT_TRIGGERS), file).toBe(false);
     }
   });

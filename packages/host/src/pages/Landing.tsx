@@ -1,9 +1,8 @@
 import { Link } from "react-router";
-import type { FamilyManifest } from "@salvage-rights/shared";
-import { comingFamilies, listedGames, shownFamilies, tileLayout } from "@salvage-rights/shared";
-import { ComingFamilyTile } from "../components/FamilyTile";
-import { TileGrid } from "../components/TileGrid";
-import { useSettings } from "../settings-context";
+import type { PlacedGame } from "@salvage-rights/shared";
+import { GameCard } from "../components/GameCard";
+import { GameTile } from "../components/GameTile";
+import { useGames } from "../games";
 
 const OPTIONS = [
   { name: "Workshop", text: "Build units under each game's own construction rules, with every step shown and cited." },
@@ -17,25 +16,43 @@ const OPTIONS = [
   },
 ];
 
-export function Landing({ families }: { families: FamilyManifest[] }) {
-  const { settings, loaded } = useSettings();
-  const layout = tileLayout(families, settings);
-  const shown = shownFamilies(families, settings);
-  const coming = comingFamilies(families, settings);
-  const only = shown.length === 1 ? shown[0] : undefined;
-  // The landing page serves editions that may mix an open game with a proprietary one. Say what is actually here.
-  const proprietary = families.some((family) => family.credits.license.startsWith("UNLICENSED"));
-  const open = families.some((family) => !family.credits.license.startsWith("UNLICENSED"));
-  const licenseNote =
-    proprietary && open
-      ? "Open and proprietary games, each keeping its own license."
-      : proprietary
-        ? "Proprietary, all rights reserved."
-        : "Free and open source.";
-  let gamesHeading = "Games";
-  if (layout === "grid") gamesHeading = "Choose your games";
-  if (layout === "single") gamesHeading = only && listedGames(only, settings).length === 1 ? "Your game" : "Your games";
+/** The games: a tile for each one on this device. Until one is added, every game is offered here. */
+function Games({ modules }: { modules: PlacedGame[] }) {
+  const state = useGames();
+  if (modules.length === 0) return <p>The first game is on its way. There is nothing to open yet.</p>;
+  // Where the browser cannot keep games, all of them open from the site.
+  const shown = modules.filter((game) => ["added", "unavailable"].includes(state(game).copy));
+  const known = modules.every((game) => state(game).copy !== "unknown");
+  if (shown.length === 0) {
+    if (!known) return null;
+    return (
+      <>
+        <p>Add the games you play. They stay on this device and open without a connection. You can also try one first.</p>
+        <ul className="sr-games">
+          {modules.map((game) => (
+            <GameCard key={game.id} game={game} modules={modules} front />
+          ))}
+        </ul>
+      </>
+    );
+  }
+  return (
+    <>
+      <div className="sr-tiles">
+        {shown.map((game) => (
+          <GameTile key={game.id} game={game} size={shown.length === 1 ? "single" : "grid"} />
+        ))}
+      </div>
+      <p>
+        <Link className="sr-action" to="/modules">
+          {shown.length < modules.length ? "Add more games" : "Manage your games"}
+        </Link>
+      </p>
+    </>
+  );
+}
 
+export function Landing({ modules }: { modules: PlacedGame[] }) {
   return (
     <div className="sr-landing">
       <section className="sr-landing__who">
@@ -46,7 +63,7 @@ export function Landing({ families }: { families: FamilyManifest[] }) {
           give you the tools to build with them and play them, on whatever you have in your hand.
         </p>
         <p className="sr-landing__note">
-          {licenseNote} Your data stays on your device. These tools are built with AI assistance.
+          Free, and each game keeps its own license. Your data stays on your device. These tools are built with AI assistance.
         </p>
       </section>
 
@@ -62,32 +79,10 @@ export function Landing({ families }: { families: FamilyManifest[] }) {
         </div>
       </section>
 
-      {loaded && (
-        <section className="sr-landing__section" aria-labelledby="games-heading">
-          <h2 id="games-heading">{gamesHeading}</h2>
-          {layout === "none-ready" && <p>The first game is on its way. There is nothing to open yet.</p>}
-          {layout === "all-hidden" && (
-            <>
-              <p>You have hidden every game.</p>
-              <p>
-                <Link className="sr-action" to="/settings">
-                  Choose games in Settings
-                </Link>
-              </p>
-            </>
-          )}
-          {(layout === "single" || layout === "grid") && (
-            <TileGrid families={shown} settings={settings} layout={layout} />
-          )}
-          {coming.length > 0 && (
-            <ul className="sr-coming-list">
-              {coming.map((family) => (
-                <ComingFamilyTile key={family.id} family={family} />
-              ))}
-            </ul>
-          )}
-        </section>
-      )}
+      <section className="sr-landing__section" aria-labelledby="games-heading">
+        <h2 id="games-heading">Games</h2>
+        <Games modules={modules} />
+      </section>
     </div>
   );
 }

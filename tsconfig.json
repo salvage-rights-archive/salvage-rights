@@ -8,12 +8,6 @@
       "path": "packages/host"
     },
     {
-      "path": "packages/family-battletech"
-    },
-    {
-      "path": "packages/family-example"
-    },
-    {
       "path": "tests"
     }
   ]

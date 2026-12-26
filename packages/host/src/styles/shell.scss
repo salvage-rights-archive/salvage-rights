@@ -98,13 +98,14 @@ h1:focus {
   &__nav {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--sr-space-2);
+    gap: clamp(0px, 1vw, var(--sr-space-2));
 
     a {
       display: inline-flex;
       align-items: center;
       min-height: 44px;
-      padding: 0 var(--sr-space-3);
+      // Four links fit one row on a phone.
+      padding: 0 clamp(6px, 2.4vw, var(--sr-space-3));
       color: var(--sr-header-link);
       text-decoration: none;
       border-radius: var(--sr-radius);
@@ -153,7 +154,7 @@ h1:focus {
   }
 }
 
-// A link drawn as a button, for the chrome and for parts shared by every game (the families have their own bt-button). The same two
+// A link drawn as a button, for the chrome. The same two
 // faces as everywhere else: rust for the main action, verdigris for the rest, both with the theme's text colour on them.
 .sr-button {
   display: inline-flex;
@@ -245,133 +246,6 @@ h1:focus {
     gap: 0 var(--sr-space-4);
     margin-top: var(--sr-space-2);
   }
-}
-
-// The Table server box (shared/community): one address field and three buttons, on the table pages, in Settings and on the
-// Host your own table page. The field is paper, as every field is; the buttons wrap, so each stays full size at 320 px.
-.sr-server {
-  min-width: 0;
-  margin: var(--sr-space-3) 0;
-  padding: var(--sr-space-2) var(--sr-space-3) var(--sr-space-3);
-  background: var(--sr-surface);
-  border: var(--sr-border) solid var(--sr-line);
-  border-radius: var(--sr-radius);
-
-  legend {
-    padding: 0 var(--sr-space-2);
-    font-family: var(--sr-font-stencil);
-    font-size: 1.2rem;
-  }
-
-  &__label {
-    display: block;
-    margin-bottom: var(--sr-space-1);
-  }
-
-  &__input {
-    display: block;
-    width: 100%;
-    max-width: 32rem;
-    min-width: 0;
-    min-height: 44px;
-    padding: 0 var(--sr-space-2);
-    background: var(--sr-field-bg);
-    color: var(--sr-field-ink);
-    border: var(--sr-border) solid var(--sr-field-line);
-    border-radius: var(--sr-radius);
-    font: inherit;
-
-    &:focus {
-      background: var(--sr-field-bg-focus);
-    }
-
-    &[aria-invalid="true"] {
-      border-color: var(--sr-danger);
-      border-width: 2px;
-    }
-  }
-
-  &__hint {
-    color: var(--sr-ink-muted);
-    overflow-wrap: anywhere;
-  }
-
-  &__actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--sr-space-2);
-  }
-
-  &__status,
-  &__problem {
-    margin: var(--sr-space-2) 0 0;
-    overflow-wrap: anywhere;
-  }
-
-  &__problem {
-    color: var(--sr-danger);
-  }
-
-  &__status:empty,
-  &__problem:empty {
-    margin: 0;
-  }
-}
-
-// "Host your own table": commands to copy, in a box that scrolls rather than widening the page on a narrow screen.
-.sr-code {
-  max-width: 100%;
-  margin: var(--sr-space-2) 0;
-  padding: var(--sr-space-2) var(--sr-space-3);
-  overflow-x: auto;
-  background: var(--sr-surface-sunk);
-  color: var(--sr-ink);
-  border: var(--sr-border) solid var(--sr-line);
-  border-radius: var(--sr-radius);
-  font-family: var(--sr-font-mono);
-  font-size: .9rem;
-}
-
-.sr-host {
-  .sr-table-scroll {
-    overflow-x: auto;
-  }
-
-  .sr-table {
-    width: 100%;
-    border-collapse: collapse;
-
-    th,
-    td {
-      padding: var(--sr-space-2);
-      border: var(--sr-border) solid var(--sr-line);
-      text-align: left;
-      vertical-align: top;
-    }
-  }
-
-  code {
-    overflow-wrap: anywhere;
-  }
-
-  &__hint {
-    display: block;
-    color: var(--sr-ink-muted);
-  }
-
-  li:not(.sr-community__item) {
-    margin-bottom: var(--sr-space-2);
-  }
-}
-
-.sr-credits {
-  margin-bottom: var(--sr-space-3);
-  padding: var(--sr-space-2) var(--sr-space-3);
-  background: var(--sr-surface);
-  border: var(--sr-border) solid var(--sr-line);
-  border-radius: var(--sr-radius);
-  // Credit notes carry web addresses, which must wrap on a narrow screen.
-  overflow-wrap: anywhere;
 }
 
 // The Images page: one card for each picture, its thumbnail beside a list of where it appears, what made it and its prompt.
@@ -496,17 +370,6 @@ h1:focus {
     }
   }
 
-  &__family {
-    margin: 0 0 var(--sr-space-2);
-    padding: 0 var(--sr-space-2);
-    border: var(--sr-border) solid var(--sr-line);
-    border-radius: var(--sr-radius);
-
-    legend {
-      font-size: 1rem;
-    }
-  }
-
   &__choice {
     display: flex;
     align-items: center;
@@ -520,10 +383,6 @@ h1:focus {
       height: 1.5rem;
       margin: 0;
       accent-color: var(--sr-accent);
-    }
-
-    &--game {
-      padding-left: var(--sr-space-5);
     }
   }
 

@@ -20,11 +20,10 @@ export const FULL_UNIT_TRIGGERS = [
   /^tests\/setup[^/]*\.ts$/,
   /^scripts\/vitest\.mjs$/,
   /^\.nvmrc$/,
-  /^digests$/, // the Dig Digests submodule: the tests read it from disk
 ];
 
 /** Files that make eslint run over the whole repository instead of the changed files. */
-export const FULL_LINT_TRIGGERS = [/(^|\/)package(-lock)?\.json$/, /^eslint\.config\.[cm]?js$/, /^eslint-rules\//, /(^|\/)tsconfig[^/]*\.json$/];
+export const FULL_LINT_TRIGGERS = [/(^|\/)package(-lock)?\.json$/, /^eslint\.config\.[cm]?js$/, /(^|\/)tsconfig[^/]*\.json$/];
 
 export const matchesAny = (file, patterns) => patterns.some((pattern) => pattern.test(norm(file)));
 
@@ -43,14 +42,12 @@ export const MAJOR_AREAS = [
       /(^|\/)tsconfig[^/]*\.json$/,
       /(^|\/)(vite|vitest|playwright)(\.[a-z]+)*\.config\.[cm]?[jt]s$/,
       /^eslint\.config\.[cm]?js$/,
-      /^eslint-rules\//,
       /^tests\/setup[^/]*\.ts$/,
       /^scripts\//,
       /^\.github\/workflows\//,
-      /^editions\//,
       /^site\.config\.json$/,
       /^packages\/host\/vite\//,
-      /^packages\/host\/e2e\/(fixtures\.ts|urls\.ts|serve-pages\.mjs)$/,
+      /^packages\/host\/e2e\/(fixtures\.ts|urls\.ts|serve-pages\.mjs|test-games\.ts|test-site\.ts)$/,
     ],
   },
   {
@@ -62,8 +59,7 @@ export const MAJOR_AREAS = [
     patterns: [
       /^packages\/host\/index\.html$/,
       /^packages\/host\/public\/404\.html$/,
-      /^packages\/host\/src\/[^/]+\.(ts|tsx)$/, // main, App, routes, startup, settings, pwa: the files directly in src
-      /^packages\/host\/src\/pages\/FamilyRoutePage\.tsx$/,
+      /^packages\/host\/src\/[^/]+\.(ts|tsx)$/, // main, App, routes, settings, games, pwa: the files directly in src
       /^packages\/host\/src\/components\/(Header|Footer|AppErrorBoundary)\.tsx$/,
     ],
   },
@@ -83,11 +79,9 @@ export function majorAreas(files) {
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
-// 3. Browser specs. Every spec in packages/host/e2e belongs to one app: the BattleTech family on the free
-//    edition. Cross-cutting specs (shell, accessibility, pwa, ocr) belong to the free app.
+// 3. Browser specs, in packages/host/e2e.
 // ---------------------------------------------------------------------------------------------------------------------
 export const E2E_DIR = "packages/host/e2e";
-export const APPS = ["free"];
 
 /** The spec names (file name without .spec.ts) found in the e2e folder. */
 export function allSpecs(root = process.cwd()) {
@@ -97,49 +91,16 @@ export function allSpecs(root = process.cwd()) {
     .sort();
 }
 
-export function specsForApp(app, specs) {
-  if (!APPS.includes(app)) throw new Error(`unknown app "${app}" (one of: ${APPS.join(", ")})`);
-  return [...specs];
-}
-
 /** A shell-style pattern (`*` is any run of characters, `|` separates alternatives) as an anchored expression. */
 export function glob(pattern) {
   const parts = pattern.split("|").map((part) => part.replace(/[.+?^${}()[\]\\]/g, "\\$&").replaceAll("*", ".*"));
   return new RegExp(`^(?:${parts.join("|")})$`);
 }
 
-// Changed path -> the specs that exercise it. First match wins for a file. Same table as .superpowers/quick-check.sh
-// (keep them in step), with two changes: a changed spec maps to itself first (under packages/host/e2e it used to
-// fall into the host rule), and later specs are added: lam modes, pilot SPAs, level three, OCR.
+// Changed path -> the specs that exercise it. First match wins for a file; a changed spec maps to itself first.
 export const E2E_MAP = [
   ["*/e2e/*.spec.ts", null], // the spec itself, named by the path
-  ["packages/host/vite/ocr-plugin*|*/scan/*|*/ocr*|*/Ocr*", "ocr"],
-  ["packages/shared/src/pages/*|*/ui/fan-tro/*", "archaeology-tro digests page-heights"],
-  ["packages/host/*|packages/shared/*", "accessibility pwa game-apps page-heights"],
-  ["*/lam*|*/Lam*", "classic-lam-modes"],
-  ["*co-spas*|*PilotSpas*", "classic-pilot-spas"],
-  ["*level-three*|*LevelThree*", "master-rules-level-three"],
-  ["*/ui/maps/*|*/maps/*|*/table/*|deploy/sites/*", "classic alpha-strike-table mechwarrior-rpg map-board-shared map-board-options"],
-  ["*/ui/aces/*|*/aces/*", "aces aces-game aces-sortie aces-campaigns aces-after"],
-  [
-    "*/alpha-strike/*|*/ui/as/*|*AsHome*",
-    "alpha-strike alpha-strike-aero alpha-strike-formations alpha-strike-packs alpha-strike-print alpha-strike-spas alpha-strike-specials",
-  ],
-  ["*/aero/*|*Aero*|*battlespace*|*BattleSpace*", "aerotech aero-ready-made battlespace battlespace-large-320 legacy-fighters"],
-  ["*/gothic/*", "gothic"],
-  ["*/rpg/*|*Rpg*|*mechwarrior*", "mechwarrior-rpg"],
-  ["*/succession/*", "classic"],
-  ["*/building*|*Building*|*structure*", "building-legacy building-multihex mobile-structure gun-emplacement"],
-  ["*/infantry*|*Infantry*", "infantry master-rules-infantry"],
-  ["*/battlearmor*|*BattleArmor*", "classic-battlearmor"],
-  ["*/vehicle*|*Vehicle*|*support*", "vehicle support-vehicle"],
-  ["*/protomech*|*Proto*", "protomech"],
-  ["packages/family-battletech/src/ui/HomePage*|*/ui/classic*|*classicTypes*", "classic classic-wiring apocryphal"],
-  [
-    "packages/family-battletech/src/data/*|packages/family-battletech/src/rules/*|packages/family-battletech/src/editions/*",
-    "classic classic-master-rules master-rules-1998 fourth-edition second-edition-ready-made battledroids apocryphal old-sheets",
-  ],
-  ["packages/family-battletech/*", "classic"],
+  ["packages/host/*|packages/shared/*|site.config.json", "accessibility pwa modules game-apps"],
 ].map(([pattern, specs]) => ({ re: glob(pattern), specs: specs === null ? null : specs.split(" ") }));
 
 /** The specs to run for a set of changed files: the mapped ones plus `shell` as a smoke test. Unknown names are dropped. */

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { artworkOf, GENERATED_ALT_NOTE, imageAlt } from "./image-credits";
+import { GENERATED_ALT_NOTE, imageAlt } from "./image-credits";
 import type { ImageCredit } from "./image-credits";
 
 const generated: ImageCredit = {
@@ -23,20 +23,5 @@ describe("imageAlt", () => {
   it("leaves a decorative picture empty and a picture made by hand as written", () => {
     expect(imageAlt({ alt: "", tool: "A Tool" })).toBe("");
     expect(imageAlt({ alt: "A drawing." })).toBe("A drawing.");
-  });
-});
-
-describe("artworkOf", () => {
-  it("makes the manifest's artwork record from a picture's entry", () => {
-    expect(artworkOf(generated)).toEqual({
-      src: "/pic.jpg",
-      alt: "A walking war machine in a canyon. (AI-generated)",
-      credit: "Salvage Rights team (A Tool)",
-      permission: "Generated with A Tool; made by Salvage Rights team",
-    });
-  });
-
-  it("refuses a picture that is not part of the app", () => {
-    expect(() => artworkOf({ ...generated, src: undefined })).toThrow(/no src/);
   });
 });

@@ -1,10 +1,10 @@
 import { useState } from "react";
 import type { ChangeEvent } from "react";
 import { Link } from "react-router";
-import { STORED_PATH, TableServerBox, hasSharedTable, keepsFanArchive, openableFamilies } from "@salvage-rights/shared";
-import type { FamilyManifest, ModuleDescription, Settings, Theme } from "@salvage-rights/shared";
+import type { ModuleDescription, Settings, Theme } from "@salvage-rights/shared";
 import { BackupEverything } from "../components/BackupEverything";
 import { InstallApp } from "../components/InstallApp";
+import { saveFile } from "../save-file";
 import { useSettings } from "../settings-context";
 
 const THEMES: { value: Theme; label: string }[] = [
@@ -15,19 +15,10 @@ const THEMES: { value: Theme; label: string }[] = [
 
 const MAX_IMPORT_BYTES = 1024 * 1024;
 
-function without(ids: string[], id: string): string[] {
-  return ids.filter((item) => item !== id);
-}
-
-function toggled(ids: string[], id: string, hidden: boolean): string[] {
-  return hidden ? [...without(ids, id), id] : without(ids, id);
-}
-
-export function SettingsPage({ families, modules }: { families: FamilyManifest[]; modules?: ModuleDescription[] }) {
+export function SettingsPage({ modules }: { modules: ModuleDescription[] }) {
   const { settings, update, persistent, saveFailed, loaded, exportSettings, importSettings } = useSettings();
   const [problems, setProblems] = useState<string[]>([]);
   const [imported, setImported] = useState(false);
-  const openable = openableFamilies(families);
 
   const change = (patch: Partial<Settings>) => {
     update({ ...settings, ...patch });
@@ -38,16 +29,7 @@ export function SettingsPage({ families, modules }: { families: FamilyManifest[]
     setImported(false);
     try {
       const file = await exportSettings();
-      const url = URL.createObjectURL(new Blob([JSON.stringify(file, null, 2)], { type: "application/json" }));
-      const link = document.createElement("a");
-      link.href = url;
-      link.download = "salvage-rights-settings.json";
-      document.body.append(link);
-      link.click();
-      link.remove();
-      setTimeout(() => {
-        URL.revokeObjectURL(url);
-      }, 1000);
+      saveFile("salvage-rights-settings.json", JSON.stringify(file, null, 2));
     } catch {
       setProblems(["We could not make the export file."]);
     }
@@ -91,7 +73,6 @@ export function SettingsPage({ families, modules }: { families: FamilyManifest[]
       </div>
       {loaded && (
         <>
-
           <fieldset className="sr-settings__group">
             <legend>Theme</legend>
             {THEMES.map((theme) => (
@@ -109,76 +90,16 @@ export function SettingsPage({ families, modules }: { families: FamilyManifest[]
             ))}
           </fieldset>
 
-          {openable.length === 0 ? (
-            <p>There are no games to choose from yet.</p>
-          ) : (
-            <fieldset className="sr-settings__group">
-              <legend>Show these games</legend>
-              {openable.map((family) => {
-                const familyHidden = settings.hiddenFamilies.includes(family.id);
-                const readyGames = family.games.filter((game) => game.ready);
-                return (
-                  <fieldset key={family.id} className="sr-settings__family">
-                    <legend>{family.name}</legend>
-                    <label className="sr-settings__choice">
-                      <input
-                        type="checkbox"
-                        checked={!familyHidden}
-                        onChange={(event) => {
-                          change({ hiddenFamilies: toggled(settings.hiddenFamilies, family.id, !event.target.checked) });
-                        }}
-                      />
-                      {`Show ${family.name}`}
-                    </label>
-                    {readyGames.length > 1 && familyHidden && (
-                      <p id={`hint-${family.id}`} className="sr-settings__hint">
-                        {`Show ${family.name} to choose its games.`}
-                      </p>
-                    )}
-                    {readyGames.length > 1 &&
-                      readyGames.map((game) => {
-                        const id = `${family.id}/${game.id}`;
-                        return (
-                          <label key={id} className="sr-settings__choice sr-settings__choice--game">
-                            <input
-                              type="checkbox"
-                              disabled={familyHidden}
-                              aria-describedby={familyHidden ? `hint-${family.id}` : undefined}
-                              checked={!familyHidden && !settings.hiddenGames.includes(id)}
-                              onChange={(event) => {
-                                change({ hiddenGames: toggled(settings.hiddenGames, id, !event.target.checked) });
-                              }}
-                            />
-                            {game.shortName}
-                          </label>
-                        );
-                      })}
-                  </fieldset>
-                );
-              })}
-              <p className="sr-settings__hint">
-                Hiding a game hides its tile and its menus. Nothing you built is deleted.
-              </p>
-            </fieldset>
-          )}
-
-          {/* Only a build with a shared table has a table server to choose. */}
-          {hasSharedTable(families) && <TableServerBox />}
-
-          {/* Only a build that keeps old fan sites reads the Dig Digests. */}
-          {keepsFanArchive(families) && (
-            <fieldset className="sr-settings__group">
-              <legend>Stored copies</legend>
-              <p>Armories, author bays and site write-ups you chose to keep on this device.</p>
-              <p>
-                <Link to={STORED_PATH}>See what is stored and free up space</Link>
-              </p>
-            </fieldset>
-          )}
+          <fieldset className="sr-settings__group">
+            <legend>Your games</legend>
+            <p>
+              <Link to="/modules">Add, update or remove games</Link> on the Modules page. Each game has settings of its own, inside the game.
+            </p>
+          </fieldset>
 
           <InstallApp />
 
-          <BackupEverything families={families} modules={modules} />
+          <BackupEverything modules={modules} />
 
           <fieldset className="sr-settings__group">
             <legend>Back up your settings</legend>

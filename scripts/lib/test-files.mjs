@@ -1,5 +1,5 @@
 // The unit test files, found the way vitest.config.mts includes them: `packages/<name>/{src,vite}/**` and `tests/**`,
-// `*.test.ts` and `*.test.tsx`, without `tests/live`. Used by the Vitest config and by scripts/check-quick.mjs.
+// `*.test.ts` and `*.test.tsx`. Used by the Vitest config and by scripts/check-quick.mjs.
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
@@ -11,7 +11,7 @@ export function testFiles(root = process.cwd()) {
     if (!existsSync(join(root, folder))) continue;
     for (const entry of readdirSync(join(root, folder), { recursive: true })) {
       const file = `${folder}/${String(entry)}`.replaceAll("\\", "/");
-      if (/\.test\.tsx?$/.test(file) && !file.startsWith("tests/live/")) found.push(file);
+      if (/\.test\.tsx?$/.test(file)) found.push(file);
     }
   }
   return found.sort();

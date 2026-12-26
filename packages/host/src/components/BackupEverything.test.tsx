@@ -4,17 +4,14 @@ import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { openStore } from "@salvage-rights/shared";
-import type { BackupFile, ModuleDescription } from "@salvage-rights/shared";
-import { fixtureFamily } from "../test-fixtures";
+import type { BackupFile } from "@salvage-rights/shared";
+import { testGame } from "../test-games";
 import { BackupEverything } from "./BackupEverything";
 
-const family = fixtureFamily("alpha", { privateKeys: ["key"] });
-const game: ModuleDescription = {
-  format: 1, id: "beta", name: "Beta", blurb: "Made up.", version: "1.0.0", base: "/beta/", bytes: 1, license: "Apache-2.0", pages: [],
-  storage: { name: "beta", privateKeys: ["token"] },
-};
-const FAMILIES = [family];
-const GAMES = [game];
+const GAMES = [
+  testGame("alpha", { storage: { name: "alpha", privateKeys: ["key"], downloads: ["digests"] } }),
+  testGame("beta", { storage: { name: "beta", privateKeys: ["token"] } }),
+];
 
 let saved: Blob | undefined;
 beforeEach(() => {
@@ -37,13 +34,13 @@ async function put(namespace: string, entries: Record<string, unknown>) {
 }
 
 describe("Back up everything", () => {
-  it("holds every game's work on the device, without private keys or the kept digests", async () => {
+  it("holds every game's work on the device, without private keys or what a game only downloaded", async () => {
     await put("alpha", { a: 1, key: "secret" });
     await put("beta", { b: 2, token: "secret" });
     await put("long-gone-game", { c: 3 });
     await put("digests", { "text:x": "a copy" });
-    render(<BackupEverything families={FAMILIES} modules={GAMES} />);
-    expect(await screen.findByText(/games this copy does not show is included too: Long Gone Game\./)).toBeDefined();
+    render(<BackupEverything modules={GAMES} />);
+    expect(await screen.findByText(/games that are not on this site is included too: Long Gone Game\./)).toBeDefined();
     await userEvent.setup().click(screen.getByRole("button", { name: "Back up everything" }));
     await screen.findByText("Backup started.");
     const file = JSON.parse((await saved?.text()) ?? "") as BackupFile;
@@ -52,20 +49,20 @@ describe("Back up everything", () => {
 
   it("says nothing of other games when there are none", async () => {
     await put("alpha", { a: 1 });
-    render(<BackupEverything families={FAMILIES} />);
+    render(<BackupEverything modules={GAMES} />);
     await userEvent.setup().click(screen.getByRole("button", { name: "Back up everything" }));
     await screen.findByText("Backup started.");
-    expect(screen.queryByText(/does not show/)).toBeNull();
+    expect(screen.queryByText(/not on this site/)).toBeNull();
   });
 
-  it("restores a game this copy does not show, but never the wrapper's digests, a private key or a strange name", async () => {
+  it("restores a game that is not on this site, but never a game's downloads, a private key or a strange name", async () => {
     vi.spyOn(window.location, "reload").mockImplementation(() => undefined);
     const part = (namespace: string, entries: Record<string, unknown>) => ({ app: "salvage-rights", version: 1, namespace, exportedAt: "", entries });
     const backup = {
       app: "salvage-rights", version: 1, kind: "backup", exportedAt: "",
       stores: [part("alpha", { a: 1, key: "theirs" }), part("long-gone-game", { c: 3 }), part("digests", { d: 4 }), part("../odd", { e: 5 })],
     };
-    render(<BackupEverything families={FAMILIES} />);
+    render(<BackupEverything modules={GAMES} />);
     const user = userEvent.setup();
     await user.upload(screen.getByLabelText("Restore a backup"), new File([JSON.stringify(backup)], "backup.json", { type: "application/json" }));
     await user.click(await screen.findByRole("button", { name: "Restore it" }));

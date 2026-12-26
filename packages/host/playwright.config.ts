@@ -17,23 +17,10 @@ function freePort(): Promise<number> {
   });
 }
 
-async function differentPort(taken: string | undefined): Promise<number> {
-  for (;;) {
-    const port = await freePort();
-    if (String(port) !== taken) return port;
-  }
-}
-
-// Each run takes two free ports of its own, so several runs (other worktrees, other sessions) can go at once.
-// The workers load this file again and inherit the environment, so they see the same ports; set E2E_DEV_PORT and
-// E2E_FREE_PORT yourself to pin them.
-process.env["E2E_DEV_PORT"] ??= String(await freePort());
-process.env["E2E_FREE_PORT"] ??= String(await differentPort(process.env["E2E_DEV_PORT"]));
-const { BASE_PATH, DEV_ORIGIN, FREE_ORIGIN } = await import("./e2e/urls");
-
-// One static server per edition, each behaving like GitHub Pages. `npm run test:e2e` builds both editions first.
-const DEV_PORT = new URL(DEV_ORIGIN).port;
-const FREE_PORT = new URL(FREE_ORIGIN).port;
+// Each run takes a free port of its own, so several runs (other worktrees, other sessions) can go at once.
+// The workers load this file again and inherit the environment, so they see the same port; set E2E_PORT yourself to pin it.
+process.env["E2E_PORT"] ??= String(await freePort());
+const { ORIGIN, SITE } = await import("./e2e/urls");
 
 export default defineConfig({
   testDir: "e2e",
@@ -53,23 +40,16 @@ export default defineConfig({
   },
   projects: [
     { name: "chromium", use: { ...devices["Desktop Chrome"] } },
-    // One retry: Firefox now and then crashes its page ("Page crashed") during an axe scan of the editor when all
+    // One retry: Firefox now and then crashes its page ("Page crashed") during an axe scan when all
     // three browsers run at once. A real violation fails both attempts.
     { name: "firefox", retries: 1, use: { ...devices["Desktop Firefox"] } },
     { name: "webkit", use: { ...devices["Desktop Safari"] } },
   ],
-  webServer: [
-    {
-      command: `node packages/host/e2e/serve-pages.mjs dist/dev ${DEV_PORT}`,
-      cwd: repoRoot,
-      url: `${DEV_ORIGIN}${BASE_PATH}/`,
-      reuseExistingServer: false,
-    },
-    {
-      command: `node packages/host/e2e/serve-pages.mjs dist/free ${FREE_PORT}`,
-      cwd: repoRoot,
-      url: `${FREE_ORIGIN}${BASE_PATH}/`,
-      reuseExistingServer: false,
-    },
-  ],
+  // A static server that behaves like GitHub Pages. `npm run test:e2e` builds the test site first.
+  webServer: {
+    command: `node packages/host/e2e/serve-pages.mjs dist/test ${new URL(ORIGIN).port}`,
+    cwd: repoRoot,
+    url: `${SITE}/`,
+    reuseExistingServer: false,
+  },
 });
