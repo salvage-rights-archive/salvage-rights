@@ -217,12 +217,40 @@ export async function routeMordel(page: Page): Promise<string[]> {
   return unexpected;
 }
 
+/** Opens a part of a page by its name: a tab, or on a phone a choice in the page's picker where the parts are many. */
+export async function openTab(page: Page, name: string): Promise<void> {
+  const named = new RegExp(`^${name.replaceAll(/[.*+?^${}()|[\]\\]/g, "\\$&")}( \\(?[\\d,]+\\)?)?$`);
+  const tab = page.getByRole("tab", { name: named });
+  const choice = page.locator(".bt-tabs__picker option").filter({ hasText: named });
+  await expectPage(tab.or(choice)).toHaveCount(1);
+  if ((await tab.count()) === 1) await tab.click();
+  else await choice.locator("xpath=ancestor::select").selectOption({ label: (await choice.innerText()).trim() });
+}
+
+/** Brings a ready-made design's Add button into view as a reader would: the section that holds it, then the search, or the next page of a list too short to have one. */
+export async function showDesign(page: Page, words: string): Promise<void> {
+  const add = page.locator(".bt-ready button").filter({ hasText: words }).first();
+  await expectPage(add).toBeAttached();
+  const part = await add.evaluate((button) => button.closest<HTMLElement>(".bt-ready [data-part]")?.dataset["part"]);
+  if (part !== undefined) {
+    const tab = page.locator(`.bt-ready [role="tab"][aria-controls$="-part-${part}"]`);
+    if ((await tab.count()) === 1) await tab.click();
+    else await page.locator(".bt-ready .bt-tabs__picker select").selectOption(part);
+  }
+  if (await add.isVisible()) return;
+  const section = add.locator("xpath=ancestor::section[1]");
+  if ((await section.getByRole("searchbox").count()) === 1) await section.getByRole("searchbox").fill(words.replace(/^Add /, ""));
+  else await section.getByRole("button", { name: "Next page" }).click();
+  await expect(add).toBeVisible();
+}
+
 /** From the landing page: opens Classic BattleTech, saves the key, imports the made-up unit and waits for the editor. */
 export async function importMech(page: Page, base: string): Promise<void> {
   await page.goto(`${base}/`);
   await page.locator("a[data-testid='family-tile']").first().click();
   await page.getByRole("link", { name: /^Classic BattleTech/ }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Classic BattleTech");
+  await openTab(page, "Import");
   await page.getByRole("link", { name: "Search and import 'Mechs from Mordel" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Import from Mordel");
   await page.getByLabel("Mordel key").fill(FAKE_KEY);
@@ -252,6 +280,7 @@ export const GOTHIC = "/battletech/gothic";
 /** Starts from a box 'Mech on the Gothic home (nothing from the sheets but its figures); returns the editor's path with its id. */
 export async function startGothicBox(page: Page, base: string, name: string): Promise<string> {
   await page.goto(`${base}${GOTHIC}/home`);
+  await openTab(page, "Box 'Mechs");
   await page.getByRole("button", { name: `Start from ${name}` }).click();
   await expectPage(page.getByRole("heading", { level: 1 })).toHaveText(name);
   const editor = new URL(page.url());
@@ -268,12 +297,14 @@ export async function buildGothicForce(page: Page, base: string): Promise<string
   await page.goto(`${base}${GOTHIC}/abominations`);
   await expectPage(page.getByLabel("Import a file")).toBeEnabled();
   for (const label of ["Gnat One", "Gnat Two", "Gnat Three"]) {
+    await openTab(page, "Add a unit");
     await page.getByRole("button", { name: "Add Gnat" }).click();
     await page.getByLabel("Label").fill(label);
     await page.getByRole("button", { name: "Save", exact: true }).click();
     await expectPage(page.getByText(`${label} (Gnat) saved.`)).toBeVisible();
   }
   await page.goto(`${base}${GOTHIC}/home`);
+  await openTab(page, "Forces and rules");
   await page.getByRole("link", { name: "Forces" }).click();
   await expectPage(page.getByRole("heading", { level: 1 })).toHaveText("Gothic forces");
   await page.getByRole("button", { name: "Start a new force" }).click();

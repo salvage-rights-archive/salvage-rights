@@ -1,5 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
-import { AS_UNIT_ID, DEV, FAKE_KEY, expect, expectPage, saveAsUnit, test } from "./fixtures";
+import { AS_UNIT_ID, DEV, expect, expectPage, FAKE_KEY, openTab, saveAsUnit, test } from "./fixtures";
 
 const ALPHA = "/battletech/alpha-strike";
 
@@ -62,6 +62,7 @@ test("the home and unit pages do not scroll sideways at 320 px, and their button
 
 test("import a unit from Mordel, review it with its credit, save it, and find it in the roster", async ({ page }, testInfo) => {
   await page.goto(`${DEV}${ALPHA}/home`);
+  await openTab(page, "Import and convert");
   await page.getByLabel("Mordel key").fill(FAKE_KEY);
   await page.getByRole("button", { name: "Save key" }).click();
   await page.getByLabel("Unit number or address").fill(String(AS_UNIT_ID));
@@ -100,6 +101,7 @@ test("build a four-unit force, change skills and watch the totals, copy it, and 
   test.setTimeout(90_000);
   for (const [name, pv] of [["Archer", 35], ["Banshee", 39], ["Cicada", 14], ["Dervish", 29]] as const) await saveAsUnit(page, DEV, name, pv);
   await page.goto(`${DEV}${ALPHA}/home`);
+  await openTab(page, "Forces");
   await page.getByRole("button", { name: "Start a new force" }).click();
   await page.getByLabel("Name", { exact: true }).fill("Strike lance");
   await page.getByLabel("PV limit").fill("110");
@@ -136,6 +138,7 @@ test("the play aids and the table work at 320 px: the calculator answers, a stag
   await page.setViewportSize({ width: 320, height: 700 });
   await saveAsUnit(page, DEV, "Archer", 35);
   await page.goto(`${DEV}${ALPHA}/home`);
+  await openTab(page, "Forces");
   await page.getByRole("button", { name: "Start a new force" }).click();
   await page.getByLabel("Unit", { exact: true }).selectOption({ label: "Archer (PV 35)" });
   await page.getByRole("button", { name: "Add to force" }).click();
@@ -168,6 +171,7 @@ test("the rules level and game year narrow the force picker and the aids, and th
     await expect(page.getByText("Saved.")).toBeVisible();
   }
   await page.goto(`${DEV}${ALPHA}/home`);
+  await openTab(page, "Forces");
   await page.getByRole("button", { name: "Start a new force" }).click();
   const picker = async () => (await page.getByLabel("Unit", { exact: true }).locator("option").allTextContents()).filter((t) => t !== "Choose a unit").map((t) => t.replace(/ \(PV \d+\)$/, "")).sort();
   await expectPage(page.getByLabel("Unit", { exact: true })).toBeVisible();
@@ -203,8 +207,11 @@ test("the rules level and game year narrow the force picker and the aids, and th
 test("the aids page at 320 px: one column, every aid listed, no sideways scroll, expected damage beside the odds", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 700 });
   await page.goto(`${DEV}${ALPHA}/aids`);
-  await expectPage(page.getByRole("heading", { name: "Critical hits" })).toBeVisible();
-  for (const name of ["To-hit calculator", "Ranges", "Heat", "Turn sequence", "Movement costs"]) await expect(page.getByRole("heading", { name })).toBeVisible();
+  for (const [tab, heading] of [["Critical hits", "Critical hits"], ["Ranges", "Ranges"], ["Heat", "Heat"], ["The turn", "Turn sequence"], ["Movement", "Movement costs"], ["To hit", "To-hit calculator"]] as const) {
+    await openTab(page, tab);
+    await expect(page.getByRole("heading", { name: heading })).toBeVisible();
+  }
+  await openTab(page, "Expected damage");
   await page.getByLabel("Damage at medium range (from the card)").fill("3");
   await expect(page.getByText(/Expected damage 1\.25/)).toBeVisible();
   const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));

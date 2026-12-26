@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, expect, expectPage, test } from "./fixtures";
+import { DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const HOME = `${DEV}/battletech/classic/home?type=protomech`;
 
@@ -14,6 +14,7 @@ async function chooseTheme(page: Page, theme: "Light" | "Dark") {
 async function startProto(page: Page, name: string): Promise<string> {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Year").fill("3070");
   await form.getByLabel("Tonnage").selectOption("9");

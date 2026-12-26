@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { CLASSIC, DEV, expect, expectPage, test } from "./fixtures";
+import { CLASSIC, DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const HOME = `${DEV}${CLASSIC}/home`;
 
@@ -28,6 +28,7 @@ async function buildUnderTheEdition(page: Page, name: string) {
   await page.goto(HOME);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Tonnage").selectOption("50");
   await form.getByRole("button", { name: "Start building" }).click();
@@ -40,6 +41,7 @@ test("pick Master Rules, Revised, see a form with the edition's own rules levels
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await expect(page.getByText("Play and construction: BattleTech Master Rules, Revised Edition (FanPro), FanPro 35000, errata 1 October 2004.")).toBeVisible();
+  await openTab(page, "New");
   await expect(form.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech"]);
   await expect(form.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
   await expect(form.getByLabel("Tonnage").locator("option").first()).toHaveText("20 tons");
@@ -113,6 +115,7 @@ test("the edition's home, editor and sheet have no axe violations in either them
   // The form with the edition picked, the page the player starts from.
   await page.goto(`${DEV}${home}`);
   await expect(page.getByLabel("Edition", { exact: true })).toHaveValue("master-rules-revised");
+  await openTab(page, "New");
   await expect(page.getByRole("form", { name: "Build a new one" }).getByLabel("Tonnage")).toBeVisible();
   await noSidewaysScroll(page, "the new-unit form at 320 px");
 });
@@ -219,6 +222,7 @@ async function startVehicleUnderTheEdition(page: Page, name: string, type: strin
   await page.goto(`${HOME}?type=vehicle`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Kind", { exact: true }).selectOption(type);
   await form.getByLabel("Tonnage").fill(tons);
@@ -237,6 +241,7 @@ test("pick the edition, build a tracked tank and a VTOL with BV1 and the book's 
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   // The seven types the book builds, in a group of their own, and a form with the edition's rules levels and no year or era.
+  await openTab(page, "New");
   await expect(form.getByLabel("Kind", { exact: true }).locator("option")).toHaveText(["Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
   for (const label of ["Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
 
@@ -375,6 +380,7 @@ async function startProtoUnderTheEdition(page: Page, name: string, tons: string)
   await page.goto(`${HOME}?type=protomech`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Tonnage").selectOption(tons);
   await form.getByRole("button", { name: "Start building" }).click();
@@ -388,6 +394,7 @@ test("pick the edition, build a ProtoMech with BV1, the book's pages and the amm
   await page.goto(`${HOME}?type=protomech`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await expect(form.getByLabel("Tonnage").locator("option")).toHaveText(["2 tons", "3 tons", "4 tons", "5 tons", "6 tons", "7 tons", "8 tons", "9 tons"]);
   for (const label of ["Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
 

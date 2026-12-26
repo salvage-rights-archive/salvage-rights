@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, expect, expectPage, test } from "./fixtures";
+import { DEV, expect, expectPage, test, openTab } from "./fixtures";
 
 const ALPHA = "/battletech/alpha-strike";
 
@@ -44,6 +44,7 @@ test("a unit's specials link to the aids page, the notes switch adds our line, a
   await expect(entry).toContainText("HyperPulse Generator");
   await expect(entry).toContainText("p. 85");
   await expect(page.locator("#special-ABA")).toHaveCount(0);
+  await page.getByText("Play setting", { exact: true }).click();
   await page.getByLabel("Rules level").selectOption("advanced");
   await expect(page.locator("#special-ABA")).toHaveCount(1);
   await page.getByLabel("Unit type").selectOption("CI");
@@ -53,6 +54,7 @@ test("a unit's specials link to the aids page, the notes switch adds our line, a
   for (const theme of ["Light", "Dark"] as const) {
     await chooseTheme(page, theme);
     await page.goto(`${DEV}${ALPHA}/aids`);
+    await openTab(page, "Special abilities");
     await clean(page, `${theme} aids`);
     for (const control of await page.locator("#as-specials ~ div select, #as-specials ~ label").all()) {
       const box = await control.boundingBox();

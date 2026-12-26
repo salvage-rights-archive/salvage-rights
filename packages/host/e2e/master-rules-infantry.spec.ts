@@ -2,7 +2,7 @@
 // each with axe in both themes and no sideways scroll at 320 px.
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { CLASSIC, DEV, expect, expectPage, test } from "./fixtures";
+import { CLASSIC, DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const HOME = `${DEV}${CLASSIC}/home`;
 
@@ -34,6 +34,7 @@ async function pickEdition(page: Page, kind: string) {
 /** Starts a platoon under the edition; returns the editor's path. */
 async function startPlatoon(page: Page, name: string, type: string, techBase = "Inner Sphere"): Promise<string> {
   const form = await pickEdition(page, "infantry");
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Tech base").selectOption({ label: techBase });
   await form.getByLabel("Platoon type").selectOption({ label: type });
@@ -46,6 +47,7 @@ async function startPlatoon(page: Page, name: string, type: string, techBase = "
 /** Starts a suit unit under the edition; returns the editor's path. */
 async function startSuit(page: Page, name: string, suit: string, techBase: string): Promise<string> {
   const form = await pickEdition(page, "battle-armor");
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Tech base").selectOption({ label: techBase });
   await form.getByLabel("Suit", { exact: true }).selectOption({ label: suit });

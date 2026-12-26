@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, expect, expectPage, test } from "./fixtures";
+import { DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const AERO = "/battletech/aerotech";
 
@@ -10,6 +10,7 @@ async function startUnit(page: Page, edition: string, name: string, type?: strin
   // The file input is the last thing storage opens for: waiting for it is waiting for the page to be ready.
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new unit" });
+  await openTab(page, "Build a new unit");
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Edition").selectOption(edition);
   // The large craft are Advanced: the form lists a type only at a level that reaches it.
@@ -199,6 +200,7 @@ test("a DropShip and a WarShip are built, checked and printed: editor and sheet 
 test("the Classic home offers an aerospace unit that opens the AeroTech editor, and links to the AeroTech home", async ({ page }) => {
   await page.goto(`${DEV}/battletech/classic/home?type=aero`);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Classic Door");
   await form.getByLabel("Kind").selectOption("aerospace-fighter");
   await form.getByLabel("Year").fill("3060");
@@ -278,6 +280,7 @@ test("builds the Sabutai as an OmniFighter: a base and a Prime by hand, compared
   await page.goto(`${DEV}${AERO}/home`);
   await expectPage(page.getByLabel("Import a file")).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new unit" });
+  await openTab(page, "Build a new unit");
   await form.getByLabel("Name").fill("Sabutai");
   await form.getByLabel("Type", { exact: true }).selectOption("aerospace-fighter");
   await form.getByLabel("Year").fill("3060");

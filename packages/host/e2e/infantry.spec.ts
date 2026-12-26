@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, clippedSelects, expect, expectPage, test } from "./fixtures";
+import { clippedSelects, DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const HOME = `${DEV}/battletech/classic/home?type=infantry`;
 
@@ -15,6 +15,7 @@ test("build an infantry platoon at 320 px, save it, open its record sheet and fi
   await page.setViewportSize({ width: 320, height: 700 });
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Rifle Platoon");
   await form.getByLabel("Year").fill("3050");
   await form.getByRole("button", { name: "Start building" }).click();

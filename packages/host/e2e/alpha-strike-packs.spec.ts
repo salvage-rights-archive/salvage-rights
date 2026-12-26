@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, expect, expectPage, test } from "./fixtures";
+import { DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const PACKS = `${DEV}/battletech/alpha-strike/packs`;
 
@@ -16,8 +16,10 @@ test("open a Force Pack, read its cards, add its force and see the formation che
   await page.goto(PACKS);
   await expectPage(page.getByRole("heading", { name: "Alpha Strike Force Packs" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Inner Sphere lances" })).toBeVisible();
+  await openTab(page, "Clan Stars");
   await expect(page.getByRole("heading", { name: "Clan Stars" })).toBeVisible();
 
+  await openTab(page, "Inner Sphere lances");
   await page.getByRole("link", { name: "Open Command Lance" }).click();
   await expectPage(page.getByRole("heading", { name: "Command Lance", level: 1 })).toBeVisible();
   await expect(page.getByText("The pack name gives the Command Lance (p. 120).")).toBeVisible();

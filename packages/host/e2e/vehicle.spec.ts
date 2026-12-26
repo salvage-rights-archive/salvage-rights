@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, expect, expectPage, test } from "./fixtures";
+import { DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const CLASSIC = "/battletech/classic";
 
@@ -15,6 +15,7 @@ async function startVehicle(page: Page, name: string): Promise<string> {
   await page.goto(`${DEV}${CLASSIC}/home?type=vehicle`);
   await expectPage(page.getByLabel("Import a vehicle file")).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Year").fill("3060");
   await form.getByLabel("Kind", { exact: true }).selectOption("tracked");
@@ -139,6 +140,7 @@ test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compa
   await page.goto(`${DEV}${CLASSIC}/home?type=vehicle`);
   await expectPage(page.getByLabel("Import a vehicle file")).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Hephaestus");
   await form.getByLabel("Kind", { exact: true }).selectOption("hover");
   await form.getByLabel("Tech base").selectOption("clan");

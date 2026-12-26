@@ -1,4 +1,4 @@
-import { DEV, GOTHIC, buildGothicForce, expectPage as expect, startGothicBox, test } from "./fixtures";
+import { buildGothicForce, DEV, expectPage as expect, GOTHIC, openTab, startGothicBox, test } from "./fixtures";
 
 // Each test opens several lazily loaded pages and the page store; on a busy machine the default 30 seconds is not enough for the longer ones.
 test.beforeEach(() => {
@@ -56,13 +56,16 @@ test("the Gothic editor on a phone: Gothic's choices, the printed Battle Value, 
 test("add a Werebeast on a phone, save it, open its sheet, and nothing scrolls sideways", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 700 });
   await page.goto(HOME);
+  await openTab(page, "Forces and rules");
   await page.getByRole("link", { name: "Abomination units" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Abomination units");
   expect(page.url()).toContain(`${GOTHIC}/abominations`);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
+  await openTab(page, "Add a unit");
   await page.getByRole("button", { name: "Add Werebeast" }).click();
   await page.getByLabel("Label").fill("Pack");
   await page.getByRole("button", { name: "Save", exact: true }).click();
+  await openTab(page, "Your units");
   await page.getByRole("button", { name: "Record sheet for Pack (Werebeast)" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Pack (Werebeast) record sheet");
   await expect(page.getByRole("img", { name: /Abomination record sheet: WEREBEAST ABOMINATION/ })).toBeVisible();
@@ -129,13 +132,16 @@ test("build a force from two box 'Mechs and three units, print all sheets, on a 
 test("play a Tyrant through two phases on a phone: 44 px pips, nothing scrolls sideways, and the table survives a reload", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 700 });
   await page.goto(HOME);
+  await openTab(page, "Forces and rules");
   await page.getByRole("link", { name: "Abomination units" }).click();
   await expect(page.getByLabel("Import a file")).toBeEnabled();
+  await openTab(page, "Add a unit");
   await page.getByRole("button", { name: "Add Tyrant" }).click();
   await page.getByLabel("Label").fill("Claws");
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByText("Claws (Tyrant) saved.")).toBeVisible();
   await page.goto(HOME);
+  await openTab(page, "Forces and rules");
   await page.getByRole("link", { name: "Abomination tracker" }).click();
   await page.getByRole("button", { name: "Put on the table: Claws (Tyrant)" }).click();
   const fact = (name: string) => page.locator("dt", { hasText: name }).locator("xpath=following-sibling::dd");

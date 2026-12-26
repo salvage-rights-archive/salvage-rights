@@ -1,4 +1,4 @@
-import { CLASSIC, DEV, expect, expectPage, test } from "./fixtures";
+import { CLASSIC, DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 // One test per selector on the Classic pages: change it and see what the player sees change. Then one Omni walk-through.
 const HOME = `${DEV}${CLASSIC}/home`;
@@ -7,6 +7,7 @@ test("edition: a unit built under the Core Rulebook cites that play book in the 
   await page.goto(HOME);
   await page.getByLabel("Edition", { exact: true }).selectOption("bcr-tm");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Edition Walker");
   await form.getByLabel("Year").fill("3060");
   await form.getByRole("button", { name: "Start building" }).click();
@@ -19,6 +20,7 @@ test("edition: a unit built under the Core Rulebook cites that play book in the 
 test("year and era: a year in the new-unit form hides types that did not exist, and the editor's era changes what the picker offers", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Rules level").selectOption("experimental");
   const types = form.getByLabel("Type", { exact: true }).locator("option");
   await form.getByLabel("Year").fill("3070");
@@ -55,6 +57,7 @@ test("year and era: a year in the new-unit form hides types that did not exist, 
 test("tech base: Clan swaps the equipment offered and the parts lists", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Base Walker");
   await form.getByLabel("Rules level").selectOption("advanced");
   await expect(form.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan", "Mixed"]);
@@ -75,6 +78,7 @@ test("tech base: Clan swaps the equipment offered and the parts lists", async ({
 test("rules level: Introductory hides Clan and advanced parts, and the check names what a level cannot hold", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Level Walker");
   await form.getByLabel("Rules level").selectOption("experimental");
   await form.getByLabel("Year").fill("3060");
@@ -94,6 +98,7 @@ test("rules level: Introductory hides Clan and advanced parts, and the check nam
 test("OmniMech: build one, add A, switch between configurations, print each sheet and find A again from the home page", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Hawk");
   await form.getByLabel("Type", { exact: true }).selectOption({ label: "OmniMech" });
   await form.getByLabel("Tech base").selectOption("clan");

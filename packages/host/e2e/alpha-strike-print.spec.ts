@@ -1,7 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, MECH_NAME, expect, importMech, putAsPrintForce, test } from "./fixtures";
+import { DEV, expect, importMech, MECH_NAME, openTab, putAsPrintForce, test } from "./fixtures";
 
 const ALPHA = "/battletech/alpha-strike";
 
@@ -42,6 +42,7 @@ test("Print is offered for each saved unit and force and for the open ones", asy
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Print: Thunderbolt");
   await expect(page.locator(".as-cardface")).toHaveCount(1);
   await page.goto(`${DEV}${ALPHA}/home`);
+  await openTab(page, "Forces");
   await page.getByRole("link", { name: "Print Print test lance" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Print: Print test lance");
   await page.goto(`${DEV}${ALPHA}/force?id=${id}`);

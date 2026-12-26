@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, expect, test } from "./fixtures";
+import { DEV, expect, openTab, test } from "./fixtures";
 
 const FAN = `${DEV}/battletech/fan-tros`;
 const exactly = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -137,6 +137,7 @@ test("the Solaris7 authors list and an armory on its owner's page are clean in b
     await page.goto(`${DEV}/battletech/fan-tros/archaeology/solaris7`);
     const part = page.getByRole("region", { name: /^Authors \(\d+\)$/ });
     await expect(part.getByText(/^\d+ armories\./)).toBeVisible();
+    await part.getByText("How the authors are listed").click();
     await expect(part.getByRole("list", { name: "Where the content came from" }).getByText("Old armory")).toBeVisible();
     await expect(page.locator("body")).toHaveClass(theme.toLowerCase());
     const tiles = part.locator("a.ft-tile");
@@ -185,6 +186,7 @@ test("a Sampson design opens from the Alpha Strike home, saves, and joins the pl
     await page.goto(`${DEV}/settings`);
     await page.getByRole("radio", { name: theme }).check();
     await page.goto(`${DEV}/battletech/alpha-strike/home`);
+    await openTab(page, "Ready-made");
     await page.getByText("Sampson Mechanized Industries (31 chassis, 38 models)").click();
     await expect(page.getByRole("link", { name: "Gunslinger GUN-3R: open the card" })).toBeVisible();
     await page.getByLabel("Avenger model").selectOption("AVG-4");
@@ -217,12 +219,15 @@ test("the Pleiades Mechworks fluff reads on its pages, clean in both themes and 
     await page.goto(`${DEV}/settings`);
     await page.getByRole("radio", { name: theme }).check();
     await openUnit(page, "bumblebee pleiades", "Bumblebee BBB-1");
+    await openTab(page, "Story");
     await expect(page.getByRole("region", { name: "Bumblebee BBB-1 fluff" })).toBeVisible();
     await clean(`bumblebee-${theme}`);
     await openUnit(page, "hardsuit pleiades", "Hardsuit", "VTOL");
+    await openTab(page, "Story");
     await expect(page.getByRole("region", { name: "VTOL Hardsuit fluff" })).toBeVisible();
     await clean(`hardsuit-${theme}`);
     await openUnit(page, "hammerhands pleiades", "Hammerhands", "HMH-4P");
+    await openTab(page, "Story");
     await clean(`hammerhands-${theme}`);
     await page.goto(`${FAN}/gear`);
     await page.getByRole("searchbox").fill("spitfire");

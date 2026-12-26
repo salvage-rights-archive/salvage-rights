@@ -2,6 +2,7 @@
 // each OFFICIAL as it marks them (owner ruling 15), grouped under the year each sheet prints (ruling 29), taken into the player's 'Mechs as a
 // design of this edition. Figures from `edition-4th-1996-audit.md`, section 8.
 import { configure, render, within } from "@testing-library/react";
+import { MemoryRouter } from "react-router";
 import userEvent from "@testing-library/user-event";
 import { beforeAll, describe, expect, it, vi } from "vitest";
 import { ALL_MAGAZINE_DESIGNS } from "../../data/battletechnology-designs";
@@ -33,7 +34,7 @@ const edition = (): Ruleset => rulesetOf("fourth-edition");
 
 describe("the box's ready-made 'Mechs", () => {
   it("lists the twenty-four, each OFFICIAL, grouped under the year its sheet prints", () => {
-    const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={() => undefined} />);
+    const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={() => undefined} />, { wrapper: MemoryRouter });
     const years = [...new Set(designs().map((design) => design.year).filter((year): year is number => year !== undefined))].sort((a, b) => a - b);
     expect(ownHeadings(view.container).map((heading) => Number(heading.textContent))).toEqual(years);
     const rows = ownRows(view.container);
@@ -50,7 +51,7 @@ describe("the box's ready-made 'Mechs", () => {
   });
 
   it("gives every row a name of its own, so the twenty-four are told apart", () => {
-    const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={() => undefined} />);
+    const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={() => undefined} />, { wrapper: MemoryRouter });
     const names = ownButtons(view.container).map((button) => button.textContent?.trim() ?? "");
     expect(names).toHaveLength(24);
     expect(new Set(names).size).toBe(24);
@@ -59,7 +60,7 @@ describe("the box's ready-made 'Mechs", () => {
   it("takes one into the player's 'Mechs as a design of this edition, under an id of its own", async () => {
     const user = userEvent.setup();
     const add = vi.fn<(made: ReadyMadeUnit) => void>();
-    const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={add} />);
+    const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={add} />, { wrapper: MemoryRouter });
     const [addButton] = within(view.container).getAllByRole("button", { name: "Add COM-2D Commando" });
     if (addButton === undefined) throw new Error("the Commando has no Add button");
     await user.click(addButton);
@@ -75,7 +76,7 @@ describe("the box's ready-made 'Mechs", () => {
   it("builds a record from the row it is taken by, not from a place in the list", async () => {
     const user = userEvent.setup();
     const add = vi.fn<(made: ReadyMadeUnit) => void>();
-    const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={add} />);
+    const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={add} />, { wrapper: MemoryRouter });
     const button = within(view.container).getByRole("button", { name: "Add AS7-D Atlas" });
     await user.click(button);
     const record = add.mock.calls[0]?.[0] as MechRecord | undefined;
@@ -91,7 +92,7 @@ describe("the Third Edition box's ready-made 'Mechs", () => {
   const designs = () => row().rules?.readyMade ?? [];
 
   it("lists the fourteen sheets, each OFFICIAL and named with the sheet it is printed on", () => {
-    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />);
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />, { wrapper: MemoryRouter });
     const rows = ownRows(view.container);
     expect(rows).toHaveLength(14);
     for (const item of rows) expect(item.textContent, item.textContent ?? "").toContain("OFFICIAL");
@@ -104,7 +105,7 @@ describe("the Third Edition box's ready-made 'Mechs", () => {
   it("takes one as a design of this edition, marked OFFICIAL on the sheet that prints it", async () => {
     const user = userEvent.setup();
     const add = vi.fn<(made: ReadyMadeUnit) => void>();
-    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={add} />);
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={add} />, { wrapper: MemoryRouter });
     await user.click(within(view.container).getByRole("button", { name: "Add LCT-1V Locust" }));
     const made = add.mock.calls[0]?.[0] as MechRecord | undefined;
     expect([made?.editionId, made?.name.model, made?.tons, made?.official?.book, made?.official?.page]).toEqual([
@@ -125,7 +126,7 @@ describe("Battledroids' designs", () => {
   const others = () => row().rules?.otherDesigns ?? [];
 
   it("lists the book's ten under its name, the thirteen printed outside it under their own heading, and the two reconstructions apart", () => {
-    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />);
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />, { wrapper: MemoryRouter });
     expect(within(view.container).getAllByRole("heading", { level: 4 }).map((heading) => heading.textContent)).toEqual([
       "Battledroids",
       "More designs for this edition",
@@ -149,7 +150,7 @@ describe("Battledroids' designs", () => {
   it("takes the Merlin as an OFFICIAL design of this edition and the Spider as one that is not", async () => {
     const user = userEvent.setup();
     const add = vi.fn<(made: ReadyMadeUnit) => void>();
-    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={add} />);
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={add} />, { wrapper: MemoryRouter });
     await user.click(within(view.container).getByRole("button", { name: "Add Merlin" }));
     const merlin = add.mock.calls[0]?.[0] as MechRecord | undefined;
     expect([merlin?.editionId, merlin?.name.chassis, merlin?.tons, merlin?.official?.book, merlin?.official?.page]).toEqual(["battledroids", "Merlin", 60, "Battledroids", 25]);
@@ -163,7 +164,7 @@ describe("Battledroids' designs", () => {
 describe("the Rules of Warfare's ready-made units", () => {
   const row = () => rulesetOf("rules-of-warfare");
   it("lists the nineteen designs of its two books under each book's name", () => {
-    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />);
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />, { wrapper: MemoryRouter });
     expect(ownRows(view.container)).toHaveLength(19);
     expect(ownHeadings(view.container).map((heading) => heading.textContent)).toEqual([
       "CityTech, Second Edition",
@@ -175,7 +176,7 @@ describe("the Rules of Warfare's ready-made units", () => {
   it("takes a vehicle as a vehicle of this edition, marked OFFICIAL in the page that prints it", async () => {
     const user = userEvent.setup();
     const add = vi.fn<(made: ReadyMadeUnit) => void>();
-    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={add} />);
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={add} />, { wrapper: MemoryRouter });
     await user.click(within(view.container).getByRole("button", { name: "Add Vedette" }));
     const made = add.mock.calls[0]?.[0] as VehicleRecord | undefined;
     expect([made?.editionId, made?.motive, made?.tons, made?.official?.book, made?.official?.page]).toEqual(["rules-of-warfare", "tracked", 50, "CityTech, Second Edition", 85]);
@@ -187,7 +188,7 @@ describe("the designs of BattleTechnology magazine", () => {
     const user = userEvent.setup();
     const add = vi.fn<(made: ReadyMadeUnit) => void>();
     // The Manual (1987) has no list of its own: the magazine's 1987 designs (BattleTechnology's and Stardate's) are all it shows, under their own heading.
-    const manual = render(<ReadyMadeList ruleset={rulesetOf("manual-1987")} editionId="manual-1987" catalog={catalog} onAdd={add} />);
+    const manual = render(<ReadyMadeList ruleset={rulesetOf("manual-1987")} editionId="manual-1987" catalog={catalog} onAdd={add} />, { wrapper: MemoryRouter });
     const rows = everyDesign(within(manual.container).getAllByRole("listitem"));
     // BattleTechnology's three designs, Stardate's thirteen (three of them variants its articles only describe) and the team's four Manual-supported sample modes (Ravelin and Moat).
     expect(rows).toHaveLength(22);
@@ -197,7 +198,7 @@ describe("the designs of BattleTechnology magazine", () => {
     expect(rows.some((item) => item.textContent?.includes("Ravelin RVL-1"))).toBe(true);
     manual.unmount();
     // Total Warfare has no ruleset of its own: the edition id the page holds names it.
-    const current = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />);
+    const current = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />, { wrapper: MemoryRouter });
     // Total Warfare lists every design, the Land-Air Mech too, though its own rules ask another build.
     const OFFERED_TW = ALL_MAGAZINE_DESIGNS.length;
     // The two current editions also offer Pleiades Mechworks' 47 units, Sampson Mechanized Industries' 30 (the Archaeology-TRO) and the Salvage Rights Archive Team's 15 Classic samples, Fan-made and never OFFICIAL.
@@ -229,7 +230,7 @@ describe("the list's chassis entries", () => {
   it("lists one chassis of one kind and tonnage once, with a chooser of its models, and takes the model chosen", async () => {
     const user = userEvent.setup();
     const add = vi.fn<(made: ReadyMadeUnit) => void>();
-    const view = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />);
+    const view = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />, { wrapper: MemoryRouter });
     const chooser = within(view.container).getByRole("combobox", { name: "Titan model" });
     expect(within(chooser).getAllByRole("option").map((option) => option.textContent)).toEqual(["TI-1A", "TI-1B", "TI-1J", "TI-1SS", "TIA-1D", "TIA-2D", "TI-1AJ", "TI-1AG"]);
     const entry = chooser.closest("li");
@@ -241,7 +242,7 @@ describe("the list's chassis entries", () => {
     expect([made?.name.chassis, made?.name.model, made?.tons]).toEqual(["Titan", "TIA-2D", 100]);
     // A sample's two modes are one design of two kinds of unit (a 'Mech and a vehicle of 30 tons): two entries, not one.
     view.unmount();
-    const modes = render(<ReadyMadeList ruleset={rulesetOf("compendium-1990")} editionId="compendium-1990" catalog={catalog} onAdd={add} />);
+    const modes = render(<ReadyMadeList ruleset={rulesetOf("compendium-1990")} editionId="compendium-1990" catalog={catalog} onAdd={add} />, { wrapper: MemoryRouter });
     expect(within(modes.container).queryByRole("combobox", { name: "Ravelin model" })).toBeNull();
     expect(within(modes.container).getAllByRole("button", { name: /^Add .*Ravelin/ })).toHaveLength(2);
   });

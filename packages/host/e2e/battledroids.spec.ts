@@ -2,7 +2,7 @@
 // record sheet. The sheet is the 1984 one: the DroidWarrior block, a grid of 30 heat sink boxes, the critical groups marked 1 and 2, no technology base, cost,
 // year or Battle Value; the quad's sheet prints the three special rules of the Crabgunner kit box back under that back's name.
 import type { Page } from "@playwright/test";
-import { CLASSIC, DEV, expect, expectPage, test } from "./fixtures";
+import { CLASSIC, DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const HOME = `${DEV}${CLASSIC}/home`;
 
@@ -11,6 +11,7 @@ async function start(page: Page, name: string, configuration: "Biped" | "Quad", 
   await page.goto(HOME);
   await page.getByLabel("Edition", { exact: true }).selectOption("battledroids");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   await expect(form.getByLabel("Configuration").locator("option")).toHaveText(["Biped", "Quad"]);
   await form.getByLabel("Configuration").selectOption({ label: configuration });
@@ -25,6 +26,7 @@ test("build a droid and a four-legged droid under Battledroids, save them and op
   await page.getByLabel("Edition", { exact: true }).selectOption("battledroids");
   const form = page.getByRole("form", { name: "Build a new one" });
   // The weights start at 5 tons, the book's own range, and there is no year, era or rules level to ask for.
+  await openTab(page, "New");
   await expect(form.getByLabel("Tonnage").locator("option").first()).toHaveText("5 tons");
   for (const label of ["Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
 
@@ -88,11 +90,13 @@ test("the Goliath of the Crabgunner box back is offered with the designs outside
   await page.getByLabel("Edition", { exact: true }).selectOption("battledroids");
   const more = page.getByRole("region", { name: "More designs for this edition" });
   const row = more.getByRole("listitem").filter({ hasText: "GOL-1H Goliath" });
+  await openTab(page, "Ready-made");
   await expectPage(row).toHaveCount(1);
   await expect(row).toContainText("TCI Battledroids kit backs");
   await expect(row).not.toContainText("OFFICIAL");
   await row.getByRole("button", { name: "Add GOL-1H Goliath" }).click();
-  await expect(page.getByRole("status")).toHaveText("Added Goliath to your 'Mechs.");
+  await expect(page.getByRole("status").filter({ hasText: "Added Goliath to your 'Mechs." })).toBeVisible();
+  await openTab(page, "Your 'Mechs");
 });
 
 test("a printed booklet design and a reconstruction of a kit label are offered apart, the second marked as our reconstruction and never OFFICIAL", async ({ page }) => {
@@ -101,6 +105,7 @@ test("a printed booklet design and a reconstruction of a kit label are offered a
   // Printed: the Locust of the Set 2 booklet is among the designs printed outside the book, not OFFICIAL.
   const more = page.getByRole("region", { name: "More designs for this edition" });
   const printed = more.getByRole("listitem").filter({ hasText: "LCT-1V Locust" });
+  await openTab(page, "Ready-made");
   await expectPage(printed).toHaveCount(1);
   await expect(printed).toContainText("TCI kit set booklets");
   await expect(printed).not.toContainText("OFFICIAL");
@@ -122,5 +127,6 @@ test("a printed booklet design and a reconstruction of a kit label are offered a
   await expect(scorpion).toContainText("later book");
   await expect(scorpion).toContainText("our choice");
   await scorpion.getByRole("button", { name: "Add TDR-5S Thunderbolt" }).click();
-  await expect(page.getByRole("status")).toHaveText("Added Thunderbolt to your 'Mechs.");
+  await expect(page.getByRole("status").filter({ hasText: "Added Thunderbolt to your 'Mechs." })).toBeVisible();
+  await openTab(page, "Your 'Mechs");
 });

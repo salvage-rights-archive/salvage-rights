@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { ACES, DEV, expect, expectPage, test } from "./fixtures";
+import { ACES, DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 // Units, campaigns and the backup are invented for the test.
 
@@ -90,6 +90,7 @@ test("create a campaign, export it, delete it, import it back, and read a Battle
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Your Aces campaigns");
   await expect(page.getByText("No campaigns yet.")).toBeVisible();
 
+  await openTab(page, "New campaign");
   await page.getByLabel("Campaign name").fill("Test run");
   await page.getByLabel("Anvil AV-1 (BM, 40 PV)").check();
   await page.getByLabel("Pilot 1 call sign").fill("Ash");
@@ -209,6 +210,7 @@ test("the campaign pages at 320 px, in both themes, without axe violations", asy
   await seedUnits(page);
   const list = `${DEV}${ACES}/campaigns`;
   await page.goto(list);
+  await openTab(page, "New campaign");
   await page.getByLabel("Campaign name").fill("Phone run");
   await page.getByLabel("Anvil AV-1 (BM, 40 PV)").check();
   await fitsPhone(page, "campaigns, light");

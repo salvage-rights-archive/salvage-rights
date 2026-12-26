@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, expect, expectPage, test } from "./fixtures";
+import { DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const HOME = "/battletech/classic/home?type=battle-armor";
 
@@ -14,6 +14,7 @@ async function chooseTheme(page: Page, theme: "Light" | "Dark") {
 async function buildSuit(page: Page, name: string): Promise<{ editor: string; sheet: string }> {
   await page.goto(`${DEV}${HOME}`);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Year").fill("3070");
   await form.getByLabel("Weight class").selectOption("light");

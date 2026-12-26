@@ -1,5 +1,5 @@
 import AxeBuilder from "@axe-core/playwright";
-import { DEV, expect, expectPage, saveAsUnit, test } from "./fixtures";
+import { DEV, expect, expectPage, openTab, saveAsUnit, test } from "./fixtures";
 
 const ALPHA = "/battletech/alpha-strike";
 
@@ -10,6 +10,7 @@ test("pilot abilities change the Target Number in the calculator and show in the
     await page.goto(`${DEV}/settings`);
     await page.getByRole("radio", { name: theme }).check();
     await page.goto(`${DEV}${ALPHA}/aids`);
+    await openTab(page, "Pilot abilities");
     await expectPage(page.getByLabel("Attacker: Jumping Jack")).toBeVisible();
     const status = page.getByRole("status").first();
     // Skill 4, moved, Medium range, target TMM 2: Target Number 8.
@@ -34,6 +35,7 @@ test("a unit with abilities lists them at the table with what they do", async ({
   test.setTimeout(90_000);
   await saveAsUnit(page, DEV, "Archer", 35);
   await page.goto(`${DEV}${ALPHA}/home`);
+  await openTab(page, "Forces");
   await page.getByRole("button", { name: "Start a new force" }).click();
   await page.getByLabel("Unit", { exact: true }).selectOption({ label: "Archer (PV 35)" });
   await page.getByRole("button", { name: "Add to force" }).click();

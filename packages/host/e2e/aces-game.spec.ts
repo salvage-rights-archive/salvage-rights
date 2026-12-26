@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { ACES, DEV, answerQuestions, expect, expectPage, putAsUnits, saveAcesCard, saveAcesCommand, test } from "./fixtures";
+import { ACES, answerQuestions, DEV, expect, expectPage, openTab, putAsUnits, saveAcesCard, saveAcesCommand, test } from "./fixtures";
 
 // A whole invented two-turn game on a phone-sized screen: two invented units, one invented behaviour card and one invented command card.
 // No printed card, photo or scan is used.
@@ -84,8 +84,10 @@ test("play an invented two-turn game at 320 px: Initiative, Movement, Combat and
   await page.goto(`${DEV}${ACES}/new-game`);
   await page.getByLabel("Add a unit to your force").selectOption({ label: "Mine A (PV 20)" });
   await page.getByRole("button", { name: "Add to your force", exact: true }).click();
+  await openTab(page, "Automated force");
   await page.getByLabel("Add a unit to automated force").selectOption({ label: "Theirs A (PV 20)" });
   await page.getByRole("button", { name: "Add to automated force", exact: true }).click();
+  await openTab(page, "Rules");
   await page.getByLabel("Last turn of the sortie (leave empty for no limit)").fill("2");
   await page.getByRole("button", { name: "Start the game" }).click();
   await expectPage(page.getByRole("heading", { level: 2, name: "Turn 1: Initiative" })).toBeVisible();
@@ -212,6 +214,7 @@ test("the units list: damage entered by hand is staged, and a unit that left the
   await page.goto(`${DEV}${ACES}/new-game`);
   await page.getByLabel("Add a unit to your force").selectOption({ label: "Mine A (PV 20)" });
   await page.getByRole("button", { name: "Add to your force", exact: true }).click();
+  await openTab(page, "Automated force");
   await page.getByLabel("Add a unit to automated force").selectOption({ label: "Theirs A (PV 20)" });
   await page.getByRole("button", { name: "Add to automated force", exact: true }).click();
   await page.getByRole("button", { name: "Start the game" }).click();
@@ -256,8 +259,10 @@ test("the support step: the End Phase waits until the players close it", async (
   await page.goto(`${DEV}${ACES}/new-game`);
   await page.getByLabel("Add a unit to your force").selectOption({ label: "Mine A (PV 20)" });
   await page.getByRole("button", { name: "Add to your force", exact: true }).click();
+  await openTab(page, "Automated force");
   await page.getByLabel("Add a unit to automated force").selectOption({ label: "Theirs A (PV 20)" });
   await page.getByRole("button", { name: "Add to automated force", exact: true }).click();
+  await openTab(page, "Command");
   await page.getByLabel(/Invented Barrage/).check();
   await page.getByRole("button", { name: "Start the game" }).click();
   const orders = page.getByRole("button", { name: "Apply the orders" });

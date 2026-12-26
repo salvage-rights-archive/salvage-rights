@@ -3,7 +3,7 @@
 // scroll sideways at 320 px (plan 1998, task 13). Screenshots go to renders-pending\master-rules.
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { CLASSIC, DEV, expect, expectPage, test } from "./fixtures";
+import { CLASSIC, DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const HOME = `${DEV}${CLASSIC}/home`;
 const EDITION = "master-rules-1998";
@@ -39,6 +39,7 @@ async function pickEdition(page: Page, kind = "") {
 async function start(page: Page, name: string, type: string, fill: (form: ReturnType<Page["getByRole"]>) => Promise<void> = async () => undefined): Promise<string> {
   const kind = { Tracked: "vehicle", "Conventional infantry": "infantry", "Battle armor": "battle-armor" }[type] ?? "";
   const form = await pickEdition(page, kind);
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   if (kind === "vehicle") await form.getByLabel("Kind", { exact: true }).selectOption({ label: type });
   else if (kind === "") await form.getByLabel("Type", { exact: true }).selectOption({ label: type });
@@ -59,6 +60,7 @@ test("build a 'Mech under Master Rules (1998), see its pages and levels, and cop
   const form = await pickEdition(page);
   // Both older editions are offered by name in the Edition selector, Revised beside 1998.
   await expect(page.getByLabel("Edition", { exact: true }).locator("option")).toContainText(["Master Rules, Revised", NAME]);
+  await openTab(page, "New");
   await expect(form.getByLabel("Type", { exact: true }).locator("option")).toContainText(["BattleMech"]);
   for (const label of ["Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
   // Nothing is built before the edition is picked: the form's own level control is the edition's.
@@ -147,6 +149,7 @@ test("build a tank, a foot rifle platoon and an Elemental Point under the editio
 test("build a Level Three 'Mech with the 1999 book's targeting computer, unpriced on its price list", async ({ page }) => {
   test.setTimeout(180_000);
   const form = await pickEdition(page);
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("1998 Computer");
   await form.getByLabel("Tonnage").selectOption("50");
   // Maximum Tech (1999) is the edition's Level Three book, in the 1998 screen's own level list.

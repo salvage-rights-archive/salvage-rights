@@ -498,7 +498,7 @@ export default function GothicHomePage() {
             ))}
           </section>
         </PagePart>
-        <PagePart id="more" name="Abominations and rules">
+        <PagePart id="more" name="Forces and rules">
           <section className="bt-section" aria-labelledby="bt-abom">
             <h2 id="bt-abom">Abomination units and forces</h2>
             <p className="bt-actions">

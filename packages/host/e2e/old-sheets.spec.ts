@@ -1,10 +1,11 @@
-import { DEV, expect, test } from "./fixtures";
+import { DEV, expect, openTab, test } from "./fixtures";
 
 test("a Manual vehicle record sheet is drawn in the book's own layout", async ({ page }) => {
   test.setTimeout(120_000);
   await page.goto(`${DEV}/battletech/classic/home?type=vehicle`);
   await page.getByLabel("Edition", { exact: true }).selectOption("manual-1987");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Manual Tank");
   await form.getByLabel("Kind", { exact: true }).selectOption("tracked");
   await form.getByRole("button", { name: "Start building" }).click();
@@ -25,6 +26,7 @@ test("the Manual's DropShip sheets are offered on the AeroTech home and open wit
   test.setTimeout(120_000);
   await page.goto(`${DEV}/battletech/aerotech/home`);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
+  await openTab(page, "Ready-made DropShips");
   await expect(page.getByRole("heading", { name: /^Ready-made DropShips/ })).toBeVisible();
   await page.getByRole("link", { name: "Open the Union sheet" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Union class DropShip record sheet" })).toBeVisible();

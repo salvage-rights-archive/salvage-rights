@@ -61,6 +61,7 @@ export function PageTabs({ label, param = "tab", local = false, start, side = fa
   const { hash } = useLocation();
   const [params] = useSearchParams();
   const [linked, setLinked] = useState<string | undefined>(start);
+  const [landed, setLanded] = useState("");
   const chosen = parts.find((part) => !local && part.id === params.get(param)) ?? parts.find((part) => part.id === linked) ?? parts[0];
 
   useEffect(() => {
@@ -69,10 +70,14 @@ export function PageTabs({ label, param = "tab", local = false, start, side = fa
     const part = place?.closest<HTMLElement>("[data-part]");
     if (part === undefined || part === null || box.current?.contains(part) !== true) return;
     setLinked(part.dataset["part"]);
-    requestAnimationFrame(() => {
-      if (typeof place?.scrollIntoView === "function") place.scrollIntoView();
-    });
+    setLanded(hash);
   }, [hash]);
+  // Only once the part is on show can the reader be taken to the place in it.
+  useEffect(() => {
+    if (landed === "") return;
+    const place = document.getElementById(decodeURIComponent(landed.slice(1)));
+    if (typeof place?.scrollIntoView === "function") place.scrollIntoView();
+  }, [landed]);
 
   const open = useOpenPart(param);
   const choose = local ? setLinked : open;
@@ -117,7 +122,7 @@ export function PageTabs({ label, param = "tab", local = false, start, side = fa
         </div>
       )}
       {parts.map((part) => (
-        <div key={part.id} className="bt-tabs__part" role={picker ? "region" : "tabpanel"} id={`${id}-part-${part.id}`} {...(picker ? { "aria-label": part.name } : { "aria-labelledby": `${id}-tab-${part.id}` })} data-part={part.id} hidden={part.id !== chosen?.id}>
+        <div key={part.id} className="bt-tabs__part" id={`${id}-part-${part.id}`} {...(picker ? {} : { role: "tabpanel", "aria-labelledby": `${id}-tab-${part.id}` })} data-part={part.id} hidden={part.id !== chosen?.id}>
           {part.content}
         </div>
       ))}

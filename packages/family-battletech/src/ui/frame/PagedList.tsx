@@ -14,6 +14,8 @@ interface Props {
   readonly items: readonly PagedItem[];
   readonly noun: readonly [one: string, many: string];
   readonly size?: number;
+  /** The section the list belongs to, where a page has several lists of the same things: its search and its pages are named for it. */
+  readonly of?: string | undefined;
   readonly className?: string;
   /** The list's own class of row. */
   readonly rowClassName?: string;
@@ -21,7 +23,7 @@ interface Props {
   readonly open?: string | undefined;
 }
 
-export function PagedList({ items, noun, size = 10, className = "bt-list", rowClassName, open }: Props) {
+export function PagedList({ items, noun, of, size = 10, className = "bt-list", rowClassName, open }: Props) {
   const id = useId();
   const pageOf = (key: string | undefined): number => Math.floor(Math.max(0, items.findIndex((item) => item.key === key)) / size) + 1;
   const [query, setQuery] = useState("");
@@ -32,6 +34,7 @@ export function PagedList({ items, noun, size = 10, className = "bt-list", rowCl
     setQuery("");
     setAsked(pageOf(open));
   }
+  const many = of === undefined ? noun[1] : `${noun[1]}: ${of}`;
   const words = searchWords(query);
   const found = items.filter((item) => words.every((word) => item.text.toLowerCase().includes(word)));
   const pages = Math.max(1, Math.ceil(found.length / size));
@@ -41,7 +44,7 @@ export function PagedList({ items, noun, size = 10, className = "bt-list", rowCl
     <>
       {items.length > size * 2 && (
         <div className="bt-field">
-          <label htmlFor={id}>{`Search the ${noun[1]}`}</label>
+          <label htmlFor={id}>{`Search the ${many}`}</label>
           <input
             id={id}
             type="search"
@@ -65,7 +68,7 @@ export function PagedList({ items, noun, size = 10, className = "bt-list", rowCl
         <div className="bt-paged">
           <p role="status">{`${String(found.length)} ${found.length === 1 ? noun[0] : noun[1]}.${pages > 1 ? ` Page ${String(page)} of ${String(pages)}.` : ""}`}</p>
           {pages > 1 && (
-            <nav className="sr-pager" aria-label={`Pages of the ${noun[1]}`}>
+            <nav className="sr-pager" aria-label={`Pages of the ${many}`}>
               <button type="button" className="sr-button sr-button--secondary" aria-label="Previous page" disabled={page === 1} onClick={() => { setAsked(page - 1); }}>
                 Previous
               </button>

@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, expect, expectPage, putAsCompositionForce, putAsFormationForce, test } from "./fixtures";
+import { DEV, expect, expectPage, putAsCompositionForce, putAsFormationForce, test, openTab } from "./fixtures";
 
 const FORCE = `${DEV}/battletech/alpha-strike/force?id=formation-force`;
 
@@ -106,6 +106,7 @@ test("give two pilots abilities and the force command abilities, see them on the
 
   // At Introductory the ability steps are not offered, but what the force already holds stays in view.
   await page.goto(`${DEV}/battletech/alpha-strike/home`);
+  await openTab(page, "Forces");
   await expectPage(page.getByLabel("Rules level")).toBeEnabled();
   await page.getByLabel("Rules level").selectOption("introductory");
   // Open the force from the home list, inside the app, so the setting just made is the one the force page reads.

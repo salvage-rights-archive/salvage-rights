@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 import type { Page } from "@playwright/test";
-import { ACES, DEV, expect, expectPage, pickToken, saveAcesCard, saveAcesCommand, saveAsUnit, test } from "./fixtures";
+import { ACES, DEV, expect, expectPage, openTab, pickToken, saveAcesCard, saveAcesCommand, saveAsUnit, test } from "./fixtures";
 
 // Every card here is invented. No printed card, photo or scan is used.
 
@@ -46,6 +46,7 @@ test("enter an invented card, find it after a reload, see it in the library, and
   await expect(page.getByRole("heading", { name: "Brawler" })).toBeVisible();
   await expect(page.getByText(/Missing cards 1, 2, 4, 5, 6/)).toBeVisible();
 
+  await openTab(page, "Library file");
   const download = page.waitForEvent("download");
   await page.getByRole("button", { name: "Export library" }).click();
   const file = await download;
@@ -57,6 +58,7 @@ test("enter an invented card, find it after a reload, see it in the library, and
   expect(library.cards).toHaveLength(1);
   expect(library.photos).toBeUndefined();
 
+  await openTab(page, "Behaviour decks");
   await page.getByRole("button", { name: "Delete Brawler card 3" }).click();
   await page.getByRole("group", { name: "Confirm delete" }).getByRole("button", { name: "Delete" }).click();
   await expect(page.getByText("No behaviour cards recorded yet.")).toBeVisible();
@@ -75,6 +77,7 @@ test("a new player is offered our sample cards, can start a game with them, keep
   await expectPage(page.getByText("Added the sample cards and the sample lance.")).toBeVisible();
   await expectPage(page.getByRole("heading", { name: "Try our sample cards" })).toBeHidden();
   await expectPage(page.getByText("Sample deck. All 6 cards recorded")).toHaveCount(2);
+  await openTab(page, "Command decks");
   await expectPage(page.getByRole("heading", { name: "Sample Captain" })).toBeVisible();
   await fitsPhone(page, "the library with samples");
 
@@ -89,6 +92,7 @@ test("a new player is offered our sample cards, can start a game with them, keep
   await expectPage(page.getByRole("heading", { level: 2, name: "Turn 1: Initiative" })).toBeVisible();
 
   await page.goto(`${DEV}${ACES}/cards`);
+  await openTab(page, "Library file");
   const download = page.waitForEvent("download");
   await page.getByRole("button", { name: "Export library" }).click();
   const path = testInfo.outputPath("library.json");
@@ -197,6 +201,7 @@ test("an invented commander card A is entered at 320 px, with a special order an
   await fitsPhone(page, "support card");
 
   await page.goto(`${DEV}${ACES}/cards`);
+  await openTab(page, "Support cards");
   await expectPage(page.getByRole("heading", { name: "Invented Marshal (Invented House)" })).toBeVisible();
   await expect(page.getByText("Recorded A. Missing B, C, D, E.")).toBeVisible();
   await expect(page.getByText("1 of 5 recorded. Missing Forced withdrawal, Movement objective, Destroy objective, Indirect attacks.")).toBeVisible();
@@ -206,6 +211,7 @@ test("an invented commander card A is entered at 320 px, with a special order an
 
 async function addUnits(page: Page, side: string, names: string[], pv: number): Promise<void> {
   for (const name of names) {
+    await openTab(page, "Automated force");
     await page.getByLabel(`Add a unit to ${side}`).selectOption({ label: `${name} (PV ${String(pv)})` });
     await page.getByRole("button", { name: `Add to ${side}`, exact: true }).click();
   }

@@ -2,7 +2,7 @@ import "fake-indexeddb/auto";
 import { act, cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
-import { RouterProvider, createMemoryRouter } from "react-router";
+import { MemoryRouter, RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
@@ -27,7 +27,7 @@ afterEach(cleanup);
 
 describe("the AeroTech printed designs, as the list shows them", () => {
   it("lists AeroTech (1986)'s ten under Fighters and DropShips, each OFFICIAL with its page, the slips said in words", () => {
-    const view = render(<AeroReadyMadeList editionId="aerotech-1986" catalog={catalog} onAdd={() => undefined} />);
+    const view = render(<AeroReadyMadeList editionId="aerotech-1986" catalog={catalog} onAdd={() => undefined} />, { wrapper: MemoryRouter });
     expect(within(view.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "DropShips"]);
     const rows = within(view.container).getAllByRole("listitem");
     expect(rows).toHaveLength(10);
@@ -44,7 +44,7 @@ describe("the AeroTech printed designs, as the list shows them", () => {
   });
 
   it("offers each edition its own designs, and the Manual of 1987, which prints none, the magazine fighters of its year", () => {
-    const at2 = render(<AeroReadyMadeList editionId="aerotech2" catalog={catalog} onAdd={() => undefined} />);
+    const at2 = render(<AeroReadyMadeList editionId="aerotech2" catalog={catalog} onAdd={() => undefined} />, { wrapper: MemoryRouter });
     // The book's own worked fighter, then the Record Sheets' designs under headings that name the readout they came from, then Sampson Mechanized Industries' eight (Fan-made).
     const rows = everyDesign(within(at2.container).getAllByRole("listitem")).map((row) => row.textContent);
     expect(rows).toHaveLength(81);
@@ -53,10 +53,10 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     expect(rows.find((row) => row?.startsWith("SYD Z1 Seydlitz"))).toContain("p. 18, OFFICIAL");
     expect(within(at2.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "Record Sheets, from TRO 3025: Conventional fighters", "Record Sheets, from TRO 3025: Fighters", "Record Sheets, from TRO 3025: DropShips", "Record Sheets, from AeroTech 2: Conventional fighters", "Record Sheets, from TRO 3026: Conventional fighters", "Record Sheets, from AeroTech (1986): Fighters", "Record Sheets, from AeroTech 2: Fighters", "More designs for this edition"]);
     cleanup();
-    const revised = render(<AeroReadyMadeList editionId="aerotech2-revised" catalog={catalog} onAdd={() => undefined} />);
+    const revised = render(<AeroReadyMadeList editionId="aerotech2-revised" catalog={catalog} onAdd={() => undefined} />, { wrapper: MemoryRouter });
     expect(within(revised.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "WarShips", "More designs for this edition"]);
     cleanup();
-    const manual = render(<AeroReadyMadeList editionId="manual-1987" catalog={catalog} onAdd={() => undefined} />);
+    const manual = render(<AeroReadyMadeList editionId="manual-1987" catalog={catalog} onAdd={() => undefined} />, { wrapper: MemoryRouter });
     const fromMagazine = everyDesign(within(manual.container).getAllByRole("listitem")).map((row) => row.textContent ?? "");
     expect(fromMagazine).toHaveLength(7);
     for (const row of fromMagazine) expect(row).toContain("OFFICIAL");
@@ -64,7 +64,7 @@ describe("the AeroTech printed designs, as the list shows them", () => {
 
   it("lists BattleTechnology's designs OFFICIAL in the FASA-era editions and Licensed non-canon, not OFFICIAL, in the later ones, with the slips said in words", () => {
     const rowsOf = (edition: string) => {
-      const view = render(<AeroReadyMadeList editionId={edition} catalog={catalog} onAdd={() => undefined} />);
+      const view = render(<AeroReadyMadeList editionId={edition} catalog={catalog} onAdd={() => undefined} />, { wrapper: MemoryRouter });
       const rows = everyDesign(within(view.container).getAllByRole("listitem")).map((row) => row.textContent ?? "");
       cleanup();
       return rows;
@@ -85,7 +85,7 @@ describe("the AeroTech printed designs, as the list shows them", () => {
   it("takes one into the player's units as a design of this edition under an id of its own, OFFICIAL as printed", async () => {
     const user = userEvent.setup();
     const add = vi.fn<(made: AeroRecord) => void>();
-    render(<AeroReadyMadeList editionId="aerotech-1986" catalog={catalog} onAdd={add} />);
+    render(<AeroReadyMadeList editionId="aerotech-1986" catalog={catalog} onAdd={add} />, { wrapper: MemoryRouter });
     await user.click(screen.getByRole("button", { name: "Add Thunderbird" }));
     await user.click(screen.getByRole("button", { name: "Add Thunderbird" }));
     expect(add).toHaveBeenCalledTimes(2);

@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, clippedSelects, expect, expectPage, test } from "./fixtures";
+import { clippedSelects, DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const CLASSIC = "/battletech/classic";
 
@@ -14,6 +14,7 @@ async function chooseTheme(page: Page, theme: "Light" | "Dark") {
 async function startSv(page: Page, name: string, motive: string, tons: string): Promise<string> {
   await page.goto(`${DEV}${CLASSIC}/home?type=support-vehicle`);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Year").fill("3060");
   await form.getByLabel("Kind", { exact: true }).selectOption(motive);

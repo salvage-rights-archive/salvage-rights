@@ -1,5 +1,5 @@
 import type { Page } from "@playwright/test";
-import { DEV, expect, expectPage, test } from "./fixtures";
+import { DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const ALPHA = "/battletech/alpha-strike";
 const AERO = "/battletech/aerotech";
@@ -72,6 +72,7 @@ test("convert a saved fighter and a saved DropShip to Alpha Strike and open thei
   await expectPage(pick.locator("option")).toHaveCount(3);
 
   // The fighter: thrust 6, armor 4 (120 points over 30), structure from its Structural Integrity.
+  await openTab(page, "Import and convert");
   await pick.selectOption({ label: "Probe PF-1" });
   await page.getByRole("button", { name: "Work out the aerospace card" }).click();
   await expect(page.getByRole("status").filter({ hasText: "Point Value" })).toContainText("BOMB2");
@@ -87,6 +88,7 @@ test("convert a saved fighter and a saved DropShip to Alpha Strike and open thei
   // The DropShip: its card has the firing arcs of a spheroid craft.
   await page.goto(`${DEV}${ALPHA}/home`);
   await expectPage(page.getByLabel("Aerospace unit", { exact: true }).locator("option")).toHaveCount(3);
+  await openTab(page, "Import and convert");
   await page.getByLabel("Aerospace unit", { exact: true }).selectOption({ label: "Probe PD-1" });
   await page.getByRole("button", { name: "Work out the aerospace card" }).click();
   await expect(page.getByRole("status").filter({ hasText: "Point Value" })).toContainText("VLG");

@@ -1,5 +1,5 @@
 import { readFile } from "node:fs/promises";
-import { CLASSIC, DEV, FAKE_KEY, MECH_NAME, expect, expectPage, importMech, test } from "./fixtures";
+import { CLASSIC, DEV, expect, expectPage, FAKE_KEY, importMech, MECH_NAME, openTab, test } from "./fixtures";
 
 const HOME = `${DEV}${CLASSIC}/home`;
 
@@ -106,6 +106,7 @@ test("export a 'Mech to a file, delete it and import the file back", async ({ pa
 test("build a Land-Air 'Mech through the form and see its rules level, conversion parts and weight in the editor", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Hawk");
   await form.getByLabel("Rules level").selectOption("experimental");
   await form.getByLabel("Configuration").selectOption({ label: "Land-Air 'Mech" });
@@ -125,6 +126,7 @@ test("build a Land-Air 'Mech through the form and see its rules level, conversio
 test("build an IndustrialMech through the form, set its configuration to a quad and reach its record sheet", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Hauler");
   await form.getByLabel("Type", { exact: true }).selectOption({ label: "IndustrialMech" });
   await expect(form.getByLabel("Configuration").locator("option")).toHaveText(["Biped", "Quad"]);
@@ -169,6 +171,7 @@ test("the chosen era's full name and years show under the Era select on a phone 
     await page.setViewportSize({ width, height });
     await page.goto(HOME);
     const form = page.getByRole("form", { name: "Build a new one" });
+    await openTab(page, "New");
     await form.getByLabel("Year").fill("3025");
     await expect(form.getByLabel("Era")).toHaveValue("late-succession-war-renaissance");
     const caption = form.getByText("Late Succession War - Renaissance (3020-3049)", { exact: true });
@@ -182,6 +185,7 @@ test("the chosen era's full name and years show under the Era select on a phone 
 test("build a tripod through the form and reach its record sheet", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Strider");
   await form.getByLabel("Tonnage").selectOption("55");
   await form.getByLabel("Rules level").selectOption("advanced");
@@ -201,6 +205,7 @@ test("build a tripod through the form and reach its record sheet", async ({ page
 test("build Thunder's six-legged hexapod at the Fan-made level and reach its record sheet with all six legs", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Crawler");
   await form.getByLabel("Tonnage").selectOption("60");
   await form.getByLabel("Rules level").selectOption("fan-made");
@@ -219,6 +224,7 @@ test("build Thunder's six-legged hexapod at the Fan-made level and reach its rec
 test("change the rules level in the editor and see the picker and the rules check change", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Strider");
   await form.getByLabel("Tonnage").selectOption("55");
   // The build form offers only the body types the level allows: no tripod at Standard.
@@ -258,6 +264,7 @@ test("change the rules level in the editor and see the picker and the rules chec
 test("build a 50-ton biped, place a medium laser and see BV2 and cost under the rules check change with the pilot", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Hammer");
   await form.getByLabel("Tonnage").selectOption("50");
   // Built under the Core Rulebook: the editor header names the edition and the calculator cites that play book.
@@ -300,6 +307,7 @@ test("pick an era and a tech base in the editor and see the picker's groups and 
   await page.setViewportSize({ width: 1400, height: 1400 });
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Sorter");
   await form.getByLabel("Rules level").selectOption("experimental");
   await form.getByLabel("Year").fill("3060");
@@ -360,6 +368,7 @@ test("pick an era and a tech base in the editor and see the picker's groups and 
 test("build an OmniMech, add a configuration, compare them and reach a configuration's record sheet", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Falcon");
   await form.getByLabel("Type", { exact: true }).selectOption({ label: "OmniMech" });
   await form.getByLabel("Tech base").selectOption("clan");
@@ -404,6 +413,7 @@ async function buildThrough(page: import("@playwright/test").Page, fill: (form: 
 test("build a QuadVee by keyboard, see its crew, conversion and weight, and reach a sheet with a gunner, in a 320 px window", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 700 });
   await buildThrough(page, async (form) => {
+    await openTab(page, "New");
     await form.getByLabel("Name").fill("Horse");
     await form.getByLabel("Rules level").selectOption("advanced");
     await form.getByLabel("Year").fill("3140");
@@ -426,6 +436,7 @@ test("build a QuadVee by keyboard, see its crew, conversion and weight, and reac
 
 test("build a 150-ton superheavy 'Mech and a Primitive BattleMech through the form", async ({ page }) => {
   await buildThrough(page, async (form) => {
+    await openTab(page, "New");
     await form.getByLabel("Name").fill("Omega");
     await form.getByLabel("Rules level").selectOption("advanced");
     await form.getByLabel("Year").fill("3080");
@@ -466,6 +477,7 @@ test("the Classic home shows one kind of unit at a time, the switch is reachable
   await expect(page).toHaveURL(/\?type=vehicle$/);
   await expect(page.getByRole("heading", { level: 2, name: "Your vehicles" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Your 'Mechs" })).toHaveCount(0);
+  await openTab(page, "Import");
   await expect(page.getByRole("heading", { level: 2, name: "Import combat vehicles" })).toBeVisible();
   // A 'Mech file on the vehicle page imports nothing and offers the switch.
   const mtf = "chassis:Test Strider\nmodel:TS-1\nmass:50\n";

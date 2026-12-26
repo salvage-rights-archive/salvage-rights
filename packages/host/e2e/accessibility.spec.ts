@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { ACES, CLASSIC, DEV, FAKE_KEY, FREE, GOTHIC, answerQuestions, buildGothicForce, expect, expectPage, importMech, putAsUnits, saveAcesCard, saveAcesCommand, saveAsUnit, startGothicBox, test } from "./fixtures";
+import { ACES, answerQuestions, buildGothicForce, CLASSIC, DEV, expect, expectPage, FAKE_KEY, FREE, GOTHIC, importMech, openTab, putAsUnits, saveAcesCard, saveAcesCommand, saveAsUnit, startGothicBox, test } from "./fixtures";
 
 async function chooseTheme(page: Page, base: string, theme: "Light" | "Dark") {
   await page.goto(`${base}/settings`);
@@ -52,6 +52,7 @@ test("the Unlimited markers on the build form are text, reachable by keyboard an
     await chooseTheme(page, DEV, theme);
     await page.goto(`${DEV}${CLASSIC}/home`);
     const form = page.getByRole("form", { name: "Build a new one" });
+    await openTab(page, "New");
     await form.getByLabel("Rules level").selectOption("unlimited");
     await form.getByLabel("Year").fill("2400");
     await expectPage(form.getByLabel("Configuration").getByRole("option", { name: "Tripod (not yet)", exact: true })).toHaveCount(1);
@@ -88,6 +89,7 @@ test("an OmniMech editor, base and comparison have no axe violations in either t
   test.setTimeout(120_000);
   await page.goto(`${DEV}${CLASSIC}/home`);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Falcon");
   await form.getByLabel("Type", { exact: true }).selectOption({ label: "OmniMech" });
   await form.getByLabel("Year").fill("3060");
@@ -109,6 +111,7 @@ test("an OmniVehicle editor, base, comparison and sheet have no axe violations i
   test.setTimeout(120_000);
   await page.goto(`${DEV}${CLASSIC}/home?type=vehicle`);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Hephaestus");
   await form.getByLabel("Kind", { exact: true }).selectOption("hover");
   await form.getByLabel("Year").fill("3060");
@@ -183,6 +186,7 @@ test("the Alpha Strike home and unit pages have no axe violations in either them
 test("the Alpha Strike home with a Mordel key saved has no axe violations in either theme, and fits 320 px", async ({ page }) => {
   test.setTimeout(90_000);
   await page.goto(`${DEV}/battletech/alpha-strike/home`);
+  await openTab(page, "Import and convert");
   await page.getByLabel("Mordel key").fill(FAKE_KEY);
   await page.getByRole("button", { name: "Save key" }).click();
   await expectPage(page.getByLabel("Unit number or address")).toBeVisible();
@@ -200,6 +204,7 @@ test("the Alpha Strike force page and the home with forces have no axe violation
   test.setTimeout(90_000);
   await saveAsUnit(page, DEV, "Archer", 35);
   await page.goto(`${DEV}/battletech/alpha-strike/home`);
+  await openTab(page, "Forces");
   await page.getByRole("button", { name: "Start a new force" }).click();
   await page.getByLabel("PV limit").fill("20");
   await page.getByLabel("Unit", { exact: true }).selectOption({ label: "Archer (PV 35)" });
@@ -302,6 +307,7 @@ test("the Aces game setup, every phase of the game page and the home with a game
     await page.goto(`${DEV}${ACES}/new-game`);
     await page.getByLabel("Add a unit to your force").selectOption({ label: "Mine A (PV 20)" });
     await page.getByRole("button", { name: "Add to your force", exact: true }).click();
+    await openTab(page, "Automated force");
     await page.getByLabel("Add a unit to automated force").selectOption({ label: "Theirs A (PV 20)" });
     await page.getByRole("button", { name: "Add to automated force", exact: true }).click();
     await scan(page, theme, "the new game form");
@@ -382,6 +388,7 @@ test("the Gothic Abomination units page, its form, a custom form and a unit shee
     await page.goto(`${DEV}${GOTHIC}/abominations`);
     await expectPage(page.getByLabel("Import a file")).toBeEnabled();
     await scan(page, theme, "the units page");
+    await openTab(page, "Add a unit");
     await page.getByRole("button", { name: "Add Werebeast" }).click();
     await page.getByLabel("Label").fill("Pack");
     await scan(page, theme, "the unit form");
@@ -433,6 +440,7 @@ test("the Gothic Abomination tracker, empty and with a unit on the table, has no
     await page.goto(`${DEV}${GOTHIC}/abominations`);
     await expectPage(page.getByLabel("Import a file")).toBeEnabled();
     if (theme === "Light") {
+      await openTab(page, "Add a unit");
       await page.getByRole("button", { name: "Add Tyrant" }).click();
       await page.getByLabel("Label").fill("Claws");
       await page.getByRole("button", { name: "Save", exact: true }).click();
@@ -451,6 +459,7 @@ test("patchwork armor in the editor and on the record sheet: axe clean in both t
   test.setTimeout(120_000);
   await page.goto(`${DEV}${CLASSIC}/home`);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Patch");
   await form.getByLabel("Rules level").selectOption("advanced");
   await form.getByLabel("Year").fill("3080");
@@ -495,6 +504,7 @@ test("a QuadVee, a superheavy 'Mech and a Primitive BattleMech: editor and sheet
   for (const spec of specs) {
     await page.goto(`${DEV}${CLASSIC}/home`);
     const form = page.getByRole("form", { name: "Build a new one" });
+    await openTab(page, "New");
     await form.getByLabel("Name").fill(spec.name);
     await form.getByLabel("Rules level").selectOption(spec.level);
     await form.getByLabel("Year").fill(spec.year);
@@ -525,6 +535,7 @@ test("an OmniFighter editor, base, comparison and sheet have no axe violations i
   await page.goto(`${DEV}/battletech/aerotech/home`);
   await expectPage(page.getByLabel("Import a file")).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new unit" });
+  await openTab(page, "Build a new unit");
   await form.getByLabel("Name").fill("Sabutai");
   await form.getByLabel("Year").fill("3060");
   await form.getByLabel(/^Omni/).check();

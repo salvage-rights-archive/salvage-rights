@@ -3,7 +3,7 @@
 // from the same older book. Each is scanned with axe in both themes and at 320 px; screenshots go to renders-pending\master-rules.
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { CLASSIC, DEV, expect, expectPage, test } from "./fixtures";
+import { CLASSIC, DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const HOME = `${DEV}${CLASSIC}/home`;
 
@@ -11,6 +11,7 @@ async function build(page: Page, name: string, type: string, techBase?: "clan") 
   await page.goto(type === "Tracked" ? `${HOME}?type=vehicle` : HOME);
   await page.getByLabel("Edition", { exact: true }).selectOption("total-warfare");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Year").fill("3060");
   if (techBase) await form.getByLabel("Tech base").selectOption(techBase);

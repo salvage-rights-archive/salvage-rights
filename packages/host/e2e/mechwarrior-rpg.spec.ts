@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, expect, expectPage, importMech, test } from "./fixtures";
+import { DEV, expect, expectPage, importMech, openTab, test } from "./fixtures";
 
 // The MechWarrior RPG tile opens six cards, one for each book; each card opens that book's own page with its Character to pilot converter.
 // Every page passes axe in both themes and fits a 320 px screen with touch targets of 44 px.
@@ -41,8 +41,10 @@ test("the tile opens six book cards and each opens its own page with the book's 
     await expect(page).toHaveURL(new RegExp(`/battletech/mechwarrior-rpg/${book.id}$`));
     await expectPage(page.getByRole("heading", { level: 1 })).toHaveText(book.title);
     const about = page.getByRole("region", { name: "About this book" });
+    await openTab(page, "About this book");
     await expect(about).toContainText(book.publisher);
     await expect(about).toContainText(book.year);
+    await openTab(page, "Character to pilot");
     await expect(page.getByRole("region", { name: "Character to pilot" })).toBeVisible();
     await expect(page.getByRole("region", { name: "What the wargame uses" })).toContainText("Source:");
     await expect(page.getByLabel("Which book is the character from?")).toHaveCount(0);
@@ -129,6 +131,7 @@ test("a MechWarrior is built step by step, its record sheet prints on one page, 
 
   await page.getByRole("link", { name: "Your characters" }).click();
   await expectPage(page.getByRole("link", { name: "Ann Lee", exact: true })).toBeVisible();
+  await openTab(page, "Character to pilot");
   await page.getByLabel("From a saved character").selectOption({ label: "Ann Lee" });
   await expect(page.getByLabel("DEX (Dexterity)")).toHaveValue("8");
   await expect(page.getByLabel("Pilot's name (optional)")).toHaveValue("Ann Lee");

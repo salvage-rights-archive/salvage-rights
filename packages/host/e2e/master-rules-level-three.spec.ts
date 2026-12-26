@@ -2,7 +2,7 @@
 // armor, its record sheet, its Battle Value steps, with axe in both themes and no sideways scroll at 320 px.
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { CLASSIC, DEV, expect, expectPage, test } from "./fixtures";
+import { CLASSIC, DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const HOME = `${DEV}${CLASSIC}/home`;
 
@@ -30,6 +30,7 @@ test("the level control under the edition names Level Two, Level Three and the l
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   const level = form.getByLabel("Rules level");
+  await openTab(page, "New");
   await expect(level.locator("option")).toHaveText(["Level Two", "Level Three", "Licensed non-canon", "Fan-made", "Unlimited"]);
   await expect(level).toHaveValue("standard");
   await expect(form.getByText("What a tournament plays. BattleTech Master Rules, Revised Edition (FanPro), p. 6.")).toBeVisible();
@@ -44,6 +45,7 @@ test("build a Level Three 'Mech with an XXL engine, a Thunderbolt and patchwork 
   await page.goto(HOME);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Thorn");
   await form.getByLabel("Tonnage").selectOption("60");
   await form.getByLabel("Rules level").selectOption("experimental");
@@ -102,6 +104,7 @@ test("build a Level Three vehicle with sponsons and a bulldozer; see its Level T
   await page.goto(`${HOME}?type=vehicle`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Thorn Tank");
   await form.getByLabel("Kind", { exact: true }).selectOption("tracked");
   await form.getByLabel("Tonnage").fill("40");
@@ -155,6 +158,7 @@ test("build a Level Three LRM platoon with ECM suits; see its figures with Maxim
   await page.goto(`${HOME}?type=infantry`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Far Shot");
   await form.getByLabel("Rules level").selectOption("experimental");
   await form.getByLabel("Platoon type").selectOption({ label: "Foot platoon, LRMs" });

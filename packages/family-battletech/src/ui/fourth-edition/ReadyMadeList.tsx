@@ -15,12 +15,13 @@ import { teamSampleListFor } from "../../data/team-samples";
 import type { ReadyMadeUnit } from "../../rules/ready-made";
 import { correctionsOfDesign } from "../../rules/ready-made-print-corrections";
 import { isPrintCorrection } from "../../data/print-correction";
-import { useMemo, useState } from "react";
+import { Fragment, useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import { groupByChassis, massText } from "../fan-tro/chassis-groups";
 import type { ChassisGroup } from "../fan-tro/chassis-groups";
 import ModelPicker from "../fan-tro/ModelPicker";
 import { PagedList } from "../frame/PagedList";
+import { PagePart, PageTabs } from "../frame/PageTabs";
 
 export type { ReadyMadeUnit };
 
@@ -212,24 +213,23 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
       <Notes lines={notesOf(design)} />
     </>
   );
-  return (
-    <div className="bt-ready">
-      <h3 id="bt-ready-heading">{designs.length === 0 ? "Ready-made units" : byBook ? "The book\u2019s ready-made units" : "The box\u2019s ready-made 'Mechs"}</h3>
-      {designs.length > 0 && (
-        <p className="bt-hint">
-          {byBook
-            ? "The designs the edition\u2019s own books print, each OFFICIAL as printed, grouped under the book it is printed in. One taken is a design of this edition: open it, change it, or copy it to another edition."
-            : `The ${box?.word ?? ""} record sheets the box prints, grouped by the year each sheet gives as its Technology Base. One taken is a design of this edition: open it, change it, or copy it to another edition.`}
-        </p>
-      )}
-      {groups.map((group) => (
-        <section key={group.key} aria-labelledby={`bt-ready-${group.key}`}>
+  // The sections of the list: a book's designs by kind, then the edition's others and our own reconstructions.
+  const sections: { id: string; name: string; node: ReactNode }[] = groups.map((group) => ({
+    id: group.key,
+    name: group.label,
+    node: (
+        <section aria-labelledby={`bt-ready-${group.key}`}>
           <h4 id={`bt-ready-${group.key}`}>{group.label}</h4>
-          <OwnGroup designs={group.designs} build={build} catalog={catalog} where={where} row={ownRow} />
+          <OwnGroup of={group.label} designs={group.designs} build={build} catalog={catalog} where={where} row={ownRow} />
         </section>
-      ))}
-      {others.length > 0 && (
-        <section key="other-designs" aria-labelledby="bt-ready-other-designs">
+    ),
+  }));
+  if (others.length > 0)
+    sections.push({
+      id: "other-designs",
+      name: "More designs",
+      node: (
+        <section aria-labelledby="bt-ready-other-designs">
           <h4 id="bt-ready-other-designs">More designs for this edition</h4>
           <p className="bt-hint">
             Designs the edition prints outside its own list: the book’s worked example, a magazine page, the backs of its kit boxes and a kit booklet. A design the
@@ -237,6 +237,7 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
           </p>
           <PagedList
             noun={DESIGNS}
+            of={groups.length > 0 ? "more for this edition" : undefined}
             rowClassName="bt-ready__row"
             items={othersByChassis.map((group) => ({
               key: group.key,
@@ -245,9 +246,14 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
             }))}
           />
         </section>
-      )}
-      {reconstructions.length > 0 && (
-        <section key="reconstructions" aria-labelledby="bt-ready-reconstructions">
+      ),
+    });
+  if (reconstructions.length > 0)
+    sections.push({
+      id: "reconstructions",
+      name: "Our reconstructions",
+      node: (
+        <section aria-labelledby="bt-ready-reconstructions">
           <h4 id="bt-ready-reconstructions">Our reconstructions of kit designs</h4>
           <p className="bt-hint">
             Designs the kits only label (an assembly sheet names the droid and its weapons and prints no figure). These are our own builds under this edition{"’"}s
@@ -279,17 +285,41 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
             ))}
           </ul>
         </section>
+      ),
+    });
+  return (
+    <div className="bt-ready">
+      <h3 id="bt-ready-heading">{designs.length === 0 ? "Ready-made units" : byBook ? "The book\u2019s ready-made units" : "The box\u2019s ready-made 'Mechs"}</h3>
+      {designs.length > 0 && (
+        <p className="bt-hint">
+          {byBook
+            ? "The designs the edition\u2019s own books print, each OFFICIAL as printed, grouped under the book it is printed in. One taken is a design of this edition: open it, change it, or copy it to another edition."
+            : `The ${box?.word ?? ""} record sheets the box prints, grouped by the year each sheet gives as its Technology Base. One taken is a design of this edition: open it, change it, or copy it to another edition.`}
+        </p>
+      )}
+      {byBook && sections.length > 2 ? (
+        // Several long lists: one at a time.
+        <PageTabs label="Ready-made designs" local>
+          {sections.map((section) => (
+            <PagePart key={section.id} id={section.id} name={section.name}>
+              {section.node}
+            </PagePart>
+          ))}
+        </PageTabs>
+      ) : (
+        sections.map((section) => <Fragment key={section.id}>{section.node}</Fragment>)
       )}
     </div>
   );
 }
 
 /** A section's designs, each chassis one entry. Hooks cannot run inside the sections' loop, so each section is its own component. */
-function OwnGroup<T>({ designs, build, catalog, where, row }: { designs: readonly ReadyMadeDesign[]; build: (designId: string, catalog: Catalog) => T; catalog: Catalog; where: (design: ReadyMadeDesign) => string; row: (design: ReadyMadeDesign) => ReactNode }) {
+function OwnGroup<T>({ of, designs, build, catalog, where, row }: { of: string; designs: readonly ReadyMadeDesign[]; build: (designId: string, catalog: Catalog) => T; catalog: Catalog; where: (design: ReadyMadeDesign) => string; row: (design: ReadyMadeDesign) => ReactNode }) {
   const groups = useChassisGroups(designs, build, catalog);
   return (
     <PagedList
       noun={DESIGNS}
+      of={of}
       rowClassName="bt-ready__row"
       items={groups.map((group) => ({ key: group.key, text: textOf(group), node: <ChassisEntry group={group} build={build} catalog={catalog} where={where} row={row} /> }))}
     />

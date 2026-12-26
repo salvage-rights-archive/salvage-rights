@@ -1,4 +1,4 @@
-import { CLASSIC, DEV, expect, test } from "./fixtures";
+import { CLASSIC, DEV, expect, openTab, test } from "./fixtures";
 
 // A Land-Air 'Mech's three modes under two books: the editor's panel and the second sheet give each mode's figures and name the book they follow.
 const HOME = `${DEV}${CLASSIC}/home`;
@@ -7,6 +7,7 @@ test("build a Land-Air 'Mech under the Manual: the modes panel and the second sh
   await page.goto(HOME);
   await page.getByLabel("Edition", { exact: true }).selectOption("manual-1987");
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Wasp");
   await form.getByLabel("Configuration").selectOption({ label: "Land-Air 'Mech" });
   await form.getByRole("button", { name: "Start building" }).click();
@@ -27,6 +28,7 @@ test("build a Land-Air 'Mech under the Manual: the modes panel and the second sh
 test("build a Land-Air 'Mech under the current rules: AirMech Cruise and Flank, Safe and Maximum Thrust, 80 fuel points", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
+  await openTab(page, "New");
   await form.getByLabel("Name").fill("Hawk");
   await form.getByLabel("Rules level").selectOption("experimental");
   await form.getByLabel("Configuration").selectOption({ label: "Land-Air 'Mech" });

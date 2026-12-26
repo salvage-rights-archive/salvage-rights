@@ -2,7 +2,7 @@ import "fake-indexeddb/auto";
 import { act, cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
-import { RouterProvider, createMemoryRouter } from "react-router";
+import { MemoryRouter, RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { BS_CATALOG, bsDesignId } from "../../../data/battlespace-catalog";
 import { loadCatalog } from "../../../rules/catalog";
@@ -45,7 +45,7 @@ const savedFury = async (): Promise<AeroRecord> => {
 
 describe("BattleSpace's list of printed designs", () => {
   it("lists the 90 under five headings and the magazines' twelve and Sampson's eight under another, each OFFICIAL with its Sourcebook page but Sampson's (Fan-made) and the 15-ton Gadfly (too light for the book), the slips said in words", () => {
-    const view = render(<AeroReadyMadeList editionId="battlespace" catalog={catalog} onAdd={() => undefined} />);
+    const view = render(<AeroReadyMadeList editionId="battlespace" catalog={catalog} onAdd={() => undefined} />, { wrapper: MemoryRouter });
     expect(within(view.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "DropShips", "JumpShips", "WarShips", "Space stations", "More designs for this edition"]);
     const rows = everyDesign(within(view.container).getAllByRole("listitem"));
     expect(rows).toHaveLength(110);
@@ -67,7 +67,7 @@ describe("BattleSpace's list of printed designs", () => {
   it("takes one into the player's units under an id of its own, as the design with its section", async () => {
     const user = userEvent.setup();
     const add = vi.fn<(made: AeroRecord) => void>();
-    render(<AeroReadyMadeList editionId="battlespace" catalog={catalog} onAdd={add} />);
+    render(<AeroReadyMadeList editionId="battlespace" catalog={catalog} onAdd={add} />, { wrapper: MemoryRouter });
     await user.click(screen.getByRole("button", { name: "Add Fury" }));
     await user.click(screen.getByRole("button", { name: "Add Fury" }));
     const [first, second] = add.mock.calls.map((call) => call[0]);

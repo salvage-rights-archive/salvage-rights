@@ -6,6 +6,12 @@ import type { Dispatch } from "@salvage-rights/shared";
  */
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
+    date: "2026-12-26",
+    kind: "added",
+    title: "We tidied the hangar",
+    text: "BattleTech has a new front page with five doors: Games, Workshop, Role-playing, Fan TROs and Rules. Fan units are sorted by type, by source or by creator, from Ground to Black Navy, and fan equipment has groups of its own. Gear that a trooper, a pilot or a crew carries has one page for the board game and the role-playing game together. A unit now links to the rules it uses, which live under Rules. The long pages are cut into tabs, so there is far less scrolling, and the map board keeps its map beside the controls. Your saved units are where you left them, and old links still work.",
+  },
+  {
     date: "2026-12-25",
     kind: "added",
     title: "A Star League Land-Air 'Mech, and rules for the card game",

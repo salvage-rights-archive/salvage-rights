@@ -3,7 +3,7 @@
 // scanned with axe at 320 px in both themes. Screenshots are Playwright's own, under `test-results`.
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { CLASSIC, DEV, expect, expectPage, test } from "./fixtures";
+import { CLASSIC, DEV, expect, expectPage, openTab, test } from "./fixtures";
 
 const HOME = `${DEV}${CLASSIC}/home`;
 
@@ -39,6 +39,7 @@ test("the box's ready-made 'Mechs are listed under the Fourth Edition alone; one
 
   await edition.selectOption("fourth-edition");
   const ready = page.locator(".bt-ready");
+  await openTab(page, "Ready-made");
   await expectPage(ready.getByRole("heading", { level: 3, name: /ready-made 'Mechs/ })).toBeVisible();
 
   // The twenty-four sheets, each OFFICIAL, grouped under the year its sheet prints (ruling 29) in ascending order.
@@ -60,7 +61,8 @@ test("the box's ready-made 'Mechs are listed under the Fourth Edition alone; one
   await commandoYear.getByRole("button", { name: "Add COM-2D Commando" }).click();
 
   // Taken, it is a design of this edition in the player's own list, with the sheet's tonnage and the box's mark.
-  await expect(page.getByRole("status")).toHaveText("Added Commando to your 'Mechs.");
+  await expect(page.getByRole("status").filter({ hasText: "Added Commando to your 'Mechs." })).toBeVisible();
+  await openTab(page, "Your 'Mechs");
   const mine = page.getByRole("region", { name: "Your 'Mechs" });
   const taken = mine.locator("li").filter({ hasText: "Commando COM-2D" });
   await expect(taken).toHaveCount(1);
@@ -97,12 +99,12 @@ test("the box's ready-made 'Mechs are listed under the Fourth Edition alone; one
   for (const theme of ["Light", "Dark"] as const) {
     await chooseTheme(page, theme);
     await page.setViewportSize({ width: 1280, height: 900 });
-    await page.goto(HOME);
+    await page.goto(`${HOME}?tab=ready`);
     await expectPage(page.getByRole("heading", { level: 3, name: /ready-made 'Mechs/ })).toBeVisible();
     await page.screenshot({ path: testInfo.outputPath(`ready-made-1280-${theme.toLowerCase()}.png`), fullPage: true });
     await page.setViewportSize({ width: 320, height: 700 });
-    await page.goto(HOME);
-    await expectPage(page.getByRole("region", { name: "Your 'Mechs" }).locator("li")).toHaveCount(3);
+    await page.goto(`${HOME}?tab=ready`);
+    await expectPage(page.getByRole("region", { name: "Your 'Mechs", includeHidden: true }).locator("li")).toHaveCount(3);
     await scan(page, theme, "the ready-made list at 320 px");
     await noSidewaysScroll(page, "the Classic home at 320 px");
     await page.screenshot({ path: testInfo.outputPath(`ready-made-320-${theme.toLowerCase()}.png`), fullPage: true });
