@@ -159,9 +159,6 @@ export default function PlayOptionsPanel({
               <input id={id} type="checkbox" checked={on} aria-describedby={`${id}-hint`} onChange={(event) => onChange(withOption(selection, option.id, event.target.checked))} />
               {option.label}
             </label>
-            <p className="bt-hint" id={`${id}-hint`}>
-              {`${option.note} ${standingLine(option, standing)}`}
-            </p>
             {on &&
               (option.settings ?? []).map((setting) => (
                 <SettingField key={setting.id} option={option} setting={setting} value={settings[setting.id] ?? setting.default} onChange={(value) => onChange(withSetting(selection, option.id, setting.id, value))} />
@@ -169,7 +166,10 @@ export default function PlayOptionsPanel({
             {on && <ScopeField option={option} scope={scopeOf(selection, option.id)} units={units} sideNames={sideNames} onChange={(scope) => onChange(withScope(selection, option.id, scope))} />}
             {on && option.notModelled !== undefined && <p className="bt-hint">{`Not played by the board: ${option.notModelled}`}</p>}
             <details>
-              <summary>{`The figures of ${option.variant ?? option.label}`}</summary>
+              <summary>{`What ${option.variant ?? option.label} does`}</summary>
+              <p className="bt-hint" id={`${id}-hint`}>
+                {`${option.note} ${standingLine(option, standing)}`}
+              </p>
               {option.tables.map((table) => (
                 <table key={table.id} className="bt-table">
                   <caption>{`${table.caption} (${table.cite})`}</caption>

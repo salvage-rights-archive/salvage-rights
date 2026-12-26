@@ -9,7 +9,7 @@ import { PLEIADES_AERO } from "../../data/pleiades-aero";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import { TEAM_SAMPLES } from "../../data/team-samples";
-import { FAN_UNITS_PAGE, ruleHref } from "./archaeology";
+import { FAN_UNITS_PAGE } from "./archaeology";
 import { UnitLinks } from "./ChassisList";
 import { UNIT_ROWS } from "./fan-lists";
 import { UNKNOWN_DESIGNER, choiceWord, designerOf, entryName, optionLabel } from "./fan-units";
@@ -17,6 +17,7 @@ import type { FanUnit, PleiadesAnySpec } from "./fan-units";
 import ModelPicker from "./ModelPicker";
 import NotFound from "./NotFound";
 import { PleiadesDesign, PleiadesSource, WithPosts, pleiadesLine } from "./PleiadesParts";
+import RulesUsed, { rulesOfUnit } from "./RulesUsed";
 import { TeamUnit } from "./TeamParts";
 import { wiringWords } from "./WiringMark";
 import "../classic.scss";
@@ -79,25 +80,19 @@ function told(unit: FanUnit, models: readonly FanUnit[], name: string): Told {
   const sample = TEAM_SAMPLES.find((one) => one.id === unit.id);
   const own = SALVAGE_RIGHTS_PUBLISHER.units.find((one) => one.id === sample?.unitId);
   if (own !== undefined) {
-    const type = SALVAGE_RIGHTS_PUBLISHER.classes.find((one) => one.id === own.classId);
     return {
       line: own.line,
       content: <TeamUnit unit={own} />,
       source: (
         <>
           <p>{SALVAGE_RIGHTS_PUBLISHER.licence}</p>
-          <p className="ft-links">
-            {type !== undefined && (
-              <Link className="bt-button bt-button--secondary" to={ruleHref(type.id)}>
-                {`${type.name}: fluff and rules`}
-              </Link>
-            )}
-            {own.idea !== undefined && (
+          {own.idea !== undefined && (
+            <p className="ft-links">
               <a className="bt-button bt-button--secondary" href={own.idea.url} target="_blank" rel="noreferrer">
                 {`The original ${own.idea.original} (archived)`}
               </a>
-            )}
-          </p>
+            </p>
+          )}
         </>
       ),
     };
@@ -189,6 +184,7 @@ export default function UnitPage() {
     >
       <p className="ft-entry__meta">{wiringWords(unit.wiring)}</p>
       {content}
+      <RulesUsed rules={rulesOfUnit(unit)} />
     </EntryPage>
   );
 }

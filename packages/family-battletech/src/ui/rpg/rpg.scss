@@ -1,7 +1,37 @@
 // Styles for the MechWarrior RPG page. Theme tokens only; every class starts with rpg-. The fields, buttons and sections are the Classic pages' (classic.scss).
 
-.rpg-pilot {
-  max-width: 48rem;
+// The character's numbers beside what the wargame makes of them, and the pilot under both.
+@media (min-width: 64rem) {
+  .rpg-convert {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 var(--sr-space-4);
+    align-items: start;
+
+    > h2,
+    > p {
+      grid-column: 1 / -1;
+    }
+
+    > section:last-child {
+      grid-column: 1;
+    }
+
+    > section:nth-of-type(2) {
+      grid-row: span 2;
+    }
+
+    .rpg-fields {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 var(--sr-space-3);
+      align-items: start;
+
+      > :not(.bt-field) {
+        grid-column: 1 / -1;
+      }
+    }
+  }
 }
 
 // One card for each book on the home page.

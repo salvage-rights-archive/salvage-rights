@@ -1,5 +1,5 @@
 import "fake-indexeddb/auto";
-import { act, cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { act, cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
@@ -12,6 +12,9 @@ import AeroReadyMadeList from "./AeroReadyMadeList";
 import { AERO_HOME } from "./routes";
 import { openAeroStorage } from "./storage";
 import { everyDesign } from "../fourth-edition/every-design";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 let catalog: Catalog;
 beforeAll(async () => {

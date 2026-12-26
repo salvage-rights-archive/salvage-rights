@@ -1,5 +1,6 @@
 // What the Fan TROs tell of the team's own units: their figures, notes and sections.
 import type { FanTroIdea, FanTroUnit } from "../../data/fan-tro";
+import { PagePart, PageTabs } from "../frame/PageTabs";
 import { Fields } from "./ArchaeologyEntries";
 import "./fan-tro.scss";
 
@@ -26,21 +27,33 @@ export function TeamUnit({ unit }: { unit: FanTroUnit }) {
   return (
     <>
       <p>{unit.summary}</p>
-      {unit.idea !== undefined && <Idea idea={unit.idea} />}
-      <Fields fields={unit.fields} />
-      {unit.sections?.map((section) => (
-        <section key={section.heading} className="ft-unit__section">
-          <h2>{section.heading}</h2>
-          <p>{section.text}</p>
-        </section>
-      ))}
-      {unit.notes !== undefined && (
-        <ul className="ft-notes">
-          {unit.notes.map((note) => (
-            <li key={note}>{note}</li>
-          ))}
-        </ul>
-      )}
+      <PageTabs label="About this unit">
+        <PagePart id="figures" name="Figures">
+          <Fields fields={unit.fields} />
+          {unit.notes !== undefined && (
+            <ul className="ft-notes">
+              {unit.notes.map((note) => (
+                <li key={note}>{note}</li>
+              ))}
+            </ul>
+          )}
+        </PagePart>
+        {unit.sections !== undefined && (
+          <PagePart id="story" name="Story">
+            {unit.sections.map((section) => (
+              <section key={section.heading} className="ft-unit__section">
+                <h2>{section.heading}</h2>
+                <p>{section.text}</p>
+              </section>
+            ))}
+          </PagePart>
+        )}
+        {unit.idea !== undefined && (
+          <PagePart id="idea" name="Whose idea">
+            <Idea idea={unit.idea} />
+          </PagePart>
+        )}
+      </PageTabs>
     </>
   );
 }

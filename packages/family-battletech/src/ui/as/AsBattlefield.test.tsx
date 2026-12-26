@@ -1,5 +1,5 @@
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter } from "react-router";
@@ -9,6 +9,9 @@ import { newAsUnit } from "../../rules/as-unit";
 import AsBattlefieldPage from "./AsBattlefieldPage";
 import AsTablePage from "./AsTablePage";
 import { openAsStorage } from "./storage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();

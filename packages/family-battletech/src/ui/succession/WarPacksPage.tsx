@@ -8,6 +8,7 @@ import {
   type WarPackAction,
   type WarPackState,
 } from "../../table/games/war-packs";
+import { PagedList } from "../frame/PagedList";
 import {
   SUCCESSION_HOME,
   SUCCESSION_JIHAD_PRINT,
@@ -67,22 +68,29 @@ export default function WarPacksPage() {
               the other sides
             </label>
           </p>
-          <ul className="bt-war-packs">
-            {WAR_PACKS.map((pack) => (
-              <li key={pack.id}>
-                <h3>{pack.title}</h3>
-                <p>
-                  {pack.years} · {String(pack.turns)} turns · {String(pack.regions.length)} named worlds · up to{" "}
-                  {String(warPackSeatCount(pack.id))} players
-                </p>
-                <p>{pack.victory}</p>
-                <button className="bt-button" type="button" onClick={() => start(pack.id)}>
-                  Start {pack.title}
-                </button>{" "}
-                {pack.id === "jihad" && <Link to={SUCCESSION_JIHAD_PRINT}>Printable set</Link>}
-              </li>
-            ))}
-          </ul>
+          <PagedList
+            className="bt-war-packs"
+            noun={["pack", "packs"]}
+            size={6}
+            items={WAR_PACKS.map((pack) => ({
+              key: pack.id,
+              text: `${pack.title} ${pack.years}`,
+              node: (
+                <>
+                  <h3>{pack.title}</h3>
+                  <p>
+                    {pack.years} · {String(pack.turns)} turns · {String(pack.regions.length)} named worlds · up to{" "}
+                    {String(warPackSeatCount(pack.id))} players
+                  </p>
+                  <p>{pack.victory}</p>
+                  <button className="bt-button" type="button" onClick={() => start(pack.id)}>
+                    Start {pack.title}
+                  </button>{" "}
+                  {pack.id === "jihad" && <Link to={SUCCESSION_JIHAD_PRINT}>Printable set</Link>}
+                </>
+              ),
+            }))}
+          />
         </section>
         <p>
           <Link className="bt-button bt-button--secondary" to={SUCCESSION_WAR_PACK_TABLE}>

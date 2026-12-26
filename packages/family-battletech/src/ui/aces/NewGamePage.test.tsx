@@ -1,5 +1,5 @@
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
@@ -13,6 +13,9 @@ import NewGamePage from "./NewGamePage";
 import { openGameStorage } from "./game-storage";
 import { ACES_GAME, ACES_HOME, ACES_NEW_GAME } from "./routes";
 import { openAcesStorage } from "./storage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 // Every unit and card here is invented for the tests.
 

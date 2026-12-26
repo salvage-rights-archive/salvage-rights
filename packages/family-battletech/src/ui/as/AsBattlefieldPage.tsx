@@ -7,6 +7,7 @@ import { offersOptional } from "../../rules/as-aids";
 import { calculatorsFor } from "../../rules/as-battlefield";
 import { CALC_GROUPS } from "../../rules/as-calc";
 import { playLevel } from "../../rules/as-force";
+import { PagePart, PageTabs } from "../frame/PageTabs";
 import AsPlayFilter from "./AsPlayFilter";
 import CalculatorCard from "./CalculatorCard";
 import { usePlaySettings } from "./playSettings";
@@ -52,41 +53,53 @@ export default function AsBattlefieldPage() {
         <p className="bt-hint">{`The same setting as on the Alpha Strike page. ${optional ? "The optional rules show." : "The optional rules show from Advanced up."}`}</p>
         <AsPlayFilter rulesOnly />
       </section>
-      {CALC_GROUPS.map((group) => {
-        const list = calculators.filter((c) => c.group === group.id);
-        return list.length === 0 ? null : (
-          <section key={group.id} className="bt-section" aria-labelledby={`as-battlefield-${group.id}`}>
-            <h2 id={`as-battlefield-${group.id}`}>{group.name}</h2>
-            <p className="bt-hint">{group.about}</p>
-            {list.map((calc) => <CalculatorCard key={calc.id} calc={calc} />)}
+      <PageTabs label="Rules for">
+        {CALC_GROUPS.flatMap((group) => {
+          const list = calculators.filter((c) => c.group === group.id);
+          return list.length === 0
+            ? []
+            : [
+                <PagePart key={group.id} id={group.id} name={group.name}>
+                  <section className="bt-section" aria-labelledby={`as-battlefield-${group.id}`}>
+                    <h2 id={`as-battlefield-${group.id}`}>{group.name}</h2>
+                    <p className="bt-hint">{group.about}</p>
+                    {list.map((calc) => (
+                      <CalculatorCard key={calc.id} calc={calc} />
+                    ))}
+                  </section>
+                </PagePart>,
+              ];
+        })}
+        {optional && (
+          <PagePart id="quirks" name="Quirks and options">
+            <section className="bt-section" aria-labelledby="as-battlefield-companion">
+              <h2 id="as-battlefield-companion">Design quirks and other options</h2>
+              <p className="bt-hint">From the Alpha Strike Companion, with its errata v1.6, in our words. Every unit of a model has the same quirks. Balance a good quirk with bad ones worth as many points or more. The quirks that change a roll are also under Attack options.</p>
+              <Notes title="Good design quirks" list={AS_QUIRKS.filter((q) => q.bad !== true)} extra={(n) => ` (${QUIRK_COST.get(n.id) ?? ""})`} />
+              <Notes title="Bad design quirks" list={AS_QUIRKS.filter((q) => q.bad === true)} extra={(n) => ` (${QUIRK_COST.get(n.id) ?? ""})`} />
+              <Notes title="Augmented warriors" list={AS_AUGMENTATIONS} />
+              <Notes title="Other options and unit types" list={AS_COMPANION_OPTIONS} />
+            </section>
+          </PagePart>
+        )}
+        <PagePart id="commands" name="Command abilities">
+          <section className="bt-section" aria-labelledby="as-battlefield-commands">
+            <h2 id="as-battlefield-commands">Special command abilities</h2>
+            <p className="bt-hint">What each ability of a force does, in our words, with its page in the Commander's Edition. Choose them on the force's own page.</p>
+            <details>
+              <summary>Show the abilities</summary>
+              <ul>
+                {AS_SCAS.map((s) => (
+                  <li key={s.id}>
+                    <strong>{`${s.name}, p. ${String(s.page)}`}</strong>
+                    {`: ${AS_SCA_INFO[s.id] ?? ""}`}
+                  </li>
+                ))}
+              </ul>
+            </details>
           </section>
-        );
-      })}
-      {optional && (
-        <section className="bt-section" aria-labelledby="as-battlefield-companion">
-          <h2 id="as-battlefield-companion">Design quirks and other options</h2>
-          <p className="bt-hint">From the Alpha Strike Companion, with its errata v1.6, in our words. Every unit of a model has the same quirks. Balance a good quirk with bad ones worth as many points or more. The quirks that change a roll are also under Attack options.</p>
-          <Notes title="Good design quirks" list={AS_QUIRKS.filter((q) => q.bad !== true)} extra={(n) => ` (${QUIRK_COST.get(n.id) ?? ""})`} />
-          <Notes title="Bad design quirks" list={AS_QUIRKS.filter((q) => q.bad === true)} extra={(n) => ` (${QUIRK_COST.get(n.id) ?? ""})`} />
-          <Notes title="Augmented warriors" list={AS_AUGMENTATIONS} />
-          <Notes title="Other options and unit types" list={AS_COMPANION_OPTIONS} />
-        </section>
-      )}
-      <section className="bt-section" aria-labelledby="as-battlefield-commands">
-        <h2 id="as-battlefield-commands">Special command abilities</h2>
-        <p className="bt-hint">What each ability of a force does, in our words, with its page in the Commander's Edition. Choose them on the force's own page.</p>
-        <details>
-          <summary>Show the abilities</summary>
-          <ul>
-            {AS_SCAS.map((s) => (
-              <li key={s.id}>
-                <strong>{`${s.name}, p. ${String(s.page)}`}</strong>
-                {`: ${AS_SCA_INFO[s.id] ?? ""}`}
-              </li>
-            ))}
-          </ul>
-        </details>
-      </section>
+        </PagePart>
+      </PageTabs>
     </div>
   );
 }

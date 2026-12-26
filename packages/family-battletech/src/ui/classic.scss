@@ -150,7 +150,7 @@ a.bt-button {
 
 // Centred under its heading, picture and words together.
 .bt-empty {
-  max-width: 44rem;
+  max-width: 16rem;
   margin-inline: auto;
   text-align: center;
 
@@ -439,10 +439,18 @@ a.bt-button {
   gap: var(--sr-space-2);
   min-height: 44px;
 
+  // Inside a field too, where the boxes stretch.
   input {
+    flex: 0 0 auto;
     width: 1.5rem;
     height: 1.5rem;
+    min-height: 0;
   }
+}
+
+.bt-field .bt-check input {
+  flex: 0 0 auto;
+  min-height: 0;
 }
 
 // The weight summary is a button in the header; its lines open in normal flow beneath the header.
@@ -735,6 +743,19 @@ a.bt-button {
 
   @media (min-width: 480px) {
     grid-template-columns: minmax(5.5rem, 7rem) minmax(0, 1fr);
+
+    // A note under the year runs on under the era, not in the narrow column.
+    > .bt-field:first-child:has(.bt-hint) {
+      grid-column: 1 / -1;
+
+      input {
+        flex: 0 0 7rem;
+      }
+
+      .bt-hint {
+        flex: 1 1 14rem;
+      }
+    }
   }
 
   .bt-field {
@@ -1585,20 +1606,6 @@ a.bt-button {
 }
 
 // A game picture at the top of its home page, centred.
-.bt-game-art {
-  max-width: 40rem;
-  margin: 0 auto var(--sr-space-3);
-  text-align: center;
-
-  img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border: var(--sr-border) solid var(--sr-line);
-    border-radius: var(--sr-radius);
-  }
-}
-
 // Design quirks: chosen ones with their Remove button beside them, the lists to choose from, and one row a weapon.
 .bt-quirks__chosen,
 .bt-quirks__weapons {
@@ -1699,4 +1706,200 @@ a.bt-button {
 .bt-unit-note {
   overflow-wrap: anywhere;
   white-space: pre-line;
+}
+
+// A list a page at a time (frame/PagedList.tsx): how many there are, and the way to the next page.
+.bt-paged {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sr-space-1) var(--sr-space-3);
+  margin-top: var(--sr-space-2);
+
+  p {
+    margin: 0;
+    color: var(--sr-ink-muted);
+  }
+
+  .sr-pager {
+    margin-top: 0;
+  }
+}
+
+// A ready-made design: its name and book, the button that takes it at the end of the line, and its notes folded under them.
+.sr-page .bt-ready__row:not([hidden]) {
+  display: flex;
+  max-width: none;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--sr-space-3);
+  border-bottom: var(--sr-border) solid var(--sr-line);
+
+  .bt-row__text {
+    flex: 1 1 18rem;
+  }
+
+  details[open] {
+    flex: 1 1 100%;
+    order: 1;
+  }
+
+  summary {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--sr-ink-muted);
+    font-size: .95rem;
+    cursor: pointer;
+  }
+}
+
+// Short rows side by side where there is room.
+@media (min-width: 48rem) {
+  .bt-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 var(--sr-space-4);
+
+    > li {
+      max-width: none;
+    }
+  }
+
+  // The edition and what it means, on one line.
+  .bt-edition {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 0 var(--sr-space-4);
+    align-items: center;
+    margin-bottom: var(--sr-space-2);
+
+    // The select's own label says it.
+    h2 {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    p {
+      margin: 0;
+      max-width: none;
+      font-size: .95rem;
+    }
+  }
+}
+
+.bt-war-packs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li:not([hidden]) {
+    max-width: none;
+    padding: var(--sr-space-2) var(--sr-space-3);
+    background: var(--sr-surface);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+
+    h3,
+    p {
+      margin: 0 0 var(--sr-space-1);
+    }
+  }
+
+  @media (min-width: 48rem) {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
+    gap: var(--sr-space-2);
+  }
+
+  @media (max-width: 47.99rem) {
+    display: grid;
+    gap: var(--sr-space-2);
+  }
+}
+
+// The ways to bring a file in, side by side.
+@media (min-width: 64rem) {
+  .bt-imports {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 var(--sr-space-4);
+    align-items: start;
+
+    > h2,
+    > p {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+// Four boxes to a line in a new unit's form, the ones with a note beside them taking two.
+@media (min-width: 64rem) {
+  .bt-new .bt-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    > .bt-check,
+    > .bt-field.bt-grid__wide {
+      grid-column: auto;
+    }
+
+    > .bt-level,
+    > .bt-yearera {
+      grid-column: span 2;
+    }
+  }
+
+  // The heading says what the open tab says.
+  .bt-tabs .bt-new > h3:first-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+
+// The map board: the map and everything done to it, side by side.
+.bt-table-top {
+  @media (min-width: 64rem) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0 var(--sr-space-4);
+    align-items: start;
+  }
+
+  svg {
+    display: block;
+    max-width: 100%;
+    max-height: 72vh;
+    margin-inline: auto;
+  }
+
+  .bt-panel {
+    margin: 0;
+    padding: 0 var(--sr-space-2);
+  }
+}
+
+// The board's own controls are paper fields too.
+.bt-table-top__side {
+  select,
+  input:not([type="checkbox"], [type="radio"], [type="file"]) {
+    min-height: 44px;
+    max-width: 100%;
+    padding: 0 var(--sr-space-2);
+    background: var(--sr-field-bg);
+    color: var(--sr-field-ink);
+    border: var(--sr-border) solid var(--sr-field-line);
+    border-radius: var(--sr-radius);
+    font: inherit;
+  }
+
+  p {
+    margin-block: var(--sr-space-2);
+  }
 }

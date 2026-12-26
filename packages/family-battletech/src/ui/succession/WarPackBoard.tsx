@@ -1,5 +1,6 @@
 import { useState } from "react";
 import type { WarPackUnitKind } from "../../table/games/war-pack-data";
+import { PagePart, PageTabs } from "../frame/PageTabs";
 import {
   BUILD_COST,
   UNIT_LABEL,
@@ -270,39 +271,47 @@ export default function WarPackBoard({ state, canAct, onAction, problem = null, 
           </button>
         </div>
       </section>
-      <section className="bt-section" aria-labelledby="war-pack-sides">
-        <h2 id="war-pack-sides">The sides</h2>
-        <ul>
-          {view.sides.map((side) => (
-            <li key={side.id}>
-              <strong>{side.name}</strong>
-              {side.active ? " — to move" : ""}
-              {side.player ? "" : " (not played)"}
-              <br />
-              {String(side.mech)} 'Mechs, {String(side.conventional)} conventional, {String(side.militia)} militia ·{" "}
-              {String(side.money)} money · {String(side.regions)} worlds · value {String(side.value)}
-            </li>
-          ))}
-        </ul>
-      </section>
-      <section className="bt-section" aria-labelledby="war-pack-fronts">
-        <h2 id="war-pack-fronts">The fronts</h2>
-        <ul>
-          {pack.fronts.map((front) => (
-            <li key={front.name}>
-              <strong>{front.name}</strong> (turn {front.turn}): {front.sides.join(" against ")}. {front.rule}
-            </li>
-          ))}
-        </ul>
-      </section>
-      <section className="bt-section" aria-labelledby="war-pack-log">
-        <h2 id="war-pack-log">The log</h2>
-        <ol>
-          {view.log.map((line, index) => (
-            <li key={`${String(index)}-${line}`}>{line}</li>
-          ))}
-        </ol>
-      </section>
+      <PageTabs label="More" param="more">
+        <PagePart id="sides" name="The sides">
+          <section className="bt-section" aria-labelledby="war-pack-sides">
+            <h2 id="war-pack-sides">The sides</h2>
+            <ul>
+              {view.sides.map((side) => (
+                <li key={side.id}>
+                  <strong>{side.name}</strong>
+                  {side.active ? " — to move" : ""}
+                  {side.player ? "" : " (not played)"}
+                  <br />
+                  {String(side.mech)} 'Mechs, {String(side.conventional)} conventional, {String(side.militia)} militia ·{" "}
+                  {String(side.money)} money · {String(side.regions)} worlds · value {String(side.value)}
+                </li>
+              ))}
+            </ul>
+          </section>
+        </PagePart>
+        <PagePart id="fronts" name="The fronts">
+          <section className="bt-section" aria-labelledby="war-pack-fronts">
+            <h2 id="war-pack-fronts">The fronts</h2>
+            <ul>
+              {pack.fronts.map((front) => (
+                <li key={front.name}>
+                  <strong>{front.name}</strong> (turn {front.turn}): {front.sides.join(" against ")}. {front.rule}
+                </li>
+              ))}
+            </ul>
+          </section>
+        </PagePart>
+        <PagePart id="log" name="The log">
+          <section className="bt-section" aria-labelledby="war-pack-log">
+            <h2 id="war-pack-log">The log</h2>
+            <ol>
+              {view.log.map((line, index) => (
+                <li key={`${String(index)}-${line}`}>{line}</li>
+              ))}
+            </ol>
+          </section>
+        </PagePart>
+      </PageTabs>
     </>
   );
 }

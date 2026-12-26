@@ -4,8 +4,10 @@ import { DEV, expect, test } from "./fixtures";
 // a limit is only reported, until its own layout is done (docs: the tile layout design of 2026-12-23).
 const LAUNCHER = 1.5;
 const LIST = 2;
+/** A game's own page: its open tab fits a laptop as a launcher does, and a phone gets as close as its longer lists allow. */
+const GAME = { laptop: 1.6, phone: 2.8 };
 const FAN = "/battletech/fan-tros";
-const PAGES: Readonly<Record<string, number | undefined>> = {
+const PAGES: Readonly<Record<string, number | typeof GAME | undefined>> = {
   "/battletech/home": LAUNCHER,
   "/battletech/workshop": LAUNCHER,
   "/battletech/role-playing": LAUNCHER,
@@ -33,17 +35,23 @@ const PAGES: Readonly<Record<string, number | undefined>> = {
   "/about": undefined,
   "/about/images": undefined,
   "/settings": undefined,
-  "/battletech/classic/home": undefined,
-  "/battletech/alpha-strike/home": undefined,
-  "/battletech/alpha-strike/packs": undefined,
-  "/battletech/aces/home": undefined,
-  "/battletech/aces/cards": undefined,
-  "/battletech/aerotech/home": undefined,
-  "/battletech/gothic/home": undefined,
-  "/battletech/mechwarrior-rpg/home": undefined,
+  "/battletech/role-playing/gear": LAUNCHER,
+  "/battletech/classic/home": GAME,
+  "/battletech/classic/home?tab=new": undefined,
+  "/battletech/classic/home?tab=ready": undefined,
+  "/battletech/classic/map-board": GAME,
+  "/battletech/aerotech/home?tab=new": GAME,
+  "/battletech/alpha-strike/aids?tab=specials": GAME,
+  "/battletech/alpha-strike/home": GAME,
+  "/battletech/alpha-strike/packs": GAME,
+  "/battletech/aces/home": GAME,
+  "/battletech/aces/cards": GAME,
+  "/battletech/aerotech/home": GAME,
+  "/battletech/gothic/home": GAME,
+  "/battletech/mechwarrior-rpg/home": GAME,
   "/battletech/succession-wars/home": undefined,
-  "/battletech/succession-wars/war-packs": undefined,
-  "/battletech/campaign-play/home": undefined,
+  "/battletech/succession-wars/war-packs": GAME,
+  "/battletech/campaign-play/home": GAME,
 };
 
 for (const [device, width, height] of [["phone", 390, 844], ["laptop", 1366, 768]] as const) {
@@ -51,7 +59,8 @@ for (const [device, width, height] of [["phone", 390, 844], ["laptop", 1366, 768
     test.setTimeout(120_000);
     await page.setViewportSize({ width, height });
     const report: string[] = [];
-    for (const [path, limit] of Object.entries(PAGES)) {
+    for (const [path, held] of Object.entries(PAGES)) {
+      const limit = typeof held === "object" ? held[device] : held;
       await page.goto(`${DEV}${path}`);
       await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
       await expect(page.getByText(/^Loading /)).toHaveCount(0);

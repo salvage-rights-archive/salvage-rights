@@ -1,7 +1,7 @@
 // Combat vehicles on screen under BattleTech Master Rules, Revised Edition (FanPro 35000): the new-unit form, the editor, the record sheet, the shelf and the copy to another edition,
 // each reading the edition's ruleset the way the 'Mech screens do. The current editions keep the screens they had.
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
@@ -17,6 +17,9 @@ import VehicleSheet from "./VehicleSheet";
 import VehicleShelf from "./VehicleShelf";
 import { VEHICLE_EDITOR } from "./routes";
 import { openVehicleStorage } from "./storage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 const MR = "master-rules-revised";
 const COMPENDIUM = "compendium-1990";

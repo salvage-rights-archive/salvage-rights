@@ -14,7 +14,6 @@ import type { Catalog } from "../../rules/catalog";
 import { withLevel } from "../../rules/levels";
 import type { MechRecord } from "../../rules/mech";
 import { LeaveGuard } from "../editor/LeaveConfirm";
-import GamePicture from "../GamePicture";
 import { mechSheetQuirks } from "../sheet/facts";
 import { QuirksInPlayBox } from "../sheet/QuirkPage";
 import { useQuirksInPlay } from "../sheet/quirks";
@@ -218,7 +217,6 @@ function ForceList() {
   return (
     <div className="sr-page">
       <h1>Gothic forces</h1>
-      <GamePicture game="gothic" />
       <p>
         <Link className="bt-back" to={`${GOTHIC_BASE}/home`}>
           <span aria-hidden="true">&larr; </span>BattleTech: Gothic

@@ -17,6 +17,7 @@ import {
   newSimplifiedFighter,
 } from "../../../rules/simplified-fighter";
 import type { FighterMount, SimplifiedFighterRecord } from "../../../rules/simplified-fighter";
+import { PagePart, PageTabs } from "../../frame/PageTabs";
 import { LeaveGuard } from "../../editor/LeaveConfirm";
 import type { ChangeEvent } from "react";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../../storage";
@@ -232,187 +233,193 @@ export default function FighterPage() {
         {problem}
       </div>
 
-      <section className="bt-section" aria-labelledby="fighter-form">
-        <h2 id="fighter-form">The fighter</h2>
-        <div className="bt-grid">
-          <div className="bt-field">
-            <label htmlFor="fighter-name">Name</label>
-            <input id="fighter-name" value={draft.name.chassis} onChange={(event) => { const chassis = event.target.value; edit({ name: { ...draft.name, chassis } }); }} />
-          </div>
-          <div className="bt-field">
-            <label htmlFor="fighter-model">Model</label>
-            <input id="fighter-model" value={draft.name.model} onChange={(event) => { const model = event.target.value; edit({ name: { ...draft.name, model } }); }} />
-          </div>
-          <div className="bt-field">
-            <label htmlFor="fighter-class">Class</label>
-            <select
-              id="fighter-class"
-              value={draft.classId}
-              onChange={(event) => {
-                const classId = edition.classes.find((row) => row.id === event.target.value)?.id;
-                if (classId !== undefined) edit({ classId });
-              }}
-            >
-              {edition.classes.map((row) => (
-                <option key={row.id} value={row.id}>
-                  {row.name}
-                </option>
-              ))}
-            </select>
-          </div>
-          <div className="bt-field">
-            <label htmlFor="fighter-bombs">Bombs</label>
-            <input
-              id="fighter-bombs"
-              type="number"
-              min={0}
-              value={draft.bombs}
-              onChange={(event) => {
-                const bombs = Number(event.target.value);
-                edit({ bombs: Number.isFinite(bombs) && bombs >= 0 ? bombs : 0 });
-              }}
-            />
-          </div>
-        </div>
-      </section>
-
-      <section className="bt-section" aria-labelledby="fighter-items">
-        <h2 id="fighter-items">Weapons and equipment</h2>
-        <p className="bt-hint">
-          {klass === undefined
-            ? "The book prints no such class."
-            : `${klass.name} fighter: up to ${String(klass.tons)} tons of weapons and equipment and ${String(klass.bombs)} bombs, every weapon forward and no location (p. 70).`}
-        </p>
-        {draft.mounts.length === 0 ? (
-          <p>No items yet.</p>
-        ) : (
-          <ul className="bt-list">
-            {draft.mounts.map((mount) => {
-              const row = catalog.byId(mount.equipmentId);
-              return (
-                <li key={mount.id} className="bt-row">
-                  <span className="bt-row__text">
-                    <strong>{row?.name ?? mount.name}</strong>
-                    <span className="bt-row__credit">{typeof row?.tons === "number" ? `${String(row.tons)} tons` : "weight not known"}</span>
-                  </span>
-                  <span className="bt-row__actions">
-                    <button type="button" className="bt-button bt-button--secondary" aria-label={`Remove ${row?.name ?? mount.name}`} onClick={() => { remove(mount.id); }}>
-                      Remove
-                    </button>
-                  </span>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-        <p className="bt-hint">{tons === null ? "The list's weight is not settled." : `The list weighs ${String(tons)} tons.`}</p>
-        <button type="button" className="bt-button bt-button--secondary" onClick={() => { setPicking(true); }}>
-          Add an item
-        </button>
-        {picking && (
-          <section className="bt-panel" role="region" aria-label="Add an item">
-            <div className="bt-field">
-              <label htmlFor="fighter-search">Search items</label>
-              <input id="fighter-search" type="search" value={query} onChange={(event) => { setQuery(event.target.value); }} />
-            </div>
-            {matches.length === 0 ? (
-              <p>No item matches.</p>
-            ) : (
-              <>
-                {matches.length > SHOWN && <p className="bt-hint">{`Showing the first ${String(SHOWN)} of ${String(matches.length)} items; search narrows them.`}</p>}
-                <ul className="bt-list">
-                  {matches.slice(0, SHOWN).map((row) => (
-                    <li key={row.id}>
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        onClick={() => {
-                          add(row);
-                        }}
-                      >
-                        {row.name}
-                      </button>{" "}
-                      <span className="bt-hint">{`${row.techBase === "clan" ? "Clan" : "Inner Sphere"}${typeof row.tons === "number" ? `, ${String(row.tons)} tons` : ""}`}</span>
-                    </li>
+      <PageTabs label="Simplified fighter" local>
+        <PagePart id="build" name="The fighter">
+          <section className="bt-section" aria-labelledby="fighter-form">
+            <h2 id="fighter-form">The fighter</h2>
+            <div className="bt-grid">
+              <div className="bt-field">
+                <label htmlFor="fighter-name">Name</label>
+                <input id="fighter-name" value={draft.name.chassis} onChange={(event) => { const chassis = event.target.value; edit({ name: { ...draft.name, chassis } }); }} />
+              </div>
+              <div className="bt-field">
+                <label htmlFor="fighter-model">Model</label>
+                <input id="fighter-model" value={draft.name.model} onChange={(event) => { const model = event.target.value; edit({ name: { ...draft.name, model } }); }} />
+              </div>
+              <div className="bt-field">
+                <label htmlFor="fighter-class">Class</label>
+                <select
+                  id="fighter-class"
+                  value={draft.classId}
+                  onChange={(event) => {
+                    const classId = edition.classes.find((row) => row.id === event.target.value)?.id;
+                    if (classId !== undefined) edit({ classId });
+                  }}
+                >
+                  {edition.classes.map((row) => (
+                    <option key={row.id} value={row.id}>
+                      {row.name}
+                    </option>
                   ))}
-                </ul>
-              </>
+                </select>
+              </div>
+              <div className="bt-field">
+                <label htmlFor="fighter-bombs">Bombs</label>
+                <input
+                  id="fighter-bombs"
+                  type="number"
+                  min={0}
+                  value={draft.bombs}
+                  onChange={(event) => {
+                    const bombs = Number(event.target.value);
+                    edit({ bombs: Number.isFinite(bombs) && bombs >= 0 ? bombs : 0 });
+                  }}
+                />
+              </div>
+            </div>
+          </section>
+          <section className="bt-section" aria-labelledby="fighter-items">
+            <h2 id="fighter-items">Weapons and equipment</h2>
+            <p className="bt-hint">
+              {klass === undefined
+                ? "The book prints no such class."
+                : `${klass.name} fighter: up to ${String(klass.tons)} tons of weapons and equipment and ${String(klass.bombs)} bombs, every weapon forward and no location (p. 70).`}
+            </p>
+            {draft.mounts.length === 0 ? (
+              <p>No items yet.</p>
+            ) : (
+              <ul className="bt-list">
+                {draft.mounts.map((mount) => {
+                  const row = catalog.byId(mount.equipmentId);
+                  return (
+                    <li key={mount.id} className="bt-row">
+                      <span className="bt-row__text">
+                        <strong>{row?.name ?? mount.name}</strong>
+                        <span className="bt-row__credit">{typeof row?.tons === "number" ? `${String(row.tons)} tons` : "weight not known"}</span>
+                      </span>
+                      <span className="bt-row__actions">
+                        <button type="button" className="bt-button bt-button--secondary" aria-label={`Remove ${row?.name ?? mount.name}`} onClick={() => { remove(mount.id); }}>
+                          Remove
+                        </button>
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
             )}
+            <p className="bt-hint">{tons === null ? "The list's weight is not settled." : `The list weighs ${String(tons)} tons.`}</p>
+            <button type="button" className="bt-button bt-button--secondary" onClick={() => { setPicking(true); }}>
+              Add an item
+            </button>
+            {picking && (
+              <section className="bt-panel" role="region" aria-label="Add an item">
+                <div className="bt-field">
+                  <label htmlFor="fighter-search">Search items</label>
+                  <input id="fighter-search" type="search" value={query} onChange={(event) => { setQuery(event.target.value); }} />
+                </div>
+                {matches.length === 0 ? (
+                  <p>No item matches.</p>
+                ) : (
+                  <>
+                    {matches.length > SHOWN && <p className="bt-hint">{`Showing the first ${String(SHOWN)} of ${String(matches.length)} items; search narrows them.`}</p>}
+                    <ul className="bt-list">
+                      {matches.slice(0, SHOWN).map((row) => (
+                        <li key={row.id}>
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            onClick={() => {
+                              add(row);
+                            }}
+                          >
+                            {row.name}
+                          </button>{" "}
+                          <span className="bt-hint">{`${row.techBase === "clan" ? "Clan" : "Inner Sphere"}${typeof row.tons === "number" ? `, ${String(row.tons)} tons` : ""}`}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+                <p>
+                  <button type="button" className="bt-button bt-button--secondary" onClick={() => { setPicking(false); setQuery(""); }}>
+                    Done
+                  </button>
+                </p>
+              </section>
+            )}
+          </section>
+        </PagePart>
+        <PagePart id="sheet" name="Record sheet">
+          <section className="bt-section" aria-labelledby="fighter-sheet">
+            <h2 id="fighter-sheet">Record sheet</h2>
+            <SimplifiedFighterSheet record={draft} catalog={catalog} findings={findings} />
             <p>
-              <button type="button" className="bt-button bt-button--secondary" onClick={() => { setPicking(false); setQuery(""); }}>
-                Done
+              <button type="button" className="bt-button" onClick={() => { void save(); }}>
+                Save
               </button>
             </p>
           </section>
-        )}
-      </section>
+        </PagePart>
+        <PagePart id="saved" name="Saved fighters">
+          <section className="bt-section" role="region" aria-label="Saved fighters">
+            <h2>Saved fighters</h2>
+            {storage !== undefined && !storage.persistent && <p className="bt-warning">This browser is not letting us save. Your fighters last until you close this tab.</p>}
+            {entries.length === 0 ? (
+              <p>No fighters saved yet.</p>
+            ) : (
+              <ul className="bt-list">
+                {entries.map((entry) => (
+                  <li key={entry.id} className="bt-row">
+                    {entry.record === undefined ? (
+                      <span className="bt-row__text">{entry.unreadable}</span>
+                    ) : (
+                      <>
+                        <span className="bt-row__text">
+                          <Link to={fighterHref(entry.id)}>{nameOf(entry.record)}</Link>
+                          <span className="bt-row__credit">{`${fighterClassOf(entry.record)?.name ?? ""} fighter`}</span>
+                        </span>
+                        <span className="bt-row__actions">
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`Export ${nameOf(entry.record)}`}
+                            onClick={() => {
+                              if (entry.record !== undefined) downloadFighter(entry.record);
+                              setStatus("Export started.");
+                            }}
+                          >
+                            Export
+                          </button>
+                          <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${nameOf(entry.record)}`} onClick={() => { void forget(entry); }}>
+                            Delete
+                          </button>
+                        </span>
+                      </>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            )}
+            <div className="bt-field">
+              <label htmlFor="fighter-file">Import a file</label>
+              <input
+                id="fighter-file"
+                type="file"
+                accept="application/json,.json"
+                aria-describedby="fighter-file-hint"
+                disabled={storage === undefined}
+                onChange={(event) => {
+                  void upload(event);
+                }}
+              />
+              <p id="fighter-file-hint" className="bt-hint">
+                One fighter file, as Export makes it. A fighter whose id you already have is added as a new one.
+              </p>
+            </div>
+          </section>
+        </PagePart>
+      </PageTabs>
 
-      <section className="bt-section" aria-labelledby="fighter-sheet">
-        <h2 id="fighter-sheet">Record sheet</h2>
-        <SimplifiedFighterSheet record={draft} catalog={catalog} findings={findings} />
-        <p>
-          <button type="button" className="bt-button" onClick={() => { void save(); }}>
-            Save
-          </button>
-        </p>
-      </section>
-
-      <section className="bt-section" role="region" aria-label="Saved fighters">
-        <h2>Saved fighters</h2>
-        {storage !== undefined && !storage.persistent && <p className="bt-warning">This browser is not letting us save. Your fighters last until you close this tab.</p>}
-        {entries.length === 0 ? (
-          <p>No fighters saved yet.</p>
-        ) : (
-          <ul className="bt-list">
-            {entries.map((entry) => (
-              <li key={entry.id} className="bt-row">
-                {entry.record === undefined ? (
-                  <span className="bt-row__text">{entry.unreadable}</span>
-                ) : (
-                  <>
-                    <span className="bt-row__text">
-                      <Link to={fighterHref(entry.id)}>{nameOf(entry.record)}</Link>
-                      <span className="bt-row__credit">{`${fighterClassOf(entry.record)?.name ?? ""} fighter`}</span>
-                    </span>
-                    <span className="bt-row__actions">
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-label={`Export ${nameOf(entry.record)}`}
-                        onClick={() => {
-                          if (entry.record !== undefined) downloadFighter(entry.record);
-                          setStatus("Export started.");
-                        }}
-                      >
-                        Export
-                      </button>
-                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${nameOf(entry.record)}`} onClick={() => { void forget(entry); }}>
-                        Delete
-                      </button>
-                    </span>
-                  </>
-                )}
-              </li>
-            ))}
-          </ul>
-        )}
-        <div className="bt-field">
-          <label htmlFor="fighter-file">Import a file</label>
-          <input
-            id="fighter-file"
-            type="file"
-            accept="application/json,.json"
-            aria-describedby="fighter-file-hint"
-            disabled={storage === undefined}
-            onChange={(event) => {
-              void upload(event);
-            }}
-          />
-          <p id="fighter-file-hint" className="bt-hint">
-            One fighter file, as Export makes it. A fighter whose id you already have is added as a new one.
-          </p>
-        </div>
-      </section>
     </div>
   );
 }

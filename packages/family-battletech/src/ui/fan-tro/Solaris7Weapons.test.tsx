@@ -1,9 +1,12 @@
-import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { cleanup, configure, fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { SOLARIS7_WEAPON_BUILT, SOLARIS7_WEAPON_LOST, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
 import { SOLARIS7_PERSONAL } from "../../rpg/gear/solaris7-personal";
 import Solaris7Page from "./Solaris7Page";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 afterEach(cleanup);
 

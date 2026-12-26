@@ -9,6 +9,7 @@ import { citeFormation } from "../../rules/as-force";
 import { packForce, packForceId, packSets, packSetName, packUnits } from "../../rules/as-pack";
 import { printCard } from "../../rules/as-print";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
+import { PagePart, PageTabs } from "../frame/PageTabs";
 import AsCardFace from "./AsCardFace";
 import { forceHref } from "./AsForces";
 import { openAsStorage } from "./storage";
@@ -26,10 +27,12 @@ function PackList() {
   return (
     <>
       <p className="bt-hint">{`The cards of each Force Pack from ${AS_PACK_PUBLISHER}, with the figures as they are printed on the cards. Open a pack to see its cards and add its force.`}</p>
+      <PageTabs label="Side">
       {SIDES.map(({ side, heading }) => (
-        <section key={side} className="bt-section" aria-labelledby={`as-packs-${side}`}>
+        <PagePart key={side} id={side} name={heading}>
+        <section className="bt-section" aria-labelledby={`as-packs-${side}`}>
           <h2 id={`as-packs-${side}`}>{heading}</h2>
-          <ul className="bt-list">
+          <ul className="bt-list bt-columns">
             {AS_PACKS.filter((p) => p.side === side).map((pack) => {
               const formation = AS_FORMATIONS.find((f) => f.id === pack.formation);
               return (
@@ -48,7 +51,9 @@ function PackList() {
             })}
           </ul>
         </section>
+        </PagePart>
       ))}
+      </PageTabs>
     </>
   );
 }

@@ -7,7 +7,7 @@ import { battletechImage } from "../../artwork/images";
 import { AS_CAMPAIGNS } from "../campaign/routes";
 import { homeHref, mordelHref } from "../classicTypes";
 import { AERO_HOME } from "../aero/routes";
-import { RULES_PAGE } from "../fan-tro/archaeology";
+import { PERSONNEL_PAGE, RULES_PAGE } from "../fan-tro/archaeology";
 import { RPG_HOME } from "../rpg/routes";
 import { FAN_PARTS, ROLE_PLAYING_PAGE, RULES_AREA_PAGE, WORKSHOP_PAGE } from "./areas";
 import type { NavItem } from "./areas";
@@ -51,6 +51,7 @@ const AREAS: readonly Area[] = [
     links: [
       { name: "MechWarrior", to: RPG_HOME },
       { name: "Campaigns", to: AS_CAMPAIGNS },
+      { name: "Personnel gear", to: PERSONNEL_PAGE },
       { name: "All", to: ROLE_PLAYING_PAGE },
     ],
   },

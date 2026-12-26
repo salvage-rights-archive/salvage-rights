@@ -16,8 +16,8 @@ import type { Catalog } from "../../rules/catalog";
 import { levelRow, withLevel } from "../../rules/levels";
 import { mechTypeOf, newRecord } from "../../rules/mech";
 import type { MechRecord, NewMechOptions } from "../../rules/mech";
+import { PagePart, PageTabs } from "../frame/PageTabs";
 import LevelSelect from "../editor/LevelSelect";
-import GamePicture from "../GamePicture";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadLibrary, downloadMech, fileGame, fromLibraryFile, fromMechFile, openFamilyStorage, wrongGameMessage } from "../storage";
 import type { FamilyStorage, SavedEntry } from "../storage";
 import { useGothicTheme } from "./theme";
@@ -228,7 +228,6 @@ export default function GothicHomePage() {
   return (
     <div className="sr-page">
       <h1>BattleTech: Gothic</h1>
-      <GamePicture game="gothic" />
       <p>Build Gothic 'Mechs and Abomination units, and print their record sheets.</p>
       {storage && !storage.persistent && <p className="bt-warning">This browser is not letting us save. Your 'Mechs last until you close this tab.</p>}
       <div role="status">{status}</div>
@@ -243,281 +242,287 @@ export default function GothicHomePage() {
         </p>
       )}
 
-      <section className="bt-section" aria-labelledby="bt-saved">
-        <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
-          Your Gothic 'Mechs
-        </h2>
-        {savedBv && <p className="bt-hint">{bvHint(rows.map((entry) => entry.record?.editionId), "mech")}</p>}
-        {!listLoaded ? (
-          <p role="status">Loading your Gothic &apos;Mechs.</p>
-        ) : storage && rows.length === 0 ? (
-          <p ref={emptyRef} tabIndex={-1}>
-            No Gothic 'Mechs saved yet.
-          </p>
-        ) : (
-          <ul className="bt-list">
-            {rows.map((entry) => {
-              const record = entry.record;
-              if (!record) {
-                return (
-                  <li key={entry.id} className="bt-row">
-                    <span className="bt-row__text">This saved 'Mech cannot be read. {entry.unreadable}</span>
-                    <span className="bt-row__actions">
-                      <button type="button" className="bt-button bt-button--secondary" onClick={(event) => { askDelete({ id: entry.id, name: "this 'Mech" }, event.currentTarget); }}>
-                        Delete
-                      </button>
-                    </span>
-                  </li>
-                );
-              }
-              const name = nameOf(record);
-              return (
-                <li key={entry.id} className="bt-row">
-                  <span className="bt-row__text">
-                    <strong>{name}</strong> {record.tons} tons
-                    <span className="bt-row__credit">
-                      Rules level: {levelRow(record.rulesLevel ?? "standard", GOTHIC).label}
-                      {catalog && `. ${bvWord(record.editionId, mechTypeOf(record).id)} ${figureText(battleValueOf(record, catalog))}`}
-                    </span>
-                  </span>
-                  <span className="bt-row__actions">
-                    <Link className="bt-button" aria-label={`Open ${name}`} to={editorAt(record.id)}>
-                      Open
-                    </Link>
-                    <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} to={`${GOTHIC_BASE}/sheet?id=${encodeURIComponent(record.id)}`}>
-                      Record sheet
-                    </Link>
-                    <button
-                      type="button"
-                      className="bt-button bt-button--secondary"
-                      aria-label={`Duplicate ${name}`}
-                      onClick={() => {
-                        void saveCopy(record, { ...structuredClone(record), id: crypto.randomUUID(), name: { ...record.name, model: copyName(record.name.model) } }, "stay");
-                      }}
-                    >
-                      Duplicate
-                    </button>
-                    <button
-                      type="button"
-                      className="bt-button bt-button--secondary"
-                      aria-label={`Export ${name}`}
-                      onClick={() => {
-                        downloadMech(record);
-                        say("Export started.");
-                      }}
-                    >
-                      Export
-                    </button>
-                    <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={(event) => { askDelete({ id: entry.id, name }, event.currentTarget); }}>
-                      Delete
-                    </button>
-                  </span>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-        {exportable.length > 0 && (
-          <p>
-            <button
-              type="button"
-              className="bt-button bt-button--secondary"
-              onClick={() => {
-                downloadLibrary(exportable);
-                say("Export started.");
-              }}
-            >
-              Export all
-            </button>
-          </p>
-        )}
-        {confirming && (
-          <div
-            className="bt-confirm"
-            role="group"
-            aria-label="Confirm delete"
-            onKeyDown={(event) => {
-              if (event.key === "Escape") cancel();
-            }}
-          >
-            <p>{`Delete ${confirming.name}? This cannot be undone.`}</p>
-            <span className="bt-row__actions">
-              <button type="button" className="bt-button" onClick={() => { void remove(confirming.id); }}>
-                Delete
-              </button>
-              <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
-                Keep
-              </button>
-            </span>
-          </div>
-        )}
-      </section>
-
-      <section className="bt-section" aria-labelledby="bt-box">
-        <h2 id="bt-box">Start from a box 'Mech</h2>
-        <p className="bt-hint">Each one is saved as a copy of your own, and opens in the editor.</p>
-        {!savedBv && <p className="bt-hint">{bvHint(["gothic"], "mech")}</p>}
-        {BOX_GROUPS.map((group) => (
-          <div key={group.chassis} role="group" aria-label={group.chassis}>
-            <h3>{group.chassis}</h3>
-            <ul className="bt-list">
-              {group.specs.map((spec) => (
-                <li key={spec.model} className="bt-row">
-                  <span className="bt-row__text">
-                    {spec.tons} tons
-                    <span className="bt-row__credit">{`${levelRow(spec.level, GOTHIC).label}, ${bvWord("gothic", "mech")} ${spec.printedBv.toLocaleString("en-US")} as printed`}</span>
-                    {BOX_NOTES[spec.model] !== undefined && <span className="bt-row__credit">{BOX_NOTES[spec.model]}</span>}
-                  </span>
-                  <span className="bt-row__actions">
-                    <button
-                      type="button"
-                      className="bt-button"
-                      disabled={!storage || !catalog}
-                      onClick={() => {
-                        startFromBox(spec.model);
-                      }}
-                    >
-                      {`Start from ${spec.chassis} ${spec.model}`}
-                    </button>
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </section>
-
-      <section className="bt-section" aria-labelledby="bt-add">
-        <h2 id="bt-add">Build a new 'Mech</h2>
-        <form
-          className="bt-new"
-          aria-label="Build a new Gothic 'Mech"
-          onSubmit={(event) => {
-            event.preventDefault();
-            void build();
-          }}
-        >
-          <div className="bt-grid">
-            <div className="bt-field">
-              <label htmlFor="bt-new-chassis">Name</label>
-              <input id="bt-new-chassis" required value={draft.chassis} onChange={(e) => setDraft({ ...draft, chassis: e.target.value })} />
-            </div>
-            <div className="bt-field">
-              <label htmlFor="bt-new-model">Model</label>
-              <input id="bt-new-model" value={draft.model} onChange={(e) => setDraft({ ...draft, model: e.target.value })} />
-            </div>
-            <LevelSelect id="bt-new-level" record={draft} ruleset={GOTHIC} onChange={(rulesLevel) => { setDraft({ ...draft, rulesLevel }); }} />
-            <div className="bt-grid__wide bt-yearera">
-              <div className="bt-field">
-                <label htmlFor="bt-new-year">Year</label>
-                <input
-                  id="bt-new-year"
-                  type="number"
-                  inputMode="numeric"
-                  value={when.year ?? ""}
-                  onChange={(e) => {
-                    const next = { ...when, editionId: "gothic" };
-                    setYear(next, e.target.value === "" ? null : Number(e.target.value));
-                    setWhen({ year: next.year, era: next.era });
-                  }}
-                />
-              </div>
-              <div className="bt-field">
-                <label htmlFor="bt-new-era">Era</label>
-                <select
-                  id="bt-new-era"
-                  value={when.era ?? ""}
-                  onChange={(e) => {
-                    const next = { ...when, editionId: "gothic" };
-                    setEra(next, e.target.value);
-                    setWhen({ year: next.year, era: next.era });
+      <PageTabs label="Gothic">
+        <PagePart id="mechs" name="My 'Mechs">
+          <section className="bt-section" aria-labelledby="bt-saved">
+            <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
+              Your Gothic 'Mechs
+            </h2>
+            {savedBv && <p className="bt-hint">{bvHint(rows.map((entry) => entry.record?.editionId), "mech")}</p>}
+            {!listLoaded ? (
+              <p role="status">Loading your Gothic &apos;Mechs.</p>
+            ) : storage && rows.length === 0 ? (
+              <p ref={emptyRef} tabIndex={-1}>
+                No Gothic 'Mechs saved yet.
+              </p>
+            ) : (
+              <ul className="bt-list">
+                {rows.map((entry) => {
+                  const record = entry.record;
+                  if (!record) {
+                    return (
+                      <li key={entry.id} className="bt-row">
+                        <span className="bt-row__text">This saved 'Mech cannot be read. {entry.unreadable}</span>
+                        <span className="bt-row__actions">
+                          <button type="button" className="bt-button bt-button--secondary" onClick={(event) => { askDelete({ id: entry.id, name: "this 'Mech" }, event.currentTarget); }}>
+                            Delete
+                          </button>
+                        </span>
+                      </li>
+                    );
+                  }
+                  const name = nameOf(record);
+                  return (
+                    <li key={entry.id} className="bt-row">
+                      <span className="bt-row__text">
+                        <strong>{name}</strong> {record.tons} tons
+                        <span className="bt-row__credit">
+                          Rules level: {levelRow(record.rulesLevel ?? "standard", GOTHIC).label}
+                          {catalog && `. ${bvWord(record.editionId, mechTypeOf(record).id)} ${figureText(battleValueOf(record, catalog))}`}
+                        </span>
+                      </span>
+                      <span className="bt-row__actions">
+                        <Link className="bt-button" aria-label={`Open ${name}`} to={editorAt(record.id)}>
+                          Open
+                        </Link>
+                        <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} to={`${GOTHIC_BASE}/sheet?id=${encodeURIComponent(record.id)}`}>
+                          Record sheet
+                        </Link>
+                        <button
+                          type="button"
+                          className="bt-button bt-button--secondary"
+                          aria-label={`Duplicate ${name}`}
+                          onClick={() => {
+                            void saveCopy(record, { ...structuredClone(record), id: crypto.randomUUID(), name: { ...record.name, model: copyName(record.name.model) } }, "stay");
+                          }}
+                        >
+                          Duplicate
+                        </button>
+                        <button
+                          type="button"
+                          className="bt-button bt-button--secondary"
+                          aria-label={`Export ${name}`}
+                          onClick={() => {
+                            downloadMech(record);
+                            say("Export started.");
+                          }}
+                        >
+                          Export
+                        </button>
+                        <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={(event) => { askDelete({ id: entry.id, name }, event.currentTarget); }}>
+                          Delete
+                        </button>
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+            {exportable.length > 0 && (
+              <p>
+                <button
+                  type="button"
+                  className="bt-button bt-button--secondary"
+                  onClick={() => {
+                    downloadLibrary(exportable);
+                    say("Export started.");
                   }}
                 >
-                  {GOTHIC.eras.map((era) => (
-                    <option key={era.id} value={era.id}>
-                      {era.name}
-                    </option>
-                  ))}
-                </select>
+                  Export all
+                </button>
+              </p>
+            )}
+            {confirming && (
+              <div
+                className="bt-confirm"
+                role="group"
+                aria-label="Confirm delete"
+                onKeyDown={(event) => {
+                  if (event.key === "Escape") cancel();
+                }}
+              >
+                <p>{`Delete ${confirming.name}? This cannot be undone.`}</p>
+                <span className="bt-row__actions">
+                  <button type="button" className="bt-button" onClick={() => { void remove(confirming.id); }}>
+                    Delete
+                  </button>
+                  <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
+                    Keep
+                  </button>
+                </span>
               </div>
-            </div>
+            )}
+          </section>
+        </PagePart>
+        <PagePart id="new" name="Build a new 'Mech">
+          <section className="bt-section" aria-labelledby="bt-add">
+            <h2 id="bt-add">Build a new 'Mech</h2>
+            <form
+              className="bt-new"
+              aria-label="Build a new Gothic 'Mech"
+              onSubmit={(event) => {
+                event.preventDefault();
+                void build();
+              }}
+            >
+              <div className="bt-grid">
+                <div className="bt-field">
+                  <label htmlFor="bt-new-chassis">Name</label>
+                  <input id="bt-new-chassis" required value={draft.chassis} onChange={(e) => setDraft({ ...draft, chassis: e.target.value })} />
+                </div>
+                <div className="bt-field">
+                  <label htmlFor="bt-new-model">Model</label>
+                  <input id="bt-new-model" value={draft.model} onChange={(e) => setDraft({ ...draft, model: e.target.value })} />
+                </div>
+                <LevelSelect id="bt-new-level" record={draft} ruleset={GOTHIC} onChange={(rulesLevel) => { setDraft({ ...draft, rulesLevel }); }} />
+                <div className="bt-grid__wide bt-yearera">
+                  <div className="bt-field">
+                    <label htmlFor="bt-new-year">Year</label>
+                    <input
+                      id="bt-new-year"
+                      type="number"
+                      inputMode="numeric"
+                      value={when.year ?? ""}
+                      onChange={(e) => {
+                        const next = { ...when, editionId: "gothic" };
+                        setYear(next, e.target.value === "" ? null : Number(e.target.value));
+                        setWhen({ year: next.year, era: next.era });
+                      }}
+                    />
+                  </div>
+                  <div className="bt-field">
+                    <label htmlFor="bt-new-era">Era</label>
+                    <select
+                      id="bt-new-era"
+                      value={when.era ?? ""}
+                      onChange={(e) => {
+                        const next = { ...when, editionId: "gothic" };
+                        setEra(next, e.target.value);
+                        setWhen({ year: next.year, era: next.era });
+                      }}
+                    >
+                      {GOTHIC.eras.map((era) => (
+                        <option key={era.id} value={era.id}>
+                          {era.name}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+                <div className="bt-field">
+                  <label htmlFor="bt-new-config">Configuration</label>
+                  <select id="bt-new-config" value={configuration} onChange={(e) => setDraft({ ...draft, configuration: e.target.value as NewMechOptions["configuration"] })}>
+                    {configurations.map(([key, label]) => (
+                      <option key={key} value={key}>
+                        {label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <div className="bt-field">
+                  <label htmlFor="bt-new-tons">Tonnage</label>
+                  <select id="bt-new-tons" value={tons} onChange={(e) => setDraft({ ...draft, tons: Number(e.target.value) })}>
+                    {tonnages.map((each) => (
+                      <option key={each} value={each}>
+                        {each} tons
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <div className="bt-field">
+                  <label htmlFor="bt-new-walk">Walking MP</label>
+                  <select id="bt-new-walk" value={Math.min(draft.walk, walks.at(-1) ?? 1)} onChange={(e) => setDraft({ ...draft, walk: Number(e.target.value) })}>
+                    {walks.map((walk) => (
+                      <option key={walk} value={walk}>
+                        {walk} (engine rating {walk * tons})
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+              <p className="bt-hint">You start with standard parts, ten heat sinks, no armor and no equipment. The editor's rules check shows what is left to do.</p>
+              <button type="submit" className="bt-button" disabled={!storage}>
+                Start building
+              </button>
+            </form>
             <div className="bt-field">
-              <label htmlFor="bt-new-config">Configuration</label>
-              <select id="bt-new-config" value={configuration} onChange={(e) => setDraft({ ...draft, configuration: e.target.value as NewMechOptions["configuration"] })}>
-                {configurations.map(([key, label]) => (
-                  <option key={key} value={key}>
-                    {label}
-                  </option>
-                ))}
-              </select>
+              <label htmlFor="bt-file">Import a file</label>
+              <input
+                id="bt-file"
+                type="file"
+                accept="application/json,.json"
+                aria-describedby="bt-file-hint"
+                disabled={!storage}
+                onChange={(event) => {
+                  void upload(event);
+                }}
+              />
+              <p id="bt-file-hint" className="bt-hint">
+                One Gothic 'Mech, or the file Export all makes here. Designs whose id you already have are added as new ones.
+              </p>
             </div>
-            <div className="bt-field">
-              <label htmlFor="bt-new-tons">Tonnage</label>
-              <select id="bt-new-tons" value={tons} onChange={(e) => setDraft({ ...draft, tons: Number(e.target.value) })}>
-                {tonnages.map((each) => (
-                  <option key={each} value={each}>
-                    {each} tons
-                  </option>
-                ))}
-              </select>
-            </div>
-            <div className="bt-field">
-              <label htmlFor="bt-new-walk">Walking MP</label>
-              <select id="bt-new-walk" value={Math.min(draft.walk, walks.at(-1) ?? 1)} onChange={(e) => setDraft({ ...draft, walk: Number(e.target.value) })}>
-                {walks.map((walk) => (
-                  <option key={walk} value={walk}>
-                    {walk} (engine rating {walk * tons})
-                  </option>
-                ))}
-              </select>
-            </div>
-          </div>
-          <p className="bt-hint">You start with standard parts, ten heat sinks, no armor and no equipment. The editor's rules check shows what is left to do.</p>
-          <button type="submit" className="bt-button" disabled={!storage}>
-            Start building
-          </button>
-        </form>
-        <div className="bt-field">
-          <label htmlFor="bt-file">Import a file</label>
-          <input
-            id="bt-file"
-            type="file"
-            accept="application/json,.json"
-            aria-describedby="bt-file-hint"
-            disabled={!storage}
-            onChange={(event) => {
-              void upload(event);
-            }}
-          />
-          <p id="bt-file-hint" className="bt-hint">
-            One Gothic 'Mech, or the file Export all makes here. Designs whose id you already have are added as new ones.
-          </p>
-        </div>
-      </section>
-
-      <section className="bt-section" aria-labelledby="bt-abom">
-        <h2 id="bt-abom">Abomination units and forces</h2>
-        <p className="bt-actions">
-          <Link className="bt-button" to={`${GOTHIC_BASE}/abominations`}>
-            Abomination units
-          </Link>{" "}
-          <Link className="bt-button" to={`${GOTHIC_BASE}/force`}>
-            Forces
-          </Link>{" "}
-          <Link className="bt-button bt-button--secondary" to={`${GOTHIC_BASE}/play`}>
-            Abomination tracker
-          </Link>
-        </p>
-      </section>
-
-      <section className="bt-section" aria-labelledby="bt-aids">
-        <h2 id="bt-aids">Rules reference</h2>
-        <p>
-          <Link className="bt-button" to={`${GOTHIC_BASE}/aids`}>
-            Rules reference tables
-          </Link>
-        </p>
-      </section>
+          </section>
+        </PagePart>
+        <PagePart id="box" name="Box 'Mechs">
+          <section className="bt-section" aria-labelledby="bt-box">
+            <h2 id="bt-box">Start from a box 'Mech</h2>
+            <p className="bt-hint">Each one is saved as a copy of your own, and opens in the editor.</p>
+            {!savedBv && <p className="bt-hint">{bvHint(["gothic"], "mech")}</p>}
+            {BOX_GROUPS.map((group) => (
+              <div key={group.chassis} role="group" aria-label={group.chassis}>
+                <h3>{group.chassis}</h3>
+                <ul className="bt-list">
+                  {group.specs.map((spec) => (
+                    <li key={spec.model} className="bt-row">
+                      <span className="bt-row__text">
+                        {spec.tons} tons
+                        <span className="bt-row__credit">{`${levelRow(spec.level, GOTHIC).label}, ${bvWord("gothic", "mech")} ${spec.printedBv.toLocaleString("en-US")} as printed`}</span>
+                        {BOX_NOTES[spec.model] !== undefined && <span className="bt-row__credit">{BOX_NOTES[spec.model]}</span>}
+                      </span>
+                      <span className="bt-row__actions">
+                        <button
+                          type="button"
+                          className="bt-button"
+                          disabled={!storage || !catalog}
+                          onClick={() => {
+                            startFromBox(spec.model);
+                          }}
+                        >
+                          {`Start from ${spec.chassis} ${spec.model}`}
+                        </button>
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </section>
+        </PagePart>
+        <PagePart id="more" name="Abominations and rules">
+          <section className="bt-section" aria-labelledby="bt-abom">
+            <h2 id="bt-abom">Abomination units and forces</h2>
+            <p className="bt-actions">
+              <Link className="bt-button" to={`${GOTHIC_BASE}/abominations`}>
+                Abomination units
+              </Link>{" "}
+              <Link className="bt-button" to={`${GOTHIC_BASE}/force`}>
+                Forces
+              </Link>{" "}
+              <Link className="bt-button bt-button--secondary" to={`${GOTHIC_BASE}/play`}>
+                Abomination tracker
+              </Link>
+            </p>
+          </section>
+          <section className="bt-section" aria-labelledby="bt-aids">
+            <h2 id="bt-aids">Rules reference</h2>
+            <p>
+              <Link className="bt-button" to={`${GOTHIC_BASE}/aids`}>
+                Rules reference tables
+              </Link>
+            </p>
+          </section>
+        </PagePart>
+      </PageTabs>
 
       <p className="bt-hint">{books}</p>
     </div>

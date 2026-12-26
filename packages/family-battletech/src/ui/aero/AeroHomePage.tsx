@@ -4,10 +4,10 @@ import { UNLIMITED_NOTE } from "../../rules/time";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import { Link, useNavigate } from "react-router";
-import { AERO_EDITION_ART } from "../../artwork/games";
 import { AERO_EDITIONS, DEFAULT_AERO_EDITION, aeroEditionName } from "../../data/aero";
 import { AERO_FIGHTER_EDITIONS } from "../../data/aero-fighter-editions";
 import { ERAS, SUB_ERAS, bookName } from "../../data/editions";
+import { PagePart, PageTabs, useOpenPart } from "../frame/PageTabs";
 import { eraChoice, eraList, useEraRoom } from "../eraChoice";
 import { eraCaptionText } from "../eraCaption";
 import { eraOutside, erasForTechBase, resolveEra, setEra } from "../../rules/availability";
@@ -27,7 +27,6 @@ import { aeroMagazineList, aeroReadyMadeBuilder, aeroReadyMadeList } from "../..
 import { pleiadesAeroListFor } from "../../rules/pleiades-aero";
 import { sampsonAeroListFor } from "../../rules/sampson-aero";
 import { aeroBvName } from "./AeroBvPanel";
-import GamePicture from "../GamePicture";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { draftMissing, hasRecordSheet, newDraft, recordFromDraft, settle, techBaseOptionsFor, typeReady, typesAt, weightHint, yearErasOf } from "./edit";
 import type { AeroDraft } from "./edit";
@@ -54,6 +53,7 @@ export default function AeroHomePage() {
   const [confirming, setConfirming] = useState<{ id: string; name: string }>();
   const [status, setStatus] = useState("");
   const [problem, setProblem] = useState("");
+  const openPart = useOpenPart();
   const [draft, setDraft] = useState<AeroDraft>(() => newDraft());
   /** True when the Omni box of the form is ticked: the fighter is made as an OmniFighter chassis (a base with an empty Prime). */
   const [omniWanted, setOmniWanted] = useState(false);
@@ -222,7 +222,6 @@ export default function AeroHomePage() {
   return (
     <div className="sr-page">
       <h1>BattleTech: AeroTech</h1>
-      <GamePicture game="aerotech" />
       <p>Build aerospace and conventional fighters under the edition of the rules you play. Each unit is built under one edition and keeps its own figures.</p>
       {storage && !storage.persistent && <p className="bt-warning">This browser is not letting us save. Your units last until you close this tab.</p>}
       <div role="status">{status}</div>
@@ -230,418 +229,436 @@ export default function AeroHomePage() {
         {problem}
       </div>
 
-      <section className="bt-section" aria-labelledby="aero-editions">
-        <h2 id="aero-editions">Editions</h2>
-        <ul className="aero-editions">
-          {AERO_EDITIONS.map((edition) => {
-            const art = AERO_EDITION_ART[edition.id]?.artwork;
-            const count = readable.filter((e) => editionOf(e) === edition.id).length;
-            return (
-              <li key={edition.id}>
-                {art && <img src={art.src} alt={art.alt} width={800} height={600} loading="lazy" />}
-                <h3>{edition.name}</h3>
-                {edition.id === DEFAULT_AERO_EDITION && (
-                  <p>
-                    <strong>Default edition</strong>
-                  </p>
-                )}
-                <p className="bt-hint">{bookLines(edition).join("; ")}</p>
-                <p>{`Builds: ${edition.types.filter((t) => typeReady(edition.id, t.type)).map((t) => t.label).join(", ")}.`}</p>
-                {aeroReadyMadeList(edition.id).length > 0 && <p className="bt-hint">{`Ready-made: ${String(aeroReadyMadeList(edition.id).length)} designs the book prints, under Build a new unit.`}</p>}
-                {aeroMagazineList(edition.id).length > 0 && <p className="bt-hint">{`From magazines: ${String(aeroMagazineList(edition.id).length)} designs, under Build a new unit.`}</p>}
-                {sampsonAeroListFor(edition.id).length > 0 && <p className="bt-hint">{`Fan-made: ${String(sampsonAeroListFor(edition.id).length)} Sampson Mechanized Industries designs (Archaeology-TRO), under Build a new unit.`}</p>}
-                {pleiadesAeroListFor(edition.id).length > 0 && <p className="bt-hint">{`Fan-made: ${String(pleiadesAeroListFor(edition.id).length)} Pleiades Mechworks ${pleiadesAeroListFor(edition.id).length === 1 ? "design" : "designs"} (Fan TROs), under Build a new unit.`}</p>}
-                <p className="bt-hint">{count === 0 ? "No units saved." : `${String(count)} ${count === 1 ? "unit" : "units"} saved.`}</p>
-                <button
-                  type="button"
-                  className="bt-button bt-button--secondary"
-                  onClick={() => {
-                    setDraft((d) => settle({ ...d, editionId: edition.id }));
-                    document.getElementById("bt-new-chassis")?.focus();
-                  }}
-                >
-                  {`Build a unit under ${edition.name}`}
-                </button>
-              </li>
-            );
-          })}
-          {/* The books that build fighters under a system of their own: the Rules of Warfare's one-page system, beside the AeroTech editions. */}
-          {AERO_FIGHTER_EDITIONS.map((edition) => (
-            <li key={edition.id}>
-              <h3>{edition.name}</h3>
-              <p className="bt-hint">{`${edition.book}, p. ${String(edition.page)}`}</p>
-              <p>{`Builds: Fighter (simplified) — ${edition.classes.map((klass) => `${klass.name} ${String(klass.armor)}`).join(" / ")} armor.`}</p>
-              <p className="bt-hint">A fighter is a class and a list of the rows its tables print: no engine, thrust, structure or heat (p. 70).</p>
-              <Link className="bt-button bt-button--secondary" to={AERO_FIGHTER}>
-                Build a simplified fighter
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <ReadyMadeDropShips editionId={DROPSHIP_EDITION} />
-
-      <section className="bt-section" aria-labelledby="aero-saved">
-        <h2 id="aero-saved" ref={headingRef} tabIndex={-1}>
-          Your AeroTech units
-        </h2>
-        {!listLoaded ? (
-          <p role="status">Loading your AeroTech units.</p>
-        ) : storage && entries.length === 0 && (
-          <p ref={emptyRef} tabIndex={-1}>
-            No units saved yet.
-          </p>
-        )}
-        {editionIds.map((editionId) => {
-          const here = readable.filter((e) => editionOf(e) === editionId);
-          if (here.length === 0) return null;
-          return (
-            <div key={editionId} role="group" aria-label={aeroEditionName(editionId)}>
-              <h3>{aeroEditionName(editionId)}</h3>
-              <ul className="bt-list">
-                {here.map((entry) => {
-                  const chassis = entry.chassis;
-                  if (chassis) {
-                    const chassisName = nameOf(entry);
-                    const configurations = `${String(chassis.configurations.length)} configuration${chassis.configurations.length === 1 ? "" : "s"}`;
-                    const expanded = openRows.has(entry.id);
-                    return (
-                      <li key={`omni-${entry.id}`} className="bt-row">
-                        <span className="bt-row__text">
-                          <strong>{chassisName}</strong>
-                          {` OmniFighter, ${String(chassis.tons)} tons, ${configurations}`}
-                          <span className="bt-row__credit">{typeLabel(chassis.editionId, chassis.base.unitType)}</span>
-                        </span>
-                        <span className="bt-row__actions">
-                          <button
-                            type="button"
-                            className="bt-button bt-button--secondary"
-                            aria-expanded={expanded}
-                            aria-controls={`omni-configs-${entry.id}`}
-                            aria-label={`Configurations of ${chassisName}`}
-                            onClick={() => {
-                              const next = new Set(openRows);
-                              if (next.has(entry.id)) next.delete(entry.id);
-                              else next.add(entry.id);
-                              setOpenRows(next);
-                            }}
-                          >
-                            Configurations
-                          </button>
-                          <Link className="bt-button" aria-label={`Open ${chassisName}`} to={editorHref(entry.id)}>
-                            Open
-                          </Link>
-                          {hasRecordSheet(chassis.editionId, chassis.base.unitType) && (
-                            <Link className="bt-button bt-button--secondary" aria-label={`Record sheet of ${chassisName}`} to={sheetHref(entry.id)}>
-                              Sheet
+      <PageTabs label="AeroTech">
+        <PagePart id="units" name="My units">
+          <section className="bt-section" aria-labelledby="aero-saved">
+            <h2 id="aero-saved" ref={headingRef} tabIndex={-1}>
+              Your AeroTech units
+            </h2>
+            {!listLoaded ? (
+              <p role="status">Loading your AeroTech units.</p>
+            ) : storage && entries.length === 0 && (
+              <p ref={emptyRef} tabIndex={-1}>
+                No units saved yet.
+              </p>
+            )}
+            {editionIds.map((editionId) => {
+              const here = readable.filter((e) => editionOf(e) === editionId);
+              if (here.length === 0) return null;
+              return (
+                <div key={editionId} role="group" aria-label={aeroEditionName(editionId)}>
+                  <h3>{aeroEditionName(editionId)}</h3>
+                  <ul className="bt-list">
+                    {here.map((entry) => {
+                      const chassis = entry.chassis;
+                      if (chassis) {
+                        const chassisName = nameOf(entry);
+                        const configurations = `${String(chassis.configurations.length)} configuration${chassis.configurations.length === 1 ? "" : "s"}`;
+                        const expanded = openRows.has(entry.id);
+                        return (
+                          <li key={`omni-${entry.id}`} className="bt-row">
+                            <span className="bt-row__text">
+                              <strong>{chassisName}</strong>
+                              {` OmniFighter, ${String(chassis.tons)} tons, ${configurations}`}
+                              <span className="bt-row__credit">{typeLabel(chassis.editionId, chassis.base.unitType)}</span>
+                            </span>
+                            <span className="bt-row__actions">
+                              <button
+                                type="button"
+                                className="bt-button bt-button--secondary"
+                                aria-expanded={expanded}
+                                aria-controls={`omni-configs-${entry.id}`}
+                                aria-label={`Configurations of ${chassisName}`}
+                                onClick={() => {
+                                  const next = new Set(openRows);
+                                  if (next.has(entry.id)) next.delete(entry.id);
+                                  else next.add(entry.id);
+                                  setOpenRows(next);
+                                }}
+                              >
+                                Configurations
+                              </button>
+                              <Link className="bt-button" aria-label={`Open ${chassisName}`} to={editorHref(entry.id)}>
+                                Open
+                              </Link>
+                              {hasRecordSheet(chassis.editionId, chassis.base.unitType) && (
+                                <Link className="bt-button bt-button--secondary" aria-label={`Record sheet of ${chassisName}`} to={sheetHref(entry.id)}>
+                                  Sheet
+                                </Link>
+                              )}
+                              <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${chassisName}`} onClick={() => { void duplicate(entry); }}>
+                                Duplicate
+                              </button>
+                              <button
+                                type="button"
+                                className="bt-button bt-button--secondary"
+                                aria-label={`Export ${chassisName}`}
+                                onClick={() => {
+                                  downloadAero(chassis);
+                                  say("Export started.");
+                                }}
+                              >
+                                Export
+                              </button>
+                              <button
+                                type="button"
+                                className="bt-button bt-button--secondary"
+                                aria-label={`Delete ${chassisName}`}
+                                onClick={(event) => {
+                                  openerRef.current = event.currentTarget;
+                                  setConfirming({ id: entry.id, name: chassisName });
+                                }}
+                              >
+                                Delete
+                              </button>
+                            </span>
+                            <div id={`omni-configs-${entry.id}`} className="bt-row__configs" hidden={!expanded}>
+                              {expanded && (
+                                <ConfigurationRows
+                                  chassis={chassis}
+                                  editorRoute={AERO_EDITOR}
+                                  sheetRoute={AERO_SHEET}
+                                  actions={(id, name) => {
+                                    const resolved = fighterOmni.resolve(chassis, id);
+                                    if (!resolved) return null;
+                                    return (
+                                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Download for MegaMekLab (.blk): ${name}`} onClick={() => { void downloadFile(resolved); }}>
+                                        Download for MegaMekLab (.blk)
+                                      </button>
+                                    );
+                                  }}
+                                  detail={(id) => {
+                                    const resolved = fighterOmni.resolve(chassis, id);
+                                    if (!resolved) return null;
+                                    if (!catalog) return <span className="bt-row__credit">Working out the figures.</span>;
+                                    const bv = aeroBattleValue(resolved, catalog);
+                                    const cost = aeroCost(resolved, catalog);
+                                    const parts = [bv === null ? undefined : `${aeroBvName(resolved.editionId)} ${bv.total.toLocaleString("en-US")}`, cost === null ? undefined : `${cost.total.toLocaleString("en-US")} C-bills`].filter((p) => p !== undefined);
+                                    return parts.length === 0 ? null : <span className="bt-row__credit">{parts.join(", ")}</span>;
+                                  }}
+                                />
+                              )}
+                            </div>
+                          </li>
+                        );
+                      }
+                      const record = entry.record;
+                      if (!record) return null;
+                      const name = nameOf(entry);
+                      return (
+                        <li key={entry.id} className="bt-row">
+                          <span className="bt-row__text">
+                            <strong>{name}</strong> {record.tons} tons
+                            <span className="bt-row__credit">{typeLabel(record.editionId, record.unitType)}</span>
+                          </span>
+                          <span className="bt-row__actions">
+                            <Link className="bt-button" aria-label={`Open ${name}`} to={editorHref(record.id)}>
+                              Open
                             </Link>
-                          )}
-                          <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${chassisName}`} onClick={() => { void duplicate(entry); }}>
-                            Duplicate
-                          </button>
-                          <button
-                            type="button"
-                            className="bt-button bt-button--secondary"
-                            aria-label={`Export ${chassisName}`}
-                            onClick={() => {
-                              downloadAero(chassis);
-                              say("Export started.");
-                            }}
-                          >
-                            Export
-                          </button>
-                          <button
-                            type="button"
-                            className="bt-button bt-button--secondary"
-                            aria-label={`Delete ${chassisName}`}
-                            onClick={(event) => {
-                              openerRef.current = event.currentTarget;
-                              setConfirming({ id: entry.id, name: chassisName });
-                            }}
-                          >
-                            Delete
-                          </button>
-                        </span>
-                        <div id={`omni-configs-${entry.id}`} className="bt-row__configs" hidden={!expanded}>
-                          {expanded && (
-                            <ConfigurationRows
-                              chassis={chassis}
-                              editorRoute={AERO_EDITOR}
-                              sheetRoute={AERO_SHEET}
-                              actions={(id, name) => {
-                                const resolved = fighterOmni.resolve(chassis, id);
-                                if (!resolved) return null;
-                                return (
-                                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Download for MegaMekLab (.blk): ${name}`} onClick={() => { void downloadFile(resolved); }}>
-                                    Download for MegaMekLab (.blk)
-                                  </button>
-                                );
+                            {hasRecordSheet(record.editionId, record.unitType) && (
+                              <Link className="bt-button bt-button--secondary" aria-label={`Record sheet of ${name}`} to={sheetHref(record.id)}>
+                                Sheet
+                              </Link>
+                            )}
+                            <button
+                              type="button"
+                              className="bt-button bt-button--secondary"
+                              aria-label={`Duplicate ${name}`}
+                              onClick={() => {
+                                void duplicate(entry);
                               }}
-                              detail={(id) => {
-                                const resolved = fighterOmni.resolve(chassis, id);
-                                if (!resolved) return null;
-                                if (!catalog) return <span className="bt-row__credit">Working out the figures.</span>;
-                                const bv = aeroBattleValue(resolved, catalog);
-                                const cost = aeroCost(resolved, catalog);
-                                const parts = [bv === null ? undefined : `${aeroBvName(resolved.editionId)} ${bv.total.toLocaleString("en-US")}`, cost === null ? undefined : `${cost.total.toLocaleString("en-US")} C-bills`].filter((p) => p !== undefined);
-                                return parts.length === 0 ? null : <span className="bt-row__credit">{parts.join(", ")}</span>;
+                            >
+                              Duplicate
+                            </button>
+                            <button
+                              type="button"
+                              className="bt-button bt-button--secondary"
+                              aria-label={`Export ${name}`}
+                              onClick={() => {
+                                downloadAero(record);
+                                say("Export started.");
                               }}
-                            />
-                          )}
-                        </div>
-                      </li>
-                    );
-                  }
-                  const record = entry.record;
-                  if (!record) return null;
-                  const name = nameOf(entry);
-                  return (
-                    <li key={entry.id} className="bt-row">
-                      <span className="bt-row__text">
-                        <strong>{name}</strong> {record.tons} tons
-                        <span className="bt-row__credit">{typeLabel(record.editionId, record.unitType)}</span>
-                      </span>
-                      <span className="bt-row__actions">
-                        <Link className="bt-button" aria-label={`Open ${name}`} to={editorHref(record.id)}>
-                          Open
-                        </Link>
-                        {hasRecordSheet(record.editionId, record.unitType) && (
-                          <Link className="bt-button bt-button--secondary" aria-label={`Record sheet of ${name}`} to={sheetHref(record.id)}>
-                            Sheet
-                          </Link>
-                        )}
-                        <button
-                          type="button"
-                          className="bt-button bt-button--secondary"
-                          aria-label={`Duplicate ${name}`}
-                          onClick={() => {
-                            void duplicate(entry);
-                          }}
-                        >
-                          Duplicate
-                        </button>
-                        <button
-                          type="button"
-                          className="bt-button bt-button--secondary"
-                          aria-label={`Export ${name}`}
-                          onClick={() => {
-                            downloadAero(record);
-                            say("Export started.");
-                          }}
-                        >
-                          Export
-                        </button>
-                        <button type="button" className="bt-button bt-button--secondary" aria-label={`Download for MegaMekLab (.blk): ${name}`} onClick={() => { void downloadFile(record); }}>
-                          Download for MegaMekLab (.blk)
-                        </button>
-                        <button
-                          type="button"
-                          className="bt-button bt-button--secondary"
-                          aria-label={`Delete ${name}`}
-                          onClick={(event) => {
-                            openerRef.current = event.currentTarget;
-                            setConfirming({ id: entry.id, name });
-                          }}
-                        >
-                          Delete
-                        </button>
-                      </span>
-                    </li>
-                  );
-                })}
+                            >
+                              Export
+                            </button>
+                            <button type="button" className="bt-button bt-button--secondary" aria-label={`Download for MegaMekLab (.blk): ${name}`} onClick={() => { void downloadFile(record); }}>
+                              Download for MegaMekLab (.blk)
+                            </button>
+                            <button
+                              type="button"
+                              className="bt-button bt-button--secondary"
+                              aria-label={`Delete ${name}`}
+                              onClick={(event) => {
+                                openerRef.current = event.currentTarget;
+                                setConfirming({ id: entry.id, name });
+                              }}
+                            >
+                              Delete
+                            </button>
+                          </span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              );
+            })}
+            {broken.length > 0 && (
+              <ul className="bt-list">
+                {broken.map((entry) => (
+                  <li key={entry.id} className="bt-row">
+                    <span className="bt-row__text">This saved unit cannot be read. {entry.unreadable}</span>
+                    <span className="bt-row__actions">
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        onClick={(event) => {
+                          openerRef.current = event.currentTarget;
+                          setConfirming({ id: entry.id, name: "this unit" });
+                        }}
+                      >
+                        Delete
+                      </button>
+                    </span>
+                  </li>
+                ))}
               </ul>
-            </div>
-          );
-        })}
-        {broken.length > 0 && (
-          <ul className="bt-list">
-            {broken.map((entry) => (
-              <li key={entry.id} className="bt-row">
-                <span className="bt-row__text">This saved unit cannot be read. {entry.unreadable}</span>
+            )}
+            {confirming && (
+              <div
+                className="bt-confirm"
+                role="group"
+                aria-label="Confirm delete"
+                onKeyDown={(event) => {
+                  if (event.key === "Escape") cancel();
+                }}
+              >
+                <p>{`Delete ${confirming.name}? This cannot be undone.`}</p>
                 <span className="bt-row__actions">
                   <button
                     type="button"
-                    className="bt-button bt-button--secondary"
-                    onClick={(event) => {
-                      openerRef.current = event.currentTarget;
-                      setConfirming({ id: entry.id, name: "this unit" });
+                    className="bt-button"
+                    onClick={() => {
+                      void remove(confirming.id);
                     }}
                   >
                     Delete
                   </button>
+                  <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
+                    Keep
+                  </button>
                 </span>
-              </li>
-            ))}
-          </ul>
-        )}
-        {confirming && (
-          <div
-            className="bt-confirm"
-            role="group"
-            aria-label="Confirm delete"
-            onKeyDown={(event) => {
-              if (event.key === "Escape") cancel();
-            }}
-          >
-            <p>{`Delete ${confirming.name}? This cannot be undone.`}</p>
-            <span className="bt-row__actions">
-              <button
-                type="button"
-                className="bt-button"
-                onClick={() => {
-                  void remove(confirming.id);
-                }}
-              >
-                Delete
-              </button>
-              <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
-                Keep
-              </button>
-            </span>
-          </div>
-        )}
-      </section>
-
-      <section className="bt-section" aria-labelledby="aero-add">
-        <h2 id="aero-add">Build a new unit</h2>
-        {/* The designs the chosen edition's own books print are offered under that edition alone. */}
-        {catalog !== undefined && <AeroReadyMadeList editionId={draft.editionId} catalog={catalog} onAdd={(record) => void addReadyMade(record)} />}
-        <form
-          className="bt-new"
-          aria-label="Build a new unit"
-          onSubmit={(event) => {
-            event.preventDefault();
-            void build();
-          }}
-        >
-          <div className="bt-grid">
-            <div className="bt-field">
-              <label htmlFor="bt-new-chassis">Name</label>
-              <input
-                id="bt-new-chassis"
-                required
-                value={draft.chassis}
-                onChange={(e) => {
-                  setDraft({ ...draft, chassis: e.target.value });
-                }}
-              />
-            </div>
-            <TextField id="bt-new-model" label="Model" value={draft.model} onChange={(model) => { setDraft({ ...draft, model }); }} />
-            <SelectField
-              id="bt-new-edition"
-              label="Edition"
-              className="bt-grid__wide"
-              value={draft.editionId}
-              options={AERO_EDITIONS.map((e) => {
-                const full = e.id === DEFAULT_AERO_EDITION ? `${e.name} (default)` : e.name;
-                // Narrower than 720 px the current rules show their play book alone (Total Warfare), and the whole name stays as the title.
-                return { value: e.id, label: room === 0 ? full : full.replace(/ \/ .* \(default\)$/, " (default)"), full };
-              })}
-              onChange={(editionId) => {
-                setDraft(settle({ ...draft, editionId }));
+              </div>
+            )}
+          </section>
+        </PagePart>
+        <PagePart id="new" name="Build a new unit">
+          <section className="bt-section" aria-labelledby="aero-add">
+            <h2 id="aero-add">Build a new unit</h2>
+            <form
+              className="bt-new"
+              aria-label="Build a new unit"
+              onSubmit={(event) => {
+                event.preventDefault();
+                void build();
               }}
-            />
-            <SelectField
-              id="bt-new-type"
-              label="Type"
-              value={draft.unitType}
-              options={typesAt(draft).map((t) => ({ value: t.type, label: t.label }))}
-              hint={row?.cite}
-              onChange={(unitType) => {
-                setDraft(settle({ ...draft, unitType }));
-              }}
-            />
-            {omniOffered && (
-              <label className="bt-check bt-grid__wide" htmlFor="bt-new-aero-omni">
-                <input
-                  id="bt-new-aero-omni"
-                  type="checkbox"
-                  checked={omniWanted}
-                  onChange={(event) => {
-                    setOmniWanted(event.target.checked);
+            >
+              <div className="bt-grid">
+                <div className="bt-field">
+                  <label htmlFor="bt-new-chassis">Name</label>
+                  <input
+                    id="bt-new-chassis"
+                    required
+                    value={draft.chassis}
+                    onChange={(e) => {
+                      setDraft({ ...draft, chassis: e.target.value });
+                    }}
+                  />
+                </div>
+                <TextField id="bt-new-model" label="Model" value={draft.model} onChange={(model) => { setDraft({ ...draft, model }); }} />
+                <SelectField
+                  id="bt-new-edition"
+                  label="Edition"
+                  className="bt-grid__wide"
+                  value={draft.editionId}
+                  options={AERO_EDITIONS.map((e) => {
+                    const full = e.id === DEFAULT_AERO_EDITION ? `${e.name} (default)` : e.name;
+                    // Narrower than 720 px the current rules show their play book alone (Total Warfare), and the whole name stays as the title.
+                    return { value: e.id, label: room === 0 ? full : full.replace(/ \/ .* \(default\)$/, " (default)"), full };
+                  })}
+                  onChange={(editionId) => {
+                    setDraft(settle({ ...draft, editionId }));
                   }}
                 />
-                Omni (a base with pods, and configurations of them)
-              </label>
-            )}
-            {draft.editionId === DEFAULT_AERO_EDITION && (
-              <LevelSelect
-                id="bt-new-level"
-                record={draft}
-                onChange={(rulesLevel) => {
-                  setDraft(settle({ ...draft, rulesLevel }));
-                }}
-              />
-            )}
-            <div className="bt-grid__wide bt-yearera">
-              <NumberField
-                id="bt-new-year"
-                label="Year"
-                value={draft.year}
-                allowEmpty
-                hint={missing.startsWith("A year") ? missing : undefined}
-                onValid={(year) => {
-                  setDraft(settle({ ...draft, year }));
-                }}
-              />
-              <SelectField
-                id="bt-new-era-pick"
-                label="Era"
-                value={eraNeeded ? "" : (yearEras.find((era) => era.id === draft.era)?.id ?? draft.era ?? "")}
-                options={eraOptions}
-                caption={eraNeeded ? undefined : eraCaptionText(yearEras.find((era) => era.id === draft.era) ?? [...ERAS, ...SUB_ERAS].find((era) => era.id === draft.era))}
-                hint={eraNeeded ? missing : undefined}
-                onChange={(era) => {
-                  const next = { ...draft };
-                  setEra(next, era);
-                  setDraft(settle(next));
-                }}
-              />
-            </div>
-            {!missing.startsWith("A year") && (
-              <p className="bt-hint bt-grid__wide">{draft.editionId === DEFAULT_AERO_EDITION && draft.rulesLevel === "unlimited" ? UNLIMITED_NOTE : draft.editionId === DEFAULT_AERO_EDITION ? "The year sets the era and hides the tech bases and equipment that did not exist yet." : "Optional: these books print no dates, but a year still sets the era and the tech bases that existed."}</p>
-            )}
-            <SelectField
-              id="bt-new-tech"
-              label="Tech base"
-              value={draft.techBase}
-              options={techBaseOptionsFor(draft).map(([value, label]) => ({ value, label }))}
-              onChange={(techBase) => {
-                const next: AeroDraft = { ...draft, techBase: techBase === "clan" || techBase === "mixed" ? techBase : "inner-sphere" };
-                if (yearEras.length > 1) resolveEra(next);
-                setDraft(next);
-              }}
-            />
-            <NumberField id="bt-new-tons" label="Tons" value={draft.tons} min={0} hint={weightHint(row?.weight)} onValid={(tons) => { setDraft({ ...draft, tons: tons ?? 0 }); }} />
-            <NumberField id="bt-new-thrust" label="Safe Thrust" value={draft.safeThrust} min={0} onValid={(safeThrust) => { setDraft({ ...draft, safeThrust: safeThrust ?? 0 }); }} />
-          </div>
-          <p className="bt-hint">
-            {ready
-              ? `${omniOffered && omniWanted ? "An OmniFighter starts as a base with an empty Prime configuration. " : ""}You start with a standard engine, no fuel, no armor, no heat sinks and no equipment. The editor's rules check shows what is left to do.`
-              : `${aeroEditionName(draft.editionId)} lists no unit type we can build yet. Its construction steps are not in the app.`}
-          </p>
-          <button type="submit" className="bt-button" disabled={!canBuild}>
-            Start building
-          </button>
-        </form>
-        <div className="bt-field">
-          <label htmlFor="bt-file">Import a file</label>
-          <input
-            id="bt-file"
-            type="file"
-            accept="application/json,.json"
-            aria-describedby="bt-file-hint"
-            disabled={!storage}
-            onChange={(event) => {
-              void upload(event);
-            }}
-          />
-          <p id="bt-file-hint" className="bt-hint">
-            One AeroTech unit file, as Export makes it. A unit whose id you already have is added as a new one.
-          </p>
-        </div>
-      </section>
+                <SelectField
+                  id="bt-new-type"
+                  label="Type"
+                  value={draft.unitType}
+                  options={typesAt(draft).map((t) => ({ value: t.type, label: t.label }))}
+                  hint={row?.cite}
+                  onChange={(unitType) => {
+                    setDraft(settle({ ...draft, unitType }));
+                  }}
+                />
+                {omniOffered && (
+                  <label className="bt-check bt-grid__wide" htmlFor="bt-new-aero-omni">
+                    <input
+                      id="bt-new-aero-omni"
+                      type="checkbox"
+                      checked={omniWanted}
+                      onChange={(event) => {
+                        setOmniWanted(event.target.checked);
+                      }}
+                    />
+                    Omni (a base with pods, and configurations of them)
+                  </label>
+                )}
+                {draft.editionId === DEFAULT_AERO_EDITION && (
+                  <LevelSelect
+                    id="bt-new-level"
+                    record={draft}
+                    onChange={(rulesLevel) => {
+                      setDraft(settle({ ...draft, rulesLevel }));
+                    }}
+                  />
+                )}
+                <div className="bt-grid__wide bt-yearera">
+                  <NumberField
+                    id="bt-new-year"
+                    label="Year"
+                    value={draft.year}
+                    allowEmpty
+                    hint={missing.startsWith("A year") ? missing : undefined}
+                    onValid={(year) => {
+                      setDraft(settle({ ...draft, year }));
+                    }}
+                  />
+                  <SelectField
+                    id="bt-new-era-pick"
+                    label="Era"
+                    value={eraNeeded ? "" : (yearEras.find((era) => era.id === draft.era)?.id ?? draft.era ?? "")}
+                    options={eraOptions}
+                    caption={eraNeeded ? undefined : eraCaptionText(yearEras.find((era) => era.id === draft.era) ?? [...ERAS, ...SUB_ERAS].find((era) => era.id === draft.era))}
+                    hint={eraNeeded ? missing : undefined}
+                    onChange={(era) => {
+                      const next = { ...draft };
+                      setEra(next, era);
+                      setDraft(settle(next));
+                    }}
+                  />
+                </div>
+                {!missing.startsWith("A year") && (
+                  <p className="bt-hint bt-grid__wide">{draft.editionId === DEFAULT_AERO_EDITION && draft.rulesLevel === "unlimited" ? UNLIMITED_NOTE : draft.editionId === DEFAULT_AERO_EDITION ? "The year sets the era and hides the tech bases and equipment that did not exist yet." : "Optional: these books print no dates, but a year still sets the era and the tech bases that existed."}</p>
+                )}
+                <SelectField
+                  id="bt-new-tech"
+                  label="Tech base"
+                  value={draft.techBase}
+                  options={techBaseOptionsFor(draft).map(([value, label]) => ({ value, label }))}
+                  onChange={(techBase) => {
+                    const next: AeroDraft = { ...draft, techBase: techBase === "clan" || techBase === "mixed" ? techBase : "inner-sphere" };
+                    if (yearEras.length > 1) resolveEra(next);
+                    setDraft(next);
+                  }}
+                />
+                <NumberField id="bt-new-tons" label="Tons" value={draft.tons} min={0} hint={weightHint(row?.weight)} onValid={(tons) => { setDraft({ ...draft, tons: tons ?? 0 }); }} />
+                <NumberField id="bt-new-thrust" label="Safe Thrust" value={draft.safeThrust} min={0} onValid={(safeThrust) => { setDraft({ ...draft, safeThrust: safeThrust ?? 0 }); }} />
+              </div>
+              <p className="bt-hint">
+                {ready
+                  ? `${omniOffered && omniWanted ? "An OmniFighter starts as a base with an empty Prime configuration. " : ""}You start with a standard engine, no fuel, no armor, no heat sinks and no equipment. The editor's rules check shows what is left to do.`
+                  : `${aeroEditionName(draft.editionId)} lists no unit type we can build yet. Its construction steps are not in the app.`}
+              </p>
+              <button type="submit" className="bt-button" disabled={!canBuild}>
+                Start building
+              </button>
+            </form>
+            <details>
+              <summary>Import a file</summary>
+              <div className="bt-field">
+                <label htmlFor="bt-file">Import a file</label>
+                <input
+                  id="bt-file"
+                  type="file"
+                  accept="application/json,.json"
+                  aria-describedby="bt-file-hint"
+                  disabled={!storage}
+                  onChange={(event) => {
+                    void upload(event);
+                  }}
+                />
+                <p id="bt-file-hint" className="bt-hint">
+                  One AeroTech unit file, as Export makes it. A unit whose id you already have is added as a new one.
+                </p>
+              </div>
+            </details>
+          </section>
+        </PagePart>
+        {catalog !== undefined && (
+          <PagePart id="ready" name="Ready-made">
+            <SelectField id="bt-ready-edition" label="Designs printed for" value={draft.editionId} options={AERO_EDITIONS.map((e) => ({ value: e.id, label: e.name }))} onChange={(editionId) => { setDraft(settle({ ...draft, editionId })); }} />
+            <AeroReadyMadeList editionId={draft.editionId} catalog={catalog} onAdd={(record) => void addReadyMade(record)} />
+          </PagePart>
+        )}
+        <PagePart id="editions" name="Editions">
+          <section className="bt-section" aria-labelledby="aero-editions">
+            <h2 id="aero-editions">Editions</h2>
+            <ul className="aero-editions">
+              {AERO_EDITIONS.map((edition) => {
+                const count = readable.filter((e) => editionOf(e) === edition.id).length;
+                return (
+                  <li key={edition.id}>
+                    <h3>{edition.name}</h3>
+                    {edition.id === DEFAULT_AERO_EDITION && (
+                      <p>
+                        <strong>Default edition</strong>
+                      </p>
+                    )}
+                    <p className="bt-hint">{bookLines(edition).join("; ")}</p>
+                    <p>{`Builds: ${edition.types.filter((t) => typeReady(edition.id, t.type)).map((t) => t.label).join(", ")}.`}</p>
+                    {(aeroReadyMadeList(edition.id).length > 0 || aeroMagazineList(edition.id).length > 0 || sampsonAeroListFor(edition.id).length > 0 || pleiadesAeroListFor(edition.id).length > 0) && (
+                      <details>
+                        <summary>Ready-made designs for it</summary>
+                        {aeroReadyMadeList(edition.id).length > 0 && <p className="bt-hint">{`Ready-made: ${String(aeroReadyMadeList(edition.id).length)} designs the book prints, under Ready-made.`}</p>}
+                        {aeroMagazineList(edition.id).length > 0 && <p className="bt-hint">{`From magazines: ${String(aeroMagazineList(edition.id).length)} designs, under Ready-made.`}</p>}
+                        {sampsonAeroListFor(edition.id).length > 0 && <p className="bt-hint">{`Fan-made: ${String(sampsonAeroListFor(edition.id).length)} Sampson Mechanized Industries designs (Archaeology-TRO), under Ready-made.`}</p>}
+                        {pleiadesAeroListFor(edition.id).length > 0 && <p className="bt-hint">{`Fan-made: ${String(pleiadesAeroListFor(edition.id).length)} Pleiades Mechworks ${pleiadesAeroListFor(edition.id).length === 1 ? "design" : "designs"} (Fan TROs), under Ready-made.`}</p>}
+                      </details>
+                    )}
+                    <p className="bt-hint">{count === 0 ? "No units saved." : `${String(count)} ${count === 1 ? "unit" : "units"} saved.`}</p>
+                    <button
+                      type="button"
+                      className="bt-button bt-button--secondary"
+                      onClick={() => {
+                        setDraft((d) => settle({ ...d, editionId: edition.id }));
+                        openPart("new", "bt-new-chassis");
+                      }}
+                    >
+                      {`Build a unit under ${edition.name}`}
+                    </button>
+                  </li>
+                );
+              })}
+              {/* The books that build fighters under a system of their own: the Rules of Warfare's one-page system, beside the AeroTech editions. */}
+              {AERO_FIGHTER_EDITIONS.map((edition) => (
+                <li key={edition.id}>
+                  <h3>{edition.name}</h3>
+                  <p className="bt-hint">{`${edition.book}, p. ${String(edition.page)}`}</p>
+                  <p>{`Builds: Fighter (simplified) — ${edition.classes.map((klass) => `${klass.name} ${String(klass.armor)}`).join(" / ")} armor.`}</p>
+                  <p className="bt-hint">A fighter is a class and a list of the rows its tables print: no engine, thrust, structure or heat (p. 70).</p>
+                  <Link className="bt-button bt-button--secondary" to={AERO_FIGHTER}>
+                    Build a simplified fighter
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        </PagePart>
+        <PagePart id="dropships" name="Ready-made DropShips">
+          <ReadyMadeDropShips editionId={DROPSHIP_EDITION} />
+        </PagePart>
+      </PageTabs>
+
     </div>
   );
 }

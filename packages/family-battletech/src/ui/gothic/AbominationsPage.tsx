@@ -13,9 +13,9 @@ import type { AbomCustom, AbominationUnit } from "../../rules/abomination";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelAtLeast, levelRow } from "../../rules/levels";
+import { PagePart, PageTabs } from "../frame/PageTabs";
 import LevelSelect from "../editor/LevelSelect";
 import { LeaveGuard } from "../editor/LeaveConfirm";
-import GamePicture from "../GamePicture";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import AbominationSheet, { AbominationSheets } from "./AbominationSheet";
 import Silhouette from "./Silhouette";
@@ -274,7 +274,6 @@ export default function AbominationsPage() {
     <div className="sr-page">
       <LeaveGuard dirty={dirty} />
       <h1>Abomination units</h1>
-      <GamePicture game="gothic" />
       <p>
         <Link className="bt-back" to={`${GOTHIC_BASE}/home`}>
           <span aria-hidden="true">&larr; </span>BattleTech: Gothic
@@ -286,93 +285,158 @@ export default function AbominationsPage() {
         {problem}
       </div>
 
-      <section className="bt-section" aria-labelledby="bt-abom-saved">
-        <h2 id="bt-abom-saved" ref={savedRef} tabIndex={-1}>
-          Your Abomination units
-        </h2>
-        {!listLoaded ? (
-          <p role="status">Loading your Abomination units.</p>
-        ) : storage && entries.length === 0 ? (
-          <p>No units saved yet.</p>
-        ) : (
-          <ul className="bt-list">
-            {entries.map((entry) => {
-              const unit = entry.unit;
-              if (!unit) {
-                return (
-                  <li key={entry.id} className="bt-row">
-                    <span className="bt-row__text">This saved unit cannot be read. {entry.unreadable}</span>
-                    <span className="bt-row__actions">
-                      <button type="button" className="bt-button bt-button--secondary" onClick={(event) => { openerRef.current = event.currentTarget; setConfirming({ id: entry.id, name: "this unit" }); }}>
-                        Delete
-                      </button>
-                    </span>
-                  </li>
-                );
-              }
-              const name = unitName(unit);
-              const found = checkAbomination(unit, unit.rulesLevel ?? DEFAULT_LEVEL, catalog).filter((f) => f.level !== "note");
-              const s = unitStats(unit);
-              return (
-                <li key={entry.id} className="bt-row">
-                  <span className="bt-row__text bt-silhouetted">
-                    {s && <Silhouette typeId={unit.typeId} classId={s.classId} size={40} />}
-                    <span>
-                      <strong>{name}</strong>
-                      {s && <span className="bt-row__credit">{`${s.size?.label ?? s.classId}, ${String(s.creatures)} ${s.creatures === 1 ? "creature" : "creatures"} of ${String(s.pipsEach)} pips. Gunnery ${String(unit.gunnery)}, AniMelee ${String(unit.animelee)}.`}</span>}
-                      {found.map((f) => (
-                        <span key={f.check + f.message} className="bt-row__credit bt-problem">
-                          {f.message}
+      <PageTabs label="Abomination units" local>
+        <PagePart id="saved" name="Your units">
+          <section className="bt-section" aria-labelledby="bt-abom-saved">
+            <h2 id="bt-abom-saved" ref={savedRef} tabIndex={-1}>
+              Your Abomination units
+            </h2>
+            {!listLoaded ? (
+              <p role="status">Loading your Abomination units.</p>
+            ) : storage && entries.length === 0 ? (
+              <p>No units saved yet.</p>
+            ) : (
+              <ul className="bt-list">
+                {entries.map((entry) => {
+                  const unit = entry.unit;
+                  if (!unit) {
+                    return (
+                      <li key={entry.id} className="bt-row">
+                        <span className="bt-row__text">This saved unit cannot be read. {entry.unreadable}</span>
+                        <span className="bt-row__actions">
+                          <button type="button" className="bt-button bt-button--secondary" onClick={(event) => { openerRef.current = event.currentTarget; setConfirming({ id: entry.id, name: "this unit" }); }}>
+                            Delete
+                          </button>
                         </span>
-                      ))}
-                    </span>
-                  </span>
-                  <span className="bt-row__actions">
-                    <button type="button" className="bt-button" aria-label={`Open ${name}`} onClick={() => { setLevel(unit.rulesLevel ?? DEFAULT_LEVEL); startDraft(structuredClone(unit)); }}>
-                      Open
-                    </button>
-                    <button type="button" className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} disabled={!catalog} onClick={() => { setPrinting({ title: `${name} record sheet`, hint: "Prints on one page, Letter or A4.", units: [unit] }); }}>
-                      Record sheet
-                    </button>
-                    <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${name}`} onClick={() => { void duplicate(unit); }}>
-                      Duplicate
-                    </button>
-                    <button type="button" className="bt-button bt-button--secondary" aria-label={`Export ${name}`} onClick={() => { downloadUnits([unit]); say("Export started."); }}>
-                      Export
-                    </button>
-                    <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={(event) => { openerRef.current = event.currentTarget; setConfirming({ id: entry.id, name }); }}>
-                      Delete
-                    </button>
-                  </span>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-        {units.length > 1 && (
-          <p className="bt-actions">
-            <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadUnits(units); say("Export started."); }}>
-              Export all
-            </button>
-            <button type="button" className="bt-button bt-button--secondary" disabled={!catalog} onClick={() => { setPrinting({ title: "All Abomination units record sheets", hint: `${String(units.length)} units, five to a page, Letter or A4.`, units }); }}>
-              Print all
-            </button>
-          </p>
-        )}
-        {confirming && (
-          <div className="bt-confirm" role="group" aria-label="Confirm delete" onKeyDown={(event) => { if (event.key === "Escape") cancel(); }}>
-            <p>{`Delete ${confirming.name}? This cannot be undone.`}</p>
-            <span className="bt-row__actions">
-              <button type="button" className="bt-button" onClick={() => { void remove(confirming.id); }}>
-                Delete
-              </button>
-              <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
-                Keep
-              </button>
-            </span>
-          </div>
-        )}
-      </section>
+                      </li>
+                    );
+                  }
+                  const name = unitName(unit);
+                  const found = checkAbomination(unit, unit.rulesLevel ?? DEFAULT_LEVEL, catalog).filter((f) => f.level !== "note");
+                  const s = unitStats(unit);
+                  return (
+                    <li key={entry.id} className="bt-row">
+                      <span className="bt-row__text bt-silhouetted">
+                        {s && <Silhouette typeId={unit.typeId} classId={s.classId} size={40} />}
+                        <span>
+                          <strong>{name}</strong>
+                          {s && <span className="bt-row__credit">{`${s.size?.label ?? s.classId}, ${String(s.creatures)} ${s.creatures === 1 ? "creature" : "creatures"} of ${String(s.pipsEach)} pips. Gunnery ${String(unit.gunnery)}, AniMelee ${String(unit.animelee)}.`}</span>}
+                          {found.map((f) => (
+                            <span key={f.check + f.message} className="bt-row__credit bt-problem">
+                              {f.message}
+                            </span>
+                          ))}
+                        </span>
+                      </span>
+                      <span className="bt-row__actions">
+                        <button type="button" className="bt-button" aria-label={`Open ${name}`} onClick={() => { setLevel(unit.rulesLevel ?? DEFAULT_LEVEL); startDraft(structuredClone(unit)); }}>
+                          Open
+                        </button>
+                        <button type="button" className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} disabled={!catalog} onClick={() => { setPrinting({ title: `${name} record sheet`, hint: "Prints on one page, Letter or A4.", units: [unit] }); }}>
+                          Record sheet
+                        </button>
+                        <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${name}`} onClick={() => { void duplicate(unit); }}>
+                          Duplicate
+                        </button>
+                        <button type="button" className="bt-button bt-button--secondary" aria-label={`Export ${name}`} onClick={() => { downloadUnits([unit]); say("Export started."); }}>
+                          Export
+                        </button>
+                        <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={(event) => { openerRef.current = event.currentTarget; setConfirming({ id: entry.id, name }); }}>
+                          Delete
+                        </button>
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+            {units.length > 1 && (
+              <p className="bt-actions">
+                <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadUnits(units); say("Export started."); }}>
+                  Export all
+                </button>
+                <button type="button" className="bt-button bt-button--secondary" disabled={!catalog} onClick={() => { setPrinting({ title: "All Abomination units record sheets", hint: `${String(units.length)} units, five to a page, Letter or A4.`, units }); }}>
+                  Print all
+                </button>
+              </p>
+            )}
+            {confirming && (
+              <div className="bt-confirm" role="group" aria-label="Confirm delete" onKeyDown={(event) => { if (event.key === "Escape") cancel(); }}>
+                <p>{`Delete ${confirming.name}? This cannot be undone.`}</p>
+                <span className="bt-row__actions">
+                  <button type="button" className="bt-button" onClick={() => { void remove(confirming.id); }}>
+                    Delete
+                  </button>
+                  <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
+                    Keep
+                  </button>
+                </span>
+              </div>
+            )}
+          </section>
+        </PagePart>
+        <PagePart id="add" name="Add a unit">
+          <section className="bt-section" aria-labelledby="bt-abom-add">
+            <h2 id="bt-abom-add">Add a unit</h2>
+            <LevelSelect id="bt-abom-level" record={{ rulesLevel: level }} ruleset={GOTHIC} onChange={setLevel} />
+            {ABOM_CLASSES.map((size) => (
+              <div key={size.id} role="group" aria-label={size.label}>
+                <h3>{size.label}</h3>
+                <ul className="bt-list">
+                  {ABOM_TYPES.filter((t) => t.classId === size.id).map((type) => (
+                    <li key={type.id} className="bt-row">
+                      <span className="bt-row__text bt-silhouetted">
+                        <Silhouette typeId={type.id} classId={type.classId} size={40} />
+                        <span>
+                          <strong>{type.name}</strong>
+                          <span className="bt-row__credit">{`${String(type.creatures)} ${type.creatures === 1 ? "creature" : "creatures"} of ${String(size.rows * type.pipsPerRow)} pips. ${moveText(type)}. ${weaponsText(type.weapons, catalog)}.`}</span>
+                        </span>
+                      </span>
+                      <span className="bt-row__actions">
+                        <button type="button" className="bt-button" aria-label={`Add ${type.name}`} onClick={() => { startDraft(newAbominationUnit(type.id)); }}>
+                          Add
+                        </button>
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+            {customOffered && (
+              <p>
+                <button
+                  type="button"
+                  className="bt-button bt-button--secondary"
+                  onClick={() => {
+                    const { typeId: _none, ...blank } = newAbominationUnit("");
+                    void _none;
+                    startDraft({ ...blank, custom: structuredClone(BLANK_CUSTOM) });
+                  }}
+                >
+                  Start a custom type
+                </button>
+                <span className="bt-hint">{` Offered at ${levelRow(CUSTOM_LEVEL, GOTHIC).label} and above.`}</span>
+              </p>
+            )}
+            <h3>Blank sheets</h3>
+            <p className="bt-hint">The form with nothing filled in: five blank unit blocks of one class, for pencil play.</p>
+            <p className="bt-actions">
+              {ABOM_CLASSES.map((size) => (
+                <button key={size.id} type="button" className="bt-button bt-button--secondary" disabled={!catalog} onClick={() => { setPrinting({ title: `Blank ${size.label} sheet`, hint: "Prints on one page, Letter or A4.", units: [], blank: size.id }); }}>
+                  {`Blank ${size.label} sheet`}
+                </button>
+              ))}
+            </p>
+            <div className="bt-field">
+              <label htmlFor="bt-abom-file">Import a file</label>
+              <input id="bt-abom-file" type="file" accept="application/json,.json" aria-describedby="bt-abom-file-hint" disabled={!storage} onChange={(event) => { void upload(event); }} />
+              <p id="bt-abom-file-hint" className="bt-hint">
+                One unit, or the file Export all makes here. Units whose id you already have are added as new ones.
+              </p>
+            </div>
+          </section>
+        </PagePart>
+      </PageTabs>
 
       {draft && (
         <section className="bt-section" aria-labelledby="bt-abom-form">
@@ -485,65 +549,6 @@ export default function AbominationsPage() {
         </section>
       )}
 
-      <section className="bt-section" aria-labelledby="bt-abom-add">
-        <h2 id="bt-abom-add">Add a unit</h2>
-        <LevelSelect id="bt-abom-level" record={{ rulesLevel: level }} ruleset={GOTHIC} onChange={setLevel} />
-        {ABOM_CLASSES.map((size) => (
-          <div key={size.id} role="group" aria-label={size.label}>
-            <h3>{size.label}</h3>
-            <ul className="bt-list">
-              {ABOM_TYPES.filter((t) => t.classId === size.id).map((type) => (
-                <li key={type.id} className="bt-row">
-                  <span className="bt-row__text bt-silhouetted">
-                    <Silhouette typeId={type.id} classId={type.classId} size={40} />
-                    <span>
-                      <strong>{type.name}</strong>
-                      <span className="bt-row__credit">{`${String(type.creatures)} ${type.creatures === 1 ? "creature" : "creatures"} of ${String(size.rows * type.pipsPerRow)} pips. ${moveText(type)}. ${weaponsText(type.weapons, catalog)}.`}</span>
-                    </span>
-                  </span>
-                  <span className="bt-row__actions">
-                    <button type="button" className="bt-button" aria-label={`Add ${type.name}`} onClick={() => { startDraft(newAbominationUnit(type.id)); }}>
-                      Add
-                    </button>
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-        {customOffered && (
-          <p>
-            <button
-              type="button"
-              className="bt-button bt-button--secondary"
-              onClick={() => {
-                const { typeId: _none, ...blank } = newAbominationUnit("");
-                void _none;
-                startDraft({ ...blank, custom: structuredClone(BLANK_CUSTOM) });
-              }}
-            >
-              Start a custom type
-            </button>
-            <span className="bt-hint">{` Offered at ${levelRow(CUSTOM_LEVEL, GOTHIC).label} and above.`}</span>
-          </p>
-        )}
-        <h3>Blank sheets</h3>
-        <p className="bt-hint">The form with nothing filled in: five blank unit blocks of one class, for pencil play.</p>
-        <p className="bt-actions">
-          {ABOM_CLASSES.map((size) => (
-            <button key={size.id} type="button" className="bt-button bt-button--secondary" disabled={!catalog} onClick={() => { setPrinting({ title: `Blank ${size.label} sheet`, hint: "Prints on one page, Letter or A4.", units: [], blank: size.id }); }}>
-              {`Blank ${size.label} sheet`}
-            </button>
-          ))}
-        </p>
-        <div className="bt-field">
-          <label htmlFor="bt-abom-file">Import a file</label>
-          <input id="bt-abom-file" type="file" accept="application/json,.json" aria-describedby="bt-abom-file-hint" disabled={!storage} onChange={(event) => { void upload(event); }} />
-          <p id="bt-abom-file-hint" className="bt-hint">
-            One unit, or the file Export all makes here. Units whose id you already have are added as new ones.
-          </p>
-        </div>
-      </section>
     </div>
   );
 }

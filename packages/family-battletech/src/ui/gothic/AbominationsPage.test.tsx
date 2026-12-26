@@ -1,5 +1,5 @@
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { openStore } from "@salvage-rights/shared";
@@ -8,6 +8,9 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { newAbominationUnit } from "../../rules/abomination";
 import AbominationsPage from "./AbominationsPage";
 import { ABOM_PREFIX, openGothicStorage, toAbomFile } from "./storage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();

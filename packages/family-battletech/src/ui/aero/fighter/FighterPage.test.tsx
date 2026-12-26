@@ -2,7 +2,7 @@
 // book's three classes, a list of the rows its tables print (a ton of ammunition with each weapon that uses any) and its bombs; the page shows
 // the one-page sheet and the system's findings as they change, keeps a saved fighter on the device, and asks before leaving unsaved work.
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
@@ -11,6 +11,9 @@ import { AERO_FIGHTER, AERO_HOME } from "../routes";
 import { newSimplifiedFighter } from "../../../rules/simplified-fighter";
 import FighterPage from "./FighterPage";
 import { toFighterFile } from "./storage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();

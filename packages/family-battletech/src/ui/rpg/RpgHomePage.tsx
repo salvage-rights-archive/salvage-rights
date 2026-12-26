@@ -2,18 +2,16 @@
 import { Link } from "react-router";
 import { RPG_EDITIONS } from "../../rpg/convert";
 import { moduleOf } from "../../rpg/engine/registry";
-import GamePicture from "../GamePicture";
 import { rpgBookHref } from "./routes";
 import "./rpg.scss";
 
 export default function RpgHomePage() {
   return (
-    <div className="sr-page rpg-pilot">
+    <div className="sr-page">
       <h1>MechWarrior RPG</h1>
       <p>
         Six role-playing books of the BattleTech universe. Each has a page of its own, with its rules worked to the numbers the wargame uses. Each page turns a character of that book into a pilot for a Classic BattleTech or Alpha Strike unit, and the pages of the First and Second Editions also build characters and print their record sheets.
       </p>
-      <GamePicture game="mechwarrior-rpg" />
       <section className="bt-section" aria-labelledby="rpg-books">
         <h2 id="rpg-books">The books</h2>
         <ul className="rpg-books">

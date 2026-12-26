@@ -1,10 +1,13 @@
 // The Converters page: every reader of old files is on it, and every program links its source or says there is none.
-import { cleanup, render, screen, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { LIVE_CONVERTERS, OLD_CONVERTERS, UNREAD_PROGRAMS } from "../data/converters";
 import { AERO_BUILDER_EXTENSIONS, BA_BUILDER_EXTENSIONS, BUILDER_EXTENSIONS, PROTO_BUILDER_EXTENSIONS, VEHICLE_BUILDER_EXTENSIONS } from "../rules/builder-files";
 import ConvertersPage from "./ConvertersPage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 afterEach(cleanup);
 

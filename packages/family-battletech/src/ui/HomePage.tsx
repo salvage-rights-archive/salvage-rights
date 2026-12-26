@@ -8,6 +8,7 @@ import { newListedBattleArmor, platoonEntriesOffered, platoonName, suitBases } f
 import { ALL_EDITIONS, DEFAULT_EDITION, bookName, offeredEditions, bvHint, bvLabel, editionName } from "../data/editions";
 import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, superheavyMechOffered, typeAvailable } from "../rules/availability";
 import type { When } from "../rules/availability";
+import { PagePart, PageTabs } from "./frame/PageTabs";
 import { eraChoice, eraFull, eraList, useEraRoom } from "./eraChoice";
 import { EraCaption, eraCaptionId, eraCaptionText } from "./eraCaption";
 import { levelAtLeast, levelRow, techBaseChoices, withLevel } from "../rules/levels";
@@ -86,7 +87,6 @@ import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadL
 import type { FamilyStorage, SavedEntry } from "./storage";
 import { EMPTY_BAY } from "../artwork/games";
 import { imageAlt } from "@salvage-rights/shared";
-import GamePicture from "./GamePicture";
 import ReadyMadeList from "./fourth-edition/ReadyMadeList";
 import { magazineListFor } from "../data/battletechnology-designs";
 import { offersPleiadesDesigns, pleiadesListFor } from "../data/pleiades-designs";
@@ -178,8 +178,6 @@ function ClassicHome({ type }: { type: ClassicType }) {
   /** The chassis rows opened to show their configurations; the catalog they are valued with loads when the first one opens. */
   const [open, setOpen] = useState<Set<string>>(new Set());
   const [catalog, setCatalog] = useState<Catalog>();
-  /** Whether the reader asked for the ready-made designs of a current book, which are not listed unasked. */
-  const [readyMadeOpen, setReadyMadeOpen] = useState(false);
   const [status, setStatus] = useState("");
   const [problem, setProblem] = useState("");
   /** True after a vehicle file or an Alpha Strike text was picked here: the page then links to the Alpha Strike home. */
@@ -223,6 +221,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
   const headingRef = useRef<HTMLHeadingElement>(null);
   const emptyRef = useRef<HTMLParagraphElement>(null);
   const focusList = useRef(false);
+  const [params] = useSearchParams();
   const navigate = useNavigate();
   const [draft, setDraft] = useState<Omit<NewMechOptions, "year">>({
     chassis: "",
@@ -282,10 +281,9 @@ function ClassicHome({ type }: { type: ClassicType }) {
 
   const reload = (s: FamilyStorage) => attempt(STORAGE_READ_FAILED, async () => void setEntries(classicOnly(await s.list())));
 
-  // Ready-made designs become records only with the catalog: it loads when the form is set to an older edition that lists any, a box's own or a magazine's. The current
-  // books (no list of equipment of their own) have long lists above the form of the page most people open: a button shows them (owner, 2026-12-25), and loads the catalog.
-  const readyMadeOnRequest = rulesetOf(edition).equipment === undefined;
-  const readyMadeShown = listsReadyMade(edition) && (!readyMadeOnRequest || readyMadeOpen);
+  // Ready-made designs become records only with the catalog, a large file: it loads when their part of the page is opened (they are not listed unasked: owner, 2026-12-25).
+  const readyMadeOffered = (type === "mech" || type === "vehicle") && listsReadyMade(edition);
+  const readyMadeShown = readyMadeOffered && params.get("tab") === "ready";
   useEffect(() => {
     if (!readyMadeShown || catalog !== undefined) return;
     void loadCatalog().then(setCatalog, () => setProblem("We could not load the equipment list, so the ready-made designs cannot be listed. Try again."));
@@ -935,7 +933,6 @@ function ClassicHome({ type }: { type: ClassicType }) {
   return (
     <div className="sr-page">
       <h1>Classic BattleTech</h1>
-      <GamePicture game="classic" />
       {storage && !storage.persistent && (
         <p className="bt-warning">This browser is not letting us save. Your 'Mechs last until you close this tab.</p>
       )}
@@ -965,7 +962,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
         </p>
       )}
 
-      <section className="bt-section" aria-labelledby="bt-edition">
+      <section className="bt-section bt-edition" aria-labelledby="bt-edition">
         <h2 id="bt-edition">Built under</h2>
         <div className="bt-field">
           <label htmlFor="bt-edition-select">Edition</label>
@@ -983,623 +980,636 @@ function ClassicHome({ type }: { type: ClassicType }) {
             ))}
           </select>
         </div>
-        {bookLine && <p className="bt-hint">{bookLine}</p>}
-        {ruleset.rules === undefined && (
-          <p className="bt-hint">
-            The two current editions build from the TechManual; the Core Rulebook publishes no construction rules. They differ in the play
-            book the sheet and the rules check cite.
-          </p>
-        )}
+        <div className="bt-hint">
+          {bookLine && <p>{bookLine}</p>}
+          {ruleset.rules === undefined && (
+            <p>
+              The two current editions build from the TechManual; the Core Rulebook publishes no construction rules. They differ in the play book the sheet and the
+              rules check cite.
+            </p>
+          )}
+        </div>
       </section>
 
       <UnitTypeNav current={type} href={homeHref} />
 
-      {type === "mech" && (
-      <section className="bt-section" aria-labelledby="bt-saved">
-        <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
-          Your 'Mechs
-        </h2>
-        {entries.length > 0 && savedHint !== "" && <p className="bt-hint">{savedHint}</p>}
-        <TonnageLimit units={entries.flatMap((entry) => (entry.record ? [{ editionId: entry.record.editionId, tons: entry.record.tons }] : []))} />
-        {!listLoaded ? (
-          <p role="status">Loading your &apos;Mechs.</p>
-        ) : storage && entries.length === 0 ? (
-          <div className="bt-empty">
-            {/* Its alt text is made from its entry in ../artwork/images.ts; terms: ../artwork/NOTICE.md. */}
-            <img src={EMPTY_BAY.src} alt={imageAlt(EMPTY_BAY)} width={1200} height={670} />
-            <p ref={emptyRef} tabIndex={-1}>
-              No 'Mechs saved yet.
-            </p>
-          </div>
-        ) : (
-          <ul className="bt-list">
-            {entries.map((entry) => {
-              const record = entry.record;
-              const chassis = entry.chassis;
-              if (chassis) {
-                const name = chassis.name.chassis.trim() || "Unnamed OmniMech";
-                return (
-                  <li key={`omni-${entry.id}`} className="bt-row">
-                    <span className="bt-row__text">
-                      <strong>{name}</strong> OmniMech, {chassis.tons} tons, {plural(chassis.configurations.length, "configuration")}
-                      <span className="bt-row__credit">
-                        Base chassis: <OfficialBadge record={resolveBase(chassis)} />
-                      </span>
-                      <span className="bt-row__credit">Built under {editionName(chassis.editionId)}</span>
-                    </span>
-                    <span className="bt-row__actions">
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-expanded={open.has(entry.id)}
-                        aria-controls={`omni-configs-${entry.id}`}
-                        aria-label={`Configurations of ${name}`}
-                        onClick={() => {
-                          const next = new Set(open);
-                          if (next.has(entry.id)) next.delete(entry.id);
-                          else next.add(entry.id);
-                          setOpen(next);
-                          if (!catalog) void loadCatalog().then(setCatalog);
-                        }}
-                      >
-                        Configurations
-                      </button>
-                      <Link className="bt-button" aria-label={`Open ${name}`} to={`/battletech/classic/editor?id=${encodeURIComponent(chassis.id)}`}>
-                        Open
-                      </Link>
-                      <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} to={`/battletech/classic/sheet?id=${encodeURIComponent(chassis.id)}`}>
-                        Record sheet
-                      </Link>
-                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${name}`} onClick={() => { void duplicateOmni(chassis); }}>
-                        Duplicate
-                      </button>
-                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Copy to another edition: ${name}`} onClick={() => { void askCopy(name, { chassis }); }}>
-                        Copy to another edition
-                      </button>
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-label={`Export ${name}`}
-                        onClick={() => {
-                          downloadOmni(chassis);
-                          say("Export started.");
-                        }}
-                      >
-                        Export
-                      </button>
-                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={(event) => { askDelete({ id: entry.id, name }, event.currentTarget); }}>
-                        Delete
-                      </button>
-                    </span>
-                    <div id={`omni-configs-${entry.id}`} className="bt-row__configs" hidden={!open.has(entry.id)}>
-                      {open.has(entry.id) && <Configurations chassis={chassis} catalog={catalog} onDownload={(record) => { void downloadMtf(record); }} />}
-                    </div>
-                  </li>
-                );
-              }
-              if (!record) {
-                return (
-                  <li key={entry.id} className="bt-row">
-                    <span className="bt-row__text">This saved 'Mech cannot be read. {entry.unreadable}</span>
-                    <span className="bt-row__actions">
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        onClick={(event) => {
-                          askDelete({ id: entry.id, name: "this 'Mech" }, event.currentTarget);
-                        }}
-                      >
-                        Delete
-                      </button>
-                    </span>
-                  </li>
-                );
-              }
-              const name = nameOf(record);
-              return (
-                <li key={entry.id} className="bt-row">
-                  <span className="bt-row__text">
-                    <strong>{name}</strong> {record.tons} tons
-                    <span className="bt-row__credit">
-                      <OfficialBadge record={record} />
-                    </span>
-                    <span className="bt-row__credit">
-                      Built under {editionName(record.editionId)}
-                    </span>
-                    {record.source?.kind === "mordel" && (
-                      <span className="bt-row__credit">
-                        Designed by {record.source.designer || "an unnamed designer"} on mordel.net
-                      </span>
-                    )}
-                  </span>
-                  <span className="bt-row__actions">
-                    <Link
-                      className="bt-button"
-                      aria-label={`Open ${name}`}
-                      to={`/battletech/classic/editor?id=${encodeURIComponent(record.id)}`}
-                    >
-                      Open
-                    </Link>
-                    <Link
-                      className="bt-button bt-button--secondary"
-                      aria-label={`Record sheet for ${name}`}
-                      to={`/battletech/classic/sheet?id=${encodeURIComponent(record.id)}`}
-                    >
-                      Record sheet
-                    </Link>
-                    <button
-                      type="button"
-                      className="bt-button bt-button--secondary"
-                      aria-label={`Duplicate ${name}`}
-                      onClick={() => {
-                        void duplicate(record);
-                      }}
-                    >
-                      Duplicate
-                    </button>
-                    <button
-                      type="button"
-                      className="bt-button bt-button--secondary"
-                      aria-label={`Copy to another edition: ${name}`}
-                      onClick={() => {
-                        void askCopy(name, { record });
-                      }}
-                    >
-                      Copy to another edition
-                    </button>
-                    <button
-                      type="button"
-                      className="bt-button bt-button--secondary"
-                      aria-label={`Export ${name}`}
-                      onClick={() => {
-                        downloadMech(record);
-                        say("Export started.");
-                      }}
-                    >
-                      Export
-                    </button>
-                    {mtfBlocked(record) === undefined && (
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-label={`Download for MegaMekLab (.mtf): ${name}`}
-                        onClick={() => {
-                          void downloadMtf(record);
-                        }}
-                      >
-                        Download for MegaMekLab (.mtf)
-                      </button>
-                    )}
-                    <button
-                      type="button"
-                      className="bt-button bt-button--secondary"
-                      aria-label={`Delete ${name}`}
-                      onClick={(event) => {
-                        askDelete({ id: entry.id, name }, event.currentTarget);
-                      }}
-                    >
-                      Delete
-                    </button>
-                  </span>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-        {entries.some((e) => e.record !== undefined || e.chassis !== undefined) && (
-          <p>
-            <button
-              type="button"
-              className="bt-button bt-button--secondary"
-              onClick={() => {
-                downloadLibrary(entries);
-                const left = entries.filter((e) => !e.record && !e.chassis).length;
-                say(left === 0 ? "Export started." : `Export started. ${plural(left, "saved design")} that cannot be read ${left === 1 ? "was" : "were"} left out.`);
-              }}
-            >
-              Export all
-            </button>
-          </p>
-        )}
-        {copying && (
-          <CopyEdition
-            name={copying.name}
-            editionId={copying.editionId}
-            family={"record" in copying.unit ? mechTypeOf(copying.unit.record).id : "omnimech"}
-            lacksFor={copyLacks}
-            onCopy={(target) => {
-              void copyTo(target);
-            }}
-            onClose={() => {
-              setCopying(undefined);
-            }}
-          />
-        )}
-        {confirming && (
-          <div
-            className="bt-confirm"
-            role="group"
-            aria-label="Confirm delete"
-            onKeyDown={(event) => {
-              if (event.key === "Escape") cancel();
-            }}
-          >
-            <p>{`Delete ${confirming.name}? This cannot be undone.`}</p>
-            <span className="bt-row__actions">
-              <button
-                type="button"
-                className="bt-button"
-                onClick={() => {
-                  void remove(confirming.id);
-                }}
-              >
-                Delete
-              </button>
-              <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
-                Keep
-              </button>
-            </span>
-          </div>
-        )}
-      </section>
-      )}
-
-      {type === "protomech" && <ProtoSavedUnits />}
-      {type === "vehicle" && <VehicleShelf key={`vehicles-${vehiclesListed}`} />}
-      {type === "support-vehicle" && <SvShelf />}
-      {type === "building" && <BuildingShelf />}
-      {type === "battle-armor" && <SavedBattleArmor key={baListed} />}
-      {type === "infantry" && (
-        <div className="bt-section">
-          <InfantrySaved />
-        </div>
-      )}
-      {type === "aero" && (
-        <section className="bt-section" aria-labelledby="bt-aero-saved">
-          <h2 id="bt-aero-saved">Your aerospace units</h2>
-          <p>Aerospace units are kept with the AeroTech editions, on the AeroTech home. New units made below open there.</p>
-          <p>
-            <Link className="bt-button bt-button--secondary" to={AERO_HOME}>
-              Open your aerospace units (AeroTech home)
-            </Link>
-          </p>
-        </section>
-      )}
-
-      {type !== "building" && (
-      <section className="bt-section" aria-labelledby="bt-add">
-        <h2 id="bt-add">{`Add ${/^[aeiou]/i.test(here.one) ? "an" : "a"} ${here.one}`}</h2>
-        {/* The box prints twenty-four sheets of its own: they are offered under that edition alone, and only the designs of the kind on show. */}
-        {(type === "mech" || type === "vehicle") && readyMadeOnRequest && listsReadyMade(edition) && (
-          <p>
-            <button type="button" aria-expanded={readyMadeOpen} onClick={() => setReadyMadeOpen(!readyMadeOpen)}>
-              {readyMadeOpen ? "Hide ready-made designs" : "Show ready-made designs"}
-            </button>
-          </p>
-        )}
-        {(type === "mech" || type === "vehicle") && readyMadeShown && catalog !== undefined && (
-          <ReadyMadeList ruleset={ruleset} editionId={edition} catalog={catalog} families={type === "mech" ? ["mech", "omni"] : ["vehicle"]} onAdd={(record) => void addReadyMade(record)} />
-        )}
-        {type === "battle-armor" && offersPleiadesDesigns(edition) && <ReadyMadeSuits />}
-        {formReady ? (
-        <form
-          className="bt-new"
-          aria-labelledby="bt-new-heading"
-          onSubmit={(event) => {
-            event.preventDefault();
-            void build();
-          }}
-        >
-          <h3 id="bt-new-heading">Build a new one</h3>
-          <div className="bt-grid">
-            <div className="bt-field">
-              <label htmlFor="bt-new-chassis">Name</label>
-              <input id="bt-new-chassis" required value={draft.chassis} onChange={(e) => setDraft({ ...draft, chassis: e.target.value })} />
-            </div>
-            <div className="bt-field">
-              <label htmlFor="bt-new-model">Model</label>
-              <input id="bt-new-model" value={draft.model} onChange={(e) => setDraft({ ...draft, model: e.target.value })} />
-            </div>
-            {type === "mech" && (
-              <TypeSelect
-                id="bt-new-type"
-                record={typed}
-                onChange={(next) => { setDraft({ ...draft, unitType: next }); }}
-              />
-            )}
-            {kindNote !== undefined && (kinds === undefined || kinds.options.length <= 1) && (
-              <span id="bt-new-kind-note" className="bt-hint bt-grid__wide">{kindNote}</span>
-            )}
-            {kinds !== undefined && kinds.options.length > 1 && (
-              <div className="bt-field bt-level">
-                <label htmlFor="bt-new-kind">Kind</label>
-                <select id="bt-new-kind" value={kinds.chosen} aria-describedby="bt-new-kind-note" onChange={(event) => { kinds.onChoose(event.target.value); }}>
-                  {kinds.options.map((option) => (
-                    <option key={option.id} value={option.id}>{option.label}</option>
-                  ))}
-                </select>
-                <span id="bt-new-kind-note" className="bt-hint bt-level__note">{kinds.options.find((option) => option.id === kinds.chosen)?.note}</span>
+      <PageTabs label="Classic BattleTech">
+        <PagePart id="saved" name={`Your ${here.lower}`}>
+          {type === "mech" && (
+          <section className="bt-section" aria-labelledby="bt-saved">
+            <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
+              Your 'Mechs
+            </h2>
+            {entries.length > 0 && savedHint !== "" && <p className="bt-hint">{savedHint}</p>}
+            <TonnageLimit units={entries.flatMap((entry) => (entry.record ? [{ editionId: entry.record.editionId, tons: entry.record.tons }] : []))} />
+            {!listLoaded ? (
+              <p role="status">Loading your &apos;Mechs.</p>
+            ) : storage && entries.length === 0 ? (
+              <div className="bt-empty">
+                {/* Its alt text is made from its entry in ../artwork/images.ts; terms: ../artwork/NOTICE.md. */}
+                <img src={EMPTY_BAY.src} alt={imageAlt(EMPTY_BAY)} width={1200} height={670} />
+                <p ref={emptyRef} tabIndex={-1}>
+                  No 'Mechs saved yet.
+                </p>
               </div>
+            ) : (
+              <ul className="bt-list">
+                {entries.map((entry) => {
+                  const record = entry.record;
+                  const chassis = entry.chassis;
+                  if (chassis) {
+                    const name = chassis.name.chassis.trim() || "Unnamed OmniMech";
+                    return (
+                      <li key={`omni-${entry.id}`} className="bt-row">
+                        <span className="bt-row__text">
+                          <strong>{name}</strong> OmniMech, {chassis.tons} tons, {plural(chassis.configurations.length, "configuration")}
+                          <span className="bt-row__credit">
+                            Base chassis: <OfficialBadge record={resolveBase(chassis)} />
+                          </span>
+                          <span className="bt-row__credit">Built under {editionName(chassis.editionId)}</span>
+                        </span>
+                        <span className="bt-row__actions">
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-expanded={open.has(entry.id)}
+                            aria-controls={`omni-configs-${entry.id}`}
+                            aria-label={`Configurations of ${name}`}
+                            onClick={() => {
+                              const next = new Set(open);
+                              if (next.has(entry.id)) next.delete(entry.id);
+                              else next.add(entry.id);
+                              setOpen(next);
+                              if (!catalog) void loadCatalog().then(setCatalog);
+                            }}
+                          >
+                            Configurations
+                          </button>
+                          <Link className="bt-button" aria-label={`Open ${name}`} to={`/battletech/classic/editor?id=${encodeURIComponent(chassis.id)}`}>
+                            Open
+                          </Link>
+                          <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} to={`/battletech/classic/sheet?id=${encodeURIComponent(chassis.id)}`}>
+                            Record sheet
+                          </Link>
+                          <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${name}`} onClick={() => { void duplicateOmni(chassis); }}>
+                            Duplicate
+                          </button>
+                          <button type="button" className="bt-button bt-button--secondary" aria-label={`Copy to another edition: ${name}`} onClick={() => { void askCopy(name, { chassis }); }}>
+                            Copy to another edition
+                          </button>
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`Export ${name}`}
+                            onClick={() => {
+                              downloadOmni(chassis);
+                              say("Export started.");
+                            }}
+                          >
+                            Export
+                          </button>
+                          <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={(event) => { askDelete({ id: entry.id, name }, event.currentTarget); }}>
+                            Delete
+                          </button>
+                        </span>
+                        <div id={`omni-configs-${entry.id}`} className="bt-row__configs" hidden={!open.has(entry.id)}>
+                          {open.has(entry.id) && <Configurations chassis={chassis} catalog={catalog} onDownload={(record) => { void downloadMtf(record); }} />}
+                        </div>
+                      </li>
+                    );
+                  }
+                  if (!record) {
+                    return (
+                      <li key={entry.id} className="bt-row">
+                        <span className="bt-row__text">This saved 'Mech cannot be read. {entry.unreadable}</span>
+                        <span className="bt-row__actions">
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            onClick={(event) => {
+                              askDelete({ id: entry.id, name: "this 'Mech" }, event.currentTarget);
+                            }}
+                          >
+                            Delete
+                          </button>
+                        </span>
+                      </li>
+                    );
+                  }
+                  const name = nameOf(record);
+                  return (
+                    <li key={entry.id} className="bt-row">
+                      <span className="bt-row__text">
+                        <strong>{name}</strong> {record.tons} tons
+                        <span className="bt-row__credit">
+                          <OfficialBadge record={record} />
+                        </span>
+                        <span className="bt-row__credit">
+                          Built under {editionName(record.editionId)}
+                        </span>
+                        {record.source?.kind === "mordel" && (
+                          <span className="bt-row__credit">
+                            Designed by {record.source.designer || "an unnamed designer"} on mordel.net
+                          </span>
+                        )}
+                      </span>
+                      <span className="bt-row__actions">
+                        <Link
+                          className="bt-button"
+                          aria-label={`Open ${name}`}
+                          to={`/battletech/classic/editor?id=${encodeURIComponent(record.id)}`}
+                        >
+                          Open
+                        </Link>
+                        <Link
+                          className="bt-button bt-button--secondary"
+                          aria-label={`Record sheet for ${name}`}
+                          to={`/battletech/classic/sheet?id=${encodeURIComponent(record.id)}`}
+                        >
+                          Record sheet
+                        </Link>
+                        <button
+                          type="button"
+                          className="bt-button bt-button--secondary"
+                          aria-label={`Duplicate ${name}`}
+                          onClick={() => {
+                            void duplicate(record);
+                          }}
+                        >
+                          Duplicate
+                        </button>
+                        <button
+                          type="button"
+                          className="bt-button bt-button--secondary"
+                          aria-label={`Copy to another edition: ${name}`}
+                          onClick={() => {
+                            void askCopy(name, { record });
+                          }}
+                        >
+                          Copy to another edition
+                        </button>
+                        <button
+                          type="button"
+                          className="bt-button bt-button--secondary"
+                          aria-label={`Export ${name}`}
+                          onClick={() => {
+                            downloadMech(record);
+                            say("Export started.");
+                          }}
+                        >
+                          Export
+                        </button>
+                        {mtfBlocked(record) === undefined && (
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`Download for MegaMekLab (.mtf): ${name}`}
+                            onClick={() => {
+                              void downloadMtf(record);
+                            }}
+                          >
+                            Download for MegaMekLab (.mtf)
+                          </button>
+                        )}
+                        <button
+                          type="button"
+                          className="bt-button bt-button--secondary"
+                          aria-label={`Delete ${name}`}
+                          onClick={(event) => {
+                            askDelete({ id: entry.id, name }, event.currentTarget);
+                          }}
+                        >
+                          Delete
+                        </button>
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
             )}
-            {levelField}
-            {dated && (
-            <div className="bt-grid__wide bt-yearera">
-              <div className="bt-field">
-                <label htmlFor="bt-new-year">Year</label>
-                <input
-                  id="bt-new-year"
-                  inputMode="numeric"
-                  maxLength={4}
-                  value={yearText}
-                  aria-invalid={aboveIntroductory && yearTyped === null ? true : undefined}
-                  aria-describedby="bt-new-year-hint"
-                  onChange={(e) => { setYearText(e.target.value); }}
-                />
-              </div>
-              <div className="bt-field">
-                <label htmlFor="bt-new-era-pick">Era</label>
-                <select
-                  id="bt-new-era-pick"
-                  value={eraChosen?.id ?? ""}
-                  title={eraChosen ? eraFull(eraChosen) : undefined}
-                  aria-describedby={eraChosen ? eraCaptionId("bt-new-era-pick") : undefined}
-                  onChange={(e) => {
-                    const d: When = { year: yearTyped };
-                    setEra(d, e.target.value);
-                    setEraPick(d.era ?? "");
-                    setYearText(d.year === null ? "" : String(d.year));
+            {entries.some((e) => e.record !== undefined || e.chassis !== undefined) && (
+              <p>
+                <button
+                  type="button"
+                  className="bt-button bt-button--secondary"
+                  onClick={() => {
+                    downloadLibrary(entries);
+                    const left = entries.filter((e) => !e.record && !e.chassis).length;
+                    say(left === 0 ? "Export started." : `Export started. ${plural(left, "saved design")} that cannot be read ${left === 1 ? "was" : "were"} left out.`);
                   }}
                 >
-                  <option value="">{aboveIntroductory && yearTyped !== null && eraChosen === undefined ? "Choose an era" : "Any era"}</option>
-                  {eraOptions.map((era) => (
-                    <option key={era.value} value={era.value} title={era.full}>{era.label}</option>
-                  ))}
-                </select>
-                <EraCaption id="bt-new-era-pick" text={eraCaptionText(eraChosen)} />
-              </div>
-            </div>
+                  Export all
+                </button>
+              </p>
             )}
-            {dated && (
-            <span id="bt-new-year-hint" className="bt-hint bt-grid__wide">
-              {level === "unlimited" ? UNLIMITED_NOTE : aboveIntroductory ? "Needed. The year sets the era and hides the body types, parts and tech bases that did not exist yet." : "Optional at Introductory, which is 3025 technology. A year sets the era and hides what did not exist yet."}
-            </span>
+            {copying && (
+              <CopyEdition
+                name={copying.name}
+                editionId={copying.editionId}
+                family={"record" in copying.unit ? mechTypeOf(copying.unit.record).id : "omnimech"}
+                lacksFor={copyLacks}
+                onCopy={(target) => {
+                  void copyTo(target);
+                }}
+                onClose={() => {
+                  setCopying(undefined);
+                }}
+              />
             )}
-            {!aeroPicked && !protoPicked && !vehiclePicked && !svPicked && !baPicked && !infantryPicked && (
-            <div className="bt-field">
-              <label htmlFor="bt-new-config">Configuration</label>
-              <select
-                id="bt-new-config"
-                value={configuration}
-                onChange={(e) => setDraft({ ...draft, configuration: e.target.value as NewMechOptions["configuration"] })}
+            {confirming && (
+              <div
+                className="bt-confirm"
+                role="group"
+                aria-label="Confirm delete"
+                onKeyDown={(event) => {
+                  if (event.key === "Escape") cancel();
+                }}
               >
-                {configurations.map(([key, label]) => (
-                  <option key={key} value={key}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-            </div>
-            )}
-            {protoPicked ? (
-              <div className="bt-field">
-                <span className="bt-label">Tech base</span>
-                <span>Clan</span>
+                <p>{`Delete ${confirming.name}? This cannot be undone.`}</p>
+                <span className="bt-row__actions">
+                  <button
+                    type="button"
+                    className="bt-button"
+                    onClick={() => {
+                      void remove(confirming.id);
+                    }}
+                  >
+                    Delete
+                  </button>
+                  <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
+                    Keep
+                  </button>
+                </span>
               </div>
-            ) : (
-            <div className="bt-field">
-              <label htmlFor="bt-new-tech">Tech base</label>
-              <select id="bt-new-tech" value={infantryPicked && techBase === "mixed" ? "inner-sphere" : techBase} onChange={(e) => { setDraft({ ...draft, techBase: e.target.value as NewMechOptions["techBase"] }); if (erasOfYear(yearTyped, ruleset).length > 1) setEraPick(""); }}>
-                {techBaseChoices(level, techBase, when).filter(([value]) => !(infantryPicked && value === "mixed")).map(([value, label]) => (
-                  <option key={value} value={value}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-            </div>
             )}
-            {protoPicked ? (
-              <>
-                <div className="bt-field">
-                  <label htmlFor="bt-new-proto-tons">Tonnage</label>
-                  <select id="bt-new-proto-tons" value={protoTons} onChange={(e) => { setProtoTons(Number(e.target.value)); }}>
-                    {Array.from({ length: PROTO_WEIGHT.standardMax - PROTO_WEIGHT.min + 1 }, (_, i) => PROTO_WEIGHT.min + i).map((each) => (
-                      <option key={each} value={each}>{each} tons</option>
-                    ))}
-                  </select>
-                </div>
-                <div className="bt-field">
-                  <label htmlFor="bt-new-proto-walk">Walking MP</label>
-                  <select id="bt-new-proto-walk" value={protoWalk} onChange={(e) => { setProtoWalk(Number(e.target.value)); }}>
-                    {Array.from({ length: 14 }, (_, i) => i + 1).map((walk) => (
-                      <option key={walk} value={walk}>{walk}</option>
-                    ))}
-                  </select>
-                </div>
-              </>
-            ) : vehiclePicked ? (
-              <>
-                <NumberField id="bt-new-vehicle-tons" label="Tonnage" value={vehicleTonnage} min={1} hint={`Whole tons, 1 to ${String(vehiclePicked.row.maxTons)}.`} onValid={(tons) => { setVehicleTons(tons ?? undefined); }} />
-                <NumberField id="bt-new-vehicle-cruise" label="Cruising MP" value={vehicleCruise} min={1} hint={vehiclePicked.row.minCruise === undefined ? undefined : `At least ${String(vehiclePicked.row.minCruise)}.`} onValid={(cruise) => { setVehicleCruise(cruise ?? 1); }} />
-                {vehicleOmniOffered && (
-                  <label className="bt-check bt-grid__wide" htmlFor="bt-new-vehicle-omni">
-                    <input id="bt-new-vehicle-omni" type="checkbox" checked={vehicleOmniWanted} onChange={(event) => { setVehicleOmniWanted(event.target.checked); }} />
-                    Omni (a base with pods, and configurations of them)
-                  </label>
-                )}
-              </>
-            ) : svPicked ? (
-              <>
-                <NumberField id="bt-new-sv-tons" label="Tonnage" value={svTonnage} min={0.1} hint={`From 0.1 to ${String(svPicked.row.maxTons)} tons; under 5 tons is a Small unit, weighed to the kilogram.`} onValid={(tons) => { setSvTons(tons ?? undefined); }} />
-                <NumberField id="bt-new-sv-cruise" label={svPicked.row.air ? "Safe Thrust" : "Cruising MP"} value={svPicked.row.id === "airship" ? Math.min(2, svCruise) : svCruise} min={svPicked.row.id === "airship" ? 0.25 : 1} hint={svPicked.row.id === "airship" ? "At most 2, in steps of a quarter." : undefined} onValid={(cruise) => { setSvCruise(cruise ?? 1); }} />
-              </>
-            ) : baPicked && listed ? (
-              <div className="bt-field">
-                <label htmlFor="bt-new-ba-suit">Suit</label>
-                <select id="bt-new-ba-suit" value={baSuitChosen?.id ?? ""} onChange={(e) => { setBaSuit(e.target.value); }}>
-                  {baSuits.map((s) => (
-                    <option key={s.id} value={s.id}>{s.name}</option>
-                  ))}
-                </select>
-              </div>
-            ) : baPicked ? (
-              <>
-                <div className="bt-field">
-                  <label htmlFor="bt-new-ba-class">Weight class</label>
-                  <select id="bt-new-ba-class" value={baClassId} onChange={(e) => { setBaClass(e.target.value); }}>
-                    {baClasses.map((row) => (
-                      <option key={row.id} value={row.id}>{`${row.label} (${String(row.minKg)} to ${String(row.maxKg)} kg)`}</option>
-                    ))}
-                  </select>
-                </div>
-                <div className="bt-field">
-                  <label htmlFor="bt-new-ba-body">Body</label>
-                  <select id="bt-new-ba-body" value={baClassId === "pal" ? "humanoid" : baBody} disabled={baClassId === "pal"} onChange={(e) => { setBaBody(e.target.value === "quad" ? "quad" : "humanoid"); }}>
-                    <option value="humanoid">Humanoid</option>
-                    <option value="quad">Quad</option>
-                  </select>
-                </div>
-              </>
-            ) : aeroPicked && aeroRow ? (
-              <>
-                <NumberField id="bt-new-aero-tons" label="Tonnage" value={aeroTons ?? startTons(aeroRow)} min={0} hint={weightHint(aeroRow.weight)} onValid={(tons) => { setAeroTons(tons ?? undefined); }} />
-                <NumberField id="bt-new-aero-thrust" label="Safe Thrust" value={aeroThrust} min={0} onValid={(thrust) => { setAeroThrust(thrust ?? 0); }} />
-              </>
-            ) : infantryPicked && listed ? (
-              <div className="bt-field">
-                <label htmlFor="bt-new-infantry-type">Platoon type</label>
-                <select id="bt-new-infantry-type" value={infantryChosen ?? ""} onChange={(e) => { setInfantryType(e.target.value); }}>
-                  {infantryEntries.map((e) => (
-                    <option key={e.id} value={e.id}>{platoonName(e)}</option>
-                  ))}
-                </select>
-              </div>
-            ) : infantryPicked ? null : (
-            <>
-            <div className="bt-field">
-              <label htmlFor="bt-new-tons">Tonnage</label>
-              <select id="bt-new-tons" value={tons} onChange={(e) => setDraft({ ...draft, tons: Number(e.target.value) })}>
-                {tonnages.map((each) => (
-                  <option key={each} value={each}>
-                    {each} tons
-                  </option>
-                ))}
-              </select>
-            </div>
-            <div className="bt-field">
-              <label htmlFor="bt-new-walk">Walking MP</label>
-              <select id="bt-new-walk" value={Math.min(draft.walk, walks.at(-1) ?? 1)} onChange={(e) => setDraft({ ...draft, walk: Number(e.target.value) })}>
-                {walks.map((walk) => (
-                  <option key={walk} value={walk}>
-                    {walk} (engine rating {walk * tons})
-                  </option>
-                ))}
-              </select>
-            </div>
-            </>
-            )}
-          </div>
-          <p className="bt-hint">
-            {infantryPicked && listed ? (
-              "You start with the platoon type you pick, trained as ordinary troops. The book offers fifteen types and no other options."
-            ) : infantryPicked ? (
-              "You start with a platoon of the standard size for its type and affiliation, no weapons and no armor. The infantry rules check shows what is left to do."
-            ) : protoPicked ? (
-              "You start with the chassis and an engine for the walking speed, no jump jets, no heat sinks, no armor and no equipment. The ProtoMech editor's rules check shows what is left to do."
-            ) : vehiclePicked ? (
-              <>
-                You start with a standard fusion engine and its ten free heat sinks (an internal combustion engine gives none), no armor, no turret and no equipment.{" "}
-                {vehicleOmniOffered && vehicleOmniWanted && "An OmniVehicle starts as a base with an empty Prime configuration. "}The vehicle editor's rules check shows what is left to do.
-              </>
-            ) : svPicked ? (
-              "You start with a standard chassis, an internal combustion engine, no fuel, no armor and no equipment. The Support Vehicle editor's rules check shows what is left to do."
-            ) : baPicked ? (
-              "You start with the chassis, its free ground MP, no armor and no equipment. The battle armor editor's rules check shows what is left to do."
-            ) : aeroPicked ? (
-              "You start with a standard engine, no fuel, no armor, no heat sinks and no equipment. The AeroTech editor's rules check shows what is left to do."
-            ) : (
-              <>
-                {unitType === "industrialmech" ? "You start with an industrial frame and cockpit, a standard fusion engine" : "You start with standard parts"}, ten heat sinks, no armor and no equipment.{" "}
-                {unitType === "omnimech" && "An OmniMech starts as a base chassis with an empty Prime configuration. "}The editor's rules check shows what is left to do.
-              </>
-            )}
-          </p>
-          {missing !== "" && <p id="bt-new-missing" className="bt-hint">{missing}</p>}
-          <button type="submit" className="bt-button" disabled={!storage || missing !== "" || (aeroPicked !== undefined && (aeroTons ?? startTons(aeroRow)) <= 0) || (vehiclePicked !== undefined && vehicleTonnage < 1) || (svPicked !== undefined && svTonnage < 0.1)} aria-describedby={missing === "" ? undefined : "bt-new-missing"}>
-            Start building
-          </button>
-        </form>
-        ) : (
-          <>
-            <p className="bt-hint">{`${editionName(edition)} does not offer ${here.lower}${levelAsked ? " at this rules level" : ""}. ${levelAsked ? "Raise the rules level here, or choose" : "Choose"} another edition under "Built under" to add one.`}</p>
-            {levelAsked && <div className="bt-grid">{levelField}</div>}
-          </>
-        )}
-      </section>
-      )}
+          </section>
+          )}
 
-      <section className="bt-section" aria-labelledby="bt-import">
-        <h2 id="bt-import">{`Import ${here.lower}`}</h2>
-        {here.mordel.length > 0 ? (
-          <p>
-            <Link className="sr-action" to={mordelHref(type)}>
-              {`Search and import ${here.lower} from Mordel`}
-            </Link>
-          </p>
-        ) : (
-          <p className="bt-hint">{`mordel.net serves no ${here.lower}; import a MegaMekLab file below.`}</p>
-        )}
-        <div className="bt-field">
-          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf), or an old builder's" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)${type === "vehicle" ? ", or an old builder's (.hmv, .saw, .xml)" : type === "aero" ? ", or an old builder's (.hma, .xml)" : type === "protomech" ? ", or an old builder's (.hml, .xml)" : type === "battle-armor" ? ", or an old builder's (.hmb)" : ""}`}</label>
-          <input
-            id="bt-mordel-file"
-            type="file"
-            multiple={type === "mech"}
-            accept={type === "mech" ? [".mtf", ".txt", "text/plain", ...BUILDER_EXTENSIONS, ...TONS_EXTENSIONS].join(",") : [".blk", ".txt", "text/plain", ...(type === "vehicle" ? VEHICLE_BUILDER_EXTENSIONS : type === "aero" ? AERO_BUILDER_EXTENSIONS : type === "protomech" ? PROTO_BUILDER_EXTENSIONS : type === "battle-armor" ? BA_BUILDER_EXTENSIONS : type === "building" ? [".xml"] : [])].join(",")}
-            aria-describedby="bt-mordel-file-hint"
-            onChange={(event) => {
-              void uploadMordel(event);
-            }}
-          />
-          <p id="bt-mordel-file-hint" className="bt-hint">
-            {type === "mech"
-              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm, with its .hst write-up if you choose both together), Solaris Skunk Werks (.ssw), the first Heavy Metal (.__!), MechWorks (.mek), MechEngineer Professional (.mep), BattleMech Designer (.bmi, .bmc), meX (.mech), Lance Generator (.mec), MechSheet (.mek), Btech (.mec; every design in the file is imported), The Mech Editor (.mch; every design in the file is imported), Mech Designer (.dat), MechEd for Unix (.txt), MechFactory (.20 to .100, by the design's tons) or RemLab (.xml). A sheet typed as text works too (.txt, .mch or a saved web page). A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration its file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
-              : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the file of an old vehicle builder: Heavy Metal Vehicle (.hmv), Solaris Armor Werks (.saw), meX (.vehicle) or RemLab (.xml)" : type === "aero" ? ", or the file of an old fighter builder: Heavy Metal Aero (.hma), meX (.air) or RemLab (.xml)" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : type === "battle-armor" ? ", or the .hmb file of the old Heavy Metal Battle Armor builder, whose configurations are saved as a suit each" : type === "building" ? ", or the .xml file of the old RemLab builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
-          </p>
-          <p>
-            <Link to="/battletech/classic/converters">Every program whose files open here, and where to find it</Link>
-          </p>
-        </div>
-        {type === "mech" && (
-          <div className="bt-field">
-            <label htmlFor="bt-paste">Or paste a 'Mech sheet from a web page or a text file</label>
-            <textarea id="bt-paste" rows={4} value={pasted} aria-describedby="bt-paste-hint" onChange={(event) => { setPasted(event.target.value); }} />
-            <p id="bt-paste-hint" className="bt-hint">
-              A sheet in the layout of the technical readouts, with its internal structure, movement, armor and weapons lines. Copy the tonnage and the name above them too. It opens in the editor for you to check.
-            </p>
-            <button type="button" className="bt-button bt-button--secondary" disabled={pasted.trim() === ""} onClick={() => { void readPasted(); }}>
-              Read the sheet
-            </button>
-          </div>
-        )}
-        {type === "mech" && (
-          <div className="bt-field">
-            <label htmlFor="bt-file">Import a file</label>
-            <input
-              id="bt-file"
-              type="file"
-              accept="application/json,.json"
-              aria-describedby="bt-file-hint"
-              disabled={!storage}
-              onChange={(event) => {
-                void upload(event);
+          {type === "protomech" && <ProtoSavedUnits />}
+          {type === "vehicle" && <VehicleShelf key={`vehicles-${vehiclesListed}`} />}
+          {type === "support-vehicle" && <SvShelf />}
+          {type === "building" && <BuildingShelf />}
+          {type === "battle-armor" && <SavedBattleArmor key={baListed} />}
+          {type === "infantry" && (
+            <div className="bt-section">
+              <InfantrySaved />
+            </div>
+          )}
+          {type === "aero" && (
+            <section className="bt-section" aria-labelledby="bt-aero-saved">
+              <h2 id="bt-aero-saved">Your aerospace units</h2>
+              <p>Aerospace units are kept with the AeroTech editions, on the AeroTech home. New units made below open there.</p>
+              <p>
+                <Link className="bt-button bt-button--secondary" to={AERO_HOME}>
+                  Open your aerospace units (AeroTech home)
+                </Link>
+              </p>
+            </section>
+          )}
+        </PagePart>
+        {type !== "building" && (
+          <PagePart id="new" name="New">
+          <section className="bt-section" aria-labelledby="bt-add">
+            <h2 id="bt-add">{`Add ${/^[aeiou]/i.test(here.one) ? "an" : "a"} ${here.one}`}</h2>
+            {formReady ? (
+            <form
+              className="bt-new"
+              aria-labelledby="bt-new-heading"
+              onSubmit={(event) => {
+                event.preventDefault();
+                void build();
               }}
-            />
-            <p id="bt-file-hint" className="bt-hint">
-              One 'Mech or OmniMech, the file Export all makes, or a file of 'Mechs from Jeff's BattleTech Tools or OmniMech Lab (.json). Designs whose id you already have are added as new ones.
-            </p>
-          </div>
+            >
+              <h3 id="bt-new-heading">Build a new one</h3>
+              <div className="bt-grid">
+                <div className="bt-field">
+                  <label htmlFor="bt-new-chassis">Name</label>
+                  <input id="bt-new-chassis" required value={draft.chassis} onChange={(e) => setDraft({ ...draft, chassis: e.target.value })} />
+                </div>
+                <div className="bt-field">
+                  <label htmlFor="bt-new-model">Model</label>
+                  <input id="bt-new-model" value={draft.model} onChange={(e) => setDraft({ ...draft, model: e.target.value })} />
+                </div>
+                {type === "mech" && (
+                  <TypeSelect
+                    id="bt-new-type"
+                    record={typed}
+                    onChange={(next) => { setDraft({ ...draft, unitType: next }); }}
+                  />
+                )}
+                {kindNote !== undefined && (kinds === undefined || kinds.options.length <= 1) && (
+                  <span id="bt-new-kind-note" className="bt-hint bt-grid__wide">{kindNote}</span>
+                )}
+                {kinds !== undefined && kinds.options.length > 1 && (
+                  <div className="bt-field bt-level">
+                    <label htmlFor="bt-new-kind">Kind</label>
+                    <select id="bt-new-kind" value={kinds.chosen} aria-describedby="bt-new-kind-note" onChange={(event) => { kinds.onChoose(event.target.value); }}>
+                      {kinds.options.map((option) => (
+                        <option key={option.id} value={option.id}>{option.label}</option>
+                      ))}
+                    </select>
+                    <span id="bt-new-kind-note" className="bt-hint bt-level__note">{kinds.options.find((option) => option.id === kinds.chosen)?.note}</span>
+                  </div>
+                )}
+                {levelField}
+                {dated && (
+                <div className="bt-grid__wide bt-yearera">
+                  <div className="bt-field">
+                    <label htmlFor="bt-new-year">Year</label>
+                    <input
+                      id="bt-new-year"
+                      inputMode="numeric"
+                      maxLength={4}
+                      value={yearText}
+                      aria-invalid={aboveIntroductory && yearTyped === null ? true : undefined}
+                      aria-describedby="bt-new-year-hint"
+                      onChange={(e) => { setYearText(e.target.value); }}
+                    />
+                  </div>
+                  <div className="bt-field">
+                    <label htmlFor="bt-new-era-pick">Era</label>
+                    <select
+                      id="bt-new-era-pick"
+                      value={eraChosen?.id ?? ""}
+                      title={eraChosen ? eraFull(eraChosen) : undefined}
+                      aria-describedby={eraChosen ? eraCaptionId("bt-new-era-pick") : undefined}
+                      onChange={(e) => {
+                        const d: When = { year: yearTyped };
+                        setEra(d, e.target.value);
+                        setEraPick(d.era ?? "");
+                        setYearText(d.year === null ? "" : String(d.year));
+                      }}
+                    >
+                      <option value="">{aboveIntroductory && yearTyped !== null && eraChosen === undefined ? "Choose an era" : "Any era"}</option>
+                      {eraOptions.map((era) => (
+                        <option key={era.value} value={era.value} title={era.full}>{era.label}</option>
+                      ))}
+                    </select>
+                    <EraCaption id="bt-new-era-pick" text={eraCaptionText(eraChosen)} />
+                  </div>
+                </div>
+                )}
+                {dated && (
+                <span id="bt-new-year-hint" className="bt-hint bt-grid__wide">
+                  {level === "unlimited" ? UNLIMITED_NOTE : aboveIntroductory ? "Needed. The year sets the era and hides the body types, parts and tech bases that did not exist yet." : "Optional at Introductory, which is 3025 technology. A year sets the era and hides what did not exist yet."}
+                </span>
+                )}
+                {!aeroPicked && !protoPicked && !vehiclePicked && !svPicked && !baPicked && !infantryPicked && (
+                <div className="bt-field">
+                  <label htmlFor="bt-new-config">Configuration</label>
+                  <select
+                    id="bt-new-config"
+                    value={configuration}
+                    onChange={(e) => setDraft({ ...draft, configuration: e.target.value as NewMechOptions["configuration"] })}
+                  >
+                    {configurations.map(([key, label]) => (
+                      <option key={key} value={key}>
+                        {label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                )}
+                {protoPicked ? (
+                  <div className="bt-field">
+                    <span className="bt-label">Tech base</span>
+                    <span>Clan</span>
+                  </div>
+                ) : (
+                <div className="bt-field">
+                  <label htmlFor="bt-new-tech">Tech base</label>
+                  <select id="bt-new-tech" value={infantryPicked && techBase === "mixed" ? "inner-sphere" : techBase} onChange={(e) => { setDraft({ ...draft, techBase: e.target.value as NewMechOptions["techBase"] }); if (erasOfYear(yearTyped, ruleset).length > 1) setEraPick(""); }}>
+                    {techBaseChoices(level, techBase, when).filter(([value]) => !(infantryPicked && value === "mixed")).map(([value, label]) => (
+                      <option key={value} value={value}>
+                        {label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                )}
+                {protoPicked ? (
+                  <>
+                    <div className="bt-field">
+                      <label htmlFor="bt-new-proto-tons">Tonnage</label>
+                      <select id="bt-new-proto-tons" value={protoTons} onChange={(e) => { setProtoTons(Number(e.target.value)); }}>
+                        {Array.from({ length: PROTO_WEIGHT.standardMax - PROTO_WEIGHT.min + 1 }, (_, i) => PROTO_WEIGHT.min + i).map((each) => (
+                          <option key={each} value={each}>{each} tons</option>
+                        ))}
+                      </select>
+                    </div>
+                    <div className="bt-field">
+                      <label htmlFor="bt-new-proto-walk">Walking MP</label>
+                      <select id="bt-new-proto-walk" value={protoWalk} onChange={(e) => { setProtoWalk(Number(e.target.value)); }}>
+                        {Array.from({ length: 14 }, (_, i) => i + 1).map((walk) => (
+                          <option key={walk} value={walk}>{walk}</option>
+                        ))}
+                      </select>
+                    </div>
+                  </>
+                ) : vehiclePicked ? (
+                  <>
+                    <NumberField id="bt-new-vehicle-tons" label="Tonnage" value={vehicleTonnage} min={1} hint={`Whole tons, 1 to ${String(vehiclePicked.row.maxTons)}.`} onValid={(tons) => { setVehicleTons(tons ?? undefined); }} />
+                    <NumberField id="bt-new-vehicle-cruise" label="Cruising MP" value={vehicleCruise} min={1} hint={vehiclePicked.row.minCruise === undefined ? undefined : `At least ${String(vehiclePicked.row.minCruise)}.`} onValid={(cruise) => { setVehicleCruise(cruise ?? 1); }} />
+                    {vehicleOmniOffered && (
+                      <label className="bt-check bt-grid__wide" htmlFor="bt-new-vehicle-omni">
+                        <input id="bt-new-vehicle-omni" type="checkbox" checked={vehicleOmniWanted} onChange={(event) => { setVehicleOmniWanted(event.target.checked); }} />
+                        Omni (a base with pods, and configurations of them)
+                      </label>
+                    )}
+                  </>
+                ) : svPicked ? (
+                  <>
+                    <NumberField id="bt-new-sv-tons" label="Tonnage" value={svTonnage} min={0.1} hint={`From 0.1 to ${String(svPicked.row.maxTons)} tons; under 5 tons is a Small unit, weighed to the kilogram.`} onValid={(tons) => { setSvTons(tons ?? undefined); }} />
+                    <NumberField id="bt-new-sv-cruise" label={svPicked.row.air ? "Safe Thrust" : "Cruising MP"} value={svPicked.row.id === "airship" ? Math.min(2, svCruise) : svCruise} min={svPicked.row.id === "airship" ? 0.25 : 1} hint={svPicked.row.id === "airship" ? "At most 2, in steps of a quarter." : undefined} onValid={(cruise) => { setSvCruise(cruise ?? 1); }} />
+                  </>
+                ) : baPicked && listed ? (
+                  <div className="bt-field">
+                    <label htmlFor="bt-new-ba-suit">Suit</label>
+                    <select id="bt-new-ba-suit" value={baSuitChosen?.id ?? ""} onChange={(e) => { setBaSuit(e.target.value); }}>
+                      {baSuits.map((s) => (
+                        <option key={s.id} value={s.id}>{s.name}</option>
+                      ))}
+                    </select>
+                  </div>
+                ) : baPicked ? (
+                  <>
+                    <div className="bt-field">
+                      <label htmlFor="bt-new-ba-class">Weight class</label>
+                      <select id="bt-new-ba-class" value={baClassId} onChange={(e) => { setBaClass(e.target.value); }}>
+                        {baClasses.map((row) => (
+                          <option key={row.id} value={row.id}>{`${row.label} (${String(row.minKg)} to ${String(row.maxKg)} kg)`}</option>
+                        ))}
+                      </select>
+                    </div>
+                    <div className="bt-field">
+                      <label htmlFor="bt-new-ba-body">Body</label>
+                      <select id="bt-new-ba-body" value={baClassId === "pal" ? "humanoid" : baBody} disabled={baClassId === "pal"} onChange={(e) => { setBaBody(e.target.value === "quad" ? "quad" : "humanoid"); }}>
+                        <option value="humanoid">Humanoid</option>
+                        <option value="quad">Quad</option>
+                      </select>
+                    </div>
+                  </>
+                ) : aeroPicked && aeroRow ? (
+                  <>
+                    <NumberField id="bt-new-aero-tons" label="Tonnage" value={aeroTons ?? startTons(aeroRow)} min={0} hint={weightHint(aeroRow.weight)} onValid={(tons) => { setAeroTons(tons ?? undefined); }} />
+                    <NumberField id="bt-new-aero-thrust" label="Safe Thrust" value={aeroThrust} min={0} onValid={(thrust) => { setAeroThrust(thrust ?? 0); }} />
+                  </>
+                ) : infantryPicked && listed ? (
+                  <div className="bt-field">
+                    <label htmlFor="bt-new-infantry-type">Platoon type</label>
+                    <select id="bt-new-infantry-type" value={infantryChosen ?? ""} onChange={(e) => { setInfantryType(e.target.value); }}>
+                      {infantryEntries.map((e) => (
+                        <option key={e.id} value={e.id}>{platoonName(e)}</option>
+                      ))}
+                    </select>
+                  </div>
+                ) : infantryPicked ? null : (
+                <>
+                <div className="bt-field">
+                  <label htmlFor="bt-new-tons">Tonnage</label>
+                  <select id="bt-new-tons" value={tons} onChange={(e) => setDraft({ ...draft, tons: Number(e.target.value) })}>
+                    {tonnages.map((each) => (
+                      <option key={each} value={each}>
+                        {each} tons
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <div className="bt-field">
+                  <label htmlFor="bt-new-walk">Walking MP</label>
+                  <select id="bt-new-walk" value={Math.min(draft.walk, walks.at(-1) ?? 1)} onChange={(e) => setDraft({ ...draft, walk: Number(e.target.value) })}>
+                    {walks.map((walk) => (
+                      <option key={walk} value={walk}>
+                        {walk} (engine rating {walk * tons})
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                </>
+                )}
+              </div>
+              <p className="bt-hint">
+                {infantryPicked && listed ? (
+                  "You start with the platoon type you pick, trained as ordinary troops. The book offers fifteen types and no other options."
+                ) : infantryPicked ? (
+                  "You start with a platoon of the standard size for its type and affiliation, no weapons and no armor. The infantry rules check shows what is left to do."
+                ) : protoPicked ? (
+                  "You start with the chassis and an engine for the walking speed, no jump jets, no heat sinks, no armor and no equipment. The ProtoMech editor's rules check shows what is left to do."
+                ) : vehiclePicked ? (
+                  <>
+                    You start with a standard fusion engine and its ten free heat sinks (an internal combustion engine gives none), no armor, no turret and no equipment.{" "}
+                    {vehicleOmniOffered && vehicleOmniWanted && "An OmniVehicle starts as a base with an empty Prime configuration. "}The vehicle editor's rules check shows what is left to do.
+                  </>
+                ) : svPicked ? (
+                  "You start with a standard chassis, an internal combustion engine, no fuel, no armor and no equipment. The Support Vehicle editor's rules check shows what is left to do."
+                ) : baPicked ? (
+                  "You start with the chassis, its free ground MP, no armor and no equipment. The battle armor editor's rules check shows what is left to do."
+                ) : aeroPicked ? (
+                  "You start with a standard engine, no fuel, no armor, no heat sinks and no equipment. The AeroTech editor's rules check shows what is left to do."
+                ) : (
+                  <>
+                    {unitType === "industrialmech" ? "You start with an industrial frame and cockpit, a standard fusion engine" : "You start with standard parts"}, ten heat sinks, no armor and no equipment.{" "}
+                    {unitType === "omnimech" && "An OmniMech starts as a base chassis with an empty Prime configuration. "}The editor's rules check shows what is left to do.
+                  </>
+                )}
+              </p>
+              {missing !== "" && <p id="bt-new-missing" className="bt-hint">{missing}</p>}
+              <button type="submit" className="bt-button" disabled={!storage || missing !== "" || (aeroPicked !== undefined && (aeroTons ?? startTons(aeroRow)) <= 0) || (vehiclePicked !== undefined && vehicleTonnage < 1) || (svPicked !== undefined && svTonnage < 0.1)} aria-describedby={missing === "" ? undefined : "bt-new-missing"}>
+                Start building
+              </button>
+            </form>
+            ) : (
+              <>
+                <p className="bt-hint">{`${editionName(edition)} does not offer ${here.lower}${levelAsked ? " at this rules level" : ""}. ${levelAsked ? "Raise the rules level here, or choose" : "Choose"} another edition under "Built under" to add one.`}</p>
+                {levelAsked && <div className="bt-grid">{levelField}</div>}
+              </>
+            )}
+          </section>
+          </PagePart>
         )}
-      </section>
+        {readyMadeOffered && (
+          <PagePart id="ready" name="Ready-made">
+            {readyMadeShown && catalog !== undefined && (
+              // Only the designs of the kind on show.
+              <ReadyMadeList ruleset={ruleset} editionId={edition} catalog={catalog} families={type === "mech" ? ["mech", "omni"] : ["vehicle"]} onAdd={(record) => void addReadyMade(record)} />
+            )}
+          </PagePart>
+        )}
+        {type === "battle-armor" && offersPleiadesDesigns(edition) && (
+          <PagePart id="ready" name="Ready-made">
+            <ReadyMadeSuits />
+          </PagePart>
+        )}
+        <PagePart id="import" name="Import">
+          <section className="bt-section bt-imports" aria-labelledby="bt-import">
+            <h2 id="bt-import">{`Import ${here.lower}`}</h2>
+            {here.mordel.length > 0 ? (
+              <p>
+                <Link className="sr-action" to={mordelHref(type)}>
+                  {`Search and import ${here.lower} from Mordel`}
+                </Link>
+              </p>
+            ) : (
+              <p className="bt-hint">{`mordel.net serves no ${here.lower}; import a MegaMekLab file below.`}</p>
+            )}
+            <div className="bt-field">
+              <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf), or an old builder's" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)${type === "vehicle" ? ", or an old builder's (.hmv, .saw, .xml)" : type === "aero" ? ", or an old builder's (.hma, .xml)" : type === "protomech" ? ", or an old builder's (.hml, .xml)" : type === "battle-armor" ? ", or an old builder's (.hmb)" : ""}`}</label>
+              <input
+                id="bt-mordel-file"
+                type="file"
+                multiple={type === "mech"}
+                accept={type === "mech" ? [".mtf", ".txt", "text/plain", ...BUILDER_EXTENSIONS, ...TONS_EXTENSIONS].join(",") : [".blk", ".txt", "text/plain", ...(type === "vehicle" ? VEHICLE_BUILDER_EXTENSIONS : type === "aero" ? AERO_BUILDER_EXTENSIONS : type === "protomech" ? PROTO_BUILDER_EXTENSIONS : type === "battle-armor" ? BA_BUILDER_EXTENSIONS : type === "building" ? [".xml"] : [])].join(",")}
+                aria-describedby="bt-mordel-file-hint"
+                onChange={(event) => {
+                  void uploadMordel(event);
+                }}
+              />
+              <p className="bt-hint">{type === "mech" ? "You review a 'Mech in the editor before it is saved." : "It is saved and opens in its own editor."} No key is needed.</p>
+              <details>
+                <summary>Which files this reads</summary>
+                <p id="bt-mordel-file-hint" className="bt-hint">
+                  {type === "mech"
+                    ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm, with its .hst write-up if you choose both together), Solaris Skunk Werks (.ssw), the first Heavy Metal (.__!), MechWorks (.mek), MechEngineer Professional (.mep), BattleMech Designer (.bmi, .bmc), meX (.mech), Lance Generator (.mec), MechSheet (.mek), Btech (.mec; every design in the file is imported), The Mech Editor (.mch; every design in the file is imported), Mech Designer (.dat), MechEd for Unix (.txt), MechFactory (.20 to .100, by the design's tons) or RemLab (.xml). A sheet typed as text works too (.txt, .mch or a saved web page). A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once, with every configuration its file holds). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
+                    : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page${type === "vehicle" ? ", or the file of an old vehicle builder: Heavy Metal Vehicle (.hmv), Solaris Armor Werks (.saw), meX (.vehicle) or RemLab (.xml)" : type === "aero" ? ", or the file of an old fighter builder: Heavy Metal Aero (.hma), meX (.air) or RemLab (.xml)" : type === "protomech" ? ", or the .hml file of the old Heavy Metal Lite builder" : type === "battle-armor" ? ", or the .hmb file of the old Heavy Metal Battle Armor builder, whose configurations are saved as a suit each" : type === "building" ? ", or the .xml file of the old RemLab builder" : ""}. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
+                </p>
+              </details>
+              <p>
+                <Link to="/battletech/classic/converters">Every program whose files open here, and where to find it</Link>
+              </p>
+            </div>
+            {type === "mech" && (
+              <div className="bt-field">
+                <label htmlFor="bt-paste">Or paste a 'Mech sheet from a web page or a text file</label>
+                <textarea id="bt-paste" rows={4} value={pasted} aria-describedby="bt-paste-hint" onChange={(event) => { setPasted(event.target.value); }} />
+                <p id="bt-paste-hint" className="bt-hint">
+                  A sheet in the layout of the technical readouts, with its internal structure, movement, armor and weapons lines. Copy the tonnage and the name above them too. It opens in the editor for you to check.
+                </p>
+                <button type="button" className="bt-button bt-button--secondary" disabled={pasted.trim() === ""} onClick={() => { void readPasted(); }}>
+                  Read the sheet
+                </button>
+              </div>
+            )}
+            {type === "mech" && (
+              <div className="bt-field">
+                <label htmlFor="bt-file">Import a file</label>
+                <input
+                  id="bt-file"
+                  type="file"
+                  accept="application/json,.json"
+                  aria-describedby="bt-file-hint"
+                  disabled={!storage}
+                  onChange={(event) => {
+                    void upload(event);
+                  }}
+                />
+                <p id="bt-file-hint" className="bt-hint">
+                  One 'Mech or OmniMech, the file Export all makes, or a file of 'Mechs from Jeff's BattleTech Tools or OmniMech Lab (.json). Designs whose id you already have are added as new ones.
+                </p>
+              </div>
+            )}
+          </section>
+        </PagePart>
+      </PageTabs>
     </div>
   );
 }

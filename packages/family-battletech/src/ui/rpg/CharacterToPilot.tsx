@@ -28,7 +28,7 @@ export default function CharacterToPilot({ edition, characters }: { edition: Rpg
   const problems = Object.keys(read.problems).length;
 
   return (
-    <section className="bt-section" aria-labelledby="rpg-pilot">
+    <section className="bt-section rpg-convert" aria-labelledby="rpg-pilot">
       <h2 id="rpg-pilot">Character to pilot</h2>
       <p>
         Turn a character into the pilot the wargame needs: Gunnery and Piloting for Classic BattleTech, and a Skill for Alpha Strike. Each figure below says which page of the book it comes from.

@@ -20,6 +20,7 @@ import type { ReactNode } from "react";
 import { groupByChassis, massText } from "../fan-tro/chassis-groups";
 import type { ChassisGroup } from "../fan-tro/chassis-groups";
 import ModelPicker from "../fan-tro/ModelPicker";
+import { PagedList } from "../frame/PagedList";
 
 export type { ReadyMadeUnit };
 
@@ -99,6 +100,22 @@ const isCheckedNote = (slip: string): boolean => slip.startsWith("Not a slip");
 const kept = (design: ReadyMadeDesign): string[] => (design.slips ?? []).filter((slip) => !isPrintCorrection(slip) && !isCheckedNote(slip));
 const checked = (design: ReadyMadeDesign): string[] => (design.slips ?? []).filter(isCheckedNote);
 
+const notesOf = (design: ReadyMadeDesign): string[] => [...(design.note === undefined ? [] : [design.note]), ...(kept(design).length === 0 ? [] : [`Kept as printed: ${kept(design).join(" ")}`]), ...correctionsOfDesign(design)];
+/** What is said of a design's print, folded: most readers only want the design. */
+function Notes({ lines }: { lines: readonly string[] }) {
+  if (lines.length === 0) return null;
+  return (
+    <details>
+      <summary>Notes on the print</summary>
+      {lines.map((line) => (
+        <p key={line} className="bt-hint">
+          {line}
+        </p>
+      ))}
+    </details>
+  );
+}
+
 /** What a built unit says of its chassis: its name's chassis and model, and its tons, where it has them. */
 interface Named {
   name?: { chassis?: string; model?: string };
@@ -140,15 +157,18 @@ const choiceLabel = <T,>(design: ReadyMadeDesign, group: ChassisGroup<ReadyMadeD
   return group.models.filter((one) => model(one) === label).length > 1 ? `${label}, ${where(design)}` : label;
 };
 
+const DESIGNS = ["design", "designs"] as const;
+const textOf = (group: ChassisGroup<ReadyMadeDesign>): string => group.models.map((design) => `${design.name} ${design.book ?? ""}`).join(" ");
+
 /** One entry of the list: a chassis with its model chooser where it has more than one, and the row of the model chosen. */
 function ChassisEntry<T>({ group, build, catalog, where, row }: { group: ChassisGroup<ReadyMadeDesign>; build: (designId: string, catalog: Catalog) => T; catalog: Catalog; where: (design: ReadyMadeDesign) => string; row: (design: ReadyMadeDesign) => ReactNode }) {
   const [picked, setPicked] = useState(group.models[0].id);
   const design = group.models.find((one) => one.id === picked) ?? group.models[0];
   return (
-    <li>
+    <>
       {group.models.length > 1 && <ModelPicker chassis={group.chassis} options={group.models.map((one) => ({ id: one.id, label: choiceLabel(one, group, build, catalog, where) }))} value={design.id} onChange={setPicked} />}
       {row(design)}
-    </li>
+    </>
   );
 }
 
@@ -174,16 +194,10 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
       <span className="bt-row__text">
         <strong>{design.name}</strong>, {where(design)}, OFFICIAL
       </span>
-      <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
+      <button type="button" className="bt-button bt-button--secondary" onClick={() => { take(design.id); }}>
         Add {design.name}
       </button>
-      {design.note !== undefined && <p className="bt-hint">{design.note}</p>}
-      {kept(design).length > 0 && <p className="bt-hint">{`Kept as printed: ${kept(design).join(" ")}`}</p>}
-      {[...correctionsOfDesign(design), ...checked(design)].map((line) => (
-        <p key={line} className="bt-hint">
-          {line}
-        </p>
-      ))}
+      <Notes lines={[...notesOf(design), ...checked(design)]} />
     </>
   );
   const otherRow = (design: ReadyMadeDesign) => (
@@ -192,16 +206,10 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
         <strong>{design.name}</strong>, {design.book ?? ""}, p. {String(design.sheet)}
         {design.fanMade === true ? ", Fan-made, not OFFICIAL" : design.official === false ? (design.apocryphal === true ? `, ${design.unlimited === true ? "Unlimited" : "Licensed non-canon"} here, not OFFICIAL` : "") : ", OFFICIAL"}
       </span>
-      <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
+      <button type="button" className="bt-button bt-button--secondary" onClick={() => { take(design.id); }}>
         Add {design.name}
       </button>
-      {design.note !== undefined && <p className="bt-hint">{design.note}</p>}
-      {kept(design).length > 0 && <p className="bt-hint">{`Kept as printed: ${kept(design).join(" ")}`}</p>}
-      {correctionsOfDesign(design).map((line) => (
-        <p key={line} className="bt-hint">
-          {line}
-        </p>
-      ))}
+      <Notes lines={notesOf(design)} />
     </>
   );
   return (
@@ -217,23 +225,25 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
       {groups.map((group) => (
         <section key={group.key} aria-labelledby={`bt-ready-${group.key}`}>
           <h4 id={`bt-ready-${group.key}`}>{group.label}</h4>
-          <ul className="bt-list">
-            {group.designs.length > 0 && <OwnGroup designs={group.designs} build={build} catalog={catalog} where={where} row={ownRow} />}
-          </ul>
+          <OwnGroup designs={group.designs} build={build} catalog={catalog} where={where} row={ownRow} />
         </section>
       ))}
       {others.length > 0 && (
         <section key="other-designs" aria-labelledby="bt-ready-other-designs">
           <h4 id="bt-ready-other-designs">More designs for this edition</h4>
           <p className="bt-hint">
-            Designs the edition prints outside its own list: the book\u2019s worked example, a magazine page, the backs of its kit boxes and a kit booklet. A design the
+            Designs the edition prints outside its own list: the book’s worked example, a magazine page, the backs of its kit boxes and a kit booklet. A design the
             publisher printed in one of its own books, or a FASA-licensed magazine in a book of the FASA years, is OFFICIAL as printed; the others are not.
           </p>
-          <ul className="bt-list">
-            {othersByChassis.map((group) => (
-              <ChassisEntry key={group.key} group={group} build={build} catalog={catalog} where={(design) => `p. ${String(design.sheet)}`} row={otherRow} />
-            ))}
-          </ul>
+          <PagedList
+            noun={DESIGNS}
+            rowClassName="bt-ready__row"
+            items={othersByChassis.map((group) => ({
+              key: group.key,
+              text: textOf(group),
+              node: <ChassisEntry group={group} build={build} catalog={catalog} where={(design) => `p. ${String(design.sheet)}`} row={otherRow} />,
+            }))}
+          />
         </section>
       )}
       {reconstructions.length > 0 && (
@@ -249,7 +259,7 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
                 <span className="bt-row__text">
                   <strong>{design.name}</strong>, our reconstruction: not printed
                 </span>
-                <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
+                <button type="button" className="bt-button bt-button--secondary" onClick={() => { take(design.id); }}>
                   Add {design.name}
                 </button>
                 <details>
@@ -278,10 +288,10 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
 function OwnGroup<T>({ designs, build, catalog, where, row }: { designs: readonly ReadyMadeDesign[]; build: (designId: string, catalog: Catalog) => T; catalog: Catalog; where: (design: ReadyMadeDesign) => string; row: (design: ReadyMadeDesign) => ReactNode }) {
   const groups = useChassisGroups(designs, build, catalog);
   return (
-    <>
-      {groups.map((group) => (
-        <ChassisEntry key={group.key} group={group} build={build} catalog={catalog} where={where} row={row} />
-      ))}
-    </>
+    <PagedList
+      noun={DESIGNS}
+      rowClassName="bt-ready__row"
+      items={groups.map((group) => ({ key: group.key, text: textOf(group), node: <ChassisEntry group={group} build={build} catalog={catalog} where={where} row={row} /> }))}
+    />
   );
 }

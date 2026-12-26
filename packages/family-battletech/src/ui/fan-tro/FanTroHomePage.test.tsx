@@ -29,14 +29,15 @@ import { SOLARIS7_WRITINGS_DIGEST } from "../../data/solaris7-writings";
 import type { Solaris7Writing } from "../../data/solaris7-writings";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import manifest from "../../index";
-import { CREATORS_PAGE, FAN_UNITS_PAGE, GEAR_PAGE, creatorHref, gearHref, ruleHref, siteHref, unitHref } from "./archaeology";
+import { CREATORS_PAGE, FAN_UNITS_PAGE, GEAR_PAGE, RULES_PAGE, creatorHref, gearHref, ruleHref, siteHref, unitHref } from "./archaeology";
 import CreatorPage from "./CreatorPage";
 import FanTroHomePage from "./FanTroHomePage";
-import { CREATOR_ROWS, FICTION_ROWS, GEAR_COUNT, GEAR_ROWS, PILOT_SUIT, RULE_ROWS, SCENARIO_ROWS, SITE_ROWS, UNIT_ROWS, UNIT_TYPES, storyRows, unitRowTo, weaponRow } from "./fan-lists";
+import { AMMO_WEAPONS, CREATOR_ROWS, EQUIPMENT_ROWS, FICTION_ROWS, GEAR_COUNT, GEAR_ROWS, PILOT_SUIT, RULE_ROWS, SCENARIO_ROWS, SITE_ROWS, UNIT_ROWS, UNIT_TYPES, storyRows, unitRowTo, weaponRow } from "./fan-lists";
 import { FAN_UNITS, choiceWord, entryName } from "./fan-units";
 import FanUnitsPage from "./FanUnitsPage";
 import GearItemPage from "./GearItemPage";
 import GearPage from "./GearPage";
+import { GEAR_GROUPS } from "./gear-homes";
 import RulePage from "./RulePage";
 import SearchPage from "./SearchPage";
 import { SOLARIS7_AUTHORS, authorHref } from "./solaris7-authors";
@@ -69,7 +70,7 @@ describe("Fan TROs home", () => {
   it("has a tile for each kind of content, each to a page there is, with its count from the data", () => {
     show(FanTroHomePage);
     const tiles = within(screen.getByRole("list", { name: "Fan TROs" })).getAllByRole("link");
-    expect(tiles.map((tile) => tile.querySelector(".sr-launch__name")?.textContent)).toEqual(["Units", "Gear", "Scenarios", "Planets", "Fiction", "Fanzines", "Recovered sites", "By creator"]);
+    expect(tiles.map((tile) => tile.querySelector(".sr-launch__name")?.textContent)).toEqual(["Units", "Equipment", "Scenarios", "Planets", "Fiction", "Fanzines", "Recovered sites", "By creator"]);
     const routes = manifest.games.find((game) => game.id === "fan-tros")?.routes.map((route) => `/battletech/fan-tros/${route.path}`);
     for (const tile of tiles) expect(routes).toContain(tile.getAttribute("href"));
     expect(tiles[0]?.textContent).toContain(`${UNIT_ROWS.length.toLocaleString("en-US")} chassis`);
@@ -232,7 +233,7 @@ describe("a unit's page", () => {
       if (fluff === undefined) throw new Error(`${spec.name} has no fluff`);
       const row = UNIT_ROWS.find((one) => one.group.models.some((unit) => unit.id === pleiadesDesignId(spec)));
       const name = spec.family === "mech" && spec.omni === true && row !== undefined ? entryName(row.group) : spec.name;
-      expect(screen.getByRole("region", { name: `${name} fluff` }).querySelectorAll("p").length, spec.name).toBeGreaterThanOrEqual(fluff.text.length);
+      expect(screen.getByRole("region", { name: `${name} fluff`, hidden: true }).querySelectorAll("p").length, spec.name).toBeGreaterThanOrEqual(fluff.text.length);
       expect(screen.getByRole("link", { name: `${name}: Original post` }).getAttribute("href")).toBe(pleiadesPostUrl(fluff.post));
       expect(screen.getByRole("region", { name: "Figures" })).toBeTruthy();
       // No markdown is left on the page.
@@ -256,7 +257,7 @@ describe("a unit's page", () => {
         const { idea } = unit;
         if (idea === undefined) throw new Error(`${unit.id} has neither a class nor an idea`);
         expect(screen.queryByRole("link", { name: /: fluff and rules$/ })).toBeNull();
-        expect(screen.getByRole("heading", { name: "Whose idea it was, and how we used it" })).toBeTruthy();
+        expect(screen.getByRole("heading", { name: "Whose idea it was, and how we used it", hidden: true })).toBeTruthy();
         for (const text of [idea.designer, idea.why, idea.kept, idea.ours]) expect(document.body.textContent, unit.id).toContain(text);
         expect(screen.getByRole("link", { name: `The original ${idea.original} (archived)` }).getAttribute("href")).toBe(idea.url);
       }
@@ -297,17 +298,23 @@ describe("a unit's page", () => {
 
 describe("gear", () => {
   it("lists the catalog rows at once and the Solaris7 pages when they are here", async () => {
-    show(GearPage);
-    expect(screen.getAllByRole("status").some((one) => one.textContent.startsWith(`${String(GEAR_ROWS.length)} items.`))).toBe(true);
+    show(GearPage, `${GEAR_PAGE}?by=type`);
+    const buttons = (label: string) => within(screen.getByRole("group", { name: label })).getAllByRole("button");
+    const total = (label: string) => buttons(label).reduce((sum, one) => sum + Number(/([\d,]+)$/.exec(one.textContent)?.[1]?.replace(",", "") ?? 0), 0);
+    expect(total("Group")).toBe(EQUIPMENT_ROWS.length);
     await waitFor(() => {
-      expect(screen.getByText(new RegExp(`^${GEAR_COUNT.toLocaleString("en-US")} items\\.`))).toBeTruthy();
+      expect(total("Group")).toBe(GEAR_COUNT);
     });
+    expect(buttons("Group").map((one) => one.textContent.replace(/ [\d,]+$/, ""))).toEqual(GEAR_GROUPS.map((group) => group.name).filter((name) => name !== "Not sorted yet"));
   });
 
   it("opens every catalog row on a page of its own", async () => {
     for (const row of GEAR_ROWS) {
       await opened(GearItemPage, row.to ?? "");
-      expect(screen.getByRole("heading", { level: 1 }).textContent, row.id).toBe(row.name);
+      // Plain ammunition is on its weapon's page: an old link to it opens the weapon.
+      const weapon = GEAR_ROWS.find((one) => one.id === AMMO_WEAPONS.get(row.id));
+      expect(screen.getByRole("heading", { level: 1 }).textContent, row.id).toBe((weapon ?? row).name);
+      if (weapon !== undefined) expect(within(screen.getByRole("region", { name: "Ammunition" })).getByText(row.name)).toBeTruthy();
       expect(screen.getByRole("region", { name: "Where it came from" })).toBeTruthy();
       cleanup();
     }
@@ -330,7 +337,8 @@ describe("gear", () => {
 
 describe("rules, creators and the search", () => {
   it("opens every set of rules, and gives each of the team's classes its fluff, its rules and its units", () => {
-    for (const row of RULE_ROWS) {
+    // The experience table is a saved Solaris7 page, so it opens with those.
+    for (const row of RULE_ROWS.filter((one) => one.to?.startsWith(RULES_PAGE))) {
       show(RulePage, row.to);
       expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(row.name);
       expect(screen.getAllByRole("heading", { level: 2 }).length, row.id).toBeGreaterThan(0);
@@ -364,7 +372,7 @@ describe("rules, creators and the search", () => {
     show(CreatorPage, creatorHref("pleiades"));
     expect(screen.getByText(/CC BY-NC 4\.0/)).toBeTruthy();
     expect(screen.getByRole("link", { name: "Units" }).getAttribute("href")).toBe(`${FAN_UNITS_PAGE}?maker=Pleiades%20Mechworks`);
-    expect(screen.getByRole("link", { name: "Gear" }).getAttribute("href")).toBe(`${GEAR_PAGE}?maker=Pleiades%20Mechworks`);
+    expect(screen.getByRole("link", { name: "Equipment" }).getAttribute("href")).toBe(`${GEAR_PAGE}?maker=Pleiades%20Mechworks`);
     cleanup();
     show(CreatorPage, `${CREATORS_PAGE}/creator?id=nobody`);
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Not found");

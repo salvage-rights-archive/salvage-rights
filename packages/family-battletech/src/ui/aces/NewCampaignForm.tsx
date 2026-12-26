@@ -97,7 +97,7 @@ export default function NewCampaignForm({ storage, units }: { storage: CampaignS
 
   return (
     <form
-      className="bt-section"
+      className="bt-section aces-new"
       aria-labelledby={`${uid}-h`}
       onSubmit={(event) => {
         event.preventDefault();

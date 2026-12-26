@@ -23,7 +23,7 @@ export const AREAS: readonly (NavItem & { readonly id: AreaId })[] = [
 const AREA_OF: readonly (readonly [RegExp, AreaId])[] = [
   [/^workshop$|^classic\/(?!home$|shared-table$|map-board$)|^aerotech\/(?!home$)|^gothic\/(editor|sheet)$/, "workshop"],
   [/^rules$|^alpha-strike\/(aids|battlefield)$|^gothic\/aids$|^fan-tros\/rules(\/|$)/, "rules"],
-  [/^role-playing$|^mechwarrior-rpg\/|^campaign-play\//, "role-playing"],
+  [/^role-playing(\/|$)|^mechwarrior-rpg\/|^campaign-play\//, "role-playing"],
   [/^fan-tros\//, "fan-tros"],
 ];
 const inside = (pathname: string): string => (pathname.startsWith(`${BATTLETECH}/`) ? pathname.slice(BATTLETECH.length + 1) : "").replace(/\/$/, "");

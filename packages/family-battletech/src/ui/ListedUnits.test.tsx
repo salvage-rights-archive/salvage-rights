@@ -1,7 +1,7 @@
 // Infantry and battle armor on screen under BattleTech Master Rules, Revised Edition (FanPro 35000): the new-unit form, the two editors and the shelves, each reading the edition's fixed entries
 // (pp. 61-71) the way the construction screens read their rules. The current editions keep the screens they had.
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, RouterProvider, createMemoryRouter, useLocation } from "react-router";
@@ -26,6 +26,9 @@ import InfantryEditorPage from "./infantry/InfantryEditorPage";
 import { InfantrySaved } from "./infantry/HomePart";
 import { INFANTRY_EDITOR } from "./infantry/routes";
 import { openInfantryStorage } from "./infantry/storage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 const MR = "master-rules-revised";
 const TW = "total-warfare";

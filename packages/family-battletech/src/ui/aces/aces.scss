@@ -566,3 +566,20 @@
     }
   }
 }
+
+// A new campaign's boxes, two to a line where there is room.
+@media (min-width: 64rem) {
+  .aces-new {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 var(--sr-space-4);
+    align-items: start;
+
+    > h2,
+    > [role="alert"],
+    > ul,
+    > p {
+      grid-column: 1 / -1;
+    }
+  }
+}

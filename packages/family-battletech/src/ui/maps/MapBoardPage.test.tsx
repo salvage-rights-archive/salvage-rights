@@ -1,4 +1,5 @@
-import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { MemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { playBoard } from "../../maps/board-actions";
 import { emptyMap, setHex, type MapFile } from "../../maps/format";
@@ -10,6 +11,9 @@ import { scenarioMapOf } from "../../scenarios/loader";
 import { startBoardRoom } from "../../table/board-room";
 import type { ClassicBoard, ClassicState } from "../../table/games/classic";
 import MapBoardPage from "./MapBoardPage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 /** The library, the map files and the device store the page reads, held out here so a test can fill them. */
 const held = vi.hoisted(() => ({
@@ -256,7 +260,7 @@ afterEach(cleanup);
 
 /** Renders the page and waits for the saved units to be read. */
 async function open(): Promise<HTMLElement> {
-  const { container } = render(<MapBoardPage />);
+  const { container } = render(<MapBoardPage />, { wrapper: MemoryRouter });
   await screen.findByRole("option", { name: "Marauder MAD-3R (75 tons, heavy 'Mech)" });
   // The board itself is drawn after this map's saved units are read; a click before then finds no unit.
   await waitFor(() => expect(container.querySelector('[data-board-ready="yes"]')).not.toBeNull());

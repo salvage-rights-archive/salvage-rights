@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { imageAlt } from "@salvage-rights/shared";
 import { ACES_QUARTERMASTER } from "../../artwork/games";
-import GamePicture from "../GamePicture";
 import { isSample } from "../../rules/aces-card";
 import { STORAGE_READ_FAILED } from "../storage";
 import GamesInProgress from "./GamesInProgress";
@@ -33,7 +32,6 @@ export default function AcesHomePage() {
   return (
     <div className="sr-page">
       <h1>Aces</h1>
-      <GamePicture game="aces" />
       <div role="alert" className="bt-problem">
         {problem}
       </div>

@@ -1,5 +1,5 @@
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router";
@@ -13,6 +13,9 @@ import { DEFAULT_EDITION } from "../../data/editions";
 import AsAidsPage from "./AsAidsPage";
 import AsConvert from "./AsConvert";
 import { resetPlayFilter } from "./playSettings";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();
@@ -29,8 +32,8 @@ describe("To-hit calculator", () => {
       </MemoryRouter>,
     );
     // Skill 4, attacker moved (+0), 8 inches is Medium (+2), target TMM 2: 4 + 0 + 2 + 2 = 8, which 2D6 meets 15 times in 36.
-    expect(screen.getByRole("status", { name: "" }).textContent).toContain("Target Number 8");
-    expect(screen.getByRole("status", { name: "" }).textContent).toContain("42%");
+    expect((document.querySelector(".as-aids__result")?.textContent ?? "")).toContain("Target Number 8");
+    expect((document.querySelector(".as-aids__result")?.textContent ?? "")).toContain("42%");
     await user.type(screen.getByLabelText("Damage at medium range (from the card)"), "3");
     expect(screen.getByText(/Expected damage 1\.25/)).toBeTruthy();
     await user.selectOptions(screen.getByLabelText("Attacker movement"), "sprint");

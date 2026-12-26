@@ -1,7 +1,7 @@
 // The Second Edition through the same pages: the book page offers characters, an archetype is taken on its step, the priorities and
 // budgets show, the record sheet prints, and a saved character fills the converter and goes onto a 'Mech as its pilot.
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
@@ -15,6 +15,9 @@ import CharacterBuilderPage from "./CharacterBuilderPage";
 import CharacterSheetPage from "./CharacterSheetPage";
 import RpgBookPage from "./RpgBookPage";
 import { openCharacterStorage } from "./storage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();

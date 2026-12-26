@@ -1,10 +1,13 @@
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { ABOM_CLASSES, HOBBLE_LOCATIONS, MOB_LOCATIONS, PLANETARY_CONDITIONS, RANDOM_CREATURE } from "../../data/gothic";
 import { loadCatalog } from "../../rules/catalog";
 import AidsPage from "./AidsPage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 afterEach(cleanup);
 

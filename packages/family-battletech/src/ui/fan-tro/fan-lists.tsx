@@ -26,21 +26,25 @@ import { LIVE_MECH_SITES } from "../../data/live-mechs";
 import { PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import { SOLARIS7_META } from "../../data/solaris7-bays";
-import { SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
+import { SOLARIS7_WEAPONS_DIGEST, SOLARIS7_WEAPON_LOST, SOLARIS7_WEAPON_PAGES } from "../../data/solaris7-weapon-figures";
 import { SOLARIS7_WRITINGS_DIGEST } from "../../data/solaris7-writings";
 import type { Solaris7Writing } from "../../data/solaris7-writings";
 import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
 import { SOLARIS7_HOME, creatorHref, fanzineHref, gearHref, leadMeta, leadState, leadWorkCount, ruleHref, scenarioHref, rowWiring, siteHref, siteState, unitHref } from "./archaeology";
 import { equipmentLine } from "./ArchaeologyEntries";
+import type { BrowseRow } from "./BrowsePage";
 import type { ChassisGroup } from "./chassis-groups";
 import { matchesUnit } from "./ChassisList";
 import { kindOfChassis } from "./unit-homes";
 import type { UnitKind } from "./unit-homes";
 import { designerOf, FAN_UNITS, entryName, groupFanUnits } from "./fan-units";
 import type { FanUnit } from "./fan-units";
+import { HOUSE_RULES } from "./house-rules";
 import { GEAR_KINDS, PLEIADES_ROWS, amount, slotsText } from "./PleiadesParts";
-import { SOLARIS7_AUTHORS, authorHref, authorMeta, authorState, solaris7State } from "./solaris7-authors";
+import { kindOfGear, weaponsOfAmmo } from "./gear-homes";
+import type { GearKind } from "./gear-homes";
+import { SOLARIS7_AUTHORS, authorHref, authorOfArmory, authorMeta, authorState, solaris7State } from "./solaris7-authors";
 import { WEAPON_GROUPS } from "./Solaris7Weapons";
 import { translated } from "./translate";
 import type { Solaris7WeaponPage } from "./Solaris7Weapons";
@@ -56,13 +60,10 @@ const count = (n: number, one: string, many: string): string => `${n.toLocaleStr
 /** The types in the order the filter gives them. A test holds every unit to one of them. */
 export const UNIT_TYPES: readonly string[] = ["'Mech", "Vehicle", "Support vehicle", "Infantry", "Battle armor", "ProtoMech", "Transforming unit", "Aerospace fighter", "Conventional fighter", "Small craft", "DropShip", "JumpShip", "WarShip", "Space station"];
 
-export interface UnitRow extends ListRow {
+export interface UnitRow extends BrowseRow {
   readonly group: ChassisGroup<FanUnit>;
   /** Its kind on the Fan units page (unit-homes.ts). */
   readonly kind: UnitKind;
-  readonly makers: readonly string[];
-  /** Whoever its pages name as a designer. */
-  readonly designers: readonly string[];
 }
 
 /** Our own versions of a fan's design are found by the original's name and its designer too. */
@@ -74,6 +75,7 @@ export const UNIT_ROWS: readonly UnitRow[] = groupFanUnits(FAN_UNITS)
     const makers = [...new Set(group.models.map((unit) => unit.maker))];
     const designers = [...new Set(group.models.flatMap((unit) => unit.by ?? []))];
     const models = group.models.filter((unit) => unit.base !== true).length;
+    const by = [...(models > 1 ? [`${String(models)} models`] : []), designers.length === 1 ? `${makers.join(", ")}: ${designers[0] ?? ""}` : makers.join(", ")].join(" · ");
     return {
       id: group.key,
       group,
@@ -81,7 +83,9 @@ export const UNIT_ROWS: readonly UnitRow[] = groupFanUnits(FAN_UNITS)
       makers,
       designers,
       name: entryName(group),
-      meta: [`${group.type}, ${group.mass}`, ...(models > 1 ? [`${String(models)} models`] : []), designers.length === 1 ? `${makers.join(", ")}: ${designers[0] ?? ""}` : makers.join(", ")].join(" · "),
+      figure: group.mass,
+      by,
+      meta: `${group.type}, ${group.mass} · ${by}`,
       mark: <StateMark state={familyState(group.models.map((unit) => wiringState(unit.wiring)))} />,
       search: group.models.map((unit) => `${unit.name} ${unit.model} ${designerOf(unit) ?? ""} ${IDEAS.get(unit.id) ?? ""}`).join(" "),
       values: { type: [group.type], maker: makers },
@@ -129,8 +133,18 @@ export const GEAR: readonly Gear[] = [
 ];
 /** Told apart where both tech bases have an item of one name. */
 const techOf = (row: EquipmentRow): string => (GEAR.some((one) => one.row !== row && one.row.name === row.name && one.row.techBase !== row.techBase) ? `, ${row.techBase === "clan" ? "Clan" : "Inner Sphere"}` : "");
-export const GEAR_ROWS: readonly ListRow[] = [
+/** Players' files and lists that name nobody. */
+const NO_CREATOR: readonly string[] = [HEAVY_METAL_MAKER, SSW_LIST_MAKER, VIDEO_GAMES];
+export interface GearRow extends BrowseRow {
+  readonly kind: GearKind;
+}
+export const GEAR_ROWS: readonly GearRow[] = [
   ...GEAR.map(({ row, maker, site }) => ({
+    kind: kindOfGear(row.id),
+    makers: [maker],
+    designers: NO_CREATOR.includes(maker) ? [] : [maker],
+    figure: `${amount(row.tons)}, ${slotsText(row.slots)}`,
+    by: `${maker}${techOf(row)}`,
     id: row.id,
     name: row.name,
     meta: `${site === undefined ? `${GEAR_KINDS[row.kind]}, ${amount(row.tons)}, ${slotsText(row.slots)}` : equipmentLine(row)}${techOf(row)} · ${maker}`,
@@ -138,17 +152,36 @@ export const GEAR_ROWS: readonly ListRow[] = [
     mark: <WiringMark wiring={site === undefined || siteRules(site) !== undefined ? itemWiring(row.id, row.units) : rowWiring(row.id)} />,
     values: { maker: [maker], state: [row.rulesLevel === "unlimited" ? "Built at Unlimited" : BUILT] },
   })),
-  { id: PILOT_SUIT, name: "Pilot Suit Interface", meta: `Cockpit · ${PLEIADES}`, to: gearHref(PILOT_SUIT), search: PLEIADES_PILOT_SUIT, values: { maker: [PLEIADES], state: [BUILT] } },
+  { kind: kindOfGear(PILOT_SUIT), makers: [PLEIADES], designers: [PLEIADES], figure: "Cockpit", by: PLEIADES, id: PILOT_SUIT, name: "Pilot Suit Interface", meta: `Cockpit · ${PLEIADES}`, to: gearHref(PILOT_SUIT), search: PLEIADES_PILOT_SUIT, values: { maker: [PLEIADES], state: [BUILT] } },
 ];
-/** How many the list holds when the weapon pages are here too. */
-export const GEAR_COUNT = GEAR_ROWS.length + SOLARIS7_WEAPON_PAGES;
+/** The weapon each plain ammunition is for. It has no row of its own on the Fan equipment page: its weapon's page has it. */
+export const AMMO_WEAPONS = weaponsOfAmmo(GEAR);
+const AMMO_NAMES = new Map<string, string[]>();
+for (const { row } of GEAR) {
+  const weapon = AMMO_WEAPONS.get(row.id);
+  if (weapon !== undefined) AMMO_NAMES.set(weapon, [...(AMMO_NAMES.get(weapon) ?? []), row.name]);
+}
+/** What the Fan equipment page lists of the catalog. A weapon is found by its ammunition's name too. */
+export const EQUIPMENT_ROWS: readonly GearRow[] = GEAR_ROWS.filter((row) => !AMMO_WEAPONS.has(row.id)).map((row) => ({ ...row, search: [row.search ?? "", ...(AMMO_NAMES.get(row.id) ?? [])].join(" ") }));
+/** Solaris7's experience table: a campaign rule posted among the weapons. */
+const EXPERIENCE_TABLE = 2094;
+/** The saved weapon pages with a thing on them. The rest keep only their reviews (they are on the Solaris7 page), and one is a rule. */
+export const isEquipmentPage = (page: Solaris7WeaponPage): boolean => page.status.kind !== "lost" && page.id !== EXPERIENCE_TABLE;
+/** How many the page holds when the weapon pages are here too. */
+export const GEAR_COUNT = EQUIPMENT_ROWS.length + SOLARIS7_WEAPON_PAGES - SOLARIS7_WEAPON_LOST - 1;
 export const GEAR_STATES: readonly string[] = WEAPON_GROUPS.map((group) => group.title);
 const WEAPON_ID = "solaris7-page-";
 export const weaponIdOf = (id: string | null): number | undefined => (id?.startsWith(WEAPON_ID) === true ? Number(id.slice(WEAPON_ID.length)) : undefined);
-export const weaponRow = (page: Solaris7WeaponPage): ListRow => {
+export const weaponRow = (page: Solaris7WeaponPage): GearRow => {
   const id = `${WEAPON_ID}${String(page.id)}`;
   const state = WEAPON_GROUPS.find((group) => group.pick(page))?.title ?? "";
+  const designers = [...new Set(page.armories.flatMap((armory) => authorOfArmory(armory.id.replace(/^armory\//, ""))?.name ?? []))];
   return {
+    kind: kindOfGear(id),
+    makers: [SOLARIS7],
+    designers,
+    figure: page.printed?.["weight"] ?? "",
+    by: [SOLARIS7, ...designers].join(": "),
     id,
     name: page.name ?? `Page ${String(page.id)}`,
     meta: [page.unit ?? "Weapon", state, SOLARIS7].join(" · "),
@@ -161,16 +194,9 @@ export const useWeaponPages = (wanted = true) => useDigest<readonly Solaris7Weap
 
 // Rules: the team's write-ups of players' ideas and of other sites' table rules, and the rules of the team's own unit classes.
 
-export const HOUSE_RULES: readonly { readonly id: "hexapod" | "extendable-turret" | "solaris7-mechs" | "solaris7-vehicles" | "armoury-rpg" | "stables-rpg"; readonly name: string; readonly line: string }[] = [
-  { id: "hexapod", name: "The hexapod", line: "Six-legged 'Mechs, from an idea by Thunder of Solaris7." },
-  { id: "extendable-turret", name: "The extendable turret", line: "A turret that rises above its 'Mech, from an idea by Thunder of Solaris7." },
-  { id: "solaris7-mechs", name: "Rules for the players' 'Mechs", line: "What some 'Mechs of the old Solaris7 armories need." },
-  { id: "solaris7-vehicles", name: "Rules for the players' vehicles", line: "What some vehicles of the old Solaris7 armories need." },
-  { id: "armoury-rpg", name: "The Armoury RPG", line: "A campaign of 'Mech factories: design for contracts and the market, hire engineers. By Ghast of Solaris7." },
-  { id: "stables-rpg", name: "The Solaris VII Stables RPG", line: "A campaign of arena stables and their pilots, by Dark Vampire of Solaris7." },
-];
 export const RULE_ROWS: readonly ListRow[] = [
   ...HOUSE_RULES.map(({ id, name, line }) => ({ id, name, meta: line, to: ruleHref(id), values: { maker: [SOLARIS7] } })),
+  { id: `solaris7-page-${String(EXPERIENCE_TABLE)}`, name: "MechWarrior experience table", meta: "Experience from battles, and what it buys. By a player of Solaris7.", to: gearHref(`solaris7-page-${String(EXPERIENCE_TABLE)}`), values: { maker: [SOLARIS7] } },
   ...SITE_RULES.map((site) => ({ id: rulePageOf(site), name: site.name, meta: site.line, to: ruleHref(rulePageOf(site)), search: site.rules.map((one) => one.title).join(" "), values: { maker: [site.maker] } })),
   ...SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => ({ id: type.id, name: type.name, meta: `Unit class: ${type.short} · ${TEAM}`, to: ruleHref(type.id), search: type.summary, values: { maker: [TEAM] } })),
 ];

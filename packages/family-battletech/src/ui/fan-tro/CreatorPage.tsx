@@ -18,7 +18,7 @@ const CREATORS = {
     rights: PLEIADES_RIGHTS,
     links: [
       { name: "Units", to: listOf(FAN_UNITS_PAGE, PLEIADES) },
-      { name: "Gear", to: listOf(GEAR_PAGE, PLEIADES) },
+      { name: "Equipment", to: listOf(GEAR_PAGE, PLEIADES) },
     ],
   },
   team: {

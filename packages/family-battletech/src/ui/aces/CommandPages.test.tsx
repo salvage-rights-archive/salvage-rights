@@ -1,5 +1,5 @@
 import "fake-indexeddb/auto";
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, configure, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
@@ -11,6 +11,9 @@ import SpecialOrderPage from "./OrderEditor";
 import { ACES_CARDS, ACES_COMMAND, ACES_ORDER, ACES_SUPPORT } from "./routes";
 import { openAcesStorage } from "./storage";
 import SupportCardPage from "./SupportEditor";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 // Every card here is invented for the tests; no printed card.
 

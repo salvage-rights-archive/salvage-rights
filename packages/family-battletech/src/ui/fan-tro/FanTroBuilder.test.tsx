@@ -1,7 +1,7 @@
 // The base unit types of the team's transformable samples must be choosable and startable in the Classic builder under
 // every edition whose books print them. See docs/fan-tro-transformables.md section 6.
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter } from "react-router";
@@ -17,6 +17,9 @@ import HomePage from "../HomePage";
 import { openAeroStorage } from "../aero/storage";
 import { openFamilyStorage } from "../storage";
 import { openVehicleStorage } from "../vehicle/storage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 const CURRENT = ["total-warfare", "bcr-tm"];
 

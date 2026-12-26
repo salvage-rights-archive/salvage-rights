@@ -78,7 +78,7 @@ const fanTroRoutes: FamilyRoute[] = [
   { path: "units", label: "BattleTech: Fan units", section: "archive", load: () => import("./ui/fan-tro/FanUnitsPage") },
   { path: "units/unit", label: "Fan TROs: one unit", section: "archive", load: () => import("./ui/fan-tro/UnitPage") },
   { path: "units/mordel", label: "Fan TROs: search mordel.net", section: "archive", load: () => import("./ui/fan-tro/MordelPage") },
-  { path: "gear", label: "BattleTech: Fan gear", section: "archive", load: () => import("./ui/fan-tro/GearPage") },
+  { path: "gear", label: "BattleTech: Fan equipment", section: "archive", load: () => import("./ui/fan-tro/GearPage") },
   { path: "gear/item", label: "Fan TROs: one item", section: "archive", load: () => import("./ui/fan-tro/GearItemPage") },
   { path: "rules", label: "BattleTech: Fan rules", section: "archive", load: () => import("./ui/fan-tro/RulesPage") },
   { path: "rules/rule", label: "Fan TROs: one rule", section: "archive", load: () => import("./ui/fan-tro/RulePage") },
@@ -156,6 +156,8 @@ const areaRoutes: FamilyRoute[] = [
   { path: "home", label: "BattleTech", section: "play", load: () => import("./ui/frame/FrontPage") },
   { path: "workshop", label: "BattleTech: Workshop", section: "workshop", load: () => import("./ui/frame/WorkshopPage") },
   { path: "role-playing", label: "BattleTech: Role-playing and campaigns", section: "workshop", load: () => import("./ui/frame/RolePlayingPage") },
+  { path: "role-playing/gear", label: "BattleTech: Personnel gear", section: "archive", load: () => import("./ui/fan-tro/PersonnelGearPage") },
+  { path: "role-playing/gear/item", label: "Personnel gear: one item", section: "archive", load: () => import("./ui/fan-tro/PersonnelItemPage") },
   { path: "rules", label: "BattleTech: Rules", section: "archive", load: () => import("./ui/frame/RulesAreaPage") },
 ];
 

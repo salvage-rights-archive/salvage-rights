@@ -5,6 +5,7 @@ import { playLevel } from "../../rules/as-force";
 import { findSpecial, glossOf, playGlossOf, playNameOf, specialAnchor, specialCite, specialsFor } from "../../rules/as-specials";
 import { formatSpecial } from "../../rules/as-unit";
 import type { AsSpecial } from "../../rules/as-unit";
+import { PagedList } from "../frame/PagedList";
 import { usePlaySettings } from "./playSettings";
 import { setSpecialSettings, useSpecialSettings } from "./specialSettings";
 
@@ -110,37 +111,47 @@ export function SpecialsAid() {
       </div>
       <GlossSwitch id="as-spec-gloss" />
       <p className="bt-hint">{`${String(rows.length)} abilities listed. Abilities outside the rules level are left out.`}</p>
-      <ul className="bt-list as-specials-aid">
-        {rows.map((row) => {
+      <PagedList
+        className="bt-list as-specials-aid"
+        noun={["ability", "abilities"]}
+        size={16}
+        open={linked ? linked.code : undefined}
+        items={rows.map((row) => {
           const note = glosses ? glossOf(row) : undefined;
-          return (
-            <li key={row.code} id={specialAnchor(row)} tabIndex={-1} className="as-spec">
-              <strong>{row.code}</strong>
-              {` ${row.name}, ${specialCite(row)}`}
-              {row.also ? `; also p. ${row.also.join(", ")}` : ""}
-              {row.types ? `. Limited to ${row.types.join(", ")}` : ""}
-              {note && <span className="as-spec__note">{note}</span>}
-            </li>
-          );
+          return {
+            key: row.code,
+            text: `${row.code} ${row.name}`,
+            node: (
+              <span id={specialAnchor(row)} tabIndex={-1} className="as-spec">
+                <strong>{row.code}</strong>
+                {` ${row.name}, ${specialCite(row)}`}
+                {row.also ? `; also p. ${row.also.join(", ")}` : ""}
+                {row.types ? `. Limited to ${row.types.join(", ")}` : ""}
+                {note && <span className="as-spec__note">{note}</span>}
+              </span>
+            ),
+          };
         })}
-      </ul>
-      <h3>Our own play codes</h3>
-      <p className="bt-hint">
-        Codes we keep for cards the book does not spell out. They are not printed abilities from the book; each is our own identifier or
-        house rule (CF and IMMOBILE for emplacements, CONV for the unofficial transformable cards).
-      </p>
-      <ul className="bt-list as-specials-aid">
-        {AS_PLAY_SPECIAL_CODES.map((code) => {
-          const note = glosses ? playGlossOf(code) : undefined;
-          return (
-            <li key={code} className="as-spec">
-              <strong>{code}</strong>
-              {playNameOf(code) ? ` ${playNameOf(code) ?? ""}` : ""}
-              {note && <span className="as-spec__note">{note}</span>}
-            </li>
-          );
-        })}
-      </ul>
+      />
+      <details>
+        <summary>Our own play codes</summary>
+        <p className="bt-hint">
+          Codes we keep for cards the book does not spell out. They are not printed abilities from the book; each is our own identifier or
+          house rule (CF and IMMOBILE for emplacements, CONV for the unofficial transformable cards).
+        </p>
+        <ul className="bt-list as-specials-aid">
+          {AS_PLAY_SPECIAL_CODES.map((code) => {
+            const note = glosses ? playGlossOf(code) : undefined;
+            return (
+              <li key={code} className="as-spec">
+                <strong>{code}</strong>
+                {playNameOf(code) ? ` ${playNameOf(code) ?? ""}` : ""}
+                {note && <span className="as-spec__note">{note}</span>}
+              </li>
+            );
+          })}
+        </ul>
+      </details>
     </section>
   );
 }

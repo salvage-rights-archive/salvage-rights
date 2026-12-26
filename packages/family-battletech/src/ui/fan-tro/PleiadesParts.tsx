@@ -12,6 +12,7 @@ import type { FanTroField } from "../../data/fan-tro";
 import { itemWiring } from "../../data/fan-tro-wiring";
 import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
+import { PagePart, PageTabs } from "../frame/PageTabs";
 import { Fields } from "./ArchaeologyEntries";
 import type { PleiadesAnySpec as AnySpec } from "./fan-units";
 import { wiringWords } from "./WiringMark";
@@ -180,31 +181,38 @@ export function PleiadesSource({ name, book }: { name: string; book: string }) {
 export function PleiadesDesign({ spec, first, base, whole, posts }: { spec: AnySpec; first: AnySpec; base: boolean; whole: string | undefined; posts: PleiadesDigest }) {
   const fluff = posts.posts[spec.book];
   const name = whole ?? spec.name;
-  return (
+  const figures = (
     <>
-      {fluff !== undefined && <PostFluff name={name} fluff={fluff} />}
       {!base && (
         <section aria-label="Figures">
-          <h2>Figures</h2>
           <Fields fields={spec.family === "mech" ? mechFields(spec) : spec.family === "vehicle" ? vehicleFields(spec) : spec.family === "aero" ? aeroFields(spec) : suitFields(spec)} />
         </section>
       )}
       <Notes spec={whole === undefined || spec.family !== "mech" || first.family !== "mech" ? spec : { ...first, slips: spec.slips ?? [] }} />
     </>
   );
+  // A bare chassis has no figures: its story stands alone.
+  if (fluff === undefined || fluff.text.length === 0) return figures;
+  const story = <PostFluff name={name} fluff={fluff} />;
+  if (base) return <>{story}{figures}</>;
+  return (
+    <PageTabs label="About this unit">
+      <PagePart id="figures" name="Figures">
+        {figures}
+      </PagePart>
+      <PagePart id="story" name="Story">
+        {story}
+      </PagePart>
+    </PageTabs>
+  );
 }
 
-/** One item: what its post says of it, and its figures. */
-export function PleiadesItem({ row, posts }: { row: EquipmentRow; posts: PleiadesDigest }) {
+/** One item: what its post says of it, and its figures. `children` go under the figures. */
+export function PleiadesItem({ row, posts, children }: { row: EquipmentRow; posts: PleiadesDigest; children?: ReactNode }) {
   const story = posts.items[row.id];
   const fluff = posts.posts[row.cite.book];
-  return (
+  const figures = (
     <>
-      {story !== undefined && (
-        <div className="ft-fluff">
-          <Paragraphs text={story} />
-        </div>
-      )}
       <Fields
         fields={[
           { label: "Kind", value: GEAR_KINDS[row.kind] },
@@ -216,7 +224,23 @@ export function PleiadesItem({ row, posts }: { row: EquipmentRow; posts: Pleiade
         ]}
       />
       {row.printedNote !== undefined && <p>{row.printedNote}</p>}
-      {fluff !== undefined && <PostFluff name={row.name} fluff={fluff} />}
+      {children}
     </>
+  );
+  if (story === undefined && (fluff === undefined || fluff.text.length === 0)) return figures;
+  return (
+    <PageTabs label="About this item">
+      <PagePart id="figures" name="Figures">
+        {figures}
+      </PagePart>
+      <PagePart id="story" name="Story">
+        {story !== undefined && (
+          <div className="ft-fluff">
+            <Paragraphs text={story} />
+          </div>
+        )}
+        {fluff !== undefined && <PostFluff name={row.name} fluff={fluff} />}
+      </PagePart>
+    </PageTabs>
   );
 }

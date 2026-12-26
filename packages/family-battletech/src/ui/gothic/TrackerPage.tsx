@@ -32,7 +32,6 @@ import {
 import type { AbominationUnit, GothicForce, TrackerState, UnitStats } from "../../rules/abomination";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
-import GamePicture from "../GamePicture";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import Silhouette from "./Silhouette";
 import { copyKey, openGothicStorage } from "./storage";
@@ -503,7 +502,6 @@ export default function TrackerPage() {
   return (
     <div className="sr-page">
       <h1>Abomination tracker</h1>
-      <GamePicture game="gothic" />
       <p>
         <Link className="bt-back" to={`${GOTHIC_BASE}/home`}>
           <span aria-hidden="true">&larr; </span>BattleTech: Gothic

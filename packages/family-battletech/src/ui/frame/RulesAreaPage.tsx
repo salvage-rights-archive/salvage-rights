@@ -1,6 +1,7 @@
 // The Rules: the play aids of the games, the rules of the team's own unit classes, and every other fan rule.
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { RULES_PAGE, ruleHref } from "../fan-tro/archaeology";
+import { HOUSE_RULES } from "../fan-tro/house-rules";
 import { HubPage } from "./HubPage";
 import type { HubSection } from "./HubPage";
 
@@ -19,7 +20,16 @@ const SECTIONS: readonly HubSection[] = [
     line: "Fan-made classes of unit, each with the rules to build and play it.",
     links: SALVAGE_RIGHTS_PUBLISHER.classes.map(({ id, name }) => ({ name, to: ruleHref(id) })),
   },
-  { name: "Fan rules", line: "House rules and write-ups from fan sites.", links: [{ name: "All fan rules", to: RULES_PAGE }] },
+  {
+    name: "House rules",
+    line: "Rules from players of the old Solaris7 site.",
+    links: HOUSE_RULES.map(({ id, name }) => ({ name, to: ruleHref(id) })),
+  },
+  {
+    name: "Rules of fan sites",
+    line: "Table rules in our words, each with a link to its site.",
+    links: [{ name: "All fan rules", to: RULES_PAGE }],
+  },
 ];
 
 export default function RulesAreaPage() {

@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { createElement } from "react";
 import { MemoryRouter } from "react-router";
 import { loadDigest } from "@salvage-rights/shared";
@@ -16,6 +16,9 @@ import Solaris7BayPage from "./Solaris7BayPage";
 import Solaris7Page from "./Solaris7Page";
 import { SOLARIS7_AUTHORS, authorByName, authorHref } from "./solaris7-authors";
 import { FAN_UNITS } from "./fan-units";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 afterEach(cleanup);
 
@@ -123,7 +126,7 @@ describe("The Archaeology-TRO", () => {
   it("gives Solaris7 one tile for every author, bay or armory or both, and no works on that page", () => {
     show(Solaris7Page);
     const tiles = within(screen.getByRole("list", { name: `Authors (${String(SOLARIS7_AUTHORS.length)})` })).getAllByRole("link");
-    expect(tiles.map((link) => link.getAttribute("href"))).toEqual(SOLARIS7_AUTHORS.slice(0, 60).map((author) => authorHref(author.name)));
+    expect(tiles.map((link) => link.getAttribute("href"))).toEqual(SOLARIS7_AUTHORS.slice(0, 12).map((author) => authorHref(author.name)));
     // Every author bay has its author, at the bay's old address.
     for (const bay of SOLARIS7_AUTHOR_BAYS) expect(authorByName(bay.author)?.bay, bay.author).toBe(bay);
     expect(SOLARIS7_AUTHOR_BAYS.map((bay) => authorHref(bay.author))).toEqual(SOLARIS7_AUTHOR_BAYS.map((bay) => bayHref(bay.author)));

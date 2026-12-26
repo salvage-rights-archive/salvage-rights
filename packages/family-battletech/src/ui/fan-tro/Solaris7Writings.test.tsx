@@ -1,8 +1,11 @@
-import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { cleanup, configure, fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { SOLARIS7_WRITINGS_TO_READ, SOLARIS7_WRITING_COUNT } from "../../data/solaris7-writings";
 import Solaris7Page from "./Solaris7Page";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 afterEach(cleanup);
 

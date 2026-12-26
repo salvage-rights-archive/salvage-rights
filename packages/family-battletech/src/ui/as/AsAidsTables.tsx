@@ -117,29 +117,35 @@ export function CriticalsAid() {
           ))}
         </tbody>
       </table>
-      <h3>When to roll</h3>
-      <ul className="as-aids__steps">
-        {AS_CRIT_TRIGGERS.map((t) => (
-          <li key={t}>{t}</li>
-        ))}
-      </ul>
-      <h3>What each result does</h3>
-      <ul className="bt-list as-aids__rows">
-        {kinds.map(([kind, e]) => (
-          <li key={kind}>
-            <strong>{e.label}</strong>
-            {`: ${e.effect}`}
-            <span className="as-specials__page">{` ${e.cite}`}</span>
-          </li>
-        ))}
-      </ul>
-      <h3>Vehicle motive damage</h3>
-      <p className="bt-hint">{`Roll 2D6 each time a vehicle is damaged, adding: ${Object.entries(AS_MOTIVE_MODIFIER).filter(([, m]) => m > 0).map(([code, m]) => `${code} +${String(m)}`).join(", ")} (others +0). ${AS_MOTIVE_CITE}.`}</p>
-      <ul className="as-aids__steps">
-        {AS_MOTIVE_RESULTS.map((r) => (
-          <li key={r.rolls}>{`${r.rolls}: ${r.effect}`}</li>
-        ))}
-      </ul>
+      <details>
+        <summary>When to roll</summary>
+        <ul className="as-aids__steps">
+          {AS_CRIT_TRIGGERS.map((t) => (
+            <li key={t}>{t}</li>
+          ))}
+        </ul>
+      </details>
+      <details>
+        <summary>What each result does</summary>
+        <ul className="bt-list as-aids__rows">
+          {kinds.map(([kind, e]) => (
+            <li key={kind}>
+              <strong>{e.label}</strong>
+              {`: ${e.effect}`}
+              <span className="as-specials__page">{` ${e.cite}`}</span>
+            </li>
+          ))}
+        </ul>
+      </details>
+      <details>
+        <summary>Vehicle motive damage</summary>
+        <p className="bt-hint">{`Roll 2D6 each time a vehicle is damaged, adding: ${Object.entries(AS_MOTIVE_MODIFIER).filter(([, m]) => m > 0).map(([code, m]) => `${code} +${String(m)}`).join(", ")} (others +0). ${AS_MOTIVE_CITE}.`}</p>
+        <ul className="as-aids__steps">
+          {AS_MOTIVE_RESULTS.map((r) => (
+            <li key={r.rolls}>{`${r.rolls}: ${r.effect}`}</li>
+          ))}
+        </ul>
+      </details>
     </section>
   );
 }

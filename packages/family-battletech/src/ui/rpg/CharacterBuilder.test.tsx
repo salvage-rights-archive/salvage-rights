@@ -1,7 +1,7 @@
 // The character builder's pages, driven the way a player drives them: one test for each kind of step, then advancement, the saved list
 // and its files, the record sheet, and a saved character used as a pilot. Figures are the book's (rpg/mw1/module.test.ts holds them).
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
@@ -14,6 +14,9 @@ import CharacterBuilderPage from "./CharacterBuilderPage";
 import CharacterSheetPage from "./CharacterSheetPage";
 import RpgBookPage from "./RpgBookPage";
 import { openCharacterStorage, toCharacterFile } from "./storage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();

@@ -40,6 +40,7 @@ import { openBoardStorage, openMapStorage } from "./boardStorage";
 import { SCENARIOS, scenarioById } from "../../scenarios/library";
 import { availabilityIn } from "../../scenarios/editions";
 import { catalogFigures, loadScenario, scenarioMapOf, type HeldUnit, type LoadedScenario } from "../../scenarios/loader";
+import { PagePart, PageTabs } from "../frame/PageTabs";
 import ScenarioCard from "./ScenarioCard";
 import BoardSetup from "./BoardSetup";
 import OptionalOrders, { optionWords, type Aim } from "./OptionalOrders";
@@ -968,648 +969,661 @@ export default function MapBoardPage() {
         weapon reaches, or load a map file of your own. A turn belongs to one side, and the initiative decides who acts.
       </p>
 
-      <section className="bt-section" aria-labelledby="scenario-choose">
-        <h2 id="scenario-choose">Scenarios</h2>
-        <p className="bt-hint">
-          A scenario sets up a map and forces from a printed page. Pick one to read its card, then set it up: its map is added
-          below, its units that start on the board are placed, and the rest wait in the unit list for you to place.
-        </p>
-        <p>
-          <label htmlFor="scenario-name">Scenario</label>{" "}
-          <select
-            id="scenario-name"
-            value={pickedScenario}
-            onChange={(event) => {
-              setPickedScenario(event.target.value);
-              setScenarioNote(null);
-            }}
-          >
-            <option value="">None chosen</option>
-            {SCENARIOS.filter((one) => edition === null || availabilityIn(one, edition) !== "not-offered" || one.id === pickedScenario).map((one) => (
-              <option key={one.id} value={one.id}>
-                {`${one.name} (${one.source.book}, ${String(one.source.year)})`}
-              </option>
-            ))}
-          </select>{" "}
-          <button
-            type="button"
-            className="bt-button bt-button--secondary"
-            disabled={pickedScenario === "" || atTable}
-            onClick={() => {
-              setUpScenario(pickedScenario);
-            }}
-          >
-            Set up this scenario
-          </button>
-        </p>
-        {atTable && <p className="bt-hint">Set a scenario up before you start a shared table.</p>}
-        <p role="status">{scenarioNote ?? ""}</p>
-        {shownScenario !== undefined && (
-          <ScenarioCard scenario={shownScenario} edition={edition} {...(loaded !== null && loaded.scenario.id === shownScenario.id ? { unresolvedKeys: loaded.unresolved.map((one) => one.key) } : {})} />
-        )}
-      </section>
-
-      <section className="bt-section" aria-labelledby="map-choose">
-        <h2 id="map-choose">The map</h2>
-        <p>
-          <label htmlFor="map-name">Map</label>{" "}
-          <select
-            id="map-name"
-            value={map.name}
-            onChange={(event) => {
-              chooseMap(event.target.value);
-            }}
-          >
-            {maps.map((sample) => (
-              <option key={sample.name} value={sample.name}>
-                {`${sample.name} (${String(sample.columns)} × ${String(sample.rows)})`}
-              </option>
-            ))}
-          </select>
-        </p>
-        <p>{map.notes}</p>
-        <p className="bt-hint">
-          {`${String(map.deploy[0].hexes.length)} hexes for ${map.deploy[0].name}, ${String(map.deploy[1].hexes.length)} for ${map.deploy[1].name}.`}
-        </p>
-        <p>
-          <label htmlFor="map-file">Load a map file</label>{" "}
-          <input
-            id="map-file"
-            type="file"
-            accept=".json,application/json"
-            onChange={(event: ChangeEvent<HTMLInputElement>) => {
-              const file = event.target.files?.[0];
-              event.target.value = "";
-              if (file !== undefined) void loadMapFile(file);
-            }}
-          />
-        </p>
-        <p className="bt-hint">
-          A map file in our own format: a name, its size, one entry for each hex, the two deployment zones and a note. A map
-          you load is kept on this device and offered here again.
-        </p>
-        {own && (
+      <div className="bt-table-top">
+        <section className="bt-section" aria-labelledby="map-board" data-board-ready={boardLoaded ? "yes" : "no"}>
+          <h2 id="map-board">The board</h2>
+          <p role="status">{turnLabel(turnState, [sideName(0), sideName(1)])}</p>
+          <p className="bt-hint">{initiativeLine(turnState, [sideName(0), sideName(1)])}</p>
+          {phase === "setup" && <p className="bt-hint">The forces are being set up. Each player places their own side.</p>}
+          {phase !== "setup" && !mayAct && <p className="bt-hint">{`Your seat moves ${sideName(ownSide ?? 0)}. Wait for ${sideName(turnState.active)} to end the turn.`}</p>}
           <p>
-            <button type="button" className="bt-button bt-button--secondary" onClick={removeOwnMap}>
-              {`Take ${map.name} off this device`}
+            <button
+              type="button"
+              className="bt-button bt-button--secondary"
+              disabled={!mayAct || turnState.initiative !== null}
+              onClick={() => {
+                if (!mayAct || turnState.initiative !== null) return;
+                order({ kind: "initiative" });
+              }}
+            >
+              Roll initiative
             </button>
           </p>
-        )}
-        <p role="status">{mapProblem ?? ""}</p>
-      </section>
-
-      {room !== null && !room.legacy && lobby !== null && (
-        <TableLobby
-          room={lobby}
-          seat={room.seat}
-          onDo={(what, other) => {
-            const at = roomRef.current;
-            if (what === "leave" || at === null) return;
-            void seatRequest(at.code, at.token, what, other).then((result) => {
-              if (!result.ok) setRoomNote(result.error);
-              return readTable(at);
-            });
-          }}
-        />
-      )}
-
-      <section className="bt-section" aria-labelledby="map-board" data-board-ready={boardLoaded ? "yes" : "no"}>
-        <h2 id="map-board">The board</h2>
-        <p role="status">{turnLabel(turnState, [sideName(0), sideName(1)])}</p>
-        <p className="bt-hint">{initiativeLine(turnState, [sideName(0), sideName(1)])}</p>
-        <p className="bt-hint">{editionLine(edition)}</p>
-        <p className="bt-hint">{PLAY_LINE}</p>
-        {phase === "setup" && <p className="bt-hint">The forces are being set up. Each player places their own side.</p>}
-        {phase !== "setup" && !mayAct && <p className="bt-hint">{`Your seat moves ${sideName(ownSide ?? 0)}. Wait for ${sideName(turnState.active)} to end the turn.`}</p>}
-        <p>
-          <button
-            type="button"
-            className="bt-button bt-button--secondary"
-            disabled={!mayAct || turnState.initiative !== null}
-            onClick={() => {
-              if (!mayAct || turnState.initiative !== null) return;
-              order({ kind: "initiative" });
-            }}
-          >
-            Roll initiative
-          </button>
-        </p>
-        {boardLoaded ? <Board map={map} units={units} highlight={outline} onPick={pickHex} /> : <p role="status">Loading the board.</p>}
-        <p className="bt-hint">
-          A turn belongs to one side: that side moves and fires, and a unit fires once in a turn. Weapons come from the
-          unit's record, and each shot uses the weapon in arc that reaches with the most damage. A unit walks up to its
-          Walking MP, runs up to its Running MP, or jumps up to its Jumping MP, never two of them in one turn (p. 53).
-        </p>
-      </section>
-
-      {atTable && tableBoard !== null && (
-        <BoardSetup
-          board={tableBoard}
-          seat={room.seat === 1 ? 1 : 0}
-          sideNames={[sideName(0), sideName(1)]}
-          problem={setupProblem}
-          onOrder={(ordered) => {
-            setSetupProblem(null);
-            order(ordered, undefined, (result) => {
-              setSetupProblem("error" in result ? result.error : null);
-            });
-          }}
-        />
-      )}
-
-      <PlayOptionsPanel edition={edition} selection={options} onChange={changeOptions} units={units} sideNames={[sideName(0), sideName(1)]} />
-
-      {phase !== "setup" && (
-        <AirStrikes
-          rules={rules}
-          units={units}
-          turn={turnState}
-          sideNames={[sideName(0), sideName(1)]}
-          mayAct={mayAct}
-          onOrder={(ordered, done) => {
-            order(ordered, undefined, (result) => {
-              if ("error" in result) done(result.error, []);
-              else done(null, result.lines);
-            });
-          }}
-        />
-      )}
-
-      <section className="bt-section" aria-labelledby="map-hex">
-        <h2 id="map-hex">The hex you picked</h2>
-        <p role="status">
-          {hex === null || rule === null || picked === null
-            ? "No hex picked yet."
-            : `Column ${String(picked.column)}, row ${String(picked.row)}: ${rule.label}${
-                hex.elevation === 0 ? "" : hex.terrain === "building" ? `, ${String(hex.elevation)} levels high` : `, level ${String(hex.elevation)}`
-              }. ${
-                rule.impassable
-                  ? "A unit on foot may not enter."
-                  : `A unit on foot spends ${String(rule.cost)} movement point${rule.cost === 1 ? "" : "s"}.`
-              } Cover ${String(rule.cover)}.${hex.note === undefined ? "" : ` ${hex.note}`}`}
-        </p>
-      </section>
-
-      <section className="bt-section" aria-labelledby="map-place">
-        <h2 id="map-place">Put a unit on the board</h2>
-        {libraryProblem !== null && <p className="bt-hint">{libraryProblem}</p>}
-        {libraryProblem === null && library.length === 0 && (
-          <p className="bt-hint">
-            You have no saved Classic units on this device yet. Build a 'Mech, vehicle or platoon on the Classic home, then
-            come back.
-          </p>
-        )}
-        <p>
-          <label htmlFor="unit-choose">Unit</label>{" "}
-          <select
-            id="unit-choose"
-            value={chosen}
-            onChange={(event) => {
-              setChosen(event.target.value);
-              const heldOne = heldChoices.find((choice) => choice.key === event.target.value)?.held;
-              if (heldOne !== undefined && ownSide === null) setSide(heldOne.side);
-              setBoardProblem(null);
-              setMoving(null);
-            }}
-          >
-            <option value="">No unit: read the ground only</option>
-            {choices.map((choice) => (
-              <option key={choice.key} value={choice.key}>
-                {`${choice.name} (${describe(choice)})`}
-              </option>
-            ))}
-          </select>
-        </p>
-        <p>
-          <label htmlFor="unit-side">Side</label>{" "}
-          <select
-            id="unit-side"
-            value={String(side)}
-            disabled={ownSide !== null}
-            onChange={(event) => {
-              setSide(Number(event.target.value) === 1 ? 1 : 0);
-              setBoardProblem(null);
-            }}
-          >
-            {map.deploy.map((zone, index) =>
-              ownSide === null || index === ownSide ? (
-                <option key={zone.name} value={String(index)}>
-                  {zone.name}
-                </option>
-              ) : null,
-            )}
-          </select>
-        </p>
-        <p>
-          <label htmlFor="unit-facing">Facing</label>{" "}
-          <select
-            id="unit-facing"
-            value={String(facing)}
-            onChange={(event) => {
-              setFacing(normaliseFacing(Number(event.target.value)));
-            }}
-          >
-            {FACINGS.map((label, index) => (
-              <option key={label} value={String(index)}>
-                {label}
-              </option>
-            ))}
-          </select>
-        </p>
-        <p role="status">{message}</p>
-
-        <p className="bt-hint">
-          A shot needs an enemy unit that a weapon reaches, in that weapon's firing arc (p. 105), with a clear line of
-          sight: a building, a cliff or three woods hexes on the way stop it (p. 100). A 'Mech placed from its record takes
-          damage on its own armor and structure, and is out of the fight when its head or center torso is destroyed (pp.
-          121-123); other units take it on one pool of armour.
-        </p>
-
-        <h3>The units on this map</h3>
-        {units.length === 0 ? (
-          <p>No unit is on the board yet.</p>
-        ) : (
-          <ol className="bt-list">
-            {units.map((held, index) => {
-              const where = `column ${String(held.column)}, row ${String(held.row)}`;
-              const pickedUnit = moving !== null && moving.column === held.column && moving.row === held.row;
-              const mine = ownSide === null || held.side === ownSide;
-              return (
-                <li key={`${String(held.column)},${String(held.row)}`}>
-                  <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}${held.twist === undefined || held.twist === 0 ? "" : `, torso twisted ${held.twist === 1 ? "right" : "left"}`}${held.prone === true ? ", prone" : ""}, movement ${String(remaining(held, rules))} left (${movementWords(held, rules)})${held.role === "mech" ? `, heat ${String(held.heat ?? 0)}` : ""}.`}</span>{" "}
-                  <span className="bt-hint">{`${armourWords(held)}${damageWords(held)}${isOut(held) ? " Out of the fight." : ""}`}</span>{" "}
-                  <span className="bt-hint">{`${held.fired === true ? "Has fired this turn. " : ""}${weaponsLine(held)}`}</span>{" "}
-                  {held.pilot !== undefined && <span className="bt-hint">{pilotWords(held)}</span>}{" "}
-                  {held.note !== undefined && <span className="bt-hint">{`Scenario start: ${held.note}`}</span>}{" "}
-                  {optionWords(held) !== "" && <span className="bt-hint">{optionWords(held)}</span>}{" "}
-                  <OptionalOrders
-                    held={held}
-                    units={units}
-                    map={map}
-                    rules={rules}
-                    turn={turnState.turn}
-                    active={turnState.active}
-                    mine={mine}
-                    ownSide={ownSide}
-                    onOrder={(ordered, side) => {
-                      order(ordered, ownSide ?? side, (result) => {
-                        setMoveProblem("error" in result ? result.error : null);
-                        if (!("error" in result)) setBoardNotice(result.lines.join(" "));
-                      });
-                    }}
-                    onAim={(next) => {
-                      setFiring({ column: held.column, row: held.row });
-                      setAim(next);
-                      setChosen("");
-                      setMoving(null);
-                      setMoveProblem(null);
-                      setFireNote(null);
-                    }}
-                  />
-                  {!mine && <span className="bt-hint">{`The other side's unit: your seat moves ${sideName(ownSide ?? 0)}.`}</span>}
-                  {mine && (
-                  <>
-                  <button
-                    type="button"
-                    className="bt-button bt-button--secondary"
-                    aria-label={`${pickedUnit ? "Stop moving" : "Move"} ${held.name}`}
-                    onClick={() => {
-                      setMoving(pickedUnit ? null : { column: held.column, row: held.row });
-                      setMoveProblem(null);
-                      setChosen("");
-                    }}
-                  >
-                    {pickedUnit ? "Stop moving" : "Move"}
-                  </button>{" "}
-                  <button
-                    type="button"
-                    className="bt-button bt-button--secondary"
-                    aria-label={`Fire ${held.name}`}
-                    onClick={() => {
-                      setFiring({ column: held.column, row: held.row });
-                      setAim(null);
-                      setChosen("");
-                      setMoving(null);
-                      setMoveProblem(null);
-                      setFireNote(null);
-                    }}
-                  >
-                    Fire
-                  </button>{" "}
-                  <button
-                    type="button"
-                    className="bt-button bt-button--secondary"
-                    aria-label={`Turn left: ${held.name}`}
-                    onClick={() => {
-                      turnInPlace(held, -1);
-                    }}
-                  >
-                    Turn left
-                  </button>{" "}
-                  <button
-                    type="button"
-                    className="bt-button bt-button--secondary"
-                    aria-label={`Turn right: ${held.name}`}
-                    onClick={() => {
-                      turnInPlace(held, 1);
-                    }}
-                  >
-                    Turn right
-                  </button>{" "}
-                  {held.role !== "mech" ? null : (
-                    <>
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-label={`Twist left: ${held.name}`}
-                        disabled={held.body === "quad"}
-                        onClick={() => {
-                          orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: -1 });
-                        }}
-                      >
-                        Twist left
-                      </button>{" "}
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-label={`Twist right: ${held.name}`}
-                        disabled={held.body === "quad"}
-                        onClick={() => {
-                          orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 1 });
-                        }}
-                      >
-                        Twist right
-                      </button>{" "}
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-label={`Torso forward: ${held.name}`}
-                        onClick={() => {
-                          orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 0 });
-                        }}
-                      >
-                        Torso forward
-                      </button>{" "}
-                    </>
-                  )}
-                  <button
-                    type="button"
-                    className="bt-button bt-button--secondary"
-                    aria-label={`${held.armsFlipped === true ? "Arms back" : "Flip arms"}: ${held.name}`}
-                    onClick={() => {
-                      flipInPlace(held);
-                    }}
-                  >
-                    {held.armsFlipped === true ? "Arms back" : "Flip arms"}
-                  </button>{" "}
-                  {pickedUnit && held.role === "mech" && held.jumped !== true && jumpProblem(held) === null ? (
-                    <>
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-label={`${jumping ? "Walk this move" : "Jump this move"}: ${held.name}`}
-                        onClick={() => {
-                          setJumping(!jumping);
-                        }}
-                      >
-                        {jumping ? "Walk this move" : "Jump this move"}
-                      </button>{" "}
-                    </>
-                  ) : null}
-                  {held.prone !== true ? null : (
-                    <>
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-label={`Stand up ${held.name}`}
-                        onClick={() => {
-                          standInPlace(held);
-                        }}
-                      >
-                        Stand up
-                      </button>{" "}
-                    </>
-                  )}
-                  {held.extTurret === undefined ? null : (
-                    <>
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-label={`${held.turretRaised === true ? "Lower turret" : "Raise turret"}: ${held.name}`}
-                        onClick={() => {
-                          orderFor(held, { kind: "raise", at: { column: held.column, row: held.row }, up: held.turretRaised !== true }, (lines) => {
-                            setBoardNotice(lines.join(" "));
-                          });
-                        }}
-                      >
-                        {held.turretRaised === true ? "Lower turret" : "Raise turret"}
-                      </button>{" "}
-                    </>
-                  )}
-                  {held.turret === undefined ? null : (
-                    <>
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-label={`Turret left: ${held.name}`}
-                        onClick={() => {
-                          orderFor(held, { kind: "turret", at: { column: held.column, row: held.row }, value: -1 });
-                        }}
-                      >
-                        Turret left
-                      </button>{" "}
-                      <button
-                        type="button"
-                        className="bt-button bt-button--secondary"
-                        aria-label={`Turret right: ${held.name}`}
-                        onClick={() => {
-                          orderFor(held, { kind: "turret", at: { column: held.column, row: held.row }, value: 1 });
-                        }}
-                      >
-                        Turret right
-                      </button>{" "}
-                    </>
-                  )}
-                  {held.modes !== undefined && held.modes.sheets.length > 1 && (
-                    <ModeChange
-                      held={held}
-                      onChange={(to) => {
-                        setMoving(null);
-                        orderFor(held, { kind: "mode", at: { column: held.column, row: held.row }, to }, (lines) => {
-                          setBoardNotice(lines.join(" "));
-                        });
-                      }}
-                    />
-                  )}{" "}
-                  <button
-                    type="button"
-                    className="bt-button bt-button--secondary"
-                    aria-label={`Remove ${held.name}`}
-                    onClick={() => {
-                      order({ kind: "remove", at: { column: held.column, row: held.row } });
+          {boardLoaded ? <Board map={map} units={units} highlight={outline} onPick={pickHex} /> : <p role="status">Loading the board.</p>}
+          <details>
+            <summary>How a turn is played</summary>
+            <p className="bt-hint">
+              A turn belongs to one side: that side moves and fires, and a unit fires once in a turn. Weapons come from the
+              unit's record, and each shot uses the weapon in arc that reaches with the most damage. A unit walks up to its
+              Walking MP, runs up to its Running MP, or jumps up to its Jumping MP, never two of them in one turn (p. 53).
+            </p>
+            <p className="bt-hint">{editionLine(edition)}</p>
+            <p className="bt-hint">{PLAY_LINE}</p>
+          </details>
+        </section>
+        <div className="bt-table-top__side">
+          {room !== null && !room.legacy && lobby !== null && (
+            <TableLobby
+              room={lobby}
+              seat={room.seat}
+              onDo={(what, other) => {
+                const at = roomRef.current;
+                if (what === "leave" || at === null) return;
+                void seatRequest(at.code, at.token, what, other).then((result) => {
+                  if (!result.ok) setRoomNote(result.error);
+                  return readTable(at);
+                });
+              }}
+            />
+          )}
+          {atTable && tableBoard !== null && (
+            <BoardSetup
+              board={tableBoard}
+              seat={room.seat === 1 ? 1 : 0}
+              sideNames={[sideName(0), sideName(1)]}
+              problem={setupProblem}
+              onOrder={(ordered) => {
+                setSetupProblem(null);
+                order(ordered, undefined, (result) => {
+                  setSetupProblem("error" in result ? result.error : null);
+                });
+              }}
+            />
+          )}
+          <PageTabs label="At the board" local start={joinCode === "" ? undefined : "share"}>
+            <PagePart id="units" name="Units">
+              <section className="bt-section" aria-labelledby="map-hex">
+                <h2 id="map-hex">The hex you picked</h2>
+                <p role="status">
+                  {hex === null || rule === null || picked === null
+                    ? "No hex picked yet."
+                    : `Column ${String(picked.column)}, row ${String(picked.row)}: ${rule.label}${
+                        hex.elevation === 0 ? "" : hex.terrain === "building" ? `, ${String(hex.elevation)} levels high` : `, level ${String(hex.elevation)}`
+                      }. ${
+                        rule.impassable
+                          ? "A unit on foot may not enter."
+                          : `A unit on foot spends ${String(rule.cost)} movement point${rule.cost === 1 ? "" : "s"}.`
+                      } Cover ${String(rule.cover)}.${hex.note === undefined ? "" : ` ${hex.note}`}`}
+                </p>
+              </section>
+              <section className="bt-section" aria-labelledby="map-place">
+                <h2 id="map-place">Put a unit on the board</h2>
+                {libraryProblem !== null && <p className="bt-hint">{libraryProblem}</p>}
+                {libraryProblem === null && library.length === 0 && (
+                  <p className="bt-hint">
+                    You have no saved Classic units on this device yet. Build a 'Mech, vehicle or platoon on the Classic home, then
+                    come back.
+                  </p>
+                )}
+                <p>
+                  <label htmlFor="unit-choose">Unit</label>{" "}
+                  <select
+                    id="unit-choose"
+                    value={chosen}
+                    onChange={(event) => {
+                      setChosen(event.target.value);
+                      const heldOne = heldChoices.find((choice) => choice.key === event.target.value)?.held;
+                      if (heldOne !== undefined && ownSide === null) setSide(heldOne.side);
                       setBoardProblem(null);
                       setMoving(null);
                     }}
                   >
-                    Remove
+                    <option value="">No unit: read the ground only</option>
+                    {choices.map((choice) => (
+                      <option key={choice.key} value={choice.key}>
+                        {`${choice.name} (${describe(choice)})`}
+                      </option>
+                    ))}
+                  </select>
+                </p>
+                <p>
+                  <label htmlFor="unit-side">Side</label>{" "}
+                  <select
+                    id="unit-side"
+                    value={String(side)}
+                    disabled={ownSide !== null}
+                    onChange={(event) => {
+                      setSide(Number(event.target.value) === 1 ? 1 : 0);
+                      setBoardProblem(null);
+                    }}
+                  >
+                    {map.deploy.map((zone, index) =>
+                      ownSide === null || index === ownSide ? (
+                        <option key={zone.name} value={String(index)}>
+                          {zone.name}
+                        </option>
+                      ) : null,
+                    )}
+                  </select>
+                </p>
+                <p>
+                  <label htmlFor="unit-facing">Facing</label>{" "}
+                  <select
+                    id="unit-facing"
+                    value={String(facing)}
+                    onChange={(event) => {
+                      setFacing(normaliseFacing(Number(event.target.value)));
+                    }}
+                  >
+                    {FACINGS.map((label, index) => (
+                      <option key={label} value={String(index)}>
+                        {label}
+                      </option>
+                    ))}
+                  </select>
+                </p>
+                <p role="status">{message}</p>
+
+                <details>
+                  <summary>When a shot is allowed</summary>
+                  <p className="bt-hint">
+                    A shot needs an enemy unit that a weapon reaches, in that weapon's firing arc (p. 105), with a clear line of
+                    sight: a building, a cliff or three woods hexes on the way stop it (p. 100). A 'Mech placed from its record takes
+                    damage on its own armor and structure, and is out of the fight when its head or center torso is destroyed (pp.
+                    121-123); other units take it on one pool of armour.
+                  </p>
+                </details>
+
+                <h3>The units on this map</h3>
+                {units.length === 0 ? (
+                  <p>No unit is on the board yet.</p>
+                ) : (
+                  <ol className="bt-list">
+                    {units.map((held, index) => {
+                      const where = `column ${String(held.column)}, row ${String(held.row)}`;
+                      const pickedUnit = moving !== null && moving.column === held.column && moving.row === held.row;
+                      const mine = ownSide === null || held.side === ownSide;
+                      return (
+                        <li key={`${String(held.column)},${String(held.row)}`}>
+                          <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}${held.twist === undefined || held.twist === 0 ? "" : `, torso twisted ${held.twist === 1 ? "right" : "left"}`}${held.prone === true ? ", prone" : ""}, movement ${String(remaining(held, rules))} left (${movementWords(held, rules)})${held.role === "mech" ? `, heat ${String(held.heat ?? 0)}` : ""}.`}</span>{" "}
+                          <span className="bt-hint">{`${armourWords(held)}${damageWords(held)}${isOut(held) ? " Out of the fight." : ""}`}</span>{" "}
+                          <span className="bt-hint">{`${held.fired === true ? "Has fired this turn. " : ""}${weaponsLine(held)}`}</span>{" "}
+                          {held.pilot !== undefined && <span className="bt-hint">{pilotWords(held)}</span>}{" "}
+                          {held.note !== undefined && <span className="bt-hint">{`Scenario start: ${held.note}`}</span>}{" "}
+                          {optionWords(held) !== "" && <span className="bt-hint">{optionWords(held)}</span>}{" "}
+                          <OptionalOrders
+                            held={held}
+                            units={units}
+                            map={map}
+                            rules={rules}
+                            turn={turnState.turn}
+                            active={turnState.active}
+                            mine={mine}
+                            ownSide={ownSide}
+                            onOrder={(ordered, side) => {
+                              order(ordered, ownSide ?? side, (result) => {
+                                setMoveProblem("error" in result ? result.error : null);
+                                if (!("error" in result)) setBoardNotice(result.lines.join(" "));
+                              });
+                            }}
+                            onAim={(next) => {
+                              setFiring({ column: held.column, row: held.row });
+                              setAim(next);
+                              setChosen("");
+                              setMoving(null);
+                              setMoveProblem(null);
+                              setFireNote(null);
+                            }}
+                          />
+                          {!mine && <span className="bt-hint">{`The other side's unit: your seat moves ${sideName(ownSide ?? 0)}.`}</span>}
+                          {mine && (
+                          <>
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`${pickedUnit ? "Stop moving" : "Move"} ${held.name}`}
+                            onClick={() => {
+                              setMoving(pickedUnit ? null : { column: held.column, row: held.row });
+                              setMoveProblem(null);
+                              setChosen("");
+                            }}
+                          >
+                            {pickedUnit ? "Stop moving" : "Move"}
+                          </button>{" "}
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`Fire ${held.name}`}
+                            onClick={() => {
+                              setFiring({ column: held.column, row: held.row });
+                              setAim(null);
+                              setChosen("");
+                              setMoving(null);
+                              setMoveProblem(null);
+                              setFireNote(null);
+                            }}
+                          >
+                            Fire
+                          </button>{" "}
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`Turn left: ${held.name}`}
+                            onClick={() => {
+                              turnInPlace(held, -1);
+                            }}
+                          >
+                            Turn left
+                          </button>{" "}
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`Turn right: ${held.name}`}
+                            onClick={() => {
+                              turnInPlace(held, 1);
+                            }}
+                          >
+                            Turn right
+                          </button>{" "}
+                          {held.role !== "mech" ? null : (
+                            <>
+                              <button
+                                type="button"
+                                className="bt-button bt-button--secondary"
+                                aria-label={`Twist left: ${held.name}`}
+                                disabled={held.body === "quad"}
+                                onClick={() => {
+                                  orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: -1 });
+                                }}
+                              >
+                                Twist left
+                              </button>{" "}
+                              <button
+                                type="button"
+                                className="bt-button bt-button--secondary"
+                                aria-label={`Twist right: ${held.name}`}
+                                disabled={held.body === "quad"}
+                                onClick={() => {
+                                  orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 1 });
+                                }}
+                              >
+                                Twist right
+                              </button>{" "}
+                              <button
+                                type="button"
+                                className="bt-button bt-button--secondary"
+                                aria-label={`Torso forward: ${held.name}`}
+                                onClick={() => {
+                                  orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 0 });
+                                }}
+                              >
+                                Torso forward
+                              </button>{" "}
+                            </>
+                          )}
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`${held.armsFlipped === true ? "Arms back" : "Flip arms"}: ${held.name}`}
+                            onClick={() => {
+                              flipInPlace(held);
+                            }}
+                          >
+                            {held.armsFlipped === true ? "Arms back" : "Flip arms"}
+                          </button>{" "}
+                          {pickedUnit && held.role === "mech" && held.jumped !== true && jumpProblem(held) === null ? (
+                            <>
+                              <button
+                                type="button"
+                                className="bt-button bt-button--secondary"
+                                aria-label={`${jumping ? "Walk this move" : "Jump this move"}: ${held.name}`}
+                                onClick={() => {
+                                  setJumping(!jumping);
+                                }}
+                              >
+                                {jumping ? "Walk this move" : "Jump this move"}
+                              </button>{" "}
+                            </>
+                          ) : null}
+                          {held.prone !== true ? null : (
+                            <>
+                              <button
+                                type="button"
+                                className="bt-button bt-button--secondary"
+                                aria-label={`Stand up ${held.name}`}
+                                onClick={() => {
+                                  standInPlace(held);
+                                }}
+                              >
+                                Stand up
+                              </button>{" "}
+                            </>
+                          )}
+                          {held.extTurret === undefined ? null : (
+                            <>
+                              <button
+                                type="button"
+                                className="bt-button bt-button--secondary"
+                                aria-label={`${held.turretRaised === true ? "Lower turret" : "Raise turret"}: ${held.name}`}
+                                onClick={() => {
+                                  orderFor(held, { kind: "raise", at: { column: held.column, row: held.row }, up: held.turretRaised !== true }, (lines) => {
+                                    setBoardNotice(lines.join(" "));
+                                  });
+                                }}
+                              >
+                                {held.turretRaised === true ? "Lower turret" : "Raise turret"}
+                              </button>{" "}
+                            </>
+                          )}
+                          {held.turret === undefined ? null : (
+                            <>
+                              <button
+                                type="button"
+                                className="bt-button bt-button--secondary"
+                                aria-label={`Turret left: ${held.name}`}
+                                onClick={() => {
+                                  orderFor(held, { kind: "turret", at: { column: held.column, row: held.row }, value: -1 });
+                                }}
+                              >
+                                Turret left
+                              </button>{" "}
+                              <button
+                                type="button"
+                                className="bt-button bt-button--secondary"
+                                aria-label={`Turret right: ${held.name}`}
+                                onClick={() => {
+                                  orderFor(held, { kind: "turret", at: { column: held.column, row: held.row }, value: 1 });
+                                }}
+                              >
+                                Turret right
+                              </button>{" "}
+                            </>
+                          )}
+                          {held.modes !== undefined && held.modes.sheets.length > 1 && (
+                            <ModeChange
+                              held={held}
+                              onChange={(to) => {
+                                setMoving(null);
+                                orderFor(held, { kind: "mode", at: { column: held.column, row: held.row }, to }, (lines) => {
+                                  setBoardNotice(lines.join(" "));
+                                });
+                              }}
+                            />
+                          )}{" "}
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`Remove ${held.name}`}
+                            onClick={() => {
+                              order({ kind: "remove", at: { column: held.column, row: held.row } });
+                              setBoardProblem(null);
+                              setMoving(null);
+                            }}
+                          >
+                            Remove
+                          </button>
+                          </>
+                          )}
+                        </li>
+                      );
+                    })}
+                  </ol>
+                )}
+                {units.length > 0 && (
+                  <p>
+                    <button
+                      type="button"
+                      className="bt-button bt-button--secondary"
+                      disabled={!mayAct}
+                      onClick={() => {
+                        if (!mayAct) return;
+                        order({ kind: "endTurn" }, undefined, (ended) => {
+                          if ("error" in ended) {
+                            setMoveProblem(ended.error);
+                            return;
+                          }
+                          setJumping(false);
+                          setMoveProblem(null);
+                          setFireNote(null);
+                          setBoardNotice(ended.lines.length === 0 ? null : ended.lines.join(" "));
+                        });
+                      }}
+                    >
+                      End turn: pass it to the other side
+                    </button>{" "}
+                    <button
+                      type="button"
+                      className="bt-button bt-button--secondary"
+                      onClick={() => {
+                        order({ kind: "clear" });
+                        setBoardProblem(null);
+                        setMoving(null);
+                      }}
+                    >
+                      Clear this map
+                    </button>
+                  </p>
+                )}
+              </section>
+            </PagePart>
+            <PagePart id="setup" name="Map and scenario">
+              <section className="bt-section" aria-labelledby="scenario-choose">
+                <h2 id="scenario-choose">Scenarios</h2>
+                <p className="bt-hint">
+                  A scenario sets up a map and forces from a printed page. Pick one to read its card, then set it up: its map is added
+                  below, its units that start on the board are placed, and the rest wait in the unit list for you to place.
+                </p>
+                <p>
+                  <label htmlFor="scenario-name">Scenario</label>{" "}
+                  <select
+                    id="scenario-name"
+                    value={pickedScenario}
+                    onChange={(event) => {
+                      setPickedScenario(event.target.value);
+                      setScenarioNote(null);
+                    }}
+                  >
+                    <option value="">None chosen</option>
+                    {SCENARIOS.filter((one) => edition === null || availabilityIn(one, edition) !== "not-offered" || one.id === pickedScenario).map((one) => (
+                      <option key={one.id} value={one.id}>
+                        {`${one.name} (${one.source.book}, ${String(one.source.year)})`}
+                      </option>
+                    ))}
+                  </select>{" "}
+                  <button
+                    type="button"
+                    className="bt-button bt-button--secondary"
+                    disabled={pickedScenario === "" || atTable}
+                    onClick={() => {
+                      setUpScenario(pickedScenario);
+                    }}
+                  >
+                    Set up this scenario
                   </button>
+                </p>
+                {atTable && <p className="bt-hint">Set a scenario up before you start a shared table.</p>}
+                <p role="status">{scenarioNote ?? ""}</p>
+                {shownScenario !== undefined && (
+                  <ScenarioCard scenario={shownScenario} edition={edition} {...(loaded !== null && loaded.scenario.id === shownScenario.id ? { unresolvedKeys: loaded.unresolved.map((one) => one.key) } : {})} />
+                )}
+              </section>
+              <section className="bt-section" aria-labelledby="map-choose">
+                <h2 id="map-choose">The map</h2>
+                <p>
+                  <label htmlFor="map-name">Map</label>{" "}
+                  <select
+                    id="map-name"
+                    value={map.name}
+                    onChange={(event) => {
+                      chooseMap(event.target.value);
+                    }}
+                  >
+                    {maps.map((sample) => (
+                      <option key={sample.name} value={sample.name}>
+                        {`${sample.name} (${String(sample.columns)} × ${String(sample.rows)})`}
+                      </option>
+                    ))}
+                  </select>
+                </p>
+                <p>{map.notes}</p>
+                <p className="bt-hint">
+                  {`${String(map.deploy[0].hexes.length)} hexes for ${map.deploy[0].name}, ${String(map.deploy[1].hexes.length)} for ${map.deploy[1].name}.`}
+                </p>
+                <p>
+                  <label htmlFor="map-file">Load a map file</label>{" "}
+                  <input
+                    id="map-file"
+                    type="file"
+                    accept=".json,application/json"
+                    onChange={(event: ChangeEvent<HTMLInputElement>) => {
+                      const file = event.target.files?.[0];
+                      event.target.value = "";
+                      if (file !== undefined) void loadMapFile(file);
+                    }}
+                  />
+                </p>
+                <p className="bt-hint">
+                  A map file in our own format: a name, its size, one entry for each hex, the two deployment zones and a note. A map
+                  you load is kept on this device and offered here again.
+                </p>
+                {own && (
+                  <p>
+                    <button type="button" className="bt-button bt-button--secondary" onClick={removeOwnMap}>
+                      {`Take ${map.name} off this device`}
+                    </button>
+                  </p>
+                )}
+                <p role="status">{mapProblem ?? ""}</p>
+              </section>
+              <section className="bt-section" aria-labelledby="map-check">
+                <h2 id="map-check">The map check</h2>
+                <p role="status">
+                  {problems.length === 0 ? "The map is sound: every hex is on the map and both deployment zones are clear." : problems.join(" ")}
+                </p>
+              </section>
+            </PagePart>
+            <PagePart id="share" name="Shared table">
+              <section className="bt-section" aria-labelledby="map-share">
+                <h2 id="map-share">Share this table</h2>
+                <p className="bt-hint">
+                  A shared table shows your moves and shots to the other player, and theirs to you. The table server keeps its board; the
+                  board you have on this device is left as it was.
+                </p>
+                {room === null ? (
+                  <>
+                    <TableServerNotice />
+                    <TableServerBox />
+                    <p>
+                      <label htmlFor="room-name">Your name</label>{" "}
+                      <input
+                        id="room-name"
+                        value={roomName}
+                        onChange={(event) => {
+                          setRoomName(event.target.value);
+                        }}
+                      />
+                    </p>
+                    <p>
+                      <label htmlFor="room-wait">Wait for the other player</label>{" "}
+                      <select
+                        id="room-wait"
+                        value={wait}
+                        onChange={(event) => {
+                          setWait(Number(event.target.value));
+                        }}
+                      >
+                        {[2, 5, 10, 30].map((minutes) => (
+                          <option key={minutes} value={minutes}>{`${String(minutes)} minutes`}</option>
+                        ))}
+                      </select>
+                    </p>
+                    <p>
+                      <button type="button" className="bt-button" onClick={() => void startRoom()}>
+                        Start a shared table
+                      </button>
+                    </p>
+                    <p>
+                      <label htmlFor="room-code">Room code</label>{" "}
+                      <input
+                        id="room-code"
+                        value={joinCode}
+                        maxLength={5}
+                        onChange={(event) => {
+                          setJoinCode(event.target.value.toUpperCase());
+                        }}
+                      />{" "}
+                      <button type="button" className="bt-button bt-button--secondary" onClick={() => void joinSharedRoom()}>
+                        Join a table
+                      </button>
+                    </p>
                   </>
-                  )}
-                </li>
-              );
-            })}
-          </ol>
-        )}
-        {units.length > 0 && (
-          <p>
-            <button
-              type="button"
-              className="bt-button bt-button--secondary"
-              disabled={!mayAct}
-              onClick={() => {
-                if (!mayAct) return;
-                order({ kind: "endTurn" }, undefined, (ended) => {
-                  if ("error" in ended) {
-                    setMoveProblem(ended.error);
-                    return;
-                  }
-                  setJumping(false);
-                  setMoveProblem(null);
-                  setFireNote(null);
-                  setBoardNotice(ended.lines.length === 0 ? null : ended.lines.join(" "));
-                });
-              }}
-            >
-              End turn: pass it to the other side
-            </button>{" "}
-            <button
-              type="button"
-              className="bt-button bt-button--secondary"
-              onClick={() => {
-                order({ kind: "clear" });
-                setBoardProblem(null);
-                setMoving(null);
-              }}
-            >
-              Clear this map
-            </button>
-          </p>
-        )}
-      </section>
-
-      <section className="bt-section" aria-labelledby="map-share">
-        <h2 id="map-share">Share this table</h2>
-        <p className="bt-hint">
-          A shared table shows your moves and shots to the other player, and theirs to you. The table server keeps its board; the
-          board you have on this device is left as it was.
-        </p>
-        {room === null ? (
-          <>
-            <TableServerNotice />
-            <TableServerBox />
-            <p>
-              <label htmlFor="room-name">Your name</label>{" "}
-              <input
-                id="room-name"
-                value={roomName}
-                onChange={(event) => {
-                  setRoomName(event.target.value);
-                }}
-              />
-            </p>
-            <p>
-              <label htmlFor="room-wait">Wait for the other player</label>{" "}
-              <select
-                id="room-wait"
-                value={wait}
-                onChange={(event) => {
-                  setWait(Number(event.target.value));
-                }}
-              >
-                {[2, 5, 10, 30].map((minutes) => (
-                  <option key={minutes} value={minutes}>{`${String(minutes)} minutes`}</option>
-                ))}
-              </select>
-            </p>
-            <p>
-              <button type="button" className="bt-button" onClick={() => void startRoom()}>
-                Start a shared table
-              </button>
-            </p>
-            <p>
-              <label htmlFor="room-code">Room code</label>{" "}
-              <input
-                id="room-code"
-                value={joinCode}
-                maxLength={5}
-                onChange={(event) => {
-                  setJoinCode(event.target.value.toUpperCase());
-                }}
-              />{" "}
-              <button type="button" className="bt-button bt-button--secondary" onClick={() => void joinSharedRoom()}>
-                Join a table
-              </button>
-            </p>
-          </>
-        ) : (
-          <>
-            <p role="status">{`Table ${room.code}, seat ${String(room.seat + 1)}.`}</p>
-            {tableServerName() !== "" && <p className="bt-hint">{`Kept on ${tableServerName()}.`}</p>}
-            <p>
-              <button
-                type="button"
-                className="bt-button bt-button--secondary"
-                onClick={() => {
-                  // The link names the server this table is on, so a friend who opens it is brought to the same one.
-                  const link = tableJoinAddress(`${window.location.origin}${window.location.pathname}`, room.code, readCustomServer());
-                  void navigator.clipboard?.writeText(link).then(
-                    () => { setRoomNote("Join link copied. It names this table and its server."); },
-                    () => { setRoomNote(`The join link is ${link}`); },
-                  );
-                }}
-              >
-                Copy the join link
-              </button>{" "}
-              <button type="button" className="bt-button bt-button--secondary" onClick={leaveRoom}>
-                Leave this table
-              </button>
-            </p>
-          </>
-        )}
-        <p role="status">{roomNote ?? ""}</p>
-      </section>
-
-      <section className="bt-section" aria-labelledby="map-ground">
-        <h2 id="map-ground">The ground</h2>
-        <ul className="bt-list">
-          {TERRAIN_KINDS.map((kind) => {
-            const ground = TERRAIN[kind];
-            return (
-              <li key={kind}>
-                <span
-                  aria-hidden="true"
-                  style={{
-                    background: ground.fill,
-                    border: "1px solid #4a443c",
-                    display: "inline-block",
-                    height: "0.9em",
-                    marginRight: "0.4em",
-                    width: "0.9em",
+                ) : (
+                  <>
+                    <p role="status">{`Table ${room.code}, seat ${String(room.seat + 1)}.`}</p>
+                    {tableServerName() !== "" && <p className="bt-hint">{`Kept on ${tableServerName()}.`}</p>}
+                    <p>
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        onClick={() => {
+                          // The link names the server this table is on, so a friend who opens it is brought to the same one.
+                          const link = tableJoinAddress(`${window.location.origin}${window.location.pathname}`, room.code, readCustomServer());
+                          void navigator.clipboard?.writeText(link).then(
+                            () => { setRoomNote("Join link copied. It names this table and its server."); },
+                            () => { setRoomNote(`The join link is ${link}`); },
+                          );
+                        }}
+                      >
+                        Copy the join link
+                      </button>{" "}
+                      <button type="button" className="bt-button bt-button--secondary" onClick={leaveRoom}>
+                        Leave this table
+                      </button>
+                    </p>
+                  </>
+                )}
+                <p role="status">{roomNote ?? ""}</p>
+              </section>
+            </PagePart>
+            <PagePart id="options" name="Optional rules">
+              <PlayOptionsPanel edition={edition} selection={options} onChange={changeOptions} units={units} sideNames={[sideName(0), sideName(1)]} />
+            </PagePart>
+            {phase !== "setup" && (
+              <PagePart id="air" name="Air strikes">
+                <AirStrikes
+                  rules={rules}
+                  units={units}
+                  turn={turnState}
+                  sideNames={[sideName(0), sideName(1)]}
+                  mayAct={mayAct}
+                  onOrder={(ordered, done) => {
+                    order(ordered, undefined, (result) => {
+                      if ("error" in result) done(result.error, []);
+                      else done(null, result.lines);
+                    });
                   }}
                 />
-                {`${ground.label}: ${ground.impassable ? "barred to a unit on foot" : `${String(ground.cost)} movement point${ground.cost === 1 ? "" : "s"}`}, cover ${String(ground.cover)}`}
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-
-      <section className="bt-section" aria-labelledby="map-check">
-        <h2 id="map-check">The map check</h2>
-        <p role="status">
-          {problems.length === 0 ? "The map is sound: every hex is on the map and both deployment zones are clear." : problems.join(" ")}
-        </p>
-      </section>
+              </PagePart>
+            )}
+            <PagePart id="ground" name="Ground">
+              <section className="bt-section" aria-labelledby="map-ground">
+                <h2 id="map-ground">The ground</h2>
+                <ul className="bt-list">
+                  {TERRAIN_KINDS.map((kind) => {
+                    const ground = TERRAIN[kind];
+                    return (
+                      <li key={kind}>
+                        <span
+                          aria-hidden="true"
+                          style={{
+                            background: ground.fill,
+                            border: "1px solid #4a443c",
+                            display: "inline-block",
+                            height: "0.9em",
+                            marginRight: "0.4em",
+                            width: "0.9em",
+                          }}
+                        />
+                        {`${ground.label}: ${ground.impassable ? "barred to a unit on foot" : `${String(ground.cost)} movement point${ground.cost === 1 ? "" : "s"}`}, cover ${String(ground.cover)}`}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </section>
+            </PagePart>
+          </PageTabs>
+        </div>
+      </div>
     </div>
   );
 }

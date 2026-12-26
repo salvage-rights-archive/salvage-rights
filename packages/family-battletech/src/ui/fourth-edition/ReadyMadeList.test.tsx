@@ -1,7 +1,7 @@
 // The Fourth Edition box's ready-made 'Mechs on the home screen (plan `fourth-edition-plan.md`, task 8): the twenty-four sheets the box prints,
 // each OFFICIAL as it marks them (owner ruling 15), grouped under the year each sheet prints (ruling 29), taken into the player's 'Mechs as a
 // design of this edition. Figures from `edition-4th-1996-audit.md`, section 8.
-import { render, within } from "@testing-library/react";
+import { configure, render, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeAll, describe, expect, it, vi } from "vitest";
 import { ALL_MAGAZINE_DESIGNS } from "../../data/battletechnology-designs";
@@ -15,6 +15,9 @@ import ReadyMadeList from "./ReadyMadeList";
 import type { ReadyMadeUnit } from "./ReadyMadeList";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { everyDesign, showDesign } from "./every-design";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 let catalog: Catalog;
 beforeAll(async () => {

@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, configure, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router";
 import { SUCCESSION_WAR_PACK_COUNTERS } from "./SuccessionHomePage";
@@ -6,6 +6,9 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import WarPacksPage from "./WarPacksPage";
 import WarPackBoard from "./WarPackBoard";
 import { createWarPack } from "../../table/games/war-packs";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 afterEach(cleanup);
 
@@ -81,7 +84,7 @@ describe("the war packs page", () => {
       ...createWarPack("serpent", 7),
       battle: { from: "pool", to: "Huntress", attacker: "star-league", units: { mech: 2, conventional: 0, militia: 0 }, step: "attacker" as const, round: 1 },
     };
-    render(<WarPackBoard state={state} canAct onAction={onAction} />);
+    render(<WarPackBoard state={state} canAct onAction={onAction} />, { wrapper: MemoryRouter });
     expect(screen.getByRole("heading", { name: "The battle for Huntress" })).toBeTruthy();
     expect((screen.getByRole("button", { name: "End turn" }) as HTMLButtonElement).disabled).toBe(true);
     await user.click(screen.getByRole("button", { name: "Retreat" }));

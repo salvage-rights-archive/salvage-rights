@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { cleanup, configure, fireEvent, render, screen, within } from "@testing-library/react";
 import { createElement } from "react";
 import { MemoryRouter, Route, Routes } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
@@ -20,6 +20,9 @@ import Solaris7BayPage from "./Solaris7BayPage";
 import Solaris7Page from "./Solaris7Page";
 import { FAN_UNITS, SOLARIS7_MAKER, looseUnits } from "./fan-units";
 import { AUTHOR_KINDS, SOLARIS7_AUTHORS, SOLARIS7_LOOSE_COUNT, UNNAMED_DESIGNER, armoryAnchor, armoryAuthorHref, authorByName, authorDesignsBuilt, authorHref, authorKinds, authorMeta, authorOfArmory, authorState, solaris7State } from "./solaris7-authors";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 afterEach(cleanup);
 
@@ -215,8 +218,8 @@ describe("The armories of the old Solaris7 site", () => {
     const links = () => screen.getAllByRole("link").filter((link) => link.className.includes("ft-tile") && link.getAttribute("href")?.includes("/bay?author="));
     const status = () => screen.getAllByRole("status").map((node) => node.textContent).find((text) => text?.startsWith("Showing")) ?? "";
     expect(status()).toBe(`Showing ${String(total)} of ${String(total)} authors.`);
-    expect(links().length).toBeGreaterThanOrEqual(Math.min(60, total));
-    if (total > 60) {
+    expect(links().length).toBeGreaterThanOrEqual(Math.min(12, total));
+    if (total > 12) {
       const before = links().length;
       fireEvent.click(screen.getByRole("button", { name: /^Show more/ }));
       expect(links().length).toBeGreaterThan(before);

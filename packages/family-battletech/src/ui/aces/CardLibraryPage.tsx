@@ -7,6 +7,7 @@ import { ACES_SPECIAL_ORDERS } from "../../data/aces-vocab";
 import { cardLevel, commandCompleteness, completeness, deckKey, isSample } from "../../rules/aces-card";
 import type { AcesCard, AcesKind, AcesRecord, CommandCard, DeckCompleteness, SpecialOrderCard, SupportCard } from "../../rules/aces-card";
 import { withoutShadowedSamples } from "../../rules/aces-samples";
+import { PagePart, PageTabs } from "../frame/PageTabs";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadJson } from "../storage";
 import { ACES_COMMAND, ACES_ORDER, ACES_SUPPORT, ACES_CARD, ACES_HOME, cardHref, commandHref, orderHref, supportHref } from "./routes";
 import { downloadLibrary, fromLibraryFile, libraryOf, openAcesStorage, planLibraryImport } from "./storage";
@@ -305,191 +306,201 @@ export default function CardLibraryPage() {
         </section>
       )}
 
-      <section className="bt-section" aria-labelledby="aces-decks">
-        <h2 id="aces-decks" ref={headingRef} tabIndex={-1}>
-          Behaviour decks
-        </h2>
-        {storage && cards.length === 0 ? (
-          <p ref={emptyRef} tabIndex={-1}>
-            No behaviour cards recorded yet.
-          </p>
-        ) : (
-          <ul className="bt-list">
-            {decks.map((d) => (
-              <li key={d.key} className="bt-row aces-deck">
-                <h3 className="aces-deck__name">{d.key}</h3>
-                <p className="aces-deck__words">{`${cards.filter((c) => deckKey(c) === d.key).every(isSample) ? "Sample deck. " : ""}${deckWords(d)}`}</p>
-                <ul className="bt-list aces-deck__cards">
-                  {cards
-                    .filter((c) => deckKey(c) === d.key)
-                    .sort((a, b) => a.position - b.position)
-                    .map((c) => {
-                      const name = `${d.key} card ${String(c.position)}${c.copy ? `, ${c.copy}` : ""}`;
-                      return (
-                        <li key={c.id} className="bt-row">
-                          <span className="bt-row__text">
-                            {`Card ${String(c.position)} of ${String(c.of)}${c.copy ? `, ${c.copy}` : ""}`}
-                            <span className="bt-row__credit">{`${isSample(c) ? "Sample. " : ""}${{ full: "Both sides in full", movement: "Movement side", combat: "Combat side", identity: "Identity only" }[cardLevel(c)]}`}</span>
-                          </span>
-                          <span className="bt-row__actions">
-                            <Link className="bt-button" aria-label={`Open ${name}`} to={cardHref(c.id)}>
-                              Open
-                            </Link>
-                            <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${name} as another copy`} onClick={() => void duplicate(c)}>
-                              Duplicate
-                            </button>
-                            <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={(event) => { askDelete({ kind: "aces-card", id: c.id, name }, event.currentTarget); }}>
-                              Delete
-                            </button>
-                          </span>
-                        </li>
-                      );
-                    })}
-                </ul>
-              </li>
-            ))}
-          </ul>
-        )}
-        {broken.length > 0 && (
-          <ul className="bt-list">
-            {broken.map((e) => (
-              <li key={`${e.kind}-${e.id}`} className="bt-row">
-                <span className="bt-row__text">{`This saved ${KIND_WORDS[e.kind]} cannot be read. ${e.unreadable ?? ""}`}</span>
+      <PageTabs label="Your cards">
+        <PagePart id="decks" name="Behaviour decks">
+          <section className="bt-section" aria-labelledby="aces-decks">
+            <h2 id="aces-decks" ref={headingRef} tabIndex={-1}>
+              Behaviour decks
+            </h2>
+            {storage && cards.length === 0 ? (
+              <p ref={emptyRef} tabIndex={-1}>
+                No behaviour cards recorded yet.
+              </p>
+            ) : (
+              <ul className="bt-list">
+                {decks.map((d) => (
+                  <li key={d.key} className="bt-row aces-deck">
+                    <h3 className="aces-deck__name">{d.key}</h3>
+                    <p className="aces-deck__words">{`${cards.filter((c) => deckKey(c) === d.key).every(isSample) ? "Sample deck. " : ""}${deckWords(d)}`}</p>
+                    <ul className="bt-list aces-deck__cards">
+                      {cards
+                        .filter((c) => deckKey(c) === d.key)
+                        .sort((a, b) => a.position - b.position)
+                        .map((c) => {
+                          const name = `${d.key} card ${String(c.position)}${c.copy ? `, ${c.copy}` : ""}`;
+                          return (
+                            <li key={c.id} className="bt-row">
+                              <span className="bt-row__text">
+                                {`Card ${String(c.position)} of ${String(c.of)}${c.copy ? `, ${c.copy}` : ""}`}
+                                <span className="bt-row__credit">{`${isSample(c) ? "Sample. " : ""}${{ full: "Both sides in full", movement: "Movement side", combat: "Combat side", identity: "Identity only" }[cardLevel(c)]}`}</span>
+                              </span>
+                              <span className="bt-row__actions">
+                                <Link className="bt-button" aria-label={`Open ${name}`} to={cardHref(c.id)}>
+                                  Open
+                                </Link>
+                                <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${name} as another copy`} onClick={() => void duplicate(c)}>
+                                  Duplicate
+                                </button>
+                                <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={(event) => { askDelete({ kind: "aces-card", id: c.id, name }, event.currentTarget); }}>
+                                  Delete
+                                </button>
+                              </span>
+                            </li>
+                          );
+                        })}
+                    </ul>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {broken.length > 0 && (
+              <ul className="bt-list">
+                {broken.map((e) => (
+                  <li key={`${e.kind}-${e.id}`} className="bt-row">
+                    <span className="bt-row__text">{`This saved ${KIND_WORDS[e.kind]} cannot be read. ${e.unreadable ?? ""}`}</span>
+                    <span className="bt-row__actions">
+                      <button type="button" className="bt-button bt-button--secondary" onClick={() => void exportRaw(e)}>
+                        Export raw
+                      </button>
+                      <button type="button" className="bt-button bt-button--secondary" onClick={(event) => { askDelete({ kind: e.kind, id: e.id, name: "this card" }, event.currentTarget); }}>
+                        Delete
+                      </button>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {confirming && (
+              <div
+                className="bt-confirm"
+                role="group"
+                aria-label="Confirm delete"
+                onKeyDown={(event) => {
+                  if (event.key === "Escape") cancel();
+                }}
+              >
+                <p>{`Delete ${confirming.name}? This cannot be undone.`}</p>
                 <span className="bt-row__actions">
-                  <button type="button" className="bt-button bt-button--secondary" onClick={() => void exportRaw(e)}>
-                    Export raw
-                  </button>
-                  <button type="button" className="bt-button bt-button--secondary" onClick={(event) => { askDelete({ kind: e.kind, id: e.id, name: "this card" }, event.currentTarget); }}>
+                  <button type="button" className="bt-button" onClick={() => void remove(confirming)}>
                     Delete
                   </button>
+                  <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
+                    Keep
+                  </button>
                 </span>
-              </li>
-            ))}
-          </ul>
-        )}
-        {confirming && (
-          <div
-            className="bt-confirm"
-            role="group"
-            aria-label="Confirm delete"
-            onKeyDown={(event) => {
-              if (event.key === "Escape") cancel();
-            }}
-          >
-            <p>{`Delete ${confirming.name}? This cannot be undone.`}</p>
-            <span className="bt-row__actions">
-              <button type="button" className="bt-button" onClick={() => void remove(confirming)}>
-                Delete
-              </button>
-              <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
-                Keep
-              </button>
-            </span>
-          </div>
-        )}
-        {conflicts && (
-          <div className="bt-confirm" role="group" aria-label="Replace changed cards">
-            <p>{`${plural(conflicts.length, "card")} in the file differ from the ones you have saved under the same name. Replace yours with the file's?`}</p>
-            <span className="bt-row__actions">
-              <button type="button" ref={replaceRef} className="bt-button" onClick={() => void replaceConflicts()}>
-                Replace
-              </button>
-              <button type="button" className="bt-button bt-button--secondary" onClick={() => { setConflicts(undefined); say("Kept your saved cards."); }}>
-                Keep mine
-              </button>
-            </span>
-          </div>
-        )}
-      </section>
-
-      <section className="bt-section" aria-labelledby="aces-commands">
-        <h2 id="aces-commands">Command decks</h2>
-        {storage && commands.length === 0 ? (
-          <p>No command cards recorded yet.</p>
-        ) : (
-          <ul className="bt-list">
-            {commandDecks.map((d) => (
-              <li key={d.key} className="bt-row aces-deck">
-                <h3 className="aces-deck__name">{d.key}</h3>
-                <p className="aces-deck__words">{d.missing.length === 0 ? "All five cards, A to E, recorded." : `Recorded ${d.have.join(", ")}. Missing ${d.missing.join(", ")}.`}</p>
-                <ul className="bt-list aces-deck__cards">
-                  {commands
-                    .filter((c) => commandKey(c) === d.key)
-                    .sort((a, b) => a.letter.localeCompare(b.letter))
-                    .map((c) => {
-                      const name = `${d.key} card ${c.letter}`;
-                      return <CardRow key={c.id} text={`Card ${c.letter}, ${String(c.position)} of ${String(c.of)}`} credit={`${isSample(c) ? "Sample. " : ""}${c.orders.length + c.strategy.length === 0 ? "Identity only" : "Recorded"}`} name={name} to={commandHref(c.id)} onDelete={(el) => { askDelete({ kind: "aces-command", id: c.id, name }, el); }} />;
-                    })}
+              </div>
+            )}
+            {conflicts && (
+              <div className="bt-confirm" role="group" aria-label="Replace changed cards">
+                <p>{`${plural(conflicts.length, "card")} in the file differ from the ones you have saved under the same name. Replace yours with the file's?`}</p>
+                <span className="bt-row__actions">
+                  <button type="button" ref={replaceRef} className="bt-button" onClick={() => void replaceConflicts()}>
+                    Replace
+                  </button>
+                  <button type="button" className="bt-button bt-button--secondary" onClick={() => { setConflicts(undefined); say("Kept your saved cards."); }}>
+                    Keep mine
+                  </button>
+                </span>
+              </div>
+            )}
+          </section>
+        </PagePart>
+        <PagePart id="commands" name="Command decks">
+          <section className="bt-section" aria-labelledby="aces-commands">
+            <h2 id="aces-commands">Command decks</h2>
+            {storage && commands.length === 0 ? (
+              <p>No command cards recorded yet.</p>
+            ) : (
+              <ul className="bt-list">
+                {commandDecks.map((d) => (
+                  <li key={d.key} className="bt-row aces-deck">
+                    <h3 className="aces-deck__name">{d.key}</h3>
+                    <p className="aces-deck__words">{d.missing.length === 0 ? "All five cards, A to E, recorded." : `Recorded ${d.have.join(", ")}. Missing ${d.missing.join(", ")}.`}</p>
+                    <ul className="bt-list aces-deck__cards">
+                      {commands
+                        .filter((c) => commandKey(c) === d.key)
+                        .sort((a, b) => a.letter.localeCompare(b.letter))
+                        .map((c) => {
+                          const name = `${d.key} card ${c.letter}`;
+                          return <CardRow key={c.id} text={`Card ${c.letter}, ${String(c.position)} of ${String(c.of)}`} credit={`${isSample(c) ? "Sample. " : ""}${c.orders.length + c.strategy.length === 0 ? "Identity only" : "Recorded"}`} name={name} to={commandHref(c.id)} onDelete={(el) => { askDelete({ kind: "aces-command", id: c.id, name }, el); }} />;
+                        })}
+                    </ul>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
+        </PagePart>
+        <PagePart id="orders" name="Special orders">
+          <section className="bt-section" aria-labelledby="aces-orders">
+            <h2 id="aces-orders">Special orders</h2>
+            {orders.length === 0 ? (
+              <p>No special order cards recorded yet.</p>
+            ) : (
+              <>
+                <p>{`${String(ordersHave.length)} of 5 recorded${ordersMissing.length > 0 ? `. Missing ${ordersMissing.map((o) => o.label).join(", ")}` : ""}.`}</p>
+                <ul className="bt-list">
+                  {orders.map((c) => {
+                    const name = `${ACES_SPECIAL_ORDERS.find((o) => o.id === c.order)?.label ?? c.order} special order`;
+                    return <CardRow key={c.id} text={name} credit={`${isSample(c) ? "Sample. " : ""}${c.column || c.preFilters?.length || c.spotter?.length ? "Recorded" : "Order only"}`} name={name} to={orderHref(c.id)} onDelete={(el) => { askDelete({ kind: "aces-order", id: c.id, name }, el); }} />;
+                  })}
                 </ul>
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
+              </>
+            )}
+          </section>
+        </PagePart>
+        <PagePart id="supports" name="Support cards">
+          <section className="bt-section" aria-labelledby="aces-supports">
+            <h2 id="aces-supports">Support cards</h2>
+            {supports.length === 0 ? (
+              <p>No support cards recorded yet.</p>
+            ) : (
+              <ul className="bt-list">
+                {[...supports]
+                  .sort((a, b) => a.name.localeCompare(b.name))
+                  .map((c) => (
+                    <CardRow key={c.id} text={c.name} credit={`${isSample(c) ? "Sample. " : ""}Cost ${String(c.cost)}, target number ${String(c.tn)}, damage ${String(c.damage)}${c.area ? ", area" : ""}`} name={`${c.name} support card`} to={supportHref(c.id)} onDelete={(el) => { askDelete({ kind: "aces-support", id: c.id, name: `${c.name} support card` }, el); }} />
+                  ))}
+              </ul>
+            )}
+          </section>
+        </PagePart>
+        <PagePart id="add" name="Add a card">
+          <section className="bt-section" aria-labelledby="aces-add">
+            <h2 id="aces-add">Add a card</h2>
+            <p>
+              <Link className="bt-button" to={ACES_CARD}>
+                Add a behaviour card
+              </Link>{" "}
+              <Link className="bt-button" to={ACES_COMMAND}>
+                Add a command card
+              </Link>{" "}
+              <Link className="bt-button" to={ACES_ORDER}>
+                Add a special order card
+              </Link>{" "}
+              <Link className="bt-button" to={ACES_SUPPORT}>
+                Add a support card
+              </Link>
+            </p>
+          </section>
+        </PagePart>
+        <PagePart id="file" name="Library file">
+          <section className="bt-section" aria-labelledby="aces-file">
+            <h2 id="aces-file">Your library file</h2>
+            <p className="bt-hint">The file holds your cards and your private notes, nothing else. Keep it as your own backup.</p>
+            <p>
+              <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadLibrary(libraryOf(records)); say("Export started."); }}>
+                Export library
+              </button>
+            </p>
+            <div className="bt-field">
+              <label htmlFor="aces-file-in">Import a library file</label>
+              <input id="aces-file-in" type="file" accept="application/json,.json" disabled={!storage} onChange={(event) => void upload(event)} />
+            </div>
+          </section>
+        </PagePart>
+      </PageTabs>
 
-      <section className="bt-section" aria-labelledby="aces-orders">
-        <h2 id="aces-orders">Special orders</h2>
-        {orders.length === 0 ? (
-          <p>No special order cards recorded yet.</p>
-        ) : (
-          <>
-            <p>{`${String(ordersHave.length)} of 5 recorded${ordersMissing.length > 0 ? `. Missing ${ordersMissing.map((o) => o.label).join(", ")}` : ""}.`}</p>
-            <ul className="bt-list">
-              {orders.map((c) => {
-                const name = `${ACES_SPECIAL_ORDERS.find((o) => o.id === c.order)?.label ?? c.order} special order`;
-                return <CardRow key={c.id} text={name} credit={`${isSample(c) ? "Sample. " : ""}${c.column || c.preFilters?.length || c.spotter?.length ? "Recorded" : "Order only"}`} name={name} to={orderHref(c.id)} onDelete={(el) => { askDelete({ kind: "aces-order", id: c.id, name }, el); }} />;
-              })}
-            </ul>
-          </>
-        )}
-      </section>
-
-      <section className="bt-section" aria-labelledby="aces-supports">
-        <h2 id="aces-supports">Support cards</h2>
-        {supports.length === 0 ? (
-          <p>No support cards recorded yet.</p>
-        ) : (
-          <ul className="bt-list">
-            {[...supports]
-              .sort((a, b) => a.name.localeCompare(b.name))
-              .map((c) => (
-                <CardRow key={c.id} text={c.name} credit={`${isSample(c) ? "Sample. " : ""}Cost ${String(c.cost)}, target number ${String(c.tn)}, damage ${String(c.damage)}${c.area ? ", area" : ""}`} name={`${c.name} support card`} to={supportHref(c.id)} onDelete={(el) => { askDelete({ kind: "aces-support", id: c.id, name: `${c.name} support card` }, el); }} />
-              ))}
-          </ul>
-        )}
-      </section>
-
-      <section className="bt-section" aria-labelledby="aces-add">
-        <h2 id="aces-add">Add a card</h2>
-        <p>
-          <Link className="bt-button" to={ACES_CARD}>
-            Add a behaviour card
-          </Link>{" "}
-          <Link className="bt-button" to={ACES_COMMAND}>
-            Add a command card
-          </Link>{" "}
-          <Link className="bt-button" to={ACES_ORDER}>
-            Add a special order card
-          </Link>{" "}
-          <Link className="bt-button" to={ACES_SUPPORT}>
-            Add a support card
-          </Link>
-        </p>
-      </section>
-
-      <section className="bt-section" aria-labelledby="aces-file">
-        <h2 id="aces-file">Your library file</h2>
-        <p className="bt-hint">The file holds your cards and your private notes, nothing else. Keep it as your own backup.</p>
-        <p>
-          <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadLibrary(libraryOf(records)); say("Export started."); }}>
-            Export library
-          </button>
-        </p>
-        <div className="bt-field">
-          <label htmlFor="aces-file-in">Import a library file</label>
-          <input id="aces-file-in" type="file" accept="application/json,.json" disabled={!storage} onChange={(event) => void upload(event)} />
-        </div>
-      </section>
     </div>
   );
 }

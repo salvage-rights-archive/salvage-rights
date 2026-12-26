@@ -10,6 +10,7 @@ import type { AcesCampaign } from "../../rules/aces-campaign";
 import { BOOK_LABEL } from "../../data/aces-jihad";
 import type { AcesGame } from "../../rules/aces-game";
 import type { AsUnit } from "../../rules/as-unit";
+import { PagePart, PageTabs } from "../frame/PageTabs";
 import { openAsStorage } from "../as/storage";
 import type { AsStorage } from "../as/storage";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadJson } from "../storage";
@@ -230,111 +231,118 @@ export default function CampaignsPage() {
         {problem}
       </div>
 
-      <section className="bt-section" aria-labelledby="aces-camp-list">
-        <h2 id="aces-camp-list">Campaigns</h2>
-        {storage && readable.length === 0 && broken.length === 0 ? (
-          <p>No campaigns yet. Start one below, or import a file.</p>
-        ) : (
-          <ul className="bt-list">
-            {readable.map((c) => (
-              <li key={c.id} className="bt-row">
-                <span className="bt-row__text">
-                  {c.name}
-                  <span className="bt-row__credit">{`${BOOK_LABEL[c.book]}, ${difficultyRow(c.difficulty).label}, warchest ${String(warchest(c))} SP, ${plural(c.sorties.filter((s) => s.result === "win").length, "sortie")} won`}</span>
-                </span>
+      <PageTabs label="Aces campaigns">
+        <PagePart id="campaigns" name="Campaigns">
+          <section className="bt-section" aria-labelledby="aces-camp-list">
+            <h2 id="aces-camp-list">Campaigns</h2>
+            {storage && readable.length === 0 && broken.length === 0 ? (
+              <p>No campaigns yet. Start one below, or import a file.</p>
+            ) : (
+              <ul className="bt-list">
+                {readable.map((c) => (
+                  <li key={c.id} className="bt-row">
+                    <span className="bt-row__text">
+                      {c.name}
+                      <span className="bt-row__credit">{`${BOOK_LABEL[c.book]}, ${difficultyRow(c.difficulty).label}, warchest ${String(warchest(c))} SP, ${plural(c.sorties.filter((s) => s.result === "win").length, "sortie")} won`}</span>
+                    </span>
+                    <span className="bt-row__actions">
+                      <Link className="bt-button" aria-label={`Open ${c.name}`} to={campaignHref(c.id)}>
+                        Open
+                      </Link>
+                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Export ${c.name}`} onClick={() => { exportThese([c], true); }}>
+                        Export
+                      </button>
+                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${c.name}`} onClick={(event) => { askDelete({ id: c.id, name: c.name }, event.currentTarget); }}>
+                        Delete
+                      </button>
+                    </span>
+                  </li>
+                ))}
+                {broken.map((e) => (
+                  <li key={e.id} className="bt-row">
+                    <span className="bt-row__text">{`This saved campaign cannot be read. ${e.unreadable ?? ""}`}</span>
+                    <span className="bt-row__actions">
+                      <button type="button" className="bt-button bt-button--secondary" onClick={() => void exportRaw(e)}>
+                        Export raw
+                      </button>
+                      <button type="button" className="bt-button bt-button--secondary" onClick={(event) => { askDelete({ id: e.id, name: "this campaign" }, event.currentTarget); }}>
+                        Delete
+                      </button>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {confirming && (
+              <div
+                className="bt-confirm"
+                role="group"
+                aria-label="Confirm delete"
+                onKeyDown={(event) => {
+                  if (event.key === "Escape") cancel();
+                }}
+              >
+                <p>{`Delete ${confirming.name}? This cannot be undone. Export it first if you want to keep it.`}</p>
                 <span className="bt-row__actions">
-                  <Link className="bt-button" aria-label={`Open ${c.name}`} to={campaignHref(c.id)}>
-                    Open
-                  </Link>
-                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Export ${c.name}`} onClick={() => { exportThese([c], true); }}>
-                    Export
-                  </button>
-                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${c.name}`} onClick={(event) => { askDelete({ id: c.id, name: c.name }, event.currentTarget); }}>
+                  <button type="button" className="bt-button" onClick={() => void remove(confirming)}>
                     Delete
                   </button>
-                </span>
-              </li>
-            ))}
-            {broken.map((e) => (
-              <li key={e.id} className="bt-row">
-                <span className="bt-row__text">{`This saved campaign cannot be read. ${e.unreadable ?? ""}`}</span>
-                <span className="bt-row__actions">
-                  <button type="button" className="bt-button bt-button--secondary" onClick={() => void exportRaw(e)}>
-                    Export raw
-                  </button>
-                  <button type="button" className="bt-button bt-button--secondary" onClick={(event) => { askDelete({ id: e.id, name: "this campaign" }, event.currentTarget); }}>
-                    Delete
+                  <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
+                    Keep
                   </button>
                 </span>
-              </li>
-            ))}
-          </ul>
-        )}
-        {confirming && (
-          <div
-            className="bt-confirm"
-            role="group"
-            aria-label="Confirm delete"
-            onKeyDown={(event) => {
-              if (event.key === "Escape") cancel();
-            }}
-          >
-            <p>{`Delete ${confirming.name}? This cannot be undone. Export it first if you want to keep it.`}</p>
-            <span className="bt-row__actions">
-              <button type="button" className="bt-button" onClick={() => void remove(confirming)}>
-                Delete
-              </button>
-              <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={cancel}>
-                Keep
-              </button>
-            </span>
-          </div>
-        )}
-        {pending && (
-          <div className="bt-confirm" role="group" aria-label="Campaigns that are already here">
-            <p>{`${[pending.conflicts.length > 0 ? plural(pending.conflicts.length, "campaign") : "", pending.cards.length > 0 ? plural(pending.cards.length, "card") : "", pending.games.length > 0 ? plural(pending.games.length, "game") : ""].filter((w) => w !== "").join(", ")} in the file ${pending.conflicts.length + pending.cards.length + pending.games.length === 1 ? "has" : "have"} the same id as ${pending.conflicts.length + pending.cards.length + pending.games.length === 1 ? "one" : "ones"} you have saved, with other contents. Replace yours, or keep both?`}</p>
-            <span className="bt-row__actions">
-              <button type="button" ref={replaceRef} className="bt-button" onClick={() => void settle("replace")}>
-                Replace mine
-              </button>
-              <button type="button" className="bt-button bt-button--secondary" onClick={() => void settle("both")}>
-                Keep both
-              </button>
-            </span>
-          </div>
-        )}
-        {left.length > 0 && (
-          <section aria-labelledby="aces-camp-left" className="bt-section">
-            <h3 id="aces-camp-left">What we could not carry over</h3>
-            {left.map((l) => (
-              <div key={l.name}>
-                <h4>{l.name}</h4>
-                <ul>
-                  {l.lines.map((line) => (
-                    <li key={line}>{line}</li>
-                  ))}
-                </ul>
               </div>
-            ))}
+            )}
+            {pending && (
+              <div className="bt-confirm" role="group" aria-label="Campaigns that are already here">
+                <p>{`${[pending.conflicts.length > 0 ? plural(pending.conflicts.length, "campaign") : "", pending.cards.length > 0 ? plural(pending.cards.length, "card") : "", pending.games.length > 0 ? plural(pending.games.length, "game") : ""].filter((w) => w !== "").join(", ")} in the file ${pending.conflicts.length + pending.cards.length + pending.games.length === 1 ? "has" : "have"} the same id as ${pending.conflicts.length + pending.cards.length + pending.games.length === 1 ? "one" : "ones"} you have saved, with other contents. Replace yours, or keep both?`}</p>
+                <span className="bt-row__actions">
+                  <button type="button" ref={replaceRef} className="bt-button" onClick={() => void settle("replace")}>
+                    Replace mine
+                  </button>
+                  <button type="button" className="bt-button bt-button--secondary" onClick={() => void settle("both")}>
+                    Keep both
+                  </button>
+                </span>
+              </div>
+            )}
+            {left.length > 0 && (
+              <section aria-labelledby="aces-camp-left" className="bt-section">
+                <h3 id="aces-camp-left">What we could not carry over</h3>
+                {left.map((l) => (
+                  <div key={l.name}>
+                    <h4>{l.name}</h4>
+                    <ul>
+                      {l.lines.map((line) => (
+                        <li key={line}>{line}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </section>
+            )}
           </section>
-        )}
-      </section>
+        </PagePart>
+        <PagePart id="new" name="New campaign">
+          {storage && <NewCampaignForm storage={storage} units={units} />}
+        </PagePart>
+        <PagePart id="file" name="Campaign file">
+          <section className="bt-section" aria-labelledby="aces-camp-file">
+            <h2 id="aces-camp-file">Your campaign file</h2>
+            <p className="bt-hint">A file holds your campaigns and the Alpha Strike units their rosters use. You can also import the Aces campaigns from a BattleTech Tools backup file. Its AcesExport.json file brings your cards, the game in progress and the units they use as well.</p>
+            <p>
+              <button type="button" className="bt-button bt-button--secondary" disabled={readable.length === 0} onClick={() => { exportThese(readable, false); }}>
+                Export all campaigns
+              </button>
+            </p>
+            <div className="bt-field">
+              <label htmlFor="aces-camp-in">Import a campaign file or a BattleTech Tools backup</label>
+              <input id="aces-camp-in" type="file" accept="application/json,.json" disabled={!storage} onChange={(event) => void upload(event)} />
+            </div>
+          </section>
+        </PagePart>
+      </PageTabs>
 
-      <section className="bt-section" aria-labelledby="aces-camp-file">
-        <h2 id="aces-camp-file">Your campaign file</h2>
-        <p className="bt-hint">A file holds your campaigns and the Alpha Strike units their rosters use. You can also import the Aces campaigns from a BattleTech Tools backup file. Its AcesExport.json file brings your cards, the game in progress and the units they use as well.</p>
-        <p>
-          <button type="button" className="bt-button bt-button--secondary" disabled={readable.length === 0} onClick={() => { exportThese(readable, false); }}>
-            Export all campaigns
-          </button>
-        </p>
-        <div className="bt-field">
-          <label htmlFor="aces-camp-in">Import a campaign file or a BattleTech Tools backup</label>
-          <input id="aces-camp-in" type="file" accept="application/json,.json" disabled={!storage} onChange={(event) => void upload(event)} />
-        </div>
-      </section>
-
-      {storage && <NewCampaignForm storage={storage} units={units} />}
     </div>
   );
 }

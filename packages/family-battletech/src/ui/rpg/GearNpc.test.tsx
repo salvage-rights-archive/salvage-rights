@@ -1,7 +1,7 @@
 // The equipment step and the NPC adder, driven the way a player drives them. Gear is the five laser pistols of BattleTechnology Issue 0101
 // (1987): offered in the Second Edition, absent from the First, Licensed non-canon where a later book carries it.
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
@@ -16,6 +16,9 @@ import RpgBookPage from "./RpgBookPage";
 import { openCharacterStorage } from "./storage";
 import { openNpcStorage } from "./npcStorage";
 import type { RpgModule, StepDef } from "../../rpg/engine/module";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();

@@ -3,6 +3,7 @@ import { Fragment } from "react";
 import { Link } from "react-router";
 import { LIVE_CONVERTERS, OLD_CONVERTERS, UNREAD_PROGRAMS } from "../data/converters";
 import type { Converter, ConverterLink } from "../data/converters";
+import { PagePart, PageTabs } from "./frame/PageTabs";
 import { classicTypeRow, homeHref } from "./classicTypes";
 
 const Out = ({ link, program }: { link: ConverterLink; program: string }) => (
@@ -69,34 +70,42 @@ export default function ConvertersPage() {
         </Link>
       </p>
       <p>These are the programs whose design files open here. Choose the kind of unit, then the file, under Import on that page. You do not need the program itself.</p>
-      <Table id="bt-converters-live" title="Programs and sites of today" intro="These are still kept up, or still run." rows={LIVE_CONVERTERS} />
-      <Table id="bt-converters-old" title="Old builders" intro="We worked these formats out from saved files. The import says so when a file holds something we could not place." rows={OLD_CONVERTERS} />
-      <section className="bt-section">
-        <h2 id="bt-converters-unread">Not read yet</h2>
-        <p>These programs save designs in formats of their own, and the app cannot open them so far. If you have files from one, send us a few: the more there are, the surer the reader.</p>
-        <div className="bt-aids__scroll" tabIndex={0} role="region" aria-labelledby="bt-converters-unread">
-          <table aria-labelledby="bt-converters-unread">
-            <thead>
-              <tr>
-                <th scope="col">Program</th>
-                <th scope="col">What it builds</th>
-                <th scope="col">Where to get it</th>
-              </tr>
-            </thead>
-            <tbody>
-              {UNREAD_PROGRAMS.map((row) => (
-                <tr key={row.program}>
-                  <th scope="row">{row.program}</th>
-                  <td>{row.makes}</td>
-                  <td>
-                    <Out link={row.link} program={row.program} />
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
+      <PageTabs label="Programs">
+        <PagePart id="today" name="Of today">
+          <Table id="bt-converters-live" title="Programs and sites of today" intro="These are still kept up, or still run." rows={LIVE_CONVERTERS} />
+        </PagePart>
+        <PagePart id="old" name="Old builders">
+          <Table id="bt-converters-old" title="Old builders" intro="We worked these formats out from saved files. The import says so when a file holds something we could not place." rows={OLD_CONVERTERS} />
+        </PagePart>
+        <PagePart id="unread" name="Not read yet">
+          <section className="bt-section">
+            <h2 id="bt-converters-unread">Not read yet</h2>
+            <p>These programs save designs in formats of their own, and the app cannot open them so far. If you have files from one, send us a few: the more there are, the surer the reader.</p>
+            <div className="bt-aids__scroll" tabIndex={0} role="region" aria-labelledby="bt-converters-unread">
+              <table aria-labelledby="bt-converters-unread">
+                <thead>
+                  <tr>
+                    <th scope="col">Program</th>
+                    <th scope="col">What it builds</th>
+                    <th scope="col">Where to get it</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {UNREAD_PROGRAMS.map((row) => (
+                    <tr key={row.program}>
+                      <th scope="row">{row.program}</th>
+                      <td>{row.makes}</td>
+                      <td>
+                        <Out link={row.link} program={row.program} />
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </PagePart>
+      </PageTabs>
     </div>
   );
 }

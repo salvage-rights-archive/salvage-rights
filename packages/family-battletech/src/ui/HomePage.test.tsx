@@ -1,6 +1,6 @@
 import "fake-indexeddb/auto";
 import { jbtSave } from "../rules/builder-files/fixtures";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router";
@@ -12,6 +12,9 @@ import HomePage from "./HomePage";
 import { AERO_HOME } from "./aero/routes";
 import { openAeroStorage } from "./aero/storage";
 import { openFamilyStorage, toLibraryFile, toMechFile, toOmniFile } from "./storage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 const control = vi.hoisted(() => ({ persistent: true, failSave: false, failCatalog: false, opening: null as Promise<void> | null }));
 
@@ -68,13 +71,8 @@ describe("Classic BattleTech home", () => {
     renderHome();
     expect(await screen.findByRole("heading", { level: 1, name: "Classic BattleTech" })).toBeTruthy();
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    // The game's picture says in its alt text that it was generated, and shows no label or caption.
-    const picture = screen.getByRole("img", { name: /soldiers cutting up a squat walking war machine/ });
-    expect(picture.getAttribute("alt")).toBe(
-      "Two soldiers cutting up a squat walking war machine with a torch in a rocky canyon, tools scattered on the ground. (AI-generated)",
-    );
-    expect(picture.closest("figure")?.querySelector("figcaption")).toBeNull();
-    expect(screen.queryByText(/^Picture:|AI-generated image/)).toBeNull();
+    // The pictures of the games stand on the family's front page, not over the work.
+    expect(screen.queryByRole("img", { name: /squat walking war machine/ })).toBeNull();
     // The empty-list picture says the same in its alt text.
     expect(await screen.findByRole("img", { name: /empty repair bay.* \(AI-generated\)$/ })).toBeTruthy();
     const select = await screen.findByLabelText<HTMLSelectElement>("Edition");
@@ -374,12 +372,11 @@ describe("Classic BattleTech home", () => {
 
   it("takes one of the box's ready-made 'Mechs into Your 'Mechs as a design of this edition, under an id of its own", async () => {
     const user = userEvent.setup();
-    renderHome();
+    renderHome("?tab=ready");
     const select = await screen.findByLabelText<HTMLSelectElement>("Edition");
     await user.selectOptions(select, "fourth-edition");
     await user.click(await screen.findByRole("button", { name: "Add COM-2D Commando" }, { timeout: 5000 }));
-    const status = await screen.findByRole("status");
-    await waitFor(() => expect(status.textContent).toBe("Added Commando to your 'Mechs."));
+    await waitFor(() => expect(screen.getAllByRole("status").map((status) => status.textContent)).toContain("Added Commando to your 'Mechs."));
     const mine = screen.getByRole("region", { name: "Your 'Mechs" });
     const row = (await within(mine).findByText("Commando COM-2D")).closest("li");
     expect(row?.textContent).toMatch(/25 tons/);
@@ -391,27 +388,21 @@ describe("Classic BattleTech home", () => {
     expect(entry?.record?.id).not.toBe("fourth-edition-box-com-2d");
   });
 
-  it.each(["total-warfare", "bcr-tm"])("lists the ready-made designs of %s only when a button asks for them, and hides them again", async (edition) => {
+  it.each(["total-warfare", "bcr-tm"])("lists the ready-made designs of %s only in their own tab", async (edition) => {
     const user = userEvent.setup();
     renderHome();
     await user.selectOptions(await screen.findByLabelText<HTMLSelectElement>("Edition"), edition);
-    const show = await screen.findByRole("button", { name: "Show ready-made designs" });
-    expect(show.getAttribute("aria-expanded")).toBe("false");
+    const tab = await screen.findByRole("tab", { name: "Ready-made" });
+    expect(tab.getAttribute("aria-selected")).toBe("false");
     expect(screen.queryByRole("button", { name: "Add PLG-1N Pillager" })).toBeNull();
-    await user.click(show);
+    await user.click(tab);
+    expect(tab.getAttribute("aria-selected")).toBe("true");
     expect(await screen.findByRole("button", { name: "Add PLG-1N Pillager" }, { timeout: 5000 })).toBeTruthy();
-    const hide = screen.getByRole("button", { name: "Hide ready-made designs" });
-    expect(hide.getAttribute("aria-expanded")).toBe("true");
-    await user.click(hide);
-    expect(screen.queryByRole("button", { name: "Add PLG-1N Pillager" })).toBeNull();
-    // An older edition lists its designs unasked, so it has no such button.
-    await user.selectOptions(screen.getByLabelText<HTMLSelectElement>("Edition"), "manual-1987");
-    expect(screen.queryByRole("button", { name: "Show ready-made designs" })).toBeNull();
   });
 
   it.each(["manual-1987", "compendium-1990", "master-rules-1998"])("lists the magazines' designs on a page set straight to %s, which has no box of its own", async (edition) => {
     const user = userEvent.setup();
-    renderHome();
+    renderHome("?tab=ready");
     await user.selectOptions(await screen.findByLabelText<HTMLSelectElement>("Edition"), edition);
     expect(await screen.findByRole("button", { name: "Add PLG-1N Pillager" }, { timeout: 5000 })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Add HdG-2B Hedgehog" })).toBeTruthy();

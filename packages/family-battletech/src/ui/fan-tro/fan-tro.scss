@@ -1137,3 +1137,28 @@
     column-gap: var(--sr-space-4);
   }
 }
+
+.ft-rules-used ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 var(--sr-space-3);
+    border-top: var(--sr-border) solid var(--sr-line);
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+  }
+
+  span {
+    color: var(--sr-ink-muted);
+  }
+}

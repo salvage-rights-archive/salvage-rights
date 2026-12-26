@@ -1,7 +1,7 @@
 // Infantry and battle armor on screen at Level Three under Master Rules, Revised (plan 9, task 9): the rules level control in both editors and the new-unit form, the platoon types of Maximum Tech (pp. 40-41) and
 // the special equipment of pp. 38-42 offered from Level Three and not before. Figures are those of rules/master-rules-level-three-units.test.ts. The Battle Value of each is task 12's.
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, configure, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, RouterProvider, createMemoryRouter, useLocation } from "react-router";
@@ -17,6 +17,9 @@ import HomePage from "./HomePage";
 import InfantryEditorPage from "./infantry/InfantryEditorPage";
 import { INFANTRY_EDITOR } from "./infantry/routes";
 import { openInfantryStorage } from "./infantry/storage";
+
+// What is in a tab that is not open counts too: the tabs have tests of their own.
+configure({ defaultHidden: true });
 
 const MR = "master-rules-revised";
 const entry = (id: string) => [...U.platoons.entries, ...U.levelThree!.platoons].find((p) => p.id === id)!;

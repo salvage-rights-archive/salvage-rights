@@ -15,6 +15,8 @@ export const FAN_TRO_HOME = "/battletech/fan-tros/home";
 export const FAN_UNITS_PAGE = "/battletech/fan-tros/units";
 export const MORDEL_UNITS_PAGE = "/battletech/fan-tros/units/mordel";
 export const GEAR_PAGE = "/battletech/fan-tros/gear";
+/** What people carry and wear, from the role-playing side. */
+export const PERSONNEL_PAGE = "/battletech/role-playing/gear";
 export const RULES_PAGE = "/battletech/fan-tros/rules";
 export const SCENARIOS_PAGE = "/battletech/fan-tros/scenarios";
 export const PLANETS_PAGE = "/battletech/fan-tros/planets";

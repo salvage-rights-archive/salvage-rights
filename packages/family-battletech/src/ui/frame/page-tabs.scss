@@ -1,0 +1,124 @@
+// The tabs of a page (PageTabs.tsx): one row on a laptop and a tablet, wrapped on a phone.
+.bt-tabs {
+  &__tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--sr-space-1);
+    margin: var(--sr-space-2) 0 var(--sr-space-3);
+    border-bottom: 2px solid var(--sr-line-strong);
+
+    button {
+      min-height: 44px;
+      margin-bottom: -2px;
+      padding: 0 14px;
+      background: none;
+      border: 0;
+      border-bottom: 4px solid transparent;
+      color: var(--sr-ink-muted);
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+
+      span {
+        font-weight: 400;
+      }
+
+      &:hover {
+        background: var(--sr-surface-alt);
+        color: var(--sr-ink);
+      }
+
+      &[aria-selected="true"] {
+        border-bottom-color: var(--sr-accent);
+        color: var(--sr-ink);
+      }
+
+      &:focus-visible {
+        outline: 3px solid var(--sr-focus);
+        outline-offset: -3px;
+      }
+    }
+  }
+
+  &__picker {
+    margin: var(--sr-space-2) 0 var(--sr-space-3);
+
+    label {
+      display: block;
+      font-size: .95rem;
+    }
+
+    select {
+      width: 100%;
+      min-height: 44px;
+    }
+  }
+
+  &__part[hidden] {
+    display: none;
+  }
+
+  // The tab already names the part: the heading that says it again is left to screen readers.
+  @media screen {
+    &__part > section:first-child > h2:first-child:not(:focus) {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+
+  &__part > .bt-section:first-child {
+    margin-top: 0;
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .bt-tabs__tabs button {
+    padding: 0 10px;
+  }
+}
+
+@media (min-width: 48rem) {
+  .bt-tabs--side {
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    gap: 0 var(--sr-space-4);
+    align-items: start;
+    margin-top: var(--sr-space-2);
+
+    .bt-tabs__tabs {
+      flex-direction: column;
+      margin: 0;
+      border: 0;
+
+      button {
+        margin: 0;
+        padding: 4px 12px;
+        border-bottom: 0;
+        border-left: 4px solid var(--sr-line);
+        text-align: left;
+
+        &[aria-selected="true"] {
+          background: var(--sr-surface);
+          border-left-color: var(--sr-accent);
+        }
+      }
+    }
+
+    // Every part shares the one cell beside the list.
+    .bt-tabs__part {
+      grid-column: 2;
+      grid-row: 1;
+    }
+  }
+}
+
+@media print {
+  .bt-tabs__tabs {
+    display: none;
+  }
+}

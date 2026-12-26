@@ -4,7 +4,6 @@ import { Link } from "react-router";
 import { GAME_ART } from "../../artwork/games";
 import { openCampaignStorage } from "../aces/campaign-storage";
 import { ACES_CAMPAIGNS } from "../aces/routes";
-import GamePicture from "../GamePicture";
 import { STORAGE_READ_FAILED } from "../storage";
 import { AS_CAMPAIGNS } from "./routes";
 import { openAsCampaignStorage } from "./storage";
@@ -51,7 +50,6 @@ export default function CampaignHomePage() {
     <div className="sr-page">
       <h1>Campaign play</h1>
       <p>One battle leads to the next. Choose the game you play your campaign in.</p>
-      <GamePicture game="campaign-play" />
       <div role="alert" className="bt-problem">
         {problem}
       </div>
