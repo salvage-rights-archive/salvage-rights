@@ -219,7 +219,7 @@ describe("the map page", () => {
     await opened(PlanetsPage, "/?q=omi&kind=invented");
     expect(screen.getByRole("button", { name: /^Omi / })).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: /^Choose creators/ }));
-    const dialog = screen.getByRole("dialog", { name: "Whose planets to show" });
+    const dialog = await screen.findByRole("dialog", { name: "Whose planets to show" });
     expect(within(dialog).getAllByRole("checkbox")).toHaveLength(6);
     fireEvent.click(within(dialog).getByRole("checkbox", { name: /^James the Dark/ }));
     fireEvent.click(within(dialog).getByRole("button", { name: "Done" }));
@@ -231,7 +231,8 @@ describe("the map page", () => {
     await opened(PlanetsPage, "/?at=omi");
     expect(within(card()).getByText("Omi is by James the Dark, whose planets are hidden.")).toBeTruthy();
     fireEvent.click(within(card()).getByRole("button", { name: "Show them" }));
-    expect(within(card()).getByRole("heading", { name: "Omi" })).toBeTruthy();
+    // The map can still be settling after it loads, so the card may follow the click a moment later.
+    expect(await within(card()).findByRole("heading", { name: "Omi" })).toBeTruthy();
     fireEvent.click(screen.getByRole("checkbox", { name: "Custom planets" }));
     expect(within(card()).queryByRole("heading", { name: "Omi" })).toBeNull();
     expect(screen.getByRole<HTMLButtonElement>("button", { name: /^Choose creators/ }).disabled).toBe(true);
