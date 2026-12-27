@@ -73,7 +73,8 @@ To update a game or go back a version, change `version` and `commit`. Every publ
     work.
 
 - **`sw.js`**, its own offline worker, with its own folder as the scope. It downloads no hidden file (a name that starts with a dot): GitHub
-  Pages does not publish those, and one missing file stops the whole download. The build refuses such a game.
+  Pages does not publish those, and one missing file stops the whole download. The build refuses such a game. An update should take the files that
+  have not changed from the version on the device, as the wrapper's own worker does (`packages/host/vite/pwa-plugin.ts`).
 - **`bytes`** counts every file the worker keeps. Players see it as the space needed before they add the game.
 
 ## Added, updated, removed

@@ -78,15 +78,22 @@ export function manifestJson(options: PwaOptions): string {
   )}\n`;
 }
 
+/** What tells one content of a file from another: enough of its SHA-256 to compare a player's copy with. The worker works out the same. */
+export const fileHash = (content: Uint8Array | string): string => createHash("sha256").update(content).digest("hex").slice(0, 20);
+
+/** A file the worker keeps: its address and its fileHash. */
+export type KeptFile = readonly [url: string, hash: string];
+
 /**
  * The service worker, written out by hand (no library). The page URLs are absolute paths under the base. Behaviour:
- * install fetches every file fresh into a cache named for the version; the new worker then waits until the page asks
+ * install fills a cache named for the version, with the older version's copy of each file that has not changed and a fresh
+ * download of the others; the new worker then waits until the page asks
  * it to take over; activation deletes the older caches; same-origin GETs come from the cache; a page navigation is
  * answered with the app shell (the SPA decides what to show), so deep links work offline. Everything else is left
  * to the network untouched. So is every address of a game with a folder of its own (`games`, by id): the game's
  * own worker answers it once the game is on the device. A game that uses this worker passes its own `prefix`.
  */
-export function serviceWorkerSource(version: string, base: string, urls: string[], options: { games?: readonly string[]; prefix?: string } = {}): string {
+export function serviceWorkerSource(version: string, base: string, files: readonly KeptFile[], options: { games?: readonly string[]; prefix?: string } = {}): string {
   const prefix = options.prefix ?? CACHE_PREFIX;
   const cacheName = `${prefix}${version}`;
   return `// Salvage Rights service worker, written by the build (vite/pwa-plugin.ts). Do not edit.
@@ -95,7 +102,7 @@ const CACHE = ${JSON.stringify(cacheName)};
 const PREFIXES = ${JSON.stringify(options.prefix === undefined ? [CACHE_PREFIX, OLD_CACHE_PREFIX] : [prefix])};
 const BASE = ${JSON.stringify(base)};
 const SHELL = BASE + "index.html";
-const URLS = ${JSON.stringify(urls)};
+const FILES = ${JSON.stringify(files)};
 const GAMES = ${JSON.stringify((options.games ?? []).map((id) => `${base}${id}`))};
 
 // A page that navigates away cancels its own loads, and the browser then rejects the fetch this handler answers. Firefox reports the
@@ -105,9 +112,30 @@ function networkError() {
   return Response.error();
 }
 
+// The caches of the version that is on this device now, from which an update takes every file that has not changed.
+async function olderCaches() {
+  const names = (await caches.keys()).filter((name) => name.startsWith(PREFIXES[0]));
+  return Promise.all(names.map((name) => caches.open(name)));
+}
+
+// The same file as in this version, going by its bytes and not by its name: "hash" is what the build wrote down for it.
+async function keptCopy(older, url, hash) {
+  for (const cache of older) {
+    const copy = await cache.match(url);
+    if (!copy) continue;
+    const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", await copy.clone().arrayBuffer()));
+    const hex = Array.from(digest, (byte) => byte.toString(16).padStart(2, "0")).join("");
+    if (hex.startsWith(hash)) return copy;
+  }
+  return undefined;
+}
+
 // "reload" skips the browser's own HTTP cache, so a half-finished deploy cannot fill the cache with old files.
 // A phone's connection drops a request now and then, so each file gets three tries.
-async function keepFile(cache, url) {
+async function keepFile(cache, older, [url, hash]) {
+  // A copy that cannot be read is no reason to fail: the file is downloaded instead.
+  const copy = await keptCopy(older, url, hash).catch(() => undefined);
+  if (copy) return cache.put(url, copy);
   for (let attempt = 1; ; attempt += 1) {
     try {
       const response = await fetch(new Request(url, { cache: "reload" }));
@@ -123,7 +151,8 @@ async function keepFile(cache, url) {
 async function keepFiles() {
   const cache = await caches.open(CACHE);
   try {
-    await Promise.all(URLS.map((url) => keepFile(cache, url)));
+    const older = await olderCaches();
+    await Promise.all(FILES.map((file) => keepFile(cache, older, file)));
   } catch (error) {
     // All of it or none: half a copy would only take up room.
     await caches.delete(CACHE);
@@ -192,9 +221,9 @@ export function writeServiceWorker(dir: string, base: string, options: { games?:
     listFiles(dir).map((file) => relative(dir, file)),
     options.games,
   );
-  const version = cacheVersion(files.map((file) => ({ file, content: readFileSync(join(dir, file)) })));
-  const urls = files.map((file) => `${base}${file}`);
-  writeFileSync(join(dir, SERVICE_WORKER_FILE), serviceWorkerSource(version, base, urls, options));
+  const entries = files.map((file) => ({ file, content: readFileSync(join(dir, file)) }));
+  const kept = entries.map(({ file, content }): KeptFile => [`${base}${file}`, fileHash(content)]);
+  writeFileSync(join(dir, SERVICE_WORKER_FILE), serviceWorkerSource(cacheVersion(entries), base, kept, options));
 }
 
 /**

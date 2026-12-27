@@ -40,7 +40,8 @@ Stage files by name, never with `git add -A`.
 
 - **Both hosts, same turn.** GitHub `main` (`git push origin HEAD:main`) and the GitLab mirror's `public-main`
   (`git push gitlab HEAD:public-main`). Do not push to `main` on GitLab.
-- **GitHub Pages** deploys by itself after a push to `main`. Watch the run and check the live page.
+- **GitHub Pages** deploys by itself after a push to `main`, unless the finished site is the same as the live one (`site-hash.txt`): then the run
+  skips the upload. Watch the run and check the live page.
 - **FreeBuff Sites** is the second site and the only one that runs the shared-table server. Deploying it is the owner's step:
   do it only when they ask (`deploy/sites/README.md` in the BattleTech repository), and remind them when it is behind.
 - Say in the final message which hosts and sites got the work, and which did not.

@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { CACHE_PREFIX, cacheVersion, gameCachePrefix, manifestJson, precacheFiles, serviceWorkerSource } from "./pwa-plugin";
+import { CACHE_PREFIX, cacheVersion, gameCachePrefix, manifestJson, precacheFiles, serviceWorkerSource, fileHash, type KeptFile } from "./pwa-plugin";
 
 describe("precacheFiles", () => {
   it("keeps the app's files, in order with forward slashes, and leaves out the worker, maps and the 404 page", () => {
@@ -35,8 +35,8 @@ describe("cacheVersion", () => {
 describe("serviceWorkerSource", () => {
   it("is valid script that names the versioned cache and lists every url under the base", () => {
     const source = serviceWorkerSource("abc123", "/salvage-rights/", [
-      "/salvage-rights/index.html",
-      "/salvage-rights/assets/x.js",
+      ["/salvage-rights/index.html", "aa"],
+      ["/salvage-rights/assets/x.js", "bb"],
     ]);
     expect(() => new Function(source)).not.toThrow();
     expect(source).toContain('"sr-shell-abc123"');
@@ -96,6 +96,7 @@ describe("the worker's download", () => {
       match: (url: string) => Promise.resolve(kept.get(url)),
     };
     const caches = {
+      keys: () => Promise.resolve([]),
       open: () => Promise.resolve(cache),
       delete: () => {
         kept.clear();
@@ -105,7 +106,7 @@ describe("the worker's download", () => {
     const Asked = function (this: { url: string }, url: string) {
       this.url = url;
     };
-    new Function("self", "caches", "fetch", "Request", serviceWorkerSource("new", "/", ["/a.js", "/index.html"]))(worker, caches, fetch, Asked);
+    new Function("self", "caches", "fetch", "Request", serviceWorkerSource("new", "/", [["/a.js", "aa"], ["/index.html", "bb"]]))(worker, caches, fetch, Asked);
     const outcome = work.then(
       () => "installed",
       () => "failed",
@@ -207,5 +208,71 @@ describe("manifestJson", () => {
     expect(manifest.display).toBe("standalone");
     expect(manifest.icons.every((icon) => icon.src.startsWith("/salvage-rights/"))).toBe(true);
     expect(manifest.icons.map((icon) => icon.purpose)).toContain("maskable");
+  });
+});
+
+describe("an update", () => {
+  /** Installs a worker for `files` on a device whose caches hold `before`, by cache name; says what it downloaded and what each cache holds after. */
+  async function install(before: Record<string, Record<string, string>>, files: Record<string, string>, fetch = (url: string) => Promise.resolve(new Response(files[url]))) {
+    const held = new Map(Object.entries(before).map(([name, copies]) => [name, new Map(Object.entries(copies).map(([url, text]) => [url, new Response(text)]))]));
+    const caches = {
+      keys: () => Promise.resolve([...held.keys()]),
+      delete: (name: string) => Promise.resolve(held.delete(name)),
+      open: (name: string) => {
+        const copies = held.get(name) ?? new Map<string, Response>();
+        held.set(name, copies);
+        return Promise.resolve({
+          match: (url: string) => Promise.resolve(copies.get(url)?.clone()),
+          put: (url: string, answer: Response) => Promise.resolve(void copies.set(url, answer)),
+        });
+      },
+    };
+    let work: Promise<unknown> = Promise.resolve();
+    const worker = {
+      addEventListener: (type: string, listener: (event: { waitUntil: (promise: Promise<unknown>) => void }) => void) => {
+        if (type === "install") listener({ waitUntil: (promise) => (work = promise) });
+      },
+    };
+    const downloaded: string[] = [];
+    const Asked = function (this: { url: string }, url: string) {
+      this.url = url;
+    };
+    const list = Object.entries(files).map(([url, text]): KeptFile => [url, fileHash(text)]);
+    new Function("self", "caches", "fetch", "Request", serviceWorkerSource("new", "/", list))(worker, caches, ({ url }: { url: string }) => (downloaded.push(url), fetch(url)), Asked);
+    const outcome = await work.then(
+      () => "installed",
+      () => "failed",
+    );
+    const after = async (name: string) => Object.fromEntries(await Promise.all([...(held.get(name) ?? [])].map(async ([url, answer]) => [url, await answer.clone().text()] as const)));
+    return { outcome, downloaded: downloaded.sort(), after };
+  }
+  const OLD = `${CACHE_PREFIX}old`;
+  const NEW = `${CACHE_PREFIX}new`;
+
+  it("downloads only the files that changed and takes the others from the version on the device", async () => {
+    const files = { "/index.html": "page 2", "/a.js": "same", "/new.js": "n" };
+    const { outcome, downloaded, after } = await install({ [OLD]: { "/index.html": "page 1", "/a.js": "same", "/gone.js": "g" } }, files);
+    expect(outcome).toBe("installed");
+    expect(downloaded).toEqual(["/index.html", "/new.js"]);
+    expect(await after(NEW)).toEqual(files);
+    expect(Object.keys(await after(OLD))).toContain("/gone.js"); // the running version keeps all of its files until the new one takes over
+  });
+
+  it("goes by a file's bytes, not its name, so a damaged copy is downloaded again", async () => {
+    const { downloaded, after } = await install({ [OLD]: { "/a.js": "sam" } }, { "/index.html": "p", "/a.js": "same" });
+    expect(downloaded).toEqual(["/a.js", "/index.html"]);
+    expect((await after(NEW))["/a.js"]).toBe("same");
+  });
+
+  it("takes nothing from another app's cache", async () => {
+    const { downloaded } = await install({ "sr-app:other:shell-1": { "/index.html": "p" } }, { "/index.html": "p" });
+    expect(downloaded).toEqual(["/index.html"]);
+  });
+
+  it("leaves the version on the device as it was when a changed file cannot be had", async () => {
+    const { outcome, after } = await install({ [OLD]: { "/index.html": "page 1", "/a.js": "same" } }, { "/index.html": "page 2", "/a.js": "same" }, () => Promise.resolve(new Response("", { status: 404 })));
+    expect(outcome).toBe("failed");
+    expect(await after(OLD)).toEqual({ "/index.html": "page 1", "/a.js": "same" });
+    expect(await after(NEW)).toEqual({});
   });
 });

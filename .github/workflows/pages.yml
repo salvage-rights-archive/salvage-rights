@@ -21,6 +21,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.site.outputs.changed }}
     permissions:
       contents: read
       actions: read # find the last run that passed
@@ -55,12 +57,26 @@ jobs:
       - run: npm run check:quick
         env:
           BASE_REF: ${{ steps.base.outputs.sha }}
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      # GitHub Pages takes only a whole site, never the changed files alone. So a push that changes nothing a visitor gets (a test, a note, a script)
+      # uploads nothing: the live site carries the hash of its files, and the same hash means the same site. A manual run always publishes.
+      - id: site
+        env:
+          LIVE: https://salvage-rights-archive.github.io/salvage-rights/site-hash.txt
+        run: |
+          hash=$(cd dist/site && find . -type f ! -name site-hash.txt -print0 | LC_ALL=C sort -z | xargs -0 sha256sum | sha256sum | cut -d' ' -f1)
+          echo "$hash" > dist/site/site-hash.txt
+          live=$(curl -fsS --max-time 20 "$LIVE?run=$GITHUB_RUN_ID") || live=""
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ "$hash" = "$live" ]; then changed=false; else changed=true; fi
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+          echo "Site $hash, live ${live:-unknown}: changed=$changed" >> "$GITHUB_STEP_SUMMARY"
+      - if: steps.site.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist/site
 
   deploy:
     needs: build
+    if: needs.build.outputs.changed == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write
