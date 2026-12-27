@@ -61,6 +61,9 @@ fix is to open it as `C:\...`.
 FreeBuff Sites, run `npm run games -- root` and build with `SITE_BASE=/`. The table server and the steps for FreeBuff Sites are in the BattleTech
 repository (`deploy/sites/README.md`).
 
+A push that leaves the finished site as it is, such as a change to a test or to this page, uploads nothing to GitHub Pages. On a device that has the app,
+an update downloads only the files that changed.
+
 ## Security and privacy
 
 The app has no accounts. What you make stays in your browser's storage. A game may offer more, such as a shared table; its own page about itself says
