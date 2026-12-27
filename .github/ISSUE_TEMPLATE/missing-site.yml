@@ -1,0 +1,34 @@
+name: Tell us about a missing fan site
+description: A fan site, forum or page that our Recovered sites list does not have.
+title: "[Missing site]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. What you write here is public, so please leave out real names and e-mail addresses.
+  - type: input
+    id: site
+    attributes:
+      label: What were you looking for?
+      description: The site's name, its maker's handle, or what it had.
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Its address, if you know it
+      description: An old address that no longer works is useful too.
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game?
+      options:
+        - BattleTech
+        - Another game
+        - Not sure
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else you remember
+      description: Units, rules or stories it had, and about when you last saw it.
