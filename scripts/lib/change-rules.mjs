@@ -19,6 +19,7 @@ export const FULL_UNIT_TRIGGERS = [
   /(^|\/)(setupTests?|test-setup)\.[cm]?[jt]sx?$/,
   /^tests\/setup[^/]*\.ts$/,
   /^scripts\/vitest\.mjs$/,
+  /^scripts\/lib\/test-files\.mjs$/, // vitest.config.mts sorts the test files with it
   /^\.nvmrc$/,
 ];
 
@@ -43,8 +44,8 @@ export const MAJOR_AREAS = [
       /(^|\/)(vite|vitest|playwright)(\.[a-z]+)*\.config\.[cm]?[jt]s$/,
       /^eslint\.config\.[cm]?js$/,
       /^tests\/setup[^/]*\.ts$/,
-      /^scripts\//,
-      /^\.github\/workflows\//,
+      // Not the scripts that only choose or start unit tests, nor the workflows: the app is the same without them.
+      /^scripts\/(?!((check-quick|check-ship|major-change|vitest)\.mjs|test-lock\.sh|lib\/(changes|change-rules|test-files)\.mjs)$)/,
       /^site\.config\.json$/,
       /^packages\/host\/vite\//,
       /^packages\/host\/e2e\/(fixtures\.ts|urls\.ts|serve-pages\.mjs|test-games\.ts|test-site\.ts)$/,
@@ -108,6 +109,7 @@ export function specsForChanges(files, specs) {
   const wanted = new Set(["shell"]);
   for (const raw of files) {
     const file = norm(raw);
+    if (/\.md$/.test(file) || /\.test\.[cm]?tsx?$/.test(file)) continue; // no browser sees a unit test or a text file
     const entry = E2E_MAP.find((candidate) => candidate.re.test(file));
     if (!entry) continue;
     if (entry.specs === null) wanted.add(file.split("/").at(-1).replace(/\.spec\.ts$/, ""));

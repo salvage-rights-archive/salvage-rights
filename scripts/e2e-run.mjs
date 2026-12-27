@@ -9,7 +9,7 @@
 // The browser run is not part of the per-change check; use it for a major change (scripts/major-change.mjs), and let
 // .github/workflows/nightly.yml run `--all` once a day.
 import { allSpecs, E2E_DIR, specsForChanges } from "./lib/change-rules.mjs";
-import { changedFiles, resolveBase, short } from "./lib/changes.mjs";
+import { changedFiles, resolveBase, short, withoutReleaseEdits } from "./lib/changes.mjs";
 import { node, npm, step } from "./lib/run.mjs";
 
 const args = process.argv.slice(2);
@@ -27,7 +27,7 @@ if (args.includes("--all")) {
 } else if (args.includes("--changed")) {
   const base = resolveBase();
   if (base.sha) {
-    chosen = specsForChanges(changedFiles(base.sha), specs);
+    chosen = specsForChanges(withoutReleaseEdits(changedFiles(base.sha), base.sha), specs);
     why = `mapped from the change since ${short(base.sha)}`;
   } else {
     chosen = specs;

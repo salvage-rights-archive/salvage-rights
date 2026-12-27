@@ -4,16 +4,17 @@
 // A change is MAJOR when it touches (tests and Markdown alone never count):
 //   - dependencies: package.json (root or any package), package-lock.json, .nvmrc;
 //   - build, test or CI configuration: tsconfig*, vite/vitest/playwright/eslint configs, tests/setup.ts,
-//     scripts/, .github/workflows/, site.config.json, packages/host/vite/, the e2e fixtures and server;
+//     scripts/ (not the ones that only choose what to test), site.config.json, packages/host/vite/, the e2e fixtures and server;
 //   - packages/shared;
 //   - the host's core: index.html, the files directly in packages/host/src (entry, App, routes, settings, games, pwa),
 //     the header, footer and error boundary.
+// A new version number of our own, or of a game in site.config.json, is not a change to those files (scripts/lib/changes.mjs).
 // With no base to compare against (see scripts/lib/changes.mjs) the answer is MAJOR: when unsure, test everything.
 //
 // Usage: node scripts/major-change.mjs [--files a b c]     (without --files: the change since BASE_REF or origin/main)
 // Prints "MAJOR: ..." and exits 1, or prints "minor: ..." and exits 0.
 import { majorAreas } from "./lib/change-rules.mjs";
-import { changedFiles, resolveBase, short } from "./lib/changes.mjs";
+import { changedFiles, resolveBase, short, withoutReleaseEdits } from "./lib/changes.mjs";
 
 const args = process.argv.slice(2);
 let files;
@@ -28,7 +29,7 @@ if (at !== -1) {
     console.log(`MAJOR: no base to compare with (${base.why}); test everything`);
     process.exit(1);
   }
-  files = changedFiles(base.sha);
+  files = withoutReleaseEdits(changedFiles(base.sha), base.sha);
   from = `${short(base.sha)} (${base.why})`;
 }
 

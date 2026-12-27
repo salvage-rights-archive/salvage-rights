@@ -15,6 +15,9 @@ const rules = (await import(pathToFileURL(resolve(process.cwd(), "scripts/lib/ch
   matchesAny: (file: string, patterns: RegExp[]) => boolean;
   specsForChanges: (files: string[], specs: string[]) => string[];
 };
+const changes = (await import(pathToFileURL(resolve(process.cwd(), "scripts/lib/changes.mjs")).href)) as {
+  sameButForRelease: (file: string, before: string | null, after: string | null) => boolean;
+};
 
 const SPECS = rules.allSpecs();
 const areas = (files: string[]) => rules.majorAreas(files).map((found) => found.area);
@@ -46,6 +49,10 @@ describe("the e2e map", () => {
     expect(rules.glob("a.b|c+d").test("axb")).toBe(false);
     expect(rules.glob("a.b|c+d").test("c+d")).toBe(true);
   });
+
+  it("runs no more than the smoke test for a unit test or a text file", () => {
+    expect(rules.specsForChanges(["packages/host/src/pages/Settings.test.tsx", "packages/host/CREDITS.md"], SPECS)).toEqual(["shell"]);
+  });
 });
 
 describe("the major-change rule", () => {
@@ -65,8 +72,7 @@ describe("the major-change rule", () => {
       "eslint.config.mjs",
       "tests/setup.ts",
       "tests/setup-user-event.ts",
-      "scripts/test-lock.sh",
-      ".github/workflows/pages.yml",
+      "scripts/e2e-run.mjs",
       "site.config.json",
       "packages/host/vite/csp-plugin.ts",
       "packages/host/e2e/fixtures.ts",
@@ -102,6 +108,12 @@ describe("the major-change rule", () => {
     }
   });
 
+  it("is minor for what only chooses the tests, since the app is the same without it", () => {
+    for (const file of ["scripts/check-quick.mjs", "scripts/vitest.mjs", "scripts/test-lock.sh", "scripts/lib/change-rules.mjs", "scripts/lib/changes.mjs", "scripts/lib/test-files.mjs", ".github/workflows/pages.yml"]) {
+      expect(areas([file]), file).toEqual([]);
+    }
+  });
+
   it("lists every area a mixed change touches", () => {
     expect(areas(["package.json", "packages/shared/src/store.ts", "packages/host/src/pages/About.tsx"])).toEqual(["dependencies", "packages/shared"]);
   });
@@ -109,11 +121,41 @@ describe("the major-change rule", () => {
 
 describe("the full-unit-suite triggers", () => {
   it("name the files that change how every test runs, and not an ordinary test or source file", () => {
-    for (const file of ["package.json", "package-lock.json", "packages/host/tsconfig.json", "vitest.config.mts", "packages/host/vite.config.mts", "tests/setup.ts", "tests/setup-user-event.ts"]) {
+    for (const file of ["package.json", "package-lock.json", "packages/host/tsconfig.json", "vitest.config.mts", "packages/host/vite.config.mts", "tests/setup.ts", "tests/setup-user-event.ts", "scripts/lib/test-files.mjs"]) {
       expect(rules.matchesAny(file, rules.FULL_UNIT_TRIGGERS), file).toBe(true);
     }
     for (const file of ["packages/shared/src/store.ts", "packages/host/src/pages/Settings.test.tsx", "docs/x.md", "eslint.config.mjs"]) {
       expect(rules.matchesAny(file, rules.FULL_UNIT_TRIGGERS), file).toBe(false);
     }
+  });
+});
+
+describe("a release edit", () => {
+  const lock = (own: string, react = "19.0.0", name = "a") =>
+    JSON.stringify({ name, packages: { "": { name }, "packages/host": { version: own }, "node_modules/react": { version: react } } });
+
+  it("is a new version of our own and nothing else", () => {
+    expect(changes.sameButForRelease("packages/host/package.json", '{"name":"a","version":"1.1.1"}', '{"name":"a","version":"1.1.2"}')).toBe(true);
+    expect(changes.sameButForRelease("package-lock.json", lock("1.1.1"), lock("1.1.2"))).toBe(true);
+  });
+
+  it("is not a dependency, a script or a setting that changed with it", () => {
+    expect(changes.sameButForRelease("package.json", '{"version":"1","dependencies":{"a":"1"}}', '{"version":"2","dependencies":{"a":"2"}}')).toBe(false);
+    expect(changes.sameButForRelease("package-lock.json", lock("1.1.1"), lock("1.1.2", "19.0.1"))).toBe(false);
+    expect(changes.sameButForRelease("package-lock.json", lock("1.1.1"), lock("1.1.2", "19.0.0", "b"))).toBe(false);
+  });
+
+  it("is not a file that is new, gone, unreadable or of another kind", () => {
+    expect(changes.sameButForRelease("package.json", null, '{"version":"1"}')).toBe(false);
+    expect(changes.sameButForRelease("package.json", '{"version":"1"}', null)).toBe(false);
+    expect(changes.sameButForRelease("package.json", '{"version":"1"}', "{")).toBe(false);
+    expect(changes.sameButForRelease("tsconfig.json", '{"version":"1"}', '{"version":"2"}')).toBe(false);
+  });
+
+  it("is a game's new version and commit in site.config.json, but not where the game comes from", () => {
+    const site = (version: string, commit: string, build = "build:free") => JSON.stringify({ basePath: "/", modules: [{ id: "a", version, source: { repository: "r", commit, build } }] });
+    expect(changes.sameButForRelease("site.config.json", site("1.1.1", "aa"), site("1.1.2", "bb"))).toBe(true);
+    expect(changes.sameButForRelease("site.config.json", site("1.1.1", "aa"), site("1.1.2", "bb", "build"))).toBe(false);
+    expect(changes.sameButForRelease("site.config.json", site("1.1.1", "aa"), '{"basePath":"/","modules":[]}')).toBe(false);
   });
 });

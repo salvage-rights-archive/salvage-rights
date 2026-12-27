@@ -3,11 +3,11 @@
 //     then `npm run test:e2e`);
 //   - anything else: the per-change check only (`npm run check:quick`). The browser specs run nightly, not per change.
 import { majorAreas } from "./lib/change-rules.mjs";
-import { changedFiles, resolveBase, short } from "./lib/changes.mjs";
+import { changedFiles, resolveBase, short, withoutReleaseEdits } from "./lib/changes.mjs";
 import { npm, step } from "./lib/run.mjs";
 
 const base = resolveBase();
-const found = base.sha ? majorAreas(changedFiles(base.sha)) : [{ area: `no base to compare with (${base.why})`, files: [] }];
+const found = base.sha ? majorAreas(withoutReleaseEdits(changedFiles(base.sha), base.sha)) : [{ area: `no base to compare with (${base.why})`, files: [] }];
 
 if (found.length === 0) {
   console.log(`check:ship: not a major change since ${short(base.sha)}: the quick check is enough`);

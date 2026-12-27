@@ -10,9 +10,10 @@ The owner wants finished work shipped as it becomes ready, without asking for ea
 1. Run the tests for what you touched, then one browser page if you changed a page.
 2. Ask the other sessions that work in this repository before you take the test lock. On the owner's machine, the private rules
    file (`C:/repo/salvage-rights/.superpowers/RULES-PRIVATE.md`) names the scripts that do steps 3 to 8.
-3. Run `npm run check:quick`, then `npm run e2e:changed`. If `npm run major-change` prints MAJOR, run `npm run check:ship` instead.
-   Set `BASE_REF` to the commit before your change if you already pushed, or the check compares `main` with itself and tests
-   nothing. Read the exit code itself: a pipe into `tail` hides it. Do not edit the worktree while it runs.
+3. Run `npm run check:ship`, and nothing else on top of it. It runs the quick check for an ordinary change, a release included, and
+   everything only for a major one. Add `npm run e2e:changed` only when the change alters how a page looks or works; the nightly run
+   has the rest. Set `BASE_REF` to the commit before your change if you already pushed, or the check compares `main` with itself and
+   tests nothing. Read the exit code itself: a pipe into `tail` hides it. Do not edit the worktree while it runs.
 4. Stage files by name. Read `git diff --cached` for names, e-mail addresses, tokens, home-folder paths, source files (PDF, zip)
    and text of live sites. Any hit stops the ship.
 5. When a game has a new version, change its version and commit in `site.config.json` and run `npm run games -- pages` before the check.

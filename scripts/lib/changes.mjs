@@ -5,6 +5,7 @@
 //   - otherwise the merge-base of HEAD and origin/main, unless CI is set (then there is no honest default: full run).
 // No base (all zeros, not in this clone, no common ancestor) means "unknown": callers run everything, never nothing.
 import { execFileSync } from "node:child_process";
+import { existsSync, readFileSync } from "node:fs";
 
 /** Run git and return its output, or null when git fails (a missing ref, not a repository). */
 export function git(args) {
@@ -38,6 +39,49 @@ export function changedFiles(base) {
   const diff = git(["diff", "--name-only", "-z", "--no-renames", base]) ?? "";
   const fresh = git(["ls-files", "-z", "--others", "--exclude-standard"]) ?? "";
   return [...new Set([...diff.split("\0"), ...fresh.split("\0")].filter(Boolean))].sort();
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Release edits. Every release changes a version number in files that otherwise decide how everything is built, so the
+// file name alone made every release a full run. These compare what is in the file instead of trusting its name.
+// ---------------------------------------------------------------------------------------------------------------------
+const withoutVersion = (entry) => ({ ...entry, version: null });
+
+/** A lockfile without the versions of our own packages. Those of the dependencies stay, so a new dependency still counts. */
+const withoutLockVersions = (lock) => ({
+  ...withoutVersion(lock),
+  packages: Object.fromEntries(
+    Object.entries(lock.packages ?? {}).map(([path, entry]) => [path, path === "" || path.startsWith("packages/") ? withoutVersion(entry) : entry]),
+  ),
+});
+
+/** site.config.json without what a new version of a game changes: its version and commit. The game was tested in its own repository. */
+const withoutGameReleases = (config) => ({
+  ...config,
+  modules: (config.modules ?? []).map((entry) => ({ ...withoutVersion(entry), source: entry.source && { ...entry.source, commit: null } })),
+});
+
+const RELEASE_FILES = [
+  [/^(packages\/[^/]+\/)?package\.json$/, withoutVersion],
+  [/^package-lock\.json$/, withoutLockVersions],
+  [/^site\.config\.json$/, withoutGameReleases],
+];
+
+/** Whether two texts of a file differ only in our own version number, or the version and commit of a game in site.config.json. Anything unreadable is a real change. */
+export function sameButForRelease(file, before, after) {
+  const strip = RELEASE_FILES.find(([pattern]) => pattern.test(file))?.[1];
+  if (!strip || before === null || after === null) return false;
+  try {
+    return JSON.stringify(strip(JSON.parse(before))) === JSON.stringify(strip(JSON.parse(after)));
+  } catch {
+    return false;
+  }
+}
+
+/** The changed files that can change how something works: all of them but those a release only put a new version in. */
+export function withoutReleaseEdits(files, base) {
+  const isReleaseFile = (file) => existsSync(file) && RELEASE_FILES.some(([pattern]) => pattern.test(file));
+  return files.filter((file) => !isReleaseFile(file) || !sameButForRelease(file, git(["show", `${base}:${file}`]), readFileSync(file, "utf8")));
 }
 
 /** The short form of a sha for messages. */
