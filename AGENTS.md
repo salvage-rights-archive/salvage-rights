@@ -102,6 +102,20 @@ something major might have broken everything else. Every command below already t
   `.superpowers/quick-check.sh`, and add a new spec to the map; `tests/change-rules.test.ts` fails when the map names a
   spec that does not exist.
 
+## Before you take anything from a web site (28 December 2026)
+
+The owner's rule, for every agent, script and scraper, and for a link you follow as much as for a site you were sent to:
+
+- **Read the site's policies first**: its terms of service, `robots.txt`, and any notice on the page or in the work. Do it before the first
+  automated request, and write down what they say, the address and the date with whatever you save. No terms found: write that too.
+- **If they forbid crawling, scraping, automated reading or copying, stop.** Take nothing directly, by any tool. Link to it, and tell the owner.
+  A refusal (403, a captcha, a block) is an answer too: do not work around it.
+- **Approval to look for content is not approval to scrape a site.** A lead or a link found on another site goes on the list first; it is fetched
+  only after its policies were read.
+- **battletech.com, all its subdomains and its forums: never.** Its terms forbid spidering, crawling and scraping. We link to it. A topic is listed only when
+  archive.org holds a copy, and its entry names that copy and its date.
+- Say truthfully where a thing came from. Never name an archive as the source of something that was read somewhere else.
+
 ## Each game is its own app (25 December 2026)
 
 - The apps sit together on one site, each in its own folder. The wrapper holds none of a game's code and reads only its `module.json`.
