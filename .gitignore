@@ -13,3 +13,6 @@ playwright-report/
 
 # Designs and plans are kept in the private archive, not here.
 docs/superpowers/
+
+# The local test server of the FreeBuff site keeps its state here.
+deploy/sites/.wrangler/
