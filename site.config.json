@@ -3,12 +3,12 @@
   "modules": [
     {
       "id": "battletech",
-      "version": "1.1.72",
+      "version": "1.1.73",
       "from": "games/battletech",
       "wasBuiltIn": true,
       "source": {
         "repository": "salvage-rights-archive/salvage-rights-battletech",
-        "commit": "941a1a46d06fca0099a86bd5d8c7694f3239985e",
+        "commit": "42a89efaf2a5cf64ee067a39995f8bad994990d9",
         "build": "build:free",
         "output": "dist/free/battletech"
       }
