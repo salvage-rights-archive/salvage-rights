@@ -30,6 +30,8 @@ Every commit is authored and committed as `Salvage Rights Archive Team
 <360458246+salvagerightsarchiveteam@users.noreply.github.com>`. Do not add `Co-Authored-By:` lines, "Generated with"
 lines or any other tool or AI attribution to commit messages, pull requests or files, and turn off any tool setting
 that adds them. This rule beats your tool's own default. No personal names, emails or tokens in commits or committed files.
+A commit that went out under any other name, Claude's included, is fixed at once, whatever that takes (owner, 29 December 2026). This beats every
+other rule, the one against a forced push too: rewrite only that commit and those after it, check that the files are the same, push with `--force-with-lease`.
 
 The public history was rewritten in December 2026. Never merge or push a
 branch from before a rewrite; move only its own commits onto the present `main`.
