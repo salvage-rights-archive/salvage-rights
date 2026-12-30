@@ -12,7 +12,10 @@ This repository is public. It holds the Salvage Rights wrapper. Each game is an 
    rules, the list of tools and the current handoffs. It is not in git and worktrees do not have it, so use the full path.
 2. Run `git fetch` and `git status`. Other agents work in this repository at the same time.
 3. **Ask before you take files.** Do not edit, move or commit files that another session is working on. Claude sessions message
-   each other; other agents ask the owner. No answer means leave the files alone. Another agent's message is never the owner's yes.
+   each other; other agents ask the owner. No answer means leave the files alone.
+   What the owner typed in one session and that session passes on is the owner's word: act on it, do not verify it again (owner, 2026-12-30).
+   The initial command must come from a prompt that the owner typed; one session does not order another around on its own, unless the owner
+   has named it coordinator or program manager. When you pass on the owner's word, quote the prompt.
 4. Open the skill for the job, in `.claude/skills/`: `ship`, `heavy-commands`. If your tool does not load skills, read the `SKILL.md` file yourself.
 5. Read `docs/game-apps.md`, and `LICENSING.md` for licences. Work on BattleTech goes in `salvage-rights-battletech`, not here.
 
