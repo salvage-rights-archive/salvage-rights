@@ -64,6 +64,11 @@ bash scripts/test-lock.sh <command>
 - One heavy command at a time. A single locked run may go in the background, but start no other until it has ended.
 - The lock is the folder `/tmp/freebuff-test.lock`; its `owner` file names the holder. The script waits up to 30 minutes, then
   says `BUSY` and exits 75. Never delete the lock: only its holder removes it. If it stays busy, stop and tell the owner.
+- **Graphics card work: G-Helper in Boost first, back in Balanced after** (owner, 2026-12-31; every AI on this machine: Claude, Freebuff,
+  Ollama, Copilot, Gemini, any other). Before a job that uses the graphics card (painting, music, local models, games):
+  `powershell -NoProfile -ExecutionPolicy Bypass -File ~/.claude/tools/gpu-boost.ps1 on NAME`.
+  When it is done, also when it failed: the same with `off NAME`. NAME is one word for your job. Boost is the mode that G-Helper calls
+  Turbo. Balanced comes back when the last job is off, so never switch by hand while another job runs. If it exits with 1, say so; the heat guards come first, as always.
 - Git and file edits need no lock.
 - In Git Bash, go to the folder as `cd C:/repo/...`, not `cd /c/repo/...`: with the second form every Vitest file fails.
 - Before you stop a process, confirm from its command line that you started it. A matching port is not proof.
