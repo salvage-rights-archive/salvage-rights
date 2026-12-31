@@ -69,6 +69,11 @@ bash scripts/test-lock.sh <command>
   `powershell -NoProfile -ExecutionPolicy Bypass -File ~/.claude/tools/gpu-boost.ps1 on NAME`.
   When it is done, also when it failed: the same with `off NAME`. NAME is one word for your job. Boost is the mode that G-Helper calls
   Turbo. Balanced comes back when the last job is off, so never switch by hand while another job runs. If it exits with 1, say so; the heat guards come first, as always.
+- **Turbo for hot processor work too, and nobody takes it from another** (owner, 2026-12-31: "any work where the CPU starts getting close to our heat
+  level warning, go ahead and move to Turbo"). The guard steps in at 90 C on the processor, so from about 80 C, and before work known to be heavy (test suites,
+  builds, releases, models), run the same `gpu-boost.ps1 on NAME`, and `off NAME` when it is done. The names are the list of who needs Turbo: Balanced comes
+  back only when it is empty. So put your name on it as soon as you know that heavy work is coming, also while you wait for your turn, and look with
+  `gpu-boost.ps1 status`. Tell the other sessions what you need and when you are done with something they wait for.
 - Git and file edits need no lock.
 - In Git Bash, go to the folder as `cd C:/repo/...`, not `cd /c/repo/...`: with the second form every Vitest file fails.
 - Before you stop a process, confirm from its command line that you started it. A matching port is not proof.
