@@ -87,3 +87,17 @@
   border-left: 6px solid var(--sr-hazard);
   border-radius: var(--sr-radius);
 }
+
+/* A download's percentage and its bar (DownloadBar). */
+.sr-download {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sr-space-2);
+
+  progress {
+    flex: 0 1 16rem;
+    height: 0.75rem;
+    accent-color: var(--sr-hazard);
+  }
+}

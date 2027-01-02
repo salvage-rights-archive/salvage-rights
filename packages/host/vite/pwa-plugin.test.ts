@@ -103,8 +103,9 @@ describe("the worker's download", () => {
         return Promise.resolve(true);
       },
     };
-    const Asked = function (this: { url: string }, url: string) {
+    const Asked = function (this: { url: string; signal: AbortSignal }, url: string, { signal }: { signal: AbortSignal }) {
       this.url = url;
+      this.signal = signal;
     };
     new Function("self", "caches", "fetch", "Request", serviceWorkerSource("new", "/", [["/a.js", "aa"], ["/index.html", "bb"]]))(worker, caches, fetch, Asked);
     const outcome = work.then(
@@ -120,6 +121,21 @@ describe("the worker's download", () => {
     let drops = 2;
     const { outcome, kept } = await install(({ url }) => (url === "/a.js" && drops-- > 0 ? Promise.reject(new Error("dropped")) : Promise.resolve(new Response(url))));
     expect(outcome).toBe("installed");
+    expect([...kept.keys()].sort()).toEqual(["/a.js", "/index.html"]);
+  });
+
+  it("asks again for a file whose answer never comes", async () => {
+    let asked = 0;
+    const { outcome, kept } = await install((request) => {
+      if (request.url !== "/a.js" || asked++ > 0) return Promise.resolve(new Response(request.url));
+      return new Promise((_done, fail) => {
+        request.signal.addEventListener("abort", () => {
+          fail(new Error("gave up"));
+        });
+      });
+    });
+    expect(outcome).toBe("installed");
+    expect(asked).toBe(2);
     expect([...kept.keys()].sort()).toEqual(["/a.js", "/index.html"]);
   });
 

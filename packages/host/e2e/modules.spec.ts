@@ -1,3 +1,6 @@
+import { mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import type { Page } from "@playwright/test";
 import { addGame, expect, expectPage, gamesShown, test as base } from "./fixtures";
 import { openTestSite } from "./test-site";
@@ -43,6 +46,32 @@ const saveWork = (page: Page) =>
     }
     localStorage.setItem("yard-choice", "1");
   });
+
+test("a version that was still waiting when the browser closed starts the next time", async ({ playwright, site }) => {
+  // Chrome then has only the waiting worker, and by itself starts it no sooner than a page of the game is opened.
+  const profile = mkdtempSync(join(tmpdir(), "sr-profile-"));
+  const openBrowser = () => playwright.chromium.launchPersistentContext(profile);
+  try {
+    const before = await openBrowser();
+    const page = await before.newPage();
+    await addGame(page, site.url, "Yard One");
+    const open = await before.newPage();
+    await open.goto(`${site.url}/yard-one/`);
+    site.update("yard-one", "second");
+    await page.goto(`${site.url}/modules`);
+    await expectPage(card(page, "Yard One").getByText("A new version is ready.")).toBeVisible();
+    await before.close();
+
+    const after = await openBrowser();
+    const again = await after.newPage();
+    await again.goto(`${site.url}/modules`);
+    await expectPage(card(again, "Yard One").getByText("On this device. Works without a connection.")).toBeVisible();
+    expect(await gameCaches(again)).toHaveLength(1);
+    await after.close();
+  } finally {
+    rmSync(profile, { recursive: true, force: true });
+  }
+});
 
 test("a visitor tries a game, adds it, and has it on the front page and offline", async ({ page, context, site }) => {
   await page.goto(`${site.url}/`);

@@ -85,7 +85,11 @@ To update a game or go back a version, change `version` and `commit`. Every publ
   it. `SKIP_WAITING` makes a waiting version take over; the wrapper sends it when the player presses Update. `KEEP_FILES` fetches the game's files
   into its cache again and answers `true` or `false` on the port: a game that is removed and added again while one of its pages is open gets the
   same worker back, without its files.
-- **A new version waits** while a page of the game is open, until the player accepts it.
+- **Progress.** While it downloads, a worker tells `{ done, total }` in files, and `null` when it is over, on the `BroadcastChannel` `sr-app:<id>:progress`.
+  The wrapper and the game show a bar with it; a game that tells nothing is only said to be on its way. A download that sends nothing for 30 seconds is
+  asked for again.
+- **A new version waits** while a page of the game is open, until the player accepts it. If the browser closes first, the waiting version is the only one it has the next time. It is then sent
+  `SKIP_WAITING` at once, because the browser by itself starts it no sooner than a page of the game is opened.
 - **Removing** unregisters the worker and deletes its caches and `downloads`. Saved work stays unless the player ticks the box that deletes it.
 - **Devices that had the game built in** get it added once without asking, unless the player had hidden it. `localStorage` holds `sr-moved:<id>` once that is
   done. The wrapper does it, or the game, whichever opens first.

@@ -2,6 +2,7 @@ import { useId, useState } from "react";
 import type { PlacedGame } from "@salvage-rights/shared";
 import { downloadBackup } from "../backup";
 import { addGame, removeGame, updateGame, useGames } from "../games";
+import { DownloadBar } from "./DownloadBar";
 import { addProblem, spaceWords, useFreeSpace } from "../space";
 
 const FAILED = {
@@ -58,7 +59,7 @@ function ConfirmRemove({ game, modules, onDone }: { game: PlacedGame; modules: P
 
 /** What a player can do with one game: add it, open it, update it, remove it. */
 export function GameCopy({ game, modules }: { game: PlacedGame; modules: PlacedGame[] }) {
-  const { copy, updateReady, busy, failed } = useGames()(game);
+  const { copy, updateReady, progress, busy, failed } = useGames()(game);
   const [asking, setAsking] = useState(false);
   const adding = copy === "adding";
   const free = useFreeSpace(copy);
@@ -72,6 +73,7 @@ export function GameCopy({ game, modules }: { game: PlacedGame; modules: PlacedG
         {busy === "remove" && "Removing…"}
         {copy === "added" && busy === undefined && (updateReady ? "A new version is ready." : "On this device. Works without a connection.")}
       </p>
+      {progress !== undefined && <DownloadBar label={adding ? `Downloading ${game.name}` : `Downloading a new version of ${game.name}`} {...progress} />}
       {asking && copy === "added" ? (
         <ConfirmRemove game={game} modules={modules} onDone={() => { setAsking(false); }} />
       ) : (

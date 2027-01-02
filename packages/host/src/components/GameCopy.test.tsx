@@ -37,6 +37,13 @@ describe("what a player can do with a game", () => {
     expect(screen.getByRole("link").getAttribute("href")).toBe("/mek/");
   });
 
+  it("shows how far a download is, outside the words a screen reader reads out", () => {
+    show({ copy: "adding", progress: { done: 371, total: 742 } });
+    expect(screen.getByText("Downloading Mek: 50%")).toBeTruthy();
+    expect(screen.getByRole("progressbar", { name: "Downloading Mek" }).getAttribute("value")).toBe("50");
+    expect(screen.getByRole("status").textContent).toBe("Adding Mek…");
+  });
+
   it("asks before it removes, and keeps the saved work unless told otherwise", async () => {
     show({});
     await userEvent.click(screen.getByRole("button", { name: "Remove Mek" }));

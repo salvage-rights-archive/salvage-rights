@@ -103,6 +103,10 @@ const PREFIXES = ${JSON.stringify(options.prefix === undefined ? [CACHE_PREFIX, 
 const BASE = ${JSON.stringify(base)};
 const SHELL = BASE + "index.html";
 const FILES = ${JSON.stringify(files)};
+const PROGRESS = ${JSON.stringify(`${prefix}progress`)};
+/* How long a download may send nothing, and how many run at once. */
+const STALL_MS = 30000;
+const LANES = 24;
 const GAMES = ${JSON.stringify((options.games ?? []).map((id) => `${base}${id}`))};
 
 // A page that navigates away cancels its own loads, and the browser then rejects the fetch this handler answers. Firefox reports the
@@ -130,7 +134,41 @@ async function keptCopy(older, url, hash) {
   return undefined;
 }
 
+// Downloads one file into the cache, and gives up on a connection that has sent nothing for a while: without that, one lost answer holds up the
+// whole app until the browser stops the worker, minutes later. Every piece that arrives starts the wait again, so a slow connection is no problem.
 // "reload" skips the browser's own HTTP cache, so a half-finished deploy cannot fill the cache with old files.
+async function download(cache, url) {
+  const stop = new AbortController();
+  let timer;
+  const wait = () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => stop.abort(), STALL_MS);
+  };
+  wait();
+  try {
+    const response = await fetch(new Request(url, { cache: "reload", signal: stop.signal }));
+    if (!response.ok) throw new Error(url + " answered " + response.status);
+    const body = response.body?.pipeThrough(
+      new TransformStream({
+        transform(piece, out) {
+          wait();
+          out.enqueue(piece);
+        },
+      }),
+    );
+    await cache.put(url, new Response(body, { status: response.status, headers: response.headers }));
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// Tells the open pages how far the download is, once for each percent, and null when it is over.
+function tell(progress) {
+  const channel = new BroadcastChannel(PROGRESS);
+  channel.postMessage(progress);
+  channel.close();
+}
+
 // A phone's connection drops a request now and then, so each file gets three tries.
 async function keepFile(cache, older, [url, hash]) {
   // A copy that cannot be read is no reason to fail: the file is downloaded instead.
@@ -138,9 +176,7 @@ async function keepFile(cache, older, [url, hash]) {
   if (copy) return cache.put(url, copy);
   for (let attempt = 1; ; attempt += 1) {
     try {
-      const response = await fetch(new Request(url, { cache: "reload" }));
-      if (!response.ok) throw new Error(url + " answered " + response.status);
-      return await cache.put(url, response);
+      return await download(cache, url);
     } catch (error) {
       if (attempt === 3) throw error;
       await new Promise((done) => setTimeout(done, attempt * 500));
@@ -152,7 +188,22 @@ async function keepFiles() {
   const cache = await caches.open(CACHE);
   try {
     const older = await olderCaches();
-    await Promise.all(FILES.map((file) => keepFile(cache, older, file)));
+    const todo = [...FILES];
+    let done = 0;
+    const percent = () => Math.floor((done / FILES.length) * 100);
+    // A few at a time, so that each of them keeps moving on a slow connection.
+    const lane = async () => {
+      for (let file = todo.shift(); file !== undefined; file = todo.shift()) {
+        await keepFile(cache, older, file);
+        const before = percent();
+        done += 1;
+        if (percent() !== before) tell({ done, total: FILES.length });
+      }
+    };
+    await Promise.all(Array.from({ length: LANES }, lane)).finally(() => {
+      todo.length = 0;
+      tell(null);
+    });
   } catch (error) {
     // All of it or none: half a copy would only take up room.
     await caches.delete(CACHE);

@@ -137,6 +137,28 @@ describe("adding and updating", () => {
     expect(cacheNames).toContain("sr-app:mek:1");
   });
 
+  it("starts a version that was still waiting when the browser closed, for no older one runs", async () => {
+    const waiting = Object.assign(new Worker(), { state: "installed" });
+    register("mek/", { waiting, active: null });
+    await startGames([game], true);
+    expect(waiting.postMessage).toHaveBeenCalledWith("SKIP_WAITING");
+    expect(stateOf().copy).toBe("added");
+  });
+
+  it("knows how far the download is, until it is over", async () => {
+    await startGames([game], true);
+    const worker = new BroadcastChannel("sr-app:mek:progress");
+    worker.postMessage({ done: 3, total: 4 });
+    await vi.waitFor(() => {
+      expect(stateOf().progress).toEqual({ done: 3, total: 4 });
+    });
+    worker.postMessage(null);
+    await vi.waitFor(() => {
+      expect(stateOf().progress).toBeUndefined();
+    });
+    worker.close();
+  });
+
   it("lets the waiting version take over", async () => {
     const waiting = Object.assign(new Worker(), { state: "installed" });
     register("mek/", { waiting });

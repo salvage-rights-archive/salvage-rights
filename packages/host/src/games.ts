@@ -12,11 +12,18 @@ const TAKEOVER_MS = 10_000;
 /** How long a worker may take to fetch its files again. */
 const REFILL_MS = 120_000;
 
+export interface Progress {
+  done: number;
+  total: number;
+}
+
 export interface GameState {
   /** "unknown" until the browser has said; "unavailable" where it cannot keep a game. */
   copy: "unknown" | "unavailable" | "none" | "adding" | "added";
   /** A new version has been downloaded and is waiting. */
   updateReady: boolean;
+  /** How far the download that is going on has come, in files. */
+  progress?: Progress;
   busy?: "update" | "remove";
   /** What was asked for last and did not work. */
   failed?: "add" | "update" | "remove" | "delete";
@@ -65,6 +72,29 @@ function reaches(worker: ServiceWorker, state: ServiceWorkerState): Promise<bool
   });
 }
 
+/**
+ * Resolves true once a worker runs that has no older one to wait for. A version that was downloaded but still waiting when the browser was closed is
+ * all the browser has afterwards, and by itself it starts only when a page of the game is opened. So it is told to start.
+ */
+function starts(worker: ServiceWorker): Promise<boolean> {
+  const tell = () => {
+    if (worker.state === "installed") worker.postMessage("SKIP_WAITING");
+  };
+  worker.addEventListener("statechange", tell);
+  tell();
+  return reaches(worker, "activated");
+}
+
+const heard = new Set<string>();
+/** Listens to what the game's worker tells of its download (docs/game-apps.md). */
+function listen(game: PlacedGame) {
+  if (heard.has(game.id) || typeof BroadcastChannel === "undefined") return;
+  heard.add(game.id);
+  new BroadcastChannel(`sr-app:${game.id}:progress`).onmessage = (event: MessageEvent<Progress | null>) => {
+    set(game.id, { progress: event.data ?? undefined });
+  };
+}
+
 /** Has the worker fetch its files again; false when it could not, or does not know how. */
 function refill(worker: ServiceWorker): Promise<boolean> {
   return new Promise((done) => {
@@ -83,6 +113,7 @@ function watch(game: PlacedGame, registration: ServiceWorkerRegistration) {
   const follow = (worker: ServiceWorker) => {
     if (registration.active === null) return;
     void reaches(worker, "installed").then(async (installed) => {
+      set(game.id, { progress: undefined });
       if (!installed) return;
       set(game.id, { updateReady: true });
       // While no page of the game is open the browser lets the new version take over by itself.
@@ -109,8 +140,8 @@ async function look(game: PlacedGame): Promise<void> {
       // Another page is adding it.
       const worker = registration.installing ?? registration.waiting;
       set(game.id, { copy: "adding" });
-      const worked = worker !== null && (await reaches(worker, "activated"));
-      set(game.id, { copy: worked ? "added" : "none" });
+      const worked = worker !== null && (await starts(worker));
+      set(game.id, { progress: undefined, copy: worked ? "added" : "none" });
       if (!worked) return;
     }
     set(game.id, { copy: "added", updateReady: registration.waiting !== null });
@@ -134,17 +165,17 @@ export async function addGame(game: PlacedGame): Promise<boolean> {
   try {
     const registration = await navigator.serviceWorker.register(`${game.base}sw.js`, { scope: game.base });
     const worker = registration.installing ?? registration.waiting ?? registration.active;
-    if (worker === null || !(await reaches(worker, "activated"))) throw new Error("the worker did not start");
+    if (worker === null || !(await (registration.active === null ? starts(worker) : reaches(worker, "activated")))) throw new Error("the worker did not start");
     // A page of the game that was open while the game was removed keeps the old worker alive, without its files.
     if ((await cachesOf(game)).length === 0 && !(await refill(worker))) throw new Error("the worker kept no files");
     watch(game, registration);
-    set(game.id, { copy: "added", updateReady: false });
+    set(game.id, { copy: "added", updateReady: false, progress: undefined });
     void requestPersistence();
     return true;
   } catch (error) {
     console.warn(`${game.name} could not be added.`, error);
     await clearCopy(game).catch(() => undefined);
-    set(game.id, { copy: "none", failed: "add" });
+    set(game.id, { copy: "none", failed: "add", progress: undefined });
     return false;
   }
 }
@@ -223,6 +254,7 @@ export async function startGames(games: readonly PlacedGame[], offline: boolean)
     for (const game of games) set(game.id, { copy: "unavailable" });
     return;
   }
+  games.forEach(listen);
   const lookAtAll = () => Promise.all(games.map(look));
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") void lookAtAll();
